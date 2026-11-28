@@ -1,0 +1,25 @@
+{
+  "name": "Haitang BL Tracker",
+  "short_name": "Haitang",
+  "description": "Completed Danmei Archive & Quick Swipe Tracker",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fdf2f8",
+  "theme_color": "#be185d",
+  "icons": [
+    {
+      "src": "/static/haitang/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/static/haitang/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

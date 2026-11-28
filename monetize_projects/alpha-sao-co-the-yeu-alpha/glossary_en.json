@@ -1,0 +1,161 @@
+{
+  "project": "alpha-sao-co-the-yeu-alpha",
+  "english_title": "How Could an Alpha Possibly Fall in Love with Another Alpha?",
+  "chinese_title": "Alpha怎么可能爱上Alpha?",
+  "author": "Tu Paopao (吐泡泡)",
+  "characters": [
+    {
+      "cn": "拉赫尔",
+      "en": "Lahel",
+      "role": "Main Gong",
+      "notes": "Imperial Crown Prince, SSS-rank Alpha with pheromone insensitivity"
+    },
+    {
+      "cn": "格温",
+      "en": "Gwen",
+      "role": "Main Shou",
+      "notes": "Mathematics department Alpha student at St. Martin University"
+    },
+    {
+      "cn": "利瓦",
+      "en": "Liwa",
+      "role": "Supporting",
+      "notes": "Lahel's childhood friend"
+    },
+    {
+      "cn": "布斯",
+      "en": "Booth",
+      "role": "Supporting",
+      "notes": "Teammate from St. Martin University"
+    },
+    {
+      "cn": "迪瑞克",
+      "en": "Derek",
+      "role": "Supporting",
+      "notes": "Teammate from St. Martin University"
+    },
+    {
+      "cn": "莉莉",
+      "en": "Queen Lily",
+      "role": "Supporting",
+      "notes": "Queen Consort of the Empire, Lahel's mother (Lily)"
+    },
+    {
+      "cn": "女皇",
+      "en": "Empress",
+      "role": "Supporting",
+      "notes": "Female Alpha ruler of the Empire, Lahel's mother"
+    },
+    {
+      "cn": "亨丁顿",
+      "en": "Huntington",
+      "role": "Supporting",
+      "notes": "Lahel's cousin, son of the Empress's Omega younger brother, Alpha"
+    },
+    {
+      "cn": "布朗",
+      "en": "Brown",
+      "role": "Supporting",
+      "notes": "Captain of the Royal Guard"
+    },
+    {
+      "cn": "帕特里克",
+      "en": "Patrick",
+      "role": "Supporting",
+      "notes": "Empress's Omega younger brother, Huntington's father"
+    },
+    {
+      "cn": "约翰",
+      "en": "John",
+      "role": "Supporting",
+      "notes": "Mr. John, director of the Algorithm Lab"
+    },
+    {
+      "cn": "拉比",
+      "en": "Rabi",
+      "role": "Supporting",
+      "notes": "Male Omega colleague in the Algorithm Lab"
+    },
+    {
+      "cn": "比弗利",
+      "en": "Beverly",
+      "role": "Supporting",
+      "notes": "Female colleague in the Algorithm Lab"
+    },
+    {
+      "cn": "雷德",
+      "en": "Reid",
+      "role": "Supporting",
+      "notes": "Supervisor of the Mecha Lab / testing room"
+    },
+    {
+      "cn": "珂莱特拉",
+      "en": "Colettra",
+      "role": "Supporting",
+      "notes": "Madam Colettra, Gwen's mother"
+    },
+    {
+      "cn": "凯西",
+      "en": "Casey",
+      "role": "Supporting",
+      "notes": "Gwen's younger brother, Omega"
+    },
+    {
+      "cn": "杰拉尔上将",
+      "en": "General Gerald",
+      "role": "Supporting",
+      "notes": "Military general"
+    },
+    {
+      "cn": "克鲁少将",
+      "en": "Major General Klu",
+      "role": "Supporting",
+      "notes": "Military major general"
+    },
+    {
+      "cn": "特鲁比",
+      "en": "Truby",
+      "role": "Supporting",
+      "notes": "Supporting character"
+    },
+    {
+      "cn": "甜甜",
+      "en": "Sweetie",
+      "role": "Supporting",
+      "notes": "Casey's gray male kitten"
+    }
+  ],
+  "terms": {
+    "圣马丁大学": "St. Martin University",
+    "皇太子": "Crown Prince",
+    "智脑": "AI Core",
+    "信息素": "pheromone",
+    "信息素诱导剂": "pheromone inducer",
+    "皇家护卫": "Royal Guard",
+    "生殖腔": "reproductive cavity",
+    "抑制剂": "suppressant",
+    "易感期": "rut",
+    "发情期": "heat",
+    "标记": "mark / bond",
+    "成结": "knot",
+    "机甲": "mecha",
+    "扎古": "Zaku",
+    "银蛇": "Silver Serpent",
+    "23号": "Unit 23",
+    "雷克托": "Rector",
+    "启动器": "activator",
+    "算法实验室": "Algorithm Lab",
+    "机甲实验室": "Mecha Lab",
+    "指挥系": "Command Department",
+    "首都星": "Capital Planet",
+    "波恩星球": "Planet Bourne",
+    "塞比星": "Planet Sebi",
+    "科隆星": "Planet Kolon",
+    "洛城": "Luo City",
+    "第七舰队": "Seventh Fleet",
+    "国民警卫队": "National Guard",
+    "营养液": "nutrient solution",
+    "通讯器": "communicator",
+    "新娘培训学校": "bridal training school"
+  }
+}

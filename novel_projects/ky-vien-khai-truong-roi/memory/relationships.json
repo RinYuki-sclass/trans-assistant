@@ -1,0 +1,20 @@
+{
+  "relationships": [
+    {
+      "pair": ["Lý Á", "Tiêu Duệ"],
+      "type": "Vợ chồng",
+      "terms": {
+        "Ly_A_to_Tieu_Due": "bà xã / em",
+        "Tieu_Due_to_Ly_A": "chồng / anh"
+      }
+    },
+    {
+      "pair": ["Lưu Hùng", "Mỹ nhân ch_063"],
+      "type": "Anh rể đồng nghiệp - Em dâu",
+      "terms": {
+        "Luu_Hung_to_my_nhan": "em dâu / đại ca",
+        "my_nhan_to_Luu_Hung": "anh Lưu / Lưu đại ca"
+      }
+    }
+  ]
+}

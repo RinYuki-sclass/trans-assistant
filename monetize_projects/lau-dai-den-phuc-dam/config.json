@@ -1,0 +1,47 @@
+{
+  "title": "Fu Tan Black Fortress [Apocalypse]",
+  "vi_title": "Lâu Đài Đen Phục Đàm [Mạt Thế]",
+  "chinese_title": "伏潭黑堡[末世]",
+  "author": "Bi Xiu Ke Mu (必修科目)",
+  "slug": "lau-dai-den-phuc-dam",
+  "source_lang": "Chinese",
+  "target_lang": "English",
+  "source_site": "JJWXC / 52shuku (138 Chapters — Completed)",
+  "target_platform": "foxaholic.com + Ko-fi",
+  "nu_status": "✅ Chưa có bản EN (Độc quyền 100%)",
+  "total_chapters": 138,
+  "free_chapters_plan": "Free 10c đầu -> Giữ 30–40c Coin VIP, mở 3c/tuần",
+  "revenue_notes": "✅ Ch 1 đã dịch EN & PASSED novel-consistency-guardian (sẵn sàng nộp test Discord Foxaholic).",
+  "tags": [
+    "Action",
+    "Adult",
+    "Adventure",
+    "Drama",
+    "Romance",
+    "Sci-fi",
+    "Yaoi",
+    "Danmei",
+    "Post-apocalyptic",
+    "Wasteland",
+    "Strong to Stronger",
+    "Power Couple",
+    "Enemies to Lovers",
+    "Protagonist Gong",
+    "Younger Gong / Older Shou",
+    "Possessive Characters",
+    "Mutated Abilities",
+    "Happy Ending"
+  ],
+  "protagonists": {
+    "gong": "Fang Qiheng (方祈恒 — Calm, Possessive Plant-Mutant Younger Gong)",
+    "shou": "Ji Chenyan (纪尘晏 — Ruthless, Silver-Haired Crimson-Eyed Tyrant Shou)"
+  },
+  "description": "[Calm, Possessive Plant-Mutant Younger Gong × Ruthless, Silver-Haired Crimson-Eyed Tyrant Shou]\n\nFang Qiheng grew up in the harsh, radiation-soaked Infection Zone, risking his neck to save up energy stones so he could bring his girlfriend into the safe Planning Zone. Instead, she stabbed him in the back and cheated on him with someone else. Cold-blooded and decisive, Fang Qiheng wiped out the traitors and headed alone to Fu Tan Black Fortress, the most lawless black market in the wasteland.\n\nThere, he crossed paths with the fortress's supreme ruler, Ji Chenyan: a striking, bloodthirsty tyrant with silver hair and crimson eyes, feared across the wasteland as the \"Executioner King.\"\n\nTheir clash spiraled into a deadly game of cat and mouse, leaving a trail of blood at every turn. In the middle of their struggle, Fang Qiheng's mutated parasitic plant form broke free, branding Ji Chenyan's body and soul with a mark that could never be erased.\n\nFrom mortal enemies at each other's throats to obsessive possession and mutual salvation, can a cold-blooded mutant tame the scarred tyrant of the wasteland?",
+  "style_guide": "English literary wasteland sci-fi prose. Zero narrative em-dashes (—). 1:1 paragraph alignment with double newline (\\n\\n). Strictly follow glossary_en.json locked character names and terms.",
+  "raw_links": {
+    "52shuku": "https://www.52shuku.net/jiakong/11_b/bjV0x.html"
+  },
+  "created_at": "2026-11-27T19:00:00+07:00",
+  "is_completed": false,
+  "is_dropped": false
+}

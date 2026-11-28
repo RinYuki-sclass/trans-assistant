@@ -1,0 +1,22 @@
+{
+  "characters": [
+    {
+      "name": "Lý Á",
+      "aliases": ["Anh Lý", "Chồng"],
+      "gender": "Nam",
+      "description": "Chồng của Tiêu Duệ, dáng vẻ thư sinh nhã nhặn đeo kính gọng vàng, nhân viên công sở. Về sau cùng vợ sa đọa thành dâm cụ cực phẩm phục vụ đám đàn ông da đen."
+    },
+    {
+      "name": "Tiêu Duệ",
+      "aliases": ["Bà xã", "Tiểu tao hóa"],
+      "gender": "Song tính",
+      "description": "Mỹ nhân song tính ngực bự cúp G, đàn em khóa dưới kiêm vợ của Lý Á. Từng bị băng đảng da đen bắt cóc làm nô lệ tình dục suốt một năm, thân thể vô cùng dâm đãng."
+    },
+    {
+      "name": "Lưu Hùng",
+      "aliases": ["Anh Lưu", "Lưu đại ca"],
+      "gender": "Nam",
+      "description": "Đồng nghiệp to con cơ bắp của Lý Á, đem đặc sản quê nhà dụ dỗ mỹ nhân ra ngoại ô rung xe."
+    }
+  ]
+}

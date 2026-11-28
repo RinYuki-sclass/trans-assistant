@@ -1,0 +1,18 @@
+{
+  "project": "con-duong-thuan-phuc-dung-si",
+  "english_title": "The Demon King's Path to Taming Heroes",
+  "chinese_title": "勇士的驯服之路（总攻）",
+  "author": "Yu Shui He Huan (鱼水何欢)",
+  "characters": [
+    {
+      "cn": "西瑟",
+      "en": "Sisel",
+      "role": "Main Gong",
+      "notes": "Demon King, seemingly naive and cute but hides deep strength"
+    }
+  ],
+  "terms": {
+    "魔王": "Demon King",
+    "勇士": "Hero"
+  }
+}

@@ -1,6 +1,6 @@
 ﻿# 📖 MỤC LỤC: Là Trai Thẳng Nhưng Lại Đánh Dấu Anh Em Tốt Long Ngạo Thiên
-> **Tác giả:** Nãi Sa (奶鲨) | **Tiến độ:** 50/98 chương (51.0%) | **Cập nhật:** 20/11/2026
-> **Trạng thái:** 🟢 Đã duyệt QC (0) | 🔵 Đã dịch (50) | ⚪ Chưa dịch (48)
+> **Tác giả:** Nãi Sa (奶鲨) | **Tiến độ:** 59/98 chương (60.2%) | **Cập nhật:** 27/11/2026
+> **Trạng thái:** 🟢 Đã duyệt QC (9) | 🔵 Đã dịch (50) | ⚪ Chưa dịch (39)
 
 ---
 
@@ -90,15 +90,15 @@
 | 80 | `ch_080` | [Chương 80](chapters/ch_080/source.md) | 第80章 if线：当霍弈川捡到幼年小狐狸07 | 179 | ⚪ Đã cào raw |
 | 81 | `ch_081` | [Chương 81](chapters/ch_081/source.md) | 第81章 if线：当霍弈川捡到幼年小狐狸08 | 148 | ⚪ Đã cào raw |
 | 82 | `ch_082` | [Chương 82](chapters/ch_082/source.md) | 第82章 if线：当霍弈川捡到幼年小狐狸（完） | 139 | ⚪ Đã cào raw |
-| 83 | `ch_083` | [Chương 83](chapters/ch_083/source.md) | 第83章 优等生向导X被关押黑暗哨兵01 | 109 | ⚪ Đã cào raw |
-| 84 | `ch_084` | [Chương 84](chapters/ch_084/source.md) | 第84章 优等生向导X被关押黑暗哨兵02 | 135 | ⚪ Đã cào raw |
-| 85 | `ch_085` | [Chương 85](chapters/ch_085/source.md) | 第85章 优等生向导X被关押黑暗哨兵03 | 94 | ⚪ Đã cào raw |
-| 86 | `ch_086` | [Chương 86](chapters/ch_086/source.md) | 第86章 优等生向导X被关押黑暗哨兵04 | 200 | ⚪ Đã cào raw |
-| 87 | `ch_087` | [Chương 87](chapters/ch_087/source.md) | 第87章 优等生向导X被关押黑暗哨兵05 | 83 | ⚪ Đã cào raw |
-| 88 | `ch_088` | [Chương 88](chapters/ch_088/source.md) | 第88章 优等生向导X被关押黑暗哨兵06 | 139 | ⚪ Đã cào raw |
-| 89 | `ch_089` | [Chương 89](chapters/ch_089/source.md) | 第89章 优等生向导X被关押黑暗哨兵07 | 80 | ⚪ Đã cào raw |
-| 90 | `ch_090` | [Chương 90](chapters/ch_090/source.md) | 第90章 优等生向导X被关押黑暗哨兵08 | 127 | ⚪ Đã cào raw |
-| 91 | `ch_091` | [Chương 91](chapters/ch_091/source.md) | 第91章 优等生向导X被关押黑暗哨兵（完） | 133 | ⚪ Đã cào raw |
+| 83 | `ch_083` | [Chương 83: Hướng đạo học sinh giỏi × Lính gác hắc ám bị giam giữ 01](chapters/ch_083/translation.md) | 第83章 优等生向导X被关押黑暗哨兵01 | 109 | 🟢 Đã duyệt QC |
+| 84 | `ch_084` | [Chương 84: Hướng đạo học sinh giỏi × Lính gác hắc ám bị giam giữ 02](chapters/ch_084/translation.md) | 第84章 优等生向导X被关押黑暗哨兵02 | 135 | 🟢 Đã duyệt QC |
+| 85 | `ch_085` | [Chương 85: Hướng đạo học sinh giỏi × Lính gác hắc ám bị giam giữ 03](chapters/ch_085/translation.md) | 第85章 优等生向导X被关押黑暗哨兵03 | 94 | 🟢 Đã duyệt QC |
+| 86 | `ch_086` | [Chương 86: Hướng đạo học sinh giỏi × Lính gác hắc ám bị giam giữ 04](chapters/ch_086/translation.md) | 第86章 优等生向导X被关押黑暗哨兵04 | 200 | 🟢 Đã duyệt QC |
+| 87 | `ch_087` | [Chương 87: Hướng đạo học sinh giỏi × Lính gác hắc ám bị giam giữ 05](chapters/ch_087/translation.md) | 第87章 优等生向导X被关押黑暗哨兵05 | 83 | 🟢 Đã duyệt QC |
+| 88 | `ch_088` | [Chương 88: Hướng đạo học sinh giỏi × Lính gác hắc ám bị giam giữ 06](chapters/ch_088/translation.md) | 第88章 优等生向导X被关押黑暗哨兵06 | 139 | 🟢 Đã duyệt QC |
+| 89 | `ch_089` | [Chương 89: Hướng đạo học sinh giỏi × Lính gác hắc ám bị giam giữ 07](chapters/ch_089/translation.md) | 第89章 优等生向导X被关押黑暗哨兵07 | 80 | 🟢 Đã duyệt QC |
+| 90 | `ch_090` | [Chương 90: Hướng đạo học sinh giỏi × Lính gác hắc ám bị giam giữ 08](chapters/ch_090/translation.md) | 第90章 优等生向导X被关押黑暗哨兵08 | 127 | 🟢 Đã duyệt QC |
+| 91 | `ch_091` | [Chương 91: Hướng đạo học sinh giỏi × Lính gác hắc ám bị giam giữ (Hoàn)](chapters/ch_091/translation.md) | 第91章 优等生向导X被关押黑暗哨兵（完） | 133 | 🟢 Đã duyệt QC |
 | 92 | `ch_092` | [Chương 92](chapters/ch_092/source.md) | 第92章 美人总裁X年下运动员01 | 76 | ⚪ Đã cào raw |
 | 93 | `ch_093` | [Chương 93](chapters/ch_093/source.md) | 第93章 美人总裁X年下运动员02 | 101 | ⚪ Đã cào raw |
 | 94 | `ch_094` | [Chương 94](chapters/ch_094/source.md) | 第94章 美人总裁X年下运动员03 | 132 | ⚪ Đã cào raw |

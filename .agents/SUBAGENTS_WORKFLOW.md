@@ -33,6 +33,8 @@ Nếu muốn gọi trực tiếp từng Subagent độc lập, bạn có thể t
 | **3. QC Auditor** | [.agents/skills/novel-qc-auditor/](file:///d:/Nhung/RIDI/trans-assistant/.agents/skills/novel-qc-auditor/SKILL.md) | Bắt lỗi sót/thừa ý, lệch xưng hô (Character Drift), lỗi timeline | `"Dùng novel-qc-auditor audit bản dịch chapter [ch_053] đối chiếu với source.md và memory."` |
 | **4. Lorekeeper** | [.agents/skills/novel-lorekeeper/](file:///d:/Nhung/RIDI/trans-assistant/.agents/skills/novel-lorekeeper/SKILL.md) | Cập nhật tóm tắt timeline, nhân vật và glossary vào `memory/` | `"Dùng novel-lorekeeper cập nhật timeline và nhân vật của chapter [ch_053] vào memory."` |
 | **5. Publisher & Formatter** | [.agents/skills/novel-publisher-formatter/](file:///d:/Nhung/RIDI/trans-assistant/.agents/skills/novel-publisher-formatter/SKILL.md) | Lọc bản dịch sạch, chuẩn hóa typography, tạo metadata & mẫu post | `"Dùng novel-publisher-formatter tạo bản dịch sạch và meta.json cho chapter [ch_053]."` |
+| **6. Consistency Guardian** | [.agents/skills/novel-consistency-guardian/](file:///d:/Nhung/trans-tool/.agents/skills/novel-consistency-guardian/SKILL.md) | Kiểm soát & khóa cứng nhất quán thuật ngữ, tên nhân vật, xưng hô (hỗ trợ cả bản VI & bản EN kiếm tiền) | `"Dùng novel-consistency-guardian kiểm tra nhất quán thuật ngữ, tên nhân vật và xưng hô cho ch_001."` |
+| **7. De-AI Humanizer** | [.agents/skills/novel-deai-humanizer/](file:///d:/Nhung/trans-tool/.agents/skills/novel-deai-humanizer/SKILL.md) | Khử dấu vân tay AI (lạm dụng dấu `—`, cụm từ sáo rỗng, nhịp câu máy móc) để văn phong tự nhiên như người dịch | `"Dùng novel-deai-humanizer khử mùi AI và bỏ dấu — thừa cho ch_001."` |
 
 ---
 

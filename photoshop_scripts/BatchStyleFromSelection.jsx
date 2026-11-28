@@ -24,6 +24,7 @@ function main() {
     var prevRawVisible = true;
     var prevGroup1Visible = true;
     var hiddenLayers = [];
+    var rawAncestors = [];
     var visibilityRestored = false;
 
     try {
@@ -58,47 +59,63 @@ function main() {
 
         cleanOldBatchFiles(scriptFolder);
 
-        // 4. TẠM ẨN CÁC TEXT LAYER & LAYER CLEAN ĐỂ CẮT VÙNG RAW CHUẨN XÁC
+        // 4. TẠM ẨN TẤT CẢ LAYER KHÁC (TEXT, CLEAN, REDRAW, PAINT...) ĐỂ CHỈ LỘ DUY NHẤT LAYER RAW
         prevRawVisible = rawLayer ? rawLayer.visible : true;
         prevGroup1Visible = group1 ? group1.visible : true;
 
-        var cleanKeywords = ["clean", "redraw", "xóa chữ", "sửa nền", "paint", "retouch"];
-
-        // Ẩn tất cả text layer đã chọn để không dính chữ tiếng Việt vào crop
-        for (var t = 0; t < targetTextLayers.length; t++) {
-            if (targetTextLayers[t].visible) {
-                targetTextLayers[t].visible = false;
-                hiddenLayers.push(targetTextLayers[t]);
-            }
+        // Thu thập các LayerSet cha của rawLayer để đảm bảo không bị ẩn mất khi ẩn các group khác
+        var pNode = rawLayer.parent;
+        while (pNode && pNode.typename === "LayerSet") {
+            rawAncestors.push({ layer: pNode, visible: pNode.visible });
+            pNode = pNode.parent;
         }
 
-        // Ẩn đệ quy các layer text và layer clean khác
-        function hideAllTextAndClean(container) {
+        function isAncestorOfRaw(lyr) {
+            for (var a = 0; a < rawAncestors.length; a++) {
+                if (rawAncestors[a].layer === lyr) return true;
+            }
+            return false;
+        }
+
+        // Ẩn toàn bộ các layer/group không phải rawLayer (hoặc cha của rawLayer)
+        function hideAllExceptRaw(container) {
             for (var i = 0; i < container.layers.length; i++) {
                 var lyr = container.layers[i];
-                if (lyr === rawLayer) continue;
-                if (lyr.typename === "ArtLayer") {
-                    if (lyr.kind === LayerKind.TEXT && lyr.visible) {
-                        lyr.visible = false;
-                        hiddenLayers.push(lyr);
-                    } else if (lyr.visible) {
-                        var lName = lyr.name.toLowerCase();
-                        for (var k = 0; k < cleanKeywords.length; k++) {
-                            if (lName.indexOf(cleanKeywords[k]) !== -1) {
-                                lyr.visible = false;
-                                hiddenLayers.push(lyr);
-                                break;
-                            }
-                        }
+                if (lyr === rawLayer) {
+                    // Nếu rawLayer là LayerSet, chỉ ẩn các Text Layer bên trong nó (nếu có)
+                    if (lyr.typename === "LayerSet") {
+                        hideTextOnly(lyr);
                     }
-                } else if (lyr.typename === "LayerSet") {
-                    hideAllTextAndClean(lyr);
+                    continue;
+                }
+                if (isAncestorOfRaw(lyr)) {
+                    hideAllExceptRaw(lyr);
+                    continue;
+                }
+                if (lyr.visible) {
+                    lyr.visible = false;
+                    hiddenLayers.push(lyr);
                 }
             }
         }
-        hideAllTextAndClean(doc);
 
-        if (group1) group1.visible = false;
+        function hideTextOnly(container) {
+            for (var i = 0; i < container.layers.length; i++) {
+                var lyr = container.layers[i];
+                if (lyr.typename === "ArtLayer" && lyr.kind === LayerKind.TEXT && lyr.visible) {
+                    lyr.visible = false;
+                    hiddenLayers.push(lyr);
+                } else if (lyr.typename === "LayerSet") {
+                    hideTextOnly(lyr);
+                }
+            }
+        }
+
+        hideAllExceptRaw(doc);
+
+        for (var a = 0; a < rawAncestors.length; a++) {
+            rawAncestors[a].layer.visible = true;
+        }
         rawLayer.visible = true;
         doc.activeLayer = rawLayer;
         app.refresh();
@@ -181,7 +198,7 @@ function main() {
 
         if (inputItems.length === 0) {
             alert("Không thể trích xuất vùng ảnh nào để phân tích style!");
-            restoreVisibility(group1, rawLayer, prevRawVisible, hiddenLayers);
+            restoreVisibility(group1, prevGroup1Visible, rawLayer, prevRawVisible, rawAncestors, hiddenLayers);
             return;
         }
 
@@ -201,7 +218,7 @@ function main() {
         var resFile = new File(resultPath);
         if (!resFile.exists) {
             alert("Không tìm thấy kết quả từ Batch AI Engine!\nHãy kiểm tra lại Python và OpenCV.");
-            restoreVisibility(group1, rawLayer, prevRawVisible, hiddenLayers);
+            restoreVisibility(group1, prevGroup1Visible, rawLayer, prevRawVisible, rawAncestors, hiddenLayers);
             return;
         }
 
@@ -214,12 +231,12 @@ function main() {
             results = eval("(" + jsonText + ")");
         } catch (e) {
             alert("Lỗi đọc kết quả JSON!");
-            restoreVisibility(group1, rawLayer, prevRawVisible, hiddenLayers);
+            restoreVisibility(group1, prevGroup1Visible, rawLayer, prevRawVisible, rawAncestors, hiddenLayers);
             return;
         }
 
         // 8. KHÔI PHỤC HIỂN THỊ VÀ LẦN LƯỢT ÁP STYLE CHO TỪNG LAYER
-        restoreVisibility(group1, rawLayer, prevRawVisible, hiddenLayers);
+        restoreVisibility(group1, prevGroup1Visible, rawLayer, prevRawVisible, rawAncestors, hiddenLayers);
         visibilityRestored = true;
 
         var successCount = 0;
@@ -313,8 +330,8 @@ function main() {
         alert("Tuyệt vời (F7)! Đã phân tích ComicText AI và áp style chính xác cho " + successCount + " Text Layer!\n(Đã tự động lưu ảnh preview vào debug_previews để kiểm tra kết quả trực tiếp).");
 
     } catch (e) {
-        if (!visibilityRestored && hiddenLayers.length > 0) {
-            try { restoreVisibility(group1, rawLayer, prevRawVisible, hiddenLayers); } catch (eRest) {}
+        if (!visibilityRestored && (hiddenLayers.length > 0 || rawAncestors.length > 0)) {
+            try { restoreVisibility(group1, prevGroup1Visible, rawLayer, prevRawVisible, rawAncestors, hiddenLayers); } catch (eRest) {}
         }
         alert("Lỗi thực thi BatchStyleFromSelection: " + e.message + " (line " + e.line + ")");
     } finally {
@@ -323,12 +340,17 @@ function main() {
     }
 }
 
-function restoreVisibility(group1, rawLayer, prevRawVisible, hiddenLayers) {
-    if (group1) group1.visible = true;
-    if (rawLayer) rawLayer.visible = prevRawVisible;
+function restoreVisibility(group1, prevGroup1Visible, rawLayer, prevRawVisible, rawAncestors, hiddenLayers) {
     for (var i = 0; i < hiddenLayers.length; i++) {
         hiddenLayers[i].visible = true;
     }
+    if (rawAncestors) {
+        for (var a = 0; a < rawAncestors.length; a++) {
+            rawAncestors[a].layer.visible = rawAncestors[a].visible;
+        }
+    }
+    if (group1) group1.visible = prevGroup1Visible;
+    if (rawLayer) rawLayer.visible = prevRawVisible;
 }
 
 function cleanTempCropsOnly(folderPath) {
@@ -362,6 +384,10 @@ function cleanOldBatchFiles(folderPath) {
         var pFiles = prevF.getFiles("preview_*.png");
         for (var p = 0; p < pFiles.length; p++) {
             try { pFiles[p].remove(); } catch (e) {}
+        }
+        var tFiles = prevF.getFiles("tight_crop_*.png");
+        for (var t = 0; t < tFiles.length; t++) {
+            try { tFiles[t].remove(); } catch (e) {}
         }
     }
 }
@@ -508,15 +534,35 @@ function getLayerByID(doc, id) {
 }
 
 function findRawLayer(doc) {
-    for (var i = 0; i < doc.layers.length; i++) {
-        var lyr = doc.layers[i];
-        if (lyr.name.toLowerCase() === "raw") return lyr;
+    function searchExact(container) {
+        for (var i = 0; i < container.layers.length; i++) {
+            var lyr = container.layers[i];
+            if (lyr.name.toLowerCase() === "raw") return lyr;
+            if (lyr.typename === "LayerSet") {
+                var sub = searchExact(lyr);
+                if (sub) return sub;
+            }
+        }
+        return null;
     }
-    for (var j = 0; j < doc.layers.length; j++) {
-        var l = doc.layers[j];
-        var n = l.name.toLowerCase();
-        if (n.indexOf("raw") !== -1 || n.indexOf("scan") !== -1 || n.indexOf("gốc") !== -1) return l;
+    var exact = searchExact(doc);
+    if (exact) return exact;
+
+    function searchKeyword(container) {
+        for (var j = 0; j < container.layers.length; j++) {
+            var l = container.layers[j];
+            var n = l.name.toLowerCase();
+            if (n.indexOf("raw") !== -1 || n.indexOf("scan") !== -1 || n.indexOf("gốc") !== -1) return l;
+            if (l.typename === "LayerSet") {
+                var sub = searchKeyword(l);
+                if (sub) return sub;
+            }
+        }
+        return null;
     }
+    var kw = searchKeyword(doc);
+    if (kw) return kw;
+
     for (var k = doc.layers.length - 1; k >= 0; k--) {
         if (doc.layers[k].typename === "ArtLayer" && doc.layers[k].kind !== LayerKind.TEXT) {
             return doc.layers[k];

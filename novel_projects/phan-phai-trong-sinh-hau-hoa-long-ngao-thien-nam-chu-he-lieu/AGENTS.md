@@ -13,8 +13,8 @@
 Chủ công, tiên hiệp tu chân, hài hước, giả heo ăn thịt hổ.
 1. Định dạng \n\n giữa các đoạn.
 2. Lời thoại “...”.
-3. Trần thuật: Liễu Ngộ Ngôn (công) xưng 'y/hắn', Lăng Phi Độ (Long Ngạo Thiên thụ) xưng 'hắn'.
-4. Đối thoại: Liễu Ngộ Ngôn giả vờ ngoan ngoãn dịu dàng, Lăng Phi Độ bảo bọc cưng chiều rồi bị phản sát.
+3. Trần thuật: Liễu Ngộ Ngôn (công) cố định dùng **'y'**, Lăng Phi Độ (Long Ngạo Thiên thụ) cố định dùng **'hắn'** (tuân thủ nguyên tắc Đơn Tôn - Đơn Nghĩa, chi tiết tại `RULES.md`).
+4. Đối thoại: Liễu Ngộ Ngôn giai đoạn đầu giả vờ ngoan ngoãn dịu dàng, Lăng Phi Độ bảo bọc cưng chiều rồi bị phản sát khi lật bài. Chi tiết ma trận xưng hô từng giai đoạn và lộ trình triển khai xem tại `RULES.md` và `PLAN.md`.
 
 ---
 

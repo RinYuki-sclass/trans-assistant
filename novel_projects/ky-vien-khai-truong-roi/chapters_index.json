@@ -1,0 +1,48 @@
+{
+  "project": "ky-vien-khai-truong-roi",
+  "chapters": [
+    {
+      "id": "arc_023",
+      "number": 23,
+      "title": "Arc 23: Tinh Anh Mộng Làm Công Bị Phú Nhị Đại Vô Sỉ Đụ Đến Phục Tùng (Mộ Dung Bạch x Hoắc Chấn)",
+      "folder": "chapters/arc_023/",
+      "paragraphs": 152,
+      "status": "completed"
+    },
+    {
+      "id": "ch_063",
+      "number": 63,
+      "title": "Arc 36: Bị đám đàn ông da đen luân phiên phá thân (Rung xe dã ngoại)",
+      "folder": "chapters/ch_063/",
+      "status": "completed"
+    },
+    {
+      "id": "ch_064",
+      "number": 64,
+      "title": "Arc 28: Bỏ qua (Quy tắc Underage - Sao nhí 13 tuổi)",
+      "folder": "chapters/ch_064/",
+      "status": "skipped_underage"
+    },
+    {
+      "id": "ch_066",
+      "number": 66,
+      "title": "Chương 66: Khai bao trong đêm tân hôn (1V1)",
+      "folder": "chapters/ch_066/",
+      "status": "completed"
+    },
+    {
+      "id": "ch_067",
+      "number": 67,
+      "title": "Arc 37.1: Nhìn trộm thụ lẳng lơ, người đàn ông nhã nhặn cũng bị đám đàn ông da đen luân gian (Thượng)",
+      "folder": "chapters/ch_067/",
+      "status": "completed"
+    },
+    {
+      "id": "ch_068",
+      "number": 68,
+      "title": "Arc 37.2: Nhìn trộm thụ lẳng lơ, người đàn ông nhã nhặn cũng bị đám đàn ông da đen luân gian (Hạ)",
+      "folder": "chapters/ch_068/",
+      "status": "completed"
+    }
+  ]
+}

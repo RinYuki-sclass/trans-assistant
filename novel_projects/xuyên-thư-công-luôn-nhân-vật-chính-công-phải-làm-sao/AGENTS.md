@@ -29,9 +29,13 @@
    - ⚠️ Tuyệt đối **KHÔNG dùng "anh" cho cả hai người** trong cùng đoạn trần thuật để tránh gây nhầm lẫn ngôi kể.
    - Nhân vật phụ trẻ tuổi / thụ nguyên tác: Dùng **"cậu"**.
 
-2. **Quy tắc xưng hô đối thoại:**
-   - Xưng hô hiện đại: **"tôi - anh"**, **"tôi - cậu"** tùy thời điểm và mức độ thân mật (sau này khi làm hòa có thể xưng hô ngọt ngào hơn).
-   - ⚠️ **TUYỆT ĐỐI CẤM:** Không đưa đại từ đối thoại gay gắt (`mày`, `tao`) vào ngôi trần thuật thứ 3 hoặc độc thoại nội tâm.
+2. **Quy tắc xưng hô đối thoại ("Đơn Tôn - Đơn Nghĩa" & Cặp `tao - mày`):**
+   - **Đơn Tôn - Đơn Nghĩa:** Trong cùng một giai đoạn quan hệ, mỗi nhân vật chỉ dùng **1 đại từ tự xưng cố định** (xem ma trận chi tiết tại [RULES.md](file:///d:/Nhung/trans-tool/novel_projects/xuyên-thư-công-luôn-nhân-vật-chính-công-phải-làm-sao/RULES.md)).
+     - *Giai đoạn mới gặp lại / giữ khoảng cách:* Cố Vũ xưng **`tôi`** — gọi Phó Hoa Dục là **`Tổng giám đốc Phó`** (xã giao/công việc) hoặc **`anh`** (riêng tư); Phó Hoa Dục xưng **`tôi`** — gọi Cố Vũ là **`cậu`** (hoặc **`Cố Vũ`**).
+     - *Giai đoạn gương vỡ lại lành / yêu nhau (sau mốc sự kiện tái hợp ghi nhận trong `memory/relationships.json`):* Cố Vũ xưng **`em`** (cố định) — gọi **`anh`** / **`anh Phó`**; Phó Hoa Dục xưng **`anh`** — gọi **`em`** / **`Cố Vũ`**.
+     - Tuyệt đối cấm nhảy đại từ tự xưng (`tôi` ↔ `em`) trong cùng một phân cảnh hoặc cùng giai đoạn.
+   - **Cặp `tao - mày` hiện đại:** Trong lời thoại trực tiếp (`“...”`) khi cãi vã, nổi giận mà đã tự xưng **`tao`**, bắt buộc chỉ gọi người nghe là **`mày`** (cấm lai tạp `tao` với `anh`/`cậu`/`ngươi`).
+   - ⚠️ **TUYỆT ĐỐI CẤM:** Không đưa đại từ đối thoại (`mày`, `tao`, `ngươi`) vào ngôi trần thuật thứ 3 hoặc độc thoại nội tâm.
 
 3. **Thuật ngữ giới giải trí & hiện đại:**
    - Giữ văn phong hiện đại chuẩn xác: *hợp đồng nghệ sĩ, tài nguyên, show giải trí, hot search, người đại diện, fan, tư bản, paparazzi*.

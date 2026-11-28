@@ -1,0 +1,1878 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Haitang" />
+  <meta name="theme-color" content="#be185d" />
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <title>🌺 Haitang BL Tracker — Completed Danmei Archive</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <style>
+    :root {
+      --bg: #fdf2f8;
+      --surface: #ffffff;
+      --surface-soft: #fff5f9;
+      --border: #fbcfe8;
+      --primary: #be185d;
+      --primary-dark: #9d174d;
+      --primary-soft: #fce7f3;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --danger: #dc2626;
+      --radius: 12px;
+      --shadow: 0 4px 16px rgba(157, 23, 77, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: linear-gradient(180deg, #fdf2f8 0%, #f8fafc 40%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: linear-gradient(135deg, #831843 0%, #be185d 60%, #9d174d 100%);
+      color: #fff;
+      padding: 12px 20px;
+      box-shadow: 0 4px 20px rgba(131, 24, 67, 0.25);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.15rem;
+    }
+    .brand-badge {
+      font-size: 0.75rem;
+      font-weight: 500;
+      background: rgba(255, 255, 255, 0.18);
+      padding: 3px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+    }
+    .nav-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: 8px;
+      border: 1px solid transparent;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      text-decoration: none;
+    }
+    .btn:disabled { opacity: 0.55; cursor: not-allowed; }
+    .btn-nav {
+      background: rgba(255, 255, 255, 0.16);
+      color: #fff;
+      border-color: rgba(255, 255, 255, 0.28);
+    }
+    .btn-nav:hover:not(:disabled) { background: rgba(255, 255, 255, 0.28); }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover:not(:disabled) { background: var(--primary-dark); }
+    .btn-outline { background: #fff; color: var(--text); border-color: #d1d5db; }
+    .btn-outline:hover:not(:disabled) { border-color: var(--primary); color: var(--primary); }
+    .btn-soft { background: var(--primary-soft); color: var(--primary-dark); border-color: var(--border); }
+    .btn-soft:hover:not(:disabled) { background: #fbcfe8; }
+    .btn-sm { padding: 5px 10px; font-size: 0.8rem; }
+
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 18px 16px 60px;
+    }
+
+    .sync-banner {
+      display: none;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--primary);
+      border-radius: var(--radius);
+      padding: 12px 16px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow);
+    }
+    .sync-banner.active { display: block; }
+    .sync-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--primary-dark);
+      margin-bottom: 8px;
+    }
+    .progress-track {
+      width: 100%;
+      height: 8px;
+      background: #fce7f3;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #ec4899, #be185d);
+      transition: width 0.3s ease;
+    }
+
+    .stats-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 10px 14px;
+      box-shadow: var(--shadow);
+    }
+    .stat-label { font-size: 0.78rem; color: var(--muted); }
+    .stat-val { font-size: 1.25rem; font-weight: 700; color: var(--primary-dark); }
+
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .tab-btn {
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      font-weight: 600;
+      font-size: 0.86rem;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .tab-btn.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+      box-shadow: 0 3px 10px rgba(190, 24, 93, 0.25);
+    }
+    .tab-count { margin-left: 5px; font-size: 0.78rem; opacity: 0.88; }
+
+    .filter-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow);
+    }
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .filter-row:last-child { margin-bottom: 0; }
+    .input-text, .select-box {
+      padding: 8px 12px;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      outline: none;
+      background: #fff;
+    }
+    .input-text:focus, .select-box:focus { border-color: var(--primary); }
+    .search-box { flex: 1 1 260px; }
+
+    .toggle-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid #d1d5db;
+      background: #f9fafb;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      user-select: none;
+      transition: all 0.15s;
+    }
+    .toggle-pill.active {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+      color: var(--primary-dark);
+    }
+
+    .tag-pills { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .tag-pill {
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid #e5e7eb;
+      background: #fff;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: #4b5563;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .tag-pill:hover { border-color: var(--primary); color: var(--primary); }
+    .tag-pill.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+
+    .remote-box {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .series-list { display: flex; flex-direction: column; gap: 12px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 15px 18px;
+      box-shadow: var(--shadow);
+      transition: border-color 0.15s;
+    }
+    .card.bookmarked {
+      border-color: #f59e0b;
+      box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.25);
+    }
+    .card-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 6px;
+    }
+    .card-title-wrap { flex: 1 1 400px; }
+    .order-badge {
+      display: inline-block;
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+      font-weight: 700;
+      font-size: 0.78rem;
+      padding: 2px 8px;
+      border-radius: 6px;
+      margin-right: 6px;
+    }
+    .status-badge {
+      display: inline-block;
+      background: #dcfce7;
+      color: #166534;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+      margin-right: 6px;
+    }
+    .bg-warn-badge {
+      display: inline-block;
+      background: #fef3c7;
+      color: #92400e;
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+      margin-right: 6px;
+    }
+    .en-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+      margin-right: 6px;
+      text-decoration: none;
+    }
+    .en-badge.en-untranslated { background: #dcfce7; color: #166534; border: 1px solid #86efac; }
+    .en-badge.en-translated { background: #dbeafe; color: #1e40af; border: 1px solid #93c5fd; }
+    .en-badge.en-unknown { background: #f3f4f6; color: #6b7280; border: 1px solid #e5e7eb; }
+    .title-en {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: #111827;
+      cursor: pointer;
+    }
+    .title-en:hover { color: var(--primary); }
+    .title-sub { font-size: 0.84rem; color: var(--muted); margin-top: 2px; }
+    .card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.82rem;
+      color: #4b5563;
+      margin: 8px 0;
+    }
+    .card-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+    .mini-tag {
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #fdf2f8;
+      color: #9d174d;
+      border: 1px solid #fbcfe8;
+      cursor: pointer;
+    }
+    .mini-tag.tag-zhugong { background: #ede9fe; color: #5b21b6; border-color: #c4b5fd; }
+    .mini-tag.tag-highh { background: #fee2e2; color: #991b1b; border-color: #fca5a5; }
+    .mini-tag.tag-abo { background: #e0f2fe; color: #075985; border-color: #7dd3fc; }
+
+    .card-desc {
+      font-size: 0.88rem;
+      color: #374151;
+      background: var(--surface-soft);
+      border-radius: 8px;
+      padding: 10px 12px;
+      margin-bottom: 10px;
+      border: 1px solid #fce7f3;
+      white-space: pre-wrap;
+      max-height: 260px;
+      overflow-y: auto;
+      line-height: 1.6;
+    }
+    .card-actions { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+
+    .pagination {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 20px;
+    }
+
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(17, 24, 39, 0.6);
+      z-index: 100;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-overlay.open { display: flex; }
+    .modal-box {
+      background: #fff;
+      width: 100%;
+      max-width: 820px;
+      max-height: 90vh;
+      border-radius: 16px;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+    }
+    .modal-header {
+      padding: 16px 20px;
+      background: linear-gradient(135deg, #831843, #be185d);
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .modal-close {
+      background: rgba(255, 255, 255, 0.2);
+      border: none;
+      color: #fff;
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+    .modal-body { padding: 16px 20px; overflow-y: auto; flex: 1; }
+    .desc-tabs { display: flex; gap: 6px; margin-bottom: 12px; flex-wrap: wrap; }
+    .desc-tab-btn {
+      padding: 6px 12px;
+      border-radius: 8px;
+      border: 1px solid #d1d5db;
+      background: #f9fafb;
+      font-size: 0.83rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .desc-tab-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .desc-content {
+      white-space: pre-wrap;
+      font-size: 0.94rem;
+      line-height: 1.7;
+      background: #fff5f9;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      min-height: 140px;
+    }
+    .modal-footer {
+      padding: 12px 20px;
+      border-top: 1px solid #e5e7eb;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      background: #f9fafb;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #1f2937;
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      z-index: 200;
+      display: none;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    }
+    .toast.show { display: block; }
+
+    /* Tinder Quick Swipe Overlay */
+    .tinder-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(17, 24, 39, 0.82);
+      backdrop-filter: blur(4px);
+      z-index: 150;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .tinder-overlay.open { display: flex; }
+    .tinder-topbar {
+      width: 100%;
+      max-width: 680px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #fff;
+      margin-bottom: 12px;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+    .tinder-card {
+      width: 100%;
+      max-width: 680px;
+      height: 72vh;
+      max-height: 640px;
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      position: relative;
+      transition: transform 0.25s ease, opacity 0.25s ease;
+      user-select: none;
+      touch-action: pan-y;
+    }
+    .tinder-card.dragging { transition: none; cursor: grabbing; }
+    .tinder-card.swipe-left { transform: translateX(-130%) rotate(-14deg); opacity: 0; }
+    .tinder-card.swipe-right { transform: translateX(130%) rotate(14deg); opacity: 0; }
+    .tinder-card.swipe-up { transform: translateY(-120%) scale(0.95); opacity: 0; }
+
+    .tinder-stamp {
+      position: absolute;
+      top: 22px;
+      padding: 6px 16px;
+      border-radius: 10px;
+      font-size: 1.3rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+      border: 4px solid;
+      opacity: 0;
+      pointer-events: none;
+      z-index: 10;
+    }
+    .tinder-stamp.like { right: 24px; color: #16a34a; border-color: #16a34a; transform: rotate(12deg); background: rgba(255,255,255,0.92); }
+    .tinder-stamp.nope { left: 24px; color: #dc2626; border-color: #dc2626; transform: rotate(-12deg); background: rgba(255,255,255,0.92); }
+
+    .tinder-head {
+      padding: 16px 20px 12px;
+      background: linear-gradient(135deg, #fdf2f8 0%, #fff 100%);
+      border-bottom: 1px solid var(--border);
+    }
+    .tinder-body {
+      padding: 14px 20px;
+      overflow-y: auto;
+      flex: 1;
+      font-size: 0.94rem;
+      line-height: 1.68;
+      color: #374151;
+      white-space: pre-wrap;
+    }
+    .tinder-links {
+      padding: 8px 20px;
+      background: #fafafa;
+      border-top: 1px solid #f3f4f6;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .tinder-controls {
+      width: 100%;
+      max-width: 680px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 14px;
+      margin-top: 14px;
+      flex-wrap: wrap;
+    }
+    .t-btn {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      border: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.35rem;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+      transition: transform 0.12s ease;
+      background: #fff;
+    }
+    .t-btn:hover { transform: scale(1.08); }
+    .t-btn.t-undo { width: 46px; height: 46px; font-size: 1.05rem; color: #d97706; }
+    .t-btn.t-nope { color: #dc2626; }
+    .t-btn.t-skip { width: 48px; height: 48px; font-size: 1.1rem; color: #4b5563; }
+    .t-btn.t-read { width: 48px; height: 48px; font-size: 1.1rem; color: #2563eb; }
+    .t-btn.t-like { color: #16a34a; }
+    .tinder-hints {
+      color: rgba(255, 255, 255, 0.78);
+      font-size: 0.78rem;
+      margin-top: 10px;
+      text-align: center;
+    }
+
+    /* ===== iOS PWA & Dynamic Font Size (supports 44px+) ===== */
+    html {
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+      --reading-fs: 16px;
+    }
+    body {
+      overflow-x: hidden;
+      -webkit-tap-highlight-color: rgba(190, 24, 93, 0.14);
+    }
+    .navbar {
+      padding-top: calc(12px + env(safe-area-inset-top, 0px));
+      padding-left: calc(16px + env(safe-area-inset-left, 0px));
+      padding-right: calc(16px + env(safe-area-inset-right, 0px));
+    }
+    .container {
+      padding-bottom: calc(60px + env(safe-area-inset-bottom, 0px));
+    }
+    .tinder-overlay {
+      padding-top: calc(12px + env(safe-area-inset-top, 0px));
+      padding-bottom: calc(14px + env(safe-area-inset-bottom, 0px));
+    }
+
+    .fs-control {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 10px;
+      padding: 3px 6px;
+      color: #fff;
+    }
+    .fs-btn {
+      background: rgba(255, 255, 255, 0.22);
+      border: none;
+      color: #fff;
+      min-width: 34px;
+      height: 34px;
+      border-radius: 7px;
+      font-weight: 800;
+      font-size: 1rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .fs-btn:active { background: rgba(255, 255, 255, 0.4); }
+    .fs-val {
+      min-width: 52px;
+      text-align: center;
+      font-weight: 700;
+      font-size: 0.92rem;
+      cursor: pointer;
+      padding: 0 4px;
+      user-select: none;
+    }
+
+    /* Apply custom reading font size cleanly across cards, modal & Tinder mode */
+    html[data-custom-fs="1"] .title-en,
+    html[data-custom-fs="1"] #tinderTitleEn,
+    html[data-custom-fs="1"] #modalTitleEn {
+      font-size: var(--reading-fs) !important;
+      line-height: 1.25 !important;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+    html[data-custom-fs="1"] .card-desc,
+    html[data-custom-fs="1"] .desc-content,
+    html[data-custom-fs="1"] .tinder-body {
+      font-size: var(--reading-fs) !important;
+      line-height: 1.42 !important;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+    html[data-custom-fs="1"] .card-desc {
+      max-height: none;
+      overflow-y: visible;
+    }
+    html[data-custom-fs="1"] .title-sub,
+    html[data-custom-fs="1"] #tinderSub,
+    html[data-custom-fs="1"] #modalMeta {
+      font-size: clamp(16px, calc(var(--reading-fs) * 0.68), 32px) !important;
+      line-height: 1.35;
+      overflow-wrap: anywhere;
+    }
+    html[data-custom-fs="1"] .card-meta {
+      font-size: clamp(15px, calc(var(--reading-fs) * 0.62), 28px) !important;
+      gap: 10px 14px;
+    }
+    html[data-custom-fs="1"] .mini-tag,
+    html[data-custom-fs="1"] .order-badge,
+    html[data-custom-fs="1"] .status-badge,
+    html[data-custom-fs="1"] .bg-warn-badge,
+    html[data-custom-fs="1"] .en-badge {
+      font-size: clamp(14px, calc(var(--reading-fs) * 0.52), 24px) !important;
+      padding: 4px 10px;
+    }
+    html[data-custom-fs="1"] .card-actions .btn,
+    html[data-custom-fs="1"] .modal-footer .btn,
+    html[data-custom-fs="1"] .desc-tab-btn,
+    html[data-custom-fs="1"] .tab-btn,
+    html[data-custom-fs="1"] .toggle-pill,
+    html[data-custom-fs="1"] .tag-pill,
+    html[data-custom-fs="1"] .input-text,
+    html[data-custom-fs="1"] .select-box {
+      font-size: clamp(16px, calc(var(--reading-fs) * 0.5), 24px) !important;
+      padding: 10px 14px;
+      min-height: 44px;
+    }
+
+    @media (max-width: 768px) {
+      .navbar {
+        position: relative;
+        padding-bottom: 12px;
+      }
+      .brand { font-size: 1.15rem; flex-wrap: wrap; }
+      .brand-badge { display: none; }
+      .container { padding: 12px 10px calc(64px + env(safe-area-inset-bottom, 0px)); }
+      .stats-strip { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+      .card { padding: 14px 12px; }
+      .card-title-wrap { flex: 1 1 100%; min-width: 0; }
+      .search-box { flex: 1 1 100%; width: 100%; }
+      .modal-overlay { padding: 8px; }
+      .modal-box { max-height: 92dvh; border-radius: 14px; }
+      .modal-header, .modal-body, .modal-footer { padding: 12px 14px; }
+      .tinder-overlay { padding: calc(8px + env(safe-area-inset-top, 0px)) 8px calc(12px + env(safe-area-inset-bottom, 0px)); }
+      .tinder-card { height: 74dvh; max-height: none; border-radius: 16px; }
+      .tinder-head { padding: 12px 14px 10px; max-height: 36%; overflow-y: auto; }
+      .tinder-body { padding: 12px 14px; -webkit-overflow-scrolling: touch; }
+      .tinder-hints { display: none; }
+      .t-btn { width: 56px; height: 56px; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="brand">
+      <span>🌺 Haitang BL Tracker</span>
+      <span class="brand-badge">森煌耽美 • 136.243.15.95:2323/sort/4/ (137 Pages)</span>
+    </div>
+    <div class="nav-actions">
+      <div class="fs-control" title="Cỡ chữ đọc truyện (bấm số để chuyển nhanh 44px / 16px)">
+        <button class="fs-btn" type="button" onclick="stepFontSize(-2)" aria-label="Decrease font size">A-</button>
+        <span class="fs-val" id="fsValueNav" onclick="togglePresetFontSize()">16px</span>
+        <button class="fs-btn" type="button" onclick="stepFontSize(2)" aria-label="Increase font size">A+</button>
+      </div>
+      <button class="btn btn-nav" onclick="openTinderMode()" id="btnTinderMode" style="background: rgba(236, 72, 153, 0.35); border-color: rgba(255,255,255,0.5);" title="Tinder-style Quick Swipe Mode">
+        <i class="fa fa-fire"></i> Quick Swipe (Tinder)
+      </button>
+      <button class="btn btn-nav" onclick="triggerSync('quick')" id="btnSyncQuick" title="Quick sync latest 5 pages">
+        <i class="fa fa-bolt"></i> Quick Sync (5p)
+      </button>
+      <button class="btn btn-nav" onclick="triggerSync('full')" id="btnSyncFull" title="Sync all 137 pages of Danmei">
+        <i class="fa fa-sync"></i> Full Sync (137p)
+      </button>
+      <button class="btn btn-nav" onclick="jumpBookmark()" id="btnJumpBm" title="Jump to bookmarked position">
+        <i class="fa fa-bookmark"></i> Bookmark #<span id="bmOrderBadge">0</span>
+      </button>
+      <button class="btn btn-nav" onclick="gitSync('pull')" title="Pull tracker data from GitHub">
+        <i class="fa fa-cloud-download-alt"></i> Git Pull
+      </button>
+      <button class="btn btn-nav" onclick="gitSync('push')" title="Push tracker data to GitHub">
+        <i class="fa fa-cloud-upload-alt"></i> Git Push
+      </button>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="sync-banner" id="syncBanner">
+      <div class="sync-top">
+        <span id="syncMessage">Syncing...</span>
+        <span id="syncProgressText">0/0</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="syncProgressFill"></div>
+      </div>
+    </div>
+
+    <div class="stats-strip">
+      <div class="stat-card">
+        <div class="stat-label">Total Archive</div>
+        <div class="stat-val" id="statAll">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Unread (Filtered)</div>
+        <div class="stat-val" id="statUnread">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Seme MC (主攻)</div>
+        <div class="stat-val" id="statZg">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">High H / Intersex / NP</div>
+        <div class="stat-val" id="statHh">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Transmigration</div>
+        <div class="stat-val" id="statCs">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Filtered BG</div>
+        <div class="stat-val" id="statBg">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">EN Untranslated</div>
+        <div class="stat-val" id="statUntrans" style="color:#15803d;">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">EN Translated</div>
+        <div class="stat-val" id="statTrans" style="color:#1d4ed8;">0</div>
+      </div>
+    </div>
+
+    <div class="tabs" id="tabsBar">
+      <button class="tab-btn active" data-tab="unread">Unread <span class="tab-count" id="cnt-unread">(0)</span></button>
+      <button class="tab-btn" data-tab="new">New</button>
+      <button class="tab-btn" data-tab="bookmark">Saved <span class="tab-count" id="cnt-bookmark">(0)</span></button>
+      <button class="tab-btn" data-tab="read">Read <span class="tab-count" id="cnt-read">(0)</span></button>
+      <button class="tab-btn" data-tab="blacklist">Hidden <span class="tab-count" id="cnt-blacklist">(0)</span></button>
+      <button class="tab-btn" data-tab="all">All <span class="tab-count" id="cnt-all">(0)</span></button>
+    </div>
+
+    <div class="filter-panel">
+      <div class="filter-row">
+        <input type="text" id="searchInput" class="input-text search-box" placeholder="🔍 Search local archive (English/Chinese title, author, synopsis)..." />
+        <select id="enFilterSelect" class="select-box">
+          <option value="">🌐 All EN Status</option>
+          <option value="untranslated">✨ Untranslated Only</option>
+          <option value="not_translated">🙈 Hide Translated (EN)</option>
+          <option value="translated">✅ Already Translated (EN)</option>
+          <option value="unknown">❓ Unchecked Only</option>
+        </select>
+        <select id="sortSelect" class="select-box">
+          <option value="fixed_asc">Archive Order (#1 → End)</option>
+          <option value="fixed_desc">Newest Added (End → #1)</option>
+          <option value="pub_desc">Recently Updated</option>
+          <option value="chapters_desc">Most Chapters</option>
+        </select>
+        <select id="perPageSelect" class="select-box">
+          <option value="20">20 / page</option>
+          <option value="25" selected>25 / page</option>
+          <option value="50">50 / page</option>
+        </select>
+        <button class="btn btn-primary" onclick="loadSeries(1)"><i class="fa fa-search"></i> Filter</button>
+      </div>
+
+      <div class="filter-row">
+        <label class="toggle-pill active" id="pillHideBg" onclick="toggleFilter('hide_bg')">
+          <i class="fa fa-shield-alt"></i> Hide Miscategorized BG
+        </label>
+        <label class="toggle-pill active" id="pillHideFf" onclick="toggleFilter('hide_ff')">
+          <i class="fa fa-filter"></i> Hide Fanfic (同人)
+        </label>
+        <label class="toggle-pill" id="pillOnlyZg" onclick="toggleFilter('only_zg')">
+          <i class="fa fa-crown"></i> Seme MC Only (主攻)
+        </label>
+        <label class="toggle-pill active" id="pillOnlyHh" onclick="toggleFilter('only_hh')">
+          <i class="fa fa-fire"></i> High H / R-18 Only
+        </label>
+        <label class="toggle-pill" id="pillOnlyCs" onclick="toggleFilter('only_cs')">
+          <i class="fa fa-book-open"></i> Transmigration Only
+        </label>
+        <label class="toggle-pill active" id="pillOnlyFull" onclick="toggleFilter('only_full')">
+          <i class="fa fa-check-circle"></i> Completed Only (全本)
+        </label>
+        <label class="toggle-pill" id="pillHideQt" onclick="toggleFilter('hide_qt')">
+          <i class="fa fa-eye-slash"></i> Hide Quick Trans
+        </label>
+        <button class="btn btn-soft btn-sm" style="margin-left:auto;" onclick="checkEnCurrentPage()" id="btnCheckEnPage" title="Auto-check NovelUpdates/Foxaholic/CG for all unchecked novels on this page">
+          <i class="fa fa-search-plus"></i> Auto-Check EN (This Page)
+        </button>
+      </div>
+
+      <div class="filter-row tag-pills" id="quickTags">
+        <span style="font-size:0.8rem; color:var(--muted); font-weight:600;">Quick Tags:</span>
+        <button class="tag-pill active" data-tag="">All</button>
+        <button class="tag-pill" data-tag="主攻">Seme MC (主攻)</button>
+        <button class="tag-pill" data-tag="高H">High H / Smut</button>
+        <button class="tag-pill" data-tag="ABO">ABO</button>
+        <button class="tag-pill" data-tag="双A">Alpha x Alpha</button>
+        <button class="tag-pill" data-tag="双性">Intersex</button>
+        <button class="tag-pill" data-tag="NP">NP / Poly</button>
+        <button class="tag-pill" data-tag="1V1">1v1</button>
+        <button class="tag-pill" data-tag="强制爱">Forced Love</button>
+        <button class="tag-pill" data-tag="生子">Mpreg</button>
+        <button class="tag-pill" data-tag="穿书">Transmigration</button>
+        <button class="tag-pill" data-tag="快穿">Quick Trans</button>
+        <button class="tag-pill" data-tag="虫族">Zerg</button>
+        <button class="tag-pill" data-tag="骨科">Incest</button>
+        <button class="tag-pill" data-tag="追妻火葬场">Crematorium</button>
+        <button class="tag-pill" data-tag="星际">Interstellar</button>
+        <button class="tag-pill" data-tag="古代">Historical</button>
+        <button class="tag-pill" data-tag="现代">Modern</button>
+        <button class="tag-pill" data-tag="西幻">Western Fantasy</button>
+      </div>
+
+      <div class="remote-box">
+        <span style="font-size:0.82rem; font-weight:600; color:var(--primary-dark);">
+          <i class="fa fa-globe"></i> Import from Haitang Web:
+        </span>
+        <input type="text" id="remoteKeyword" class="input-text" style="flex:1 1 240px;" placeholder="Enter Chinese title / author / tag (e.g. 主攻, 吐泡泡, Alpha怎么可能爱上Alpha)..." />
+        <button class="btn btn-soft" onclick="remoteSearchImport()" id="btnRemoteSearch">
+          <i class="fa fa-download"></i> Search & Import
+        </button>
+      </div>
+    </div>
+
+    <div class="pagination" id="paginationTop" style="margin-top:0; margin-bottom:14px;"></div>
+
+    <div class="series-list" id="seriesList">
+      <div style="text-align:center; padding:40px; color:var(--muted);">Loading Haitang BL archive...</div>
+    </div>
+
+    <div class="pagination" id="paginationBottom"></div>
+  </div>
+
+  <!-- Detail Modal -->
+  <div class="modal-overlay" id="detailModal" onclick="if(event.target===this) closeModal()">
+    <div class="modal-box">
+      <div class="modal-header">
+        <div>
+          <h3 id="modalTitleEn" style="font-size:1.1rem; margin-bottom:4px;">Loading...</h3>
+          <div id="modalMeta" style="font-size:0.82rem; opacity:0.92;"></div>
+        </div>
+        <button class="modal-close" onclick="closeModal()"><i class="fa fa-times"></i></button>
+      </div>
+      <div class="modal-body">
+        <div id="modalTags" class="card-tags" style="margin-bottom:12px;"></div>
+        <div class="desc-tabs">
+          <button class="desc-tab-btn active" data-lang="en" onclick="switchDescLang('en')">🇬🇧 English</button>
+          <button class="desc-tab-btn" data-lang="cn" onclick="switchDescLang('cn')">🇨🇳 Chinese Raw</button>
+          <button class="desc-tab-btn" data-lang="vi" onclick="switchDescLang('vi')">🇻🇳 Vietnamese</button>
+          <button class="desc-tab-btn" data-lang="hv" onclick="switchDescLang('hv')">📜 Hán-Việt</button>
+          <button class="btn btn-outline btn-sm" style="margin-left:auto;" onclick="reloadDetailForce()" id="btnForceDetail">
+            <i class="fa fa-redo"></i> Re-fetch & Re-translate
+          </button>
+        </div>
+        <div class="desc-content" id="modalDescContent">Fetching full synopsis & translating to English...</div>
+      </div>
+      <div class="modal-footer">
+        <div style="display:flex; gap:6px; flex-wrap:wrap;">
+          <a id="modalReadLink" href="#" target="_blank" class="btn btn-primary btn-sm"><i class="fa fa-book-reader"></i> Read Chapter 1 (Raw)</a>
+          <a id="modalCatalogLink" href="#" target="_blank" class="btn btn-outline btn-sm"><i class="fa fa-list"></i> Chapter List</a>
+          <a id="modalSourceLink" href="#" target="_blank" class="btn btn-outline btn-sm"><i class="fa fa-external-link-alt"></i> Source Page</a>
+        </div>
+        <div style="display:flex; gap:6px; flex-wrap:wrap;">
+          <button class="btn btn-soft btn-sm" onclick="modalSetStatus('bookmark')"><i class="fa fa-star"></i> Save</button>
+          <button class="btn btn-outline btn-sm" onclick="modalSetStatus('read')"><i class="fa fa-check"></i> Mark Read</button>
+          <button class="btn btn-outline btn-sm" onclick="modalSetStatus('blacklist')"><i class="fa fa-ban"></i> Hide</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <!-- Tinder Quick Swipe Overlay -->
+  <div class="tinder-overlay" id="tinderOverlay">
+    <div class="tinder-topbar">
+      <span>🔥 Quick Swipe — <span id="tinderProgress">0 / 0</span></span>
+      <div style="display:flex; align-items:center; gap:8px;">
+        <div class="fs-control" title="Cỡ chữ">
+          <button class="fs-btn" type="button" onclick="stepFontSize(-2)">A-</button>
+          <span class="fs-val" id="fsValueTinder" onclick="togglePresetFontSize()">44px</span>
+          <button class="fs-btn" type="button" onclick="stepFontSize(2)">A+</button>
+        </div>
+        <button class="btn btn-nav btn-sm" onclick="closeTinderMode()"><i class="fa fa-times"></i> Close</button>
+      </div>
+    </div>
+
+    <div class="tinder-card" id="tinderCard">
+      <div class="tinder-stamp like" id="stampLike">SAVE ★</div>
+      <div class="tinder-stamp nope" id="stampNope">HIDE ✕</div>
+      <div class="tinder-head">
+        <div style="margin-bottom:6px;" id="tinderBadges"></div>
+        <h2 id="tinderTitleEn" style="font-size:1.18rem; color:#111827; margin-bottom:2px;">Loading...</h2>
+        <div id="tinderSub" style="font-size:0.84rem; color:#6b7280;"></div>
+        <div id="tinderTags" class="card-tags" style="margin-top:8px; margin-bottom:0;"></div>
+      </div>
+      <div class="tinder-body" id="tinderDesc">Loading synopsis...</div>
+      <div class="tinder-links" id="tinderLinks"></div>
+    </div>
+
+    <div class="tinder-controls">
+      <button class="t-btn t-undo" onclick="tinderUndo()" title="Undo last swipe (Z)"><i class="fa fa-undo"></i></button>
+      <button class="t-btn t-nope" onclick="tinderAction('blacklist')" title="Hide / Pass (← or A)"><i class="fa fa-times"></i></button>
+      <button class="t-btn t-skip" onclick="tinderAction('skip')" title="Skip for now (Space)"><i class="fa fa-forward"></i></button>
+      <button class="t-btn t-read" onclick="tinderAction('read')" title="Mark Read (↑ or W)"><i class="fa fa-check"></i></button>
+      <button class="t-btn t-like" onclick="tinderAction('bookmark')" title="Save / Like (→ or D)"><i class="fa fa-heart"></i></button>
+    </div>
+    <div class="tinder-hints">
+      Shortcuts: <strong>← / A</strong> Hide • <strong>→ / D</strong> Save • <strong>↑ / W</strong> Mark Read • <strong>Space</strong> Skip • <strong>Z</strong> Undo • <strong>Esc</strong> Close
+    </div>
+  </div>
+
+  <script>
+    const state = {
+      tab: 'unread',
+      page: 1,
+      perPage: 25,
+      tag: '',
+      sort: 'fixed_asc',
+      filters: {
+        hide_bg: true,
+        hide_ff: true,
+        only_zg: false,
+        only_hh: true,
+        only_cs: false,
+        only_full: true,
+        hide_qt: false,
+      },
+      bookmarkedOrder: 0,
+      itemsMap: {},
+      currentModalId: null,
+      currentModalItem: null,
+      currentDescLang: 'en',
+      syncTimer: null,
+    };
+
+    function escapeHtml(s) {
+      return String(s || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function showToast(msg, ms = 3000) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      clearTimeout(t._timer);
+      t._timer = setTimeout(() => t.classList.remove('show'), ms);
+    }
+
+    function updateFilterPills() {
+      document.getElementById('pillHideBg').classList.toggle('active', state.filters.hide_bg);
+      document.getElementById('pillHideFf').classList.toggle('active', state.filters.hide_ff);
+      document.getElementById('pillOnlyZg').classList.toggle('active', state.filters.only_zg);
+      document.getElementById('pillOnlyHh').classList.toggle('active', state.filters.only_hh);
+      document.getElementById('pillOnlyCs').classList.toggle('active', state.filters.only_cs);
+      document.getElementById('pillOnlyFull').classList.toggle('active', state.filters.only_full);
+      document.getElementById('pillHideQt').classList.toggle('active', state.filters.hide_qt);
+    }
+
+    function toggleFilter(key) {
+      state.filters[key] = !state.filters[key];
+      updateFilterPills();
+      loadSeries(1);
+    }
+
+    async function loadSeries(page = 1) {
+      state.page = page;
+      state.perPage = parseInt(document.getElementById('perPageSelect').value || '25', 10);
+      state.sort = document.getElementById('sortSelect').value || 'fixed_asc';
+      const q = document.getElementById('searchInput').value.trim();
+
+      const params = new URLSearchParams({
+        tab: state.tab,
+        page: state.page,
+        per_page: state.perPage,
+        q,
+        tag: state.tag,
+        en_filter: document.getElementById('enFilterSelect').value || '',
+        sort: state.sort,
+        hide_bg: state.filters.hide_bg ? '1' : '0',
+        hide_ff: state.filters.hide_ff ? '1' : '0',
+        only_zg: state.filters.only_zg ? '1' : '0',
+        only_hh: state.filters.only_hh ? '1' : '0',
+        only_cs: state.filters.only_cs ? '1' : '0',
+        only_full: state.filters.only_full ? '1' : '0',
+        hide_qt: state.filters.hide_qt ? '1' : '0',
+      });
+
+      try {
+        const resp = await fetch(`/api/haitang/series?${params.toString()}`);
+        const data = await resp.json();
+
+        state.bookmarkedOrder = data.bookmarked_order || 0;
+        document.getElementById('bmOrderBadge').textContent = state.bookmarkedOrder;
+
+        if (data.filters) {
+          state.filters.hide_bg = !!data.filters.hide_bg;
+          state.filters.hide_ff = !!data.filters.hide_fanfic;
+          state.filters.only_zg = !!data.filters.only_zhugong;
+          state.filters.only_hh = !!data.filters.only_high_h;
+          state.filters.only_cs = !!data.filters.only_chuanshu;
+          state.filters.only_full = !!data.filters.only_full;
+          state.filters.hide_qt = !!data.filters.hide_quick_trans;
+          updateFilterPills();
+        }
+
+        const c = data.counts || {};
+        document.getElementById('statAll').textContent = c.all_raw || 0;
+        document.getElementById('statUnread').textContent = c.unread || 0;
+        document.getElementById('statZg').textContent = c.zg_total || 0;
+        document.getElementById('statHh').textContent = c.hh_total || 0;
+        document.getElementById('statCs').textContent = c.cs_total || 0;
+        document.getElementById('statBg').textContent = c.bg_total || 0;
+        document.getElementById('statUntrans').textContent = c.untranslated_total || 0;
+        document.getElementById('statTrans').textContent = c.translated_total || 0;
+
+        document.getElementById('cnt-unread').textContent = `(${c.unread || 0})`;
+        document.getElementById('cnt-bookmark').textContent = `(${c.bookmark || 0})`;
+        document.getElementById('cnt-read').textContent = `(${c.read || 0})`;
+        document.getElementById('cnt-blacklist').textContent = `(${c.blacklist || 0})`;
+        document.getElementById('cnt-all').textContent = `(${c.all_raw || 0})`;
+
+        renderSyncState(data.sync_state);
+        renderList(data.items || []);
+        renderPagination(data.page, data.total_pages, data.total_items);
+
+        // Auto-fetch details + English title & synopsis for items missing English translation
+        const needMeta = (data.items || [])
+          .filter(it => !it.detail_fetched || !it.title_en || !it.short_desc_en)
+          .map(it => it.book_id);
+        if (needMeta.length > 0) {
+          fetchBatchMeta(needMeta);
+        }
+      } catch (err) {
+        document.getElementById('seriesList').innerHTML = `<div style="color:var(--danger); padding:20px;">Failed to load data: ${escapeHtml(err.message)}</div>`;
+      }
+    }
+
+    function renderEnBadge(it) {
+      const st = it.en_trans_status || 'unknown';
+      if (st === 'untranslated') {
+        return `<span class="en-badge en-untranslated" title="${escapeHtml(it.en_trans_note || 'No EN translation found')}">✨ Untranslated</span>`;
+      }
+      if (st === 'translated') {
+        if (it.en_trans_url) {
+          return `<a class="en-badge en-translated" href="${escapeHtml(it.en_trans_url)}" target="_blank" title="${escapeHtml(it.en_trans_note || 'Found EN translation')}">🌐 Translated (EN) ↗</a>`;
+        }
+        return `<span class="en-badge en-translated">🌐 Translated (EN)</span>`;
+      }
+      return `<span class="en-badge en-unknown">❓ EN: Unchecked</span>`;
+    }
+
+    function cleanCoreTitle(cn) {
+      return String(cn || '')
+        .replace(/【[^】]*】/g, '')
+        .replace(/\[[^\]]*\]/g, '')
+        .replace(/[（(][^）)]*(?:H|h|肉|高H|NP|np|ABO|1v1|1V1|主攻|主受|双性|生子|穿书|快穿|完结|番外)[^）)]*[）)]/g, '')
+        .trim() || String(cn || '');
+    }
+
+    function renderTagsHtml(tagsCn, tagsEn) {
+      if (!tagsCn || !tagsCn.length) return '';
+      return tagsCn.map((t, idx) => {
+        const label = (tagsEn && tagsEn[idx]) ? tagsEn[idx] : t;
+        let cls = 'mini-tag';
+        if (t === '主攻') cls += ' tag-zhugong';
+        else if (t === '高H' || t === '双性' || t === 'NP') cls += ' tag-highh';
+        else if (t === 'ABO' || t === '双A') cls += ' tag-abo';
+        return `<span class="${cls}" onclick="selectQuickTag('${escapeHtml(t)}')">${escapeHtml(label)}</span>`;
+      }).join('');
+    }
+
+    function renderList(items) {
+      const wrap = document.getElementById('seriesList');
+      state.itemsMap = {};
+      if (!items.length) {
+        wrap.innerHTML = `<div style="text-align:center; padding:45px; background:#fff; border-radius:12px; border:1px solid var(--border); color:var(--muted);">
+          <i class="fa fa-inbox" style="font-size:2rem; margin-bottom:10px; display:block; color:var(--primary);"></i>
+          No novels match the current filters.<br/>
+          Click <strong>"Full Sync (87 pages)"</strong> at the top to fetch the completed Haitang BL archive!
+        </div>`;
+        return;
+      }
+
+      wrap.innerHTML = items.map(it => {
+        state.itemsMap[it.book_id] = it;
+        const bid = escapeHtml(it.book_id);
+        const isBm = state.bookmarkedOrder > 0 && it.fixed_order === state.bookmarkedOrder;
+        const displayTitle = it.title_en || it.title_cn;
+        const chText = it.chapter_count > 0
+          ? `<span id="ch-${bid}"><i class="fa fa-layer-group"></i> <strong>${it.chapter_count}</strong> chapters</span>`
+          : `<span id="ch-${bid}"><i class="fa fa-layer-group"></i> Counting chapters...</span>`;
+        const descPreview = it.full_desc_en || it.short_desc_en || (it.short_desc_cn ? 'Translating synopsis to English...' : '(Click View Synopsis to load full description)');
+
+        return `
+          <div class="card ${isBm ? 'bookmarked' : ''}" id="card-${bid}">
+            <div class="card-head">
+              <div class="card-title-wrap">
+                <span class="order-badge">#${it.fixed_order}</span>
+                <span class="status-badge">${it.status_badge === '全本' ? 'Completed' : 'Ongoing/Other'}</span>
+                <span id="enbadge-${bid}">${renderEnBadge(it)}</span>
+                ${it.is_bg_suspect ? '<span class="bg-warn-badge">⚠️ Suspected BG</span>' : ''}
+                <span class="title-en" id="title-${bid}" onclick="openDetail('${bid}')">${escapeHtml(displayTitle)}</span>
+                <div class="title-sub">
+                  <strong>Original:</strong> ${escapeHtml(it.title_cn || '')}
+                </div>
+              </div>
+              <button class="btn btn-outline btn-sm" onclick="setBookmarkOrder(${it.fixed_order})" title="Bookmark reading position here">
+                <i class="fa fa-map-pin"></i> ${isBm ? 'Bookmarked Here' : 'Bookmark #' + it.fixed_order}
+              </button>
+            </div>
+
+            <div class="card-meta">
+              <span id="au-${bid}"><i class="fa fa-pen-nib"></i> Author: <strong>${escapeHtml(it.author_cn || 'Unknown')}</strong></span>
+              <span><i class="fa fa-calendar"></i> Updated: ${escapeHtml(it.pub_date || '—')}</span>
+              ${chText}
+            </div>
+
+            <div class="card-tags" id="tags-${bid}">${renderTagsHtml(it.tags_cn, it.tags_en)}</div>
+
+            <div class="card-desc" id="desc-${bid}">${escapeHtml(descPreview)}</div>
+
+            <div class="card-actions">
+              <button class="btn btn-primary btn-sm" onclick="openDetail('${bid}')"><i class="fa fa-book-open"></i> View Synopsis</button>
+              <a href="${escapeHtml(it.read_url || it.url)}" target="_blank" class="btn btn-outline btn-sm" id="read-${bid}"><i class="fa fa-external-link-alt"></i> Read Raw</a>
+              <a href="${escapeHtml(it.catalog_url || (it.url + 'catalog/'))}" target="_blank" class="btn btn-outline btn-sm"><i class="fa fa-list"></i> Chapters</a>
+              <button class="btn btn-soft btn-sm" onclick="checkEnOne('${bid}', true)" title="Auto-check if an English translation exists"><i class="fa fa-search"></i> Check EN</button>
+              <a href="https://www.novelupdates.com/series-finder/?sf=1&sh=${encodeURIComponent(cleanCoreTitle(it.title_cn))}" target="_blank" class="btn btn-outline btn-sm" title="Search Chinese title on NovelUpdates">NU</a>
+              <a href="https://www.google.com/search?q=${encodeURIComponent('"' + cleanCoreTitle(it.title_cn) + '" (novelupdates OR foxaholic OR chrysanthemumgarden)')}" target="_blank" class="btn btn-outline btn-sm" title="Search Google for EN translation">Google EN</a>
+              <button class="btn btn-outline btn-sm" onclick="setEnStatus('${bid}', '${it.en_trans_status === 'untranslated' ? 'translated' : 'untranslated'}')" title="Manually toggle EN translation status">
+                ${it.en_trans_status === 'untranslated' ? '🌐 Mark Translated' : '✨ Mark Untranslated'}
+              </button>
+              <button class="btn btn-soft btn-sm" onclick="updateStatus('${bid}', '${it.status === 'bookmark' ? 'unread' : 'bookmark'}')">
+                <i class="fa fa-star"></i> ${it.status === 'bookmark' ? 'Unsave' : 'Save'}
+              </button>
+              <button class="btn btn-outline btn-sm" onclick="updateStatus('${bid}', '${it.status === 'read' ? 'unread' : 'read'}')">
+                <i class="fa fa-check"></i> ${it.status === 'read' ? 'Mark Unread' : 'Mark Read'}
+              </button>
+              <button class="btn btn-outline btn-sm" onclick="updateStatus('${bid}', '${it.status === 'blacklist' ? 'unread' : 'blacklist'}')">
+                <i class="fa fa-ban"></i> ${it.status === 'blacklist' ? 'Restore' : 'Hide'}
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    async function fetchBatchMeta(bookIds) {
+      try {
+        const resp = await fetch('/api/haitang/batch-meta', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ book_ids: bookIds }),
+        });
+        const data = await resp.json();
+        if (!data.ok || !data.items) return;
+        for (const [bid, it] of Object.entries(data.items)) {
+          if (state.itemsMap[bid]) Object.assign(state.itemsMap[bid], it);
+          const titleEl = document.getElementById(`title-${bid}`);
+          if (titleEl && it.title_en) titleEl.textContent = it.title_en;
+          const descEl = document.getElementById(`desc-${bid}`);
+          if (descEl && (it.short_desc_en || it.full_desc_en)) {
+            descEl.textContent = it.short_desc_en || it.full_desc_en;
+          }
+          const chEl = document.getElementById(`ch-${bid}`);
+          if (chEl && it.chapter_count > 0) {
+            chEl.innerHTML = `<i class="fa fa-layer-group"></i> <strong>${it.chapter_count}</strong> chapters`;
+          }
+          const auEl = document.getElementById(`au-${bid}`);
+          if (auEl && it.author_cn) {
+            auEl.innerHTML = `<i class="fa fa-pen-nib"></i> Author: <strong>${escapeHtml(it.author_cn)}</strong>`;
+          }
+          const tagsEl = document.getElementById(`tags-${bid}`);
+          if (tagsEl && it.tags_cn) {
+            tagsEl.innerHTML = renderTagsHtml(it.tags_cn, it.tags_en);
+          }
+          const readEl = document.getElementById(`read-${bid}`);
+          if (readEl && it.read_url) readEl.href = it.read_url;
+        }
+      } catch (e) {}
+    }
+
+    function renderPagination(page, totalPages, totalItems) {
+      const html = `
+        <button class="btn btn-outline btn-sm" ${page <= 1 ? 'disabled' : ''} onclick="loadSeries(1)">« First</button>
+        <button class="btn btn-outline btn-sm" ${page <= 1 ? 'disabled' : ''} onclick="loadSeries(${page - 1})">‹ Prev</button>
+        <span style="font-size:0.86rem; font-weight:600; padding:0 8px;">Page ${page} / ${totalPages} (${totalItems} novels)</span>
+        <button class="btn btn-outline btn-sm" ${page >= totalPages ? 'disabled' : ''} onclick="loadSeries(${page + 1})">Next ›</button>
+        <button class="btn btn-outline btn-sm" ${page >= totalPages ? 'disabled' : ''} onclick="loadSeries(${totalPages})">Last »</button>
+      `;
+      document.getElementById('paginationTop').innerHTML = html;
+      document.getElementById('paginationBottom').innerHTML = html;
+    }
+
+    async function openDetail(bookId, force = false) {
+      state.currentModalId = bookId;
+      state.currentDescLang = 'en';
+      document.querySelectorAll('.desc-tab-btn').forEach(b => b.classList.toggle('active', b.dataset.lang === 'en'));
+
+      const cached = state.itemsMap[bookId] || {};
+      document.getElementById('modalTitleEn').textContent = cached.title_en || cached.title_cn || 'Loading...';
+      document.getElementById('modalMeta').textContent = 'Fetching full synopsis & translating to English...';
+      document.getElementById('modalDescContent').textContent = '⏳ Loading full synopsis and English translation...';
+      document.getElementById('detailModal').classList.add('open');
+
+      try {
+        const resp = await fetch(`/api/haitang/detail?book_id=${encodeURIComponent(bookId)}&tr=1&force=${force ? '1' : '0'}`);
+        const data = await resp.json();
+        if (!data.ok || !data.item) {
+          document.getElementById('modalDescContent').textContent = data.error || 'Failed to load details.';
+          return;
+        }
+        const it = data.item;
+        state.currentModalItem = it;
+        state.itemsMap[bookId] = it;
+
+        document.getElementById('modalTitleEn').textContent = it.title_en || it.title_cn;
+        const chInfo = it.chapter_count > 0 ? ` • ${it.chapter_count} chapters` : '';
+        document.getElementById('modalMeta').textContent = `Original: ${it.title_cn || ''} • Author: ${it.author_cn || 'Unknown'}${chInfo}`;
+        document.getElementById('modalTags').innerHTML = renderTagsHtml(it.tags_cn, it.tags_en);
+        document.getElementById('modalReadLink').href = it.read_url || it.url;
+        document.getElementById('modalCatalogLink').href = it.catalog_url || (it.url + 'catalog/');
+        document.getElementById('modalSourceLink').href = it.url;
+
+        renderModalDesc();
+      } catch (e) {
+        document.getElementById('modalDescContent').textContent = 'Error loading details: ' + e.message;
+      }
+    }
+
+    function renderModalDesc() {
+      const it = state.currentModalItem;
+      if (!it) return;
+      const box = document.getElementById('modalDescContent');
+      if (state.currentDescLang === 'en') box.textContent = it.full_desc_en || it.short_desc_en || it.full_desc_cn || '(No synopsis available)';
+      else if (state.currentDescLang === 'cn') box.textContent = it.full_desc_cn || it.short_desc_cn || '(No raw text available)';
+      else if (state.currentDescLang === 'vi') box.textContent = it.full_desc_vi || '(No Vietnamese translation)';
+      else box.textContent = it.full_desc_hv || it.short_desc_hv || '(No Hán-Việt available)';
+    }
+
+    function switchDescLang(lang) {
+      state.currentDescLang = lang;
+      document.querySelectorAll('.desc-tab-btn').forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
+      renderModalDesc();
+    }
+
+    function reloadDetailForce() {
+      if (state.currentModalId) openDetail(state.currentModalId, true);
+    }
+
+    function closeModal() {
+      document.getElementById('detailModal').classList.remove('open');
+    }
+
+    async function checkEnOne(bookId, force = true) {
+      const badgeEl = document.getElementById(`enbadge-${bookId}`);
+      if (badgeEl) badgeEl.innerHTML = `<span class="en-badge en-unknown">⏳ Checking EN...</span>`;
+      try {
+        const resp = await fetch('/api/haitang/check-en', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ book_ids: [bookId], force }),
+        });
+        const data = await resp.json();
+        if (data.ok && data.items && data.items[bookId]) {
+          const res = data.items[bookId];
+          if (state.itemsMap[bookId]) Object.assign(state.itemsMap[bookId], res);
+          if (badgeEl) badgeEl.innerHTML = renderEnBadge(res);
+          showToast(res.en_trans_status === 'translated' ? 'Found EN translation!' : 'Likely Untranslated (no EN match found).');
+        }
+      } catch (e) {
+        showToast('EN check error: ' + e.message);
+      }
+    }
+
+    async function checkEnCurrentPage() {
+      const ids = Object.values(state.itemsMap)
+        .filter(it => !it.en_trans_status || it.en_trans_status === 'unknown')
+        .map(it => it.book_id);
+      if (!ids.length) {
+        showToast('All novels on this page are already checked!');
+        return;
+      }
+      const btn = document.getElementById('btnCheckEnPage');
+      btn.disabled = true;
+      btn.innerHTML = `<i class="fa fa-spinner fa-spin"></i> Checking ${ids.length} novels...`;
+      ids.forEach(bid => {
+        const el = document.getElementById(`enbadge-${bid}`);
+        if (el) el.innerHTML = `<span class="en-badge en-unknown">⏳ Checking...</span>`;
+      });
+      try {
+        const resp = await fetch('/api/haitang/check-en', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ book_ids: ids, force: false }),
+        });
+        const data = await resp.json();
+        if (data.ok && data.items) {
+          let uCount = 0, tCount = 0;
+          for (const [bid, res] of Object.entries(data.items)) {
+            if (state.itemsMap[bid]) Object.assign(state.itemsMap[bid], res);
+            const el = document.getElementById(`enbadge-${bid}`);
+            if (el) el.innerHTML = renderEnBadge(res);
+            if (res.en_trans_status === 'untranslated') uCount++;
+            if (res.en_trans_status === 'translated') tCount++;
+          }
+          showToast(`Checked ${ids.length} novels: ${uCount} untranslated, ${tCount} translated!`, 4500);
+          loadSeries(state.page);
+        }
+      } finally {
+        btn.disabled = false;
+        btn.innerHTML = '<i class="fa fa-search-plus"></i> Auto-Check EN (This Page)';
+      }
+    }
+
+    async function setEnStatus(bookId, newStatus) {
+      const resp = await fetch('/api/haitang/en-status', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ book_id: bookId, en_trans_status: newStatus }),
+      });
+      if (resp.ok) {
+        showToast(`Marked as: ${newStatus}`);
+        loadSeries(state.page);
+      }
+    }
+
+    async function updateStatus(bookId, newStatus) {
+      const resp = await fetch('/api/haitang/status', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ book_id: bookId, status: newStatus }),
+      });
+      if (resp.ok) {
+        showToast(`Status updated to: ${newStatus}`);
+        loadSeries(state.page);
+      }
+    }
+
+    function modalSetStatus(st) {
+      if (!state.currentModalId) return;
+      updateStatus(state.currentModalId, st);
+      closeModal();
+    }
+
+    async function setBookmarkOrder(ord) {
+      const resp = await fetch('/api/haitang/bookmark', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ fixed_order: ord }),
+      });
+      if (resp.ok) {
+        state.bookmarkedOrder = ord;
+        document.getElementById('bmOrderBadge').textContent = ord;
+        showToast(`Bookmarked reading position at #${ord}`);
+        loadSeries(state.page);
+      }
+    }
+
+    async function jumpBookmark() {
+      const resp = await fetch(`/api/haitang/jump-bookmark?per_page=${state.perPage}`);
+      const data = await resp.json();
+      if (!data.ok) {
+        showToast('No bookmark set yet.');
+        return;
+      }
+      state.tab = 'unread';
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === 'unread'));
+      loadSeries(data.target_page);
+      showToast(`Jumped to page ${data.target_page} (Bookmark #${data.bookmarked_order})`);
+    }
+
+    async function triggerSync(mode) {
+      const resp = await fetch('/api/haitang/sync', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ mode, max_pages: mode === 'full' ? 150 : 5 }),
+      });
+      const data = await resp.json();
+      if (!resp.ok) {
+        showToast(data.message || 'Sync already in progress...');
+        return;
+      }
+      showToast(mode === 'full' ? 'Started full sync of Senhuang Danmei (137 pages)...' : 'Started quick sync (latest 5 pages)...');
+      pollSyncStatus();
+    }
+
+    function renderSyncState(ss) {
+      const banner = document.getElementById('syncBanner');
+      if (!ss || !ss.is_syncing) {
+        banner.classList.remove('active');
+        return;
+      }
+      banner.classList.add('active');
+      document.getElementById('syncMessage').textContent = ss.message || 'Syncing...';
+      const cur = ss.current_page || 0;
+      const tot = ss.total_pages || 1;
+      document.getElementById('syncProgressText').textContent = `${cur}/${tot} pages`;
+      document.getElementById('syncProgressFill').style.width = `${Math.min(100, Math.round((cur / tot) * 100))}%`;
+      if (!state.syncTimer) pollSyncStatus();
+    }
+
+    function pollSyncStatus() {
+      clearInterval(state.syncTimer);
+      state.syncTimer = setInterval(async () => {
+        try {
+          const resp = await fetch('/api/haitang/sync-status');
+          const data = await resp.json();
+          const ss = data.sync_state || {};
+          renderSyncState(ss);
+          if (!ss.is_syncing) {
+            clearInterval(state.syncTimer);
+            state.syncTimer = null;
+            showToast(ss.message || 'Sync completed!');
+            loadSeries(1);
+          } else if (ss.current_page % 5 === 0) {
+            loadSeries(state.page);
+          }
+        } catch (e) {}
+      }, 2000);
+    }
+
+    async function remoteSearchImport() {
+      const kw = document.getElementById('remoteKeyword').value.trim();
+      if (!kw) {
+        showToast('Enter a Chinese keyword first (e.g. 主攻, 吐泡泡...)');
+        return;
+      }
+      const btn = document.getElementById('btnRemoteSearch');
+      btn.disabled = true;
+      btn.innerHTML = '<i class="fa fa-spinner fa-spin"></i> Importing...';
+      try {
+        const resp = await fetch('/api/haitang/remote-search', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ keyword: kw }),
+        });
+        const data = await resp.json();
+        if (data.ok) {
+          showToast(`Found ${data.found} novels for "${kw}", imported ${data.added} new!`, 4500);
+          document.getElementById('searchInput').value = kw;
+          loadSeries(1);
+        } else {
+          showToast(data.error || 'Remote search failed', 4000);
+        }
+      } finally {
+        btn.disabled = false;
+        btn.innerHTML = '<i class="fa fa-download"></i> Search & Import';
+      }
+    }
+
+    async function gitSync(action) {
+      showToast(action === 'push' ? 'Pushing data to GitHub...' : 'Pulling data from GitHub...');
+      const resp = await fetch('/api/haitang/git-sync', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ action }),
+      });
+      const data = await resp.json();
+      showToast(data.message || (data.ok ? 'Git sync succeeded!' : 'Git sync error'), 4000);
+      if (data.ok && action === 'pull') loadSeries(1);
+    }
+
+    function selectQuickTag(tag) {
+      state.tag = (state.tag === tag) ? '' : tag;
+      document.querySelectorAll('#quickTags .tag-pill').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.tag === state.tag);
+      });
+      loadSeries(1);
+    }
+
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.tab = btn.dataset.tab;
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        loadSeries(1);
+      });
+    });
+
+    document.querySelectorAll('#quickTags .tag-pill').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.tag = btn.dataset.tag;
+        document.querySelectorAll('#quickTags .tag-pill').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        loadSeries(1);
+      });
+    });
+
+    document.getElementById('searchInput').addEventListener('keydown', e => {
+      if (e.key === 'Enter') loadSeries(1);
+    });
+    document.getElementById('remoteKeyword').addEventListener('keydown', e => {
+      if (e.key === 'Enter') remoteSearchImport();
+    });
+    document.getElementById('sortSelect').addEventListener('change', () => loadSeries(1));
+    document.getElementById('enFilterSelect').addEventListener('change', () => loadSeries(1));
+    document.getElementById('perPageSelect').addEventListener('change', () => loadSeries(1));
+
+    // =========================================================================
+    // TINDER QUICK SWIPE MODE
+    // =========================================================================
+    const tinder = {
+      open: false,
+      queue: [],
+      idx: 0,
+      history: [],
+      page: 1,
+      totalPages: 1,
+      totalItems: 0,
+      busy: false,
+    };
+
+    async function openTinderMode() {
+      tinder.open = true;
+      tinder.queue = Object.values(state.itemsMap);
+      tinder.idx = 0;
+      tinder.history = [];
+      tinder.page = state.page;
+      document.getElementById('tinderOverlay').classList.add('open');
+
+      if (!tinder.queue.length) {
+        await fetchTinderNextPage(true);
+      } else {
+        renderTinderCard();
+        prefetchTinderQueue();
+      }
+    }
+
+    function closeTinderMode() {
+      tinder.open = false;
+      document.getElementById('tinderOverlay').classList.remove('open');
+      loadSeries(state.page);
+    }
+
+    async function fetchTinderNextPage(reset = false) {
+      const nextPg = reset ? 1 : tinder.page + 1;
+      const q = document.getElementById('searchInput').value.trim();
+      const params = new URLSearchParams({
+        tab: state.tab,
+        page: nextPg,
+        per_page: state.perPage,
+        q,
+        tag: state.tag,
+        en_filter: document.getElementById('enFilterSelect').value || '',
+        sort: state.sort,
+        hide_bg: state.filters.hide_bg ? '1' : '0',
+        hide_ff: state.filters.hide_ff ? '1' : '0',
+        only_zg: state.filters.only_zg ? '1' : '0',
+        only_hh: state.filters.only_hh ? '1' : '0',
+        only_cs: state.filters.only_cs ? '1' : '0',
+        only_full: state.filters.only_full ? '1' : '0',
+        hide_qt: state.filters.hide_qt ? '1' : '0',
+      });
+      const resp = await fetch(`/api/haitang/series?${params.toString()}`);
+      const data = await resp.json();
+      tinder.page = data.page || nextPg;
+      tinder.totalPages = data.total_pages || 1;
+      tinder.totalItems = data.total_items || 0;
+      const items = data.items || [];
+      if (reset) {
+        tinder.queue = items;
+        tinder.idx = 0;
+      } else {
+        tinder.queue.push(...items);
+      }
+      renderTinderCard();
+      prefetchTinderQueue();
+    }
+
+    async function prefetchTinderQueue() {
+      const slice = tinder.queue.slice(tinder.idx, tinder.idx + 6);
+      const needIds = slice.filter(it => !it.detail_fetched || !it.full_desc_en).map(it => it.book_id);
+      if (!needIds.length) return;
+      try {
+        const resp = await fetch('/api/haitang/batch-meta', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ book_ids: needIds }),
+        });
+        const data = await resp.json();
+        if (data.ok && data.items) {
+          for (const it of tinder.queue) {
+            if (data.items[it.book_id]) Object.assign(it, data.items[it.book_id]);
+          }
+          const cur = tinder.queue[tinder.idx];
+          if (cur && data.items[cur.book_id] && tinder.open) {
+            renderTinderCard();
+          }
+        }
+      } catch (e) {}
+    }
+
+    function renderTinderCard() {
+      const card = document.getElementById('tinderCard');
+      card.classList.remove('swipe-left', 'swipe-right', 'swipe-up', 'dragging');
+      card.style.transform = '';
+      card.style.opacity = '';
+      document.getElementById('stampLike').style.opacity = 0;
+      document.getElementById('stampNope').style.opacity = 0;
+
+      if (tinder.idx >= tinder.queue.length) {
+        document.getElementById('tinderProgress').textContent = 'Done!';
+        document.getElementById('tinderBadges').innerHTML = '';
+        document.getElementById('tinderTitleEn').textContent = 'No more novels in current queue!';
+        document.getElementById('tinderSub').textContent = '';
+        document.getElementById('tinderTags').innerHTML = '';
+        document.getElementById('tinderDesc').textContent = 'All matching novels on this list have been reviewed. Close Quick Swipe or adjust your filters.';
+        document.getElementById('tinderLinks').innerHTML = '';
+        return;
+      }
+
+      const it = tinder.queue[tinder.idx];
+      const bid = escapeHtml(it.book_id);
+      document.getElementById('tinderProgress').textContent = `${tinder.idx + 1} / ${tinder.queue.length} (Page ${tinder.page})`;
+      document.getElementById('tinderBadges').innerHTML = `
+        <span class="order-badge">#${it.fixed_order}</span>
+        <span class="status-badge">${it.status_badge === '全本' ? 'Completed' : 'Ongoing/Other'}</span>
+        ${renderEnBadge(it)}
+      `;
+      document.getElementById('tinderTitleEn').textContent = it.title_en || it.title_cn;
+      const chInfo = it.chapter_count > 0 ? ` • ${it.chapter_count} chapters` : '';
+      document.getElementById('tinderSub').textContent = `${it.title_cn || ''} • Author: ${it.author_cn || 'Unknown'} • ${it.pub_date || ''}${chInfo}`;
+      document.getElementById('tinderTags').innerHTML = renderTagsHtml(it.tags_cn, it.tags_en);
+      document.getElementById('tinderDesc').textContent = it.full_desc_en || it.short_desc_en || it.short_desc_cn || 'Loading English synopsis...';
+      document.getElementById('tinderLinks').innerHTML = `
+        <a href="${escapeHtml(it.read_url || it.url)}" target="_blank" class="btn btn-primary btn-sm"><i class="fa fa-external-link-alt"></i> Read Raw</a>
+        <button class="btn btn-soft btn-sm" onclick="tinderCheckEn('${bid}')"><i class="fa fa-search"></i> Check EN</button>
+        <a href="https://www.novelupdates.com/series-finder/?sf=1&sh=${encodeURIComponent(cleanCoreTitle(it.title_cn))}" target="_blank" class="btn btn-outline btn-sm">NU</a>
+        <a href="https://www.google.com/search?q=${encodeURIComponent('"' + cleanCoreTitle(it.title_cn) + '" (novelupdates OR foxaholic OR chrysanthemumgarden)')}" target="_blank" class="btn btn-outline btn-sm">Google EN</a>
+      `;
+
+      if (tinder.idx + 3 >= tinder.queue.length && tinder.page < tinder.totalPages) {
+        fetchTinderNextPage(false);
+      } else if (tinder.idx % 3 === 0) {
+        prefetchTinderQueue();
+      }
+    }
+
+    async function tinderCheckEn(bookId) {
+      const resp = await fetch('/api/haitang/check-en', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ book_ids: [bookId], force: true }),
+      });
+      const data = await resp.json();
+      if (data.ok && data.items && data.items[bookId]) {
+        const cur = tinder.queue[tinder.idx];
+        if (cur && cur.book_id === bookId) {
+          Object.assign(cur, data.items[bookId]);
+          renderTinderCard();
+        }
+      }
+    }
+
+    async function tinderAction(action) {
+      if (tinder.busy || tinder.idx >= tinder.queue.length) return;
+      tinder.busy = true;
+      const it = tinder.queue[tinder.idx];
+      const prevStatus = it.status || 'unread';
+      const card = document.getElementById('tinderCard');
+
+      if (action === 'blacklist') card.classList.add('swipe-left');
+      else if (action === 'bookmark') card.classList.add('swipe-right');
+      else if (action === 'read') card.classList.add('swipe-up');
+
+      tinder.history.push({ idx: tinder.idx, book_id: it.book_id, prevStatus });
+
+      if (action !== 'skip') {
+        fetch('/api/haitang/status', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ book_id: it.book_id, status: action }),
+        }).catch(() => {});
+        it.status = action;
+      }
+
+      setTimeout(() => {
+        tinder.idx++;
+        tinder.busy = false;
+        renderTinderCard();
+      }, action === 'skip' ? 60 : 220);
+    }
+
+    async function tinderUndo() {
+      if (tinder.busy || !tinder.history.length) return;
+      const last = tinder.history.pop();
+      tinder.idx = last.idx;
+      const it = tinder.queue[tinder.idx];
+      if (it && it.status !== last.prevStatus) {
+        it.status = last.prevStatus;
+        await fetch('/api/haitang/status', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ book_id: last.book_id, status: last.prevStatus }),
+        });
+      }
+      renderTinderCard();
+      showToast('Undid last swipe!');
+    }
+
+    // Touch / Mouse drag swipe on Tinder card
+    (function initTinderDrag() {
+      const card = document.getElementById('tinderCard');
+      let startX = 0, startY = 0, curX = 0, dragging = false;
+
+      card.addEventListener('pointerdown', (e) => {
+        if (e.target.closest('a, button, .tinder-body')) return;
+        dragging = true;
+        startX = e.clientX;
+        startY = e.clientY;
+        curX = 0;
+        card.classList.add('dragging');
+        card.setPointerCapture(e.pointerId);
+      });
+
+      card.addEventListener('pointermove', (e) => {
+        if (!dragging) return;
+        curX = e.clientX - startX;
+        const curY = e.clientY - startY;
+        card.style.transform = `translate(${curX}px, ${curY * 0.25}px) rotate(${curX * 0.04}deg)`;
+        document.getElementById('stampLike').style.opacity = curX > 30 ? Math.min(1, (curX - 30) / 80) : 0;
+        document.getElementById('stampNope').style.opacity = curX < -30 ? Math.min(1, (-curX - 30) / 80) : 0;
+      });
+
+      card.addEventListener('pointerup', () => {
+        if (!dragging) return;
+        dragging = false;
+        card.classList.remove('dragging');
+        if (curX > 110) tinderAction('bookmark');
+        else if (curX < -110) tinderAction('blacklist');
+        else {
+          card.style.transform = '';
+          document.getElementById('stampLike').style.opacity = 0;
+          document.getElementById('stampNope').style.opacity = 0;
+        }
+      });
+    })();
+
+    // Keyboard shortcuts for Tinder Mode
+    document.addEventListener('keydown', (e) => {
+      if (!tinder.open) return;
+      if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+      if (e.key === 'Escape') closeTinderMode();
+      else if (e.key === 'ArrowLeft' || e.key.toLowerCase() === 'a') { e.preventDefault(); tinderAction('blacklist'); }
+      else if (e.key === 'ArrowRight' || e.key.toLowerCase() === 'd') { e.preventDefault(); tinderAction('bookmark'); }
+      else if (e.key === 'ArrowUp' || e.key.toLowerCase() === 'w') { e.preventDefault(); tinderAction('read'); }
+      else if (e.key === ' ') { e.preventDefault(); tinderAction('skip'); }
+      else if (e.key.toLowerCase() === 'z') { e.preventDefault(); tinderUndo(); }
+    });
+
+    // ===== Dynamic Font Size Manager (PWA / iPhone defaults to 44px) =====
+    const FS_STORAGE_KEY = 'ht_reading_font_size';
+    let currentFontSize = 16;
+
+    function isMobileOrPWA() {
+      const standalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+      const smallScreen = window.innerWidth <= 900;
+      const touchIos = /iPhone|iPad|iPod/i.test(navigator.userAgent);
+      return standalone || smallScreen || touchIos;
+    }
+
+    function applyFontSize(size, persist = true) {
+      const clamped = Math.max(14, Math.min(64, Math.round(Number(size) || 16)));
+      currentFontSize = clamped;
+      document.documentElement.style.setProperty('--reading-fs', clamped + 'px');
+      if (clamped > 16) {
+        document.documentElement.setAttribute('data-custom-fs', '1');
+      } else {
+        document.documentElement.removeAttribute('data-custom-fs');
+      }
+      const navEl = document.getElementById('fsValueNav');
+      const tinderEl = document.getElementById('fsValueTinder');
+      if (navEl) navEl.textContent = clamped + 'px';
+      if (tinderEl) tinderEl.textContent = clamped + 'px';
+      if (persist) {
+        try { localStorage.setItem(FS_STORAGE_KEY, String(clamped)); } catch (e) {}
+      }
+    }
+
+    function stepFontSize(delta) {
+      applyFontSize(currentFontSize + delta, true);
+      showToast('Cỡ chữ: ' + currentFontSize + 'px');
+    }
+
+    function togglePresetFontSize() {
+      const next = currentFontSize === 44 ? 24 : 44;
+      applyFontSize(next, true);
+      showToast('Cỡ chữ: ' + next + 'px');
+    }
+
+    (function initFontSize() {
+      let saved = null;
+      try { saved = localStorage.getItem(FS_STORAGE_KEY); } catch (e) {}
+      if (saved && !isNaN(Number(saved))) {
+        applyFontSize(Number(saved), false);
+      } else {
+        applyFontSize(isMobileOrPWA() ? 44 : 16, false);
+      }
+    })();
+
+    loadSeries(1);
+  </script>
+</body>
+</html>

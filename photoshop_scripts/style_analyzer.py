@@ -54,15 +54,27 @@ def delta_e_simple(rgb1, rgb2):
     return np.sqrt(np.sum((np.array(rgb1, dtype=float) - np.array(rgb2, dtype=float))**2))
 
 
+def extrapolate_gradient_stops(t_rgb, b_rgb):
+    """Ngoại suy nhẹ từ tâm vùng 30% đầu/cuối (0.85 và 0.15) ra sát biên 100% và 0% của Photoshop Gradient."""
+    t_arr = np.array(t_rgb, dtype=float)
+    b_arr = np.array(b_rgb, dtype=float)
+    slope = (t_arr - b_arr) / 0.70
+    top_ext = np.clip(np.round(t_arr + 0.15 * slope), 0, 255).astype(int)
+    bot_ext = np.clip(np.round(b_arr - 0.15 * slope), 0, 255).astype(int)
+    return top_ext, bot_ext
+
+
 def analyze_with_local_cv(image_path):
     """
     Thuật toán thị giác máy tính cục bộ chuyên biệt cho chữ Manhwa/Webtoon.
     Độ chính xác cao, xử lý trong 0.05 giây, không phụ thuộc API key:
       1. Tự động nhận diện bong bóng thoại sáng (Speech Bubble) bất kể viền ngoài có chạm nền tranh tối hay không.
-      2. Tách bóc tách chính xác sắc thái màu (tím, đỏ, xanh, cam...) và Gradient top-to-bottom.
+      2. Tách bóc tách chính xác sắc thái màu (tím, đỏ, xanh, cam, nâu...) và Gradient top-to-bottom (kể cả trong bóng thoại).
       3. Xử lý chuẩn xác chữ viền sáng trên nền tối (Action/SFX), chữ trắng vết máu (Horror).
     """
     img = Image.open(image_path).convert("RGB")
+    raw_np = np.array(img)
+    raw_lum = 0.299 * raw_np[:,:,0] + 0.587 * raw_np[:,:,1] + 0.114 * raw_np[:,:,2]
     smooth = np.array(img.filter(ImageFilter.MedianFilter(3)))
     H, W, _ = smooth.shape
     lum = 0.299 * smooth[:,:,0] + 0.587 * smooth[:,:,1] + 0.114 * smooth[:,:,2]
@@ -98,8 +110,8 @@ def analyze_with_local_cv(image_path):
     bg_lum_corners = 0.299 * bg_color_corners[0] + 0.587 * bg_color_corners[1] + 0.114 * bg_color_corners[2]
 
     # Nhận diện Bong bóng thoại sáng hoặc xám:
-    # Nếu có ít nhất 20% diện tích sáng (> 140) và màu sáng đạt chuẩn, HOẶC 4 góc là nền sáng
-    is_speech_bubble = (bright_ratio >= 0.20 and bright_lum > 145) or (bg_lum_corners > 145)
+    # Nếu 4 góc là nền sáng (> 145), HOẶC nền không phải nền tối (> 100) và có >= 25% diện tích sáng
+    is_speech_bubble = (bg_lum_corners > 145) or (bg_lum_corners > 100 and bright_ratio >= 0.25 and bright_lum > 145)
 
     # =========================================================================
     # PHÂN NHÁNH 1: BONG BÓNG THOẠI SÁNG / NỀN TRẮNG (SPEECH BUBBLE & STYLIZED SFX)
@@ -198,26 +210,91 @@ def analyze_with_local_cv(image_path):
         else:
             inner_mask[:] = True
 
-        # Lấy các pixel chữ bên trong bóng thoại (tối hơn nền bóng thoại)
+        # Lấy các pixel chữ bên trong bóng thoại (tối hơn nền bóng thoại) trên ảnh gốc chưa làm mờ để không mất tâm nét chữ
+        bg_lum_local = float(np.percentile(raw_lum, 85))
+        raw_text_mask = ((bg_lum_local - raw_lum) > 32) & inner_mask
         text_mask = (lum < max(120, bright_lum - 38)) & inner_mask
-        if text_mask.sum() > 100:
-            mid_rgb = np.median(smooth[text_mask], axis=0).astype(int)
-            mid_chroma = max(abs(mid_rgb[0] - mid_rgb[1]), abs(mid_rgb[2] - mid_rgb[1]), abs(mid_rgb[0] - mid_rgb[2]))
 
-            # Trong bóng thoại thường: Tuyệt đối không dùng Gradient Overlay để tránh làm mờ/bẩn chữ thoại
-            # Chỉ giữ màu riêng nếu có độ bão hòa cao rõ rệt (chroma >= 25)
-            if mid_chroma >= 25 and mid_rgb.mean() > 70:
+        if raw_text_mask.sum() > 80 or text_mask.sum() > 100:
+            # Co (erode) 3x3 để bóc đúng lõi nét chữ, loại bỏ hoàn toàn viền khử răng cưa (anti-aliasing) với nền trắng
+            core_glyph = cv2.erode(raw_text_mask.astype(np.uint8), np.ones((3, 3), np.uint8)) > 0
+            if core_glyph.sum() < 50:
+                core_glyph = cv2.erode(raw_text_mask.astype(np.uint8), np.ones((2, 2), np.uint8)) > 0
+            if core_glyph.sum() < 20:
+                core_glyph = raw_text_mask if raw_text_mask.sum() >= 20 else text_mask
+
+            core_px_all = raw_np[core_glyph]
+            core_lum_all = raw_lum[core_glyph]
+            # Chỉ lấy 55% pixel đậm nhất trong lõi nét để triệt tiêu sai số giữa nét thanh / nét đậm
+            deep_all = core_px_all[core_lum_all <= np.percentile(core_lum_all, 55)]
+            mid_rgb = np.median(deep_all, axis=0).astype(int) if len(deep_all) > 0 else np.median(core_px_all, axis=0).astype(int)
+            mid_chroma = int(max(mid_rgb) - min(mid_rgb))
+
+            # Kiểm tra Gradient dọc thực sự trên lõi nét chữ bên trong bóng thoại
+            is_grad_bubble = False
+            top_hex_val = "#000000"
+            bot_hex_val = "#000000"
+
+            cy_idx, _ = np.where(core_glyph)
+            if len(cy_idx) >= 30:
+                cy_min, cy_max = int(cy_idx.min()), int(cy_idx.max())
+                cy_span = cy_max - cy_min
+                if cy_span >= 20:
+                    y_grid = np.arange(H)[:, None]
+                    top_zone = core_glyph & (y_grid <= cy_min + 0.30 * cy_span)
+                    mid_zone = core_glyph & (y_grid > cy_min + 0.30 * cy_span) & (y_grid < cy_max - 0.30 * cy_span)
+                    bot_zone = core_glyph & (y_grid >= cy_max - 0.30 * cy_span)
+
+                    if top_zone.sum() >= 15 and bot_zone.sum() >= 15:
+                        t_px, t_l = raw_np[top_zone], raw_lum[top_zone]
+                        b_px, b_l = raw_np[bot_zone], raw_lum[bot_zone]
+                        t_core = np.median(t_px[t_l <= np.percentile(t_l, 55)], axis=0).astype(int)
+                        b_core = np.median(b_px[b_l <= np.percentile(b_l, 55)], axis=0).astype(int)
+
+                        c_diff = delta_e_simple(t_core, b_core)
+                        l_diff = abs(float(np.mean(t_core)) - float(np.mean(b_core)))
+                        max_end_chroma = max(int(max(t_core) - min(t_core)), int(max(b_core) - min(b_core)))
+
+                        monotonic_ok = True
+                        if mid_zone.sum() >= 15:
+                            m_px, m_l = raw_np[mid_zone], raw_lum[mid_zone]
+                            m_core = np.median(m_px[m_l <= np.percentile(m_l, 55)], axis=0).astype(int)
+                            # Đảm bảo màu ở giữa chuyển tiếp hợp lý giữa đầu và cuối (không phải nhiễu cục bộ)
+                            if max(delta_e_simple(t_core, m_core), delta_e_simple(m_core, b_core)) > c_diff * 1.15:
+                                monotonic_ok = False
+
+                        # Kích hoạt Gradient khi:
+                        # 1) Chữ có sắc màu (nâu, đỏ, tím, xanh...) chuyển sắc dọc rõ rệt (chroma >= 20 & diff >= 22)
+                        # 2) Hoặc chữ đen-xám chuyển sắc mờ dần rõ rệt từ đầu xuống cuối (lum_diff >= 42 & diff >= 48)
+                        if monotonic_ok and ((max_end_chroma >= 20 and c_diff >= 22.0) or (l_diff >= 42.0 and c_diff >= 48.0)):
+                            top_ext, bot_ext = extrapolate_gradient_stops(t_core, b_core)
+                            is_grad_bubble = True
+                            top_hex_val = to_hex(top_ext)
+                            bot_hex_val = to_hex(bot_ext)
+
+            if is_grad_bubble:
                 solid_hex = to_hex(mid_rgb)
+                result["fill"] = {
+                    "is_gradient": True,
+                    "solid_hex": solid_hex,
+                    "top_hex": top_hex_val,
+                    "bottom_hex": bot_hex_val,
+                    "angle": 90
+                }
             else:
-                solid_hex = "#000000"
+                # Chỉ giữ màu đơn (Color Overlay) nếu có độ bão hòa/chênh lệch kênh rõ rệt (chroma >= 25)
+                if mid_chroma >= 25 and int(mid_rgb.max()) > 45:
+                    solid_hex = to_hex(mid_rgb)
+                else:
+                    solid_hex = "#000000"
 
-            result["fill"] = {
-                "is_gradient": False,
-                "solid_hex": solid_hex,
-                "top_hex": solid_hex,
-                "bottom_hex": solid_hex,
-                "angle": 90
-            }
+                result["fill"] = {
+                    "is_gradient": False,
+                    "solid_hex": solid_hex,
+                    "top_hex": solid_hex,
+                    "bottom_hex": solid_hex,
+                    "angle": 90
+                }
             result["stroke"]["enabled"] = False
             result["outer_glow"]["enabled"] = False
             result["drop_shadow"]["enabled"] = False
@@ -278,16 +355,23 @@ def analyze_with_local_cv(image_path):
             "size_px": stroke_thickness
         }
 
-        fill_px = smooth[enclosed]
-        y_idx, x_idx = np.where(enclosed)
+        # Co nhẹ enclosed để loại bỏ viền anti-aliasing trắng của stroke khi đo màu ruột chữ
+        enc_core = cv2.erode(enclosed.astype(np.uint8), np.ones((3, 3), np.uint8)) > 0
+        if enc_core.sum() < 50:
+            enc_core = cv2.erode(enclosed.astype(np.uint8), np.ones((2, 2), np.uint8)) > 0
+        if enc_core.sum() < 20:
+            enc_core = enclosed
+
+        fill_px = raw_np[enc_core]
+        y_idx, x_idx = np.where(enc_core)
         y_min, y_max = y_idx.min(), y_idx.max()
         y_span = max(1, y_max - y_min)
 
-        top_cut = enclosed & (np.arange(H)[:, None] <= y_min + 0.35 * y_span)
-        bot_cut = enclosed & (np.arange(H)[:, None] >= y_max - 0.35 * y_span)
+        top_cut = enc_core & (np.arange(H)[:, None] <= y_min + 0.35 * y_span)
+        bot_cut = enc_core & (np.arange(H)[:, None] >= y_max - 0.35 * y_span)
 
-        top_rgb = np.median(smooth[top_cut], axis=0).astype(int) if top_cut.any() else np.median(fill_px, axis=0).astype(int)
-        bot_rgb = np.median(smooth[bot_cut], axis=0).astype(int) if bot_cut.any() else np.median(fill_px, axis=0).astype(int)
+        top_rgb = np.median(raw_np[top_cut], axis=0).astype(int) if top_cut.any() else np.median(fill_px, axis=0).astype(int)
+        bot_rgb = np.median(raw_np[bot_cut], axis=0).astype(int) if bot_cut.any() else np.median(fill_px, axis=0).astype(int)
         mid_rgb = np.median(fill_px, axis=0).astype(int)
 
         color_diff = delta_e_simple(top_rgb, bot_rgb)
@@ -376,7 +460,29 @@ def analyze_with_local_cv(image_path):
             result["drop_shadow"] = {"enabled": False, "color_hex": "#000000", "distance_px": 4.0, "blur_px": 4.0}
             return result
         else:
+            y_idx_b, _ = np.where(bright_mask)
+            yb_min, yb_max = int(y_idx_b.min()), int(y_idx_b.max())
+            yb_span = max(1, yb_max - yb_min)
+            top_b = bright_mask & (np.arange(H)[:, None] <= yb_min + 0.32 * yb_span)
+            bot_b = bright_mask & (np.arange(H)[:, None] >= yb_max - 0.32 * yb_span)
             t_med = np.median(text_px, axis=0).astype(int)
+            if yb_span > 14 and top_b.sum() >= 15 and bot_b.sum() >= 15:
+                tb_rgb = np.median(raw_np[top_b], axis=0).astype(int)
+                bb_rgb = np.median(raw_np[bot_b], axis=0).astype(int)
+                if delta_e_simple(tb_rgb, bb_rgb) > 25:
+                    top_ext, bot_ext = extrapolate_gradient_stops(tb_rgb, bb_rgb)
+                    result["fill"] = {
+                        "is_gradient": True,
+                        "solid_hex": to_hex(t_med),
+                        "top_hex": to_hex(top_ext),
+                        "bottom_hex": to_hex(bot_ext),
+                        "angle": 90
+                    }
+                    result["stroke"] = {"enabled": False, "color_hex": "#FFFFFF", "size_px": 2.5}
+                    result["outer_glow"] = {"enabled": False, "color_hex": "#FFFFFF", "size_px": 5.0, "opacity_percent": 60}
+                    result["drop_shadow"] = {"enabled": False, "color_hex": "#000000", "distance_px": 4.0, "blur_px": 4.0}
+                    return result
+
             text_hex = "#FFFFFF" if (np.std(t_med) < 30 and t_med.mean() > 180) else to_hex(t_med)
             result["fill"] = {
                 "is_gradient": False,
@@ -412,8 +518,27 @@ def analyze_with_local_cv(image_path):
             "color_hex": stroke_hex,
             "size_px": 2.5
         }
-        fill_px = smooth[enclosed_dark]
+        fill_px = raw_np[enclosed_dark]
         mid_rgb = np.median(fill_px, axis=0).astype(int)
+        yd_idx, _ = np.where(enclosed_dark)
+        yd_min, yd_max = int(yd_idx.min()), int(yd_idx.max())
+        yd_span = max(1, yd_max - yd_min)
+        top_d = enclosed_dark & (np.arange(H)[:, None] <= yd_min + 0.35 * yd_span)
+        bot_d = enclosed_dark & (np.arange(H)[:, None] >= yd_max - 0.35 * yd_span)
+        if yd_span > 12 and top_d.any() and bot_d.any():
+            td_rgb = np.median(raw_np[top_d], axis=0).astype(int)
+            bd_rgb = np.median(raw_np[bot_d], axis=0).astype(int)
+            if delta_e_simple(td_rgb, bd_rgb) > 25:
+                top_ext, bot_ext = extrapolate_gradient_stops(td_rgb, bd_rgb)
+                result["fill"] = {
+                    "is_gradient": True,
+                    "solid_hex": to_hex(mid_rgb),
+                    "top_hex": to_hex(top_ext),
+                    "bottom_hex": to_hex(bot_ext),
+                    "angle": 90
+                }
+                return result
+
         result["fill"] = {
             "is_gradient": False,
             "solid_hex": to_hex(mid_rgb),

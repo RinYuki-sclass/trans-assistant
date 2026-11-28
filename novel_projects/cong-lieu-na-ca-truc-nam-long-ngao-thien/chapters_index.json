@@ -506,8 +506,8 @@
     "start_page": 65,
     "paragraphs_count": 110,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_052",
@@ -516,8 +516,8 @@
     "start_page": 66,
     "paragraphs_count": 142,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_053",
@@ -526,8 +526,8 @@
     "start_page": 68,
     "paragraphs_count": 132,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_054",
@@ -536,8 +536,8 @@
     "start_page": 69,
     "paragraphs_count": 134,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_055",
@@ -546,8 +546,8 @@
     "start_page": 70,
     "paragraphs_count": 145,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_056",
@@ -556,8 +556,8 @@
     "start_page": 71,
     "paragraphs_count": 277,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_057",
@@ -566,8 +566,8 @@
     "start_page": 74,
     "paragraphs_count": 145,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_058",
@@ -576,8 +576,8 @@
     "start_page": 75,
     "paragraphs_count": 162,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_059",
@@ -586,8 +586,8 @@
     "start_page": 76,
     "paragraphs_count": 131,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_060",
@@ -596,8 +596,8 @@
     "start_page": 77,
     "paragraphs_count": 141,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_061",
@@ -606,8 +606,8 @@
     "start_page": 78,
     "paragraphs_count": 132,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_062",
@@ -616,8 +616,8 @@
     "start_page": 79,
     "paragraphs_count": 176,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_063",
@@ -626,8 +626,8 @@
     "start_page": 81,
     "paragraphs_count": 129,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_064",
@@ -636,8 +636,8 @@
     "start_page": 82,
     "paragraphs_count": 149,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_065",
@@ -646,8 +646,8 @@
     "start_page": 83,
     "paragraphs_count": 133,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_066",
@@ -656,8 +656,8 @@
     "start_page": 85,
     "paragraphs_count": 151,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_067",
@@ -666,8 +666,8 @@
     "start_page": 86,
     "paragraphs_count": 170,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_068",
@@ -676,8 +676,8 @@
     "start_page": 87,
     "paragraphs_count": 210,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_069",
@@ -686,8 +686,8 @@
     "start_page": 89,
     "paragraphs_count": 142,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_070",
@@ -696,8 +696,8 @@
     "start_page": 91,
     "paragraphs_count": 121,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_071",
@@ -706,8 +706,8 @@
     "start_page": 92,
     "paragraphs_count": 159,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_072",
@@ -716,8 +716,8 @@
     "start_page": 93,
     "paragraphs_count": 155,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_073",
@@ -726,8 +726,8 @@
     "start_page": 94,
     "paragraphs_count": 139,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_074",
@@ -736,8 +736,8 @@
     "start_page": 95,
     "paragraphs_count": 328,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_075",
@@ -746,8 +746,8 @@
     "start_page": 99,
     "paragraphs_count": 143,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_076",
@@ -756,8 +756,8 @@
     "start_page": 100,
     "paragraphs_count": 134,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_077",
@@ -766,8 +766,8 @@
     "start_page": 101,
     "paragraphs_count": 112,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_078",
@@ -776,8 +776,8 @@
     "start_page": 102,
     "paragraphs_count": 119,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_079",
@@ -786,8 +786,8 @@
     "start_page": 103,
     "paragraphs_count": 133,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_080",
@@ -796,8 +796,8 @@
     "start_page": 104,
     "paragraphs_count": 137,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_081",
@@ -806,8 +806,8 @@
     "start_page": 105,
     "paragraphs_count": 174,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_082",
@@ -816,8 +816,8 @@
     "start_page": 107,
     "paragraphs_count": 181,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_083",
@@ -826,8 +826,8 @@
     "start_page": 109,
     "paragraphs_count": 127,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_084",
@@ -836,8 +836,8 @@
     "start_page": 110,
     "paragraphs_count": 140,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_085",
@@ -846,8 +846,8 @@
     "start_page": 111,
     "paragraphs_count": 125,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_086",
@@ -856,8 +856,8 @@
     "start_page": 112,
     "paragraphs_count": 144,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_087",
@@ -866,8 +866,8 @@
     "start_page": 113,
     "paragraphs_count": 339,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_088",
@@ -876,8 +876,8 @@
     "start_page": 116,
     "paragraphs_count": 145,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_089",
@@ -886,8 +886,8 @@
     "start_page": 118,
     "paragraphs_count": 133,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_090",
@@ -896,8 +896,8 @@
     "start_page": 119,
     "paragraphs_count": 143,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_091",
@@ -906,8 +906,8 @@
     "start_page": 120,
     "paragraphs_count": 167,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_092",
@@ -916,8 +916,8 @@
     "start_page": 122,
     "paragraphs_count": 113,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_093",
@@ -926,8 +926,8 @@
     "start_page": 123,
     "paragraphs_count": 132,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_094",
@@ -936,8 +936,8 @@
     "start_page": 124,
     "paragraphs_count": 111,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_095",
@@ -946,8 +946,8 @@
     "start_page": 125,
     "paragraphs_count": 131,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_096",
@@ -956,8 +956,8 @@
     "start_page": 126,
     "paragraphs_count": 140,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_097",
@@ -966,8 +966,8 @@
     "start_page": 127,
     "paragraphs_count": 159,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_098",
@@ -976,8 +976,8 @@
     "start_page": 129,
     "paragraphs_count": 134,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_099",
@@ -986,8 +986,8 @@
     "start_page": 130,
     "paragraphs_count": 277,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_100",
@@ -996,8 +996,8 @@
     "start_page": 132,
     "paragraphs_count": 142,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_101",
@@ -1006,8 +1006,8 @@
     "start_page": 133,
     "paragraphs_count": 277,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_102",
@@ -1016,8 +1016,8 @@
     "start_page": 136,
     "paragraphs_count": 125,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_103",
@@ -1026,8 +1026,8 @@
     "start_page": 137,
     "paragraphs_count": 140,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_104",
@@ -1036,8 +1036,8 @@
     "start_page": 138,
     "paragraphs_count": 146,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_105",
@@ -1046,8 +1046,8 @@
     "start_page": 139,
     "paragraphs_count": 129,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_106",
@@ -1056,8 +1056,8 @@
     "start_page": 140,
     "paragraphs_count": 123,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_107",
@@ -1066,8 +1066,8 @@
     "start_page": 142,
     "paragraphs_count": 1,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_108",
@@ -1076,8 +1076,8 @@
     "start_page": 142,
     "paragraphs_count": 261,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_109",
@@ -1086,8 +1086,8 @@
     "start_page": 144,
     "paragraphs_count": 295,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_110",
@@ -1096,8 +1096,8 @@
     "start_page": 147,
     "paragraphs_count": 207,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_111",
@@ -1106,8 +1106,8 @@
     "start_page": 149,
     "paragraphs_count": 110,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_112",
@@ -1116,8 +1116,8 @@
     "start_page": 150,
     "paragraphs_count": 127,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_113",
@@ -1126,8 +1126,8 @@
     "start_page": 151,
     "paragraphs_count": 43,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_114",
@@ -1136,8 +1136,8 @@
     "start_page": 151,
     "paragraphs_count": 135,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_115",
@@ -1146,8 +1146,8 @@
     "start_page": 153,
     "paragraphs_count": 127,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_116",
@@ -1156,8 +1156,8 @@
     "start_page": 154,
     "paragraphs_count": 158,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_117",
@@ -1166,8 +1166,8 @@
     "start_page": 155,
     "paragraphs_count": 152,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_118",
@@ -1176,8 +1176,8 @@
     "start_page": 156,
     "paragraphs_count": 118,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_119",
@@ -1186,8 +1186,8 @@
     "start_page": 157,
     "paragraphs_count": 115,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_120",
@@ -1196,8 +1196,8 @@
     "start_page": 158,
     "paragraphs_count": 114,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_121",
@@ -1206,8 +1206,8 @@
     "start_page": 160,
     "paragraphs_count": 240,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_122",
@@ -1216,8 +1216,8 @@
     "start_page": 162,
     "paragraphs_count": 109,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_123",
@@ -1226,8 +1226,8 @@
     "start_page": 163,
     "paragraphs_count": 116,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_124",
@@ -1236,8 +1236,8 @@
     "start_page": 164,
     "paragraphs_count": 133,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   },
   {
     "chapter_id": "ch_125",
@@ -1246,7 +1246,7 @@
     "start_page": 165,
     "paragraphs_count": 113,
     "has_source": true,
-    "has_translation": false,
-    "status": "raw_ready"
+    "has_translation": true,
+    "status": "completed"
   }
 ]

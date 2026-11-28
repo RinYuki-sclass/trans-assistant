@@ -1,0 +1,23 @@
+{
+  "title": "Kỹ Viện Khai Trương Rồi",
+  "chinese_title": "窑子开张了(H)",
+  "author": "Ngật Nhục Nhục Trường Cao Cao (吃肉肉长高高)",
+  "description": "Tuyển tập đoản văn cao H, thuần thịt giải trí không cốt truyện, đa dạng bối cảnh (hiện đại, cổ trang, thú thế, showbiz...). Chủ yếu thiết lập song tính, đại nãi, NP, nhiều đơn nguyên độc lập.\n\nLưu ý: Đã lọc bỏ toàn bộ các chương/arc có yếu tố vị thành niên, chỉ giữ lại các chương trưởng thành được chọn lọc (Ch.63, Ch.64, Ch.66, Ch.67–68).",
+  "slug": "ky-vien-khai-truong-roi",
+  "source_lang": "Chinese",
+  "target_lang": "Vietnamese",
+  "cover_url": "",
+  "raw_links": {
+    "longmabook": "http://ebook.longmabook.com/?act=showinfo&bookwritercode=EB20160227152129420468&bookid=5767&pavilionid=a",
+    "senhuang": "http://136.243.15.95:2323/book/95462/",
+    "czbooks": "https://czbooks.net/n/cpgi5k6"
+  },
+  "style_guide": "Tuyển tập đoản văn cao H thuần thịt, văn phong phóng khoáng, trực diện.\n\nQUY TẮC BẮT BUỘC:\n1. Định dạng đoạn văn: Bắt buộc cách nhau đúng 1 dòng trống (\\n\\n) giữa các đoạn văn và lời thoại. Tuyệt đối không dính dòng (\\n).\n2. Dấu ngoặc thoại: Lời thoại dùng ngoặc kép cong tiếng Việt “...”, không dùng gạch ngang đầu câu (- ...).\n3. Bảo toàn 1:1 số đoạn văn giữa source.md và translation.md.\n4. Xưng hô: Cố định 1 đại từ tự xưng trong cùng một giai đoạn quan hệ; không trộn lẫn đại từ ngôi 1/ngôi 2 vào câu trần thuật ngôi 3.",
+  "confidence_threshold": 0.85,
+  "chunk_size": 5,
+  "created_at": "2026-11-27T23:34:30+07:00",
+  "chapters_count": 5,
+  "is_completed": false,
+  "is_dropped": false,
+  "drop_reason": ""
+}

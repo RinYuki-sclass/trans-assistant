@@ -228,9 +228,12 @@ Output ONLY valid JSON:
             ai_data["fill"]["is_gradient"] = True
             ai_data["fill"]["top_hex"] = cv_data["fill"]["top_hex"]
             ai_data["fill"]["bottom_hex"] = cv_data["fill"]["bottom_hex"]
+            ai_data["fill"]["solid_hex"] = cv_data["fill"]["solid_hex"]
+            ai_data["fill"]["angle"] = cv_data["fill"].get("angle") or 90
         else:
             ai_data["fill"]["is_gradient"] = False
             ai_data["fill"]["solid_hex"] = cv_data["fill"]["solid_hex"]
+            ai_data["fill"]["angle"] = 90
 
         if cv_data["outer_glow"]["enabled"]:
             ai_data["outer_glow"]["enabled"] = True

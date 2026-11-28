@@ -1,0 +1,114 @@
+{
+  "project": "lau-dai-den-phuc-dam",
+  "english_title": "Fu Tan Black Fortress [Apocalypse]",
+  "chinese_title": "伏潭黑堡[末世]",
+  "author": "Bi Xiu Ke Mu (必修科目)",
+  "characters": [
+    {
+      "cn": "方祈恒",
+      "en": "Fang Qiheng",
+      "alias_cn": "言祈恒",
+      "alias_en": "Yan Qiheng",
+      "role": "Protagonist Gong (Younger Gong)",
+      "notes": "Calm, ruthless in combat, mutated parasitic plant ability"
+    },
+    {
+      "cn": "纪尘晏",
+      "en": "Ji Chenyan",
+      "alias_en": "Executioner King / Lord Ji",
+      "role": "Main Shou (Older Shou)",
+      "notes": "Silver-haired, crimson-eyed tyrant, second-generation ruler of Fu Tan Black Fortress"
+    },
+    {
+      "cn": "何筱",
+      "en": "He Xiao",
+      "alias_en": "Sister He",
+      "role": "Supporting",
+      "notes": "Black-market broker / smuggler"
+    },
+    {
+      "cn": "朱戬",
+      "en": "Zhu Jian",
+      "role": "Supporting (Squad Two)",
+      "notes": "Tanned, buzz-cut rookie guard in Black Fortress Squad Two"
+    },
+    {
+      "cn": "宋九思",
+      "en": "Song Jiusi",
+      "role": "Ally (Squad Two)",
+      "notes": "Mixed-race female fighter, sharp and resourceful"
+    },
+    {
+      "cn": "祁连",
+      "en": "Qi Lian",
+      "role": "Supporting (Squad One Captain)",
+      "notes": "Ji Chenyan's loyal subordinate, cold and disciplined"
+    },
+    {
+      "cn": "宋尽渊",
+      "en": "Song Jinyuan",
+      "role": "Main Antagonist",
+      "notes": "High-ranking Alliance schemer, Ji Chenyan's arch-enemy"
+    },
+    {
+      "cn": "褚老",
+      "en": "Elder Chu",
+      "role": "Supporting",
+      "notes": "Senior elder and advisor of Fu Tan Black Fortress"
+    },
+    {
+      "cn": "贝瑞",
+      "en": "Berry",
+      "role": "AI Assistant",
+      "notes": "Mini floating mechanical robot loyal to Ji Chenyan"
+    },
+    {
+      "cn": "尤雅",
+      "en": "You Ya",
+      "role": "Cannon Fodder",
+      "notes": "Fang Qiheng's treacherous ex-girlfriend"
+    },
+    {
+      "cn": "姚哥",
+      "en": "Brother Yao",
+      "role": "Cannon Fodder",
+      "notes": "You Ya's affair partner"
+    },
+    {
+      "cn": "熊哥",
+      "en": "Brother Xiong",
+      "role": "Cannon Fodder (Gang Leader)",
+      "notes": "Scar-browed, blue-eyed, muscular gang boss in the Infection Zone"
+    }
+  ],
+  "terms": {
+    "伏潭黑堡": "Fu Tan Black Fortress",
+    "伏潭宫": "Fu Tan Palace",
+    "刑王": "Executioner King",
+    "感染区": "Infection Zone",
+    "规划区": "Planning Zone",
+    "联盟": "the Alliance",
+    "联盟十规划区": "the Alliance's Ten Planning Zones",
+    "联盟规划区": "Alliance Planning Zone",
+    "自然对人类的屠杀": "Nature's Slaughter of Humanity",
+    "人类的自取灭亡史": "The History of Humanity's Self-Destruction",
+    "名额": "quota / spot",
+    "能量石": "energy stone",
+    "变异人": "mutant",
+    "异种": "aberration / mutated beast",
+    "狗沟街": "Gougou Street",
+    "魂窟三街": "Third Soul-Cave Street",
+    "纯东方人": "pure Easterner",
+    "印记": "imprint / mark",
+    "标记": "mark / marking",
+    "钢珠枪": "steel-pellet gun",
+    "黑市": "black market",
+    "黄石峡谷": "Yellowstone Canyon",
+    "驿站": "outpost / relay station",
+    "狂鹰": "Fierce Eagle",
+    "结界电子球": "barrier orb",
+    "绿洲": "oasis",
+    "变异虫": "mutated insect",
+    "基因编辑": "gene editing"
+  }
+}

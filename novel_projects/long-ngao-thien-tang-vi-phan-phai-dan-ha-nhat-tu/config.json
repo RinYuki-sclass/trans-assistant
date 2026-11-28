@@ -26,7 +26,7 @@
   "chunk_size": 20,
   "created_at": "2026-11-14T16:42:32.858494",
   "chapters_count": 84,
-  "is_completed": false,
+  "is_completed": true,
   "is_dropped": false,
   "drop_reason": "",
   "status": "completed",

@@ -686,43 +686,10 @@ def na_find_existing_epub(slug: str, title: str = "") -> tuple[str, str] | None:
 
 @st.cache_resource
 def start_global_epub_server():
-    """Start a lightweight background HTTP file server on port 8088 to serve EPUB files directly."""
-    import http.server
-    import socketserver
-    import threading
-
+    """Start a lightweight background HTTP + OPDS 1.2 server on port 8088 to serve EPUB files."""
+    from epub_opds_server import start_epub_opds_server
     output_dir = os.path.join(BASE_DIR, 'output', 'epub')
-    os.makedirs(output_dir, exist_ok=True)
-
-    class CustomHTTPRequestHandler(http.server.SimpleHTTPRequestHandler):
-        def __init__(self, *args, **kwargs):
-            super().__init__(*args, directory=output_dir, **kwargs)
-
-        def end_headers(self):
-            import urllib.parse
-            self.send_header("Access-Control-Allow-Origin", "*")
-            clean_path = self.path.split('?')[0]
-            if clean_path.lower().endswith('.epub'):
-                self.send_header("Content-Type", "application/epub+zip")
-                fname = urllib.parse.unquote(os.path.basename(clean_path))
-                ascii_fname = urllib.parse.quote(fname.encode('ascii', 'ignore').decode()) or 'novel.epub'
-                encoded_utf8_fname = urllib.parse.quote(fname)
-                self.send_header("Content-Disposition", f'attachment; filename="{ascii_fname}"; filename*=UTF-8\'\'{encoded_utf8_fname}')
-            super().end_headers()
-
-        def log_message(self, format, *args):
-            pass
-
-    for port in [8088, 8089, 8090, 8502]:
-        try:
-            server = socketserver.ThreadingTCPServer(("0.0.0.0", port), CustomHTTPRequestHandler)
-            server.daemon_threads = True
-            t = threading.Thread(target=server.serve_forever, daemon=True)
-            t.start()
-            return port
-        except Exception:
-            continue
-    return 8088
+    return start_epub_opds_server(output_dir)
 
 EPUB_SERVER_PORT = start_global_epub_server()
 
@@ -774,6 +741,8 @@ def na_save_and_get_epub_download_info(filename: str, epub_bytes: bytes = None) 
     encoded_name = urllib.parse.quote(safe_filename)
     lan_url = f"http://{local_ip}:{EPUB_SERVER_PORT}/{encoded_name}"
     local_url = f"http://localhost:{EPUB_SERVER_PORT}/{encoded_name}"
+    opds_url = f"http://{local_ip}:{EPUB_SERVER_PORT}/opds"
+    eink_url = f"http://{local_ip}:{EPUB_SERVER_PORT}/"
     streamlit_lan_url = f"http://{local_ip}:8501/app/static/epub/{encoded_name}"
     streamlit_local_url = f"http://localhost:8501/app/static/epub/{encoded_name}"
     static_rel_url = f"app/static/epub/{encoded_name}"
@@ -785,6 +754,8 @@ def na_save_and_get_epub_download_info(filename: str, epub_bytes: bytes = None) 
         'output_path': output_path,
         'lan_url': lan_url,
         'local_url': local_url,
+        'opds_url': opds_url,
+        'eink_url': eink_url,
         'streamlit_lan_url': streamlit_lan_url,
         'streamlit_local_url': streamlit_local_url,
         'static_rel_url': static_rel_url,
@@ -797,10 +768,15 @@ def na_save_and_get_epub_download_info(filename: str, epub_bytes: bytes = None) 
 def render_epub_3rd_party_download(info: dict):
     if not info:
         return
-    with st.expander("🌐 Link Tải Trực Tiếp & Cho Thiết Bị Khác (LAN / Kindle / Điện Thoại & QR Code)", expanded=True):
-        st.markdown("Bạn có thể tải trực tiếp file EPUB bằng các đường link dưới đây hoặc quét mã QR từ điện thoại/iPad/máy đọc sách cùng mạng Wifi:")
+    with st.expander("🌐 Link Tải Trực Tiếp & Cho Thiết Bị Khác (KOReader OPDS / LAN / QR Code)", expanded=True):
+        st.markdown("Bạn có thể tải trực tiếp file EPUB bằng các đường link dưới đây, quét mã QR, hoặc add **OPDS Catalog** vào KOReader:")
         c_link, c_qr = st.columns([3, 1])
         with c_link:
+            if info.get('opds_url'):
+                st.markdown("**📚 Thư Viện OPDS cho KOReader (Add 1 lần, tự cập nhật mọi truyện mới):**")
+                st.code(info['opds_url'], language=None)
+            if info.get('eink_url'):
+                st.markdown(f"**📖 Trang Danh Sách E-Ink (Mở trên trình duyệt máy đọc sách):** `{info['eink_url']}`")
             st.markdown(f"**🔗 Link Tải Trực Tiếp (Mạng LAN & Thiết bị cùng Wifi):**")
             st.markdown(f"👉 **[📥 Bấm vào đây để tải trực tiếp file EPUB qua LAN]({info['lan_url']})**")
             st.code(info['lan_url'], language=None)
@@ -820,8 +796,142 @@ def render_epub_3rd_party_download(info: dict):
             st.markdown("**📱 Quét QR Tải Về:**")
             st.image(info['qr_url'], width=140, caption="Quét bằng Điện thoại")
 
+def na_push_epub_to_sync(filename: str, epub_bytes: bytes = None) -> str:
+    """Copy or write an EPUB file into output/epub_sync for Syncthing."""
+    safe_filename = os.path.basename(filename if filename.lower().endswith('.epub') else f"{filename}.epub")
+    sync_dir = os.path.join(BASE_DIR, 'output', 'epub_sync')
+    os.makedirs(sync_dir, exist_ok=True)
+    dest_path = os.path.join(sync_dir, safe_filename)
+    if epub_bytes is not None:
+        with open(dest_path, 'wb') as f:
+            f.write(epub_bytes)
+    else:
+        src_path = os.path.join(BASE_DIR, 'output', 'epub', safe_filename)
+        if os.path.exists(src_path):
+            shutil.copy2(src_path, dest_path)
+    return dest_path
+
+
+def na_load_adb_config() -> dict:
+    cfg_path = os.path.join(BASE_DIR, 'data', 'adb_config.json')
+    default_cfg = {'wifi_ip': '', 'remote_dir': '/sdcard/Books'}
+    if os.path.exists(cfg_path):
+        try:
+            with open(cfg_path, 'r', encoding='utf-8') as f:
+                data = json.load(f)
+            if isinstance(data, dict):
+                default_cfg.update({k: v for k, v in data.items() if v is not None})
+        except Exception:
+            pass
+    return default_cfg
+
+
+def na_save_adb_config(wifi_ip: str = '', remote_dir: str = '/sdcard/Books'):
+    cfg_path = os.path.join(BASE_DIR, 'data', 'adb_config.json')
+    os.makedirs(os.path.dirname(cfg_path), exist_ok=True)
+    with open(cfg_path, 'w', encoding='utf-8') as f:
+        json.dump({'wifi_ip': wifi_ip.strip(), 'remote_dir': (remote_dir or '/sdcard/Books').strip()}, f, ensure_ascii=False, indent=2)
+
+
+def na_find_adb_executable() -> str | None:
+    import glob
+    found = shutil.which('adb')
+    if found:
+        return found
+    local_app = os.environ.get('LOCALAPPDATA', '')
+    candidates = [
+        os.path.join(local_app, 'Microsoft', 'WinGet', 'Links', 'adb.exe'),
+        r'C:\platform-tools\adb.exe',
+        os.path.join(local_app, 'Android', 'Sdk', 'platform-tools', 'adb.exe'),
+    ]
+    candidates.extend(glob.glob(os.path.join(local_app, 'Microsoft', 'WinGet', 'Packages', 'Google.PlatformTools*', 'platform-tools', 'adb.exe')))
+    for c in candidates:
+        if c and os.path.exists(c):
+            return c
+    return None
+
+
+def na_get_adb_connected_devices(adb_exe: str) -> list[str]:
+    import subprocess
+    res = subprocess.run([adb_exe, 'devices'], capture_output=True, text=True, encoding='utf-8', errors='replace', timeout=10)
+    devices = []
+    for line in (res.stdout or '').splitlines()[1:]:
+        parts = line.strip().split()
+        if len(parts) >= 2 and parts[1] == 'device':
+            devices.append(parts[0])
+    return devices
+
+
+def na_send_epub_adb(filename: str, epub_bytes: bytes = None) -> tuple[bool, str]:
+    """Push an EPUB file directly to an Android e-reader via ADB (USB or Wi-Fi)."""
+    import subprocess
+    adb_exe = na_find_adb_executable()
+    if not adb_exe:
+        return False, "Chưa tìm thấy adb.exe. Hãy cài Google.PlatformTools."
+
+    safe_filename = os.path.basename(filename if filename.lower().endswith('.epub') else f"{filename}.epub")
+    epub_dir = os.path.join(BASE_DIR, 'output', 'epub')
+    os.makedirs(epub_dir, exist_ok=True)
+    target_path = os.path.join(epub_dir, safe_filename)
+    if not os.path.exists(target_path) and epub_bytes is not None:
+        with open(target_path, 'wb') as f:
+            f.write(epub_bytes)
+    if not os.path.exists(target_path):
+        return False, f"Không tìm thấy file {safe_filename}"
+
+    cfg = na_load_adb_config()
+    remote_dir = (cfg.get('remote_dir') or '/sdcard/Books').rstrip('/')
+    wifi_ip = (cfg.get('wifi_ip') or '').strip()
+
+    try:
+        devices = na_get_adb_connected_devices(adb_exe)
+        if not devices and wifi_ip:
+            addr = wifi_ip if ':' in wifi_ip else f"{wifi_ip}:5555"
+            subprocess.run([adb_exe, 'connect', addr], capture_output=True, text=True, encoding='utf-8', errors='replace', timeout=10)
+            devices = na_get_adb_connected_devices(adb_exe)
+
+        if not devices:
+            return False, "Chưa có thiết bị ADB nào kết nối. Hãy cắm cáp USB (bật USB Debugging) hoặc nhập IP Wi-Fi ADB trong phần cấu hình."
+
+        dev = devices[0]
+        subprocess.run([adb_exe, '-s', dev, 'shell', 'mkdir', '-p', remote_dir], capture_output=True, text=True, timeout=10)
+        remote_path = f"{remote_dir}/{safe_filename}"
+        push_res = subprocess.run(
+            [adb_exe, '-s', dev, 'push', target_path, remote_path],
+            capture_output=True, text=True, encoding='utf-8', errors='replace', timeout=60
+        )
+        if push_res.returncode == 0:
+            return True, f"Đã đẩy xong `{safe_filename}` vào `{remote_dir}/` trên `{dev}`!"
+        err_msg = (push_res.stderr or push_res.stdout or 'Lỗi adb push').strip()
+        return False, err_msg
+    except Exception as e:
+        return False, str(e)
+
+
+def na_send_epub_bluetooth(filename: str, epub_bytes: bytes = None) -> tuple[bool, str]:
+    """Ensure EPUB exists in output/epub and launch Windows Bluetooth File Transfer (fsquirt -send)."""
+    import subprocess
+    safe_filename = os.path.basename(filename if filename.lower().endswith('.epub') else f"{filename}.epub")
+    epub_dir = os.path.join(BASE_DIR, 'output', 'epub')
+    os.makedirs(epub_dir, exist_ok=True)
+    target_path = os.path.join(epub_dir, safe_filename)
+    if not os.path.exists(target_path) and epub_bytes is not None:
+        with open(target_path, 'wb') as f:
+            f.write(epub_bytes)
+    if os.name != 'nt':
+        return False, "Tính năng fsquirt Bluetooth chỉ hỗ trợ trên Windows."
+    fsquirt_path = os.path.join(os.environ.get('WINDIR', r'C:\Windows'), 'System32', 'fsquirt.exe')
+    if not os.path.exists(fsquirt_path):
+        fsquirt_path = 'fsquirt.exe'
+    try:
+        subprocess.Popen([fsquirt_path, '-send', target_path])
+        return True, target_path
+    except Exception as e:
+        return False, str(e)
+
+
 def render_epub_download_box(filename: str, epub_bytes: bytes, info: dict, key_prefix: str = "epub"):
-    """Hiển thị khối download hoàn chỉnh với nút tải, nút link tải trực tiếp, link có thể click và QR code."""
+    """Hiển thị khối download hoàn chỉnh với nút tải, nút gửi Syncthing, Bluetooth, link LAN và QR code."""
     if not info:
         return
     if not epub_bytes and info.get('bytes'):
@@ -831,8 +941,11 @@ def render_epub_download_box(filename: str, epub_bytes: bytes, info: dict, key_p
     size_mb = len(epub_bytes) / (1024 * 1024)
     lan_url = info.get('lan_url', '')
     local_url = info.get('local_url', '')
+    safe_fname = os.path.basename(filename if filename.lower().endswith('.epub') else f"{filename}.epub")
+    sync_path = os.path.join(BASE_DIR, 'output', 'epub_sync', safe_fname)
+    already_synced = os.path.exists(sync_path)
     
-    c_btn1, c_btn2, c_btn3 = st.columns([1.5, 1, 1])
+    c_btn1, c_btn2, c_btn3, c_btn4, c_btn5, c_btn6 = st.columns([1.25, 1.0, 0.95, 0.85, 0.75, 0.75])
     with c_btn1:
         st.download_button(
             label=f"📥 Tải Về Máy ({size_mb:.2f} MB)",
@@ -844,17 +957,53 @@ def render_epub_download_box(filename: str, epub_bytes: bytes, info: dict, key_p
             key=f"{key_prefix}_dl_btn"
         )
     with c_btn2:
+        sync_label = "🔄 Cập nhật Sync" if already_synced else "📤 Gửi Sync"
+        if st.button(
+            sync_label,
+            key=f"{key_prefix}_sync_btn",
+            help="Chép file EPUB vào output/epub_sync để Syncthing tự đẩy sang máy đọc sách",
+            use_container_width=True,
+        ):
+            saved_sync = na_push_epub_to_sync(safe_fname, epub_bytes)
+            st.toast(f"✅ Đã đẩy vào thư mục Sync: {safe_fname}")
+            st.success(f"✅ Đã đưa vào `output/epub_sync/{safe_fname}` — Syncthing sẽ tự đồng bộ sang máy đọc sách!")
+    with c_btn3:
+        if st.button(
+            "📶 Bluetooth",
+            key=f"{key_prefix}_bt_btn",
+            help="Mở Windows Bluetooth File Transfer và nạp sẵn file EPUB để gửi sang máy đọc sách",
+            use_container_width=True,
+        ):
+            ok_bt, msg_bt = na_send_epub_bluetooth(safe_fname, epub_bytes)
+            if ok_bt:
+                st.toast(f"📶 Đã mở Bluetooth gửi: {safe_fname}", icon="📶")
+            else:
+                st.error(f"❌ Không mở được Bluetooth: {msg_bt}")
+    with c_btn4:
+        if st.button(
+            "📲 ADB",
+            key=f"{key_prefix}_adb_btn",
+            help="Đẩy thẳng file EPUB sang máy đọc sách Android qua ADB (USB hoặc Wi-Fi)",
+            use_container_width=True,
+        ):
+            ok_adb, msg_adb = na_send_epub_adb(safe_fname, epub_bytes)
+            if ok_adb:
+                st.toast(f"📲 {msg_adb}", icon="📲")
+                st.success(f"📲 {msg_adb}")
+            else:
+                st.error(f"❌ ADB: {msg_adb}")
+    with c_btn5:
         if lan_url:
             st.link_button(
-                label="🔗 Link LAN",
+                label="🔗 LAN",
                 url=lan_url,
                 help="Mở link tải trực tiếp qua mạng LAN (hỗ trợ điện thoại, iPad, Kindle cùng Wifi)",
                 use_container_width=True
             )
-    with c_btn3:
+    with c_btn6:
         if local_url:
             st.link_button(
-                label="💻 Localhost",
+                label="💻 Local",
                 url=local_url,
                 help="Mở link tải trực tiếp trên máy hiện tại",
                 use_container_width=True
@@ -1452,6 +1601,7 @@ if is_rin_mode:
         "🏠 Hướng Dẫn Rin Tool",
         "📖 Novel Workflow",
         "🤖 Novel Agent",
+        "💰 Monetize Novel",
         "🎨 Truyện Tranh",
         "✂️ Cắt Ảnh",
         "🎧 Audio Converter",
@@ -1480,7 +1630,8 @@ if is_rin_mode:
         15: "🦉 Howl Team Tracker",
         16: "🔀 Ghép Xen Kẽ Song Ngữ",
         17: "📤 Nộp File Lên Drive",
-        18: "🧹 Xóa Raw"
+        18: "🧹 Xóa Raw",
+        19: "💰 Monetize Novel"
     }
 else:
     MENU_ITEMS = [
@@ -4271,7 +4422,9 @@ if tabs.is_active(9):
             ep_bytes = ep_data[0]
             ep_fname = ep_data[1]
             ep_info = ep_data[2] if len(ep_data) > 2 else na_save_and_get_epub_download_info(ep_fname, ep_bytes)
-            col_dl, col_re = st.columns([1, 1])
+            safe_ep_fname = os.path.basename(ep_fname if ep_fname.lower().endswith('.epub') else f"{ep_fname}.epub")
+            is_card_synced = os.path.exists(os.path.join(BASE_DIR, 'output', 'epub_sync', safe_ep_fname))
+            col_dl, col_re, col_sync = st.columns([1, 1, 1])
             with col_dl:
                 st.download_button("⬇️ Tải Máy", data=ep_bytes, file_name=ep_fname, mime="application/epub+zip", key=f"na_dl_ep_btn_{key_suffix}_{p['slug']}", use_container_width=True)
             with col_re:
@@ -4284,16 +4437,47 @@ if tabs.is_active(9):
                             st.rerun()
                         else:
                             st.warning("Không có chương dịch để xuất EPUB")
+            with col_sync:
+                if st.button(
+                    "🔄 Sync lại" if is_card_synced else "📤 Sync",
+                    key=f"na_sync_ep_{key_suffix}_{p['slug']}",
+                    help="Chép file EPUB vào output/epub_sync để Syncthing tự đẩy sang máy đọc sách",
+                    use_container_width=True
+                ):
+                    na_push_epub_to_sync(safe_ep_fname, ep_bytes)
+                    st.toast(f"✅ Đã đẩy vào thư mục Sync: {safe_ep_fname}", icon="📤")
+                    st.rerun()
             if ep_info:
-                col_l1, col_l2 = st.columns([1, 1])
+                col_l1, col_l2, col_bt, col_adb = st.columns([1, 1, 1.1, 1])
                 with col_l1:
                     st.link_button("🔗 LAN", ep_info.get('lan_url', ''), use_container_width=True, help="Tải trực tiếp qua mạng LAN/Wifi cho điện thoại, iPad, Kindle")
                 with col_l2:
                     st.link_button("💻 Local", ep_info.get('local_url', ''), use_container_width=True, help="Tải trực tiếp trên máy hiện tại")
-                with st.expander("📱 QR & Link Tải", expanded=False):
+                with col_bt:
+                    if st.button("📶 BT", key=f"na_bt_ep_{key_suffix}_{p['slug']}", help="Mở Bluetooth File Transfer để gửi file EPUB sang máy đọc sách", use_container_width=True):
+                        ok_bt, msg_bt = na_send_epub_bluetooth(safe_ep_fname, ep_bytes)
+                        if ok_bt:
+                            st.toast(f"📶 Đã mở Bluetooth gửi: {safe_ep_fname}", icon="📶")
+                        else:
+                            st.error(f"❌ Lỗi Bluetooth: {msg_bt}")
+                with col_adb:
+                    if st.button("📲 ADB", key=f"na_adb_ep_{key_suffix}_{p['slug']}", help="Đẩy thẳng EPUB sang máy đọc sách qua ADB (USB / Wi-Fi)", use_container_width=True):
+                        ok_adb, msg_adb = na_send_epub_adb(safe_ep_fname, ep_bytes)
+                        if ok_adb:
+                            st.toast(f"📲 {msg_adb}", icon="📲")
+                        else:
+                            st.error(f"❌ ADB: {msg_adb}")
+                with st.expander("📱 QR, Link & Cấu hình ADB", expanded=False):
                     st.markdown(f"**LAN Link (Wifi/Mobile):**\n`{ep_info.get('lan_url','')}`")
                     st.markdown(f"**Streamlit Server:**\n`{ep_info.get('streamlit_lan_url','')}`")
                     st.image(ep_info.get('qr_url',''), width=130, caption="Quét bằng Điện thoại")
+                    st.divider()
+                    _adb_cfg = na_load_adb_config()
+                    _adb_ip = st.text_input("IP Wi-Fi ADB (tùy chọn, vd 192.168.1.50:5555):", value=_adb_cfg.get('wifi_ip', ''), key=f"adb_ip_{key_suffix}_{p['slug']}")
+                    _adb_dir = st.text_input("Thư mục lưu trên máy đọc sách:", value=_adb_cfg.get('remote_dir', '/sdcard/Books'), key=f"adb_dir_{key_suffix}_{p['slug']}")
+                    if st.button("💾 Lưu cấu hình ADB", key=f"adb_save_{key_suffix}_{p['slug']}", use_container_width=True):
+                        na_save_adb_config(_adb_ip, _adb_dir)
+                        st.toast("✅ Đã lưu cấu hình ADB!", icon="📲")
         else:
             if st.button("📚 EPUB", key=f"na_gen_ep_{key_suffix}_{p['slug']}", help="Đóng gói và tải nhanh EPUB", use_container_width=True):
                 with st.spinner("Đang đóng gói EPUB..."):
@@ -10542,11 +10726,48 @@ if tabs.is_active(12):
                             ep_mtime = datetime.fromtimestamp(os.path.getmtime(ep_p)).strftime("%d/%m/%Y %H:%M")
                             ep_info_item = na_save_and_get_epub_download_info(ep_file)
                             
-                            c_f1, c_f2, c_f3 = st.columns([5, 2, 2])
+                            c_f1, c_f2, c_f3, c_f4, c_f5, c_f6 = st.columns([3.5, 1.3, 1.0, 1.1, 1.3, 1.2])
+                            sync_item_path = os.path.join(BASE_DIR, 'output', 'epub_sync', ep_file)
+                            is_synced = os.path.exists(sync_item_path)
                             with c_f1:
-                                st.markdown(f"📖 **{ep_file}** ({ep_sz:.2f} MB)")
+                                sync_badge = " · ✅ Đã Sync" if is_synced else ""
+                                st.markdown(f"📖 **{ep_file}** ({ep_sz:.2f} MB){sync_badge}")
                                 st.caption(f"🕒 {ep_mtime} | 🔗 Link: [{ep_info_item['lan_url']}]({ep_info_item['lan_url']})")
                             with c_f2:
+                                if st.button(
+                                    "🔄 Sync lại" if is_synced else "📤 Sync",
+                                    key=f"sync_stored_ep_{idx}",
+                                    use_container_width=True,
+                                    help="Chép sang output/epub_sync cho Syncthing"
+                                ):
+                                    na_push_epub_to_sync(ep_file)
+                                    st.toast(f"✅ Đã đẩy {ep_file} vào thư mục Sync!")
+                                    st.rerun()
+                            with c_f3:
+                                if st.button(
+                                    "📶 BT",
+                                    key=f"bt_stored_ep_{idx}",
+                                    use_container_width=True,
+                                    help="Gửi file EPUB qua Bluetooth (fsquirt)"
+                                ):
+                                    ok_bt, msg_bt = na_send_epub_bluetooth(ep_file)
+                                    if ok_bt:
+                                        st.toast(f"📶 Đã mở Bluetooth gửi: {ep_file}", icon="📶")
+                                    else:
+                                        st.error(f"❌ Lỗi Bluetooth: {msg_bt}")
+                            with c_f4:
+                                if st.button(
+                                    "📲 ADB",
+                                    key=f"adb_stored_ep_{idx}",
+                                    use_container_width=True,
+                                    help="Đẩy thẳng EPUB sang máy đọc sách qua ADB"
+                                ):
+                                    ok_adb, msg_adb = na_send_epub_adb(ep_file)
+                                    if ok_adb:
+                                        st.toast(f"📲 {msg_adb}", icon="📲")
+                                    else:
+                                        st.error(f"❌ ADB: {msg_adb}")
+                            with c_f5:
                                 with open(ep_p, 'rb') as _ff:
                                     st.download_button(
                                         "⬇️ Lưu máy",
@@ -10556,7 +10777,7 @@ if tabs.is_active(12):
                                         key=f"dl_stored_ep_{idx}",
                                         use_container_width=True
                                     )
-                            with c_f3:
+                            with c_f6:
                                 st.link_button("🔗 Link Tải", url=ep_info_item['lan_url'], use_container_width=True)
                             st.markdown("<hr style='margin:4px 0 8px 0; border:none; border-top:1px dashed rgba(0,0,0,0.1);'>", unsafe_allow_html=True)
 
@@ -12438,6 +12659,16 @@ if tabs.is_active(17):
 if tabs.is_active(18):
     with tabs[18]:
         render_clean_raw_tool()
+
+# =================== TAB 19: MONETIZE NOVEL ===================
+if tabs.is_active(19):
+    with tabs[19]:
+        try:
+            from monetize_helper import render_monetize_novel_hub
+        except ImportError:
+            from scripts.monetize_helper import render_monetize_novel_hub
+        render_monetize_novel_hub()
+
 
 
 
