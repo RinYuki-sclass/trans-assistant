@@ -23,7 +23,7 @@ Subagent & Skill chuyên trách hậu kiểm, làm sạch và chuẩn hóa toàn
 ### 1. Nhận diện đúng nhân vật nói (Speaker Attribution)
 - Nhìn hướng đuôi bóng thoại và đối chiếu ngoại hình / văn phong của từng nhân vật:
   - **`[Han Yoojin]`**: Nhân vật chính. Xưng "tôi" - gọi "anh / Sung Hyunjae-ssi", gọi Yoohyun là "em / Yoohyun-ah", gọi Yerim là "nhóc / Yerim-ah".
-  - **`[Han Yoohyun]`**: Em trai Yoojin, Hội trưởng Haeyeon. Gọi Yoojin là **`Hyung`** (BẮT BUỘC giữ `Hyung`, không dịch "anh"), xưng "em".
+  - **`[Han Yoohyun]`**: Em trai Yoojin, Hội trưởng Haeyeon. Xưng "em" – gọi Yoojin là **"anh"**; sử dụng **`Hyung`** linh hoạt ở **đầu hoặc cuối câu như cách gọi tên** (ví dụ: *"Hyung, anh đi đâu thế?"*, *"Không sao đâu, Hyung."*), không thay thế cứng nhắc đại từ chủ ngữ `"anh"` thành `"Hyung"` khi câu gốc không có hoặc khi làm câu thiếu tự nhiên.
   - **`[Sung Hyunjae]`**: Hội trưởng Sesung. Tóc vàng, mắt hổ phách. Xưng "tôi" - gọi Yoojin là "cậu / Han Yoojin-gun". Văn phong điềm đạm, quý tộc (`~하네`, `~하게`, `~할까`, `~군`).
   - **`[Park Yerim]`**: Thợ săn cấp S Haeyeon (nước/băng). **Tự xưng "tôi"** (hoặc "bọn mình"), **TUYỆT ĐỐI KHÔNG dùng "em" hay "cháu"** với Yoojin. Gọi Yoojin là **"chú" hoặc "Ahjussi"** (chỉ khi raw có `아저씨`). **Bỏ hoàn toàn chữ "ạ"** khi nói chuyện với Yoojin.
   - **`[Iwahata Gakuto]`**: Kiếm sĩ cấp S Nhật Bản (Hội Amaterasu). Gọi Park Yerim là **"cô"** (xưng tôi/ta - cô). Yerim gọi Gakuto: *tôi - anh*.

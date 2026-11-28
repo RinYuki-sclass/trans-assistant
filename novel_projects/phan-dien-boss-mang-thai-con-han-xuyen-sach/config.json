@@ -1,0 +1,31 @@
+{
+  "title": "Phản Diện BOSS Mang Thai Con Hắn [Xuyên Sách]",
+  "chinese_title": "反派BOSS怀了他的孩子[穿书]",
+  "author": "Yến Hân Không (晏昕空)",
+  "description": "Nhan Húc Chi xuyên thành bạch liên hoa tiểu thụ yếu đuối trong một bộ tiểu thuyết thiên lôi cẩu huyết. Tranh thủ lúc cốt truyện chưa bắt đầu, y lần lượt tránh xa tên tra công nam chính có thiên phú dị bẩm khiến người ta mang thai cùng dàn nhân vật phụ si tình một, hai, ba.\n\nĐể bảo vệ tiết tháo, y học khắp mười tám ban võ nghệ, khổ luyện thành tài, sơ ý một chút liền luyện thành tuyệt thế cao thủ.\n\nNào ngờ lỡ tay đè đại phản diện trong sách ra ăn sạch! Phản diện BOSS còn mang thai con của y tìm tới tận cửa!\n\nNgay ngày Đại hội Võ lâm, Tuân Tiêu vác bụng bầu đứng trước quần hùng thiên hạ (bao gồm cả nam chính công và dàn nhân vật phụ) chĩa kiếm thẳng mặt Nhan Húc Chi: “Ngươi chọn công bố thiên hạ đi theo ta, hay để ta giết ngươi hoặc tự sát?”\n\nNhan Húc Chi ngơ ngác: Trời ơi, ta căn bản không quen biết ngài mà! Đối tượng xuân phong nhất độ của y rõ ràng chỉ là một tên đồ đệ nấu rượu pháo hôi, sao lại biến thành phản diện BOSS rồi??? Còn mang thai nữa chứ???\n\n- Thể loại: Đam mỹ, Chủ công, Trung võ / Võ hiệp huyền huyễn, Xuyên sách, Song cường, Sinh tử, Hài hước ngọt sủng, 1v1, HE.\n- Cặp đôi chính: Nhan Húc Chi (Công) × Tuân Tiêu (Thụ, Phản diện BOSS).",
+  "slug": "phan-dien-boss-mang-thai-con-han-xuyen-sach",
+  "source_lang": "Chinese",
+  "target_lang": "Vietnamese",
+  "genre": [
+    "Đam mỹ",
+    "Chủ công",
+    "Võ hiệp",
+    "Xuyên sách",
+    "Song cường",
+    "Sinh tử",
+    "Hài hước",
+    "1v1",
+    "HE"
+  ],
+  "raw_links": {
+    "52shuku": "https://www.52shuku.net/chongsheng/hzCt.html"
+  },
+  "style_guide": "Chủ công, trung võ giang hồ, xuyên sách, song cường, sinh tử, hài hước.\n1. Định dạng \\n\\n giữa các đoạn.\n2. Lời thoại “...”.\n3. Trần thuật ngôi 3: Nhan Húc Chi (Công) dùng 'y', Tuân Tiêu (Phản diện BOSS thụ) dùng 'hắn'.\n4. Cấm đá ngôi (mày/tao/ngươi/ta không lọt vào trần thuật ngôi 3).",
+  "confidence_threshold": 0.8,
+  "chunk_size": 20,
+  "created_at": "2026-11-28T22:56:00+07:00",
+  "chapters_count": 63,
+  "is_completed": false,
+  "is_dropped": false,
+  "drop_reason": ""
+}

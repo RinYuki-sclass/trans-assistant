@@ -1,0 +1,14 @@
+{
+  "nhan_huc_chi": {
+    "name_vi": "Nhan Húc Chi",
+    "name_cn": "颜旭之",
+    "role": "Công chính (Xuyên sách, tuyệt thế cao thủ)",
+    "narration_pronoun": "y"
+  },
+  "tuan_tieu": {
+    "name_vi": "Tuân Tiêu",
+    "name_cn": "荀箫",
+    "role": "Thụ chính (Phản diện BOSS, đồ đệ nấu rượu)",
+    "narration_pronoun": "hắn"
+  }
+}

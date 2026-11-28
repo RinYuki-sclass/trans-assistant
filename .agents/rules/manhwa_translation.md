@@ -36,8 +36,8 @@
   - `-양` -> `-yang` (ví dụ: `리에트 양` -> `Liette-yang`).
 
 ## 5. Quy tắc Xưng hô (Pronouns & Nuances)
-- **Từ `형` (Hyung):** Khi Han Yoohyun gọi Han Yoojin là `형`, giữ nguyên là `Hyung` (không dịch thành "anh").
-- **Han Yoojin (YJ) ↔ Han Yoohyun (YH):** Anh – Em (*Yoohyun-ah / em trai của anh*). YH xưng với YJ: Em – Hyung / Anh.
+- **Từ `형` (Hyung) — Dùng linh hoạt như gọi tên:** Khi Han Yoohyun gọi Han Yoojin là `형`, giữ `Hyung` ở **đầu câu hoặc cuối câu như cách gọi tên** (ví dụ: *“Hyung, anh đi đâu thế?”* hoặc *“Em biết rồi, Hyung.”*). Trong câu trần thuật/đại từ chủ ngữ (hoặc khi bản gốc KR không nhắc `형`), vẫn dùng **`anh`** tự nhiên (ví dụ: `어디 가게?` -> *“Anh đi đâu đấy?”* hoặc *“Hyung, anh đi đâu đấy?”*), **không** ép thay chữ `"anh"` giữa câu bằng `"Hyung"` một cách gượng gạo.
+- **Han Yoojin (YJ) ↔ Han Yoohyun (YH):** Anh – Em (*Yoohyun-ah / em trai của anh*). YH xưng với YJ: Em – Anh (kèm gọi `Hyung` ở đầu/cuối câu khi thích hợp).
 - **Sung Hyunjae (HJ) ↔ Han Yoojin (YJ):**
   - HJ gọi YJ: Tôi – Cậu (*Han Yoojin-gun*).
   - YJ gọi HJ: Tôi – Anh (*Sung Hyunjae-ssi / Sungmo-ssi*).
