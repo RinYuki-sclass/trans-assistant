@@ -16,6 +16,6 @@
   "created_at": "2026-11-06T16:15:00+07:00",
   "chapters_count": 50,
   "is_completed": false,
-  "is_dropped": false,
+  "is_dropped": true,
   "drop_reason": ""
 }

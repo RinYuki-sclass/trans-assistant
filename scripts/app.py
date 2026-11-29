@@ -4364,25 +4364,12 @@ if tabs.is_active(9):
                 tr_chs.append((ch, tp))
         if not tr_chs:
             return None
-        from epub_generator import create_epub
-        import re as _re
+        from epub_generator import create_epub, parse_translation_md_for_epub
         epub_ch_list = []
         for ch, tp in tr_chs:
             try:
-                with open(tp, 'r', encoding='utf-8') as _f:
-                    full_md = _f.read()
-                ch_title = f"Chương {ch}"
-                t_match = _re.search(r'^---\s*\ntitle:\s*(.*?)\n---', full_md, _re.MULTILINE)
-                if t_match:
-                    ch_title = t_match.group(1).strip().strip('"\'')
-                body = _re.sub(r'^---[\s\S]*?---\s*', '', full_md, count=1).strip()
-                paras = [p.strip() for p in body.split('\n\n') if p.strip()]
-                epub_ch_list.append({
-                    'title': ch_title,
-                    'paragraphs': paras,
-                    'full_text': body,
-                    'word_count': len(body.split())
-                })
+                meta_p = os.path.join(p_dir, 'chapters', ch, 'meta.json')
+                epub_ch_list.append(parse_translation_md_for_epub(tp, ch, meta_p))
             except Exception:
                 pass
         if not epub_ch_list:
@@ -7461,7 +7448,7 @@ if tabs.is_active(11):
                         if st.button(f"⚡ Đóng Gói {len(na_tr_chs)} Chương Dịch Sang EPUB", key="na_direct_epub_btn", type="primary"):
                             with st.spinner("Đang đóng gói file EPUB..."):
                                 try:
-                                    from epub_generator import create_epub
+                                    from epub_generator import create_epub, parse_translation_md_for_epub
 
                                     # Save updated author or description to config if modified
                                     if na_dir_author.strip() != na_cfg.get('author', '') or na_dir_desc.strip() != na_cfg.get('description', ''):
@@ -7471,24 +7458,10 @@ if tabs.is_active(11):
 
                                     na_crawled_list = []
                                     for ch in na_tr_chs:
-                                        tp = os.path.join(na_chapter_dir(na_proj, ch), 'translation.md')
-                                        with open(tp, 'r', encoding='utf-8') as _f:
-                                            full_md = _f.read()
-
-                                        ch_title = f"Chương {ch}"
-                                        title_match = re.search(r'^---\s*\ntitle:\s*(.*?)\n---', full_md, re.MULTILINE)
-                                        if title_match:
-                                            ch_title = title_match.group(1).strip().strip('"\'')
-
-                                        body = re.sub(r'^---[\s\S]*?---\s*', '', full_md, count=1).strip()
-                                        paras = [p.strip() for p in body.split('\n\n') if p.strip()]
-
-                                        na_crawled_list.append({
-                                            'title': ch_title,
-                                            'paragraphs': paras,
-                                            'full_text': body,
-                                            'word_count': len(body.split())
-                                        })
+                                        ch_dir = na_chapter_dir(na_proj, ch)
+                                        tp = os.path.join(ch_dir, 'translation.md')
+                                        meta_p = os.path.join(ch_dir, 'meta.json')
+                                        na_crawled_list.append(parse_translation_md_for_epub(tp, ch, meta_p))
 
                                     final_desc = na_dir_desc.strip() or f"Truyện dịch AI bởi Novel Agent. Tổng số chương: {len(na_crawled_list)}."
 
@@ -7711,24 +7684,13 @@ if tabs.is_active(11):
                     if st.button("🚀 Đóng Gói File EPUB Ngay", key=f"btn_make_sum_epub_{na_proj}", type="primary"):
                         with st.spinner("Đang đóng gói file EPUB kèm các phần tóm tắt tách biệt..."):
                             try:
-                                from epub_generator import create_epub
+                                from epub_generator import create_epub, parse_translation_md_for_epub
                                 epub_ch_list = []
                                 for ch in tr_chs:
-                                    tp = os.path.join(na_chapter_dir(na_proj, ch), 'translation.md')
-                                    with open(tp, 'r', encoding='utf-8') as _f:
-                                        full_md = _f.read()
-                                    ch_title = f"Chương {ch}"
-                                    t_match = re.search(r'^---\s*\ntitle:\s*(.*?)\n---', full_md, re.MULTILINE)
-                                    if t_match:
-                                        ch_title = t_match.group(1).strip().strip('"\'')
-                                    body = re.sub(r'^---[\s\S]*?---\s*', '', full_md, count=1).strip()
-                                    paras = [p.strip() for p in body.split('\n\n') if p.strip()]
-                                    epub_ch_list.append({
-                                        'title': ch_title,
-                                        'paragraphs': paras,
-                                        'full_text': body,
-                                        'word_count': len(body.split())
-                                    })
+                                    ch_dir = na_chapter_dir(na_proj, ch)
+                                    tp = os.path.join(ch_dir, 'translation.md')
+                                    meta_p = os.path.join(ch_dir, 'meta.json')
+                                    epub_ch_list.append(parse_translation_md_for_epub(tp, ch, meta_p))
 
                                 s_sum_data = na_get_story_summary(na_proj) if sum_ep_inc_story else None
                                 ch_sum_data = []
@@ -10579,26 +10541,13 @@ if tabs.is_active(12):
                                 if not sel_translated_chs:
                                     st.warning("⚠️ Vui lòng chọn ít nhất 1 chương!")
                                 else:
+                                    from epub_generator import parse_translation_md_for_epub
                                     crawled_list = []
                                     for ch in sel_translated_chs:
-                                        tp = os.path.join(na_chapter_dir(sel_na_slug, ch), 'translation.md')
-                                        with open(tp, 'r', encoding='utf-8') as _f:
-                                            full_md = _f.read()
-
-                                        ch_title = f"Chương {ch}"
-                                        title_match = re.search(r'^---\s*\ntitle:\s*(.*?)\n---', full_md, re.MULTILINE)
-                                        if title_match:
-                                            ch_title = title_match.group(1).strip().strip('"\'')
-
-                                        body = re.sub(r'^---[\s\S]*?---\s*', '', full_md, count=1).strip()
-                                        paras = [p.strip() for p in body.split('\n\n') if p.strip()]
-
-                                        crawled_list.append({
-                                            'title': ch_title,
-                                            'paragraphs': paras,
-                                            'full_text': body,
-                                            'word_count': len(body.split())
-                                        })
+                                        ch_dir = na_chapter_dir(sel_na_slug, ch)
+                                        tp = os.path.join(ch_dir, 'translation.md')
+                                        meta_p = os.path.join(ch_dir, 'meta.json')
+                                        crawled_list.append(parse_translation_md_for_epub(tp, ch, meta_p))
                                     st.session_state['epub_crawled_chapters'] = crawled_list
                                     st.session_state['epub_suggested_title'] = na_cfg.get('title', sel_na_slug)
                                     st.success(f"✅ Đã nạp thành công **{len(crawled_list)}** chương bản dịch từ **{na_cfg.get('title', sel_na_slug)}**!")

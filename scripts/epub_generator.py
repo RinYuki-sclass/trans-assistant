@@ -87,6 +87,14 @@ hr.sigil_split {
     margin-top: 1.5em;
     margin-bottom: 0.5em;
 }
+nav ol {
+    list-style-type: none;
+    padding-left: 0;
+    margin: 0.4em 0;
+}
+nav ol li {
+    margin-bottom: 0.45em;
+}
 """
 
 def create_epub(
@@ -176,7 +184,7 @@ def create_epub(
     book.add_item(title_page)
 
     epub_chapters = []
-    spine_items = ["nav", title_page]
+    spine_items = [title_page, "nav"]
 
     # Description / Văn Án Page (if provided)
     if description and description.strip():
@@ -350,7 +358,9 @@ def create_epub(
 
     # Add default NCX and Nav files
     book.add_item(epub.EpubNcx())
-    book.add_item(epub.EpubNav())
+    nav_item = epub.EpubNav()
+    nav_item.add_item(nav_css)
+    book.add_item(nav_item)
 
     book.spine = spine_items
 
@@ -372,3 +382,50 @@ def _escape_html(text: str) -> str:
             .replace('"', "&quot;")
             .replace("'", "&#39;")
     )
+
+
+def parse_translation_md_for_epub(
+    tp: str,
+    ch: str,
+    meta_path: Optional[str] = None
+) -> Dict[str, Union[str, List[str], int]]:
+    """Parse a chapter's translation.md into an EPUB chapter dict with clean title and body."""
+    import json
+    import os
+
+    with open(tp, "r", encoding="utf-8") as f:
+        full_md = f.read()
+
+    ch_title = None
+    t_match = re.search(r'^---\s*\ntitle:\s*(.*?)\n---', full_md, re.MULTILINE)
+    if t_match:
+        ch_title = t_match.group(1).strip().strip('"\'')
+
+    body = re.sub(r'^---[\s\S]*?---\s*', '', full_md, count=1).strip()
+
+    # Extract leading Markdown heading (# Chương 1: ...) and strip it from body
+    heading_match = re.match(r'^#+\s+(.+?)(?:\r?\n)+', body)
+    if heading_match:
+        if not ch_title:
+            ch_title = heading_match.group(1).strip()
+        body = body[heading_match.end():].strip()
+
+    if not ch_title and meta_path and os.path.exists(meta_path):
+        try:
+            with open(meta_path, "r", encoding="utf-8") as mf:
+                meta = json.load(mf)
+            ch_title = (meta.get("title") or "").strip() or None
+        except Exception:
+            pass
+
+    if not ch_title:
+        num_match = re.match(r'^ch_0*(\d+)$', str(ch).strip(), re.IGNORECASE)
+        ch_title = f"Chương {int(num_match.group(1))}" if num_match else f"Chương {ch}"
+
+    paras = [p.strip() for p in body.split("\n\n") if p.strip()]
+    return {
+        "title": ch_title,
+        "paragraphs": paras,
+        "full_text": body,
+        "word_count": len(body.split()),
+    }
