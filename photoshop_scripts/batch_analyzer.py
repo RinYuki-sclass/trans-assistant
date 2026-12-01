@@ -61,9 +61,11 @@ def ensure_comic_text_model():
         return None
 
 
-def detect_tight_text_box(session, img_bgr, query_cx, query_cy):
+def detect_tight_text_box(session, img_bgr, query_cx, query_cy, text_w=150, text_h=60):
     """
     Dùng ComicTextDetector để tìm bounding box ôm sát khối chữ raw gần tâm Text Layer nhất.
+    Kiểm tra ràng buộc khoảng cách & kích thước so với Text Layer để tránh nhảy nhầm sang dòng khác
+    hoặc gộp 2 dòng khác style trên SFX/tranh màu.
     Trả về: (tx1, ty1, tx2, ty2) hoặc None nếu không nhận diện được.
     """
     if session is None or img_bgr is None:
@@ -112,11 +114,19 @@ def detect_tight_text_box(session, img_bgr, query_cx, query_cy):
         best_dist = float("inf")
         best_box = None
 
+        max_dx = max(text_w * 0.65, 80.0)
+        max_dy = max(text_h * 0.65, 50.0)
+        max_bh = max(text_h * 1.75, 95.0)
+
         flat_indices = indices.flatten() if hasattr(indices, 'flatten') else [i[0] if hasattr(i, '__iter__') else i for i in indices]
         for idx in flat_indices:
             bx, by, bw_b, bh_b = boxes[idx]
             bcx = bx + bw_b / 2.0
             bcy = by + bh_b / 2.0
+            if abs(bcx - query_cx) > max_dx or abs(bcy - query_cy) > max_dy:
+                continue
+            if bh_b > max_bh:
+                continue
             d = (bcx - query_cx) ** 2 + (bcy - query_cy) ** 2
             if d < best_dist:
                 best_dist = d
@@ -240,6 +250,9 @@ Output ONLY valid JSON:
             ai_data["outer_glow"]["enabled"] = True
             ai_data["outer_glow"]["color_hex"] = cv_data["outer_glow"]["color_hex"]
             ai_data["outer_glow"]["size_px"] = cv_data["outer_glow"]["size_px"]
+            ai_data["outer_glow"]["opacity_percent"] = cv_data["outer_glow"].get("opacity_percent", 75)
+            if "choke_percent" in cv_data["outer_glow"]:
+                ai_data["outer_glow"]["choke_percent"] = cv_data["outer_glow"]["choke_percent"]
         else:
             ai_data["outer_glow"]["enabled"] = False
 
@@ -312,7 +325,7 @@ def run_batch(working_dir):
         text_h = item.get("text_h", 60)
 
         # 1. DÙNG COMIC-TEXT-DETECTOR TÌM TỌA ĐỘ CHÍNH XÁC CỦA CHỮ GỐC
-        tight_box = detect_tight_text_box(session, img_bgr, query_cx, query_cy)
+        tight_box = detect_tight_text_box(session, img_bgr, query_cx, query_cy, text_w, text_h)
 
         if tight_box is not None:
             tx1, ty1, tx2, ty2 = tight_box

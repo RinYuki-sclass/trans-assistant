@@ -64,6 +64,98 @@ def extrapolate_gradient_stops(t_rgb, b_rgb):
     return top_ext, bot_ext
 
 
+def _extract_sfx_fill(raw_np, core_mask, force_bw_snap=True):
+    """Trích xuất Fill (Solid hoặc Vertical Gradient) từ lõi chữ, loại bỏ viền anti-aliasing."""
+    H, W, _ = raw_np.shape
+    enc_core = cv2.erode(core_mask.astype(np.uint8), np.ones((3, 3), np.uint8)) > 0
+    if enc_core.sum() < 40:
+        enc_core = cv2.erode(core_mask.astype(np.uint8), np.ones((2, 2), np.uint8)) > 0
+    if enc_core.sum() < 15:
+        enc_core = core_mask
+
+    fill_px = raw_np[enc_core]
+    if len(fill_px) == 0:
+        return {"is_gradient": False, "solid_hex": "#000000", "top_hex": "#000000", "bottom_hex": "#000000", "angle": 90}
+
+    y_idx, _ = np.where(enc_core)
+    y_min, y_max = int(y_idx.min()), int(y_idx.max())
+    y_span = max(1, y_max - y_min)
+
+    top_cut = enc_core & (np.arange(H)[:, None] <= y_min + 0.35 * y_span)
+    bot_cut = enc_core & (np.arange(H)[:, None] >= y_max - 0.35 * y_span)
+
+    top_rgb = np.median(raw_np[top_cut], axis=0).astype(int) if top_cut.sum() >= 10 else np.median(fill_px, axis=0).astype(int)
+    bot_rgb = np.median(raw_np[bot_cut], axis=0).astype(int) if bot_cut.sum() >= 10 else np.median(fill_px, axis=0).astype(int)
+    mid_rgb = np.median(fill_px, axis=0).astype(int)
+
+    # Snap near-white / near-black solid fills cleanly
+    if force_bw_snap and np.std(mid_rgb) < 25:
+        if mid_rgb.mean() > 218 and np.std(top_rgb) < 25 and np.std(bot_rgb) < 25 and top_rgb.mean() > 210 and bot_rgb.mean() > 210:
+            return {"is_gradient": False, "solid_hex": "#FFFFFF", "top_hex": "#FFFFFF", "bottom_hex": "#FFFFFF", "angle": 90}
+        if mid_rgb.mean() < 32:
+            return {"is_gradient": False, "solid_hex": "#000000", "top_hex": "#000000", "bottom_hex": "#000000", "angle": 90}
+
+    color_diff = delta_e_simple(top_rgb, bot_rgb)
+    if color_diff > 28 and y_span > 12:
+        t_ext, b_ext = extrapolate_gradient_stops(top_rgb, bot_rgb)
+        return {
+            "is_gradient": True,
+            "solid_hex": to_hex(mid_rgb),
+            "top_hex": to_hex(t_ext),
+            "bottom_hex": to_hex(b_ext),
+            "angle": 90
+        }
+    s_hex = to_hex(mid_rgb)
+    return {"is_gradient": False, "solid_hex": s_hex, "top_hex": s_hex, "bottom_hex": s_hex, "angle": 90}
+
+
+def _analyze_rings_for_glow(raw_np, mask_all, bg_med):
+    """Phân tích các vòng đồng tâm bên ngoài chữ/viền để bắt cả Outer Glow trắng lẫn có màu (hồng, xanh, vàng, đỏ cam)."""
+    kernel = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (3, 3))
+    d = mask_all.astype(np.uint8)
+    ring_rgbs = []
+    ring_des = []
+    for _ in range(1, 10):
+        d_next = cv2.dilate(d, kernel)
+        ring = (d_next > 0) & (d == 0)
+        if ring.sum() > 15:
+            med_rgb = np.median(raw_np[ring], axis=0)
+            ring_rgbs.append(med_rgb)
+            ring_des.append(delta_e_simple(med_rgb, bg_med))
+        d = d_next
+
+    if len(ring_des) < 4:
+        return {"enabled": False, "color_hex": "#FFFFFF", "size_px": 5.0, "opacity_percent": 60}
+
+    peak_de = max(ring_des[:3])
+    tail_de = ring_des[-1]
+    if peak_de > 28.0 and (tail_de < peak_de * 0.85 or ring_des[0] > 42.0):
+        sample_idx = 1 if len(ring_rgbs) > 1 else 0
+        c_sample = ring_rgbs[sample_idx]
+        alpha = 0.65
+        c_unblend = np.clip((c_sample - bg_med * (1.0 - alpha)) / alpha, 0, 255)
+        if np.std(c_unblend) < 30 and c_unblend.mean() > 210:
+            glow_hex = "#FFFFFF"
+        else:
+            glow_hex = to_hex(c_unblend)
+
+        glow_radius = 6.0
+        for i in range(1, len(ring_des)):
+            if ring_des[i] < peak_de * 0.45:
+                glow_radius = float(i + 2)
+                break
+        glow_size = max(4.0, min(12.0, glow_radius))
+        opacity = min(90, max(50, int(45 + peak_de * 0.35)))
+        return {
+            "enabled": True,
+            "color_hex": glow_hex,
+            "size_px": glow_size,
+            "opacity_percent": opacity,
+            "choke_percent": 15
+        }
+    return {"enabled": False, "color_hex": "#FFFFFF", "size_px": 5.0, "opacity_percent": 60}
+
+
 def analyze_with_local_cv(image_path):
     """
     Thuật toán thị giác máy tính cục bộ chuyên biệt cho chữ Manhwa/Webtoon.
@@ -108,10 +200,12 @@ def analyze_with_local_cv(image_path):
     corner_medians = [np.median(c, axis=0) for c in corners]
     bg_color_corners = np.median(corner_medians, axis=0)
     bg_lum_corners = 0.299 * bg_color_corners[0] + 0.587 * bg_color_corners[1] + 0.114 * bg_color_corners[2]
+    bg_sat_corners = float(np.max(bg_color_corners) - np.min(bg_color_corners))
 
-    # Nhận diện Bong bóng thoại sáng hoặc xám:
-    # Nếu 4 góc là nền sáng (> 145), HOẶC nền không phải nền tối (> 100) và có >= 25% diện tích sáng
-    is_speech_bubble = (bg_lum_corners > 145) or (bg_lum_corners > 100 and bright_ratio >= 0.25 and bright_lum > 145)
+    # Nhận diện Bong bóng thoại sáng hoặc xám (chỉ khi nền góc thực sự ít bão hòa màu):
+    is_speech_bubble = (bg_sat_corners < 35) and (
+        (bg_lum_corners > 150) or (bg_lum_corners > 110 and bright_ratio >= 0.35 and bright_lum > 150)
+    )
 
     # =========================================================================
     # PHÂN NHÁNH 1: BONG BÓNG THOẠI SÁNG / NỀN TRẮNG (SPEECH BUBBLE & STYLIZED SFX)
@@ -314,238 +408,176 @@ def analyze_with_local_cv(image_path):
             return result
 
     # =========================================================================
-    # PHÂN NHÁNH 2: NỀN TỐI / TRANH VẼ ARTWORK (ACTION / SFX / HORROR)
+    # PHÂN NHÁNH 2: NỀN TRANH VẼ ARTWORK / SFX MÀU / GLOW ĐA SẮC / HORROR
     # =========================================================================
-    bright_mask = (lum > 140) & (smooth[:,:,0] > 110) & (smooth[:,:,1] > 100) & (smooth[:,:,2] > 100)
+    raw_sat = np.max(raw_np, axis=2).astype(float) - np.min(raw_np, axis=2).astype(float)
+
+    # Ước lượng màu nền từ viền ngoài cùng của crop
+    border = np.zeros((H, W), dtype=bool)
+    b_w = max(2, min(4, min(H, W) // 10))
+    border[:b_w, :] = True
+    border[-b_w:, :] = True
+    border[:, :b_w] = True
+    border[:, -b_w:] = True
+    bg_med = np.median(smooth[border], axis=0)
+    bg_lum = float(0.299 * bg_med[0] + 0.587 * bg_med[1] + 0.114 * bg_med[2])
+
+    # --- STAGE 1: VIỀN TRẮNG SÁNG BAO QUANH RUỘT CHỮ MÀU / TỐI (Action / SFX) ---
+    white_stroke = (np.min(raw_np, axis=2) > 158) & (raw_sat < 65)
     padded_h, padded_w = H + 4, W + 4
     padded = np.zeros((padded_h, padded_w), dtype=np.uint8)
-    padded[2:-2, 2:-2] = bright_mask.astype(np.uint8) * 255
+    padded[2:-2, 2:-2] = white_stroke.astype(np.uint8) * 255
     im_flood = Image.frombytes("L", (padded_w, padded_h), padded.tobytes())
     ImageDraw.floodfill(im_flood, (0, 0), 128, thresh=10)
     flood_arr = np.array(im_flood)[2:-2, 2:-2]
-    enclosed = (flood_arr != 128) & (~bright_mask)
+    enclosed = (flood_arr != 128) & (~white_stroke)
 
-    ratio_enc = enclosed.sum() / max(1, bright_mask.sum())
-    enc_color = np.median(smooth[enclosed], axis=0) if enclosed.any() else bg_color_corners
-    diff_enc_bg = delta_e_simple(enc_color, bg_color_corners)
+    if enclosed.sum() > 60:
+        near_enc = cv2.dilate(enclosed.astype(np.uint8), np.ones((13, 13), np.uint8)) > 0
+        stroke_near = white_stroke & near_enc
+        ratio_enc = enclosed.sum() / max(1, stroke_near.sum())
+        enc_med = np.median(raw_np[enclosed], axis=0)
+        enc_lum = float(0.299 * enc_med[0] + 0.587 * enc_med[1] + 0.114 * enc_med[2])
+        str_med = np.median(raw_np[stroke_near], axis=0) if stroke_near.any() else np.array([255, 255, 255])
+        str_sat = float(np.max(str_med) - np.min(str_med))
 
-    is_true_stroke = (ratio_enc >= 0.30) and (enclosed.sum() > 60) and (diff_enc_bg > 20.0 or bg_lum_corners < 80)
+        if ratio_enc >= 0.28 and enc_lum < 175 and str_sat < 40 and (delta_e_simple(enc_med, bg_med) > 22 or enc_lum < 120):
+            enc_d1 = cv2.dilate(enclosed.astype(np.uint8), np.ones((3, 3), np.uint8)) > 0
+            perim = (enc_d1 & ~enclosed).sum()
+            thick = max(2.0, min(5.5, round(stroke_near.sum() / max(1, perim) * 1.2, 1)))
+            result["fill"] = _extract_sfx_fill(raw_np, enclosed)
+            result["stroke"] = {"enabled": True, "color_hex": "#FFFFFF", "size_px": thick}
+            result["outer_glow"] = _analyze_rings_for_glow(raw_np, enclosed | stroke_near, bg_med)
+            return result
 
-    if is_true_stroke:
-        # === CASE A: VIỀN SÁNG BAO QUANH RUỘT CHỮ (Action / SFX) ===
-        stroke_px = smooth[bright_mask]
-        s_med = np.median(stroke_px, axis=0).astype(int)
-        if np.std(s_med) < 30 and s_med.mean() > 185:
-            stroke_hex = "#FFFFFF"
-        else:
-            stroke_hex = to_hex(s_med)
+    # --- STAGE 2: VIỀN TỐI / NÂU ĐẬM BAO QUANH RUỘT CHỮ SÁNG / VÀNG ---
+    dark_stroke = (raw_lum < 95) & (raw_sat < 95)
+    padded = np.zeros((padded_h, padded_w), dtype=np.uint8)
+    padded[2:-2, 2:-2] = dark_stroke.astype(np.uint8) * 255
+    im_flood = Image.frombytes("L", (padded_w, padded_h), padded.tobytes())
+    ImageDraw.floodfill(im_flood, (0, 0), 128, thresh=10)
+    flood_arr = np.array(im_flood)[2:-2, 2:-2]
+    enclosed_d = (flood_arr != 128) & (~dark_stroke)
 
-        enc_dilated = enclosed.copy()
-        for dy in [-1, 0, 1]:
-            for dx in [-1, 0, 1]:
-                if dy == 0 and dx == 0: continue
-                enc_dilated |= np.roll(np.roll(enclosed, dy, axis=0), dx, axis=1)
-        perim = (enc_dilated & ~enclosed).sum()
-        stroke_thickness = bright_mask.sum() / max(1, perim)
-        stroke_thickness = max(1.5, min(5.5, round(stroke_thickness, 1)))
+    if enclosed_d.sum() > 70:
+        near_enc_d = cv2.dilate(enclosed_d.astype(np.uint8), np.ones((11, 11), np.uint8)) > 0
+        dstroke_near = dark_stroke & near_enc_d
+        ratio_enc_d = enclosed_d.sum() / max(1, dstroke_near.sum())
+        enc_med_d = np.median(raw_np[enclosed_d], axis=0)
+        enc_lum_d = float(0.299 * enc_med_d[0] + 0.587 * enc_med_d[1] + 0.114 * enc_med_d[2])
+        str_med_d = np.median(raw_np[dstroke_near], axis=0) if dstroke_near.any() else np.array([0, 0, 0])
+        str_lum_d = float(0.299 * str_med_d[0] + 0.587 * str_med_d[1] + 0.114 * str_med_d[2])
 
-        result["stroke"] = {
-            "enabled": True,
-            "color_hex": stroke_hex,
-            "size_px": stroke_thickness
-        }
+        if ratio_enc_d >= 0.45 and enc_lum_d > str_lum_d + 40 and delta_e_simple(enc_med_d, bg_med) > 25:
+            enc_d1 = cv2.dilate(enclosed_d.astype(np.uint8), np.ones((3, 3), np.uint8)) > 0
+            perim = (enc_d1 & ~enclosed_d).sum()
+            thick = max(1.5, min(5.0, round(dstroke_near.sum() / max(1, perim), 1)))
+            result["fill"] = _extract_sfx_fill(raw_np, enclosed_d)
+            s_hex = "#000000" if str_lum_d < 30 else to_hex(str_med_d)
+            result["stroke"] = {"enabled": True, "color_hex": s_hex, "size_px": thick}
+            result["outer_glow"] = _analyze_rings_for_glow(raw_np, enclosed_d | dstroke_near, bg_med)
+            return result
 
-        # Co nhẹ enclosed để loại bỏ viền anti-aliasing trắng của stroke khi đo màu ruột chữ
-        enc_core = cv2.erode(enclosed.astype(np.uint8), np.ones((3, 3), np.uint8)) > 0
-        if enc_core.sum() < 50:
-            enc_core = cv2.erode(enclosed.astype(np.uint8), np.ones((2, 2), np.uint8)) > 0
-        if enc_core.sum() < 20:
-            enc_core = enclosed
-
-        fill_px = raw_np[enc_core]
-        y_idx, x_idx = np.where(enc_core)
-        y_min, y_max = y_idx.min(), y_idx.max()
-        y_span = max(1, y_max - y_min)
-
-        top_cut = enc_core & (np.arange(H)[:, None] <= y_min + 0.35 * y_span)
-        bot_cut = enc_core & (np.arange(H)[:, None] >= y_max - 0.35 * y_span)
-
-        top_rgb = np.median(raw_np[top_cut], axis=0).astype(int) if top_cut.any() else np.median(fill_px, axis=0).astype(int)
-        bot_rgb = np.median(raw_np[bot_cut], axis=0).astype(int) if bot_cut.any() else np.median(fill_px, axis=0).astype(int)
-        mid_rgb = np.median(fill_px, axis=0).astype(int)
-
-        color_diff = delta_e_simple(top_rgb, bot_rgb)
-
-        if color_diff > 25 and y_span > 12:
-            result["fill"] = {
-                "is_gradient": True,
-                "solid_hex": to_hex(mid_rgb),
-                "top_hex": to_hex(top_rgb),
-                "bottom_hex": to_hex(bot_rgb),
-                "angle": 90
-            }
-        else:
-            result["fill"] = {
-                "is_gradient": False,
-                "solid_hex": to_hex(mid_rgb),
-                "top_hex": to_hex(mid_rgb),
-                "bottom_hex": to_hex(mid_rgb),
-                "angle": 90
-            }
-
-        glyph_all = bright_mask | enclosed
-        dil = glyph_all.copy()
-        glow_lums = []
-        for r in range(1, 9):
-            prev = dil.copy()
-            for dy in [-1, 0, 1]:
-                for dx in [-1, 0, 1]:
-                    dil |= np.roll(np.roll(dil, dy, axis=0), dx, axis=1)
-            ring = dil & ~prev
-            if ring.any():
-                glow_lums.append(lum[ring].mean())
-
-        if len(glow_lums) >= 4 and glow_lums[0] > bg_lum_corners + 12:
-            glow_radius = 4.0
-            for i in range(1, len(glow_lums)):
-                if glow_lums[i] <= bg_lum_corners + 8:
-                    glow_radius = float(i + 1)
-                    break
-            result["outer_glow"] = {
-                "enabled": True,
-                "color_hex": "#FFFFFF",
-                "size_px": min(8.0, glow_radius),
-                "opacity_percent": min(85, max(35, int((glow_lums[0] - bg_lum_corners) / 1.4)))
-            }
-        return result
-
-    # === CASE B: CHỮ TRẮNG / SÁNG TRÊN NỀN TỐI (Monologue / Dark Scene / Horror) ===
-    if bright_mask.sum() > 60 and bg_lum_corners < 100:
+    # --- CASE B (HORROR / MONOLOGUE): CHỮ TRẮNG LOANG MÁU TRÊN NỀN TỐI TRUNG TÍNH ---
+    bright_mask = (lum > 140) & (smooth[:,:,0] > 110) & (smooth[:,:,1] > 100) & (smooth[:,:,2] > 100)
+    if bright_mask.sum() > 60 and bg_lum_corners < 100 and bg_sat_corners < 40:
         text_px = smooth[bright_mask]
         redness = text_px[:,0].astype(float) - (text_px[:,1].astype(float) + text_px[:,2].astype(float)) / 2.0
         blood_px_mask = (redness > 14) & (text_px[:,0] > 70)
         blood_count = blood_px_mask.sum()
         blood_ratio = blood_count / max(1, len(text_px))
 
-        has_blood_stains = (blood_ratio >= 0.02) or (blood_count > 60)
-
-        if has_blood_stains:
-            result["fill"] = {
-                "is_gradient": False,
-                "solid_hex": "#FFFFFF",
-                "top_hex": "#FFFFFF",
-                "bottom_hex": "#FFFFFF",
-                "angle": 90
-            }
-            result["inner_glow"] = {
-                "enabled": True,
-                "color_hex": "#8E1B1B",
-                "size_px": 3.5,
-                "opacity_percent": 85,
-                "blend_mode": "multiply",
-                "noise_percent": 55
-            }
-            result["inner_shadow"] = {
-                "enabled": True,
-                "color_hex": "#5E1111",
-                "size_px": 4.0,
-                "distance_px": 0.0,
-                "choke_percent": 10,
-                "opacity_percent": 80,
-                "blend_mode": "multiply",
-                "noise_percent": 65
-            }
+        if (blood_ratio >= 0.02) or (blood_count > 60):
+            result["fill"] = {"is_gradient": False, "solid_hex": "#FFFFFF", "top_hex": "#FFFFFF", "bottom_hex": "#FFFFFF", "angle": 90}
+            result["inner_glow"] = {"enabled": True, "color_hex": "#8E1B1B", "size_px": 3.5, "opacity_percent": 85, "blend_mode": "multiply", "noise_percent": 55}
+            result["inner_shadow"] = {"enabled": True, "color_hex": "#5E1111", "size_px": 4.0, "distance_px": 0.0, "choke_percent": 10, "opacity_percent": 80, "blend_mode": "multiply", "noise_percent": 65}
             result["stroke"] = {"enabled": False, "color_hex": "#FFFFFF", "size_px": 2.5}
             result["outer_glow"] = {"enabled": False, "color_hex": "#FFFFFF", "size_px": 5.0, "opacity_percent": 60}
             result["drop_shadow"] = {"enabled": False, "color_hex": "#000000", "distance_px": 4.0, "blur_px": 4.0}
             return result
+
+    # --- STAGE 3: KHÔNG CÓ VIỀN KHÉP KÍN -> BÓC LÕI TRỰC TIẾP + PHÂN TÍCH VÒNG GLOW/STROKE ---
+    inner = np.zeros((H, W), dtype=bool)
+    pad_in = min(3, max(1, min(H, W) // 8))
+    inner[pad_in:-pad_in, pad_in:-pad_in] = True
+    de_bg = np.sqrt(np.sum((raw_np.astype(float) - bg_med[None, None, :])**2, axis=2))
+
+    cand_white = (np.min(raw_np, axis=2) > 175) & (raw_sat < 65) & (de_bg > 45) & inner & (bg_lum < 165)
+    cand_black = (raw_lum < 60) & (raw_sat < 45) & (de_bg > 45) & inner & (bg_lum > 105)
+    cand_bright_core = (raw_lum > 175) & (de_bg > 60) & inner & (bg_lum < 115)
+    cand_color = (de_bg > 50) & (raw_sat > 75) & inner
+
+    white_is_thin_shell = False
+    if cand_white.sum() > 80 and cand_color.sum() > 80:
+        w_eroded = cv2.erode(cand_white.astype(np.uint8), np.ones((3, 3), np.uint8)) > 0
+        if w_eroded.sum() / max(1, cand_white.sum()) < 0.12:
+            white_is_thin_shell = True
+
+    black_is_core = False
+    if cand_black.sum() > 120:
+        bright_halo = (raw_lum > 180) & (de_bg > 35) & inner
+        if cand_white.sum() == 0 and cand_black.sum() >= cand_color.sum() * 0.6:
+            black_is_core = True
+        elif bright_halo.sum() > 60:
+            b_halo = cv2.dilate(cand_black.astype(np.uint8), np.ones((11, 11), np.uint8)) > 0
+            if (bright_halo & b_halo).sum() / max(1, bright_halo.sum()) > 0.45:
+                black_is_core = True
+
+    core_mask = None
+    is_bright_cream_mode = False
+    if black_is_core:
+        core_mask = cand_black
+    elif cand_bright_core.sum() > 80 and cand_white.sum() < cand_bright_core.sum() * 0.5:
+        core_mask = cand_bright_core
+        is_bright_cream_mode = True
+    elif cand_white.sum() > 80 and not white_is_thin_shell and (cand_white.sum() >= cand_color.sum() * 0.45 or (cand_color.any() and np.median(raw_lum[cand_color]) < 115)):
+        core_mask = cand_white
+    elif cand_color.sum() > 80:
+        if white_is_thin_shell:
+            near_w = cv2.dilate(cand_white.astype(np.uint8), np.ones((9, 9), np.uint8)) > 0
+            c_near = cand_color & near_w
+            core_mask = c_near if c_near.sum() > 60 else cand_color
         else:
-            y_idx_b, _ = np.where(bright_mask)
-            yb_min, yb_max = int(y_idx_b.min()), int(y_idx_b.max())
-            yb_span = max(1, yb_max - yb_min)
-            top_b = bright_mask & (np.arange(H)[:, None] <= yb_min + 0.32 * yb_span)
-            bot_b = bright_mask & (np.arange(H)[:, None] >= yb_max - 0.32 * yb_span)
-            t_med = np.median(text_px, axis=0).astype(int)
-            if yb_span > 14 and top_b.sum() >= 15 and bot_b.sum() >= 15:
-                tb_rgb = np.median(raw_np[top_b], axis=0).astype(int)
-                bb_rgb = np.median(raw_np[bot_b], axis=0).astype(int)
-                if delta_e_simple(tb_rgb, bb_rgb) > 25:
-                    top_ext, bot_ext = extrapolate_gradient_stops(tb_rgb, bb_rgb)
-                    result["fill"] = {
-                        "is_gradient": True,
-                        "solid_hex": to_hex(t_med),
-                        "top_hex": to_hex(top_ext),
-                        "bottom_hex": to_hex(bot_ext),
-                        "angle": 90
-                    }
-                    result["stroke"] = {"enabled": False, "color_hex": "#FFFFFF", "size_px": 2.5}
-                    result["outer_glow"] = {"enabled": False, "color_hex": "#FFFFFF", "size_px": 5.0, "opacity_percent": 60}
-                    result["drop_shadow"] = {"enabled": False, "color_hex": "#000000", "distance_px": 4.0, "blur_px": 4.0}
-                    return result
+            core_mask = cand_color
+    elif cand_bright_core.sum() > 60:
+        core_mask = cand_bright_core
+        is_bright_cream_mode = True
 
-            text_hex = "#FFFFFF" if (np.std(t_med) < 30 and t_med.mean() > 180) else to_hex(t_med)
-            result["fill"] = {
-                "is_gradient": False,
-                "solid_hex": text_hex,
-                "top_hex": text_hex,
-                "bottom_hex": text_hex,
-                "angle": 90
-            }
-            result["stroke"] = {"enabled": False, "color_hex": "#FFFFFF", "size_px": 2.5}
-            result["outer_glow"] = {"enabled": False, "color_hex": "#FFFFFF", "size_px": 5.0, "opacity_percent": 60}
-            result["drop_shadow"] = {"enabled": False, "color_hex": "#000000", "distance_px": 4.0, "blur_px": 4.0}
-            return result
+    if core_mask is not None:
+        result["fill"] = _extract_sfx_fill(raw_np, core_mask)
+        kernel = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (3, 3))
+        d = core_mask.astype(np.uint8)
+        ring_rgbs = []
+        ring_des = []
+        for _ in range(1, 9):
+            d_next = cv2.dilate(d, kernel)
+            ring = (d_next > 0) & (d == 0)
+            if ring.sum() > 15:
+                med_r = np.median(raw_np[ring], axis=0)
+                ring_rgbs.append(med_r)
+                ring_des.append(delta_e_simple(med_r, bg_med))
+            d = d_next
 
-    # === CASE C: CHỮ VIỀN ĐEN TRÊN NỀN MÀU / TRANH KHÁC BIỆT ===
-    dark_mask = (lum < 55) & (smooth[:,:,0] < 65) & (smooth[:,:,1] < 65) & (smooth[:,:,2] < 65)
-    padded = np.zeros((padded_h, padded_w), dtype=np.uint8)
-    padded[2:-2, 2:-2] = dark_mask.astype(np.uint8) * 255
-    im_flood = Image.frombytes("L", (padded_w, padded_h), padded.tobytes())
-    ImageDraw.floodfill(im_flood, (0, 0), 128, thresh=10)
-    flood_arr = np.array(im_flood)[2:-2, 2:-2]
-    enclosed_dark = (flood_arr != 128) & (~dark_mask)
+        core_med = np.median(raw_np[core_mask], axis=0)
+        if len(ring_rgbs) >= 5:
+            r1_rgb, r2_rgb = ring_rgbs[1], ring_rgbs[2]
+            r1_de_bg, r5_de_bg = ring_des[1], ring_des[4]
+            r1_de_core = delta_e_simple(r1_rgb, core_med)
+            r1_sat = float(np.max(r1_rgb) - np.min(r1_rgb))
+            r1_lum = float(0.299 * r1_rgb[0] + 0.587 * r1_rgb[1] + 0.114 * r1_rgb[2])
+            r2_sat = float(np.max(r2_rgb) - np.min(r2_rgb))
+            r2_lum = float(0.299 * r2_rgb[0] + 0.587 * r2_rgb[1] + 0.114 * r2_rgb[2])
 
-    enc_color = np.median(smooth[enclosed_dark], axis=0) if enclosed_dark.any() else bg_color_corners
-    diff_enc_bg = delta_e_simple(enc_color, bg_color_corners)
-
-    if enclosed_dark.sum() > 60 and dark_mask.sum() > 150 and diff_enc_bg > 35.0 and bg_lum_corners < 160:
-        stroke_px = smooth[dark_mask]
-        s_med = np.median(stroke_px, axis=0).astype(int)
-        stroke_hex = "#000000" if s_med.mean() < 40 else to_hex(s_med)
-
-        result["stroke"] = {
-            "enabled": True,
-            "color_hex": stroke_hex,
-            "size_px": 2.5
-        }
-        fill_px = raw_np[enclosed_dark]
-        mid_rgb = np.median(fill_px, axis=0).astype(int)
-        yd_idx, _ = np.where(enclosed_dark)
-        yd_min, yd_max = int(yd_idx.min()), int(yd_idx.max())
-        yd_span = max(1, yd_max - yd_min)
-        top_d = enclosed_dark & (np.arange(H)[:, None] <= yd_min + 0.35 * yd_span)
-        bot_d = enclosed_dark & (np.arange(H)[:, None] >= yd_max - 0.35 * yd_span)
-        if yd_span > 12 and top_d.any() and bot_d.any():
-            td_rgb = np.median(raw_np[top_d], axis=0).astype(int)
-            bd_rgb = np.median(raw_np[bot_d], axis=0).astype(int)
-            if delta_e_simple(td_rgb, bd_rgb) > 25:
-                top_ext, bot_ext = extrapolate_gradient_stops(td_rgb, bd_rgb)
-                result["fill"] = {
-                    "is_gradient": True,
-                    "solid_hex": to_hex(mid_rgb),
-                    "top_hex": to_hex(top_ext),
-                    "bottom_hex": to_hex(bot_ext),
-                    "angle": 90
-                }
+            is_white_ring = (not is_bright_cream_mode) and (white_is_thin_shell or (r2_lum > 185 and r2_sat < 55 and delta_e_simple(r2_rgb, core_med) > 45))
+            is_dark_or_sat_ring = (r1_de_bg > 45 and r1_de_core > 50 and r5_de_bg < r1_de_bg * 0.60 and (r1_sat > 85 or r1_lum < 95))
+            if is_white_ring or is_dark_or_sat_ring:
+                s_hex = "#FFFFFF" if is_white_ring else ("#000000" if r1_lum < 30 else to_hex(r1_rgb))
+                result["stroke"] = {"enabled": True, "color_hex": s_hex, "size_px": 2.5}
+                stroke_region = cv2.dilate(core_mask.astype(np.uint8), np.ones((5, 5), np.uint8)) > 0
+                result["outer_glow"] = _analyze_rings_for_glow(raw_np, stroke_region, bg_med)
                 return result
 
-        result["fill"] = {
-            "is_gradient": False,
-            "solid_hex": to_hex(mid_rgb),
-            "top_hex": to_hex(mid_rgb),
-            "bottom_hex": to_hex(mid_rgb),
-            "angle": 90
-        }
+        result["outer_glow"] = _analyze_rings_for_glow(raw_np, core_mask, bg_med)
         return result
 
     # === FALLBACK: TƯƠNG PHẢN ĐỈNH ===

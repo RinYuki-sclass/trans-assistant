@@ -782,7 +782,8 @@ function applyExactVFXStyle(data) {
             glowDesc.putObject(s2t("color"), s2t("RGBColor"), colGlow);
 
             glowDesc.putEnumerated(s2t("glowTechnique"), s2t("matteTechnique"), s2t("softMatte"));
-            glowDesc.putUnitDouble(s2t("chokeMatte"), s2t("percentUnit"), 10);
+            var glowChoke = (glowInfo.choke_percent !== undefined) ? glowInfo.choke_percent : 15;
+            glowDesc.putUnitDouble(s2t("chokeMatte"), s2t("percentUnit"), glowChoke);
             glowDesc.putUnitDouble(s2t("size"), s2t("pixelsUnit"), glowInfo.size_px || 8.0);
             lfxDesc.putObject(s2t("outerGlow"), s2t("outerGlow"), glowDesc);
             effectCount++;
