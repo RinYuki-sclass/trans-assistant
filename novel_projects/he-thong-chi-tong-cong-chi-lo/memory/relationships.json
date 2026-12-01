@@ -1,0 +1,10 @@
+{
+  "relationships": [
+    {
+      "source": "Lâm Tiêu",
+      "target": "Hệ thống quân",
+      "type": "Ký chủ – Hệ thống",
+      "description": "Cặp bài trùng oan gia xuyên qua nhiều thế giới thực hiện nhiệm vụ."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Phi Điển Hình Tính S",
+  "chinese_title": "非典型性S",
+  "author": "Thanh Du (清瑜)",
+  "slug": "phi-dien-hinh-tinh-s",
+  "source_lang": "Chinese",
+  "target_lang": "Vietnamese",
+  "genre": [
+    "Đam mỹ",
+    "Võng du",
+    "Xuyên vào game",
+    "Chủ công",
+    "SM/BDSM",
+    "Điều giáo",
+    "Cao H",
+    "NP (Đa thụ)",
+    "Hài giễu nhại"
+  ],
+  "description": "Giả Bân vốn là một game thủ chuyên nghiệp, vì áp lực cơm áo gạo tiền mà nhận lời thử chơi tựa game điều giáo SM cao H dành cho nữ mang tên S·O·S. Không ngờ sau một tai nạn, hắn xuyên thẳng vào game và trở thành Boss phản diện Pearl Mortis.\n\nĐể sinh tồn và giữ cho cốt truyện không trật bánh quá đà, Giả Bân đành cắn răng sắm vai một tên S lạnh lùng tàn nhẫn, bề ngoài cool ngầu nhưng nội tâm liên tục chửi thầm. Trớ trêu thay, các nhân vật thụ xung quanh (từ M nặng, trung khuyển đến thánh mẫu, quỷ súc) lại cứ tự động lao đầu vào đòi được hắn điều giáo và tìm thấy “hạnh phúc” theo cách rất riêng.",
+  "style_guide": "Chủ công, xuyên game SM/BDSM hài giễu nhại, Cao H, đa thụ.\n1. Định dạng \\n\\n giữa các đoạn văn, giữ nguyên 1:1 số đoạn với bản gốc.\n2. Lời thoại sử dụng ngoặc kép cong “...”.\n3. Giữ sự tương phản sắc nét giữa bề ngoài lạnh lùng tàn nhẫn của Boss Pearl Mortis và nội tâm thổ tào hài hước của Giả Bân.\n4. Khi nhân vật nổi nóng xưng 'tao', bắt buộc gọi đối phương là 'mày'.",
+  "confidence_threshold": 0.8,
+  "chunk_size": 20,
+  "created_at": "2026-12-01T17:10:30",
+  "chapters_count": 0,
+  "is_completed": false,
+  "is_dropped": false
+}

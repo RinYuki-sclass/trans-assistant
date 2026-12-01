@@ -1,0 +1,32 @@
+{
+  "characters": [
+    {
+      "id": "char_uc_chap",
+      "name": "Úc Chấp",
+      "original_name": "郁执",
+      "role": "Công chính (Vệ sĩ Beta, cựu lính đánh thuê Tam Giác Châu)",
+      "pronoun_third_person": "anh",
+      "aliases": [
+        "Daddy"
+      ],
+      "gender": "Nam (Beta)",
+      "status": "Vệ sĩ của Trì Nghiên Tây",
+      "first_appearance": "Chương 1",
+      "description": "Beta sở hữu ngoại hình xinh đẹp sắc sảo nhưng thực chất là cựu lính đánh thuê ở Tam Giác Châu với sức chiến đấu cực khủng. Tính cách lạnh lùng, bá khí, tàn nhẫn, phong thái mỹ nhân phát điên, khinh thường việc Alpha bị bản năng chi phối."
+    },
+    {
+      "id": "char_tri_nghien_tay",
+      "name": "Trì Nghiên Tây",
+      "original_name": "池砚西",
+      "role": "Thụ chính (Đại thiếu gia Alpha nhà họ Trì)",
+      "pronoun_third_person": "cậu",
+      "aliases": [
+        "Thiếu gia họ Trì"
+      ],
+      "gender": "Nam (Alpha)",
+      "status": "Đại thiếu gia nhà họ Trì",
+      "first_appearance": "Chương 1",
+      "description": "Alpha cấp cao, đại thiếu gia nhà họ Trì. Đẹp trai, kiêu chảnh, thể lực tốt nhưng lại bị ám ảnh sâu sắc và có xu hướng phục tùng/biến thái ngầm trước Úc Chấp; ngoài mặt chống đối nhưng thực chất dính người như cún bự."
+    }
+  ]
+}

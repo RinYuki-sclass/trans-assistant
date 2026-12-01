@@ -1,0 +1,32 @@
+{
+  "characters": [
+    {
+      "id": "char_lam_tieu",
+      "name": "Lâm Tiêu",
+      "original_name": "林箫",
+      "role": "Công chính (Tổng công, ký chủ)",
+      "pronoun_third_person": "hắn",
+      "aliases": [
+        "Ký chủ"
+      ],
+      "gender": "Nam",
+      "status": "Ký chủ xuyên nhanh qua các thế giới",
+      "first_appearance": "Chương 1",
+      "description": "Tổng công đại nhân, bề ngoài giả vờ bình thường nhưng thực chất tâm lý cực kỳ bạo tẩu, sẵn sàng đe dọa cả hệ thống."
+    },
+    {
+      "id": "char_he_thong_quan",
+      "name": "Hệ thống quân",
+      "original_name": "系统君",
+      "role": "Hệ thống đồng hành",
+      "pronoun_third_person": "nó",
+      "aliases": [
+        "Hệ thống"
+      ],
+      "gender": "Không xác định",
+      "status": "Đồng hành cùng Lâm Tiêu",
+      "first_appearance": "Chương 1",
+      "description": "Hệ thống hay động kinh, thích lải nhải phun tào và thường xuyên bị ký chủ dọa cho khiếp vía."
+    }
+  ]
+}

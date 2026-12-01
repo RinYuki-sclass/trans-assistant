@@ -1,0 +1,19 @@
+{
+  "characters": [
+    {
+      "id": "char_gia_ban",
+      "name": "Giả Bân",
+      "original_name": "贾斌",
+      "role": "Công chính (Xuyên thành Boss Pearl Mortis trong game S·O·S)",
+      "pronoun_third_person": "hắn",
+      "aliases": [
+        "Pearl Mortis",
+        "Phách Nhĩ·Mạc Đề Tư"
+      ],
+      "gender": "Nam",
+      "status": "Boss trong game S·O·S",
+      "first_appearance": "Chương 1",
+      "description": "Game thủ chuyên nghiệp xuyên không vào tựa game điều giáo SM cao H tên S·O·S. Bề ngoài đóng vai Boss thuộc tính S lạnh lùng tàn nhẫn, nhưng nội tâm lại rất bình thường và liên tục thổ tào hài hước."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Hệ Thống Chi Tổng Công Chi Lộ",
+  "chinese_title": "系统之总攻之路",
+  "author": "Vi Thùy Thường (为谁裳)",
+  "slug": "he-thong-chi-tong-cong-chi-lo",
+  "source_lang": "Chinese",
+  "target_lang": "Vietnamese",
+  "genre": [
+    "Đam mỹ",
+    "Hệ thống",
+    "Xuyên nhanh",
+    "Chủ công",
+    "Tổng công",
+    "Điều giáo",
+    "Cao H",
+    "NP (Đa thụ)"
+  ],
+  "description": "Nhiệm vụ một: Giúp nam chính bị áp (Hiện đại điều giáo).\nNhiệm vụ hai: Cưới sáu người vợ một cách cam tâm tình nguyện. Khi chủ công là một kẻ có bệnh sạch sẽ, kỹ xảo đều siêu đỉnh thì rốt cuộc nên ăn hay không nên ăn đây?! (Thú nhân đại lục).\nNhiệm vụ ba: Điên cuồng dạy dỗ nhi tử...\nNhiệm vụ bốn: Khi một kẻ nhược công xuyên qua lại gặp ngay Vương gia cường thụ?!\n\nHệ thống quân: “Không hoàn thành nhiệm vụ là ngươi tiêu đời đấy nhé, ký chủ.”\nLâm Tiêu nhếch nhẹ khóe môi, từng bước chậm rãi đi tới gần hệ thống quân, thong thả cất giọng: “Để tao cho mày cũng xuống giường không được luôn nhé.”\nHệ thống quân: “Đừng mà! Ký chủ! Đè ép đồng loại là không có tích phân đâu!”\n\nMột bên là hệ thống hay động kinh chuyên phun tào, đồng hành cùng vị tổng công đại nhân thực chất là kẻ giả vờ bình thường cho đến khi bạo tẩu, cùng nhau bắt đầu hành trình xuyên nhanh đầy kịch tính.",
+  "style_guide": "Chủ công, hệ thống, xuyên nhanh, tổng công, Cao H, điều giáo.\n1. Định dạng \\n\\n giữa các đoạn văn, giữ nguyên 1:1 số đoạn với bản gốc.\n2. Lời thoại sử dụng ngoặc kép cong “...”.\n3. Giữ sự đối lập hài hước – sắc bén giữa Lâm Tiêu và Hệ thống quân, đồng thời giữ đúng không khí nặng đô ở các phân cảnh điều giáo/Cao H.\n4. Khi nhân vật nổi nóng xưng 'tao', bắt buộc gọi đối phương là 'mày'.",
+  "confidence_threshold": 0.8,
+  "chunk_size": 20,
+  "created_at": "2026-12-01T18:12:00",
+  "chapters_count": 0,
+  "is_completed": false,
+  "is_dropped": false
+}
