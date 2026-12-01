@@ -58,3 +58,15 @@ flowchart TD
 - **Đợt 2:** Biên dịch liên hoàn **Chương 2 + Chương 3 (`ch_002`, `ch_003`)** — 204 đoạn văn.
 - **Đợt 3:** Biên dịch liên hoàn **Chương 4 + Chương 5 (`ch_004`, `ch_005`)** — 282 đoạn văn.
 - **Đợt 4:** Đóng gói hoàn chỉnh Đơn nguyên 1 xuất file EPUB tải về máy.
+
+---
+
+## 📚 LỘ TRÌNH TOÀN BỘ 4 ĐƠN NGUYÊN (165 CHƯƠNG)
+
+| Đơn nguyên | Phạm vi | Trọng tâm | Số chương | Tiến độ |
+| :--- | :--- | :--- | :---: | :---: |
+| **Đơn nguyên 1: Vệ sĩ Alpha × Tra Alpha thiếu gia** | `ch_001` – `ch_043` | Tiêu Hồi × Tiết Hoài Cẩn (Ch 1–40 chính văn + Ch 41–43 phiên ngoại Trúc mã IF & Hải đảo). | 43 ch | 🔄 Đã xong `ch_005` (1/43) |
+| **Đơn nguyên 2: Em trai × Anh trai kiểm soát** | `ch_044` – `ch_083` | Tống Thính × Tống Biệt (Ch 44–78 chính văn + Ch 79–83 phiên ngoại Tống Biệt tàn phế IF). | 40 ch | ⏳ Chờ dịch |
+| **Đơn nguyên 3: Anh trai sinh đôi giả S trị tra công** | `ch_084` – `ch_130` | Thẩm Trầm bảo vệ em trai, vả mặt và đè bẹp tra công nguyên tác. | 47 ch | ⏳ Chờ dịch |
+| **Đơn nguyên 4: Kẻ bị cắm sừng × Anh trai Mị Ma** | `ch_131` – `ch_165` | Tạ Tranh × Minh Hồi Ý (Ch 131–162 chính văn + Ch 163–165 phiên ngoại). | 35 ch | ⏳ Chờ dịch |
+| **TỔNG CỘNG** | **Ch 1 – Ch 165** | **Toàn bộ 165 chương** | **165 chương** | **1/165 (0.6%)** |

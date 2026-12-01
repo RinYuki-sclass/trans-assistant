@@ -1,0 +1,32 @@
+{
+  "title": "Khi Omega Ở Kèo Trên Alpha",
+  "chinese_title": "Omega攻了Alpha",
+  "author": "Bát Thập Lục Bút (八十六笔)",
+  "description": "Tiểu thuyết tương lai ABO chủ công, cường cường, niên hạ (OxA). Tống Đào là Omega mỹ nhân mạnh mẽ và từng là sát thủ; Tần Tranh là Alpha từng sống chung một mái nhà và được cậu gọi tiếng 'anh' suốt 5 năm. Sau khi Tần Tranh thức tỉnh thể chất Mị Ma mỗi kỳ trăng tròn, hai người tái ngộ và bước vào màn giằng co cực căng thẳng khi Omega lật kèo nằm trên Alpha.",
+  "slug": "khi-omega-o-keo-tren-alpha",
+  "source_lang": "Chinese",
+  "target_lang": "Vietnamese",
+  "genre": [
+    "Đam mỹ",
+    "Chủ công",
+    "ABO",
+    "Tương lai",
+    "Cường cường",
+    "Niên hạ",
+    "OxA",
+    "Sinh tử",
+    "1v1",
+    "HE"
+  ],
+  "raw_links": {
+    "xbanxia": "https://www.xbanxia.cc/books/373141.html"
+  },
+  "style_guide": "Chủ công, tương lai ABO, OxA, niên hạ, cường cường.\n1. Cách nhau đúng 1 dòng trống (\\n\\n).\n2. Ngoặc thoại “...”.\n3. Trần thuật: Tống Đào (công - Omega) xưng 'cậu/hắn', Tần Tranh (thụ - Alpha) xưng 'anh'.",
+  "confidence_threshold": 0.8,
+  "chunk_size": 20,
+  "created_at": "2026-12-01T21:10:00",
+  "chapters_count": 58,
+  "is_completed": false,
+  "is_dropped": false,
+  "drop_reason": ""
+}

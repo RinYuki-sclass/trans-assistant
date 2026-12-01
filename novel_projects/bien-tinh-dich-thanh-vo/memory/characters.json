@@ -1,0 +1,19 @@
+{
+  "project": "bien-tinh-dich-thanh-vo",
+  "characters": [
+    {
+      "name": "Nhậm Nhĩ",
+      "raw": "任尔",
+      "role": "Công chính",
+      "pronoun_3rd": "cậu / hắn",
+      "note": "Cao 1m9, bụi bặm, ngang tàng, niên hạ"
+    },
+    {
+      "name": "Tống Vãn Đình",
+      "raw": "宋晚亭",
+      "role": "Thụ chính",
+      "pronoun_3rd": "anh",
+      "note": "Tổng tài tinh anh mặc vest, bề ngoài cao lãnh nhưng bên trong mềm yếu"
+    }
+  ]
+}

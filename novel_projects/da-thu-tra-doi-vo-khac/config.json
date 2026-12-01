@@ -1,0 +1,32 @@
+{
+  "title": "Đá Thụ Tra, Đổi Vợ Khác",
+  "chinese_title": "踢掉渣受，换个老婆",
+  "author": "Bát Thập Lục Bút (八十六笔)",
+  "description": "Tiểu thuyết hiện đại hào môn chủ công, đổi thụ. Ôn Tự Ngôn bị tai nạn xe và mất trí nhớ, phát hiện bạn đời Dư Mộng Sinh ngoại tình với chính em trai mình. Thay vì đau khổ, Ôn Tự Ngôn dứt khoát đá văng tra thụ, thuận nước đẩy thuyền kết hôn với Dư Tích Từ — người em từng cứu rỗi mình, mở ra cuộc sống mới đầy sảng khoái và ngọt ngào.",
+  "slug": "da-thu-tra-doi-vo-khac",
+  "source_lang": "Chinese",
+  "target_lang": "Vietnamese",
+  "genre": [
+    "Đam mỹ",
+    "Chủ công",
+    "Hiện đại",
+    "Hào môn thế gia",
+    "Giới giải trí",
+    "Đổi thụ",
+    "Cưới trước yêu sau",
+    "Vả mặt",
+    "1v1",
+    "HE"
+  ],
+  "raw_links": {
+    "xbanxia": "https://www.xbanxia.cc/books/232651.html"
+  },
+  "style_guide": "Chủ công, hiện đại hào môn, đổi thụ, vả mặt tra thụ.\n1. Cách nhau đúng 1 dòng trống (\\n\\n).\n2. Ngoặc thoại “...”.\n3. Trần thuật: Ôn Tự Ngôn (công) xưng 'anh/hắn', Dư Tích Từ (thụ) xưng 'cậu', Dư Mộng Sinh (tra thụ) xưng 'cậu ta/gã'.",
+  "confidence_threshold": 0.8,
+  "chunk_size": 20,
+  "created_at": "2026-12-01T21:10:00",
+  "chapters_count": 73,
+  "is_completed": false,
+  "is_dropped": false,
+  "drop_reason": ""
+}

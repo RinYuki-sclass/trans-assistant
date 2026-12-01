@@ -1,0 +1,31 @@
+{
+  "title": "Biến Tình Địch Thành Vợ",
+  "chinese_title": "把情敌变成老婆",
+  "author": "Bát Thập Lục Bút (八十六笔)",
+  "description": "Tiểu thuyết đô thị niên hạ chủ công, cường công × tinh anh thụ. Nhậm Nhĩ – anh chàng bụi bặm cao 1m9 – phải lòng một người như thiên sứ nhưng đụng ngay tình địch là tổng tài Tống Vãn Đình. Suốt ngày đi gây sự với tình địch, Nhậm Nhĩ vô tình phát hiện Tống tổng bề ngoài cao lãnh lại lén lau nước mắt sau lưng người khác, say rượu còn níu áo gọi 'anh ơi' đòi ôm. Cuối cùng Nhậm Nhĩ đổi mục tiêu: đàn ông lớn tuổi thơm thật!",
+  "slug": "bien-tinh-dich-thanh-vo",
+  "source_lang": "Chinese",
+  "target_lang": "Vietnamese",
+  "genre": [
+    "Đam mỹ",
+    "Chủ công",
+    "Hiện đại",
+    "Đô thị",
+    "Niên hạ",
+    "Hoan hỉ oan gia",
+    "Vả mặt",
+    "1v1",
+    "HE"
+  ],
+  "raw_links": {
+    "xbanxia": "https://www.xbanxia.cc/books/240352.html"
+  },
+  "style_guide": "Chủ công, hiện đại đô thị, niên hạ, bụi bặm công x tổng tài tinh anh thụ.\n1. Định dạng \\n\\n giữa các đoạn.\n2. Ngoặc thoại “...”.\n3. Trần thuật: Nhậm Nhĩ (công) xưng 'cậu/gã', Tống Vãn Đình (thụ) xưng 'anh'.",
+  "confidence_threshold": 0.8,
+  "chunk_size": 20,
+  "created_at": "2026-12-01T22:24:22",
+  "chapters_count": 82,
+  "is_completed": false,
+  "is_dropped": false,
+  "drop_reason": ""
+}

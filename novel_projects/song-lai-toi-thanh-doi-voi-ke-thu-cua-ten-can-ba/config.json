@@ -1,0 +1,33 @@
+{
+  "title": "Sống Lại Tôi Thành Đôi Với Kẻ Thù Của Tên Cặn Bã",
+  "chinese_title": "跟渣男的死对头he了[重生]",
+  "author": "Thời Nhân Quả (时因果)",
+  "description": "Tiểu thuyết tinh tế trọng sinh chủ công, cường cường, đổi thụ. Sơ Bạch là cô nhi trên tinh cầu rác được Vực chủ Cảnh Lan nhặt về nâng niu, nhưng cuối cùng bị vứt bỏ thê thảm vì một kẻ thế thân giống mình tám phần. Trọng sinh về năm thứ năm được nhận nuôi, Sơ Bạch dứt khoát rời xa tên tra nam, tình cờ va vào Cận Văn Tu — kẻ thù không đội trời chung âm ngoan, chiếm hữu cực mạnh của Cảnh Lan, rồi cùng nhau đi đến HE.",
+  "slug": "song-lai-toi-thanh-doi-voi-ke-thu-cua-ten-can-ba",
+  "source_lang": "Chinese",
+  "target_lang": "Vietnamese",
+  "genre": [
+    "Đam mỹ",
+    "Chủ công",
+    "Trọng sinh",
+    "Tương lai",
+    "Tinh tế",
+    "Cường cường",
+    "Đổi thụ",
+    "Ngược tra",
+    "Sủng công",
+    "1v1",
+    "HE"
+  ],
+  "raw_links": {
+    "truyenfull_vn": "https://truyenfull.live/song-lai-toi-thanh-doi-voi-ke-thu-can-ba/"
+  },
+  "style_guide": "Chủ công, tinh tế trọng sinh, cường cường, đổi thụ, ngược tra.\n1. Cách nhau đúng 1 dòng trống (\\n\\n).\n2. Ngoặc thoại “...”.\n3. Trần thuật: Sơ Bạch (công) xưng 'cậu/y', Cận Văn Tu (thụ) xưng 'hắn/anh', Cảnh Lan (tra thụ) xưng 'gã'.",
+  "confidence_threshold": 0.8,
+  "chunk_size": 20,
+  "created_at": "2026-12-01T21:10:00",
+  "chapters_count": 104,
+  "is_completed": false,
+  "is_dropped": false,
+  "drop_reason": ""
+}

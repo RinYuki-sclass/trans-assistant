@@ -1,0 +1,19 @@
+{
+  "project": "khi-omega-o-keo-tren-alpha",
+  "characters": [
+    {
+      "name": "Tống Đào",
+      "raw": "宋陶",
+      "role": "Công chính (Omega)",
+      "pronoun_3rd": "cậu / hắn",
+      "note": "Mỹ cường thảm, sát thủ, niên hạ, lật kèo áp đảo Alpha"
+    },
+    {
+      "name": "Tần Tranh",
+      "raw": "秦争",
+      "role": "Thụ chính (Alpha)",
+      "pronoun_3rd": "anh",
+      "note": "Thức tỉnh thể chất Mị Ma, từng là người anh sống chung 5 năm"
+    }
+  ]
+}

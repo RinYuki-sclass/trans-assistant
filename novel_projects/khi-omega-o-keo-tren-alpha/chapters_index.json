@@ -1,0 +1,408 @@
+{
+  "ch_001": {
+    "chapter_number": 1,
+    "title": "第1章",
+    "n_paragraphs": 112,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763148.html"
+  },
+  "ch_002": {
+    "chapter_number": 2,
+    "title": "第2章",
+    "n_paragraphs": 130,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763149.html"
+  },
+  "ch_003": {
+    "chapter_number": 3,
+    "title": "第3章",
+    "n_paragraphs": 140,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763150.html"
+  },
+  "ch_004": {
+    "chapter_number": 4,
+    "title": "第4章",
+    "n_paragraphs": 135,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763151.html"
+  },
+  "ch_005": {
+    "chapter_number": 5,
+    "title": "第5章",
+    "n_paragraphs": 116,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763152.html"
+  },
+  "ch_006": {
+    "chapter_number": 6,
+    "title": "第6章",
+    "n_paragraphs": 100,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763153.html"
+  },
+  "ch_007": {
+    "chapter_number": 7,
+    "title": "第7章",
+    "n_paragraphs": 121,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763154.html"
+  },
+  "ch_008": {
+    "chapter_number": 8,
+    "title": "第8章",
+    "n_paragraphs": 112,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763155.html"
+  },
+  "ch_009": {
+    "chapter_number": 9,
+    "title": "第9章",
+    "n_paragraphs": 124,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763156.html"
+  },
+  "ch_010": {
+    "chapter_number": 10,
+    "title": "第10章",
+    "n_paragraphs": 103,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763157.html"
+  },
+  "ch_011": {
+    "chapter_number": 11,
+    "title": "第11章",
+    "n_paragraphs": 105,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763158.html"
+  },
+  "ch_012": {
+    "chapter_number": 12,
+    "title": "第12章",
+    "n_paragraphs": 96,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763159.html"
+  },
+  "ch_013": {
+    "chapter_number": 13,
+    "title": "第13章",
+    "n_paragraphs": 103,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763160.html"
+  },
+  "ch_014": {
+    "chapter_number": 14,
+    "title": "第14章",
+    "n_paragraphs": 58,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763161.html"
+  },
+  "ch_015": {
+    "chapter_number": 15,
+    "title": "第15章",
+    "n_paragraphs": 97,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763162.html"
+  },
+  "ch_016": {
+    "chapter_number": 16,
+    "title": "第16章",
+    "n_paragraphs": 106,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763163.html"
+  },
+  "ch_017": {
+    "chapter_number": 17,
+    "title": "第17章",
+    "n_paragraphs": 123,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763164.html"
+  },
+  "ch_018": {
+    "chapter_number": 18,
+    "title": "第18章",
+    "n_paragraphs": 100,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763165.html"
+  },
+  "ch_019": {
+    "chapter_number": 19,
+    "title": "第19章",
+    "n_paragraphs": 88,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763166.html"
+  },
+  "ch_020": {
+    "chapter_number": 20,
+    "title": "第20章",
+    "n_paragraphs": 106,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763167.html"
+  },
+  "ch_021": {
+    "chapter_number": 21,
+    "title": "第21章",
+    "n_paragraphs": 110,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763168.html"
+  },
+  "ch_022": {
+    "chapter_number": 22,
+    "title": "第22章",
+    "n_paragraphs": 24,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763169.html"
+  },
+  "ch_023": {
+    "chapter_number": 23,
+    "title": "第23章",
+    "n_paragraphs": 49,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763170.html"
+  },
+  "ch_024": {
+    "chapter_number": 24,
+    "title": "第24章",
+    "n_paragraphs": 322,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763171.html"
+  },
+  "ch_025": {
+    "chapter_number": 25,
+    "title": "第25章",
+    "n_paragraphs": 201,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763172.html"
+  },
+  "ch_026": {
+    "chapter_number": 26,
+    "title": "第26章",
+    "n_paragraphs": 204,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763173.html"
+  },
+  "ch_027": {
+    "chapter_number": 27,
+    "title": "第27章",
+    "n_paragraphs": 183,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763174.html"
+  },
+  "ch_028": {
+    "chapter_number": 28,
+    "title": "第28章",
+    "n_paragraphs": 276,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763175.html"
+  },
+  "ch_029": {
+    "chapter_number": 29,
+    "title": "第29章",
+    "n_paragraphs": 231,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763176.html"
+  },
+  "ch_030": {
+    "chapter_number": 30,
+    "title": "第30章",
+    "n_paragraphs": 201,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763177.html"
+  },
+  "ch_031": {
+    "chapter_number": 31,
+    "title": "第31章",
+    "n_paragraphs": 198,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763178.html"
+  },
+  "ch_032": {
+    "chapter_number": 32,
+    "title": "第32章",
+    "n_paragraphs": 206,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763179.html"
+  },
+  "ch_033": {
+    "chapter_number": 33,
+    "title": "第33章",
+    "n_paragraphs": 176,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763180.html"
+  },
+  "ch_034": {
+    "chapter_number": 34,
+    "title": "第34章",
+    "n_paragraphs": 195,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763181.html"
+  },
+  "ch_035": {
+    "chapter_number": 35,
+    "title": "第35章",
+    "n_paragraphs": 181,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763182.html"
+  },
+  "ch_036": {
+    "chapter_number": 36,
+    "title": "第36章",
+    "n_paragraphs": 226,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763183.html"
+  },
+  "ch_037": {
+    "chapter_number": 37,
+    "title": "第37章",
+    "n_paragraphs": 186,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763184.html"
+  },
+  "ch_038": {
+    "chapter_number": 38,
+    "title": "第38章",
+    "n_paragraphs": 203,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763185.html"
+  },
+  "ch_039": {
+    "chapter_number": 39,
+    "title": "第39章",
+    "n_paragraphs": 218,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763186.html"
+  },
+  "ch_040": {
+    "chapter_number": 40,
+    "title": "第40章",
+    "n_paragraphs": 250,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763187.html"
+  },
+  "ch_041": {
+    "chapter_number": 41,
+    "title": "第41章",
+    "n_paragraphs": 212,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763188.html"
+  },
+  "ch_042": {
+    "chapter_number": 42,
+    "title": "第42章",
+    "n_paragraphs": 180,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763189.html"
+  },
+  "ch_043": {
+    "chapter_number": 43,
+    "title": "第43章",
+    "n_paragraphs": 174,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763190.html"
+  },
+  "ch_044": {
+    "chapter_number": 44,
+    "title": "第44章",
+    "n_paragraphs": 239,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763191.html"
+  },
+  "ch_045": {
+    "chapter_number": 45,
+    "title": "第45章",
+    "n_paragraphs": 198,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763192.html"
+  },
+  "ch_046": {
+    "chapter_number": 46,
+    "title": "第46章",
+    "n_paragraphs": 249,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763193.html"
+  },
+  "ch_047": {
+    "chapter_number": 47,
+    "title": "第47章",
+    "n_paragraphs": 203,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763194.html"
+  },
+  "ch_048": {
+    "chapter_number": 48,
+    "title": "第48章",
+    "n_paragraphs": 222,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763195.html"
+  },
+  "ch_049": {
+    "chapter_number": 49,
+    "title": "第49章",
+    "n_paragraphs": 217,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763196.html"
+  },
+  "ch_050": {
+    "chapter_number": 50,
+    "title": "第50章",
+    "n_paragraphs": 209,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763197.html"
+  },
+  "ch_051": {
+    "chapter_number": 51,
+    "title": "第51章",
+    "n_paragraphs": 194,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/66763198.html"
+  },
+  "ch_052": {
+    "chapter_number": 52,
+    "title": "第52章 番外1:小宋陶和小秦争的2、3事",
+    "n_paragraphs": 128,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/70812268.html"
+  },
+  "ch_053": {
+    "chapter_number": 53,
+    "title": "第53章 番外2:宋陶哥哥和秦争弟弟",
+    "n_paragraphs": 120,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/70812269.html"
+  },
+  "ch_054": {
+    "chapter_number": 54,
+    "title": "第54章 番外3:徒弟不敢頂撞師尊",
+    "n_paragraphs": 255,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/70812270.html"
+  },
+  "ch_055": {
+    "chapter_number": 55,
+    "title": "第55章 番外4:新玩法，大恐龍",
+    "n_paragraphs": 101,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/70812271.html"
+  },
+  "ch_056": {
+    "chapter_number": 56,
+    "title": "第56章 番外5:喪屍宋陶",
+    "n_paragraphs": 104,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/70812272.html"
+  },
+  "ch_057": {
+    "chapter_number": 57,
+    "title": "第57章 番外6:如果不曾分開",
+    "n_paragraphs": 104,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/70812273.html"
+  },
+  "ch_058": {
+    "chapter_number": 58,
+    "title": "第58章 番外7（完）:婚禮（完）",
+    "n_paragraphs": 145,
+    "status": "TRANSLATED",
+    "source_url": "https://www.xbanxia.cc/books/373141/70812274.html"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "project": "song-lai-toi-thanh-doi-voi-ke-thu-cua-ten-can-ba",
+  "characters": [
+    {
+      "name": "Sơ Bạch",
+      "raw": "疏白",
+      "role": "Công chính",
+      "pronoun_3rd": "cậu / y",
+      "note": "Mỹ nhân công cao lãnh, trọng sinh báo thù, dứt khoát bỏ tra nam"
+    },
+    {
+      "name": "Cận Văn Tu",
+      "raw": "靳文修",
+      "role": "Thụ chính mới",
+      "pronoun_3rd": "hắn / anh",
+      "note": "Vực chủ tương lai, kẻ thù của Cảnh Lan, âm ngoan cố chấp nhưng sủng và chiếm hữu Sơ Bạch cực mạnh"
+    },
+    {
+      "name": "Cảnh Lan",
+      "raw": "景澜",
+      "role": "Nguyên thụ / Tra nam",
+      "pronoun_3rd": "gã",
+      "note": "Vực chủ cũ tìm thế thân phụ bạc Sơ Bạch, sau hối hận điên cuồng"
+    }
+  ]
+}

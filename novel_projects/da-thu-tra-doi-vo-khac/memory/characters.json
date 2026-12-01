@@ -1,0 +1,26 @@
+{
+  "project": "da-thu-tra-doi-vo-khac",
+  "characters": [
+    {
+      "name": "Ôn Tự Ngôn",
+      "raw": "温叙言",
+      "role": "Công chính",
+      "pronoun_3rd": "anh / hắn",
+      "note": "Tổng tài hào môn, tỉnh táo, dứt khoát, sau tai nạn thuận thế đá tra thụ"
+    },
+    {
+      "name": "Dư Tích Từ",
+      "raw": "余惜辞",
+      "role": "Thụ chính mới",
+      "pronoun_3rd": "cậu",
+      "note": "Em của tra thụ, từng cứu rỗi Ôn Tự Ngôn, cưới trước yêu sau"
+    },
+    {
+      "name": "Dư Mộng Sinh",
+      "raw": "余梦生",
+      "role": "Nguyên thụ / Tra thụ",
+      "pronoun_3rd": "cậu ta",
+      "note": "Bạn đời cũ ngoại tình, bị đá thẳng tay"
+    }
+  ]
+}

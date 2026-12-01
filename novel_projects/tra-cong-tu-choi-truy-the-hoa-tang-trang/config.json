@@ -1,0 +1,30 @@
+{
+  "title": "Tra Công Từ Chối Truy Thê Hỏa Táng Tràng",
+  "chinese_title": "渣攻拒绝火葬场",
+  "author": "Bát Thập Lục Bút (八十六笔)",
+  "description": "Tiểu thuyết hiện đại chủ công, ngôi 1, dị năng đọc tâm, vả mặt tra thụ. Văn Thời Kinh đẹp trai giàu có, nhận lời thử hẹn hò 1 tháng với Lạc Khả. Khi Lạc Khả mất tích, anh bị thế lực thần bí ép phải đau khổ truy thê. Sau khi đập đầu tỉnh lại, anh nhìn thấy phụ đề suy nghĩ trên đầu mọi người: Lạc Khả đang chờ anh hỏa táng tràng, còn ông chú nhỏ không cùng huyết thống Dư Hàng Bạch lại thầm thích và lén hôn trộm mình. Văn Thời Kinh dứt khoát quay xe đè luôn ông chú nhỏ!",
+  "slug": "tra-cong-tu-choi-truy-the-hoa-tang-trang",
+  "source_lang": "Chinese",
+  "target_lang": "Vietnamese",
+  "genre": [
+    "Đam mỹ",
+    "Chủ công",
+    "Hiện đại",
+    "Dị năng",
+    "Vả mặt",
+    "Sảng văn",
+    "1v1",
+    "HE"
+  ],
+  "raw_links": {
+    "xbanxia": "https://www.xbanxia.cc/books/339301.html"
+  },
+  "style_guide": "Chủ công, hiện đại, ngôi 1 (xưng 'tôi'), sảng văn vả mặt.\n1. Định dạng \\n\\n giữa các đoạn.\n2. Ngoặc thoại “...”.\n3. Văn Thời Kinh (công) xưng 'tôi', gọi Dư Hàng Bạch là 'chú nhỏ / chú'.",
+  "confidence_threshold": 0.8,
+  "chunk_size": 20,
+  "created_at": "2026-12-01T22:24:22",
+  "chapters_count": 47,
+  "is_completed": false,
+  "is_dropped": false,
+  "drop_reason": ""
+}

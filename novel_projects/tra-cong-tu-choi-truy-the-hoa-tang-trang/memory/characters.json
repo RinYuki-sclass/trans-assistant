@@ -1,0 +1,26 @@
+{
+  "project": "tra-cong-tu-choi-truy-the-hoa-tang-trang",
+  "characters": [
+    {
+      "name": "Văn Thời Kinh",
+      "raw": "闻时京",
+      "role": "Công chính",
+      "pronoun_3rd": "tôi / anh",
+      "note": "Giàu đẹp, tỉnh táo, nhìn thấy phụ đề suy nghĩ trên đầu người khác"
+    },
+    {
+      "name": "Dư Hàng Bạch",
+      "raw": "余杭白",
+      "role": "Thụ chính",
+      "pronoun_3rd": "chú / anh",
+      "note": "Chú nhỏ không cùng huyết thống, thầm thích và lén hôn Văn Thời Kinh"
+    },
+    {
+      "name": "Lạc Khả",
+      "raw": "骆可",
+      "role": "Nguyên thụ / Tra thụ",
+      "pronoun_3rd": "cậu ta",
+      "note": "Giả vờ mất tích để ép Văn Thời Kinh truy thê hỏa táng tràng"
+    }
+  ]
+}
