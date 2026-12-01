@@ -1,0 +1,44 @@
+{
+  "characters": [
+    {
+      "id": "char_dam_cham",
+      "name": "Đàm Châm",
+      "original_name": "谈箴",
+      "role": "Công chính (Thanh lãnh mỹ nhân công)",
+      "pronoun_third_person": "cậu",
+      "aliases": [
+        "Tiểu Tuy"
+      ],
+      "gender": "Nam",
+      "status": "Thanh niên hào môn / Công chính",
+      "first_appearance": "Chương 1",
+      "description": "Thanh lãnh mỹ nhân công. Sau khi bắt gặp vị hôn phu Dung Huyền phản bội, cậu dứt khoát đổi đối tượng kết hôn sang Dung Giam — chú nhỏ quyền lực nắm giữ nhà họ Dung."
+    },
+    {
+      "id": "char_dung_giam",
+      "name": "Dung Giam",
+      "original_name": "容缄",
+      "role": "Thụ chính (Người nắm quyền nhà họ Dung, tổng tài bá đạo)",
+      "pronoun_third_person": "anh",
+      "aliases": [
+        "Chú nhỏ"
+      ],
+      "gender": "Nam",
+      "status": "Người nắm quyền nhà họ Dung",
+      "first_appearance": "Chương 1",
+      "description": "Trưởng bối danh nghĩa, chú nhỏ của Dung Huyền và là người nắm quyền thực sự của nhà họ Dung. Trầm tĩnh, quyền thế, có tính chiếm hữu mạnh mẽ với Đàm Châm."
+    },
+    {
+      "id": "char_dung_huyen",
+      "name": "Dung Huyền",
+      "original_name": "容玹",
+      "role": "Pháo hôi (Vị hôn phu cũ)",
+      "pronoun_third_person": "hắn",
+      "aliases": [],
+      "gender": "Nam",
+      "status": "Vị hôn phu cũ của Đàm Châm",
+      "first_appearance": "Chương 1",
+      "description": "Thanh mai trúc mã và vị hôn phu cũ của Đàm Châm, nhưng lại lăng nhăng dây dưa với con nuôi nhà họ Dung."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "relationships": [
+    {
+      "source": "Đàm Châm",
+      "target": "Dung Giam",
+      "type": "Công – Thụ / Cưới trước yêu sau (Đổi thụ)",
+      "description": "Sau khi bị vị hôn phu Dung Huyền phản bội, Đàm Châm đổi sang kết hôn với Dung Giam — chú nhỏ quyền lực nhất của nhà họ Dung."
+    },
+    {
+      "source": "Đàm Châm",
+      "target": "Dung Huyền",
+      "type": "Thanh mai trúc mã / Vị hôn phu cũ (Đã hủy hôn)",
+      "description": "Dung Huyền phản bội Đàm Châm để dây dưa với con nuôi nhà họ Dung và bị đá khỏi cuộc chơi."
+    }
+  ]
+}
