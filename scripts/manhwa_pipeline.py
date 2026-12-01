@@ -23,6 +23,11 @@ from PIL import Image, ImageEnhance
 Image.MAX_IMAGE_PIXELS = None
 from dotenv import load_dotenv
 
+try:
+    from scripts.manhwa_image_processor import get_windows_sort_key
+except ImportError:
+    from manhwa_image_processor import get_windows_sort_key
+
 # Ensure UTF-8 output on Windows
 sys.stdout.reconfigure(encoding='utf-8')
 sys.stderr.reconfigure(encoding='utf-8')
@@ -356,7 +361,54 @@ def run_qc_audit(script_path: str):
             print(f"   • {w}")
 
 
+def sort_script_by_image_order(content: str) -> str:
+    """Sorts '📄 ẢNH: <filename>' blocks in ascending natural filename order."""
+    parts = re.split(r'(^📄 ẢNH:\s*[^\r\n]+)', content, flags=re.MULTILINE)
+    if len(parts) <= 1:
+        return content
+
+    prefix = parts[0].strip()
+    entries: List[Tuple[str, str]] = []
+    for i in range(1, len(parts), 2):
+        header = parts[i].strip()
+        body = parts[i + 1].strip() if i + 1 < len(parts) else ""
+        fname = header.split(":", 1)[1].strip()
+        block = f"{header}\n\n{body}" if body else header
+        entries.append((fname, block))
+
+    entries.sort(key=lambda item: get_windows_sort_key(item[0]))
+    sorted_text = "\n\n\n".join(block for _, block in entries)
+    if prefix:
+        return f"{prefix}\n\n\n{sorted_text}\n"
+    return f"{sorted_text}\n"
+
+
+def sort_script_file(target_path: str) -> bool:
+    """Sorts a script.txt file (or script.txt inside a directory) in-place by ascending image order."""
+    script_path = os.path.join(target_path, "script.txt") if os.path.isdir(target_path) else target_path
+    if not os.path.isfile(script_path):
+        print(f"❌ Script file not found: {script_path}")
+        return False
+
+    with open(script_path, 'r', encoding='utf-8') as f:
+        original = f.read()
+
+    sorted_content = sort_script_by_image_order(original)
+    if sorted_content == original:
+        print(f"✅ Already in ascending image order: {script_path}")
+        return True
+
+    with open(script_path, 'w', encoding='utf-8') as f:
+        f.write(sorted_content)
+    print(f"✅ Sorted script by ascending image order: {script_path}")
+    return True
+
+
 if __name__ == "__main__":
+    if len(sys.argv) >= 3 and sys.argv[1] in ("--sort-script", "--sort"):
+        ok = sort_script_file(sys.argv[2])
+        sys.exit(0 if ok else 1)
+
     ch = sys.argv[1] if len(sys.argv) > 1 else "183"
     raw = sys.argv[2] if len(sys.argv) > 2 else r"C:\Users\thuyn\Downloads\183\raw"
     process_chapter(ch, raw)

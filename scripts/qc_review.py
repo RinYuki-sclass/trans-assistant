@@ -130,7 +130,8 @@ def run_qc():
             f"{vi_chunk_with_nums}"
         )
         
-        report_chunk = generate_with_retry(model='gemini-2.5-flash', contents=prompt_qc, system_instruction="Professional QC Editor. Report using line numbers. Focus on accuracy.")
+        # report_chunk = generate_with_retry(model='gemini-2.5-flash', contents=prompt_qc, system_instruction="Professional QC Editor. Report using line numbers. Focus on accuracy.")
+        report_chunk = generate_with_retry(model='gemini-3.5-flash-lite', contents=prompt_qc, system_instruction="Professional QC Editor. Report using line numbers. Focus on accuracy.")
         if report_chunk and report_chunk.strip():
             full_report.append(report_chunk)
             print(f"[{i+1}/{num_chunks}] Da phat hien loi o phan {i+1}.")
@@ -151,7 +152,8 @@ def run_qc():
             "Return ONLY the list. If nothing new, return an empty string."
         )
         
-        extract_chunk = generate_with_retry(model='gemini-2.5-flash', contents=prompt_extract, system_instruction="Glossary Extractor. Find new names/terms not in glossary.")
+        # extract_chunk = generate_with_retry(model='gemini-2.5-flash', contents=prompt_extract, system_instruction="Glossary Extractor. Find new names/terms not in glossary.")
+        extract_chunk = generate_with_retry(model='gemini-3.5-flash-lite', contents=prompt_extract, system_instruction="Glossary Extractor. Find new names/terms not in glossary.")
         if extract_chunk and extract_chunk.strip():
             new_terms_suggestions.append(extract_chunk.strip())
 

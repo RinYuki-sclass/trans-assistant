@@ -42,7 +42,12 @@ if not api_keys:
 
 print(f"🔑 Đã nạp {len(api_keys)} Gemini API keys.")
 
-MODELS = ['gemini-2.5-flash', 'gemini-2.5-flash-lite', 'gemini-3.1-flash-lite']
+MODELS = [
+    # 'gemini-2.5-flash',
+    'gemini-3.5-flash-lite',
+    'gemini-2.5-flash-lite',
+    'gemini-3.1-flash-lite',
+]
 
 SAFETY_SETTINGS = [
     types.SafetySetting(category="HARM_CATEGORY_HARASSMENT", threshold="BLOCK_NONE"),

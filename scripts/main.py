@@ -103,7 +103,8 @@ def run_pipeline(mode='all'):
                 "If it has a suffix (e.g., 'Yoohyun-ie'), keep it exactly as is.\n"
                 "Output ONLY the translation. No explanations."
             )
-            draft = generate_with_retry(model='gemini-2.5-flash', contents=eng_chunk, system_instruction=sys_draft)
+            # draft = generate_with_retry(model='gemini-2.5-flash', contents=eng_chunk, system_instruction=sys_draft)
+            draft = generate_with_retry(model='gemini-3.5-flash-lite', contents=eng_chunk, system_instruction=sys_draft)
         else:
             # Lấy draft từ file đã có
             draft = "\n\n".join(draft_paragraphs[start:end])
@@ -128,7 +129,8 @@ def run_pipeline(mode='all'):
             f"--- KOREAN SOURCE ---\n{kor_chunk}\n\n"
             f"--- CURRENT TRANSLATION ---\n{draft}"
         )
-        refined = generate_with_retry(model='gemini-2.5-flash', contents=prompt_refine, system_instruction=sys_refine)
+        # refined = generate_with_retry(model='gemini-2.5-flash', contents=prompt_refine, system_instruction=sys_refine)
+        refined = generate_with_retry(model='gemini-3.5-flash-lite', contents=prompt_refine, system_instruction=sys_refine)
         
         # Cleanup any accidental AI chatter (loc bo cac dong nhan xet)
         lines = refined.strip().split('\n')

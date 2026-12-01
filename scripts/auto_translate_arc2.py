@@ -97,7 +97,8 @@ Dưới đây là {len(paragraphs)} đoạn văn tiếng Trung nguyên tác. Hã
                 max_output_tokens=8192
             )
             resp = client.models.generate_content(
-                model='gemini-2.5-flash',
+                # model='gemini-2.5-flash',
+                model='gemini-3.5-flash-lite',
                 contents=user_prompt,
                 config=config
             )

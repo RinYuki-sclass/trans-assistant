@@ -25,6 +25,7 @@ from scripts.manhwa_image_processor import (
     optimize_image_for_api,
     find_smart_cut_y
 )
+from scripts.manhwa_pipeline import sort_script_by_image_order
 
 
 class TestManhwaPipeline(unittest.TestCase):
@@ -135,6 +136,21 @@ class TestManhwaPipeline(unittest.TestCase):
         self.assertIn("[Han Yoojin]", gdoc_script)
         self.assertNotIn("KR: ", gdoc_script)
         self.assertIn("Ma thạch trong ngực tôi,", gdoc_script)
+
+    def test_sort_script_by_image_order(self):
+        unsorted_script = (
+            "📄 ẢNH: 10.jpg\n\n"
+            "[B]\nKR: 십\nMười\n\n"
+            "📄 ẢNH: 2.jpg\n\n"
+            "[A]\nKR: 이\nHai\n\n"
+            "📄 ẢNH: 1.jpg\n\n"
+            "[A]\nKR: 일\nMột\n"
+        )
+        sorted_script = sort_script_by_image_order(unsorted_script)
+        headers = re.findall(r'^📄 ẢNH:\s*(.+)$', sorted_script, flags=re.MULTILINE)
+        self.assertEqual(headers, ["1.jpg", "2.jpg", "10.jpg"])
+        self.assertIn("Một", sorted_script)
+        self.assertIn("Mười", sorted_script)
 
 
 if __name__ == "__main__":

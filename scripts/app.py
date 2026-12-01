@@ -423,7 +423,7 @@ _rpd_lock = get_rpd_lock()
 
 # RPD limits for each model per API key
 RPD_LIMITS = {
-    "gemini-2.5-flash": 1500,
+    # "gemini-2.5-flash": 1500,
     "gemini-3.5-flash": 1500,
     "gemini-3.6-flash": 1500,
     "gemini-3-flash-preview": 1500,
@@ -1037,12 +1037,12 @@ def generate_with_retry(model, contents, system_instruction, status_w=None, retr
     
     # Chuỗi dự phòng thông minh (Waterfall)
     model_chain = [
-        "gemini-2.5-flash",
+        # "gemini-2.5-flash",
+        "gemini-3.5-flash-lite",
         "gemini-2.5-flash-lite",
         "gemini-3.5-flash",
         "gemini-3.6-flash",
         "gemini-3-flash-preview",
-        "gemini-3.5-flash-lite",
         "gemini-3.1-flash-lite",
         "gemini-flash-lite-latest"
     ]
@@ -1386,7 +1386,13 @@ with st.sidebar:
             else:
                 test_model = st.selectbox(
                     "Model dùng để test:",
-                    ["gemini-3.5-flash", "gemini-3.6-flash", "gemini-3.1-flash-lite", "gemini-3.5-flash-lite", "gemini-2.5-flash"],
+                    [
+                        "gemini-3.5-flash",
+                        "gemini-3.6-flash",
+                        "gemini-3.1-flash-lite",
+                        "gemini-3.5-flash-lite",
+                        # "gemini-2.5-flash",
+                    ],
                     key="quick_test_key_model"
                 )
                 if st.button("🧪 Test Tất Cả API Keys", key="run_test_keys_btn", type="primary", use_container_width=True):
@@ -1426,7 +1432,7 @@ with st.sidebar:
                 "gemini-3.5-flash-lite",
                 "gemini-3.1-flash-lite",
                 "gemini-flash-lite-latest",
-                "gemini-2.5-flash",
+                # "gemini-2.5-flash",
                 "gemini-2.5-pro"
             ]
             selected_models = st.multiselect(
@@ -1470,7 +1476,7 @@ with st.sidebar:
 
     # User-facing Model Selection & RPD guide
     model_guide = {
-        "gemini-2.5-flash": "🔍 QC Review / Standard Flash",
+        # "gemini-2.5-flash": "🔍 QC Review / Standard Flash",
         "gemini-3.5-flash": "⚡ Gemini 3.5 Flash",
         "gemini-3.6-flash": "🚀 Gemini 3.6 Flash",
         "gemini-3-flash-preview": "📝 Gemini 3 Flash Preview",
@@ -1875,7 +1881,8 @@ if tabs.is_active(1):
         mode = st.radio("Chế độ:", ["🔄 Dịch mới (Draft+Refine)", "✨ Re-Refine (chỉnh vi_final)"], horizontal=True, key="t_mode")
 
         if st.button("🚀 Bắt đầu dịch", type="primary"):
-            target_model = "gemini-2.5-flash"
+            # target_model = "gemini-2.5-flash"
+            target_model = "gemini-3.5-flash-lite"
             log_action("Dịch Thuật", f"Chế độ: {'Re-Refine' if mode.startswith('✨') else 'Dịch mới'} | EN: {len((eng_text or '').splitlines())} dòng | Model: {target_model}")
 
             if not eng_text.strip() and not kor_text.strip():
@@ -2014,10 +2021,14 @@ if tabs.is_active(2):
 
             qc_model = st.selectbox(
                 "🤖 AI Model (QC):",
-                ["gemini-2.5-flash", "gemini-3.1-flash-lite", "gemini-3.5-flash-lite"],
+                [
+                    # "gemini-2.5-flash",
+                    "gemini-3.5-flash-lite",
+                    "gemini-3.1-flash-lite",
+                ],
                 index=0,
                 key="q_model_sel",
-                help="gemini-2.5-flash (tức 1.5-flash) thường ổn định và ít lỗi token nhất."
+                help="gemini-3.5-flash-lite có nhiều quota và tốc độ phản hồi nhanh."
             )
 
             if st.button("🔍 Chạy QC", type="primary"):
@@ -2561,8 +2572,12 @@ if tabs.is_active(5):
                 c1, c2 = st.columns([2, 1])
                 with c1:
                     target_model = st.selectbox("🤖 AI Model (Truyện tranh):", 
-                                              ["gemini-2.5-flash", "gemini-3.1-flash-lite", "gemini-3.5-flash-lite"], 
-                                              index=0, help="2.5-flash (tức 1.5-flash) thường ổn định và ít lỗi token nhất.")
+                                              [
+                                                  # "gemini-2.5-flash",
+                                                  "gemini-3.5-flash-lite",
+                                                  "gemini-3.1-flash-lite",
+                                              ], 
+                                              index=0, help="gemini-3.5-flash-lite có nhiều quota và tốc độ phản hồi nhanh.")
                 with c2:
                     process_btn = st.button("🚀 Bắt đầu Quét & Dịch", type="primary", use_container_width=True)
 
@@ -4331,7 +4346,8 @@ if tabs.is_active(9):
                 "\"new_glossary\": [{\"original\":\"\",\"translation\":\"\",\"hanviet\":\"\",\"category\":\"\",\"confidence\":0.9}]}"
             )
             prompt_mem = f"=== CHAPTER {chapter_id} TRANSLATION ===\n{translation_text[:3500]}"
-            mem_raw = generate_with_retry("gemini-2.5-flash", prompt_mem, sys_mem, None, retries=2, temp=0.2)
+            # mem_raw = generate_with_retry("gemini-2.5-flash", prompt_mem, sys_mem, None, retries=2, temp=0.2)
+            mem_raw = generate_with_retry("gemini-3.5-flash-lite", prompt_mem, sys_mem, None, retries=2, temp=0.2)
             if mem_raw:
                 new_mem_data = na_safe_parse_json(mem_raw)
                 for nc in new_mem_data.get('new_characters', []):
@@ -4900,7 +4916,8 @@ if tabs.is_active(9):
             'updated_at': now_gmt7().isoformat()
         })
 
-    def na_generate_chapter_summary(slug: str, chapter_id: str, model: str = "gemini-2.5-flash", stat_obj=None) -> str:
+    # def na_generate_chapter_summary(slug: str, chapter_id: str, model: str = "gemini-2.5-flash", stat_obj=None) -> str:
+    def na_generate_chapter_summary(slug: str, chapter_id: str, model: str = "gemini-3.5-flash-lite", stat_obj=None) -> str:
         tr_path = os.path.join(na_chapter_dir(slug, chapter_id), 'translation.md')
         text_content = ""
         if os.path.exists(tr_path):
@@ -4943,7 +4960,8 @@ if tabs.is_active(9):
             return clean_res
         raise RuntimeError("AI không phản hồi tóm tắt chương.")
 
-    def na_generate_story_summary(slug: str, model: str = "gemini-2.5-flash", stat_obj=None) -> str:
+    # def na_generate_story_summary(slug: str, model: str = "gemini-2.5-flash", stat_obj=None) -> str:
+    def na_generate_story_summary(slug: str, model: str = "gemini-3.5-flash-lite", stat_obj=None) -> str:
         cfg = na_load_config(slug)
         title = cfg.get('title', slug)
         author = cfg.get('author', '')
@@ -5055,7 +5073,8 @@ if tabs.is_active(9):
         prompt_rev = "\n\n".join(prompt_rev_parts)
 
         review_result = generate_with_retry(
-            "gemini-2.5-flash", prompt_rev, sys_rev,
+            # "gemini-2.5-flash", prompt_rev, sys_rev,
+            "gemini-3.5-flash-lite", prompt_rev, sys_rev,
             stat_obj, retries=8, temp=0.1
         )
         if review_result:
@@ -5115,7 +5134,8 @@ if tabs.is_active(9):
         prompt_apply = "\n\n".join(prompt_apply_parts)
 
         revised_text = generate_with_retry(
-            "gemini-2.5-flash", prompt_apply, sys_apply,
+            # "gemini-2.5-flash", prompt_apply, sys_apply,
+            "gemini-3.5-flash-lite", prompt_apply, sys_apply,
             stat_obj, retries=8, temp=0.2
         )
         if revised_text:
@@ -6232,7 +6252,8 @@ if tabs.is_active(11):
                                     f"=== KNOWN GLOSSARY ===\n{', '.join(b_ex_t) or 'None'}\n\n"
                                     f"=== CHAPTER TEXT ===\n{b_src_text[:12000]}"
                                 )
-                                b_raw_ana = generate_with_retry("gemini-2.5-flash", b_prompt_ana, sys_ana, ana_status, retries=8, temp=0.2)
+                                # b_raw_ana = generate_with_retry("gemini-2.5-flash", b_prompt_ana, sys_ana, ana_status, retries=8, temp=0.2)
+                                b_raw_ana = generate_with_retry("gemini-3.5-flash-lite", b_prompt_ana, sys_ana, ana_status, retries=8, temp=0.2)
                                 b_ana_path = os.path.join(b_ch_dir, 'analysis.json')
                                 if b_raw_ana:
                                     try:
@@ -6265,7 +6286,8 @@ if tabs.is_active(11):
 
                             ana_status_box = st.status("🔬 AI đang phân tích chương... (10-30 giây)", expanded=True)
                             raw_ana = generate_with_retry(
-                                "gemini-2.5-flash", prompt_ana, sys_ana,
+                                # "gemini-2.5-flash", prompt_ana, sys_ana,
+                                "gemini-3.5-flash-lite", prompt_ana, sys_ana,
                                 ana_status_box, retries=8, temp=0.2
                             )
 
@@ -6799,11 +6821,11 @@ if tabs.is_active(11):
                         target_model_t = st.selectbox(
                             "Engine / Model dịch:",
                             [
-                                "gemini-2.5-flash",
+                                # "gemini-2.5-flash",
+                                "gemini-3.5-flash-lite",
                                 "gemini-3.5-flash",
                                 "gemini-3.6-flash",
                                 "gemini-3-flash-preview",
-                                "gemini-3.5-flash-lite",
                                 "gemini-3.1-flash-lite",
                                 "gemini-flash-lite-latest",
                                 "Google Translate (Free MT - 0 Token)",
@@ -6838,7 +6860,8 @@ if tabs.is_active(11):
                                     "Strictly follow the character names and glossary terms provided.\n"
                                     "Output ONLY the final polished Vietnamese text."
                                 )
-                                model_ref = "gemini-2.5-flash"
+                                # model_ref = "gemini-2.5-flash"
+                                model_ref = "gemini-3.5-flash-lite"
                                 inv = st.session_state.get('invalid_models', set())
                                 if model_ref in inv or (rotator and rotator.is_exhausted(model_ref)):
                                     model_ref = "gemini-3.1-flash-lite"
@@ -7040,7 +7063,8 @@ if tabs.is_active(11):
                                 f"=== TRANSLATION TO REVIEW ===\n{merged_trans[:8000]}"
                             )
                             review_result = generate_with_retry(
-                                "gemini-2.5-flash", prompt_rev, sys_rev,
+                                # "gemini-2.5-flash", prompt_rev, sys_rev,
+                                "gemini-3.5-flash-lite", prompt_rev, sys_rev,
                                 status_t, retries=3, temp=0.1
                             )
                             if review_result:
@@ -7167,7 +7191,8 @@ if tabs.is_active(11):
 
                                 with st.spinner("🧠 AI đang cập nhật memory..."):
                                     mem_raw = generate_with_retry(
-                                        "gemini-2.5-flash", prompt_mem, sys_mem,
+                                        # "gemini-2.5-flash", prompt_mem, sys_mem,
+                                        "gemini-3.5-flash-lite", prompt_mem, sys_mem,
                                         None, retries=3, temp=0.2
                                     )
 
@@ -7528,7 +7553,13 @@ if tabs.is_active(11):
                 with col_st1:
                     sum_model = st.selectbox(
                         "Model AI tóm tắt:",
-                        ["gemini-2.5-flash", "gemini-2.5-pro", "gemini-1.5-flash", "gemini-1.5-pro"],
+                        [
+                            # "gemini-2.5-flash",
+                            "gemini-3.5-flash-lite",
+                            "gemini-2.5-pro",
+                            "gemini-1.5-flash",
+                            "gemini-1.5-pro",
+                        ],
                         key=f"na_sum_model_{na_proj}"
                     )
                 with col_st2:
@@ -8299,7 +8330,8 @@ if tabs.is_active(11):
                                 )
                                 with st.spinner("📊 AI đang tạo Arc Summary..."):
                                     arc_result = generate_with_retry(
-                                        "gemini-2.5-flash", prompt_arc, sys_arc,
+                                        # "gemini-2.5-flash", prompt_arc, sys_arc,
+                                        "gemini-3.5-flash-lite", prompt_arc, sys_arc,
                                         None, retries=3, temp=0.2
                                     )
                                 if arc_result:
@@ -8545,7 +8577,8 @@ if tabs.is_active(10):
                 "Output ONLY valid JSON. No markdown."
             )
             prompt = f"Reason: {reason}\nOriginal Text: {original_text}"
-            raw = generate_with_retry(model='gemini-2.5-flash', contents=prompt, system_instruction=sys_extract, temp=0.0)
+            # raw = generate_with_retry(model='gemini-2.5-flash', contents=prompt, system_instruction=sys_extract, temp=0.0)
+            raw = generate_with_retry(model='gemini-3.5-flash-lite', contents=prompt, system_instruction=sys_extract, temp=0.0)
             if raw and raw.strip():
                 import re
                 json_match = re.search(r'```(?:json)?\s*([\s\S]*?)```', raw)
@@ -8618,10 +8651,14 @@ if tabs.is_active(10):
         with qcd_s3:
             qcd_model = st.selectbox(
                 "🤖 AI Model (QC):",
-                ["gemini-2.5-flash", "gemini-3.1-flash-lite", "gemini-3.5-flash-lite"],
+                [
+                    # "gemini-2.5-flash",
+                    "gemini-3.5-flash-lite",
+                    "gemini-3.1-flash-lite",
+                ],
                 index=0,
                 key="qcd_model_sel",
-                help="gemini-2.5-flash (tức 1.5-flash) thường ổn định và ít lỗi token nhất."
+                help="gemini-3.5-flash-lite có nhiều quota và tốc độ phản hồi nhanh."
             )
 
         # ══════════════════════════════════════════════════════════════
@@ -10132,7 +10169,11 @@ if tabs.is_active(12):
                 with sum_col1:
                     aud_summary_model = st.selectbox(
                         "Model:",
-                        ["gemini-3.1-flash-lite", "gemini-3.5-flash-lite", "gemini-2.5-flash"],
+                        [
+                            "gemini-3.1-flash-lite",
+                            "gemini-3.5-flash-lite",
+                            # "gemini-2.5-flash",
+                        ],
                         key="aud_summary_model",
                     )
                 with sum_col2:
@@ -11197,7 +11238,11 @@ if tabs.is_active(12):
                     with option_col1:
                         batch_summary_model = st.selectbox(
                             "Model:",
-                            ["gemini-3.1-flash-lite", "gemini-3.5-flash-lite", "gemini-2.5-flash"],
+                            [
+                                "gemini-3.1-flash-lite",
+                                "gemini-3.5-flash-lite",
+                                # "gemini-2.5-flash",
+                            ],
                             key="aud_batch_summary_model",
                         )
                     with option_col2:

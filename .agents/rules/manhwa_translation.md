@@ -7,6 +7,8 @@
   KR: <Nội dung tiếng Hàn trên 1 dòng>
   <Nội dung tiếng Việt trên 1 dòng>
   ```
+- **Quy tắc Thứ tự ảnh tăng dần (Ascending Image Order Mandate):**
+  - Các khối `📄 ẢNH: <tên_file>` trong `script.txt` bắt buộc phải được sắp xếp theo **thứ tự tăng dần tự nhiên** (ví dụ: `1.jpg` $\rightarrow$ `2.jpg` $\rightarrow$ `3.jpg` $\rightarrow$ `...` $\rightarrow$ `N.jpg`), tuyệt đối không đảo ngược thứ tự.
 - **Quy tắc gán nhãn người nói (Visual Speaker Attribution):**
   - Nhìn hướng đuôi bong bóng thoại và nhân vật đang nói trong tranh để gán tên tương ứng (ví dụ: `[Han Yoojin]`, `[Han Yoohyun]`, `[Sung Hyunjae]`, `[Park Yerim]`, v.v.).
   - Khung chữ nhật dẫn chuyện, thuyết minh bối cảnh, suy nghĩ độc thoại nền: `[Narrator]` hoặc `[Độc thoại]`.
