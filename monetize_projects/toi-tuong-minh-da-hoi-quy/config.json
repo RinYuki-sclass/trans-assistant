@@ -1,0 +1,51 @@
+{
+  "title": "I Thought I Regressed!",
+  "vi_title": "Tôi Tưởng Mình Đã Hồi Quy!",
+  "korean_title": "회귀할 줄 알았어요!",
+  "author": "Kim Yu-geuk (김유극)",
+  "publisher": "Garam Media Hub ((주)가람미디어허브)",
+  "slug": "toi-tuong-minh-da-hoi-quy",
+  "source_lang": "Korean",
+  "target_lang": "English",
+  "source_site": "RIDI Books (book/4375012075 — 8 Main Episodes + Epilogue, Completed)",
+  "target_platform": "foxaholic.com (or 18.foxaholic.com if R-18) + Ko-fi",
+  "nu_status": "✅ Chưa có bản EN (Độc quyền 100%)",
+  "total_chapters": 8,
+  "total_paragraphs": 2715,
+  "free_chapters_plan": "Split 8 mega-episodes into ~20–24 web chapters (Free Ch 1–8 -> Coin / Ko-fi early access, unlock 2–3c/week)",
+  "revenue_notes": "🆕 Đã khởi tạo khung monetize (meta_en.md, glossary_en.json, RULES.md, PLAN.md). Ch 5 đã có bản EN thô (488 đoạn) chờ de-AI & QC; Ch 1–2 có bản VI; Ch 3–4, 6–8 là raw KR.",
+  "tags": [
+    "Comedy",
+    "Fantasy",
+    "Romance",
+    "Yaoi",
+    "BL",
+    "Western Fantasy",
+    "Transmigration",
+    "Time Loop",
+    "Regression",
+    "Age Gap",
+    "Crybaby Gong",
+    "Older Shou",
+    "Sub-Gong to Main Gong",
+    "Main Gong to Shou",
+    "Magic",
+    "Nobles",
+    "Marriage of Convenience",
+    "1v1",
+    "Happy Ending"
+  ],
+  "protagonists": {
+    "gong": "Liam Carter (리암 카터 — 20, Transmigrated Sub-Gong, Crybaby Clingy Mage Gong)",
+    "shou": "Kayden Amir (케이든 아미르 — 32, Original Main Gong turned Shou, Calm & Dotingly Possessive Grand Duke)"
+  },
+  "description": "[Crybaby Clingy Younger Mage Gong × Calm, Dotingly Possessive Older Grand Duke Shou]\n\n\"But... tomorrow I'm going to regress back to the past anyway.\"\n\nTransmigrated into a fantasy novel as the second male lead (sub-top), Liam Carter has been trapped in an endless time loop: every time the original main couple breaks up, the world resets. After surviving forty-two agonizing regressions, their romance falls apart yet again. Exhausted and convinced another reset is hours away, Liam impulsively confesses to the man he has secretly admired—Grand Duke Kayden Amir, the original main top—and spends one wild night together.\n\nExcept when morning comes... the regression doesn't happen?!\n\nPanicking over having slept with the Grand Duke and bolted, Liam packs his bags to flee, only to be cornered and hauled back to the ducal estate. Bracing himself for execution, Liam is blindsided when Kayden calmly proposes marriage instead. Still dazed, Liam blurts out yes on the spot.\n\nWhat follows is a chaotic, heartwarming romantic comedy of a newlywed mage desperately trying to be a good husband—while accidentally causing endless trouble—and a composed Grand Duke who finds himself hopelessly wrapped around his troublesome young groom's finger.",
+  "style_guide": "Witty, expressive Western Fantasy BL romantic comedy English prose. Zero narrative em-dashes (—). 1:1 paragraph alignment with double newline (\\n\\n). Strictly follow glossary_en.json locked character names (Kayden, NOT Cayden/Caden) and Western fantasy terms.",
+  "raw_links": {
+    "ridi": "https://ridibooks.com/books/4375012075",
+    "cover": "https://img.ridicdn.net/cover/4375012075/xxlarge"
+  },
+  "created_at": "2026-12-03T13:30:00+07:00",
+  "is_completed": false,
+  "is_dropped": false
+}

@@ -1,0 +1,34 @@
+{
+  "characters": [
+    {
+      "id": "char_doan_xuan_thuy",
+      "name": "Đoạn Xuân Thủy",
+      "original_name": "段春水",
+      "role": "Thụ chính (Đội trưởng Cục Quản lý Khủng hoảng Tiểu thuyết)",
+      "pronoun_third_person": "anh / cậu",
+      "aliases": [
+        "Đội trưởng Đoạn",
+        "Khắc tinh của nhân vật chính",
+        "Hoa khôi của Cục"
+      ],
+      "gender": "Nam",
+      "status": "Hoạt động",
+      "first_appearance": "Chương 1",
+      "description": "Thụ mặt lạnh hơi vạn nhân mê, đội trưởng kỳ cựu của Cục Quản lý Khủng hoảng Tiểu thuyết, chuyên xử lý các nhân vật chính tiểu thuyết xâm nhập hiện thực."
+    },
+    {
+      "id": "char_tan_vu_hanh",
+      "name": "Tần Vũ Hành",
+      "original_name": "秦禹行",
+      "role": "Công chính",
+      "pronoun_third_person": "hắn / anh",
+      "aliases": [
+        "Mộ Dung Thanh"
+      ],
+      "gender": "Nam",
+      "status": "Hoạt động",
+      "first_appearance": "Chương 1",
+      "description": "Công vương giả, ý thức cạnh tranh nam tính cao, hai mặt."
+    }
+  ]
+}

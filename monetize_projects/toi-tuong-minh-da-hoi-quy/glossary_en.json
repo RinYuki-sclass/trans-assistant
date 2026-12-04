@@ -1,0 +1,59 @@
+{
+  "project": "toi-tuong-minh-da-hoi-quy",
+  "english_title": "I Thought I Regressed!",
+  "korean_title": "회귀할 줄 알았어요!",
+  "author": "Kim Yu-geuk (김유극)",
+  "characters": [
+    {
+      "kr": "리암 카터",
+      "en": "Liam Carter",
+      "role": "Main Gong",
+      "notes": "20 years old. Black-haired, blue-eyed Magic Tower mage. Transmigrated sub-top stuck in 42 regressions. Crybaby, clingy, chaotic younger husband."
+    },
+    {
+      "kr": "케이든 아미르",
+      "en": "Kayden Amir",
+      "role": "Main Shou",
+      "notes": "32 years old. Blonde-haired, red-eyed Grand Duke of the Empire. Original main top turned shou. LOCKED spelling: Kayden (NEVER Cayden or Caden)."
+    },
+    {
+      "kr": "라비 플레어",
+      "en": "Ravi Flair",
+      "role": "Supporting",
+      "notes": "26 years old. Original main shou, upright investigator. 6 years older than Liam, 6 years younger than Kayden."
+    },
+    {
+      "kr": "빅터 밀쉘",
+      "en": "Victor Michel",
+      "role": "Supporting",
+      "notes": "Noble who sends Liam a blue letter requesting a meeting (Ch. 6)."
+    },
+    {
+      "kr": "아비가일 공주",
+      "en": "Princess Abigail",
+      "role": "Supporting",
+      "notes": "Imperial Princess for whom Kayden writes a letter of recommendation (Ch. 6)."
+    }
+  ],
+  "terms": {
+    "회귀": "regression / regress",
+    "공작": "Duke",
+    "대공": "Grand Duke",
+    "공작님": "Your Grace / Duke",
+    "아미르 공작가": "House Amir / the Amir Duchy",
+    "마탑": "Magic Tower",
+    "마법사": "mage / sorcerer",
+    "탐색 마법": "detection magic / tracking spell",
+    "스투라티아 평야": "Sturatia Plains",
+    "트리뷸라": "Tribula",
+    "골드": "gold / gold coins",
+    "원작": "the original novel / the original story",
+    "서브공": "second male lead / sub-top",
+    "메인공": "main top / original male lead"
+  },
+  "forbidden_variants": {
+    "Kayden": ["Cayden", "Caden", "Kaiden"],
+    "Liam Carter": ["Riam", "Liam Karter"],
+    "Ravi Flair": ["Rabi", "Labi", "Ravi Flare"]
+  }
+}
