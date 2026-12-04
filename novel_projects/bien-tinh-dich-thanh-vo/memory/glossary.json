@@ -1,4 +1,45 @@
 {
   "project": "bien-tinh-dich-thanh-vo",
-  "terms": {}
+  "terms": {
+    "破亭子": {
+      "translation": "tên Đình rách",
+      "note": "Biệt danh Nhậm Nhĩ gọi thầm Tống Vãn Đình",
+      "confirmed": true
+    },
+    "宋小公舉": {
+      "translation": "tiểu công chúa họ Tống",
+      "note": "Biệt danh Nhậm Nhĩ trêu Tống Vãn Đình lúc say",
+      "confirmed": true
+    },
+    "袜夹": {
+      "translation": "kẹp tất",
+      "note": "Phụ kiện Tống Vãn Đình đeo dưới quần tây",
+      "confirmed": true
+    },
+    "衬衫夹": {
+      "translation": "kẹp sơ mi / đai kẹp áo sơ mi",
+      "note": "Phụ kiện giữ áo sơ mi của Tống Vãn Đình",
+      "confirmed": true
+    },
+    "恶犬": {
+      "translation": "chó điên",
+      "note": "Danh hiệu của Nhậm Nhĩ dưới trướng Lý Long",
+      "confirmed": true
+    },
+    "晋城": {
+      "translation": "Tấn Thành",
+      "note": "Thành phố bối cảnh chính",
+      "confirmed": true
+    },
+    "观海公路": {
+      "translation": "Đường Quan Hải",
+      "note": "Tuyến đường nơi xe Tống Vãn Đình bị xịt lốp",
+      "confirmed": true
+    },
+    "吃百家饭": {
+      "translation": "ăn cơm trăm nhà",
+      "note": "Hoàn cảnh lớn lên của Nhậm Nhĩ",
+      "confirmed": true
+    }
+  }
 }

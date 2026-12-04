@@ -4,22 +4,22 @@
 
 | Chương | Tên chương gốc | Số đoạn | Trạng thái |
 | :---: | :--- | :---: | :---: |
-| 1 | 作品相關 | 26 | Chờ dịch (RAW) |
-| 2 | 第1章 今晚就乾他 | 116 | Chờ dịch (RAW) |
-| 3 | 第2章 陰陽怪氣第一名 | 146 | Chờ dịch (RAW) |
-| 4 | 第3章 打臉 | 214 | Chờ dịch (RAW) |
-| 5 | 第4章 腦補使人發癫 | 111 | Chờ dịch (RAW) |
-| 6 | 第5章 同床共枕 | 147 | Chờ dịch (RAW) |
-| 7 | 第6章 一排小鴨子 | 115 | Chờ dịch (RAW) |
-| 8 | 第7章 你才是零 | 106 | Chờ dịch (RAW) |
-| 9 | 第8章 輕點咬 | 85 | Chờ dịch (RAW) |
-| 10 | 第9章 難兄難弟 | 99 | Chờ dịch (RAW) |
-| 11 | 第10章 誰是你寶寶 | 70 | Chờ dịch (RAW) |
-| 12 | 第11章 宋小公舉 | 76 | Chờ dịch (RAW) |
-| 13 | 第12章 一個賽着一個缺德 | 61 | Chờ dịch (RAW) |
-| 14 | 第13章 打臉 | 114 | Chờ dịch (RAW) |
-| 15 | 第14章 你這張嘴真是欠收拾 | 89 | Chờ dịch (RAW) |
-| 16 | 第15章 狗狗發飙 | 112 | Chờ dịch (RAW) |
+| 1 | 作品相關 (Giới thiệu tác phẩm) | 26 | ✅ Đã duyệt QC |
+| 2 | 第1章 今晚就乾他 (Chương 1: Tối nay làm thịt hắn) | 116 | ✅ Đã duyệt QC |
+| 3 | 第2章 陰陽怪氣第一名 (Chương 2: Đệ nhất mỉa mai) | 146 | ✅ Đã duyệt QC |
+| 4 | 第3章 打臉 (Chương 3: Vả Mặt) | 214 | ✅ Đã duyệt QC |
+| 5 | 第4章 腦補使人發癫 (Chương 4: Tự biên tự diễn khiến người phát điên) | 111 | ✅ Đã duyệt QC |
+| 6 | 第5章 同床共枕 (Chương 5: Ngủ Chung Một Giường) | 147 | ✅ Đã duyệt QC |
+| 7 | 第6章 一排小鴨子 (Chương 6: Một hàng trai bao) | 115 | ✅ Đã duyệt QC |
+| 8 | 第7章 你才是零 (Chương 7: Anh mới là thụ) | 106 | ✅ Đã duyệt QC |
+| 9 | 第8章 輕點咬 (Chương 8: Cắn nhẹ thôi) | 85 | ✅ Đã duyệt QC |
+| 10 | 第9章 難兄難弟 (Chương 9: Đôi bạn cùng khổ) | 99 | ✅ Đã duyệt QC |
+| 11 | 第10章 誰是你寶寶 (Chương 10: Ai là bảo bối của anh) | 70 | ✅ Đã duyệt QC |
+| 12 | 第11章 宋小公舉 (Chương 11: Tiểu công chúa họ Tống) | 76 | ✅ Đã duyệt QC |
+| 13 | 第12章 一個賽着一個缺德 (Chương 12: Đua nhau xem ai thất đức hơn) | 61 | ✅ Đã duyệt QC |
+| 14 | 第13章 打臉 (Chương 13: Vả Mặt) | 114 | ✅ Đã duyệt QC |
+| 15 | 第14章 你這張嘴真是欠收拾 (Chương 14: Cái miệng này của anh đúng là đáng bị dạy dỗ) | 89 | ✅ Đã duyệt QC |
+| 16 | 第15章 狗狗發飙 (Chương 15: Cún con nổi điên) | 112 | ✅ Đã duyệt QC |
 | 17 | 第16章 疼嗎？ | 131 | Chờ dịch (RAW) |
 | 18 | 第17章 老大不行啊 | 105 | Chờ dịch (RAW) |
 | 19 | 第18章 老男人真絕情 | 138 | Chờ dịch (RAW) |

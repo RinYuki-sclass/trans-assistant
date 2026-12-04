@@ -2,8 +2,10 @@
   "chapter_id": "ch_002",
   "chapter_number": 2,
   "title": "第1章 今晚就乾他",
+  "title_vi": "Chương 1: Tối nay làm thịt hắn",
   "n_paragraphs": 116,
-  "status": "RAW",
+  "status": "qc_approved",
+  "qc_approved": true,
   "source_url": "https://www.xbanxia.cc/books/240352/41342276.html",
   "imported_at": "2026-12-01T22:24:50.618021+07:00"
 }

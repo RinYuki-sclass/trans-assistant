@@ -2,113 +2,129 @@
   "ch_001": {
     "chapter_number": 1,
     "title": "作品相關",
+    "title_vi": "Giới thiệu tác phẩm",
     "n_paragraphs": 26,
-    "status": "RAW",
+    "status": "qc_approved",
     "source_url": "https://www.xbanxia.cc/books/240352/41342272.html"
   },
   "ch_002": {
     "chapter_number": 2,
     "title": "第1章 今晚就乾他",
+    "title_vi": "Chương 1: Tối nay làm thịt hắn",
     "n_paragraphs": 116,
-    "status": "RAW",
+    "status": "qc_approved",
     "source_url": "https://www.xbanxia.cc/books/240352/41342276.html"
   },
   "ch_003": {
     "chapter_number": 3,
     "title": "第2章 陰陽怪氣第一名",
+    "title_vi": "Chương 2: Đệ nhất mỉa mai",
     "n_paragraphs": 146,
-    "status": "RAW",
+    "status": "qc_approved",
     "source_url": "https://www.xbanxia.cc/books/240352/41342280.html"
   },
   "ch_004": {
     "chapter_number": 4,
     "title": "第3章 打臉",
+    "title_vi": "Chương 3: Vả Mặt",
     "n_paragraphs": 214,
-    "status": "RAW",
+    "status": "qc_approved",
     "source_url": "https://www.xbanxia.cc/books/240352/41342286.html"
   },
   "ch_005": {
     "chapter_number": 5,
     "title": "第4章 腦補使人發癫",
+    "title_vi": "Chương 4: Tự biên tự diễn khiến người phát điên",
     "n_paragraphs": 111,
-    "status": "RAW",
+    "status": "qc_approved",
     "source_url": "https://www.xbanxia.cc/books/240352/41342289.html"
   },
   "ch_006": {
     "chapter_number": 6,
     "title": "第5章 同床共枕",
+    "title_vi": "Chương 5: Ngủ Chung Một Giường",
     "n_paragraphs": 147,
-    "status": "RAW",
+    "status": "qc_approved",
     "source_url": "https://www.xbanxia.cc/books/240352/41342293.html"
   },
   "ch_007": {
     "chapter_number": 7,
     "title": "第6章 一排小鴨子",
+    "title_vi": "Chương 6: Một hàng trai bao",
     "n_paragraphs": 115,
-    "status": "RAW",
+    "status": "qc_approved",
     "source_url": "https://www.xbanxia.cc/books/240352/41342296.html"
   },
   "ch_008": {
     "chapter_number": 8,
     "title": "第7章 你才是零",
+    "title_vi": "Chương 7: Anh mới là thụ",
     "n_paragraphs": 106,
-    "status": "RAW",
+    "status": "qc_approved",
     "source_url": "https://www.xbanxia.cc/books/240352/41342302.html"
   },
   "ch_009": {
     "chapter_number": 9,
     "title": "第8章 輕點咬",
+    "title_vi": "Chương 8: Cắn nhẹ thôi",
     "n_paragraphs": 85,
-    "status": "RAW",
+    "status": "qc_approved",
     "source_url": "https://www.xbanxia.cc/books/240352/41342306.html"
   },
   "ch_010": {
     "chapter_number": 10,
     "title": "第9章 難兄難弟",
+    "title_vi": "Chương 9: Đôi bạn cùng khổ",
     "n_paragraphs": 99,
-    "status": "RAW",
+    "status": "qc_approved",
     "source_url": "https://www.xbanxia.cc/books/240352/41342312.html"
   },
   "ch_011": {
     "chapter_number": 11,
     "title": "第10章 誰是你寶寶",
+    "title_vi": "Chương 10: Ai là bảo bối của anh",
     "n_paragraphs": 70,
-    "status": "RAW",
+    "status": "qc_approved",
     "source_url": "https://www.xbanxia.cc/books/240352/41342317.html"
   },
   "ch_012": {
     "chapter_number": 12,
     "title": "第11章 宋小公舉",
+    "title_vi": "Chương 11: Tiểu công chúa họ Tống",
     "n_paragraphs": 76,
-    "status": "RAW",
+    "status": "qc_approved",
     "source_url": "https://www.xbanxia.cc/books/240352/41342323.html"
   },
   "ch_013": {
     "chapter_number": 13,
     "title": "第12章 一個賽着一個缺德",
+    "title_vi": "Chương 12: Đua nhau xem ai thất đức hơn",
     "n_paragraphs": 61,
-    "status": "RAW",
+    "status": "qc_approved",
     "source_url": "https://www.xbanxia.cc/books/240352/41342328.html"
   },
   "ch_014": {
     "chapter_number": 14,
     "title": "第13章 打臉",
+    "title_vi": "Chương 13: Vả Mặt",
     "n_paragraphs": 114,
-    "status": "RAW",
+    "status": "qc_approved",
     "source_url": "https://www.xbanxia.cc/books/240352/41342332.html"
   },
   "ch_015": {
     "chapter_number": 15,
     "title": "第14章 你這張嘴真是欠收拾",
+    "title_vi": "Chương 14: Cái miệng này của anh đúng là đáng bị dạy dỗ",
     "n_paragraphs": 89,
-    "status": "RAW",
+    "status": "qc_approved",
     "source_url": "https://www.xbanxia.cc/books/240352/41342356.html"
   },
   "ch_016": {
     "chapter_number": 16,
     "title": "第15章 狗狗發飙",
+    "title_vi": "Chương 15: Cún con nổi điên",
     "n_paragraphs": 112,
-    "status": "RAW",
+    "status": "qc_approved",
     "source_url": "https://www.xbanxia.cc/books/240352/41342358.html"
   },
   "ch_017": {

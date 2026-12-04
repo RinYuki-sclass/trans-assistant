@@ -6,14 +6,114 @@
       "raw": "任尔",
       "role": "Công chính",
       "pronoun_3rd": "cậu / hắn",
-      "note": "Cao 1m9, bụi bặm, ngang tàng, niên hạ"
+      "aliases": [
+        "chó điên",
+        "Nhậm \"tiểu đồng\" Nhĩ",
+        "tiểu Nhậm Nhĩ"
+      ],
+      "note": "Cao hơn 1m9, bụi bặm, ngang tàng, niên hạ, lớn lên nhờ cơm trăm nhà, từng bị nhốt cũi chó năm 13 tuổi."
     },
     {
       "name": "Tống Vãn Đình",
       "raw": "宋晚亭",
       "role": "Thụ chính",
       "pronoun_3rd": "anh",
-      "note": "Tổng tài tinh anh mặc vest, bề ngoài cao lãnh nhưng bên trong mềm yếu"
+      "aliases": [
+        "Tống tổng",
+        "Tống tiên sinh",
+        "tên Đình rách",
+        "tiểu công chúa họ Tống",
+        "tiểu Đình Tử"
+      ],
+      "note": "Tổng tài tinh anh mặc vest (hay đeo kẹp tất, kẹp sơ mi), bề ngoài cao lãnh nhưng bên trong mềm yếu, say rượu hay làm nũng, mất nụ hôn đầu vào tay Nhậm Nhĩ."
+    },
+    {
+      "name": "Khương Miên",
+      "raw": "姜眠",
+      "role": "Nhân vật phụ quan trọng",
+      "pronoun_3rd": "cậu ta",
+      "aliases": [
+        "Miên Miên"
+      ],
+      "note": "Em thế giao của Tống Vãn Đình, được Nhậm Nhĩ hiểu lầm là ân nhân cứu mạng ('thiên sứ'), thực chất thích một cô gái và coi Tống Vãn Đình như anh trai."
+    },
+    {
+      "name": "Lý Long",
+      "raw": "李龙",
+      "role": "Nhân vật phụ (đàn anh của Nhậm Nhĩ)",
+      "pronoun_3rd": "anh / ông",
+      "aliases": [
+        "anh Long"
+      ],
+      "note": "Hơn 40 tuổi, chủ quán bar, người nuôi dưỡng Nhậm Nhĩ từ nhỏ và giữ hộ cậu 2 vạn mỗi tháng làm vốn cưới vợ."
+    },
+    {
+      "name": "Cao Tư",
+      "raw": "高斯",
+      "role": "Đàn em của Nhậm Nhĩ",
+      "pronoun_3rd": "cậu ta / gã",
+      "note": "Được Lý Long phái đi theo bảo vệ Nhậm Nhĩ, gọi Nhậm Nhĩ là đại ca / lão đại."
+    },
+    {
+      "name": "Tiểu Phong",
+      "raw": "小风",
+      "role": "Đàn em của Nhậm Nhĩ",
+      "pronoun_3rd": "cậu ta",
+      "note": "Đàn em dưới trướng Nhậm Nhĩ."
+    },
+    {
+      "name": "Béo",
+      "raw": "胖子",
+      "role": "Đàn em của Nhậm Nhĩ",
+      "pronoun_3rd": "cậu ta / gã",
+      "note": "Đàn em của Nhậm Nhĩ, chạy chậm, hay đi cùng Nhậm Nhĩ và Lý Sơn."
+    },
+    {
+      "name": "Lý Sơn",
+      "raw": "李山",
+      "role": "Đàn em của Nhậm Nhĩ",
+      "pronoun_3rd": "cậu ta / gã",
+      "note": "Đàn em của Nhậm Nhĩ, dáng người gầy."
+    },
+    {
+      "name": "Quý Minh",
+      "raw": "季明",
+      "role": "Đối tác / Khách hàng",
+      "pronoun_3rd": "ông ta / hắn",
+      "aliases": [
+        "Quý tổng"
+      ],
+      "note": "Đối tác làm ăn của Tống Vãn Đình."
+    },
+    {
+      "name": "Vương Nguy Nhiên",
+      "raw": "王巍然",
+      "role": "Phản diện phụ",
+      "pronoun_3rd": "gã / hắn",
+      "aliases": [
+        "Trợ lý Vương"
+      ],
+      "note": "Cháu nhà họ Vương, đeo kính mắt tam bạch dưới, âm mưu bỏ thuốc Tống Vãn Đình nhưng bị Nhậm Nhĩ uống nhầm, sau đó bị Nhậm Nhĩ đánh tơi bời khi gạ ngủ nhầm người."
+    },
+    {
+      "name": "Vương Tùng Lĩnh",
+      "raw": "王丛岭",
+      "role": "Nhân vật phụ",
+      "pronoun_3rd": "ông / ông ta",
+      "aliases": [
+        "Vương lão"
+      ],
+      "note": "Ông nội của Vương Nguy Nhiên, người đứng đầu Vương thị."
+    },
+    {
+      "name": "Cao Tụng Văn",
+      "raw": "高颂文",
+      "role": "Nhân vật phụ",
+      "pronoun_3rd": "bà",
+      "aliases": [
+        "dì Cao"
+      ],
+      "note": "Mẹ của Khương Miên."
     }
   ]
 }

@@ -1,4 +1,29 @@
 {
   "project": "bien-tinh-dich-thanh-vo",
-  "pairs": []
+  "pairs": [
+    {
+      "pair": "Nhậm Nhĩ - Tống Vãn Đình",
+      "stage": "Giai đoạn 1: Oan gia chạm trán (ch_001 - ch_016)",
+      "pronouns": "Nhậm Nhĩ: xưng 'tôi', gọi 'anh' / 'Tống tổng'; Tống Vãn Đình: xưng 'tôi', gọi 'cậu' / 'Nhậm Nhĩ'",
+      "status": "Tình địch đấu khẩu gay gắt, nhưng đã có nhiều va chạm thân mật (mất nụ hôn đầu lúc ngủ, sự cố thuốc kích dục trên xe, say rượu làm nũng) và Nhậm Nhĩ ra tay bảo vệ Tống Vãn Đình tại quán bar."
+    },
+    {
+      "pair": "Khương Miên - Tống Vãn Đình",
+      "stage": "Thế giao / Anh em thân thiết",
+      "pronouns": "Khương Miên: xưng 'em', gọi 'anh Đình'; Tống Vãn Đình: xưng 'anh', gọi 'Miên Miên' / 'em'",
+      "status": "Khương Miên chỉ coi Tống Vãn Đình như anh trai ruột và đã thổ lộ mình thích một cô gái."
+    },
+    {
+      "pair": "Nhậm Nhĩ - Khương Miên",
+      "stage": "Hiểu lầm ân nhân",
+      "pronouns": "Nhậm Nhĩ: xưng 'tôi', gọi 'cậu' / 'Khương Miên'; Khương Miên: xưng 'tôi', gọi 'anh Nhậm' / 'cậu'",
+      "status": "Nhậm Nhĩ hiểu lầm Khương Miên là người cứu mình đêm bị phục kích, nhưng bắt đầu giữ khoảng cách vì tự ti."
+    },
+    {
+      "pair": "Nhậm Nhĩ - Lý Long",
+      "stage": "Đàn anh nuôi dưỡng",
+      "pronouns": "Nhậm Nhĩ: xưng 'em', gọi 'anh Long'; Lý Long: xưng 'anh', gọi 'Nhậm Nhĩ' / 'mày'",
+      "status": "Thân thiết như anh em/cha con, anh Long giữ lương tiết kiệm hộ Nhậm Nhĩ."
+    }
+  ]
 }

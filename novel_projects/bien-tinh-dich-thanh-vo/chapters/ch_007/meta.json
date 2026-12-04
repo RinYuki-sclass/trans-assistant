@@ -3,7 +3,9 @@
   "chapter_number": 7,
   "title": "第6章 一排小鴨子",
   "n_paragraphs": 115,
-  "status": "RAW",
+  "status": "qc_approved",
+  "qc_approved": true,
+  "title_vi": "Chương 6: Một hàng trai bao",
   "source_url": "https://www.xbanxia.cc/books/240352/41342296.html",
   "imported_at": "2026-12-01T22:24:48.564223+07:00"
 }

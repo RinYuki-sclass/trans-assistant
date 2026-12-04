@@ -1,72 +1,49 @@
-# 📋 KẾ HOẠCH DỊCH THUẬT: ĐÈ CÁC TRA CÔNG (攻了渣攻们)
+# 📋 KẾ HOẠCH BIÊN DỊCH TOÀN THƯ: ĐÈ CÁC TRA CÔNG (攻了渣攻们)
 
 > **Dự án:** `đè-các-tra-công`  
-> **Mục tiêu đợt 1:** Dịch trọn vẹn **Đơn nguyên 1 (Chương 1 -> Chương 5)** — Thế giới ABO Vệ sĩ Alpha x Tra Alpha thiếu gia.  
-> **Tổng số đoạn văn:** 717 đoạn.  
-> **Quy chuẩn thực thi:** Tuân thủ 100% [RULES.md](RULES.md) và [AGENTS.md](../../AGENTS.md).
-
----
-
-## 🗺️ TỔNG QUAN TIẾN ĐỘ 5 CHƯƠNG ĐƠN NGUYÊN 1
-
-| Chương | Tiêu đề dự kiến | Số đoạn văn | Trọng tâm nội dung | Trạng thái |
-|:---:|:---|:---:|:---|:---:|
-| **`ch_001`** | **Chương 1: Ông chủ, đã chuẩn bị để bị đè chưa?** | 231 đoạn | Tiêu Hồi làm vệ sĩ xuất chúng, Tiết Hoài Cẩn đố kị lập mưu chuốc thuốc để cướp Tăng Khả; Tiêu Hồi kích hoạt Hệ thống Bong Bóng Đại Vương, phá vỡ bẫy và tuyên bố phản kích. | ⚪ Chưa dịch |
-| **`ch_002`** | **Chương 2: Lật ngược thế cờ giữa chủ và tớ** | 100 đoạn | Tiêu Hồi trực tiếp chế ngự Tiết Hoài Cẩn; sự ngỡ ngàng và khiếp sợ của vị thiếu gia ngạo mạn trước uy lực áp đảo của chàng vệ sĩ Alpha. | ⚪ Chưa dịch |
-| **`ch_003`** | **Chương 3: Sự thuần phục của Alpha ngạo mạn** | 104 đoạn | Màn đè ngược tra Alpha; Tiết Hoài Cẩn nếm mùi vị thất bại và bị chinh phục, khoảng cách tâm lý bị đảo lộn hoàn toàn. | ⚪ Chưa dịch |
-| **`ch_004`** | **Chương 4: Kẻ phản bội nhận quả đắng** | 153 đoạn | Bộ mặt thật của Tăng Khả bị phơi bày; Tiết Hoài Cẩn phát hiện cơ thể biến đổi kỳ lạ (tra Alpha mang thai); Tiêu Hồi nắm quyền chủ động tuyệt đối. | ⚪ Chưa dịch |
-| **`ch_005`** | **Chương 5: Kết thúc Đơn nguyên 1 - Đại kết cục viên mãn** | 129 đoạn | Tra Alpha hoàn toàn ngoan ngoãn thần phục dưới thân Tiêu Hồi; khép lại thế giới 1 trọn vẹn HE, sẵn sàng chuyển tiếp sang đơn nguyên mới. | ⚪ Chưa dịch |
-
----
-
-## ⚙️ QUY TRÌNH THỰC THI 5 BƯỚC CHUẨN HOÁ
-
-```mermaid
-flowchart TD
-    A["Bước 1: Nạp Raw & Pre-scan QA"] --> B["Bước 2: Dịch thuật Chunk 1:1, Spacing \n\n"]
-    B --> C["Bước 3: Độc lập Multi-layer QC Audit"]
-    C --> D["Bước 4: Đồng bộ Memory & Timeline"]
-    D --> E["Bước 5: Hoàn tất & Đóng gói EPUB"]
-```
-
-### 1. Bước 1: Nạp Raw & Pre-scan QA (`qa_clarifications.md`)
-- Rà soát danh sách tên riêng, thuật ngữ ABO, xưng hô đối thoại của chương.
-- Đảm bảo ma trận đại từ Tiêu Hồi (ngôi 3: anh) vs Tiết Hoài Cẩn (ngôi 3: hắn) được xác lập rõ ràng trước khi dịch.
-
-### 2. Bước 2: Dịch thuật chuẩn chỉnh (`translation.md`)
-- **Bảo toàn 1:1 số đoạn văn:** Khớp tuyệt đối với `source.md`.
-- **Khoảng cách dòng:** Luôn có `\n\n` ngăn cách giữa từng đoạn.
-- **Dấu ngoặc kép:** Sử dụng ngoặc kép chuẩn `“...”`.
-- **Văn phong:** Lạnh lùng, nam tính, dã tính, thoại dứt khoát.
-
-### 3. Bước 3: Soát lỗi chuyên sâu Multi-layer QC (`qc_report.md`)
-- Quét các lỗi cấm kỵ: lẫn lộn đại từ trần thuật (đá ngôi sang mày/tao), thiếu dấu ngoặc, dính dòng `\n`.
-- Đối chiếu số lượng đoạn văn giữa `source.md` và `translation.md`.
-
-### 4. Bước 4: Cập nhật Lorekeeper & Timeline (`memory/`)
-- Ghi nhận diễn biến sự kiện của từng chương vào `timeline.json`.
-- Cập nhật các danh xưng, thuật ngữ mới phát sinh vào `glossary.json` và `characters.json`.
-
-### 5. Bước 5: Cập nhật chỉ mục & Đóng gói (`TOC.md`, `chapters_index.json`, `EPUB`)
-- Đánh dấu hoàn thành chương trên Web App.
-- Xuất file EPUB khi hoàn tất trọn vẹn 5 chương của Đơn nguyên 1.
-
----
-
-## 🚀 KẾ HOẠCH TRIỂN KHAI TIẾP THEO
-- **Đợt 1:** Biên dịch **Chương 1 (`ch_001`)** — 231 đoạn văn (Chương mở màn trọng điểm xác lập giọng điệu của cả bộ truyện).
-- **Đợt 2:** Biên dịch liên hoàn **Chương 2 + Chương 3 (`ch_002`, `ch_003`)** — 204 đoạn văn.
-- **Đợt 3:** Biên dịch liên hoàn **Chương 4 + Chương 5 (`ch_004`, `ch_005`)** — 282 đoạn văn.
-- **Đợt 4:** Đóng gói hoàn chỉnh Đơn nguyên 1 xuất file EPUB tải về máy.
+> **Tác giả:** Bát Thập Lục Bút (八十六笔)  
+> **Tổng số chương:** 165 chương (`ch_001` – `ch_165`, đã nạp đủ raw từ `xbanxia.cc`)  
+> **Tiến độ hiện tại:** `1/165` chương (`ch_005` đã dịch & QC)  
+> **Quy chuẩn thực thi:** 100% AI Code Agent tự thân biên dịch trực tiếp theo [RULES.md](file:///d:/Nhung/trans-tool/novel_projects/đè-các-tra-công/RULES.md) và [AGENTS.md](file:///d:/Nhung/trans-tool/AGENTS.md).
 
 ---
 
 ## 📚 LỘ TRÌNH TOÀN BỘ 4 ĐƠN NGUYÊN (165 CHƯƠNG)
 
-| Đơn nguyên | Phạm vi | Trọng tâm | Số chương | Tiến độ |
+| Đơn nguyên | Phạm vi | Trọng tâm nội dung | Số chương | Tiến độ |
 | :--- | :--- | :--- | :---: | :---: |
-| **Đơn nguyên 1: Vệ sĩ Alpha × Tra Alpha thiếu gia** | `ch_001` – `ch_043` | Tiêu Hồi × Tiết Hoài Cẩn (Ch 1–40 chính văn + Ch 41–43 phiên ngoại Trúc mã IF & Hải đảo). | 43 ch | 🔄 Đã xong `ch_005` (1/43) |
-| **Đơn nguyên 2: Em trai × Anh trai kiểm soát** | `ch_044` – `ch_083` | Tống Thính × Tống Biệt (Ch 44–78 chính văn + Ch 79–83 phiên ngoại Tống Biệt tàn phế IF). | 40 ch | ⏳ Chờ dịch |
+| **Đơn nguyên 1: Vệ sĩ Alpha × Tra Alpha thiếu gia** | `ch_001` – `ch_043` | Tiêu Hồi × Tiết Hoài Cẩn (`ch_001`–`ch_040` chính văn + `ch_041`–`ch_043` phiên ngoại Trúc mã IF & Tuần trăng mật hải đảo). | 43 ch | 🔄 `1/43` (`ch_005` ✅) |
+| **Đơn nguyên 2: Em trai × Anh trai kiểm soát** | `ch_044` – `ch_083` | Tống Thính × Tống Biệt (`ch_044`–`ch_078` chính văn + `ch_079`–`ch_083` phiên ngoại Tống Biệt tàn phế IF). | 40 ch | ⏳ Chờ dịch |
 | **Đơn nguyên 3: Anh trai sinh đôi giả S trị tra công** | `ch_084` – `ch_130` | Thẩm Trầm bảo vệ em trai, vả mặt và đè bẹp tra công nguyên tác. | 47 ch | ⏳ Chờ dịch |
-| **Đơn nguyên 4: Kẻ bị cắm sừng × Anh trai Mị Ma** | `ch_131` – `ch_165` | Tạ Tranh × Minh Hồi Ý (Ch 131–162 chính văn + Ch 163–165 phiên ngoại). | 35 ch | ⏳ Chờ dịch |
+| **Đơn nguyên 4: Kẻ bị cắm sừng × Anh trai Mị Ma** | `ch_131` – `ch_165` | Tạ Tranh × Minh Hồi Ý (`ch_131`–`ch_162` chính văn + `ch_163`–`ch_165` phiên ngoại nghỉ dưỡng, Tạ Tranh thuở nhỏ & hậu truyện Tống Thính – Tống Biệt). | 35 ch | ⏳ Chờ dịch |
 | **TỔNG CỘNG** | **Ch 1 – Ch 165** | **Toàn bộ 165 chương** | **165 chương** | **1/165 (0.6%)** |
+
+---
+
+## 🗺️ CHIA ĐỢT TRIỂN KHAI CHI TIẾT
+
+### 🔹 ĐƠN NGUYÊN 1 (`ch_001` – `ch_043`)
+- **Đợt 1A (`ch_001` – `ch_015`):** Mở màn, kích hoạt Hệ thống Bong Bóng Đại Vương, lật kèo đè Tiết Hoài Cẩn (`ch_005` ✅ đã xong, cần dịch `ch_001`–`ch_004` và `ch_006`–`ch_015`).
+- **Đợt 1B (`ch_016` – `ch_030`):** Bóc trần Tăng Khả, phát triển quan hệ và thân phận thật của Tiêu Hồi.
+- **Đợt 1C (`ch_031` – `ch_043`):** Tra Alpha mang thai, hoàn chính văn Đơn nguyên 1 & 3 chương phiên ngoại (`ch_041`–`ch_043`).
+
+### 🔹 ĐƠN NGUYÊN 2 (`ch_044` – `ch_083`)
+- **Đợt 2A (`ch_044` – `ch_060`):** Tống Thính ngồi xe lăn tiếp nhận nhiệm vụ, phản công Tống Biệt.
+- **Đợt 2B (`ch_061` – `ch_078`):** Khỏi chân, kiểm soát ngược anh trai và hoàn chính văn Đơn nguyên 2.
+- **Đợt 2C (`ch_079` – `ch_083`):** 5 chương phiên ngoại *Tống Biệt tàn phế (IF)*.
+
+### 🔹 ĐƠN NGUYÊN 3 (`ch_084` – `ch_130`)
+- **Đợt 3A (`ch_084` – `ch_100`):** Thẩm Trầm vào cuộc, dằn mặt tra công nguyên tác.
+- **Đợt 3B (`ch_101` – `ch_115`):** Đẩy cao mâu thuẫn, giả S trị tra công.
+- **Đợt 3C (`ch_116` – `ch_130`):** Hoàn tất Đơn nguyên 3 và hồi ức tuổi thơ Thẩm Trầm.
+
+### 🔹 ĐƠN NGUYÊN 4 (`ch_131` – `ch_165`)
+- **Đợt 4A (`ch_131` – `ch_148`):** Tạ Tranh bị Ôn Bạc Hà cắm sừng, phát hiện anh trai đối phương là Minh Hồi Ý (Mị Ma).
+- **Đợt 4B (`ch_149` – `ch_165`):** Thuần phục Mị Ma, hoàn chính văn và 3 chương phiên ngoại (`ch_163`–`ch_165`).
+
+---
+
+## ⚙️ QUY TRÌNH THỰC THI CHUẨN HOÁ
+1. **Đối chiếu `RULES.md`:** Kiểm tra đúng đại từ ngôi 3 và xưng hô đối thoại của từng Đơn nguyên trước khi dịch.
+2. **Dịch song song 1:1:** Giữ khớp chính xác số đoạn với `source.md`, ngăn cách bằng `\n\n`, lời thoại trong ngoặc kép `“...”`.
+3. **Kiểm tra & Sync:** Verify 0 chữ Hán sót, 0 lệch đoạn, cập nhật `meta.json` (`TRANSLATED`), `TOC.md`, `chapters_index.json` và `PLAN.md`.

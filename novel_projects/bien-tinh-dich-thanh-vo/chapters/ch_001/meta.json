@@ -2,8 +2,10 @@
   "chapter_id": "ch_001",
   "chapter_number": 1,
   "title": "作品相關",
+  "title_vi": "Giới thiệu tác phẩm",
   "n_paragraphs": 26,
-  "status": "RAW",
+  "status": "qc_approved",
+  "qc_approved": true,
   "source_url": "https://www.xbanxia.cc/books/240352/41342272.html",
   "imported_at": "2026-12-01T22:24:48.370819+07:00"
 }
