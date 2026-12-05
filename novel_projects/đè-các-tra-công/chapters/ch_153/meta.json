@@ -1,9 +1,30 @@
 {
   "chapter_id": "ch_153",
-  "chapter_number": 153,
-  "title": "第153章 第 153 章: “小趙，不好意思啊，我過一陣就要搬走了，你需要重新找一個合……",
-  "n_paragraphs": 117,
-  "status": "RAW",
-  "source_url": "https://www.xbanxia.cc/books/421072/73761543.html",
-  "imported_at": "2026-12-01T22:24:12.133420+07:00"
+  "chapter_no": 153,
+  "title": "Chương 153: Về nhà xin quay lại quân đội và nụ hôn ngoài hành lang",
+  "title_zh": "第 153 章",
+  "source_paragraphs": 117,
+  "translated_paragraphs": 117,
+  "alignment_ratio": 1.0,
+  "status": "translated",
+  "qc_approved": true,
+  "translated_at": "2026-12-05T21:36:00+07:00",
+  "characters": [
+    "Tạ Tranh",
+    "Minh Hồi Ý",
+    "Triệu Hữu Kinh",
+    "Tạ Minh",
+    "Ngô Thu Vũ",
+    "Tạ Thiên Hạo",
+    "Ôn Bạc Hà"
+  ],
+  "pronoun_binding": {
+    "Tạ Tranh": "anh (ngôi 3)",
+    "Minh Hồi Ý": "hắn (ngôi 3)",
+    "Triệu Hữu Kinh": "cậu ta (ngôi 3)",
+    "Tạ Minh": "anh ta (ngôi 3)",
+    "Ngô Thu Vũ": "bà (ngôi 3)",
+    "Tạ Thiên Hạo": "ông (ngôi 3)",
+    "Ôn Bạc Hà": "cậu ta (ngôi 3)"
+  }
 }

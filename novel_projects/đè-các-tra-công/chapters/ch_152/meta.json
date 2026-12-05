@@ -1,9 +1,24 @@
 {
   "chapter_id": "ch_152",
-  "chapter_number": 152,
-  "title": "第152章 第 152 章: 唇剛剛貼上就分開。 快的謝争就感覺自己好像被……",
-  "n_paragraphs": 102,
-  "status": "RAW",
-  "source_url": "https://www.xbanxia.cc/books/421072/73761542.html",
-  "imported_at": "2026-12-01T22:24:10.384630+07:00"
+  "chapter_no": 152,
+  "title": "Chương 152: Vợ yêu đại nhân và lời cảm ơn bằng miệng",
+  "title_zh": "第 152 章",
+  "source_paragraphs": 102,
+  "translated_paragraphs": 102,
+  "alignment_ratio": 1.0,
+  "status": "translated",
+  "qc_approved": true,
+  "translated_at": "2026-12-05T21:35:00+07:00",
+  "characters": [
+    "Tạ Tranh",
+    "Minh Hồi Ý",
+    "Ôn Bạc Hà",
+    "Bong Bóng Đại Vương"
+  ],
+  "pronoun_binding": {
+    "Tạ Tranh": "anh (ngôi 3)",
+    "Minh Hồi Ý": "hắn (ngôi 3)",
+    "Ôn Bạc Hà": "cậu ta (ngôi 3)",
+    "Bong Bóng Đại Vương": "nó / hệ thống"
+  }
 }

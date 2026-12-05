@@ -1,9 +1,27 @@
 {
   "chapter_id": "ch_143",
-  "chapter_number": 143,
-  "title": "第143章 第 143 章: 謝争在樓下火鍋店心不在焉地吃着火鍋，對面溫薄荷在說什麽完全……",
-  "n_paragraphs": 107,
-  "status": "RAW",
-  "source_url": "https://www.xbanxia.cc/books/421072/73761533.html",
-  "imported_at": "2026-12-01T22:24:09.568219+07:00"
+  "chapter_no": 143,
+  "title": "Chương 143: Bữa tiệc chia tay và nghi vấn mị ma",
+  "title_zh": "第 143 章",
+  "source_paragraphs": 107,
+  "translated_paragraphs": 107,
+  "alignment_ratio": 1.0,
+  "status": "translated",
+  "qc_approved": true,
+  "translated_at": "2026-12-05T21:26:00+07:00",
+  "characters": [
+    "Tạ Tranh",
+    "Minh Hồi Ý",
+    "Ôn Bạc Hà",
+    "Hồ Dũng",
+    "Triệu Hữu Kinh",
+    "Bong Bóng Đại Vương"
+  ],
+  "pronoun_binding": {
+    "Tạ Tranh": "anh (ngôi 3)",
+    "Minh Hồi Ý": "hắn (ngôi 3)",
+    "Ôn Bạc Hà": "cậu ta (ngôi 3)",
+    "Hồ Dũng": "ông (ngôi 3)",
+    "Bong Bóng Đại Vương": "nó / hệ thống"
+  }
 }

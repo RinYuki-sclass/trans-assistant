@@ -3519,23 +3519,36 @@ if tabs.is_active(9):
             placeholder="[Khung thoại]\nKR: 화염 저항 아이템 협찬 성현제\nTrang bị kháng lửa\nNgười tài trợ\nSung Hyunjae\n\n[Khung thoại]\nKR: 지나간 자리마다 폐허!\nNơi cô đi qua đều trở thành phế tích!"
         )
 
-        if st.button("▶ Reformat", key="reformat_btn", type="primary"):
+        col_rf_btn, col_rf_reset = st.columns([1, 1])
+        with col_rf_btn:
+            do_reformat = st.button("▶ Reformat", key="reformat_btn", type="primary", use_container_width=True)
+        with col_rf_reset:
+            def _reset_reformat_state():
+                st.session_state['reformat_input'] = ""
+                st.session_state.pop('reformat_output', None)
+                st.session_state.pop('reformat_output_area', None)
+
+            st.button("🔄 Xóa / Reset", key="reformat_reset_btn", on_click=_reset_reformat_state, use_container_width=True)
+
+        if do_reformat:
             if rf_input.strip():
                 reformatted = reformat_translation_script(rf_input, case_mode, remove_empty_and_double_space)
                 st.session_state['reformat_output'] = reformatted
+                st.session_state['reformat_output_area'] = reformatted
             else:
                 st.warning("Vui lòng dán script vào ô trên.")
 
         if st.session_state.get('reformat_output'):
+            if 'reformat_output_area' not in st.session_state:
+                st.session_state['reformat_output_area'] = st.session_state['reformat_output']
             st.text_area(
                 "Kết quả:",
-                value=st.session_state['reformat_output'],
                 height=350,
                 key="reformat_output_area"
             )
             st.download_button(
                 label="⬇ Tải xuống .txt",
-                data=st.session_state['reformat_output'],
+                data=st.session_state.get('reformat_output_area', st.session_state['reformat_output']),
                 file_name="script_vi.txt",
                 mime="text/plain",
                 key="reformat_download"
@@ -7730,7 +7743,7 @@ if tabs.is_active(11):
                                         s = na_get_chapter_summary(na_proj, ch)
                                         if s:
                                             meta = na_load_json(os.path.join(na_chapter_dir(na_proj, ch), 'meta.json'), {})
-                                            ch_title = meta.get('title') or f"Chương {ch}"
+                                            ch_title = meta.get('title_vi') or meta.get('title') or f"Chương {ch}"
                                             ch_sum_data.append({"chapter_id": ch, "title": ch_title, "summary": s})
 
                                 p_code = "before_chapters" if "Trước" in sum_ep_pos else "after_chapters"

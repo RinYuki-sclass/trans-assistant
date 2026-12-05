@@ -114,6 +114,55 @@
         "dì Cao"
       ],
       "note": "Mẹ của Khương Miên."
+    },
+    {
+      "name": "Kỷ Nguyệt",
+      "raw": "纪月",
+      "role": "Nhân vật phụ",
+      "pronoun_3rd": "cô / cô gái",
+      "note": "Bạn gái của Khương Miên."
+    },
+    {
+      "name": "Lưu Chu",
+      "raw": "刘周",
+      "role": "Nhân vật phụ",
+      "pronoun_3rd": "anh / bác sĩ Lưu",
+      "note": "Bác sĩ gia đình của Tống Vãn Đình."
+    },
+    {
+      "name": "Uông Thuyên",
+      "raw": "汪荃",
+      "role": "Nhân vật phụ",
+      "pronoun_3rd": "anh ta",
+      "note": "Trợ lý đã kết hôn của Tống Vãn Đình tại Tống thị."
+    },
+    {
+      "name": "Vi Minh",
+      "raw": "韦明",
+      "role": "Nhân vật phụ",
+      "pronoun_3rd": "ông / ông chủ Vi",
+      "note": "Đối tác làm ăn lâu năm hùn vốn mở công ty mới cùng Lý Long."
+    },
+    {
+      "name": "Điềm Tâm & Cáp Ni",
+      "raw": "甜心 & 哈尼",
+      "role": "Phản diện phụ",
+      "pronoun_3rd": "gã / hai anh em",
+      "note": "Hai anh em song sinh nhà họ La đẩy Nhậm Nhĩ xuống biển trên du thuyền, bị Tống Vãn Đình và Nhậm Nhĩ áp giải tới đồn công an."
+    },
+    {
+      "name": "Đằng Hiên",
+      "raw": "腾轩",
+      "role": "Nhân vật phụ",
+      "pronoun_3rd": "gã / hắn",
+      "note": "Người chủ trì buổi tiệc, có ý đồ tiếp cận Tống Vãn Đình."
+    },
+    {
+      "name": "Ngụy Ngọc Đông",
+      "raw": "魏玉东",
+      "role": "Phản diện phụ",
+      "pronoun_3rd": "hắn / gã",
+      "note": "Cựu quản lý mỏ bị Tống Vãn Đình sa thải vì bỏ qua quy định bảo hộ, cầm đầu nhóm phục kích đánh Tống Vãn Đình gãy chân."
     }
   ]
 }

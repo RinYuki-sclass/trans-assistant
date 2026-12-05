@@ -384,6 +384,43 @@ def _escape_html(text: str) -> str:
     )
 
 
+def _lookup_toc_title_vi(tp: str, ch: str) -> Optional[str]:
+    """Look up a Vietnamese chapter title from project chapters_index.json or TOC.md."""
+    import json
+    import os
+
+    # Expected layout: <project_dir>/chapters/<ch>/translation.md
+    project_dir = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(tp))))
+    index_path = os.path.join(project_dir, "chapters_index.json")
+    if os.path.exists(index_path):
+        try:
+            with open(index_path, "r", encoding="utf-8") as f:
+                idx_data = json.load(f)
+            entry = idx_data.get(ch)
+            if isinstance(entry, dict):
+                t_vi = (entry.get("title_vi") or "").strip()
+                if t_vi:
+                    return t_vi
+        except Exception:
+            pass
+
+    toc_path = os.path.join(project_dir, "TOC.md")
+    if os.path.exists(toc_path):
+        try:
+            with open(toc_path, "r", encoding="utf-8") as f:
+                for line in f:
+                    if f"`{ch}`" not in line:
+                        continue
+                    cols = [c.strip() for c in line.strip().strip("|").split("|")]
+                    if len(cols) >= 3:
+                        raw_title = re.sub(r'^\[([^\]]+)\]\([^)]+\)$', r'\1', cols[2]).strip()
+                        if raw_title:
+                            return raw_title
+        except Exception:
+            pass
+    return None
+
+
 def parse_translation_md_for_epub(
     tp: str,
     ch: str,
@@ -414,9 +451,14 @@ def parse_translation_md_for_epub(
         try:
             with open(meta_path, "r", encoding="utf-8") as mf:
                 meta = json.load(mf)
-            ch_title = (meta.get("title") or "").strip() or None
+            ch_title = (meta.get("title_vi") or "").strip() or None
+            if not ch_title:
+                ch_title = _lookup_toc_title_vi(tp, ch) or (meta.get("title") or "").strip() or None
         except Exception:
             pass
+
+    if not ch_title:
+        ch_title = _lookup_toc_title_vi(tp, ch)
 
     if not ch_title:
         num_match = re.match(r'^ch_0*(\d+)$', str(ch).strip(), re.IGNORECASE)

@@ -1,9 +1,22 @@
 {
   "chapter_id": "ch_146",
-  "chapter_number": 146,
-  "title": "第146章 第 146 章: 角…… 雖然之前已經有這個猜想但親眼看到謝争",
-  "n_paragraphs": 90,
-  "status": "RAW",
-  "source_url": "https://www.xbanxia.cc/books/421072/73761536.html",
-  "imported_at": "2026-12-01T22:24:12.198974+07:00"
+  "chapter_no": 146,
+  "title": "Chương 146: Bản tính mị ma và lời thỉnh cầu của Tạ Tranh",
+  "title_zh": "第 146 章",
+  "source_paragraphs": 90,
+  "translated_paragraphs": 90,
+  "alignment_ratio": 1.0,
+  "status": "translated",
+  "qc_approved": true,
+  "translated_at": "2026-12-05T21:29:00+07:00",
+  "characters": [
+    "Tạ Tranh",
+    "Minh Hồi Ý",
+    "Bong Bóng Đại Vương"
+  ],
+  "pronoun_binding": {
+    "Tạ Tranh": "anh (ngôi 3)",
+    "Minh Hồi Ý": "hắn (ngôi 3)",
+    "Bong Bóng Đại Vương": "nó / hệ thống"
+  }
 }

@@ -140,6 +140,40 @@ class TestEpubGenerator(unittest.TestCase):
         self.assertFalse(any("story_summary.xhtml" in n for n in names3))
         self.assertFalse(any("chapter_summaries.xhtml" in n for n in names3))
 
+    def test_parse_translation_md_prefers_vietnamese_title(self):
+        import json
+        import tempfile
+        from epub_generator import parse_translation_md_for_epub
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            proj = Path(tmpdir)
+            ch_dir = proj / "chapters" / "ch_002"
+            ch_dir.mkdir(parents=True)
+            tp = ch_dir / "translation.md"
+            tp.write_text("Đoạn một.\n\nĐoạn hai.", encoding="utf-8")
+            meta_p = ch_dir / "meta.json"
+            meta_p.write_text(
+                json.dumps({"title": "第1章 原文", "title_vi": "Chương 1: Tối nay làm thịt hắn"}, ensure_ascii=False),
+                encoding="utf-8",
+            )
+
+            parsed = parse_translation_md_for_epub(str(tp), "ch_002", str(meta_p))
+            self.assertEqual(parsed["title"], "Chương 1: Tối nay làm thịt hắn")
+            self.assertEqual(parsed["paragraphs"], ["Đoạn một.", "Đoạn hai."])
+
+            # Fallback to TOC.md when meta.json lacks title_vi
+            meta_p.write_text(json.dumps({"title": "第2章 原文"}, ensure_ascii=False), encoding="utf-8")
+            ch3_dir = proj / "chapters" / "ch_003"
+            ch3_dir.mkdir(parents=True)
+            tp3 = ch3_dir / "translation.md"
+            tp3.write_text("Đoạn A.", encoding="utf-8")
+            (proj / "TOC.md").write_text(
+                "| 3 | `ch_003` | [Chương 2: Đệ nhất mỉa mai](chapters/ch_003/translation.md) | 第2章 | 1 | ✅ |\n",
+                encoding="utf-8",
+            )
+            parsed3 = parse_translation_md_for_epub(str(tp3), "ch_003", str(meta_p))
+            self.assertEqual(parsed3["title"], "Chương 2: Đệ nhất mỉa mai")
+
 
 if __name__ == "__main__":
     unittest.main()

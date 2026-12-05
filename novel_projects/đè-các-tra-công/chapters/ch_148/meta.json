@@ -1,9 +1,24 @@
 {
   "chapter_id": "ch_148",
-  "chapter_number": 148,
-  "title": "第148章 第 148 章: 手握的再怎麽緊和嘴巴都不一樣，沒有嘴巴那麽溫暖濕熱更沒有那……",
-  "n_paragraphs": 125,
-  "status": "RAW",
-  "source_url": "https://www.xbanxia.cc/books/421072/73761538.html",
-  "imported_at": "2026-12-01T22:24:12.398050+07:00"
+  "chapter_no": 148,
+  "title": "Chương 148: Y tá Minh mặc tất lưới đỏ và vị khách không mời",
+  "title_zh": "第 148 章",
+  "source_paragraphs": 125,
+  "translated_paragraphs": 125,
+  "alignment_ratio": 1.0,
+  "status": "translated",
+  "qc_approved": true,
+  "translated_at": "2026-12-05T21:31:00+07:00",
+  "characters": [
+    "Tạ Tranh",
+    "Minh Hồi Ý",
+    "Ôn Bạc Hà",
+    "Bong Bóng Đại Vương"
+  ],
+  "pronoun_binding": {
+    "Tạ Tranh": "anh (ngôi 3)",
+    "Minh Hồi Ý": "hắn (ngôi 3)",
+    "Ôn Bạc Hà": "cậu ta (ngôi 3)",
+    "Bong Bóng Đại Vương": "nó / hệ thống"
+  }
 }

@@ -1,9 +1,24 @@
 {
   "chapter_id": "ch_155",
-  "chapter_number": 155,
-  "title": "第155章 第 155 章: 門關上，把溫薄荷不甘心追上來的腳步還有他憤怒又委屈的哭喊全……",
-  "n_paragraphs": 100,
-  "status": "RAW",
-  "source_url": "https://www.xbanxia.cc/books/421072/73761545.html",
-  "imported_at": "2026-12-01T22:24:11.011324+07:00"
+  "chapter_no": 155,
+  "title": "Chương 155: Ký ức thanh xuân và chiếc đuôi mị ma",
+  "title_zh": "第 155 章",
+  "source_paragraphs": 100,
+  "translated_paragraphs": 100,
+  "alignment_ratio": 1.0,
+  "status": "translated",
+  "qc_approved": true,
+  "translated_at": "2026-12-05T21:38:00+07:00",
+  "characters": [
+    "Tạ Tranh",
+    "Minh Hồi Ý",
+    "Ôn Bạc Hà",
+    "Bong Bóng Đại Vương"
+  ],
+  "pronoun_binding": {
+    "Tạ Tranh": "anh (ngôi 3)",
+    "Minh Hồi Ý": "hắn (ngôi 3)",
+    "Ôn Bạc Hà": "cậu ta (ngôi 3)",
+    "Bong Bóng Đại Vương": "nó / hệ thống"
+  }
 }

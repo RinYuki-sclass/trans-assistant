@@ -1,9 +1,20 @@
 {
   "chapter_id": "ch_164",
-  "chapter_number": 164,
-  "title": "第164章 第 164 章:幼兒園",
-  "n_paragraphs": 67,
-  "status": "RAW",
-  "source_url": "https://www.xbanxia.cc/books/421072/73761554.html",
-  "imported_at": "2026-12-01T22:24:14.533658+07:00"
+  "chapter_no": 164,
+  "title": "Chương 164: Ngoại truyện: Trường mẫu giáo",
+  "title_zh": "第 164 章: 幼兒園",
+  "source_paragraphs": 67,
+  "translated_paragraphs": 67,
+  "alignment_ratio": 1.0,
+  "status": "translated",
+  "qc_approved": true,
+  "translated_at": "2026-12-05T21:47:00+07:00",
+  "characters": [
+    "Tạ Tranh",
+    "Minh Hồi Ý"
+  ],
+  "pronoun_binding": {
+    "Tạ Tranh": "cậu bé / Tạ Tranh (3 tuổi)",
+    "Minh Hồi Ý": "cậu bé / Minh Hồi Ý (3 tuổi)"
+  }
 }

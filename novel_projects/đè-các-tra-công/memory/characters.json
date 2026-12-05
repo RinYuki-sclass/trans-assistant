@@ -136,11 +136,83 @@
     "name_hv": "Tạ Tranh",
     "name_cn": "谢争",
     "gender": "Nam",
-    "role": "Công chính Đơn nguyên 4",
+    "role": "Công chính Đơn nguyên 4 (Cựu Đội trưởng Đội Phi Ưng / Phó đoàn trưởng)",
     "narrative_pronoun": "anh",
     "dialogue_pronoun_self": "tôi",
-    "dialogue_pronoun_target": "kẻ thù",
-    "speech_style": "Sắc bén, bất cần, trả thù dứt khoát",
-    "notes": "Bị bạn trai cắm sừng, nhận hệ thống trả thù thì phát hiện tra công chính là kẻ thù truyền kiếp (mị ma)."
+    "dialogue_pronoun_target": "cậu / Minh Hồi Ý / Thượng tá đại nhân",
+    "speech_style": "Phóng khoáng, bất cần, sắc bén, kiên định, hay trêu chọc Minh Hồi Ý",
+    "notes": "26 tuổi, tóc vàng dài, mắt vàng kim. Cựu đội trưởng Đội chiến đấu Phi Ưng, bị khai trừ vì đánh chính ủy sau khi đồng đội Thang Tử Quân hy sinh. Trói định Hệ thống Đè Tra Công, chia tay Ôn Bạc Hà, nhận ra chân tâm với tử đối đầu Minh Hồi Ý và trở lại quân ngũ."
+  },
+  {
+    "name": "Minh Hồi Ý",
+    "name_hv": "Minh Hồi Ý",
+    "name_cn": "明回意",
+    "gender": "Nam (Mị ma)",
+    "role": "Thụ Đơn nguyên 4 (Thiếu tướng / Thượng tá quân đội Liên Bang, tử đối đầu của Tạ Tranh)",
+    "narrative_pronoun": "hắn",
+    "dialogue_pronoun_self": "tôi",
+    "dialogue_pronoun_target": "cậu / Tạ Tranh",
+    "speech_style": "Lạnh lùng, nghiêm chỉnh, lý trí nhưng khi mị ma hóa dễ đỏ mặt, mềm lòng",
+    "notes": "28 tuổi, tóc bạc dài, mắt xanh thẳm. Anh trai cùng mẹ khác cha của Ôn Bạc Hà, tử đối đầu từ nhỏ của Tạ Tranh. Thức tỉnh huyết thống mị ma (có sừng, đuôi, cánh, văn ấn mị ma), thoát khỏi thiết lập nguyên tác và đến với Tạ Tranh."
+  },
+  {
+    "name": "Ôn Bạc Hà",
+    "name_hv": "Ôn Bạc Hà",
+    "name_cn": "温薄荷",
+    "gender": "Nam (Mị ma)",
+    "role": "Nhân vật chính truyện hậu cung gốc / Em trai cùng mẹ khác cha của Minh Hồi Ý",
+    "narrative_pronoun": "cậu ta",
+    "dialogue_pronoun_self": "em / tôi",
+    "dialogue_pronoun_target": "anh / Tranh Tranh",
+    "speech_style": "Nũng nịu, ích kỷ, quen được nuông chiều",
+    "notes": "Mắt xanh lục, mị ma, ngoại tình với nhiều người trong khi đang hẹn hò với Tạ Tranh."
+  },
+  {
+    "name": "Lục Dũng / Hồ Dũng",
+    "name_hv": "Lục Dũng / Hồ Dũng",
+    "name_cn": "陆勇 / 胡勇",
+    "gender": "Nam",
+    "role": "Sư phụ tiệm sửa chữa phi hành khí của Tạ Tranh",
+    "narrative_pronoun": "ông",
+    "dialogue_pronoun_self": "ta / sư phụ",
+    "dialogue_pronoun_target": "con / Tiểu Tạ",
+    "speech_style": "Thật thà, nhiệt tình, thương học trò",
+    "notes": "Ủng hộ Tạ Tranh quay lại quân ngũ."
+  },
+  {
+    "name": "Triệu Hữu Kinh",
+    "name_hv": "Triệu Hữu Kinh",
+    "name_cn": "赵佑经",
+    "gender": "Nam",
+    "role": "Bạn cùng phòng trọ, đồng nghiệp học việc của Tạ Tranh",
+    "narrative_pronoun": "cậu ta",
+    "dialogue_pronoun_self": "em",
+    "dialogue_pronoun_target": "anh Tạ",
+    "speech_style": "Chăm chỉ, lễ phép",
+    "notes": "Thường được gọi là Tiểu Triệu."
+  },
+  {
+    "name": "Thang Tử Quân",
+    "name_hv": "Thang Tử Quân",
+    "name_cn": "汤子君",
+    "gender": "Nam",
+    "role": "Đồng đội cũ trong Đội Phi Ưng (đã hy sinh ở tuổi 19)",
+    "narrative_pronoun": "cậu ta",
+    "dialogue_pronoun_self": "em / tôi",
+    "dialogue_pronoun_target": "đội trưởng",
+    "speech_style": "Nhiệt huyết, sùng bái Tạ Tranh và Minh Hồi Ý",
+    "notes": "Bị phó đội trưởng Văn Thanh bỏ rơi dẫn đến hy sinh; cuối cùng được Minh Hồi Ý và Tạ Tranh tìm ra bằng chứng rửa oan."
+  },
+  {
+    "name": "Văn Thanh",
+    "name_hv": "Văn Thanh",
+    "name_cn": "文青",
+    "gender": "Nam",
+    "role": "Phó đội trưởng Đội Phi Ưng (phản diện phụ)",
+    "narrative_pronoun": "gã",
+    "dialogue_pronoun_self": "tôi",
+    "dialogue_pronoun_target": "cấp trên",
+    "speech_style": "Ích kỷ, giả tạo",
+    "notes": "Chỉnh sửa băng ghi hình che giấu việc bỏ mặc Thang Tử Quân; bị Minh Hồi Ý nộp hồ sơ điều tra và phanh phui."
   }
 ]

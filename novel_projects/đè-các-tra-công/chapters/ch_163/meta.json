@@ -1,9 +1,20 @@
 {
   "chapter_id": "ch_163",
-  "chapter_number": 163,
-  "title": "第163章 第 163 章: 接正文，休假",
-  "n_paragraphs": 91,
-  "status": "RAW",
-  "source_url": "https://www.xbanxia.cc/books/421072/73761553.html",
-  "imported_at": "2026-12-01T22:24:14.439581+07:00"
+  "chapter_no": 163,
+  "title": "Chương 163: Ngoại truyện: Kỳ nghỉ phép ngọt ngào",
+  "title_zh": "第 163 章: 接正文，休假",
+  "source_paragraphs": 91,
+  "translated_paragraphs": 91,
+  "alignment_ratio": 1.0,
+  "status": "translated",
+  "qc_approved": true,
+  "translated_at": "2026-12-05T21:46:00+07:00",
+  "characters": [
+    "Tạ Tranh",
+    "Minh Hồi Ý"
+  ],
+  "pronoun_binding": {
+    "Tạ Tranh": "anh (ngôi 3)",
+    "Minh Hồi Ý": "hắn (ngôi 3)"
+  }
 }

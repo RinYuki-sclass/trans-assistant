@@ -37,8 +37,20 @@
   },
   {
     "Nhân vật A": "Tạ Tranh (谢争)",
-    "Quan hệ": "Công x Thụ (Đơn nguyên 4)",
-    "Nhân vật B": "Tử đối đầu Mị ma",
-    "Ghi chú": "Oan gia ngõ hẹp, đè kẻ thù truyền kiếp."
+    "Quan hệ": "Công x Thụ / Tử đối đầu thành người yêu (Đơn nguyên 4)",
+    "Nhân vật B": "Minh Hồi Ý (明回意)",
+    "Ghi chú": "Tử đối đầu từ năm 3 tuổi (trường mẫu giáo) đến quân ngũ. Tạ Tranh nhận nhiệm vụ hệ thống, giúp Minh Hồi Ý thoát khỏi thiết lập nguyên tác và khống chế bản năng mị ma, cả hai xác nhận tình cảm và kề vai chiến đấu."
+  },
+  {
+    "Nhân vật A": "Tạ Tranh (谢争)",
+    "Quan hệ": "Người yêu cũ (Đã chia tay)",
+    "Nhân vật B": "Ôn Bạc Hà (温薄荷)",
+    "Ghi chú": "Ôn Bạc Hà là mị ma ngoại tình với nhiều người; Tạ Tranh dứt khoát chia tay."
+  },
+  {
+    "Nhân vật A": "Minh Hồi Ý (明回意)",
+    "Quan hệ": "Anh em cùng mẹ khác cha (Rạn nứt)",
+    "Nhân vật B": "Ôn Bạc Hà (温薄荷)",
+    "Ghi chú": "Minh Hồi Ý thức tỉnh khỏi thiết lập nguyên tác, thất vọng trước sự ích kỷ của Ôn Bạc Hà."
   }
 ]

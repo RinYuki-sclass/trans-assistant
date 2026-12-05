@@ -1,9 +1,24 @@
 {
   "chapter_id": "ch_151",
-  "chapter_number": 151,
-  "title": "第151章 第 151 章: 明回意才剛剛用魅魔化當借口，他要是現在說不餓無疑是打自己的……",
-  "n_paragraphs": 106,
-  "status": "RAW",
-  "source_url": "https://www.xbanxia.cc/books/421072/73761541.html",
-  "imported_at": "2026-12-01T22:24:12.148806+07:00"
+  "chapter_no": 151,
+  "title": "Chương 151: Thức tỉnh khỏi thiết lập và nụ hôn bất ngờ",
+  "title_zh": "第 151 章",
+  "source_paragraphs": 106,
+  "translated_paragraphs": 106,
+  "alignment_ratio": 1.0,
+  "status": "translated",
+  "qc_approved": true,
+  "translated_at": "2026-12-05T21:34:00+07:00",
+  "characters": [
+    "Tạ Tranh",
+    "Minh Hồi Ý",
+    "Ôn Bạc Hà",
+    "Bong Bóng Đại Vương"
+  ],
+  "pronoun_binding": {
+    "Tạ Tranh": "anh (ngôi 3)",
+    "Minh Hồi Ý": "hắn (ngôi 3)",
+    "Ôn Bạc Hà": "cậu ta (ngôi 3)",
+    "Bong Bóng Đại Vương": "nó / hệ thống"
+  }
 }

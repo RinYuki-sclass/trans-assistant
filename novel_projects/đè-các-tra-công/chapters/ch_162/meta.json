@@ -1,9 +1,24 @@
 {
   "chapter_id": "ch_162",
-  "chapter_number": 162,
-  "title": "第162章 結局:大結局",
-  "n_paragraphs": 89,
-  "status": "RAW",
-  "source_url": "https://www.xbanxia.cc/books/421072/73761552.html",
-  "imported_at": "2026-12-01T22:24:14.510120+07:00"
+  "chapter_no": 162,
+  "title": "Chương 162: Đại Kết Cục — Vinh quang trở về",
+  "title_zh": "第 162 章",
+  "source_paragraphs": 89,
+  "translated_paragraphs": 89,
+  "alignment_ratio": 1.0,
+  "status": "translated",
+  "qc_approved": true,
+  "translated_at": "2026-12-05T21:45:00+07:00",
+  "characters": [
+    "Tạ Tranh",
+    "Minh Hồi Ý",
+    "Bong Bóng Đại Vương",
+    "Thang Tử Quân",
+    "Văn Thanh"
+  ],
+  "pronoun_binding": {
+    "Tạ Tranh": "anh (ngôi 3)",
+    "Minh Hồi Ý": "hắn (ngôi 3)",
+    "Bong Bóng Đại Vương": "nó / hệ thống"
+  }
 }

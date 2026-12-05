@@ -1,4 +1,4 @@
-# MỤC LỤC: Đè Các Tra Công (攻了渣攻们)
+﻿# MỤC LỤC: Đè Các Tra Công (攻了渣攻们)
 
 > Tổng số chương: 165 chương (Đã nạp raw từ xbanxia.cc).
 
@@ -134,38 +134,38 @@
 | 128 | 第128章 完結:大結局 | 105 | Chờ dịch (RAW) |
 | 129 | 第129章 番外:對沈沉一見鐘情if線 | 104 | Chờ dịch (RAW) |
 | 130 | 第130章 番外:竹馬if線 | 108 | Chờ dịch (RAW) |
-| 131 | 第131章 第 131 章: 客廳裏的氣氛緊張到就連傭人們都察覺到了，這種情況基本很少發 | 118 | Chờ dịch (RAW) |
-| 132 | 第132章 第 132 章: 泡泡被謝争吵到了，這一聲簡直是破鑼嗓子啊，吓它泡泡大王一 | 101 | Chờ dịch (RAW) |
-| 133 | 第133章 第 133 章: 泡泡：【诶呀，你這個要求不對，直接讓他給你睡啊，快改口。】 | 88 | Chờ dịch (RAW) |
-| 134 | 第134章 第 134 章: “傻樂什麽呢？”胡勇好奇的瞧着嘴角就沒下來過的謝争，懷疑這 | 103 | Chờ dịch (RAW) |
-| 135 | 第135章 第 135 章: 明小姐三個字砸的明回意更加擡不起頭，他是一直都知道謝争這個 | 171 | Chờ dịch (RAW) |
-| 136 | 第136章 第 136 章: 泡泡：噗，為什麽這句話說得這麽搞笑？ 謝争硬 | 103 | Chờ dịch (RAW) |
-| 137 | 第137章 第 137 章: 明回意的胸口劇烈起伏着，簡直要把旗袍那幾顆珍珠扣給崩開，剛 | 103 | Chờ dịch (RAW) |
-| 138 | 第138章 第 138 章: 訓練館內，這個時間天還沒亮，只有謝争一個人雷打不動地跑來訓…… | 102 | Chờ dịch (RAW) |
-| 139 | 第139章 第 139 章: 和溫薄荷那雙綠色眼珠對上的那一刻明回意連呼吸都不能了，他自 | 110 | Chờ dịch (RAW) |
-| 140 | 第140章 第 140 章: 周圍來往的人和喧鬧的聲音在這一刻在謝争的世界裏全部消失，只 | 110 | Chờ dịch (RAW) |
-| 141 | 第141章 第 141 章: 明回意：“哪個醫院？哪個醫生？” | 108 | Chờ dịch (RAW) |
-| 142 | 第142章 第 142 章: 明回意瞳孔陡然瞪大，味蕾好像爆炸了般讓他有些暈眩，差點就要 | 108 | Chờ dịch (RAW) |
-| 143 | 第143章 第 143 章: 謝争在樓下火鍋店心不在焉地吃着火鍋，對面溫薄荷在說什麽完全…… | 107 | Chờ dịch (RAW) |
-| 144 | 第144章 第 144 章: 明回意眼底的糾結泛濫成災，如果魅魔是真實存在的，如果他搜到 | 90 | Chờ dịch (RAW) |
-| 145 | 第145章 第 145 章: 明回意的嘴巴張到最大緊緊包住他好不容易得到的食物，一副要把…… | 91 | Chờ dịch (RAW) |
-| 146 | 第146章 第 146 章: 角…… 雖然之前已經有這個猜想但親眼看到謝争 | 90 | Chờ dịch (RAW) |
-| 147 | 第147章 第 147 章: 明回意騎坐在謝争身上，又餓又饞口水都要流出來，偏偏一雙手被…… | 109 | Chờ dịch (RAW) |
-| 148 | 第148章 第 148 章: 手握的再怎麽緊和嘴巴都不一樣，沒有嘴巴那麽溫暖濕熱更沒有那…… | 125 | Chờ dịch (RAW) |
-| 149 | 第149章 第 149 章: 摳進絲襪窟窿裏的手指稍稍加重些力氣，窟窿就大了一點，還勾的…… | 96 | Chờ dịch (RAW) |
-| 150 | 第150章 第 150 章: 懲罰用具發狠的在絲襪窟窿裏穿梭着，讓窟窿周圍多了一條條抽絲…… | 98 | Chờ dịch (RAW) |
-| 151 | 第151章 第 151 章: 明回意才剛剛用魅魔化當借口，他要是現在說不餓無疑是打自己的…… | 106 | Chờ dịch (RAW) |
-| 152 | 第152章 第 152 章: 唇剛剛貼上就分開。 快的謝争就感覺自己好像被…… | 102 | Chờ dịch (RAW) |
-| 153 | 第153章 第 153 章: “小趙，不好意思啊，我過一陣就要搬走了，你需要重新找一個合…… | 117 | Chờ dịch (RAW) |
-| 154 | 第154章 第 154 章: 不自覺沉浸在親吻中的明回意被這個聲音吓的在謝争懷裏一抖，眼…… | 93 | Chờ dịch (RAW) |
-| 155 | 第155章 第 155 章: 門關上，把溫薄荷不甘心追上來的腳步還有他憤怒又委屈的哭喊全…… | 100 | Chờ dịch (RAW) |
-| 156 | 第156章 第 156 章: “啊。” 明回意不受控的哼了聲，尾巴好像連接着他的脊…… | 104 | Chờ dịch (RAW) |
-| 157 | 第157章 第 157 章: 卧室裏只剩下了謝争，他手裏拿着那份邀請文件，不厚，只有一張…… | 101 | Chờ dịch (RAW) |
-| 158 | 第158章 第 158 章: 明明是對視過無數雙的眼睛，這次從心底冒出來的卻不是勝負欲，…… | 90 | Chờ dịch (RAW) |
-| 159 | 第159章 第 159 章: 知道了，明回意在心裏重複了遍謝争的回答，聽懂了他的意思，他…… | 87 | Chờ dịch (RAW) |
-| 160 | 第160章 第 160 章: 明回意所有裸露在外的皮膚全部紅透，他覺得自己簡直就是一個大…… | 91 | Chờ dịch (RAW) |
-| 161 | 第161章 第 161 章:脹，好脹。明回意眼神都有些迷離，他的肚子終…… | 90 | Chờ dịch (RAW) |
-| 162 | 第162章 結局:大結局 | 89 | Chờ dịch (RAW) |
-| 163 | 第163章 第 163 章: 接正文，休假 | 91 | Chờ dịch (RAW) |
-| 164 | 第164章 第 164 章:幼兒園 | 67 | Chờ dịch (RAW) |
+| 131 | Chương 131: Hệ thống Đè Tra Công và tử đối đầu |  | Đã dịch (QC Passed) |
+| 132 | Chương 132: Đánh một trận, thua mặc đồ nữ |  | Đã dịch (QC Passed) |
+| 133 | Chương 133: Sườn xám đen, tất trắng |  | Đã dịch (QC Passed) |
+| 134 | Chương 134: Hồi ức đẫm máu và Minh tiểu thư mặc sườn xám |  | Đã dịch (QC Passed) |
+| 135 | Chương 135: Cậu thay cậu ta hôn tôi đi |  | Đã dịch (QC Passed) |
+| 136 | Chương 136: Nụ hôn cưỡng ép và đoạn ghi âm tai quái |  | Đã dịch (QC Passed) |
+| 137 | Chương 137: Nụ hôn đầu và kế hoạch mới |  | Đã dịch (QC Passed) |
+| 138 | Chương 138: Chạm mặt ở chợ đêm |  | Đã dịch (QC Passed) |
+| 139 | Chương 139: Anh không có lỗi |  | Đã dịch (QC Passed) |
+| 140 | Chương 140: Cậu cũng không được có tì vết |  | Đã dịch (QC Passed) |
+| 141 | Chương 141: Chuyện lớn |  | Đã dịch (QC Passed) |
+| 142 | Chương 142: Ánh trăng giấu trong tủ |  | Đã dịch (QC Passed) |
+| 143 | Chương 143: Bữa tiệc chia tay và nghi vấn mị ma | 107 | Đã dịch (QC Passed) |
+| 144 | Chương 144: Thử nghiệm mị ma trong phi hành khí | 90 | Đã dịch (QC Passed) |
+| 145 | Chương 145: Bắt quả tang và đôi sừng mị ma | 91 | Đã dịch (QC Passed) |
+| 146 | Chương 146: Bản tính mị ma và lời thỉnh cầu của Tạ Tranh | 90 | Đã dịch (QC Passed) |
+| 147 | Chương 147: Thỏa thuận 3 tháng và chiếc áo giặt tay | 109 | Đã dịch (QC Passed) |
+| 148 | Chương 148: Y tá Minh mặc tất lưới đỏ và vị khách không mời | 125 | Đã dịch (QC Passed) |
+| 149 | Chương 149: Hình phạt tất lưới đỏ trước cửa nhà | 96 | Đã dịch (QC Passed) |
+| 150 | Chương 150: Búp bê rách nát và sự thật chối bỏ | 98 | Đã dịch (QC Passed) |
+| 151 | Chương 151: Thức tỉnh khỏi thiết lập và nụ hôn bất ngờ | 106 | Đã dịch (QC Passed) |
+| 152 | Chương 152: Vợ yêu đại nhân và lời cảm ơn bằng miệng | 102 | Đã dịch (QC Passed) |
+| 153 | Chương 153: Về nhà xin quay lại quân đội và nụ hôn ngoài hành lang | 117 | Đã dịch (QC Passed) |
+| 154 | Chương 154: Bắt gian ngoài hành lang và lời tuyên bố chính thức | 93 | Đã dịch (QC Passed) |
+| 155 | Chương 155: Ký ức thanh xuân và chiếc đuôi mị ma | 100 | Đã dịch (QC Passed) |
+| 156 | Chương 156: Chiếc đuôi nhạy cảm và giấy mời nhập ngũ | 104 | Đã dịch (QC Passed) |
+| 157 | Chương 157: Ký giấy nhập ngũ và những giấc mơ thầm kín | 101 | Đã dịch (QC Passed) |
+| 158 | Chương 158: Cộng hưởng linh hồn và lời mời ngầm cuối tháng | 90 | Đã dịch (QC Passed) |
+| 159 | Chương 159: Trở lại chiến trường và lời nói dối ngọt ngào | 87 | Đã dịch (QC Passed) |
+| 160 | Chương 160: Mắc bẫy ngọt ngào và hoàn thành nhiệm vụ | 91 | Đã dịch (QC Passed) |
+| 161 | Chương 161: Đêm giao hòa và lời tỏ tình trong bóng tối | 90 | Đã dịch (QC Passed) |
+| 162 | Chương 162: Đại Kết Cục — Vinh quang trở về | 89 | Đã dịch (QC Passed) |
+| 163 | Chương 163: Ngoại truyện: Kỳ nghỉ phép ngọt ngào | 91 | Đã dịch (QC Passed) |
+| 164 | Chương 164: Ngoại truyện: Trường mẫu giáo | 67 | Đã dịch (QC Passed) |
 | 165 | 第165章 第 165 章 | 90 | Chờ dịch (RAW) |

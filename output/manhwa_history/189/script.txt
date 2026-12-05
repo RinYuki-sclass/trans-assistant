@@ -20,7 +20,7 @@ KR: 안전을 위해 시합 중계는 드론을 활용하여 보내드립니다!
 KR: 관중석에는 양측 길드 관계자만 자리하고 있는데요!
 Trên hàng ghế khán giả chỉ có đại diện hai bên công hội tham dự!
 
-[Hyuna]
+[Moon Hyuna]
 KR: 오, 한국에서도 중계하나 봐.
 Ồ, có vẻ ở Hàn Quốc cũng phát sóng trực tiếp.
 
@@ -34,7 +34,7 @@ Cục trưởng Song cũng bị lôi ra ngoài kìa.
 
 [Moon Hyuna]
 KR: 화면 꽉 차
-Muốn Kín cả màn hình
+Muốn kín cả màn hình
 
 [Han Yoojin]
 KR: 그분은 쉬는 날이 없네요…
@@ -102,9 +102,9 @@ Gakuto đang truy đuổi Park Yerim.
 
 [Han Yoohyun]
 KR: 거리를 두는 게 유리할 텐데, 순간 이동으로 떨쳐낼 수 있을지.
-Giữ khoảng cách sẽ có lợi hơn, liệu cô ta có thể dùng dịch chuyển tức thời để cắt đuôi được không?
+Giữ khoảng cách sẽ lợi hơn, liệu cô ấy có dùng dịch chuyển cắt đuôi được không?
 
-[Yerim]
+[Park Yerim]
 KR: 역시 빠르다! 처음 만났을 때도 그랬지만…
 Quả nhiên nhanh thật! Ngay cả lần đầu chạm trán cũng vậy nhưng…
 
@@ -149,7 +149,7 @@ Thợ săn Gakuto đang dồn ép đối thủ!
 
 [MC]
 KR: 박예림 헌터, 이대로 밀려나나요?!
-liệu Thợ săn Park Yerim có bị đẩy lùi như thế này không?!
+Liệu Thợ săn Park Yerim có bị đẩy lùi như thế này không?!
 
 [Park Yerim]
 KR: 아, 좀…!
@@ -200,13 +200,13 @@ Chỉ vài tháng sau khi thức tỉnh mà đã có màn thể hiện áp đả
 
 [MC]
 KR: 박예림 헌터, 이렇게 승리를 거머쥐나요?!
-liệu Thợ săn Park Yerim sẽ giành chiến thắng như thế này sao?!
+Liệu Thợ săn Park Yerim sẽ giành chiến thắng như thế này sao?!
 
-[Park Yerim]
+[Iwahata Gakuto]
 KR: …과연, 대결 장소로 바닷가를 택할 만하군.
 …Quả nhiên, chọn bờ biển làm nơi quyết đấu là đúng đắn.
 
-[Park Yerim]
+[Iwahata Gakuto]
 KR: 이 정도의 얼음을 퍼부으려면 그만큼의 습기가 필요할 테니.
 Bởi vì muốn trút lượng băng cỡ này thì cần chừng ấy độ ẩm.
 
@@ -228,7 +228,7 @@ Chỉ bằng một nhát chém, ngọn núi băng khổng lồ đã bị chém �
 
 [Shishio]
 KR: 빠른 속도도 자랑거리지만, 가쿠토의 진면목은 저거지.
-Tốc độ nhanh đúng là đáng tự hào thật đấy, nhưng bản lĩnh thực sự của Gakuto là thứ kia cơ.
+Tốc độ nhanh đúng là đáng nể, nhưng bản lĩnh thật sự của Gakuto là thứ kia cơ.
 
 [Shishio]
 KR: [화산의 열기]
@@ -240,7 +240,7 @@ Kỹ năng cấp S khiến không khí xung quanh sục sôi cuồn cuộn!
 
 [Shishio]
 KR: 중급 헌터 상대라면 체내의 수분까지 순식간에 끓어올라 죽음에 이를 정도!
-Nếu đối đầu với thợ săn trung cấp, ngay cả nước trong cơ thể cũng sẽ sôi sùng sục trong chớp mắt đến mức tử trận!
+Gặp thợ săn trung cấp thì nước trong cơ thể cũng sôi sùng sục mà chết ngay!
 
 [Iwahata Gakuto]
 KR: 준비 운동은 끝났다!
@@ -335,7 +335,7 @@ Tôi bảo là tôi chỉ mới vừa khởi động xong thôi.
 
 [Han Yoojin]
 KR: 뭐야, 지진?!
-gì thế, động đất hả?!
+Gì thế, động đất hả?!
 
 [Han Yoohyun]
 KR: 아니야. 이건…
@@ -395,7 +395,7 @@ KR: 습기가 네 편이라고? 그 정도로는 안 될 걸.
 
 [Park Yerim]
 KR: 이 바닷물이
-Bởi vì toàn bộ nước biển này
+Bởi vì vùng biển này
 
 [Park Yerim]
 KR: 전부 내 편이니까!

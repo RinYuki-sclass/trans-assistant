@@ -90,7 +90,7 @@ Ta mà lại chịu lùi bước ở đây sao?!
 
 [Iwahata Gakuto]
 KR: 내 열기, 한계까지 끌어내 보이지!
-Ta sẽ bung tỏa toàn bộ nhiệt lượng đến tận giới hạn cho ngươi xem!
+Ta sẽ bung tỏa nhiệt lượng đến tận giới hạn cho cô xem!
 
 [Park Yerim]
 KR: 그렇게 나오셔야지!
@@ -137,7 +137,7 @@ Cảm giác phấn khích khi được dốc trọn toàn lực va chạm đến
 
 [Shishio]
 KR: 그걸 느끼고 있는 것이지! 보는 나 또한 피가 끓는구나!
-Bọn họ đang tận hưởng điều đó đấy! Đến ta nhìn vào mà máu nóng cũng sôi sục cả lên!
+Họ đang tận hưởng điều đó đấy! Đến ta nhìn cũng thấy sôi máu lên rồi!
 
 [Quân sư]
 KR: 저는 주민 보상금 책정 때문에 애가 끓는데요…
@@ -231,7 +231,7 @@ Chắc hẳn cô ấy đã đóng băng bên dưới để Thợ săn Gakuto kh�
 
 [Bình luận viên]
 KR: 물로 공기까지 차단했을 테니 더더욱 버티기 어려워졌지요.
-Thậm chí còn dùng nước cắt đứt toàn bộ dưỡng khí, thế này thì đối phương càng khó mà cầm cự.
+Lại còn dùng nước cắt cả dưỡng khí, thế này đối phương càng khó cầm cự.
 
 [Bình luận viên]
 KR: 그렇다면 결과는...
@@ -353,11 +353,11 @@ Không được phép dễ dàng tìm đến cái chết như thế!!
 
 [Shishio]
 KR: 동료를 잃고 게이트석을 쓰더라도 살아만 나온다면 던전은 다시 공략할 수 있으며
-Dù có mất đi đồng đội và phải dùng đến Môn thạch, chỉ cần sống sót trở về thì ngục tối vẫn có thể chinh phục lại từ đầu,
+Dù mất đồng đội hay phải dùng Môn thạch, chỉ cần sống sót về thì vẫn chinh phục lại ngục tối được,
 
 [Shishio]
 KR: 승부에 패해도 살아만 있다면 설욕의 기회는 주어지는 법!
-Dù có nếm mùi thất bại, chỉ cần bảo toàn được tính mạng thì cơ hội phục thù vẫn luôn rộng mở!
+Dù thua trận, chỉ cần giữ được mạng thì cơ hội phục thù vẫn luôn còn đó!
 
 [Iwahata Gakuto]
 KR: 시시오 님…
@@ -365,7 +365,7 @@ Shishio đại nhân…
 
 [Shishio]
 KR: 멋진 승부였다. 상대의 힘을 모두 끌어낸 건 대단한 성과야!
-Đó là một trận đấu tuyệt vời. Ép được đối thủ phải tung ra toàn bộ sức mạnh đã là một chiến công đáng khen ngợi rồi!
+Trận đấu hay lắm. Ép đối thủ tung hết sức mạnh đã là chiến công đáng khen rồi!
 
 [Shishio]
 KR: 향후 당당한 승부를 위해 더욱 실력을 갈고 닦도록.
@@ -393,7 +393,7 @@ Sao nhóc không dùng [Vô Ảnh Nhật]?
 
 [Han Yoojin]
 KR: 그거 써서 가쿠토 발 묶고 네 속성 강화하면 더 유리했을 텐데.
-Dùng chiêu đó để giữ chân Gakuto rồi cường hóa thuộc tính của nhóc thì có phải chiếm thế thượng phong hơn không?
+Dùng chiêu đó giữ chân Gakuto rồi cường hóa thuộc tính của nhóc chẳng phải lợi hơn sao?
 
 [Park Yerim]
 KR: 어, 눈치 채셨어요?
