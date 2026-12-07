@@ -1,0 +1,66 @@
+[
+  {
+    "name": "徐絮影",
+    "hanviet_name": "Từ Nhứ Ảnh",
+    "role": "Công chính (Arc 1)",
+    "gender": "Nam",
+    "third_person_pronoun": "anh",
+    "notes": "Anh trai không cùng huyết thống của Phó Ngôn Triệt ở Thế giới 1 (Hiện đại), ăn chơi nhưng thông minh và thẳng thắn."
+  },
+  {
+    "name": "傅言澈",
+    "hanviet_name": "Phó Ngôn Triệt",
+    "role": "Thụ chính (Arc 1)",
+    "gender": "Nam",
+    "third_person_pronoun": "hắn",
+    "notes": "Nam chính Long Ngạo Thiên trong 《商界风云》, tâm cơ thâm trầm."
+  },
+  {
+    "name": "黎渺",
+    "hanviet_name": "Lê Diểu",
+    "role": "Công chính (Arc 2)",
+    "gender": "Nam",
+    "third_person_pronoun": "anh",
+    "notes": "Chủ nhà trọ, ID game Sơ Quang / nick phụ Nguyệt Lạc Ô Đề (hệ phái Vận Khanh)."
+  },
+  {
+    "name": "江宿隅",
+    "hanviet_name": "Giang Túc Ngung",
+    "role": "Thụ chính (Arc 2)",
+    "gender": "Nam",
+    "third_person_pronoun": "hắn",
+    "notes": "Nam chính Long Ngạo Thiên, ID game Hủ Ngọc (hệ phái Mặc Khách)."
+  },
+  {
+    "name": "白随",
+    "hanviet_name": "Bạch Tùy",
+    "role": "Công chính (Arc 3)",
+    "gender": "Nam",
+    "third_person_pronoun": "anh",
+    "notes": "Dẫn đường tóc đen dài đeo kính không gọng, tinh thần thể Tiểu Duẩn (chim ưng cười)."
+  },
+  {
+    "name": "宗桓峥",
+    "hanviet_name": "Tông Hoàn Tranh",
+    "role": "Thụ chính (Arc 3)",
+    "gender": "Nam",
+    "third_person_pronoun": "hắn",
+    "notes": "Lính gác huyền thoại, đội trưởng Tiểu đội Rừng Rậm, tinh thần thể rắn vàng nhỏ."
+  },
+  {
+    "name": "荀元明",
+    "hanviet_name": "Tuân Nguyên Minh",
+    "role": "Nhân vật phụ quan trọng (Arc 3)",
+    "gender": "Nam",
+    "third_person_pronoun": "y",
+    "notes": "Đệ nhất Dẫn đường Đế Đô kiêm bác sĩ, thực chất là em trai ruột thất lạc của Bạch Tùy."
+  },
+  {
+    "name": "炮灰拯救系统001",
+    "hanviet_name": "Hệ thống Cứu Vớt Pháo Hôi 001",
+    "role": "Hệ thống",
+    "gender": "Không",
+    "third_person_pronoun": "nó",
+    "notes": "Hệ thống 001 đồng hành qua cả 3 thế giới."
+  }
+]

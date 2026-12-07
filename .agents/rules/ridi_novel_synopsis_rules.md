@@ -38,7 +38,7 @@ Khi cào hoặc thu thập từ link RIDI (hoặc qua search/user cung cấp):
   - Cấu trúc URL ảnh bìa CDN chuẩn RIDI: `https://img.ridicdn.net/cover/<book_id>/xxlarge` (chất lượng sắc nét nhất).
   - Hoặc nếu người dùng tải ảnh offline: lưu file ảnh đặt tên là `cover.jpg` / `cover.png` / `cover.webp` đặt trực tiếp tại `novel_projects/<slug>/cover.<ext>`.
 - **`keywords`**: Mảng danh sách các từ khóa chính dịch sang tiếng Việt kèm từ gốc.
-- **`is_completed`**: Luôn mặc định là `false` khi khởi tạo mới (để truyện xuất hiện ngay trong tab chính **"📚 Đang Theo Dõi"**, tuyệt đối không tự ý set `true` làm ẩn vào tab Đã Đọc Xong).
+- **`is_completed`**: Luôn mặc định là `false` (kể cả khi khởi tạo mới hay khi đã dịch xong 100%). Trường này chỉ dùng để **người dùng tự đánh dấu theo tiến độ đọc thực tế ngoài đời**, tuyệt đối không tự ý set `true` theo tiến độ dịch làm ẩn truyện vào tab "Đã Đọc Xong".
 - **`is_dropped`**: Luôn mặc định là `false`.
 - **`description`**: **BẮT BUỘC lưu đầy đủ định dạng văn án hoàn chỉnh** (bao gồm Từ khóa, Giới thiệu nhân vật, Tóm tắt tác phẩm và Trích đoạn tâm đắc) theo đúng cấu trúc chuẩn bên dưới để hiển thị trọn vẹn trong Popup Dialog Văn Án của Streamlit.
 

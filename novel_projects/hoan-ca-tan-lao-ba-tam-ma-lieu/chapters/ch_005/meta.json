@@ -1,0 +1,12 @@
+{
+  "chapter_id": "ch_005",
+  "chapter_number": 5,
+  "title": "Chương 5",
+  "status": "qc_approved",
+  "qc_approved": true,
+  "paragraph_count": {
+    "source": 85,
+    "translation": 85
+  },
+  "notes": "Đã dọn 2 khối rác điều hướng 52shuku trong source.md, dịch 1:1 chuẩn 85/85 đoạn, đạt QC 100% và tuân thủ triệt để quy tắc chống đệm đuôi tình thái tự sự."
+}

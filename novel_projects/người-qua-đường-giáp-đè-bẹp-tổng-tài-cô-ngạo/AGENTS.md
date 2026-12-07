@@ -1,4 +1,4 @@
-# AGENT RULES: NGƯỜI QUA ĐƯỜNG GIÁP ĐÈ BẸP TỔNG TÀI CÔ NGẠO (路人甲压倒孤傲总裁)
+# AGENT RULES: NGƯỜI QUA ĐƯỜNG GIÁP ĐÈ BẸP TỔNG TÀI CAO NGẠO LẠNH LÙNG (路人甲压倒孤傲总裁)
 
 > **Tác giả:** Thập Ma A Lộ (什么阿路)  
 > **Thể loại:** Đam mỹ, hiện đại, giới giải trí (showbiz), xuyên thư, hệ thống, phản sáo lộ, hào môn thế gia, chủ công, mỹ cường công x cô ngạo tổng tài thụ, ngọt sủng hài hước, gương vỡ lại lành, 1v1, HE.  

@@ -1,0 +1,257 @@
+# Mục Lục Tiểu Thuyết: Sau Khi Xuyên Thành Phản Diện Tôi Công Luôn Long Ngạo Thiên [Xuyên Nhanh]
+
+> **Tác giả:** Ngã Hòa Độc Giả Bỉ Mệnh Trường (我和读者比命长) (我穿反派后攻了龙傲天！[快穿])
+> **Tiến độ dịch:** 0/250 Chương (0.0%)
+
+---
+
+- [Chương 1: 第1章 1v1真愛系統](chapters/ch_001/source.md) - **Chưa dịch**
+- [Chương 2: 第2章 第 2 章 你得賠我一個新的未婚妻](chapters/ch_002/source.md) - **Chưa dịch**
+- [Chương 3: 第3章 第 3 章 野驢](chapters/ch_003/source.md) - **Chưa dịch**
+- [Chương 4: 第4章 第 4 章 你是我的未婚妻](chapters/ch_004/source.md) - **Chưa dịch**
+- [Chương 5: 第5章 第 5 章 死變态](chapters/ch_005/source.md) - **Chưa dịch**
+- [Chương 6: 第6章 第 6 章 我不乾淨了！](chapters/ch_006/source.md) - **Chưa dịch**
+- [Chương 7: 第7章 第 7 章 知道錯了嗎？](chapters/ch_007/source.md) - **Chưa dịch**
+- [Chương 8: 第8章 第 8 章 離你旁邊那個人遠一點](chapters/ch_008/source.md) - **Chưa dịch**
+- [Chương 9: 第9章 第 9 章 衛生間做？](chapters/ch_009/source.md) - **Chưa dịch**
+- [Chương 10: 第10章 第 10 章 求你了](chapters/ch_010/source.md) - **Chưa dịch**
+- [Chương 11: 第11章 第 11 章 他有個屁的潔癖！](chapters/ch_011/source.md) - **Chưa dịch**
+- [Chương 12: 第12章 第 12 章 不是，你有病啊！](chapters/ch_012/source.md) - **Chưa dịch**
+- [Chương 13: 第13章 第 13 章 對他很好了](chapters/ch_013/source.md) - **Chưa dịch**
+- [Chương 14: 第14章 第 14 章 刺激](chapters/ch_014/source.md) - **Chưa dịch**
+- [Chương 15: 第15章 第 15 章 無敵的腰子](chapters/ch_015/source.md) - **Chưa dịch**
+- [Chương 16: 第16章 第 16 章 我有自己的節奏](chapters/ch_016/source.md) - **Chưa dịch**
+- [Chương 17: 第17章 第 17 章 相信](chapters/ch_017/source.md) - **Chưa dịch**
+- [Chương 18: 第18章 第 18 章 拉黑](chapters/ch_018/source.md) - **Chưa dịch**
+- [Chương 19: 第19章 第 19 章 我傷的好重](chapters/ch_019/source.md) - **Chưa dịch**
+- [Chương 20: 第20章 第 20 章 你和白雪什麽關系？](chapters/ch_020/source.md) - **Chưa dịch**
+- [Chương 21: 第21章 第 21 章 親了一口](chapters/ch_021/source.md) - **Chưa dịch**
+- [Chương 22: 第22章 第 22 章 那你為什麽和我做？](chapters/ch_022/source.md) - **Chưa dịch**
+- [Chương 23: 第23章 第 23 章 禮物](chapters/ch_023/source.md) - **Chưa dịch**
+- [Chương 24: 第24章 第 24 章 大蠢豬！](chapters/ch_024/source.md) - **Chưa dịch**
+- [Chương 25: 第25章 第 25 章 江峋要結婚](chapters/ch_025/source.md) - **Chưa dịch**
+- [Chương 26: 第26章 第 26 章 和我沒有關](chapters/ch_026/source.md) - **Chưa dịch**
+- [Chương 27: 第27章 第 27 章 你要負責！](chapters/ch_027/source.md) - **Chưa dịch**
+- [Chương 28: 第28章 第 28 章 你恨我嗎？](chapters/ch_028/source.md) - **Chưa dịch**
+- [Chương 29: 第29章 第 29 章 和好](chapters/ch_029/source.md) - **Chưa dịch**
+- [Chương 30: 第30章 第 30 章 第一個世界](chapters/ch_030/source.md) - **Chưa dịch**
+- [Chương 31: 第31章 第 31 章 重操舊業](chapters/ch_031/source.md) - **Chưa dịch**
+- [Chương 32: 第32章 第 32 章 謝昀](chapters/ch_032/source.md) - **Chưa dịch**
+- [Chương 33: 第33章 第 33 章 陛下，我老](chapters/ch_033/source.md) - **Chưa dịch**
+- [Chương 34: 第34章 第 34 章 報複回去](chapters/ch_034/source.md) - **Chưa dịch**
+- [Chương 35: 第35章 第 35 章 乾什麽的？](chapters/ch_035/source.md) - **Chưa dịch**
+- [Chương 36: 第36章 第 36 章 侍寝](chapters/ch_036/source.md) - **Chưa dịch**
+- [Chương 37: 第37章 第 37 章 下藥](chapters/ch_037/source.md) - **Chưa dịch**
+- [Chương 38: 第38章 第 38 章 江峋的身份](chapters/ch_038/source.md) - **Chưa dịch**
+- [Chương 39: 第39章 第 39 章 翰林院入職](chapters/ch_039/source.md) - **Chưa dịch**
+- [Chương 40: 第40章 第 40 章 他好愛我](chapters/ch_040/source.md) - **Chưa dịch**
+- [Chương 41: 第41章 第 41 章 墜崖](chapters/ch_041/source.md) - **Chưa dịch**
+- [Chương 42: 第42章 第 42 章 雨夜](chapters/ch_042/source.md) - **Chưa dịch**
+- [Chương 43: 第43章 第 43 章 報應](chapters/ch_043/source.md) - **Chưa dịch**
+- [Chương 44: 第44章 第 44 章 賜婚](chapters/ch_044/source.md) - **Chưa dịch**
+- [Chương 45: 第45章 第 45 章 拒婚](chapters/ch_045/source.md) - **Chưa dịch**
+- [Chương 46: 第46章 第 46 章 掉馬](chapters/ch_046/source.md) - **Chưa dịch**
+- [Chương 47: 第47章 第 47 章 江峋出事](chapters/ch_047/source.md) - **Chưa dịch**
+- [Chương 48: 第48章 第 48 章 你是故意的](chapters/ch_048/source.md) - **Chưa dịch**
+- [Chương 49: 第49章 第 49 章 選秀](chapters/ch_049/source.md) - **Chưa dịch**
+- [Chương 50: 第50章 第 50 章 第二個世界](chapters/ch_050/source.md) - **Chưa dịch**
+- [Chương 51: 第51章 第 51 章 番外（奶+](chapters/ch_051/source.md) - **Chưa dịch**
+- [Chương 52: 第52章 第 52 章 他真是個大](chapters/ch_052/source.md) - **Chưa dịch**
+- [Chương 53: 第53章 第 53 章 謝總要對我](chapters/ch_053/source.md) - **Chưa dịch**
+- [Chương 54: 第54章 第 54 章 我是謝總的](chapters/ch_054/source.md) - **Chưa dịch**
+- [Chương 55: 第55章 第 55 章 沒說啊！沒](chapters/ch_055/source.md) - **Chưa dịch**
+- [Chương 56: 第56章 第 56 章 謝總居然白](chapters/ch_056/source.md) - **Chưa dịch**
+- [Chương 57: 第57章 第 57 章 對了，你和](chapters/ch_057/source.md) - **Chưa dịch**
+- [Chương 58: 第58章 第 58 章 韓導：我的](chapters/ch_058/source.md) - **Chưa dịch**
+- [Chương 59: 第59章 第 59 章 醜死了](chapters/ch_059/source.md) - **Chưa dịch**
+- [Chương 60: 第60章 第 60 章 幫忙檢查一](chapters/ch_060/source.md) - **Chưa dịch**
+- [Chương 61: 第61章 第 61 章 我老公是謝](chapters/ch_061/source.md) - **Chưa dịch**
+- [Chương 62: 第62章 第 62 章 六個小時，](chapters/ch_062/source.md) - **Chưa dịch**
+- [Chương 63: 第63章 第 63 章 死基佬](chapters/ch_063/source.md) - **Chưa dịch**
+- [Chương 64: 第64章 第 64 章 未婚妻？](chapters/ch_064/source.md) - **Chưa dịch**
+- [Chương 65: 第65章 第 65 章 龍傲天一夜](chapters/ch_065/source.md) - **Chưa dịch**
+- [Chương 66: 第66章 第 66 章 謝昀想要掐](chapters/ch_066/source.md) - **Chưa dịch**
+- [Chương 67: 第67章 第 67 章 原來只是單](chapters/ch_067/source.md) - **Chưa dịch**
+- [Chương 68: 第68章 第 68 章 謝昀最近的](chapters/ch_068/source.md) - **Chưa dịch**
+- [Chương 69: 第69章 第 69 章 戀綜開始](chapters/ch_069/source.md) - **Chưa dịch**
+- [Chương 70: 第70章 第 70 章 選擇心儀的](chapters/ch_070/source.md) - **Chưa dịch**
+- [Chương 71: 第71章 第 71 章 聊成黃/的](chapters/ch_071/source.md) - **Chưa dịch**
+- [Chương 72: 第72章 第 72 章 你這麽關心](chapters/ch_072/source.md) - **Chưa dịch**
+- [Chương 73: 第73章 第 73 章 家暴老公和](chapters/ch_073/source.md) - **Chưa dịch**
+- [Chương 74: 第74章 第 74 章 夫人，你也](chapters/ch_074/source.md) - **Chưa dịch**
+- [Chương 75: 第75章 第 75 章 他是我的](chapters/ch_075/source.md) - **Chưa dịch**
+- [Chương 76: 第76章 第 76 章 打起來！打](chapters/ch_076/source.md) - **Chưa dịch**
+- [Chương 77: 第77章 第 77 章 我們分手吧](chapters/ch_077/source.md) - **Chưa dịch**
+- [Chương 78: 第78章 第 78 章 叫十個保镖](chapters/ch_078/source.md) - **Chưa dịch**
+- [Chương 79: 第79章 第 79 章 色魔嗎？](chapters/ch_079/source.md) - **Chưa dịch**
+- [Chương 80: 第80章 第 80 章 結婚](chapters/ch_080/source.md) - **Chưa dịch**
+- [Chương 81: 第81章 第 81 章 出軌了](chapters/ch_081/source.md) - **Chưa dịch**
+- [Chương 82: 第82章 第 82 章 世界三完結](chapters/ch_082/source.md) - **Chưa dịch**
+- [Chương 83: 第83章 第 83 章 我要成親了](chapters/ch_083/source.md) - **Chưa dịch**
+- [Chương 84: 第84章 第 84 章 我養當文豪](chapters/ch_084/source.md) - **Chưa dịch**
+- [Chương 85: 第85章 第 85 章 謝昀出現](chapters/ch_085/source.md) - **Chưa dịch**
+- [Chương 86: 第86章 第 86 章 你為什麽在](chapters/ch_086/source.md) - **Chưa dịch**
+- [Chương 87: 第87章 第 87 章 不成親我就](chapters/ch_087/source.md) - **Chưa dịch**
+- [Chương 88: 第88章 第 88 章 你喜歡這些](chapters/ch_088/source.md) - **Chưa dịch**
+- [Chương 89: 第89章 第 89 章 晚上再做。](chapters/ch_089/source.md) - **Chưa dịch**
+- [Chương 90: 第90章 第 90 章 他以為他是](chapters/ch_090/source.md) - **Chưa dịch**
+- [Chương 91: 第91章 第 91 章 你的錢哪來](chapters/ch_091/source.md) - **Chưa dịch**
+- [Chương 92: 第92章 第 92 章 真的是甜的](chapters/ch_092/source.md) - **Chưa dịch**
+- [Chương 93: 第93章 第 93 章 謝昀很生氣](chapters/ch_093/source.md) - **Chưa dịch**
+- [Chương 94: 第94章 第 94 章 成親！](chapters/ch_094/source.md) - **Chưa dịch**
+- [Chương 95: 第95章 第 95 章 英雄救美](chapters/ch_095/source.md) - **Chưa dịch**
+- [Chương 96: 第96章 第 96 章 防患于未然](chapters/ch_096/source.md) - **Chưa dịch**
+- [Chương 97: 第97章 第 97 章 你人真好。](chapters/ch_097/source.md) - **Chưa dịch**
+- [Chương 98: 第98章 第 98 章 腎水虧空](chapters/ch_098/source.md) - **Chưa dịch**
+- [Chương 99: 第99章 第 99 章 逃犯](chapters/ch_099/source.md) - **Chưa dịch**
+- [Chương 100: 第100章 第 100 章 不是我乾的](chapters/ch_100/source.md) - **Chưa dịch**
+- [Chương 101: 第101章 第 101 章 雌雄雙煞](chapters/ch_101/source.md) - **Chưa dịch**
+- [Chương 102: 第102章 第 102 章 去縣城](chapters/ch_102/source.md) - **Chưa dịch**
+- [Chương 103: 第103章 第 103 章 你一直盯着](chapters/ch_103/source.md) - **Chưa dịch**
+- [Chương 104: 第104章 第 104 章 賭博要不得](chapters/ch_104/source.md) - **Chưa dịch**
+- [Chương 105: 第105章 第 105 章 手下出現](chapters/ch_105/source.md) - **Chưa dịch**
+- [Chương 106: 第106章 第 106 章 卑鄙小人！](chapters/ch_106/source.md) - **Chưa dịch**
+- [Chương 107: 第107章 第 107 章 都是戀愛腦](chapters/ch_107/source.md) - **Chưa dịch**
+- [Chương 108: 第108章 第 108 章 被抛棄了](chapters/ch_108/source.md) - **Chưa dịch**
+- [Chương 109: 第109章 第 109 章 你去死吧](chapters/ch_109/source.md) - **Chưa dịch**
+- [Chương 110: 第110章 第 110 章 冀州有誰在](chapters/ch_110/source.md) - **Chưa dịch**
+- [Chương 111: 第111章 第 111 章 五天都沒守](chapters/ch_111/source.md) - **Chưa dịch**
+- [Chương 112: 第112章 第 112 章 他的人](chapters/ch_112/source.md) - **Chưa dịch**
+- [Chương 113: 第113章 第 113 章 太子妃](chapters/ch_113/source.md) - **Chưa dịch**
+- [Chương 114: 第114章 第 114 章 太子妃就是](chapters/ch_114/source.md) - **Chưa dịch**
+- [Chương 115: 第115章 第 115 章 謝昀終于放](chapters/ch_115/source.md) - **Chưa dịch**
+- [Chương 116: 第116章 第 116 章 你的膽子，](chapters/ch_116/source.md) - **Chưa dịch**
+- [Chương 117: 第117章 第 117 章 我當你的爐](chapters/ch_117/source.md) - **Chưa dịch**
+- [Chương 118: 第118章 第 118 章 發財了！](chapters/ch_118/source.md) - **Chưa dịch**
+- [Chương 119: 第119章 第 119 章 惡心至極](chapters/ch_119/source.md) - **Chưa dịch**
+- [Chương 120: 第120章 第 120 章 好心的江峋](chapters/ch_120/source.md) - **Chưa dịch**
+- [Chương 121: 第121章 第 121 章 這要是他的](chapters/ch_121/source.md) - **Chưa dịch**
+- [Chương 122: 第122章 第 122 章 狗](chapters/ch_122/source.md) - **Chưa dịch**
+- [Chương 123: 第123章 第 123 章 我不滿意](chapters/ch_123/source.md) - **Chưa dịch**
+- [Chương 124: 第124章 第 124 章 讓江峋這個](chapters/ch_124/source.md) - **Chưa dịch**
+- [Chương 125: 第125章 第 125 章 如何得到師](chapters/ch_125/source.md) - **Chưa dịch**
+- [Chương 126: 第126章 第 126 章 他污蔑我了](chapters/ch_126/source.md) - **Chưa dịch**
+- [Chương 127: 第127章 第 127 章 我不同意](chapters/ch_127/source.md) - **Chưa dịch**
+- [Chương 128: 第128章 第 128 章 清心寡欲？](chapters/ch_128/source.md) - **Chưa dịch**
+- [Chương 129: 第129章 第 129 章 想要勾引謝](chapters/ch_129/source.md) - **Chưa dịch**
+- [Chương 130: 第130章 第 130 章 任憑道友驅](chapters/ch_130/source.md) - **Chưa dịch**
+- [Chương 131: 第131章 第 131 章 替身娃娃](chapters/ch_131/source.md) - **Chưa dịch**
+- [Chương 132: 第132章 第 132 章 頂別人的身](chapters/ch_132/source.md) - **Chưa dịch**
+- [Chương 133: 第133章 第 133 章 豈不遺憾？](chapters/ch_133/source.md) - **Chưa dịch**
+- [Chương 134: 第134章 第 134 章 他要譴責謝](chapters/ch_134/source.md) - **Chưa dịch**
+- [Chương 135: 第135章 第 135 章 還不如讓江](chapters/ch_135/source.md) - **Chưa dịch**
+- [Chương 136: 第136章 第 136 章 你的爐鼎給](chapters/ch_136/source.md) - **Chưa dịch**
+- [Chương 137: 第137章 第 137 章 他當然要滿](chapters/ch_137/source.md) - **Chưa dịch**
+- [Chương 138: 第138章 第 138 章 捅死江峋](chapters/ch_138/source.md) - **Chưa dịch**
+- [Chương 139: 第139章 第 139 章 來者全拒](chapters/ch_139/source.md) - **Chưa dịch**
+- [Chương 140: 第140章 第 140 章 你該不會喜](chapters/ch_140/source.md) - **Chưa dịch**
+- [Chương 141: 第141章 第 141 章 師尊](chapters/ch_141/source.md) - **Chưa dịch**
+- [Chương 142: 第142章 第 142 章 你怕是沒當](chapters/ch_142/source.md) - **Chưa dịch**
+- [Chương 143: 第143章 第 143 章 江峋不行了](chapters/ch_143/source.md) - **Chưa dịch**
+- [Chương 144: 第144章 第 144 章 答應我一件](chapters/ch_144/source.md) - **Chưa dịch**
+- [Chương 145: 第145章 第 145 章 懲罰](chapters/ch_145/source.md) - **Chưa dịch**
+- [Chương 146: 第146章 第 146 章 先殺後](chapters/ch_146/source.md) - **Chưa dịch**
+- [Chương 147: 第147章 第 147 章 怪盜謝昀!](chapters/ch_147/source.md) - **Chưa dịch**
+- [Chương 148: 第148章 第 148 章 道貌盎然](chapters/ch_148/source.md) - **Chưa dịch**
+- [Chương 149: 第149章 第 149 章 同歸于盡](chapters/ch_149/source.md) - **Chưa dịch**
+- [Chương 150: 第150章 第 150 章 大！](chapters/ch_150/source.md) - **Chưa dịch**
+- [Chương 151: 第151章 第 151 章 三十秒複活](chapters/ch_151/source.md) - **Chưa dịch**
+- [Chương 152: 第152章 第 152 章 上課](chapters/ch_152/source.md) - **Chưa dịch**
+- [Chương 153: 第153章 第 153 章 他肯定是！](chapters/ch_153/source.md) - **Chưa dịch**
+- [Chương 154: 第154章 第 154 章 女朋友](chapters/ch_154/source.md) - **Chưa dịch**
+- [Chương 155: 第155章 第 155 章 變态](chapters/ch_155/source.md) - **Chưa dịch**
+- [Chương 156: 第156章 第 156 章 不乖](chapters/ch_156/source.md) - **Chưa dịch**
+- [Chương 157: 第157章 第 157 章 不困嗎](chapters/ch_157/source.md) - **Chưa dịch**
+- [Chương 158: 第158章 第 158 章 教育](chapters/ch_158/source.md) - **Chưa dịch**
+- [Chương 159: 第159章 第 159 章 他早晚殺了](chapters/ch_159/source.md) - **Chưa dịch**
+- [Chương 160: 第160章 第 160 章 拿到玉佩，](chapters/ch_160/source.md) - **Chưa dịch**
+- [Chương 161: 第161章 第 161 章 替天行道](chapters/ch_161/source.md) - **Chưa dịch**
+- [Chương 162: 第162章 第 162 章 奇怪](chapters/ch_162/source.md) - **Chưa dịch**
+- [Chương 163: 第163章 第 163 章 作精](chapters/ch_163/source.md) - **Chưa dịch**
+- [Chương 164: 第164章 第 164 章 m](chapters/ch_164/source.md) - **Chưa dịch**
+- [Chương 165: 第165章 第 165 章 生怕有人毒](chapters/ch_165/source.md) - **Chưa dịch**
+- [Chương 166: 第166章 第 166 章 你可不要騙](chapters/ch_166/source.md) - **Chưa dịch**
+- [Chương 167: 第167章 第 167 章 你現在就要](chapters/ch_167/source.md) - **Chưa dịch**
+- [Chương 168: 第168章 第 168 章 你怎麽不跑](chapters/ch_168/source.md) - **Chưa dịch**
+- [Chương 169: 第169章 第 169 章 補償](chapters/ch_169/source.md) - **Chưa dịch**
+- [Chương 170: 第170章 第 170 章 金曉：江峋](chapters/ch_170/source.md) - **Chưa dịch**
+- [Chương 171: 第171章 第 171 章 無理取鬧的](chapters/ch_171/source.md) - **Chưa dịch**
+- [Chương 172: 第172章 第 172 章 他喜歡你！](chapters/ch_172/source.md) - **Chưa dịch**
+- [Chương 173: 第173章 第 173 章 啓程](chapters/ch_173/source.md) - **Chưa dịch**
+- [Chương 174: 第174章 第 174 章 雛鳥情節](chapters/ch_174/source.md) - **Chưa dịch**
+- [Chương 175: 第175章 第 175 章 神經病！](chapters/ch_175/source.md) - **Chưa dịch**
+- [Chương 176: 第176章 第 176 章 騙子](chapters/ch_176/source.md) - **Chưa dịch**
+- [Chương 177: 第177章 第 177 章 嘎嘣一下死](chapters/ch_177/source.md) - **Chưa dịch**
+- [Chương 178: 第178章 第 178 章 江峋瘋了](chapters/ch_178/source.md) - **Chưa dịch**
+- [Chương 179: 第179章 第 179 章 水](chapters/ch_179/source.md) - **Chưa dịch**
+- [Chương 180: 第180章 第 180 章 勾引](chapters/ch_180/source.md) - **Chưa dịch**
+- [Chương 181: 第181章 第 181 章 出事](chapters/ch_181/source.md) - **Chưa dịch**
+- [Chương 182: 第182章 第 182 章 不敢置信](chapters/ch_182/source.md) - **Chưa dịch**
+- [Chương 183: 第183章 第 183 章 在基地](chapters/ch_183/source.md) - **Chưa dịch**
+- [Chương 184: 第184章 第 184 章 重生](chapters/ch_184/source.md) - **Chưa dịch**
+- [Chương 185: 第185章 第 185 章 .....](chapters/ch_185/source.md) - **Chưa dịch**
+- [Chương 186: 第186章 第 186 章 小太監](chapters/ch_186/source.md) - **Chưa dịch**
+- [Chương 187: 第187章 第 187 章 狗皇帝](chapters/ch_187/source.md) - **Chưa dịch**
+- [Chương 188: 第188章 第 188 章 吃](chapters/ch_188/source.md) - **Chưa dịch**
+- [Chương 189: 第189章 第 189 章 爬床，不該](chapters/ch_189/source.md) - **Chưa dịch**
+- [Chương 190: 第190章 第 190 章 伺候](chapters/ch_190/source.md) - **Chưa dịch**
+- [Chương 191: 第191章 第 191 章 撒嬌](chapters/ch_191/source.md) - **Chưa dịch**
+- [Chương 192: 第192章 第 192 章 色令智昏](chapters/ch_192/source.md) - **Chưa dịch**
+- [Chương 193: 第193章 第 193 章 小李子也仰](chapters/ch_193/source.md) - **Chưa dịch**
+- [Chương 194: 第194章 第 194 章 謝和海](chapters/ch_194/source.md) - **Chưa dịch**
+- [Chương 195: 第195章 第 195 章 秘密](chapters/ch_195/source.md) - **Chưa dịch**
+- [Chương 196: 第196章 第 196 章 滾](chapters/ch_196/source.md) - **Chưa dịch**
+- [Chương 197: 第197章 第 197 章 報複](chapters/ch_197/source.md) - **Chưa dịch**
+- [Chương 198: 第198章 第 198 章 那勾引陛下](chapters/ch_198/source.md) - **Chưa dịch**
+- [Chương 199: 第199章 第 199 章 清炒苦瓜](chapters/ch_199/source.md) - **Chưa dịch**
+- [Chương 200: 第200章 第 200 章 昏君！暴君](chapters/ch_200/source.md) - **Chưa dịch**
+- [Chương 201: 第201章 第 201 章 你想當皇後](chapters/ch_201/source.md) - **Chưa dịch**
+- [Chương 202: 第202章 第 202 章 猶豫](chapters/ch_202/source.md) - **Chưa dịch**
+- [Chương 203: 第203章 第 203 章 十萬兩黃金](chapters/ch_203/source.md) - **Chưa dịch**
+- [Chương 204: 第204章 第 204 章 你騙朕？](chapters/ch_204/source.md) - **Chưa dịch**
+- [Chương 205: 第205章 第 205 章 方便](chapters/ch_205/source.md) - **Chưa dịch**
+- [Chương 206: 第206章 第 206 章 痛](chapters/ch_206/source.md) - **Chưa dịch**
+- [Chương 207: 第207章 第 207 章 你瘋了吧](chapters/ch_207/source.md) - **Chưa dịch**
+- [Chương 208: 第208章 第 208 章 喜歡男人](chapters/ch_208/source.md) - **Chưa dịch**
+- [Chương 209: 第209章 第 209 章 作弊](chapters/ch_209/source.md) - **Chưa dịch**
+- [Chương 210: 第210章 第 210 章 欠債還屁](chapters/ch_210/source.md) - **Chưa dịch**
+- [Chương 211: 第211章 第 211 章 你在擔心我](chapters/ch_211/source.md) - **Chưa dịch**
+- [Chương 212: 第212章 第 212 章 再賭？](chapters/ch_212/source.md) - **Chưa dịch**
+- [Chương 213: 第213章 第 213 章 他還能活！](chapters/ch_213/source.md) - **Chưa dịch**
+- [Chương 214: 第214章 第 214 章 陛下讓我做](chapters/ch_214/source.md) - **Chưa dịch**
+- [Chương 215: 第215章 第 215 章 大婚（最後](chapters/ch_215/source.md) - **Chưa dịch**
+- [Chương 216: 第216章 第 216 章 謝家人](chapters/ch_216/source.md) - **Chưa dịch**
+- [Chương 217: 第217章 第 217 章 這樣也好](chapters/ch_217/source.md) - **Chưa dịch**
+- [Chương 218: 第218章 第 218 章 天意](chapters/ch_218/source.md) - **Chưa dịch**
+- [Chương 219: 第219章 第 219 章 傻子](chapters/ch_219/source.md) - **Chưa dịch**
+- [Chương 220: 第220章 第 220 章 詐屍](chapters/ch_220/source.md) - **Chưa dịch**
+- [Chương 221: 第221章 第 221 章 請陛下賜死](chapters/ch_221/source.md) - **Chưa dịch**
+- [Chương 222: 第222章 第 222 章 我喜歡你](chapters/ch_222/source.md) - **Chưa dịch**
+- [Chương 223: 第223章 第 223 章 卧薪嘗膽](chapters/ch_223/source.md) - **Chưa dịch**
+- [Chương 224: 第224章 第 224 章 說開](chapters/ch_224/source.md) - **Chưa dịch**
+- [Chương 225: 第225章 第 225 章 大婚](chapters/ch_225/source.md) - **Chưa dịch**
+- [Chương 226: 第226章 第 226 章 正文完](chapters/ch_226/source.md) - **Chưa dịch**
+- [Chương 227: 第227章 第 227 章:匕首壞了](chapters/ch_227/source.md) - **Chưa dịch**
+- [Chương 228: 第228章 第 228 章:誰問你了！](chapters/ch_228/source.md) - **Chưa dịch**
+- [Chương 229: 第229章 第 229 章:快來救駕！！](chapters/ch_229/source.md) - **Chưa dịch**
+- [Chương 230: 第230章 第 230 章:幫助](chapters/ch_230/source.md) - **Chưa dịch**
+- [Chương 231: 第231章 第 231 章:元帥？](chapters/ch_231/source.md) - **Chưa dịch**
+- [Chương 232: 第232章 第 232 章:定十個！](chapters/ch_232/source.md) - **Chưa dịch**
+- [Chương 233: 第233章 第 233 章:假匕首](chapters/ch_233/source.md) - **Chưa dịch**
+- [Chương 234: 第234章 第 234 章:算賬](chapters/ch_234/source.md) - **Chưa dịch**
+- [Chương 235: 第235章 第 235 章:怎麽辦才能原諒我](chapters/ch_235/source.md) - **Chưa dịch**
+- [Chương 236: 第236章 第 236 章:學習](chapters/ch_236/source.md) - **Chưa dịch**
+- [Chương 237: 第237章 第 237 章:你不是嗎](chapters/ch_237/source.md) - **Chưa dịch**
+- [Chương 238: 第238章 第 238 章:首席](chapters/ch_238/source.md) - **Chưa dịch**
+- [Chương 239: 第239章 第 239 章:我的結婚對象是......](chapters/ch_239/source.md) - **Chưa dịch**
+- [Chương 240: 第240章 第 240 章:精神分裂](chapters/ch_240/source.md) - **Chưa dịch**
+- [Chương 241: 第241章 第 241 章:夫妻間最重要的是什麽](chapters/ch_241/source.md) - **Chưa dịch**
+- [Chương 242: 第242章 第 242 章:有備無患](chapters/ch_242/source.md) - **Chưa dịch**
+- [Chương 243: 第243章 第 243 章:我老公是江峋！](chapters/ch_243/source.md) - **Chưa dịch**
+- [Chương 244: 第244章 第 244 章:老頭子](chapters/ch_244/source.md) - **Chưa dịch**
+- [Chương 245: 第245章 第 245 章:休息三天](chapters/ch_245/source.md) - **Chưa dịch**
+- [Chương 246: 第246章 第 246 章:懲罰](chapters/ch_246/source.md) - **Chưa dịch**
+- [Chương 247: 第247章 第 247 章:四次](chapters/ch_247/source.md) - **Chưa dịch**
+- [Chương 248: 第248章 第 248 章:那個讓江峋用假匕首的混蛋是誰！](chapters/ch_248/source.md) - **Chưa dịch**
+- [Chương 249: 第249章 第 249 章:卑鄙的蟲族](chapters/ch_249/source.md) - **Chưa dịch**
+- [Chương 250: 第250章 第 250 章:一見鐘情](chapters/ch_250/source.md) - **Chưa dịch**

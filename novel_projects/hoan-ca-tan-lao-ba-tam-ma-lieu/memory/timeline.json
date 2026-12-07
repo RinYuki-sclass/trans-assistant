@@ -1,9 +1,334 @@
-{
-  "project": "hoan-ca-tan-lao-ba-tam-ma-lieu",
-  "events": [
-    {
-      "chapter": 0,
-      "summary": "Khởi tạo dự án và thiết lập quy chuẩn xưng hô ban đầu."
-    }
-  ]
-}
+[
+  {
+    "chapter": "ch_001",
+    "summary": "Kiếp trước Cố Tích bất chấp vết thương chân lái xe trong đêm mưa bão đi đón Lâm Thanh Nhiên nên gặp tai nạn xe tải, nhận ra mình chỉ là trung khuyển công pháo hôi rồi trọng sinh về 10 năm trước tại KTX 3042 ĐH Vinh Thành, gặp lại Trình Chước và Hứa Cảnh Nhân."
+  },
+  {
+    "chapter": "ch_002",
+    "summary": "Cố Tích bắt đầu giữ khoảng cách với Lâm Thanh Nhiên (bỏ mang bữa sáng, đổi tên ghi chú WeChat, đi ăn cùng bạn thân), gặp thoáng Ngôn Tòng Du (Du Thần) ở phòng vẽ và nhận lời đi quán bar tối nay cùng Trình Chước."
+  },
+  {
+    "chapter": "ch_003",
+    "summary": "Tại quán bar, Cố Tích gặp lại Ngôn Tòng Du (ân nhân từng giúp anh kiếp trước) và chạm mặt Lâm Thanh Nhiên đi cùng Đàm Dương; trong Trò chơi Quốc vương, Cố Tích và Ngôn Tòng Du rút trúng thử thách chuyền đá viên bằng miệng."
+  },
+  {
+    "chapter": "ch_004",
+    "summary": "Cố Tích chơi trò chuyền đá bằng miệng cùng Ngôn Tòng Du khiến Lâm Thanh Nhiên gọi ra ban công chất vấn nhưng bị anh vặn lại cứng họng; lúc quay vào phòng riêng, Cố Tích bất ngờ bị ai đó kéo vào góc khuất."
+  },
+  {
+    "chapter": "ch_005",
+    "summary": "Trình Chước bắt gặp Lâm Thanh Nhiên uống rượu với người đàn ông khác nhưng Cố Tích thờ ơ bỏ qua, trò chuyện với Ngôn Tòng Du để lộ thái độ lạnh nhạt với bạn trai rồi được Ngôn Tòng Du lái xe đưa cùng Trình Chước đang say khướt về trường."
+  },
+  {
+    "chapter": "ch_006",
+    "summary": "Ngôn Tòng Du đưa Cố Tích và Trình Chước về KTX, hai người kết bạn WeChat, Trình Chước gọi thoại trêu 'chị dâu' khiến Cố Tích hẹn mời cơm tạ lỗi; trưa hôm sau lên tòa nghệ thuật tìm Lâm Thanh Nhiên, anh chạm mặt Ngôn Tòng Du trước cửa phòng vẽ."
+  },
+  {
+    "chapter": "ch_007",
+    "summary": "Cố Tích ngồi cạnh Ngôn Tòng Du trong phòng vẽ 317 cùng hoàn thiện bức tranh cho cậu, sau đó chủ động rủ Ngôn Tòng Du đi ăn trưa cùng để tránh ở riêng với Lâm Thanh Nhiên."
+  },
+  {
+    "chapter": "ch_008",
+    "summary": "Tại căng-tin, Cố Tích cản ý đồ thả thính của Lâm Thanh Nhiên, đổi khay cơm không khoai tây với Ngôn Tòng Du khiến Lâm Thanh Nhiên giận dỗi bỏ đi; tối đó Cố Tích chở Trình Chước đón Ngôn Tòng Du đi ăn tạ lỗi và để dành ghế phụ cho cậu."
+  },
+  {
+    "chapter": "ch_009",
+    "summary": "Cố Tích đưa Ngôn Tòng Du và Trình Chước tới quán ăn gia đình của anh họ Đoạn Trần, bất ngờ biết Ngôn Tòng Du từng học chung Nhất Trung Vinh Thành và gọi riêng món khoai tây cho cậu."
+  },
+  {
+    "chapter": "ch_010",
+    "summary": "Trời mưa làm Cố Tích tái phát bóng ma kiếp trước, nửa đêm ra ban công hóng gió tới sáng nên sốt 38 độ; Trình Chước nhắn báo và Ngôn Tòng Du qua tận ký túc xá chăm sóc anh."
+  },
+  {
+    "chapter": "ch_011",
+    "summary": "Ngôn Tòng Du chăm sóc Cố Tích uống thuốc, mua cháo và mời anh làm người mẫu cho cuộc thi nghệ thuật tháng sau; vài ngày sau Lâm Thanh Nhiên gọi mời dự sinh nhật tuổi 20, cả Cố Tích lẫn Ngôn Tòng Du đều nhận lời."
+  },
+  {
+    "chapter": "ch_012",
+    "summary": "Cố Tích cùng Ngôn Tòng Du đi mua quà sinh nhật (tiện tay tặng cậu kính râm), tối tại quán bar anh chụp được cảnh Lâm Thanh Nhiên hôn người đàn ông khác thì chạm mặt Ngôn Tòng Du ngay phía sau."
+  },
+  {
+    "chapter": "ch_013",
+    "summary": "Cố Tích dùng ảnh bằng chứng ngoại tình ép Lâm Thanh Nhiên chia tay êm xuôi ngay tại tiệc sinh nhật, được Ngôn Tòng Du đón về trường và trực tiếp báo tin chia tay khiến cậu vui mừng."
+  },
+  {
+    "chapter": "ch_014",
+    "summary": "Ảnh Lâm Thanh Nhiên ngoại tình bị tung lên diễn đàn trường đảo chiều dư luận; Cố Tích cùng ba bạn cùng phòng (Trình Chước, Hứa Cảnh Nhân, Tống Kim Trăn) tụ tập ăn mừng chia tay."
+  },
+  {
+    "chapter": "ch_015",
+    "summary": "Cố Tích uống say tình cờ gặp Ngôn Tòng Du bên đường nên được cậu đưa về; anh chủ động nắm tay Ngôn Tòng Du, ăn kem cậu mua và khiến cậu phát hiện ra anh lúc say rất ngoan ngoãn, hỏi gì đáp nấy."
+  },
+  {
+    "chapter": "ch_016",
+    "summary": "Cố Tích từ chối đính chính và chặn sạch Lâm Thanh Nhiên, ra hồ làm mẫu cho Ngôn Tòng Du vẽ tranh (thêm chi tiết vòng tay dây đen) thì có nam sinh lạ mặt đến tỏ tình xin WeChat khiến Ngôn Tòng Du chú ý."
+  },
+  {
+    "chapter": "ch_017",
+    "summary": "Cố Tích từ chối đàn em, bộc bạch với Ngôn Tòng Du rằng anh chưa sẵn sàng yêu đương lại; hôm sau anh đón em trai kế Lộ Trì mang canh của mẹ kế tới trường và giữ lại ăn cơm tại nhà ăn Vinh Đại."
+  },
+  {
+    "chapter": "ch_018",
+    "summary": "Cố Tích ăn cơm cùng em trai Lộ Trì, hóa giải hiểu lầm hồi Tết về Lâm Thanh Nhiên; Ngôn Tòng Du đứng ngoài nhìn thấy Cố Tích xoa đầu Lộ Trì nên ghen tuông hiểu nhầm."
+  },
+  {
+    "chapter": "ch_019",
+    "summary": "Ngôn Tòng Du giải tỏa hiểu lầm khi biết Lộ Trì là em trai Cố Tích; Cố Tích đưa Lộ Trì về nhà gặp dì Vưu Lan Thục, tối nhận bức tranh hoàn thiện từ Ngôn Tòng Du và nhận lời đội trưởng bóng rổ Tạ Chử đấu giao hữu tuần sau."
+  },
+  {
+    "chapter": "ch_020",
+    "summary": "Cố Tích ra sân luyện bóng rổ cùng bạn cùng phòng, được Ngôn Tòng Du mang nước tới hộ; qua Hứa Cảnh Nhân anh biết danh tiếng thiên tài 'Du Thần', còn Ngôn Tòng Du đỏ tai khi vô tình nhìn thấy vòng eo anh lúc bật nhảy ném bóng."
+  },
+  {
+    "chapter": "ch_021",
+    "summary": "Cả nhóm đi ăn đồ nướng ở phố sau trường; quán mất điện khiến Cố Tích kích phát sang chấn từ vụ hỏa hoạn kiếp trước và nắm chặt tay Ngôn Tòng Du, được cậu trấn an."
+  },
+  {
+    "chapter": "ch_022",
+    "summary": "Ngôn Tòng Du đưa Cố Tích rời quán đi dạo công viên giải trí về đêm, đeo vòng tay dạ quang, chơi vớt cá, ném vòng giúp anh cởi bỏ áp lực ký ức cũ."
+  },
+  {
+    "chapter": "ch_023",
+    "summary": "Trước trận bóng rổ giao hữu, Ngôn Tòng Du nghe lén Đàm Dương bàn mưu chơi bẩn làm Cố Tích bị thương nên đánh gục cả hai trong phòng dụng cụ; Cố Tích đánh bồi thêm rồi đưa cậu đi sát trùng tay."
+  },
+  {
+    "chapter": "ch_024",
+    "summary": "Đàm Dương bị thương quay lại sân nhưng không dám tố cáo vì tưởng Ngôn Tòng Du có bản ghi âm; Cố Tích hoàn thành suôn sẻ trận đấu rồi mời cậu về ký túc xá chơi."
+  },
+  {
+    "chapter": "ch_026",
+    "summary": "Cố Tích gửi ảnh gốc giúp Ngôn Tòng Du giải trình minh oan với ban tổ chức, đưa cậu đi khu trò chơi điện tử gần Nhất Trung Vinh Thành và nghe thấy cậu từ chối nữ sinh bằng câu 'tôi thích con trai'."
+  },
+  {
+    "chapter": "ch_025",
+    "summary": "Cố Tích tặng dây chuyền vương miện bạc mừng tranh Kỳ Tích của Ngôn Tòng Du đoạt giải nhất, đồng thời phát hiện tranh giải ba của Lâm Thanh Nhiên đạo nhái tranh Ngôn Tòng Du và tìm thấy ảnh bằng chứng ngày 19/9."
+  },
+  {
+    "chapter": "ch_027",
+    "summary": "Ngôn Tòng Du thừa nhận mình thích con trai và đang đơn phương một người; Cố Tích tháo gỡ băn khoăn sau khi nói chuyện với Hứa Cảnh Nhân, chủ động rủ Ngôn Tòng Du đi leo núi mùa thu cùng phòng ký túc xá."
+  },
+  {
+    "chapter": "ch_028",
+    "summary": "Cố Tích chở Ngôn Tòng Du và các bạn cùng phòng đi leo núi Cửu Án cắm trại, sát trùng vết xước cho cậu và nhớ lại kỷ niệm năm lớp 11 từng giúp cậu dựng lều chắn gió."
+  },
+  {
+    "chapter": "ch_029",
+    "summary": "Cả nhóm cắm trại ăn thịt nướng trên núi Cửu Án, đêm khuya Cố Tích lén đưa Ngôn Tòng Du đi ngắm sao và hẹn làm bạn tốt cả đời khiến cậu âm thầm né chữ 'tốt'."
+  },
+  {
+    "chapter": "ch_030",
+    "summary": "Trên đỉnh núi Cửu Án, Ngôn Tòng Du hứa cả đời không chia xa Cố Tích; sáng hôm sau cả nhóm ngắm bình minh rồi xuống núi ăn sáng, Cố Tích gắp bánh bao cá nhỏ cho cậu với câu 'Tiểu Du ăn cá nhỏ'."
+  },
+  {
+    "chapter": "ch_031",
+    "summary": "Ban tổ chức hủy giải ba của Lâm Thanh Nhiên do đạo nhái; cậu ta chặn đường Ngôn Tòng Du vào quán cà phê cầu xin hòa giải, Ngôn Tòng Du gửi nhãn dán khóc gọi Cố Tích chạy bộ tới quán ngay lập tức."
+  },
+  {
+    "chapter": "ch_032",
+    "summary": "Cố Tích đuổi khéo Lâm Thanh Nhiên và khẳng định chưa từng thích cậu ta khiến Ngôn Tòng Du mừng rỡ; cuối tuần Cố Tích chia sẻ vị trí ở xưởng độ xe, Ngôn Tòng Du liền đi tìm anh."
+  },
+  {
+    "chapter": "ch_033",
+    "summary": "Ngôn Tòng Du tới xưởng xe của Bạc Hoài gặp Cố Tích, ghen ngầm khi nghe Tiểu Trần gọi chiếc mô tô phân khối lớn là 'vợ bé'; Cố Tích tập chở Ngôn Tòng Du đi hóng gió."
+  },
+  {
+    "chapter": "ch_035",
+    "summary": "Cố Tích chở Ngôn Tòng Du đi dạo bằng mô tô rồi đưa cậu về ký túc xá, sau đó anh nhận ra mình bắt đầu nảy sinh rung động đặc biệt với cậu."
+  },
+  {
+    "chapter": "ch_036",
+    "summary": "Tạ Chử triệu tập đội bóng rổ bàn chuyện đại hội thể thao, giúp Cố Tích né tránh Đàm Dương và cảnh báo anh đề phòng thủ đoạn của Đàm Dương."
+  },
+  {
+    "chapter": "ch_037",
+    "summary": "Cố Tích bàn với Trình Chước và Hứa Cảnh Nhân chuyện Đàm Dương dò hỏi đòi ảnh ngoại tình của Lâm Thanh Nhiên; cuối tuần anh về nhà tìm ảnh kỷ yếu cấp ba xem mặt Ngôn Tòng Du."
+  },
+  {
+    "chapter": "ch_038",
+    "summary": "Cố Tích mời Ngôn Tòng Du qua nhà ăn cơm cuối tuần, hai người cùng dọn dẹp phòng cũ và tình cảm ngày càng khăng khít."
+  },
+  {
+    "chapter": "ch_039",
+    "summary": "Cố Tích phát hiện vết chữ tẩy 'Tôi thích cậu' giấu trong móc cá chép thời cấp ba của Ngôn Tòng Du, tối đó giữ cậu ngủ chung rồi mượn hơi men hỏi thẳng và nhận được lời đáp khẽ đầy tư tâm."
+  },
+  {
+    "chapter": "ch_040",
+    "summary": "Đêm say rượu Ngôn Tòng Du thì thầm gọi Cố Tích là 'bảo bối' nhưng sáng hôm sau lại quên sạch; Cố Tích bắt đầu nghi ngờ sự tồn tại của 'người thầm mến' mà cậu từng nhắc."
+  },
+  {
+    "chapter": "ch_041",
+    "summary": "Cố Tích dò hỏi về 'người trong lòng' của Ngôn Tòng Du và trêu cậu vụ gọi 'bảo bối'; trước khi về trường anh thấy Lộ Trì khóc và bày tỏ muốn thi vào Vinh Đại."
+  },
+  {
+    "chapter": "ch_042",
+    "summary": "Cố Tích cố né tránh gặp mặt Ngôn Tòng Du mấy ngày để cậu phai nhạt tình cảm, nhưng tối nghe cậu nhắn bị va tay liền lập tức gọi video hỏi thăm."
+  },
+  {
+    "chapter": "ch_043",
+    "summary": "Ngôn Tòng Du gọi video khoe vết xước ở bắp tay khiến Cố Tích lo lắng mang thuốc sang tận KTX bôi giúp, vô tình chạm phải điểm nhạy cảm làm bầu không khí thêm mập mờ."
+  },
+  {
+    "chapter": "ch_044",
+    "summary": "Ngôn Tòng Du mang bữa sáng đến KTX nhưng bị Cố Tích viện cớ dị ứng giữ khoảng cách; trưa ở căn tin thấy cậu thiếu tiền thẻ trường, Cố Tích không đành lòng nên quẹt thẻ giúp rồi sang ngồi ăn cùng cậu."
+  },
+  {
+    "chapter": "ch_045",
+    "summary": "Cố Tích hẹn Ngôn Tòng Du dự sinh nhật sớm vào thứ bảy; Tạ Chử cảnh báo tránh xa Đàm Dương vì Đàm Dương bị tố dùng chất cấm; đến ngày sinh nhật nhóm bạn tụ tập sớm tại phòng VIP quán bar chuẩn bị bất ngờ."
+  },
+  {
+    "chapter": "ch_046",
+    "summary": "Nhóm bạn bàn bạc tổ chức sinh nhật bất ngờ cho Cố Tích tại quán bar và cử Ngôn Tòng Du đi giữ chân anh ở ký túc xá kéo dài thời gian."
+  },
+  {
+    "chapter": "ch_047",
+    "summary": "Ngôn Tòng Du giả vờ trẹo chân kéo dài thời gian rồi dẫn Cố Tích tới phòng VIP quán bar đón sinh nhật bất ngờ cùng nhóm bạn và Lộ Trì."
+  },
+  {
+    "chapter": "ch_048",
+    "summary": "Sau tiệc sinh nhật với bóng bay phát sáng và bánh kem, Ngôn Tòng Du nắm tay hẹn Cố Tích ra ngoài để tặng món quà thứ hai."
+  },
+  {
+    "chapter": "ch_049",
+    "summary": "Ngôn Tòng Du đưa Cố Tích về căn hộ hoa hồng để tỏ tình; sau hồi phân vân, Cố Tích đồng ý hẹn ước thử hẹn hò trong mười lăm ngày và cho phép cậu hôn lên má."
+  },
+  {
+    "chapter": "ch_050",
+    "summary": "Cố Tích nhận quà sinh nhật là bức chân dung cỡ lớn do Ngôn Tòng Du vẽ, cả hai trò chuyện trong phòng ngủ và Ngôn Tòng Du tiết lộ từng gặp anh từ hơn mười năm trước."
+  },
+  {
+    "chapter": "ch_051",
+    "summary": "Cố Tích nhận ra Ngôn Tòng Du chính là 'Bánh Bẩn' thuở nhỏ từng cùng mình đẩy xích đu ở sân hoang hơn mười năm trước, hai người hóa giải hiểu lầm chia ly và Cố Tích ở lại nhà cậu bầu bạn."
+  },
+  {
+    "chapter": "ch_052",
+    "summary": "Cố Tích nấu nhầm bát mì quá mặn nhưng Ngôn Tòng Du vẫn vui vẻ ăn hết; tối trời đổ mưa lớn, trong lúc cậu đi tắm vì lo tâm trạng của Cố Tích thì điện thoại anh nhận được cuộc gọi từ chính cậu."
+  },
+  {
+    "chapter": "ch_053",
+    "summary": "Đêm mưa Ngôn Tòng Du gọi điện từ phòng tắm vì lo cho Cố Tích, cả hai đắp chung chăn ngủ ngọt ngào; sáng hôm sau Cố Tích về KTX 3042 công khai với đám bạn rằng mình đã có người yêu."
+  },
+  {
+    "chapter": "ch_054",
+    "summary": "Sau khi bị hội bạn cùng phòng truy hỏi vị trí trên dưới bằng bộ câu hỏi trắc nghiệm, Cố Tích lén đến dưới KTX đợi sớm và bắt gặp Ngôn Tòng Du luôn ra trước giờ hẹn nửa tiếng chờ mình."
+  },
+  {
+    "chapter": "ch_055",
+    "summary": "Cố Tích và Ngôn Tòng Du ăn trưa cùng nhau thì chạm mặt Lâm Thanh Nhiên; Cố Tích hôn khóe môi và gọi cậu là 'cục cưng' ngay trước mặt Lâm Thanh Nhiên khiến cậu ta bẽ bàng bỏ đi."
+  },
+  {
+    "chapter": "ch_056",
+    "summary": "Cố Tích và Ngôn Tòng Du trêu nhau bằng biệt danh hồi nhỏ, Ngôn Tòng Du ngỏ ý đưa Cố Tích đi gặp chú út, sau đó cả hai ra sân xem Trình Chước và Hứa Cảnh Nhân tập ném lao."
+  },
+  {
+    "chapter": "ch_057",
+    "summary": "Tại đại hội thể thao Vinh Đại, Cố Tích giải quyết rắc rối với tên tóc vàng trước giờ thi và giành hạng nhì chạy 400m, vừa về khán đài thì được Ngôn Tòng Du bất ngờ hôn lên môi."
+  },
+  {
+    "chapter": "ch_058",
+    "summary": "Ngôn Tòng Du nhắc lại kỷ niệm hồi nhỏ khi Cố Tích bị bạn học đẩy ngã trầy tay, hai người trao lời hứa ngọt ngào sau khán đài rồi cổ vũ Trình Chước giành hạng ba ném lao."
+  },
+  {
+    "chapter": "ch_059",
+    "summary": "Ngôn Tòng Du đưa Cố Tích về nhà ngủ qua đêm, cả hai có những phút giây thân mật nồng nhiệt trước khi sáng hôm sau chạm mặt người chú đeo kính râm của Ngôn Tòng Du."
+  },
+  {
+    "chapter": "ch_060",
+    "summary": "Chú út Ngôn Hồi đến thăm bất ngờ và chấp nhận quan hệ của hai người; sau đó Cố Tích nhận cuộc gọi lừa từ bệnh viện của Lâm Thanh Nhiên nên cùng Ngôn Tòng Du tới từ chối thẳng thừng lời cầu xin quay lại của cậu ta."
+  },
+  {
+    "chapter": "ch_061",
+    "summary": "Cố Tích dứt khoát từ chối Lâm Thanh Nhiên rồi đưa Ngôn Tòng Du đi khám tổng quát vì thấy tay cậu lạnh, phát hiện cậu cố tình mặc mỏng giữa trời lạnh để được anh nắm tay lâu hơn."
+  },
+  {
+    "chapter": "ch_062",
+    "summary": "Sau màn trêu chọc thân mật tại căn hộ, cả hai đến căn nhà cũ gặp chú út Ngôn Hồi vừa về nước và Ngôn Hồi nhanh chóng nhận Cố Tích làm 'cháu rể' để trò chuyện riêng."
+  },
+  {
+    "chapter": "ch_063",
+    "summary": "Cố Tích phát hiện Ngôn Tòng Du chính là cậu nam sinh từng dùng gậy gỗ cho mèo ăn thuở cấp ba; cả hai hôn nhau trên xe rồi đi mua kem ở công viên giải trí và gặp lại Bạc Hoài."
+  },
+  {
+    "chapter": "ch_064",
+    "summary": "Cố Tích kịp can Ngôn Tòng Du đang định đánh Bạc Hoài vì hiểu lầm, sau đó hai người đi ăn kem, ngồi vòng đu quay và mua bóng bay kỷ niệm."
+  },
+  {
+    "chapter": "ch_065",
+    "summary": "Cố Tích đưa Ngôn Tòng Du về căn hộ dò hỏi chuyện vị trí trên giường, được Ngôn Tòng Du thẳng thắn xác nhận mình nằm dưới và giữ anh ngủ lại qua đêm."
+  },
+  {
+    "chapter": "ch_066",
+    "summary": "Ngôn Tòng Du quấn quýt thân mật cùng Cố Tích trong đêm; hôm sau Cố Tích về ký túc xá hay tin Đàm Dương bảo lưu nghỉ học vì thuốc cấm còn Lâm Thanh Nhiên bị vạch trần trên diễn đàn."
+  },
+  {
+    "chapter": "ch_067",
+    "summary": "Ngôn Tòng Du ví mình như 'khoai tây' để dò hỏi tình cảm của Cố Tích và được anh dỗ dành; tối tại sân vận động, Lâm Thanh Nhiên ăn mặc giống Ngôn Tòng Du tìm tới rủ về thăm trường cấp ba nhưng bị từ chối thẳng thừng."
+  },
+  {
+    "chapter": "ch_068",
+    "summary": "Buổi trưa Ngôn Tòng Du tạm rời đi gặp mẹ ruột Hạ Tinh Như vừa về nước; sau cuộc nói chuyện căng thẳng, cậu quay lại cổng trường thì thấy Cố Tích vẫn đang ngồi đợi mình."
+  },
+  {
+    "chapter": "ch_069",
+    "summary": "Cố Tích và Ngôn Tòng Du hôn nhau trong xe, đi ăn cháo và chính thức bỏ thời hạn thử nghiệm 15 ngày để ở bên nhau trọn đời."
+  },
+  {
+    "chapter": "ch_070",
+    "summary": "Cố Tích và Ngôn Tòng Du đi xem phim rồi bỏ dở vì phim chán; bên ngoài rạp Ngôn Tòng Du kiên định bày tỏ tình cảm và lén đeo nhẫn bạc vào ngón áp út tay trái của anh khi đang hôn."
+  },
+  {
+    "chapter": "ch_071",
+    "summary": "Ngôn Tòng Du tặng Cố Tích nhẫn bạc tự thiết kế; tối về căn hộ Cố Tích lén gọi Tống Kim Trăn nhờ tìm thợ làm nhẫn đáp lễ rồi vô tình gạt chốt khóa nhốt Ngôn Tòng Du trong bếp."
+  },
+  {
+    "chapter": "ch_072",
+    "summary": "Cố Tích được Mạch Đông (nam sinh lớp 7 khoa Mỹ thuật, người đăng bài phốt Lâm Thanh Nhiên trên diễn đàn vì bạn trai cũ nhảy lầu do cậu ta câu dẫn) tìm gặp cảnh báo về ý định quay lại của Lâm Thanh Nhiên."
+  },
+  {
+    "chapter": "ch_073",
+    "summary": "Tuyết đầu mùa rơi sớm ở Vinh Thành, Ngôn Tòng Du sang tòa giảng đường ngắm tuyết cùng Cố Tích; sau đó anh bận ra ngoài nhiều khiến cậu đứng đợi trước cổng trường và được anh hôn dỗ."
+  },
+  {
+    "chapter": "ch_074",
+    "summary": "Cố Tích lén xin nghỉ học để tự tay làm chiếc nhẫn bạc giống hệt nhẫn của Ngôn Tòng Du rồi hẹn ở Quảng trường Thanh Thối đeo cho cậu khiến cậu xúc động bật khóc."
+  },
+  {
+    "chapter": "ch_075",
+    "summary": "Trước kỳ thi cuối kỳ, Hứa Cảnh Nhân xin về quê rồi mất liên lạc khiến Cố Tích lo lắng chuyện gia đình bạn tái diễn như kiếp trước, được Ngôn Tòng Du ôm ấp an ủi."
+  },
+  {
+    "chapter": "ch_076",
+    "summary": "Hứa Cảnh Nhân kể chuyện bố tái phạm ngoại tình khiến mẹ quyết tâm ly hôn nhưng gặp khó khăn, Ngôn Tòng Du chủ động đề nghị nhờ chú út Ngôn Hồi làm luật sư hỗ trợ."
+  },
+  {
+    "chapter": "ch_077",
+    "summary": "Tối đó hai người lén ra Hồ Sau đào lọ điều ước của nhau lên đọc, bày tỏ tình cảm ngọt ngào và Cố Tích đề nghị sang học kỳ sau dọn ra ở chung."
+  },
+  {
+    "chapter": "ch_078",
+    "summary": "Sau kỳ thi, Cố Tích và Ngôn Tòng Du đi chơi khắp Vinh Thành rồi quay lại khu sân bỏ hoang thuở nhỏ trước khi cậu theo chú út về Khâm Thành ăn Tết."
+  },
+  {
+    "chapter": "ch_079",
+    "summary": "Ngôn Tòng Du về nhà cũ ở Khâm Thành được bà nội Ngôn ủng hộ chuyện yêu đương, tối gọi video đòi ân tình từ Cố Tích sau khi chú út giúp mẹ Hứa Cảnh Nhân thuận lợi ly hôn."
+  },
+  {
+    "chapter": "ch_080",
+    "summary": "Cố Tích thức đến 0 giờ chúc mừng sinh nhật Ngôn Tòng Du qua video rồi hôm sau giả làm nhân viên giao hàng mang bánh tự làm tới tận Khâm Thành tạo bất ngờ."
+  },
+  {
+    "chapter": "ch_081",
+    "summary": "Cố Tích và Ngôn Tòng Du quấn quýt thân mật trong xe, cùng ước nguyện và ăn bánh kem trước khi tạm biệt hẹn ngày qua Tết gặp lại."
+  },
+  {
+    "chapter": "ch_082",
+    "summary": "Đúng ngày ba mươi Tết, Ngôn Tòng Du từ chối xem mắt, công khai đã có bạn trai với mẹ ruột Hạ Tinh Như rồi dứt khoát rời nhà quay về Vinh Thành, được bà nội Ngôn bênh vực."
+  },
+  {
+    "chapter": "ch_083",
+    "summary": "Đêm giao thừa Cố Tích phát hiện Ngôn Tòng Du đã về căn hộ ở Vinh Thành nên lập tức lái xe đến tìm, dỗ dành cậu và hẹn đưa về nhà mình ăn Tết."
+  },
+  {
+    "chapter": "ch_084",
+    "summary": "Đêm giao thừa, Cố Tích nấu mì cho Ngôn Tòng Du rồi cả hai bước vào lần thân mật đầu tiên trọn vẹn, trong khi Lâm Thanh Nhiên cô độc giữa trời tuyết hối hận muộn màng."
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "title": "Pháo Hôi Sống Sót Thế Nào Trong Truyện Long Ngạo Thiên",
+  "chinese_title": "炮灰要如何在龙傲天文里苟活",
+  "author": "Sơn Yêu Vân Khứ (山邀云去)",
+  "description": "Đam mỹ, chủ công, xuyên thư, hệ thống, đơn nguyên văn, mỹ công soái thụ, ngọt sủng, HE.\n\nHệ thống cứu vớt pháo hôi 001 mới ra đời cảm thấy thế giới bên ngoài hoàn toàn khác lời các tiền bối — làm nhiệm vụ chẳng hề nhàn nhã chút nào vì ký chủ nào cũng kỳ quái, không đi theo sáo lộ!\n\n• Thế giới 1 (Hiện đại): Anh trai pháo hôi ăn chơi ngốc nghếch công × Em trai Long Ngạo Thiên tâm cơ thâm trầm thụ.\n• Thế giới 2 (Võng du): Mỹ công mê nhan sắc hay tự luyến ốm yếu × Anh chàng ngầu ít nói thụ.\n• Thế giới 3 (Hướng dẫn viên / Lính gác): Dẫn đường thánh phụ dịu dàng chán đời công × Đại lính gác phóng khoáng thụ.",
+  "slug": "phao-hoi-song-sot-the-nao-trong-truyen-long-ngao-thien",
+  "source_lang": "Chinese",
+  "target_lang": "Vietnamese",
+  "raw_links": {
+    "52shuku": "https://www.52shuku.net/chongsheng/06_b/bkfLX.html"
+  },
+  "style_guide": "Đam mỹ chủ công, xuyên thư, hệ thống, đơn nguyên văn, hài hước ngọt sủng.\n\nQUY TẮC BẮT BUỘC:\n1. Khoảng cách đoạn văn chuẩn \\n\\n, bảo toàn 1:1 số đoạn với source.md.\n2. Lời thoại dùng ngoặc kép cong tiếng Việt “...”.",
+  "confidence_threshold": 0.8,
+  "chunk_size": 20,
+  "created_at": "2026-12-07T14:40:54.238264+07:00",
+  "is_completed": false,
+  "is_dropped": false,
+  "drop_reason": "",
+  "chapters_count": 86
+}

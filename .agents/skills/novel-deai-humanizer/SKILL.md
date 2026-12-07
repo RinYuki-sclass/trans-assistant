@@ -32,10 +32,17 @@ Biến bản dịch từ văn phong "tròn trịa kiểu AI" thành **văn phong
   - Tránh mở đầu nhiều đoạn liên tiếp bằng cụm phân từ kiểu `V-ing..., he...` (*Narrowing his eyes, he...*, *Exhaling smoke, she...*). Đa dạng hóa độ dài câu: xen kẽ câu ngắn đanh thép (3–6 từ) với câu dài mượt mà.
 - **Tự nhiên hóa thoại & hành động:** Lời thoại nhân vật phải dùng ngôn ngữ đời thường, có cá tính, tránh văn nói nghe như văn viết học thuật.
 
-### 3. Khử từ vựng & khuôn mẫu "Mùi AI" trong Tiếng Việt (`novel_projects/`)
+### 3. Khử từ vựng & khuôn mẫu "Mùi AI / Dịch Nô" trong Tiếng Việt (`novel_projects/`)
+- **Khử triệt để bệnh đệm đuôi cảm thán / trợ từ tình thái cuối câu tự sự (Ưu tiên số 1):**
+  - Quét toàn bộ câu trần thuật ngoài ngoặc kép hội thoại `“...”` và **LOẠI BỎ 90–95%** các đuôi cảm thán/trợ từ dịch nô từ `了` / `而已` / `掉了` / `-버렸다` / `-뿐이었다` như: **`“... mà thôi.”`**, **`“... rồi.”`**, **`“... thôi.”`**, **`“... mất thôi.”`**, **`“... mất rồi.”`**, **`“... mất.”`**.
+  - Cắt đuôi để câu tự sự kết thúc đanh gọn, có lực:
+    - `chỉ là ... mà thôi.` / `chỉ ... thôi.` ➔ Bỏ hẳn `mà thôi` / `thôi`, chỉ giữ `chỉ là ...` hoặc `chẳng qua chỉ là ...`.
+    - `... mất rồi.` / `... rồi.` / `... mất.` (tả hành động/trạng thái) ➔ Đổi sang động từ/tính từ dứt khoát kết hợp phó từ `đã`, `vừa`, `chợt`, `bỗng`, `dần` trước động từ (*"Đèn vụt tắt mất rồi."* ➔ *"Ánh đèn vụt tắt."*).
+    - `... mất thôi.` ➔ Đổi sang vị ngữ sắc nét (*"sớm muộn cũng..."*, *"ắt sẽ..."*, *"như chực..."*).
+  - **Giữ ranh giới:** Không cắt cụt ngữ khí tự nhiên trong lời thoại trực tiếp `“...”` và giữ nguyên động từ thực nghĩa `"mất"` (*biến mất*, *mất tích*, *đánh mất*).
 - Xóa dấu `—` chen giữa câu trần thuật (thay bằng dấu phẩy, chấm hoặc cấu trúc tự nhiên).
 - Giảm tần suất các cụm khuôn sáo lặp dày đặc: *"một tia ... xẹt qua đáy mắt"*, *"không khỏi ..."*, *"dường như ..."*, *"bầu không khí như đông cứng lại"*, *"khóe môi khẽ nhếch lên một độ cong"*.
-- Chỉnh câu bị dịch sát cấu trúc ngữ pháp Trung (translationese) sang văn phong tiếng Việt sắc sảo, tự nhiên.
+- Chỉnh câu bị dịch sát cấu trúc ngữ pháp Trung/Hàn (translationese) sang văn phong tiếng Việt sắc sảo, tự nhiên.
 
 ---
 

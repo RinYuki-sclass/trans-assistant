@@ -1,0 +1,12 @@
+{
+  "chapter_id": "ch_002",
+  "chapter_number": 2,
+  "title": "Chương 2",
+  "status": "qc_approved",
+  "qc_approved": true,
+  "paragraph_count": {
+    "source": 93,
+    "translation": 93
+  },
+  "notes": "Đã dọn 2 khối rác điều hướng 52shuku trong source.md, dịch 1:1 và đạt QC 100%."
+}

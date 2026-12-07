@@ -1,0 +1,12 @@
+{
+  "chapter_id": "ch_009",
+  "chapter_number": 9,
+  "title": "Chương 9",
+  "status": "qc_approved",
+  "qc_approved": true,
+  "paragraph_count": {
+    "source": 85,
+    "translation": 85
+  },
+  "notes": "Đã gộp 1 lỗi ngắt dòng raw (失忆) trong source.md, dịch 1:1 chuẩn 85/85 đoạn, đạt QC 100% và tuân thủ triệt để quy tắc chống đệm đuôi tình thái tự sự (0 lỗi)."
+}

@@ -71,6 +71,13 @@ Khi dịch các bộ truyện thuộc `novel_projects/**`, dịch giả AI phả
    - Tuyệt đối không để dính dòng (`\n`).
 4. **Dấu ngoặc kép cong tiếng Việt:**
    - Sử dụng ngoặc kép cong `“...”` cho lời thoại, không dùng gạch đầu dòng `-`.
+5. **Cấm Đệm Đuôi Cảm Thán / Trợ Từ Thừa Cuối Câu Tự Sự (Clean Narrative Ending Mandate):**
+   - Trong toàn bộ văn trần thuật / dẫn chuyện (ngoài ngoặc kép hội thoại `“...”`), **TUYỆT ĐỐI KHÔNG** dịch máy móc các trợ từ cuối câu gốc (`了`, `而已`, `罢了`, `掉了` / `-버렸다`, `-고 말았다`, `-뿐이었다`, `-었다`) thành các đuôi cảm thán lặp đi lặp lại: **`“... mà thôi.”`**, **`“... rồi.”`**, **`“... thôi.”`**, **`“... mất thôi.”`**, **`“... mất rồi.”`**, **`“... mất.”`**.
+   - **Cách xử lý chuẩn ngay khi dịch:**
+     - Kết câu tự sự dứt khoát bằng động từ, tính từ hoặc danh từ. Dùng phó từ trước động từ (`đã`, `vừa`, `chợt`, `liền`, `dần`) để diễn tả sự hoàn thành thay vì treo `rồi` / `mất rồi` / `mất` ở cuối câu (*“Đèn tắt rồi.”* ➔ *“Ánh đèn vụt tắt.”*; *“Quên mất rồi.”* ➔ *“Đã quên bẵng đi.”*).
+     - Với cấu trúc giới hạn (`只是...而已` / `-뿐이었다`), chỉ dùng *“chỉ”*, *“chỉ là”*, *“chẳng qua”* ở đầu vế, **bỏ hẳn** đuôi *“mà thôi”* / *“thôi”* ở cuối câu (*“Anh chỉ nhìn lướt qua mà thôi.”* ➔ *“Anh chỉ nhìn lướt qua.”*).
+     - Với cấu trúc cảm thán/hệ quả (`... mất thôi`), đổi sang vị ngữ sắc gọn (*“như sắp...”*, *“ắt sẽ...”*, *“suýt chút nữa...”*).
+     - Giữ ngữ khí tự nhiên cho lời thoại trực tiếp trong `“...”` và giữ nguyên khi `“mất”` là động từ mang nghĩa thực (*biến mất*, *mất tích*, *đánh mất*).
 
 ---
 

@@ -2,7 +2,8 @@
 
 [Đồng nghiệp]
 KR: 다들 그거 들었어? 노루주임, 관리국으로 갈아탄다던데
-Mọi người nghe tin gì chưa? Nghe nói Chủ nhiệm Hoẵng sắp nhảy sang Cục Quản lý đấy.
+Mọi người nghe tin gì chưa?
+Chuyên viên Hoẵng sắp nhảy sang Cục Quản lý đấy.
 
 [Đồng nghiệp]
 KR: 헐 진짜요?
@@ -10,19 +11,20 @@ Trời, thật sao?
 
 [Đồng nghiệp]
 KR: 그게 아니라 관리국에서 빼가려고 작업치는거래요 왜 결도 비슷하고 실력도 좋긴하잖아요?
-Không phải đâu, bên Cục Quản lý đang tìm cách lôi kéo cậu ta về cơ. Chẳng phải phong cách hợp nhau mà năng lực cậu ta cũng tốt lắm à?
+Không phải đâu, bên Cục Quản lý đang tìm cách lôi kéo cậu ta về cơ.
+Không phải tác phong và năng lực của cậu ta cũng tốt sao?
 
 [Đồng nghiệp]
 KR: 하긴, 나대는게 똑같이 일찍 죽을 팔자야 ㅋㅋ
-Công nhận, cái kiểu thích chõ mũi vào chuyện người khác thì đúng là số chết yểu như nhau cả thôi, haha.
+Công nhận, Cái kiểu hay làm màu y chang nhau, đúng là số chết yểu, haha.
 
 [Narrator]
 KR: 목흉터 잊은거아님 일부러 안 그린거
-Không phải quên vết sẹo ở cổ đâu, cố tình không vẽ á.
+Vết sẹo trên cổ là do cố tình không vẽ. Không phải vì quên
 
 [Phó phòng Hổ - Độc thoại]
 KR: 갈아타긴 웃기고 있네
-Chuyển đi cái gì chứ, nực cười thật.
+Điều Chuyển gì chứ? nực cười.
 
 [Đồng nghiệp]
 KR: 근데 최근에 정예조 들어가지 않았나?
@@ -30,30 +32,27 @@ Nhưng mà gần đây cậu ta mới vào Đội Tinh nhuệ rồi còn gì?
 
 [Đồng nghiệp]
 KR: 그거 그 조 대리가 꽂아줬다던데
-Hình như vụ đó do Phó phòng Cho chống lưng đưa vào thì phải.
+Hình như vụ đó là do Phó phòng Cho chống lưng đưa vào.
 
 
 📄 ẢNH: 2.jpg
 
 [Phó phòng Hổ]
 KR: 노루씨 아파?
-Cậu Hoẵng, đau à?
+Cậu Hoẵng, đau sao?
 
 [Phó phòng Hổ]
 KR: 난 또 매번 다쳐오길래 이런거 좋아하나 했지~
-Tôi cứ tưởng lần nào cậu cũng bị thương về nên thích mấy trò này lắm chứ~
+Tôi cứ tưởng lần nào về cậu cũng bị thương
+nên thích mấy trò này lắm chứ~
 
 [Phó phòng Hổ]
 KR: 그러게 왜자꾸 사람 살리겠다고 괜한 오지랖을 부려?
-Bởi vậy, việc gì cứ phải lo chuyện bao đồng đòi cứu người mãi thế?
+Bởi vậy, mắc gì cứ phải lo chuyện bao đồng đòi cứu người mãi thế?
 
 [Phó phòng Hổ]
 KR: 왜 덜떨어진 공무원 흉내를 내냐고
-Sao cứ phải diễn trò bắt chước lũ công chức ngốc nghếch đó vậy hả?
-
-[Kim Soleum]
-KR: ...
-...
+Tại sao lại phải bắt chước lũ công chức ngốc nghếch đó vậy hả?
 
 [Phó phòng Hổ]
 KR: 설마 진짜로 갈아타려고?
@@ -61,7 +60,8 @@ Chẳng lẽ cậu định nhảy sang bên đó thật sao?
 
 [Phó phòng Hổ]
 KR: 그래서 예행연습 하는거야? 에이 아니잖아~ 응?
-Nên mới tập dượt trước đấy à? Này, không phải thế đâu nhỉ~ Hửm?
+Nên mới tập dượt trước à?
+Này, không phải đâu~ Nhỉ~?
 
 [Phó phòng Hổ]
 KR: 계속 여기 남아있을거지?
@@ -69,7 +69,7 @@ Cậu vẫn sẽ ở lại đây đúng không?
 
 [Phó phòng Hổ]
 KR: 대답 좀 해줄래?
-Trả lời tôi một tiếng xem nào?
+Trả lời một câu xem nào?
 
 
 📄 ẢNH: 3.jpg
@@ -94,18 +94,21 @@ Anh thấy bất an sao?
 
 [Phó phòng Hổ]
 KR: ..뭐?
-..Gì cơ?
+..Gì?
 
 [Tiếng vọng]
-KR: ...관리국으로 갈아탄다던데 ...일찍 죽을 팔자야
-...Nghe nói chuyển sang Cục Quản lý rồi... Số phận chết yểu thôi...
+KR: ...관리국으로 갈아탄다던데 ...일찍 죽을 팔자
+lôi kéo về
+cứ thế thì chết thật
+sắp nhảy sang Cục Quản lý
+số chết yểu
 
 
 📄 ẢNH: 6.jpg
 
 [Phó phòng Hổ]
 KR: 불안하냐고?
-Hỏi tôi có bất an không à?
+bất an?
 
 [Phó phòng Hổ]
 KR: ..하하
@@ -113,7 +116,7 @@ KR: ..하하
 
 [Phó phòng Hổ]
 KR: 내가?
-Tôi á?
+Mình sao?
 
 
 📄 ẢNH: 7.jpg
@@ -124,19 +127,20 @@ Từ hôm đó đến giờ không thấy đâu nữa...
 
 [Narrator]
 KR: 이강현이 두고간 재생물약 먹고 나아짐
-Đã khỏi nhờ uống thuốc hồi phục mà Lee Kangheon để lại.
+Đã hồi phục nhờ thuốc mà Lee Kangheon để lại.
 
 [Lee Kangheon]
 KR: 마지막으로 보고 가려고 했는데
-Tôi đã định ghé gặp cậu lần cuối rồi mới đi,
+Tôi đã định ghé gặp anh ta lần cuối rồi mới đi,
 
 [Lee Kangheon]
 KR: 재난관리국에 잠입해...
-nhưng đang phải thâm nhập vào Cục Quản lý Thảm họa...
+đang thâm nhập vào Cục Quản lý Thảm họa...
 
 [Nữ đồng nghiệp]
 KR: ...저 근데 오늘 탐사는 저희 둘만 가는건가요?
-...À mà, chuyến thám hiểm hôm nay chỉ có hai chúng ta đi thôi sao?
+...Cơ mà chuyến thám hiểm hôm nay
+chỉ có hai chúng ta đi thôi hả?
 
 [Kim Soleum - Độc thoại]
 KR: 도대체 왜...?
@@ -144,20 +148,20 @@ Rốt cuộc là tại sao chứ...?
 
 [Nữ đồng nghiệp]
 KR: 아, 호랑이 대리님은 징계때문에 정직 처분 받으셨다구 해여!
-À, nghe nói Phó phòng Hổ bị đình chỉ công tác vì dính kỷ luật đấy nha!
+À, nghe nói Phó phòng Hổ bị đình chỉ công tác vì dính kỷ luật đó!
 
 [Nữ đồng nghiệp]
 KR: 다른 조원들을 때렸다지 뭐에여?
-Thấy bảo anh ta đánh các thành viên khác trong tổ hay sao á?
+Do anh ta đánh các thành viên khác trong tổ hay sao á?
 
 [Nữ đồng nghiệp]
 KR: 뭐어, 자업자득 이네여.
-Chà, đúng là tự làm tự chịu mà.
+Chà, đúng là tự làm tự chịu.
 
 [Kim Soleum]
 KR: 네?
-Sao cơ?
+Sao?
 
 [Kim Soleum - Độc thoại]
 KR: 때렸다고...?
-Đánh người á...?
+Đánh người...?

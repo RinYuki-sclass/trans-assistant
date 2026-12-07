@@ -118,6 +118,21 @@ Character & Pronoun Drift is the most frequent and critical translation defect. 
 
 ---
 
+### 4. NHÓM D: VĂN PHONG TỰ SỰ & LỖI ĐỆM ĐUÔI CẢM THÁN CUỐI CÂU (NARRATIVE MODAL TAIL SPAM)
+
+* **Case D1 — Lạm dụng trợ từ cảm thán / tình thái cuối câu trần thuật (`mà thôi`, `rồi`, `thôi`, `mất thôi`, `mất rồi`, `mất`):**
+  * *Nguyên nhân:* Dịch nô các trợ từ nguyên tác (`了`, `而已`, `罢了`, `掉了` trong tiếng Trung; `-버렸다`, `-고 말았다`, `-뿐이었다`, `-었다` trong tiếng Hàn) vào câu tự sự tiếng Việt khiến văn phong rườm rà, ủy mị, vụn vặt.
+  * *Lỗi bắt:* Quét toàn bộ các đoạn văn trần thuật (ngoài ngoặc kép hội thoại `“...”`) có câu kết thúc bằng:
+    - `... mà thôi.` / `... thôi.` (đặc biệt trong mẫu câu `chỉ ... mà thôi`)
+    - `... rồi.` / `... mất rồi.` / `... mất.` (trong câu tả hành động, cảnh vật, trạng thái hoàn thành)
+    - `... mất thôi.` (trong câu miêu tả tâm lý, phán đoán)
+  * *Cách sửa chuẩn (Minimal Patch):*
+    - Gọt bỏ đuôi cảm thán thừa để câu tự sự kết thúc đanh gọn bằng động từ/tính từ/danh từ (ví dụ: `"Cánh cửa đóng sập lại mất rồi."` ➔ `"Cánh cửa đóng sập lại."`; `"Đó chỉ là lời nói dối mà thôi."` ➔ `"Đó chẳng qua chỉ là lời nói dối."`; `"Cứ đà này cậu sẽ kiệt sức mất thôi."` ➔ `"Cứ đà này cậu sớm muộn cũng kiệt sức."`).
+    - Cắt giảm **90–95%** các trợ từ cuối câu này trong văn tự sự; tuyệt đối không để 2 câu/đoạn gần nhau lặp đuôi.
+    - **Lưu ý phân biệt:** Không xóa trợ từ khẩu ngữ hợp lý trong lời thoại trực tiếp `“...”`, và không xóa động từ thực nghĩa `"mất"` (*biến mất*, *mất tích*, *đánh mất*, *mất mạng*).
+
+---
+
 ## 📋 QUY TRÌNH KIỂM TOÁN 3 BƯỚC CỦA NOVEL-QC-AUDITOR
 
 1. **Bước 1: Speaker Tracking & Dialogue Extraction:**
@@ -125,10 +140,10 @@ Character & Pronoun Drift is the most frequent and critical translation defect. 
    * Gán nhãn cho từng câu: `[Speaker] ➔ [Listener]`.
    * Đối chiếu với ma trận xưng hô của cặp đó trong `AGENTS.md`.
 
-2. **Bước 2: Narrative Pronoun Sweep:**
+2. **Bước 2: Narrative Pronoun & Modal Tail Sweep:**
    * Quét toàn bộ văn trần thuật ngoài hội thoại.
-   * Tìm tất cả các từ `anh`, `anh ta`, `cậu`, `cậu ta`, `hắn`, `gã`.
-   * Kiểm tra xem chủ ngữ của hành động có khớp chính xác với đại từ được quy định không.
+   * Tìm tất cả các từ `anh`, `anh ta`, `cậu`, `cậu ta`, `hắn`, `gã` để kiểm tra chủ ngữ hành động khớp quy định.
+   * Quét đuôi các câu trần thuật để bắt và gọt sạch các trợ từ cảm thán thừa (`mà thôi`, `rồi`, `thôi`, `mất thôi`, `mất rồi`, `mất`).
 
 3. **Bước 3: Text Alignment & 1:1 Spacing Check:**
    * Đếm số đoạn: đảm bảo `len(source_paragraphs) == len(trans_paragraphs)`.
@@ -170,7 +185,7 @@ Character & Pronoun Drift is the most frequent and critical translation defect. 
 
 Trong quy trình tự hành liên hoàn (Autonomous Continuous Pipeline):
 1. **Tự Động Vá Lỗi (Self-Healing Minimal Patch):**
-   - Khi phát hiện các lỗi thuộc Nhóm A (lệch đại từ), Nhóm B (lệch xưng hô thoại), Nhóm C (sai tên riêng/thừa lượng từ), hoặc lỗi định dạng dòng trống (`\n`), Auditor **TỰ ĐỘNG ÁP BẢN VÁ TRỰC TIẾP (Minimal Patch)** vào file `translation.md`.
+   - Khi phát hiện các lỗi thuộc Nhóm A (lệch đại từ), Nhóm B (lệch xưng hô thoại), Nhóm C (sai tên riêng/thừa lượng từ), Nhóm D (lạm dụng đuôi cảm thán `mà thôi`, `rồi`, `thôi`, `mất thôi`, `mất` trong tự sự), hoặc lỗi định dạng dòng trống (`\n`), Auditor **TỰ ĐỘNG ÁP BẢN VÁ TRỰC TIẾP (Minimal Patch)** vào file `translation.md`.
 2. **Tự Động Duyệt (Auto-Approval):**
    - Sau khi vá lỗi và kiểm tra đạt 100% tiêu chí 1:1, Auditor tự động:
      - Lưu báo cáo tóm tắt vào `qc_report.md`.

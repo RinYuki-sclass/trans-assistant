@@ -1,0 +1,93 @@
+# Mục Lục Tiểu Thuyết: Pháo Hôi Sống Sót Thế Nào Trong Truyện Long Ngạo Thiên
+
+> **Tác giả:** Sơn Yêu Vân Khứ (山邀云去 — 《炮灰要如何在龙傲天文里苟活》)
+> **Tiến độ dịch:** 86/86 Chương (100.0%)
+
+---
+
+- [Chương 1: Em trai là nam chính Long Ngạo Thiên?](chapters/ch_001/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 2: Anh không nên là pháo hôi chết sớm.](chapters/ch_002/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 3: Hai Anh Em Làm Bộ Làm Tịch](chapters/ch_003/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 4: Tình cảm anh em nhà này tốt thật đấy](chapters/ch_004/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 5: Anh ấy cũng đang diễn kịch sao?](chapters/ch_005/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 6: Ký chủ đúng là thông minh thật!](chapters/ch_006/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 7: Đã sốc biết bao nhiêu lần?](chapters/ch_007/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 8: Đang nghiêm túc giám sát](chapters/ch_008/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 9: Năng khiếu nhiếp ảnh](chapters/ch_009/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 10: Nói xấu sau lưng tôi đấy à?](chapters/ch_010/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 11: Đại thiếu gia không phải kiểu người chủ động gây chuyện](chapters/ch_011/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 12: Cà phê ngọt ngấy](chapters/ch_012/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 13: Sao cứ nhất thiết phải là tình yêu?](chapters/ch_013/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 14: Muốn chết thì đừng chết trước mặt tôi](chapters/ch_014/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 15: Anh thật sự sẽ chết sau hai năm nữa sao?](chapters/ch_015/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 16: Khổ nhục kế](chapters/ch_016/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 17: Hắn thật sự là em trai anh sao?](chapters/ch_017/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 18: Hôn mê](chapters/ch_018/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 19: Cứ để anh tưởng đó là tai nạn](chapters/ch_019/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 20: Làm một cặp anh em thực thụ](chapters/ch_020/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 21: Tắm rửa một chút](chapters/ch_021/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 22: Tin đồn](chapters/ch_022/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 23: Thót tim](chapters/ch_023/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 24: Tâm ý của Trợ lý Hứa (Kèm thông báo vào VIP)](chapters/ch_024/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 25: Tỏ tình và khủng hoảng](chapters/ch_025/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 26: Sự thật](chapters/ch_026/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 27: Kết thúc](chapters/ch_027/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 28: Rốt cuộc đẹp trai đến mức nào?](chapters/ch_028/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 29: Cú Đánh Thẳng Khắc Mèo Nhỏ](chapters/ch_029/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 30: Chẳng lẽ nói ra là thành thật luôn sao?](chapters/ch_030/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 31: Thiên Vị](chapters/ch_031/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 32: Lên Cơn Sốt](chapters/ch_032/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 33: Tôi đi giết hắn](chapters/ch_033/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 34: Cuối cùng cũng liên lạc riêng được (?)](chapters/ch_034/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 35: Ai Mới Là Sâu Mọt?](chapters/ch_035/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 36: Cậu có đi buổi gặp mặt offline không?](chapters/ch_036/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 37: Đòi Chia Tay](chapters/ch_037/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 38: Đổi nick phụ](chapters/ch_038/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 39: Ảnh lừa tình](chapters/ch_039/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 40: Lộ nick phụ](chapters/ch_040/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 41: Làm lành](chapters/ch_041/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 42: Khoe ân ái](chapters/ch_042/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 43: Hoảng sợ](chapters/ch_043/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 44: Chạm mặt](chapters/ch_044/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 45: Tặng quà cho nhau](chapters/ch_045/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 46: Chuyển nhà](chapters/ch_046/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 47: Kinh hãi](chapters/ch_047/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 48: Rải tiền](chapters/ch_048/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 49: Cặp đôi nhỏ](chapters/ch_049/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 50: Hẹn hò](chapters/ch_050/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 51: Cầu hôn](chapters/ch_051/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 52: Nhập viện](chapters/ch_052/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 53: Cái giá](chapters/ch_053/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 54: Kết cục](chapters/ch_054/translation.md) - **Đã dịch & duyệt QC**
+- [Ngoại truyện có lẽ sẽ viết tuyến giả định hai người là bạn học cấp ba, nếu muốn xem câu chuyện nào khác cũng có thể để lại bình luận nhé](chapters/ch_055/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 55: Lả lơi](chapters/ch_056/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 56: Trêu ghẹo](chapters/ch_057/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 57: Cơn triều nhiệt](chapters/ch_058/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 58: Cộng cảm](chapters/ch_059/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 59: Tiền cược](chapters/ch_060/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 60: Chỉ Dạy](chapters/ch_061/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 61: Dễ Dỗ](chapters/ch_062/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 62: Muốn Chết](chapters/ch_063/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 63: Điều Chuyển Công Tác](chapters/ch_064/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 64: Trùng Phùng](chapters/ch_065/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 65: Nghĩ quẩn](chapters/ch_066/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 66: Trò chơi](chapters/ch_067/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 67: Phát bệnh](chapters/ch_068/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 68: Cặp đôi chính thức](chapters/ch_069/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 69: Ô nhiễm](chapters/ch_070/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 70: Cãi vã](chapters/ch_071/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 71: Mất liên lạc](chapters/ch_072/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 72: Hôn mê](chapters/ch_073/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 73: Trùng hợp](chapters/ch_074/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 74: Hành động lần nữa](chapters/ch_075/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 75: Rút lui](chapters/ch_076/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 76: Hy sinh](chapters/ch_077/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 77: Chân tướng (1)](chapters/ch_078/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 78: Chân tướng (2)](chapters/ch_079/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 79: Chân tướng (3)](chapters/ch_080/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 81: Trị liệu](chapters/ch_081/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 82: Mất tiếng](chapters/ch_082/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 83: Chiến dịch](chapters/ch_083/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 84: Hiểu lầm](chapters/ch_084/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 85: Nói cho rõ ràng](chapters/ch_085/translation.md) - **Đã dịch & duyệt QC**
+- [Chương 86: Hoàn kết chính văn](chapters/ch_086/translation.md) - **Đã dịch & duyệt QC**

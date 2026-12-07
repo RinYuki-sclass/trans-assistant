@@ -33,7 +33,7 @@ graph TD
 
     subgraph PHASE 3: PRONOUN GATEKEEPER & QC AUDIT
         Draft --> Sub3["🛡️ Worker Subagent: Multi-Layer QC Auditor"]
-        Sub3 --> Patch["Tự động vá lỗi đại từ & lệch speaker"]
+        Sub3 --> Patch["Tự động vá lỗi đại từ, lệch speaker & gọt đuôi cảm thán tự sự"]
         Patch --> CleanTrans["translation.md (Bản dịch chuẩn 100%)"]
         Sub3 --> QCReport["qc_report.md + meta.json (qc_approved: true)"]
     end
@@ -49,22 +49,22 @@ graph TD
 
 ## ⚡ 2 CHẾ ĐỘ THỰC THI TỰ HÀNH (EXECUTION MODES)
 
-### Chế độ A: Parallel Subagent Execution (Chạy Subagent Song Song - Khuyên Dùng Cho Batch)
-Khi người dùng yêu cầu chạy batch nhanh hoặc yêu cầu chạy subagent:
+### Chế độ A: Parallel Mini-Batch Execution (Chạy Subagent Song Song Tiết Kiệm Token - Khuyên Dùng)
+Khi người dùng yêu cầu chạy batch nhanh hoặc chạy liên hoàn:
 1. **Dispatcher (Orchestrator):**
-   - Xác định dải chương cần dịch trong batch (ví dụ: `ch_048`, `ch_049`, `ch_050`,...).
-   - Chia thành các cửa sổ chạy song song (mỗi lần 2 - 3 subagent đồng thời).
-   - Gọi `invoke_subagent` (với `TypeName: "self"`) cho từng chương.
-2. **Worker Subagents (Chạy nền độc lập):**
-   - Tự đọc `source.md` in-context, tự suy luận QA (`qa_clarifications.md`).
-   - Tự dịch trực tiếp 1:1, chuẩn khoảng cách dòng `\n\n`, lưu vào `chapters/ch_xxx/translation.md`.
-   - Tự chạy QC 5 lớp, tạo `qc_report.md` và `meta.json` (`qc_approved: true`).
+   - Chia dải chương cần dịch thành các **mini-batch 3–5 chương / subagent** (thay vì 1 chương / subagent để tránh lặp lại chi phí nạp system prompt + `AGENTS.md` nhiều lần).
+   - Chạy song song 2–3 subagent (ưu tiên `Model: 'flash'` cho các chương tiêu chuẩn đã khóa `AGENTS.md`; dùng `inherit`/`pro` cho chương mở đầu hoặc cảnh phức tạp).
+   - Prompt gửi subagent viết ngắn gọn: chỉ truyền `slug`, dải chương và thực thể mới cập nhật.
+2. **Worker Subagents (Tối giản 2 turns/chương):**
+   - Đọc `AGENTS.md` của dự án **1 lần duy nhất** cho cả mini-batch.
+   - Với từng chương trong dải được giao: `read_file` (`source.md`) $\rightarrow$ dịch 1:1 chuẩn `\n\n`, ngoặc `“...”`, kết câu tự sự đanh gọn (cấm lặp `mà thôi`, `rồi`, `thôi`, `mất thôi`, `mất` ngoài hội thoại) $\rightarrow$ `write_file` (`translation.md`).
+   - **Không tạo file trung gian thừa** (`qa_clarifications.md`, `qc_report.md` từng chương) và không tự chạy `run_command` kiểm tra lẻ từng chương.
    - **Cấm Worker can thiệp file chung:** Worker KHÔNG chỉnh sửa `timeline.json`, `chapters_index.json`, `TOC.md`.
-   - Gửi tin nhắn hoàn thành về cho Orchestrator.
-3. **Aggregator & Synchronizer (Orchestrator):**
+   - Trả về 1 dòng tóm tắt/chương (nhân vật mới nếu có + 1 câu tóm tắt cho `timeline.json`).
+3. **Aggregator & Batch QC (Orchestrator):**
    - Nhận tín hiệu `Reactive Wakeup` khi các worker xong.
-   - Chạy Phase 4 tuần tự: cập nhật `memory/timeline.json`, đồng bộ `chapters_index.json` và `TOC.md`.
-   - **Tự động kích hoạt đợt worker tiếp theo ngay lập tức**, tuyệt đối không dừng lại hỏi người dùng cho đến khi hoàn thành toàn bộ batch.
+   - Chạy **1 script Python tổng hợp** để kiểm tra toàn bộ đợt: khớp 1:1 số đoạn, khoảng cách `\n\n`, ngoặc kép, quét đuôi cảm thán tự sự Mục 13, sinh `meta.json` (`qc_approved: true`), và cập nhật `timeline.json`, `chapters_index.json`, `TOC.md`.
+   - Chỉ gọi patch sửa đối với chương có lỗi; sau đó **tự động kích hoạt đợt tiếp theo ngay lập tức**.
 
 ### Chế độ B: Single-agent Continuous Pipeline (Tự hành đơn nhiệm liên hoàn)
 - Main Agent tự xử lý tuần tự từng chương từ Phase 1 đến Phase 4, hoàn thành chương này thì nạp tiếp chương kế tiếp mà không dừng lại chờ bấm Approve.

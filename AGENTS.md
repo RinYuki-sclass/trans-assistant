@@ -62,10 +62,10 @@ Tài liệu này xác định các quy tắc cốt lõi áp dụng cho AI Code A
    - Tuân thủ cấu trúc `[Người nói/narrator]` kèm KR: và câu dịch VI theo đúng [.agents/rules/manhwa_translation.md](file:///d:/Nhung/trans-tool/.agents/rules/manhwa_translation.md).
    - **Quy tắc Dấu hỏi chấm cho câu hỏi (Question Mark Mandate):** Nếu raw gốc tiếng Hàn không có dấu `?`, nhưng câu dịch tiếng Việt là câu hỏi / câu nghi vấn thì **BẮT BUỘC KẾT THÚC ĐUÔI BẰNG DẤU `?`** (hoặc `?!`). Tuyệt đối không để câu hỏi kết thúc bằng dấu chấm hay câu trần thuật cụt lủn.
 
-9. **Kiến Trúc Subagent Song Song (Parallel Subagent Architecture):**
-   - Khi chạy batch lớn, Orchestrator được phân luồng cho nhiều Worker Subagent (`self`) chạy song song độc lập từng chương (Phase 1-3).
-   - Worker chỉ ghi vào thư mục riêng của chương (`chapters/ch_xxx/`), cấm ghi file dùng chung để chống Race Condition.
-   - Main Orchestrator gom kết quả và đồng bộ hóa Phase 4 (`timeline.json`, `chapters_index.json`, `TOC.md`), sau đó tự động nạp đợt worker kế tiếp.
+9. **Kiến Trúc Subagent Song Song Tiết Kiệm Token (Token-Efficient Mini-Batch Architecture):**
+   - Khi chạy batch lớn, Orchestrator gom **3–5 chương liên tiếp / 1 Worker Subagent** (chạy song song 2–3 worker, ưu tiên `flash` cho chương chuẩn và `inherit`/`pro` cho chương phức tạp) để đọc `AGENTS.md` 1 lần, tránh khởi động lại context nhiều lần.
+   - Worker chỉ đọc `source.md` và ghi `translation.md` (không tạo `qa_clarifications.md`, `qc_report.md` thừa hay tự chạy script kiểm tra lẻ từng chương); cấm ghi file dùng chung để chống Race Condition.
+   - Main Orchestrator chạy **1 script Python tổng hợp** để kiểm tra 1:1, quét lỗi Mục 13, sinh `meta.json` và đồng bộ `timeline.json`, `chapters_index.json`, `TOC.md` cho cả đợt rồi nạp tiếp đợt mới.
 
 10. **Quy tắc Bắt buộc Đổi Tên Truyện Thuần Việt Khi Thêm Mới vào Novel Project (Pure Vietnamese Novel Titling Mandate):**
    - **BẮT BUỘC CHUYỂN ĐỔI TÊN THUẦN VIỆT NGAY KHI KHỞI TẠO:** Mỗi khi thêm mới, cào raw (crawl), hoặc khởi tạo bất kỳ dự án tiểu thuyết nào trong thư mục `novel_projects/` (hay trong danh sách theo dõi, trackers), Agent **BẮT BUỘC PHẢI DỊCH VÀ CHUYỂN ĐỔI TÊN TRUYỆN SANG TIẾNG VIỆT THUẦN THỤC, MƯỢT MÀ, TỰ NHIÊN VÀ DỄ HIỂU**.
@@ -95,8 +95,23 @@ Tài liệu này xác định các quy tắc cốt lõi áp dụng cho AI Code A
     - **Tự động lưu ảnh bìa (`cover_url`):**
       - Đối với truyện RIDI: Trích xuất Book ID từ URL và tự động nạp cấu trúc CDN chất lượng cao: `https://img.ridicdn.net/cover/<book_id>/xxlarge` vào trường `"cover_url"` trong `config.json`.
       - Đối với truyện offline hoặc nguồn khác: Cho phép nạp file ảnh local bằng cách đặt tên file là `cover.jpg`, `cover.png` hoặc `cover.webp` ngay tại thư mục gốc của project (`novel_projects/<slug>/cover.<ext>`). Giao diện sẽ tự động quét và hiển thị lên Thẻ Kệ Sách và Popup Văn Án.
-    - **Trạng thái Thư viện khi khởi tạo (`is_completed`, `is_dropped`):**
-      - Khi thêm mới hoặc crawl một dự án tiểu thuyết, Agent **BẮT BUỘC KHỞI TẠO MẶC ĐỊNH**: `"is_completed": false` và `"is_dropped": false` để truyện luôn xuất hiện ngay trong tab chính **"📚 Đang Theo Dõi"** trên Kệ Sách.
-      - Tuyệt đối không set `"is_completed": true` khi tạo mới vì sẽ khiến truyện bị ẩn vào tab "Đã Đọc Xong".
+    - **Trạng thái Thư viện & Quyền tự đánh dấu (`is_completed`, `is_dropped`):**
+      - Trường `"is_completed"` biểu thị **tiến độ đọc thực tế ngoài đời do chính người dùng tự đánh dấu thủ công** (qua giao diện Web), **TUYỆT ĐỐI KHÔNG phải tiến độ dịch thuật** hay trạng thái hoàn thành của bản raw.
+      - Khi thêm mới, crawl hoặc sau khi dịch/QC xong 100% một dự án tiểu thuyết, Agent **BẮT BUỘC GIỮ MẶC ĐỊNH**: `"is_completed": false` và `"is_dropped": false` để truyện luôn hiển thị trong tab chính **"📚 Đang Theo Dõi"**.
+      - Tuyệt đối không tự ý set `"is_completed": true` (kể cả khi khởi tạo mới hay khi dịch xong toàn bộ chương), trừ khi người dùng chủ động yêu cầu.
     - **Chuẩn hóa ngôn ngữ gốc (`source_lang`):**
       - Mọi project bắt buộc phải có giá trị `"source_lang"` rõ ràng (`"Korean"`, `"Chinese"`, v.v.) để bộ lọc Quick Pills trên web hoạt động chính xác 100%.
+
+13. **Quy tắc Cấm Đệm Đuôi Cảm Thán / Trợ Từ Tình Thái Thừa Trong Văn Tự Sự (Anti-Modal Tail Spam in Narrative Mandate):**
+    - **NGHIÊM CẤM LẠM DỤNG TRỢ TỪ CUỐI CÂU TRONG TỰ SỰ:** Trong toàn bộ câu văn trần thuật / dẫn chuyện (ngoài dấu ngoặc kép hội thoại `“...”`), **TUYỆT ĐỐI CẤM** thói quen dịch nô theo trợ từ cuối câu gốc (`了`, `而已`, `罢了`, `掉了` của tiếng Trung; `-버렸다`, `-고 말았다`, `-뿐이었다`, `-었다` của tiếng Hàn) dẫn đến spam dày đặc các đuôi cảm thán / tình thái ở cuối câu như: **`“... mà thôi.”`**, **`“... rồi.”`**, **`“... thôi.”`**, **`“... mất thôi.”`**, **`“... mất rồi.”`**, **`“... mất.”`**.
+    - **Quy chuẩn kết câu tự sự đanh gọn (Clean Narrative Ending):**
+      - Câu trần thuật mô tả hành động, trạng thái, bối cảnh, tâm lý phải kết thúc dứt khoát bằng động từ, tính từ hoặc vị ngữ thực chất, lược bỏ toàn bộ trợ từ đệm đuôi vô nghĩa.
+      - Khi câu đã có từ giới hạn ở đầu/giữa vế như *“chỉ”*, *“chỉ là”*, *“chẳng qua”*, **bắt buộc bỏ hẳn** đuôi *“mà thôi”* / *“thôi”* ở cuối câu.
+      - *Ví dụ sai:* `Ánh đèn vụt tắt mất rồi.` / `Cánh cửa đã khóa chặt mất.` $\rightarrow$ *Ví dụ chuẩn:* `Ánh đèn vụt tắt.` / `Cánh cửa đã khóa chặt.`
+      - *Ví dụ sai:* `Đó chỉ là cái cớ rẻ tiền mà thôi.` / `Anh chỉ lặng lẽ đứng nhìn thôi.` $\rightarrow$ *Ví dụ chuẩn:* `Đó chẳng qua chỉ là cái cớ rẻ tiền.` / `Anh chỉ lặng lẽ đứng nhìn.`
+      - *Ví dụ sai:* `Cứ thế này cậu sẽ gục ngã mất thôi.` / `Hắn đã rời đi từ lâu rồi.` $\rightarrow$ *Ví dụ chuẩn:* `Cứ tiếp tục thế này, cậu ắt sẽ gục ngã.` / `Hắn đã rời đi từ lâu.`
+    - **Ranh giới áp dụng & Ngoại lệ hợp lệ:**
+      - **Cắt giảm 90–95% trợ từ đuôi trong văn tự sự:** Không bao giờ để 2 câu/đoạn gần nhau cùng kết thúc bằng trợ từ tình thái. Chỉ giữ lại tối đa 1–2 lần/chương ở dòng **độc thoại nội tâm trực tiếp** thật sự cao trào (như suy nghĩ đặt trong ngoặc đơn `‘...’`).
+      - **Lời thoại trực tiếp (`“...”`):** Nhân vật đối thoại được phép dùng trợ từ cuối câu tự nhiên theo khẩu ngữ và cá tính (nhưng tránh lặp máy móc câu nào cũng đệm *“rồi”* / *“thôi”*).
+      - **Động từ thực nghĩa `“mất”`:** Giữ nguyên khi `“mất”` mang nghĩa thực (thất lạc, qua đời, tiêu biến, tốn kém — ví dụ: *“biến mất”*, *“mất tích”*, *“đánh mất cơ hội”*, *“mất ý thức”*), phân biệt rõ với hư từ cảm thán cuối câu (*“quên mất.”*, *“vỡ tan mất.”*).
+

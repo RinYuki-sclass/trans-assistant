@@ -1,4 +1,4 @@
-# Mục Lục Tiểu Thuyết: Người Qua Đường Giáp Đè Bẹp Tổng Tài Cô Ngạo
+# Mục Lục Tiểu Thuyết: Người Qua Đường Giáp Đè Bẹp Tổng Tài Cao Ngạo Lạnh Lùng
 
 > **Tác giả:** Thập Ma A Lộ (《路人甲压倒孤傲总裁》)
 > **Tiến độ dịch:** 119/119 Chương (Hoàn thành 100.0%)

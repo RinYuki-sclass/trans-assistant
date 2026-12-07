@@ -19,13 +19,13 @@
   ],
   "raw_links": {
     "jjwxc": "https://www.jjwxc.net/onebook.php?novelid=8356190",
-    "52shuku": "https://www.52shuku.net/chongsheng/13_b/bjT82.html"
+    "52shuku": "https://www.52shuku.net/xiandaidushi/07_b/bkb8W.html"
   },
   "style_guide": "Chủ công, hiện đại, đổi thụ, ngọt sủng, chữa lành.\n1. Định dạng \\n\\n giữa các đoạn.\n2. Ngoặc kép “...”.\n3. Trần thuật: Công xưng 'anh', Thụ xưng 'cậu' hoặc 'anh' tùy bối cảnh tuổi tác.",
   "confidence_threshold": 0.8,
   "chunk_size": 20,
   "created_at": "2026-11-14T16:42:32.861099",
-  "chapters_count": 86,
+  "chapters_count": 200,
   "is_completed": false,
   "is_dropped": false,
   "drop_reason": ""

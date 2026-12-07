@@ -424,7 +424,6 @@ _rpd_lock = get_rpd_lock()
 # RPD limits for each model per API key
 RPD_LIMITS = {
     # "gemini-2.5-flash": 1500,
-    "gemini-3.5-flash": 1500,
     "gemini-3.6-flash": 1500,
     "gemini-3-flash-preview": 1500,
     "gemini-3.5-flash-lite": 2000,
@@ -1040,7 +1039,6 @@ def generate_with_retry(model, contents, system_instruction, status_w=None, retr
         # "gemini-2.5-flash",
         "gemini-3.5-flash-lite",
         "gemini-2.5-flash-lite",
-        "gemini-3.5-flash",
         "gemini-3.6-flash",
         "gemini-3-flash-preview",
         "gemini-3.1-flash-lite",
@@ -1387,7 +1385,6 @@ with st.sidebar:
                 test_model = st.selectbox(
                     "Model dùng để test:",
                     [
-                        "gemini-3.5-flash",
                         "gemini-3.6-flash",
                         "gemini-3.1-flash-lite",
                         "gemini-3.5-flash-lite",
@@ -1426,7 +1423,6 @@ with st.sidebar:
 
         else:  # Test Models
             cand_models = [
-                "gemini-3.5-flash",
                 "gemini-3.6-flash",
                 "gemini-3-flash-preview",
                 "gemini-3.5-flash-lite",
@@ -1438,7 +1434,7 @@ with st.sidebar:
             selected_models = st.multiselect(
                 "Chọn Models cần test:",
                 cand_models,
-                default=["gemini-3.5-flash", "gemini-3.6-flash", "gemini-3-flash-preview", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"],
+                default=["gemini-3.6-flash", "gemini-3-flash-preview", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"],
                 key="quick_test_mod_sel"
             )
             if st.button("🧪 Test Models Được Chọn", key="run_test_models_btn", type="primary", use_container_width=True):
@@ -1477,7 +1473,6 @@ with st.sidebar:
     # User-facing Model Selection & RPD guide
     model_guide = {
         # "gemini-2.5-flash": "🔍 QC Review / Standard Flash",
-        "gemini-3.5-flash": "⚡ Gemini 3.5 Flash",
         "gemini-3.6-flash": "🚀 Gemini 3.6 Flash",
         "gemini-3-flash-preview": "📝 Gemini 3 Flash Preview",
         "gemini-3.5-flash-lite": "🎨 Truyện Tranh (3.5 Lite)",
@@ -3587,11 +3582,45 @@ if tabs.is_active(9):
         with open(path, 'w', encoding='utf-8') as f:
             json.dump(data, f, ensure_ascii=False, indent=2)
 
+    def na_get_project_last_updated_ts(slug: str) -> float:
+        """Return the latest modification timestamp (epoch seconds) across project files."""
+        p_dir = na_project_dir(slug)
+        last_mtime = 0.0
+        for fname in ('config.json', 'TOC.md', 'AGENTS.md'):
+            fpath = os.path.join(p_dir, fname)
+            if os.path.exists(fpath):
+                try:
+                    last_mtime = max(last_mtime, os.path.getmtime(fpath))
+                except OSError:
+                    pass
+        mem_dir = os.path.join(p_dir, 'memory')
+        if os.path.isdir(mem_dir):
+            try:
+                last_mtime = max(last_mtime, os.path.getmtime(mem_dir))
+                for entry in os.scandir(mem_dir):
+                    if entry.is_file():
+                        last_mtime = max(last_mtime, entry.stat().st_mtime)
+            except OSError:
+                pass
+        ch_dir = os.path.join(p_dir, 'chapters')
+        if os.path.isdir(ch_dir):
+            try:
+                last_mtime = max(last_mtime, os.path.getmtime(ch_dir))
+                for ch_entry in os.scandir(ch_dir):
+                    if ch_entry.is_dir():
+                        last_mtime = max(last_mtime, ch_entry.stat().st_mtime)
+                        for f_entry in os.scandir(ch_entry.path):
+                            if f_entry.is_file():
+                                last_mtime = max(last_mtime, f_entry.stat().st_mtime)
+            except OSError:
+                pass
+        return last_mtime
+
     def na_list_projects(include_dropped: bool = False, include_completed: bool = False) -> list:
         if not os.path.exists(NOVEL_PROJECTS_DIR):
             return []
-        result = []
-        for name in sorted(os.listdir(NOVEL_PROJECTS_DIR)):
+        items = []
+        for name in os.listdir(NOVEL_PROJECTS_DIR):
             cfg_path = os.path.join(NOVEL_PROJECTS_DIR, name, 'config.json')
             if os.path.exists(cfg_path):
                 if not include_dropped or not include_completed:
@@ -3603,8 +3632,9 @@ if tabs.is_active(9):
                             continue
                     except Exception:
                         pass
-                result.append(name)
-        return result
+                items.append((na_get_project_last_updated_ts(name), name))
+        items.sort(key=lambda x: (-x[0], x[1].lower()))
+        return [name for _, name in items]
 
     def na_load_config(slug: str) -> dict:
         return na_load_json(os.path.join(na_project_dir(slug), 'config.json'), {})
@@ -4530,6 +4560,12 @@ if tabs.is_active(9):
         
         raw_author = (cfg.get('author') or '').strip()
         author_disp = raw_author if raw_author else "Web Novel / Rin Translation"
+
+        last_updated_ts = na_get_project_last_updated_ts(slug)
+        last_updated_disp = (
+            datetime.fromtimestamp(last_updated_ts, tz=timezone(timedelta(hours=7))).strftime('%d/%m/%Y %H:%M')
+            if last_updated_ts > 0 else ''
+        )
         
         return {
             'slug': slug,
@@ -4541,6 +4577,8 @@ if tabs.is_active(9):
             'target_lang': cfg.get('target_lang') or 'Vietnamese',
             'description': cfg.get('description') or '',
             'created_at': cfg.get('created_at') or '',
+            'last_updated_ts': last_updated_ts,
+            'last_updated': last_updated_disp,
             'style_guide': cfg.get('style_guide') or '',
             'raw_links': cfg.get('raw_links', {}),
             'n_chapters': n_ch,
@@ -5515,8 +5553,8 @@ if tabs.is_active(11):
             if sel_lang_dropdown != "Tất cả ngôn ngữ":
                 filtered = [p for p in filtered if (p.get('source_lang') or '').strip().lower() == sel_lang_dropdown.lower()]
 
-            # Default Sort: Mới cập nhật
-            filtered.sort(key=lambda x: x.get('created_at', ''), reverse=True)
+            # Default Sort: Mới cập nhật (từ mới nhất đến cũ nhất)
+            filtered.sort(key=lambda x: (x.get('last_updated_ts', 0.0), x.get('created_at', '')), reverse=True)
 
             # View switcher
             col_res_cnt, col_view_sw = st.columns([3, 1])
@@ -5558,6 +5596,7 @@ if tabs.is_active(11):
                             "Ngôn ngữ": f"{p['source_lang']} → {p['target_lang']}",
                             "Chương đã dịch": f"{p['n_translated']} / {p['n_chapters']}",
                             "Tiến độ": f"{p['progress_pct']}%",
+                            "Cập nhật": p.get('last_updated', ''),
                             "Nhân vật": p['n_chars'],
                             "Thuật ngữ": p['n_terms']
                         })
@@ -5689,7 +5728,7 @@ if tabs.is_active(11):
                                         f"<div>"
                                         f"<div style='display:flex;justify-content:space-between;font-size:0.78rem;color:#64748B;margin-bottom:4px;margin-top:6px;'>"
                                         f"<span>Tiến độ dịch: <b>{p['n_translated']} / {p['n_chapters']}</b> chương</span>"
-                                        f"<span style='font-weight:700;color:{prog_bar_color};'>{prog_pct}%</span>"
+                                        f"<span><span style='color:#94A3B8;font-size:0.74rem;margin-right:8px;'>🕒 {p.get('last_updated', '')}</span><span style='font-weight:700;color:{prog_bar_color};'>{prog_pct}%</span></span>"
                                         f"</div>"
                                         f"<div style='width:100%;background:#F1F5F9;border-radius:4px;height:4px;overflow:hidden;'>"
                                         f"<div style='width:{prog_pct}%;background:{prog_bar_color};height:100%;border-radius:4px;'></div>"
@@ -6836,7 +6875,6 @@ if tabs.is_active(11):
                             [
                                 # "gemini-2.5-flash",
                                 "gemini-3.5-flash-lite",
-                                "gemini-3.5-flash",
                                 "gemini-3.6-flash",
                                 "gemini-3-flash-preview",
                                 "gemini-3.1-flash-lite",
@@ -6883,7 +6921,7 @@ if tabs.is_active(11):
                                 model_name = engine.split()[0]
                                 inv = st.session_state.get('invalid_models', set())
                                 if model_name in inv or (rotator and rotator.is_exhausted(model_name)):
-                                    for fb in ["gemini-3.5-flash", "gemini-3.6-flash", "gemini-3-flash-preview", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-flash-lite-latest"]:
+                                    for fb in ["gemini-3.6-flash", "gemini-3-flash-preview", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-flash-lite-latest"]:
                                         if fb not in inv and (not rotator or not rotator.is_exhausted(fb)):
                                             model_name = fb
                                             break

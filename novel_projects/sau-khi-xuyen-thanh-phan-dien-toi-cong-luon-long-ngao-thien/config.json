@@ -1,0 +1,20 @@
+{
+  "title": "Sau Khi Xuyên Thành Phản Diện Tôi Công Luôn Long Ngạo Thiên [Xuyên Nhanh]",
+  "chinese_title": "我穿反派后攻了龙傲天！[快穿]",
+  "author": "Ngã Hòa Độc Giả Bỉ Mệnh Trường (我和读者比命长)",
+  "description": "Đam mỹ, chủ công, xuyên nhanh, hệ thống, cường cường, ngọt sủng, 1v1, HE.\n\nGiang Tuân nhận nhiệm vụ xuyên vào các thế giới với thân phận phản diện/pháo hôi để ngăn chặn nam chính Long Ngạo Thiên Tạ Quân mở hậu cung, kiên trì tuyến 1v1 thuần ái. Kết quả trong quá trình đối đầu và tiếp xúc, Giang Tuân trực tiếp dùng cách nhanh gọn nhất — công luôn cả Long Ngạo Thiên!",
+  "slug": "sau-khi-xuyen-thanh-phan-dien-toi-cong-luon-long-ngao-thien",
+  "source_lang": "Chinese",
+  "target_lang": "Vietnamese",
+  "raw_links": {
+    "xbanxia": "https://www.xbanxia.cc/books/420681.html"
+  },
+  "style_guide": "Đam mỹ chủ công, xuyên nhanh, hệ thống, cường cường, hài hước ngọt sủng.\n\nQUY TẮC BẮT BUỘC:\n1. Khoảng cách đoạn văn chuẩn \\n\\n, bảo toàn 1:1 số đoạn với source.md.\n2. Lời thoại dùng ngoặc kép cong tiếng Việt “...”.",
+  "confidence_threshold": 0.8,
+  "chunk_size": 20,
+  "created_at": "2026-12-07T14:41:18.160800+07:00",
+  "is_completed": true,
+  "is_dropped": false,
+  "drop_reason": "",
+  "chapters_count": 250
+}
