@@ -47,46 +47,46 @@
 | 41 | 第41章 番外:竹馬if線（1） | 91 | Chờ dịch (RAW) |
 | 42 | 第42章 番外:竹馬if線（完） | 81 | Chờ dịch (RAW) |
 | 43 | 第43章 番外:接正文海島蜜月篇 | 84 | Chờ dịch (RAW) |
-| 44 | 第44章 第 44 章: 7:30鬧鐘響起。 宋聽把腦袋又往宋別懷裏紮 | 144 | Chờ dịch (RAW) |
-| 45 | 第45章 第 45 章: 泡泡：【哇，真跪了，這麽聽話。】 宋聽放在膝 | 117 | Chờ dịch (RAW) |
-| 46 | 第46章 第 46 章: 兩人吃過晚飯後坐一會兒就準備走了，餘恬扶着腰慢慢起身要送他 | 101 | Chờ dịch (RAW) |
-| 47 | 第47章 第 47 章:宋聽16歲那年的夏天很熱，男生那時的身體狀态又實在算不上好，他不敢 | 168 | Chờ dịch (RAW) |
-| 48 | 第48章 第 48 章:吻 | 96 | Chờ dịch (RAW) |
-| 49 | 第49章 第 49 章: 泡泡：有這樣的宿主你幾點回家？ 泡泡：這個宿主很 | 158 | Chờ dịch (RAW) |
-| 50 | 第50章 第 50 章:綠帽子 | 96 | Chờ dịch (RAW) |
-| 51 | 第51章 第 51 章:火藥味十足 | 174 | Chờ dịch (RAW) |
-| 52 | 第52章 第 52 章: 泡泡：【你真的要和別人生孩子嗎？】 雖然這也 | 171 | Chờ dịch (RAW) |
-| 53 | 第53章 第 53 章: 宋聽在宋別手背上摩挲的手停下，瞧着從傷口處緩緩流出來的 | 208 | Chờ dịch (RAW) |
-| 54 | 第54章 第 54 章: 泡泡：不可能！絕對不可能！ 泡泡：被我們組織選定 | 113 | Chờ dịch (RAW) |
-| 55 | 第55章 第 55 章: 宋聽用手揉着臉上的面膜精華，淡淡笑着瞧着傻眼的宋別，還好他 | 101 | Chờ dịch (RAW) |
-| 56 | 第56章 第 56 章: 那并不是一個一觸即分的吻，而是在他膝蓋上停留了幾秒，宋聽瞳…… | 103 | Chờ dịch (RAW) |
-| 57 | 第57章 第 57 章:暧昧在發酵 | 95 | Chờ dịch (RAW) |
-| 58 | 第58章 第 58 章:誰是第三者 | 96 | Chờ dịch (RAW) |
-| 59 | 第59章 第 59 章: 泡泡：【對對對！就是這樣！】 泡泡：【搶走小 | 101 | Chờ dịch (RAW) |
-| 60 | 第60章 第 60 章: “想。” 宋別難得如此坦誠，沒有任何拐彎抹角 | 90 | Chờ dịch (RAW) |
-| 61 | 第61章 第 61 章: 和現在的情況比嘴角些微的刺痛已經不值得宋別注意到了，眼前的 | 88 | Chờ dịch (RAW) |
-| 62 | 第62章 第 62 章: 他喜歡宋聽。 這個念頭冒出來宋別驚起了一身冷 | 95 | Chờ dịch (RAW) |
-| 63 | 第63章 第 63 章: 回去的路上很安靜，誰都沒有說話，周拾憶兢兢業業的充當他的司 | 92 | Chờ dịch (RAW) |
-| 64 | 第64章 第 64 章:吃個真的 | 170 | Chờ dịch (RAW) |
-| 65 | 第65章 第 65 章: 輪胎在地面上摩擦出刺耳的聲響，車子還算平穩的靠着路邊停下， | 76 | Chờ dịch (RAW) |
-| 66 | 第66章 第 66 章: 宋別繃住了嘴角才沒因為宋聽那個俏皮的眨眼笑出來，他知道宋聽 | 96 | Chờ dịch (RAW) |
-| 67 | 第67章 第 67 章: 泡泡：好小子，趁機幫宋別出了個櫃，可把你熱心腸壞了。 | 97 | Chờ dịch (RAW) |
-| 68 | 第68章 第 68 章: 宋聽瞳孔放大了一圈，這是？ 上一次不還是寧可…… | 90 | Chờ dịch (RAW) |
-| 69 | 第69章 第 69 章: 宋聽捏了下宋別脖頸：“收拾吧。” 宋別這才把 | 94 | Chờ dịch (RAW) |
-| 70 | 第70章 第 70 章:那個男人他站起來了！！！ | 95 | Chờ dịch (RAW) |
-| 71 | 第71章 第 71 章: 宋久平瞠目結舌，眼珠都快從眼眶裏掉出來，傻眼的瞧着如同旱地 | 97 | Chờ dịch (RAW) |
-| 72 | 第72章 第 72 章: 宋別肩膀被蹬的稍稍向後了下，這樣小的幅度更像是暧昧的調情，…… | 104 | Chờ dịch (RAW) |
-| 73 | 第73章 第 73 章:敲門 | 87 | Chờ dịch (RAW) |
-| 74 | 第74章 第 74 章: 泡泡：是它泡泡大王從沒見過的審訊方式，好新潮，好兇殘！ | 122 | Chờ dịch (RAW) |
-| 75 | 第75章 第 75 章: 聽熱鬧的傭人們在心裏偷偷嘀咕這事兒的确是有些過分了，小少爺 | 154 | Chờ dịch (RAW) |
-| 76 | 第76章 第 76 章: 宋別坐下的動作停下，輕顫的瞳孔閃過一絲恐懼，這份恐懼來自他 | 169 | Chờ dịch (RAW) |
-| 77 | 第77章 第 77 章: 十點左右雪停了，是一個沒有風的大晴天，走在路上的人們步伐都 | 77 | Chờ dịch (RAW) |
-| 78 | 第78章 第 78 章:大結局 | 103 | Chờ dịch (RAW) |
-| 79 | 第79章 番外:宋別殘廢（if線） | 75 | Chờ dịch (RAW) |
-| 80 | 第80章 番外:宋別殘廢 | 91 | Chờ dịch (RAW) |
-| 81 | 第81章 番外:宋別殘廢（不訂不影響訂閱率） | 87 | Chờ dịch (RAW) |
-| 82 | 第82章 番外:宋別殘廢 | 185 | Chờ dịch (RAW) |
-| 83 | 第83章 番外:宋別殘廢（完） | 99 | Chờ dịch (RAW) |
+| 44 | Chương 44: Chuông báo thức reo lúc 7 giờ 30 phút. Tống Thính lại vùi đầu vào ... | 144 | Đã dịch (QC Passed) |
+| 45 | Chương 45: Bong Bóng: 【Oa, quỳ thật rồi kìa, ngoan thế.】 Bàn tay đặt trên đầu... | 117 | Đã dịch (QC Passed) |
+| 46 | Chương 46: Hai người ăn tối xong ngồi thêm một lát liền chuẩn bị về, Dư Điềm ... | 101 | Đã dịch (QC Passed) |
+| 47 | Tống Biệt không hiểu vì sao Tống Thính lại ham muốn nặng đến vậy. | 168 | Đã dịch (QC Passed) |
+| 48 | Năm Tống Biệt mười ba tuổi, người thân duy nhất của hắn là ông nội lâm bệnh q... | 96 | Đã dịch (QC Passed) |
+| 49 | Chương 49: Bong Bóng: Có ký chủ thế này mấy giờ anh mới về nhà hả? Bong Bóng:... | 158 | Đã dịch (QC Passed) |
+| 50 | Tống Cửu Bình vẫn đang giới thiệu cô gái kia cho Tống Biệt, còn Tống Thính ch... | 96 | Đã dịch (QC Passed) |
+| 51 | Trong phòng bệnh hỗn loạn tưng bừng. Tống Thính che lấy cái đầu nhỏ xíu của e... | 174 | Đã dịch (QC Passed) |
+| 52 | Chương 52: Bong Bóng: 【Anh thật sự muốn sinh con với người khác sao?】 Tuy việ... | 171 | Đã dịch (QC Passed) |
+| 53 | Chương 53: Bàn tay đang xoa trên mu bàn tay Tống Biệt của Tống Thính dừng lại... | 208 | Đã dịch (QC Passed) |
+| 54 | Chương 54: Bong Bóng: Không thể nào! Tuyệt đối không thể nào! Bong Bóng: Được... | 113 | Đã dịch (QC Passed) |
+| 55 | Chương 55: Tống Thính dùng tay xoa tinh chất mặt nạ trên mặt, khẽ cười nhìn T... | 101 | Đã dịch (QC Passed) |
+| 56 | Chương 56: Đó không phải là một nụ hôn chạm nhẹ rồi rời, mà là dừng lại trên ... | 103 | Đã dịch (QC Passed) |
+| 57 | Trong phòng chỉ còn lại tiếng nước chùn chụt khi hai người hôn nhau, nửa thân... | 95 | Đã dịch (QC Passed) |
+| 58 | Nhà cũ họ Tống | 96 | Đã dịch (QC Passed) |
+| 59 | Chương 59: Bong Bóng: 【Đúng đúng đúng! Chính là như vậy!】 Bong Bóng: 【Cướp lấ... | 101 | Đã dịch (QC Passed) |
+| 60 | Chương 60: “Muốn.” Tống Biệt hiếm khi thẳng thắn như vậy, chẳng hề vòng vo | 90 | Đã dịch (QC Passed) |
+| 61 | Chương 61: So với tình cảnh hiện tại, chút đau rát nơi khóe miệng chẳng còn đ... | 88 | Đã dịch (QC Passed) |
+| 62 | Chương 62: Hắn thích Tống Thính. Ý nghĩ này vừa lóe lên, Tống Biệt liền lạnh ... | 95 | Đã dịch (QC Passed) |
+| 63 | Chương 63: Trên đường về vô cùng yên tĩnh, chẳng ai nói một lời, Chu Thập Ức ... | 92 | Đã dịch (QC Passed) |
+| 64 | Tống Cửu Bình bưng tách trà ngồi đối diện Tống Biệt, thần thái điềm nhiên qua... | 170 | Đã dịch (QC Passed) |
+| 65 | Chương 65: Tiếng lốp xe ma sát trên mặt đường vang lên chói tai, chiếc xe dừn... | 76 | Đã dịch (QC Passed) |
+| 66 | Chương 66: Tống Biệt mím chặt khóe môi mới không bật cười vì cái nháy mắt tin... | 96 | Đã dịch (QC Passed) |
+| 67 | Chương 67: Bong Bóng: Hay cho cậu đấy, nhân cơ hội giúp Tống Biệt công khai l... | 97 | Đã dịch (QC Passed) |
+| 68 | Chương 68: Đồng tử Tống Thính giãn ra một vòng, chuyện này là sao? Lần trước ... | 90 | Đã dịch (QC Passed) |
+| 69 | Chương 69: Tống Thính bóp nhẹ sau gáy Tống Biệt: “Dọn dẹp đi.” Lúc này Tống B... | 94 | Đã dịch (QC Passed) |
+| 70 | Chương 70: Người đàn ông kia anh ấy đứng dậy rồi!!! | 95 | Đã dịch (QC Passed) |
+| 71 | Chương 71: Tống Cửu Bình trợn mắt há hốc mồm, tròng mắt gần như sắp rớt khỏi ... | 97 | Đã dịch (QC Passed) |
+| 72 | Chương 72: Bả vai Tống Biệt bị đạp hơi ngả ra sau, biên độ nhỏ như vậy càng g... | 104 | Đã dịch (QC Passed) |
+| 73 | Đường nét cơ bắp của hai chiếc chân dài mượt mà lại đẹp mắt, khép chặt vào nh... | 87 | Đã dịch (QC Passed) |
+| 74 | Chương 74: Bong Bóng: Đây là kiểu thẩm vấn mà Bong Bóng Đại Vương chưa từng t... | 122 | Đã dịch (QC Passed) |
+| 75 | Chương 75: Đám người làm hóng chuyện thầm lẩm bẩm trong lòng chuyện này đúng ... | 154 | Đã dịch (QC Passed) |
+| 76 | Chương 76: Động tác ngồi xuống của Tống Biệt khựng lại, đồng tử khẽ run thoán... | 169 | Đã dịch (QC Passed) |
+| 77 | Chương 77: Khoảng mười giờ tuyết ngừng rơi, là một ngày nắng đẹp không chút g... | 77 | Đã dịch (QC Passed) |
+| 78 | Những người xung quanh nhìn sang, có người dừng bước chờ xem náo nhiệt, ánh m... | 103 | Đã dịch (QC Passed) |
+| 79 | Tống Biệt ngồi trên xe lăn nhìn ra ngoài qua khung cửa sổ phòng ngủ. Dưới màn... | 75 | Đã dịch (QC Passed) |
+| 80 | Lớp da nơi vật đỏ thẫm kia bị đôi môi khép mở khi nói chuyện của Tống Biệt kh... | 91 | Đã dịch (QC Passed) |
+| 81 | Tống Biệt xé mở gói chuyển phát nhanh. Chẳng nói tới việc người làm trong nhà... | 87 | Đã dịch (QC Passed) |
+| 82 | Tống Thính thoát khỏi giao diện, chớp mắt một cái, trong lòng chợt dâng lên n... | 185 | Đã dịch (QC Passed) |
+| 83 | “Hả? Thế, thế... thế không hay đâu...” | 99 | Đã dịch (QC Passed) |
 | 84 | 第84章 第 84 章: 沈沉一雙桃花眼百無聊賴的瞧着在舞池裏扭動着身體的餘名一 | 98 | Chờ dịch (RAW) |
 | 85 | 第85章 第 85 章: 刺痛刺激着羅肆維的神經，但更刺激他神經的是吳玉書的炸裂發言 | 106 | Chờ dịch (RAW) |
 | 86 | 第86章 第 86 章: 21:13 啪啪啪啪啪啪 23:45 | 148 | Chờ dịch (RAW) |
