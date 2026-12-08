@@ -68,6 +68,13 @@
 - **Quy tắc chống lặp đuôi cảm thán:**
   - Hạn chế tối đa việc lặp lại các đuôi cảm thán như *"sao"*, *"hả"*, *"mà"*, *"á"*.
   - **Cấm kỵ:** Không dùng cùng 1 đuôi cảm thán trong 2 câu liên tiếp. Đa dạng hóa câu thoại tự nhiên (*...thế nào?*, *...chứ!*, *...chăng?!*, *...đấy à?*, *...phải không?*).
+- **Quy tắc chống lạm dụng từ "chẳng" (Anti-"chẳng" Overuse Mandate):**
+  - Trong lời thoại manhwa (văn nói/khẩu ngữ), **TUYỆT ĐỐI KHÔNG** mặc định thay thế mọi từ phủ định *"không"* bằng *"chẳng"* (*chẳng ngờ, chẳng phải, chẳng tài nào, chẳng hề, chẳng có gì, mãi chẳng thấy...*), vì dễ tạo cảm giác văn viết sáo rỗng và lặp từ nặng.
+  - Phân hóa tự nhiên theo sắc thái nhân vật và ngữ cảnh:
+    - Thoại trung tính / thường ngày: ưu tiên **"không"**, **"chưa"**, **"đâu có"**, **"có ... đâu"**.
+    - Thoại trẻ trung, bực dọc, đời thường (Yerim, Yoojin lẩm bẩm): dùng **"chả"**, **"đâu"**, **"làm gì có"**.
+    - Câu hỏi tu từ / xác nhận: dùng **"không phải ... sao?"**, **"chưa ... à?"** thay vì mặc định *"chẳng phải ... sao?"*.
+  - **Giới hạn tần suất:** Chỉ giữ **"chẳng"** khi cần nhấn mạnh cảm xúc mạnh hoặc chất giọng điềm đạm/trịnh trọng (ví dụ Sung Hyunjae), tối đa **2–3 lần/chương** và **tuyệt đối không** dùng *"chẳng"* ở 2 bóng thoại gần nhau.
 - **Quy tắc chống lặp từ `참다` (Đa dạng hóa vốn từ nhẫn nại / chịu đựng):**
   - Khi bản gốc tiếng Hàn dùng lặp lại nhiều biến thể của động từ `참다` (`참으며`, `참고`, `참지 않아도`, `참는`...) trong cùng một phân cảnh tâm lý, **TUYỆT ĐỐI KHÔNG dịch rập khuôn thành một từ "chịu đựng" liên tục**.
   - Bắt buộc khai thác vốn từ phong phú, giàu cảm xúc của tiếng Việt theo từng sắc thái:

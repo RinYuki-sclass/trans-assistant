@@ -75,6 +75,7 @@ Subagent & Skill chuyên trách hậu kiểm, làm sạch và chuẩn hóa toàn
 - Không để đại từ nhảy lung tung giữa các câu liên tiếp.
 - **Khóa cứng Hậu tố Tên riêng:** BẮT BUỘC giữ nguyên dạng `-ah` / `-yah`. `유현아` **LUÔN CHỐT LÀ `Yoohyun-ah`** (TUYỆT ĐỐI CẤM dịch thành *"Yoohyun à"* hay *"Yoohyun ơi"*), `유진아` $\rightarrow$ `Yoojin-ah`, `예림아` $\rightarrow$ `Yerim-ah`.
 - **Chống lặp từ `참다` (Đa dạng hóa vốn từ nhẫn nại / chịu đựng):** Tuyệt đối không dịch máy móc lặp từ *"chịu đựng"* nhiều lần trong cùng 1 phân cảnh. Phân hóa tinh tế sang: *“cam chịu thiệt thòi”*, *“nén lòng, cắn răng nuốt cay đắng”*, *“gồng mình nén nhịn”*, *“kiên nhẫn chờ đợi”*.
+- **Chống lạm dụng từ "chẳng" (Anti-"chẳng" Overuse):** Quét và thay thế phần lớn từ *"chẳng"* mang tính văn viết/lặp máy móc sang khẩu ngữ tự nhiên theo đúng cá tính nhân vật (*"không"*, *"chưa"*, *"đâu có"*, *"chả"*, *"làm gì có"*, *"không phải ... sao?"*). Chỉ giữ *"chẳng"* tối đa **2–3 lần/chương** ở câu nhấn mạnh thật sự đắt hoặc chất giọng điềm đạm/trịnh trọng, cấm lặp *"chẳng"* ở các bóng thoại gần nhau.
 
 ---
 

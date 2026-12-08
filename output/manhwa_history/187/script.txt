@@ -221,7 +221,7 @@ Tỉnh táo lại đi. Đây là địa bàn của địch.
 
 [Han Yoohyun]
 KR: 언제든 습격이 들어와도 이상하지 않다고.
-Dù có bị tập kích bất cứ lúc nào cũng chẳng có gì lạ đâu.
+Dù có bị tập kích bất cứ lúc nào cũng không có gì lạ đâu.
 
 [Park Yerim]
 KR: 아놔, 길짱님 뭐 하는 거야!
@@ -401,7 +401,7 @@ Tất cả đều là vì bảo vệ quốc gia.
 
 [Narrator]
 KR: 직접 던전에 들어갈 일 없는 관료들의 결정은 어리석기 짝이 없고
-Quyết định của bọn quan chức chẳng bao giờ phải đặt chân vào ngục tối thật ngu xuẩn đến cùng cực,
+Quyết định của bọn quan chức không bao giờ phải đặt chân vào ngục tối thật ngu xuẩn đến cùng cực,
 
 [Narrator]
 KR: 심지어 민간인의 자원까지 받아 희생자만 속출하는 결과를 가져왔다.
@@ -423,7 +423,7 @@ Người xuất hiện như một vị cứu tinh khi ấy chính là Shishio đ
 
 [Iwahata Gakuto]
 KR: 시시오 님이 아니었다면 이 나라는 어떻게 되었을지…!
-Nếu không có Shishio đại nhân thì đất nước này chẳng biết sẽ ra nông nỗi nào nữa…!
+Nếu không có Shishio đại nhân thì đất nước này không biết sẽ ra nông nỗi nào nữa…!
 
 [Han Yoojin - Độc thoại]
 KR: 책도 만들어 둔 거야…?
@@ -560,7 +560,7 @@ KR: “네녀석들의 현지 적응을 도우라고 한 것도 시시오 님이
 
 [Han Yoojin - Độc thoại]
 KR: 그런 배려까지 해 주다니 인성도 나쁘지 않은 모양이고.
-Nghĩ được chu đáo đến mức này, xem ra tính tình cũng chẳng tệ.
+Nghĩ được chu đáo đến mức này, xem ra tính tình cũng không tệ.
 
 [Han Yoojin - Độc thoại]
 KR: …시시오를 감화하면 어떨까?
@@ -580,11 +580,11 @@ chẳng mấy chốc cũng sẽ cần bắt tay với cả cấp S nước ngoà
 
 [Han Yoojin - Độc thoại]
 KR: 그리고 조만간 성현제의 동업자 자리에서도 잘릴지 모르고…
-Và biết đâu chẳng mấy chốc, mình cũng sẽ bị đá khỏi vị trí đối tác của Sung Hyunjae cũng nên…
+Và biết đâu ít lâu nữa, mình cũng sẽ bị đá khỏi vị trí đối tác của Sung Hyunjae cũng nên…
 
 [Narrator]
 KR: 성현제, 그간 따로 연락도 없고 숙소 도착해서도 말 한 마디 안 했지.
-Sung Hyunjae, dạo này chẳng liên lạc riêng gì, lúc tới chỗ nghỉ cũng không nói một lời.
+Sung Hyunjae, dạo này không liên lạc riêng gì, lúc tới chỗ nghỉ cũng không nói một lời.
 
 [Han Yoojin - Độc thoại]
 KR: 평소라면 뻔뻔하게 따라왔을 텐데
@@ -592,7 +592,7 @@ Bình thường thì anh ta đã mặt dày bám theo rồi mới phải
 
 [Narrator]
 KR: 이 정도면 끈 떨어진 건 기정사실이라고 봐야 하지 않을까?!
-Tới mức này rồi thì chuyện đứt gánh chẳng phải rõ mười mươi rồi sao?!
+Tới mức này rồi thì chuyện đứt gánh không phải rõ mười mươi rồi sao?!
 
 [Han Yoojin]
 KR: F급은 서럽구먼~ 내가 모자란 거니 어쩌겠냐만
