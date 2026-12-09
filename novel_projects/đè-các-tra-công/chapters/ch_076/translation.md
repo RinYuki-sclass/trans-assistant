@@ -8,7 +8,7 @@ Hiện tại hắn vô cùng tỉnh táo.
 
 Tống Biệt dùng hành động thay cho câu trả lời, hắn chính là muốn làm chuyện này, làm chuyện này với người hắn yêu và cũng là người yêu hắn.
 
-Hắn chính là muốn ngồi lên người chủ nhân của mình một cách đường đường chính chính, dùng hành động để nói cho chủ nhân biết, hắn yêu anh.
+Hắn chính là muốn ngồi lên người chủ nhân của mình một cách đường đường chính chính, dùng hành động để nói cho chủ nhân biết, hắn yêu cậu.
 
 Đồng tử tròn xoe của Tống Thính gần như co rút lại thành hai chấm nhỏ nhìn chằm chằm Tống Biệt, hàm răng cắn chặt không giấu nổi luồng hơi nóng đang cuộn trào. Ngoài cửa sổ tuyết lại bắt đầu rơi, những bông tuyết lớn như lông ngỗng lặng lẽ bay lả tả khiến đêm khuya càng thêm tĩnh mịch, ánh đèn đường vàng vọt lại mang đến cho mùa đông giá rét chút hơi ấm dịu dàng.
 
@@ -40,7 +40,7 @@ Bong Bóng: “Oa oa oa!!!”
 
 Tống Thính khẽ rên một tiếng, bàn tay ôm lấy eo Tống Biệt đột ngột nổi gân xanh căng chặt, tất cả các khớp ngón tay đều ửng lên sắc hồng rõ rệt, siết chặt đường nhân ngư của người đàn ông, nhất thời chẳng phân biệt được là ôm ấp hay giam cầm.
 
-Ngay sau đó, đầu của Tống Biệt nặng trịch gục xuống ngực anh, còn có vài sợi tóc mềm mại vương lên môi anh, anh liền ngậm lấy, nhấm nháp.
+Ngay sau đó, đầu của Tống Biệt nặng trịch gục xuống ngực cậu, còn có vài sợi tóc mềm mại vương lên môi cậu, cậu liền ngậm lấy, nhấm nháp.
 
 Tống Biệt giống như con cá mắc cạn há miệng thở dốc từng ngụm lớn, có lẽ vì bị lấp kín nên hắn cứ cảm thấy mình không thở nổi, những giọt mồ hôi lăn từ trán xuống rồi biến mất vào chiếc áo len màu cà phê của Tống Thính, ánh mắt hắn tán loạn nhìn chẳng rõ tiêu cự.
 
@@ -52,13 +52,13 @@ Thậm chí còn có thể cảm nhận được nhịp đập hân hoan của �
 
 Dưới đầu, xuyên qua lồng ngực mỏng manh kia còn có thể nghe thấy tiếng tim đập của Tống Thính, nhịp tim vừa gấp gáp vừa vang dội gần như điếc tai, nhưng lại là bản nhạc tuyệt đẹp nhất trên thế gian này, Tiểu Thính của hắn cũng mang chung một tâm trạng với hắn.
 
-Trên gương mặt thanh tú của Tống Thính tràn ngập dục vọng bị kìm nén khiến anh trông càng thêm sống động diễm lệ, khó nhịn cắn môi kiềm chế bản năng sắp sửa mất kiểm soát.
+Trên gương mặt thanh tú của Tống Thính tràn ngập dục vọng bị kìm nén khiến cậu trông càng thêm sống động diễm lệ, khó nhịn cắn môi kiềm chế bản năng sắp sửa mất kiểm soát.
 
-Trên đời này không chỉ có một người anh Biệt có thể bao dung anh hoàn toàn, mà anh Biệt còn có một nơi có thể bao dung anh trọn vẹn như thế. Cảm nhận hơi ấm độc quyền thuộc về Tống Biệt, anh chỉ muốn thỏa sức tung hoành, bởi vì là anh Biệt nên dù anh có làm loạn đến mức nào cũng chẳng sợ, cùng lắm thì anh Biệt khóc lóc cầu xin anh đừng quậy nữa, tóm lại anh Biệt sẽ không giận anh đâu.
+Trên đời này không chỉ có một người anh Biệt có thể bao dung cậu hoàn toàn, mà anh Biệt còn có một nơi có thể bao dung cậu trọn vẹn như thế. Cảm nhận hơi ấm độc quyền thuộc về Tống Biệt, cậu chỉ muốn thỏa sức tung hoành, bởi vì là anh Biệt nên dù cậu có làm loạn đến mức nào cũng chẳng sợ, cùng lắm thì anh Biệt khóc lóc cầu xin cậu đừng quậy nữa, tóm lại anh Biệt sẽ không giận cậu đâu.
 
-Mà anh lại rất muốn khiến anh Biệt cầu xin anh.
+Mà cậu lại rất muốn khiến anh Biệt cầu xin cậu.
 
-Khóc lóc cầu xin anh.
+Khóc lóc cầu xin cậu.
 
 Bàn tay ôm Tống Biệt thậm chí vì dùng sức quá mạnh mà phát ra tiếng khẽ, đôi mắt màu trà nhạt gần như bốc cháy trông vô cùng nguy hiểm. Chắc cũng tạm ổn, cảm giác như đã trôi qua cả một thế kỷ, anh Biệt hẳn phải thích nghi xong xuôi.
 
@@ -70,31 +70,31 @@ Tống Biệt: “Đừng cử động.”
 
 Đuôi mày Tống Thính nhướng lên, giọng nói vốn trầm thấp của người đàn ông vì uống rượu nên hơi khàn, dùng giọng điệu ra lệnh để nói chuyện quả thực khiến người ta phấn khích.
 
-Huống hồ người đàn ông này lại còn đang ngồi trên cây hàng to lớn của anh.
+Huống hồ người đàn ông này lại còn đang ngồi trên cây hàng to lớn của cậu.
 
-Đầu đang tựa trên ngực anh ngẩng lên, Tống Biệt từng chút một ngồi thẳng dậy. Ngay từ khoảnh khắc ánh mắt hai người chạm nhau, thiên lôi địa hỏa âm thầm bùng cháy, Tống Thính đỏ mặt tạm thời chọn nghe lời, làm đứa trẻ ngoan của Tống Biệt chờ Tống Biệt ban thưởng cho anh.
+Đầu đang tựa trên ngực cậu ngẩng lên, Tống Biệt từng chút một ngồi thẳng dậy. Ngay từ khoảnh khắc ánh mắt hai người chạm nhau, thiên lôi địa hỏa âm thầm bùng cháy, Tống Thính đỏ mặt tạm thời chọn nghe lời, làm đứa trẻ ngoan của Tống Biệt chờ Tống Biệt ban thưởng cho cậu.
 
 Còn Tống Biệt lần này muốn lật mình làm chủ, sống lưng thẳng tắp trở lại, từ tấm lưng rộng lớn của người đàn ông nhìn về phía trước thậm chí chẳng thấy Tống Thính đâu, đương nhiên cũng chẳng thấy gã Đỏ Thẫm nghịch ngợm kia.
 
-Tống Biệt rũ mắt nhìn Tống Thính, ngắm một lát bỗng đưa tay lau đi mồ hôi trên trán anh, rồi quay mắt nhìn về phía điều hòa. Nhiệt độ mở rất cao, hắn chỉ mặc áo choàng ngủ mà còn thấy nóng huống chi là Tống Thính vẫn đang mặc áo len và áo khoác.
+Tống Biệt rũ mắt nhìn Tống Thính, ngắm một lát bỗng đưa tay lau đi mồ hôi trên trán cậu, rồi quay mắt nhìn về phía điều hòa. Nhiệt độ mở rất cao, hắn chỉ mặc áo choàng ngủ mà còn thấy nóng huống chi là Tống Thính vẫn đang mặc áo len và áo khoác.
 
 Ngay khi hắn nhìn về phía điều hòa, Tống Thính đã biết tiếp theo hắn định làm gì, chẳng muốn lãng phí chút thời gian nào liền buông tay đang ôm Tống Biệt ra, dùng tốc độ nhanh nhất khiến bản thân mát mẻ hơn.
 
-Khi anh tùy tiện vứt quần áo xuống sàn, Tống Biệt nhíu mày, bẩn mất, thôi bỏ đi, lát nữa Tống Thính có thể mặc quần áo của hắn.
+Khi cậu tùy tiện vứt quần áo xuống sàn, Tống Biệt nhíu mày, bẩn mất, thôi bỏ đi, lát nữa Tống Thính có thể mặc quần áo của hắn.
 
 Hắn vừa nghĩ vừa đưa tay vuốt lại mái tóc bị rối do cởi áo len của Tống Thính cho ngay ngắn.
 
 Ngay cả vào lúc này, hắn vẫn vô thức lo lắng chu toàn cho Tống Thính từng li từng tí. Tống Thính đáng thương gọi một tiếng: “Anh Biệt.”
 
-Lại ôm chặt lấy Tống Biệt, một lần nữa định giở trò không yên phận, chính anh cũng chẳng hiểu sao mình lại trở nên nóng vội thế này, nhưng anh thật sự rất sốt ruột.
+Lại ôm chặt lấy Tống Biệt, một lần nữa định giở trò không yên phận, chính cậu cũng chẳng hiểu sao mình lại trở nên nóng vội thế này, nhưng cậu thật sự rất sốt ruột.
 
-Bàn tay Tống Biệt trượt từ đỉnh đầu Tống Thính xuống, bóp lấy chiếc cằm tinh xảo của anh, hai tiếng “Tiểu Thính” xoay một vòng nơi đầu môi, lúc mở miệng lại biến thành: “Cún con.”
+Bàn tay Tống Biệt trượt từ đỉnh đầu Tống Thính xuống, bóp lấy chiếc cằm tinh xảo của cậu, hai tiếng “Tiểu Thính” xoay một vòng nơi đầu môi, lúc mở miệng lại biến thành: “Cún con.”
 
 Đầu óc Tống Thính ù đi một tiếng.
 
 Ở phía bên kia, Đỏ Thẫm chẳng ai đoái hoài bị khiêu khích đến mức tức giận phồng to lên.
 
-Hơi thở Tống Biệt khẽ siết, cuối cùng chẳng cần che giấu tình cảm của mình nữa, hắn thậm chí có phần si mê ngắm nhìn Tống Thính, bàn tay đang bóp cằm anh mơn trớn trên gò má mịn màng của anh.
+Hơi thở Tống Biệt khẽ siết, cuối cùng chẳng cần che giấu tình cảm của mình nữa, hắn thậm chí có phần si mê ngắm nhìn Tống Thính, bàn tay đang bóp cằm cậu mơn trớn trên gò má mịn màng của cậu.
 
 Không nỡ rời tay mà khẽ nói: “Cún con của anh.”
 
@@ -110,9 +110,9 @@ Tay hoàn toàn buông ra, Tống Biệt bắt đầu ban thưởng cho chú cú
 
 Đỏ Thẫm cuối cùng cũng lại xuất hiện trong không gian này, gân xanh dữ tợn, rõ ràng rất bất mãn vì vừa nãy bị ghẻ lạnh, nhưng cũng đang ngóng cổ chờ đợi phần thưởng.
 
-Tống Thính cắn môi nhìn Tống Biệt không chớp mắt, ngắm nhìn người đàn ông từ sắc thái lạnh lùng biến thành gam màu diễm lệ mập mờ. Cún con, hóa ra anh cũng là cún con của anh Biệt, với thân phận này Tống Thính hoàn toàn không bài xích.
+Tống Thính cắn môi nhìn Tống Biệt không chớp mắt, ngắm nhìn người đàn ông từ sắc thái lạnh lùng biến thành gam màu diễm lệ mập mờ. Cún con, hóa ra cậu cũng là cún con của anh Biệt, với thân phận này Tống Thính hoàn toàn không bài xích.
 
-Anh muốn làm cún con của anh Biệt, làm một chú cún biết cắn anh Biệt, làm một chú cún biết dùng chiếc đuôi lớn xù lông chiếm hữu anh Biệt, nhưng anh không có chiếc đuôi lớn xù lông nên chỉ đành dùng cây hàng trơn tuột to lớn của mình.
+Cậu muốn làm cún con của anh Biệt, làm một chú cún biết cắn anh Biệt, làm một chú cún biết dùng chiếc đuôi lớn xù lông chiếm hữu anh Biệt, nhưng cậu không có chiếc đuôi lớn xù lông nên chỉ đành dùng cây hàng trơn tuột to lớn của mình.
 
 Cũng như nhau cả.
 
@@ -122,13 +122,13 @@ Anh Biệt kiểu gì cũng thích.
 
 Nhưng nó nhịn lại, giờ mà khóc thì mất mặt quá, may mà những giọt nước mắt lén lút chảy xuống không bị Tống Biệt phát hiện, bởi vì khu vườn mà hắn giấu nó vào lại xảy ra vấn đề: mặt đất rỉ ra nước, hòa lẫn với những giọt nước mắt nó lén lút rơi xuống.
 
-Tống Thính nghiến răng gắng gượng nhịn, không lập tức kết thúc trò chơi này; cơ hội hiếm có, lần này anh nhất định phải làm một chú cún ngoan.
+Tống Thính nghiến răng gắng gượng nhịn, không lập tức kết thúc trò chơi này; cơ hội hiếm có, lần này cậu nhất định phải làm một chú cún ngoan.
 
-Anh nheo mắt nhìn anh Biệt ban thưởng ngày càng thành thạo, càng phóng khoáng, càng chẳng kiêng dè ai. Người đàn ông hơi ngửa đầu, giọt mồ hôi dưới ánh đèn tựa như những viên kim cương lấp lánh, khiến người đàn ông anh tuấn này ngay cả vào khoảnh khắc thế này cũng vô cùng hoa lệ, thêm nữa góc nhìn này quả thực quá chí mạng.
+Cậu nheo mắt nhìn anh Biệt ban thưởng ngày càng thành thạo, càng phóng khoáng, càng chẳng kiêng dè ai. Người đàn ông hơi ngửa đầu, giọt mồ hôi dưới ánh đèn tựa như những viên kim cương lấp lánh, khiến người đàn ông anh tuấn này ngay cả vào khoảnh khắc thế này cũng vô cùng hoa lệ, thêm nữa góc nhìn này quả thực quá chí mạng.
 
-Nhất là phần ngực được người đàn ông tập luyện cực đẹp kia, cảm giác như sắp đè thẳng lên mặt anh đến nơi, anh liền nuốt nước bọt từ xa.
+Nhất là phần ngực được người đàn ông tập luyện cực đẹp kia, cảm giác như sắp đè thẳng lên mặt cậu đến nơi, cậu liền nuốt nước bọt từ xa.
 
-Bàn tay anh rất tương xứng với chiều cao, là một đôi tay to khớp xương rõ ràng, lúc này đôi tay ấy đã được lấp đầy.
+Bàn tay cậu rất tương xứng với chiều cao, là một đôi tay to khớp xương rõ ràng, lúc này đôi tay ấy đã được lấp đầy.
 
 Tống Biệt nhìn sang: vuốt của cún con đúng là không yên phận, lúc nào cũng thích cào chỗ này bới chỗ kia, thích nhất là cào tới cào lui trên tấm đệm mềm mại đầy đặn, nhất là chú cún nhỏ hắn nuôi này lại còn thích nhào ngực giống như mèo con.
 
@@ -146,9 +146,9 @@ Tống Biệt bị tát kêu lên một tiếng, thân hình lảo đảo ngã x
 
 Cùng lúc đó, cánh cửa đang mở kia khép chặt lại, nhốt chặt Đỏ Thẫm chưa kịp chạy thoát ở bên trong. Tống Biệt bị tát rất có tính khí vẫn tiếp tục khép cửa, Đỏ Thẫm đáng thương cứ thế không nhúc nhích nổi, sắp sửa bị ép đến nổ tung.
 
-Tống Thính với tư cách là chủ nhân của Đỏ Thẫm cũng đồng cảm nhíu mày phát ra tiếng rên khẽ trầm đục, cứ như chính anh cũng sắp nổ tung theo, trong mắt còn hiện lên một tầng hơi nước đáng thương. Không ngờ Tống Biệt nói trở mặt là trở mặt ngay, đúng là đáng bị dạy dỗ, anh sẽ trả thù thật tàn nhẫn.
+Tống Thính với tư cách là chủ nhân của Đỏ Thẫm cũng đồng cảm nhíu mày phát ra tiếng rên khẽ trầm đục, cứ như chính cậu cũng sắp nổ tung theo, trong mắt còn hiện lên một tầng hơi nước đáng thương. Không ngờ Tống Biệt nói trở mặt là trở mặt ngay, đúng là đáng bị dạy dỗ, cậu sẽ trả thù thật tàn nhẫn.
 
-Nhưng thứ đến trước sự trả thù của anh, đến trước cả vụ nổ, chính là việc Đỏ Thẫm trào ra ngay trong không gian chật hẹp đến cực điểm. Kẻ đáng thương gần như lập tức trở nên xẹp lép, e rằng lần này phải bỏ mạng tại đây; từng giây từng phút trôi qua đối với Đỏ Thẫm vẫn chưa giành được tự do mà nói quả thực vô cùng chí mạng.
+Nhưng thứ đến trước sự trả thù của cậu, đến trước cả vụ nổ, chính là việc Đỏ Thẫm trào ra ngay trong không gian chật hẹp đến cực điểm. Kẻ đáng thương gần như lập tức trở nên xẹp lép, e rằng lần này phải bỏ mạng tại đây; từng giây từng phút trôi qua đối với Đỏ Thẫm vẫn chưa giành được tự do mà nói quả thực vô cùng chí mạng.
 
 *
 
@@ -162,7 +162,7 @@ Lúc này đang là trạng thái đình chiến, mình có thể nói chuyện 
 
 Bàn tay chuẩn bị biến chủ nhân trở lại thành cún con của Tống Thính khựng lại, giữ nguyên trạng thái tích lực: 【Cậu sắp đi rồi sao?】
 
-Bên tai là tiếng thở hổn hển của Tống Biệt, Đỏ Thẫm kiên cường kia đang từ từ hồi phục, Tống Thính cảm nhận rõ rệt, quả không hổ là thuộc hạ đắc lực nhất của anh, lát nữa họ sẽ cùng nhau trả thù thật mạnh.
+Bên tai là tiếng thở hổn hển của Tống Biệt, Đỏ Thẫm kiên cường kia đang từ từ hồi phục, Tống Thính cảm nhận rõ rệt, quả không hổ là thuộc hạ đắc lực nhất của cậu, lát nữa họ sẽ cùng nhau trả thù thật mạnh.
 
 Bong Bóng: 【Đúng vậy, đừng nhớ tôi quá nha~】
 
@@ -170,19 +170,19 @@ Khóe môi Tống Thính nhếch lên rồi lại khó nhịn mím thẳng.
 
 *
 
-Phía sau vẫn cứ cắn mút lấy anh từng ngụm từng ngụm, đúng là không chịu yên phận: 【Cảm ơn cậu, có gì cậu cần mà tôi làm được không?】
+Phía sau vẫn cứ cắn mút lấy cậu từng ngụm từng ngụm, đúng là không chịu yên phận: 【Cảm ơn cậu, có gì cậu cần mà tôi làm được không?】
 
-Đối với anh, Bong Bóng là sự tồn tại quan trọng nhất trên thế giới này ngoài Tống Biệt ra, là người bạn tốt duy nhất của anh, anh cũng hy vọng bản thân có thể đền đáp lại cho Bong Bóng chút gì đó.
+Đối với cậu, Bong Bóng là sự tồn tại quan trọng nhất trên thế giới này ngoài Tống Biệt ra, là người bạn tốt duy nhất của cậu, cậu cũng hy vọng bản thân có thể đền đáp lại cho Bong Bóng chút gì đó.
 
 Bong Bóng: 【Tôi cần anh mãi mãi hạnh phúc, khỏe mạnh và vui vẻ~】
 
-Ánh mắt Tống Thính bỗng chốc trong veo, trong đầu vang lên tiếng cười của Bong Bóng khiến anh suýt rơi nước mắt.
+Ánh mắt Tống Thính bỗng chốc trong veo, trong đầu vang lên tiếng cười của Bong Bóng khiến cậu suýt rơi nước mắt.
 
 【*^_^*】
 
 【Hì hì, anh hoàn thành nhiệm vụ chính là thứ tôi cần nhất, tấm lòng này Bong Bóng Đại Vương tôi xin nhận, tạm biệt nha~】
 
-Còn chưa đợi Tống Thính kịp nói ra câu tạm biệt, trong đầu anh đã vang lên: 【Gói quà Súng Vàng Bất Bại đã được trói định.】
+Còn chưa đợi Tống Thính kịp nói ra câu tạm biệt, trong đầu cậu đã vang lên: 【Gói quà Súng Vàng Bất Bại đã được trói định.】
 
 Tâm trí Tống Thính chẳng đặt trên thứ này, hụt hẫng nói: 【Tạm biệt, Bong Bóng—— Đại Vương——】
 
@@ -190,13 +190,13 @@ Tâm trí Tống Thính chẳng đặt trên thứ này, hụt hẫng nói: 【T
 
 “Tiểu Thính.”
 
-Tống Biệt ngẩng đầu xuất hiện trong tầm mắt Tống Thính, hắn đã hoàn hồn lại đôi chút, tuy đầu óc vẫn còn hơi mơ màng nhưng vẫn phát hiện ra sự hụt hẫng của Tống Thính ngay từ giây đầu tiên, liền nâng lấy gương mặt anh: “Sao vậy?”
+Tống Biệt ngẩng đầu xuất hiện trong tầm mắt Tống Thính, hắn đã hoàn hồn lại đôi chút, tuy đầu óc vẫn còn hơi mơ màng nhưng vẫn phát hiện ra sự hụt hẫng của Tống Thính ngay từ giây đầu tiên, liền nâng lấy gương mặt cậu: “Sao vậy?”
 
 Hắn có chút bất an, không thích sao? Mình làm không tốt à?
 
 Vội vàng cam đoan: “Lần sau anh sẽ làm tốt hơn.”
 
-Phong thủy luân chuyển, lần hắn dùng miệng cho Tống Thính trước kia, Tống Thính cũng từng sốt ruột nói câu này. Tống Thính nhìn Tống Biệt, ôm chặt lấy người vào lòng; không sao cả, anh vẫn còn Tống Biệt, Tống Biệt có thể lấp đầy toàn bộ thế giới của anh, còn Bong Bóng dù có rời đi thì mãi mãi vẫn là người bạn tốt đứng vị trí thứ nhất trong lòng anh.
+Phong thủy luân chuyển, lần hắn dùng miệng cho Tống Thính trước kia, Tống Thính cũng từng sốt ruột nói câu này. Tống Thính nhìn Tống Biệt, ôm chặt lấy người vào lòng; không sao cả, cậu vẫn còn Tống Biệt, Tống Biệt có thể lấp đầy toàn bộ thế giới của cậu, còn Bong Bóng dù có rời đi thì mãi mãi vẫn là người bạn tốt đứng vị trí thứ nhất trong lòng cậu.
 
 “Được thôi.”
 
@@ -224,7 +224,7 @@ Chủ nhân của khu vườn là Tống Biệt cảm thấy vô cùng đau lòn
 
 Tống Thính với tư cách là chủ nhân của Đỏ Thẫm cứ thế dung túng nó trả thù điên cuồng, rũ mắt thưởng thức Tống Biệt chẳng thể phản kháng.
 
-Tống Biệt cũng đang nhìn anh nhưng hắn không cầu xin tha thứ, trong đầu vẫn thoáng hiện lên suy nghĩ ấy: bộ dạng của mình hiện tại trong mắt Tống Thính trông như thế nào?
+Tống Biệt cũng đang nhìn cậu nhưng hắn không cầu xin tha thứ, trong đầu vẫn thoáng hiện lên suy nghĩ ấy: bộ dạng của mình hiện tại trong mắt Tống Thính trông như thế nào?
 
 Hắn xấu hổ nhắm nghiền hai mắt lại.
 
@@ -268,7 +268,7 @@ Dấu bàn tay đỏ rực trên cặp mông vô cùng nổi bật, Tống Thín
 
 Cún con sao có thể nói chuyện được chứ, cún con chỉ biết sủa gâu gâu thôi mà.
 
-Tống Thính bóp lấy dấu bàn tay, lúc này mới sực nhớ ra món quà chia tay Bong Bóng tặng cho anh, rất cảm ơn, nhưng— anh kiêu ngạo hếch cằm lên, hiện tại anh vẫn chưa cần dùng đến món quà chia tay này, đây là thực lực thật sự của anh.
+Tống Thính bóp lấy dấu bàn tay, lúc này mới sực nhớ ra món quà chia tay Bong Bóng tặng cho cậu, rất cảm ơn, nhưng— cậu kiêu ngạo hếch cằm lên, hiện tại cậu vẫn chưa cần dùng đến món quà chia tay này, đây là thực lực thật sự của cậu.
 
 Gió lạnh thấu xương thổi rung bóng dáng in trên cửa sổ.
 
@@ -278,7 +278,7 @@ Lại thêm một cái tát nữa, cặp mông rung rinh như thạch.
 
 Liên tiếp hai cái tát giáng xuống khiến Tống Biệt mất luôn tiếng, đánh tan cả chút cảm giác xấu hổ của hắn. Nơi bị tát như muốn bốc cháy lên, cảm giác đau đớn chuyển thành tê dại, đầu óc Tống Biệt cũng hơi rối loạn, thật ra tát ở đâu cũng chẳng khác—
 
-Lòng bàn tay đánh người của Tống Thính cũng nóng rực như thiêu đốt, mà thật ra cả người anh đều đang nóng rực, hễ mỗi lần vung tay tát xuống một cái.
+Lòng bàn tay đánh người của Tống Thính cũng nóng rực như thiêu đốt, mà thật ra cả người cậu đều đang nóng rực, hễ mỗi lần vung tay tát xuống một cái.
 
 *
 
@@ -286,11 +286,11 @@ Là phía sau lại thắt chặt lại dữ dội.
 
 “Tiểu Thính...” Lý trí còn sót lại của Tống Biệt chiếm thế thượng phong, tự nhiên lại đổi về một cái tát nữa, lần này đánh nát bấy chút lý trí cuối cùng của hắn.
 
-Tống Thính nghe tiếng kêu của cún con thì vô cùng hài lòng, anh ghé sát lại bên vai Tống Biệt xoay đầu người đàn ông về phía mình. Hai người thân mật kề tai áp má, anh ngắm nhìn gương mặt lấm tấm mồ hôi, nước mắt lẫn nước bọt đầy hỗn loạn của người đàn ông, chỉ thấy đẹp đến chết người.
+Tống Thính nghe tiếng kêu của cún con thì vô cùng hài lòng, cậu ghé sát lại bên vai Tống Biệt xoay đầu người đàn ông về phía mình. Hai người thân mật kề tai áp má, cậu ngắm nhìn gương mặt lấm tấm mồ hôi, nước mắt lẫn nước bọt đầy hỗn loạn của người đàn ông, chỉ thấy đẹp đến chết người.
 
-“Cún con sủa thế nào?” Anh hỏi, đồng thời chậm rãi thúc vào.
+“Cún con sủa thế nào?” Cậu hỏi, đồng thời chậm rãi thúc vào.
 
-Tống Biệt sắp phát điên đến nơi, nhưng không thuận theo anh chắc sẽ còn bị tát nữa, cứ bị tát tiếp thế này e rằng hắn sẽ thật sự mất kiểm soát, đến lúc đó khéo còn mất mặt hơn.
+Tống Biệt sắp phát điên đến nơi, nhưng không thuận theo cậu chắc sẽ còn bị tát nữa, cứ bị tát tiếp thế này e rằng hắn sẽ thật sự mất kiểm soát, đến lúc đó khéo còn mất mặt hơn.
 
 Hắn nhìn tên nhóc xấu xa trước mắt, từ từ há miệng, xấu hổ né tránh ánh nhìn: “Gâu.”
 
@@ -306,17 +306,17 @@ Tống Biệt bị tát giật bắn mình, cắn chặt môi nhẫn nhịn.
 
 Tống Thính chẳng vội, hết cái tát này đến cái tát khác giáng xuống, hai thứ âm thanh hòa lẫn vào nhau gần như chẳng phân biệt nổi. Chính Tống Biệt cũng sắp chẳng phân biệt nổi nữa, không rõ rốt cuộc là đau đớn hay khoái cảm, trái lại còn bắt đầu mong chờ những cái tát.
 
-Sống lưng rộng lớn của Tống Biệt đột ngột căng cứng, Tống Thính nhìn thấy rõ mồn một, thế nên anh không tiếp tục tát nữa, chẳng những thế anh còn rút hẳn ra ngoài.
+Sống lưng rộng lớn của Tống Biệt đột ngột căng cứng, Tống Thính nhìn thấy rõ mồn một, thế nên cậu không tiếp tục tát nữa, chẳng những thế cậu còn rút hẳn ra ngoài.
 
 Tống Biệt đang mong chờ và đợi sẵn liền ngơ người, sững sờ hoàn toàn, lập tức kêu lên: “Tiểu Thính?”
 
 Vừa mở miệng ngay cả giọng nói cũng đầy vẻ sốt ruột.
 
-Tống Thính nhìn cặp mông bị anh tát đến hơi sưng đỏ kia: “Em không hiểu.”
+Tống Thính nhìn cặp mông bị cậu tát đến hơi sưng đỏ kia: “Em không hiểu.”
 
-Tống Biệt ngoái đầu nhìn về phía anh, trong đôi mắt phủ đầy hơi nước kia hiện lên vẻ ấm ức, nhưng nhiều nhất vẫn là sự nóng lòng không thể chờ nổi, hắn nhìn nụ cười xấu xa treo nơi khóe miệng Tống Thính.
+Tống Biệt ngoái đầu nhìn về phía cậu, trong đôi mắt phủ đầy hơi nước kia hiện lên vẻ ấm ức, nhưng nhiều nhất vẫn là sự nóng lòng không thể chờ nổi, hắn nhìn nụ cười xấu xa treo nơi khóe miệng Tống Thính.
 
-Anh thật sự hư hỏng thấu trời.
+Cậu thật sự hư hỏng thấu trời.
 
 Đứa trẻ do một tay hắn nuôi lớn này thật sự hư hỏng thấu trời.
 
@@ -328,10 +328,10 @@ Tống Thính lặng lẽ nhìn.
 
 Cửa huyệt gấp gáp cắn hụt từng cái một, thậm chí còn rỉ ra nước dịch.
 
-“Tiểu Thính.” Tống Biệt lại gọi anh thêm tiếng nữa, thậm chí chủ động nhích người về phía anh một chút.
+“Tiểu Thính.” Tống Biệt lại gọi cậu thêm tiếng nữa, thậm chí chủ động nhích người về phía cậu một chút.
 
 Tống Thính một tay nắm chặt, một tay chặn hắn lại, vẻ mặt ngơ ngác: “Em không hiểu anh đang nói gì hết.”
 
-Tống Biệt nhìn anh chằm chằm một hồi, ánh mắt đảo liên tục rồi nhìn về phía Đỏ Thẫm, nuốt nước bọt ừng ực xong lại ngước nhìn Tống Thính.
+Tống Biệt nhìn cậu chằm chằm một hồi, ánh mắt đảo liên tục rồi nhìn về phía Đỏ Thẫm, nuốt nước bọt ừng ực xong lại ngước nhìn Tống Thính.
 
 Hắn nghiến răng một cái: “Gâu gâu gâu!”

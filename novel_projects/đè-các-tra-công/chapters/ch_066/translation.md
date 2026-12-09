@@ -1,6 +1,6 @@
 Chương 66: Tống Biệt mím chặt khóe môi mới không bật cười vì cái nháy mắt tinh nghịch kia của Tống Thính, hắn biết Tống Thính
 
-Tống Biệt mím chặt khóe môi mới không bật cười vì cái nháy mắt tinh nghịch kia của Tống Thính. Hắn biết Tống Thính vốn đáng yêu, nhưng anh ngày càng đáng yêu hơn, đáng yêu đến mức khiến hắn muốn cắn một miếng.
+Tống Biệt mím chặt khóe môi mới không bật cười vì cái nháy mắt tinh nghịch kia của Tống Thính. Hắn biết Tống Thính vốn đáng yêu, nhưng cậu ngày càng đáng yêu hơn, đáng yêu đến mức khiến hắn muốn cắn một miếng.
 
 Tống Cửu Bình: “Tống Biệt, cháu có gì muốn nói không?”
 
@@ -14,7 +14,7 @@ Tống Biệt vẫn giữ vẻ mặt không thể tin nổi nhìn Tống Thính 
 
 Còn về phần Tống Thính.
 
-Trước mắt hắn cứ tiếp tục lén lút nuôi anh; đợi đến khi thâu tóm hoàn toàn công ty về tay thì có thể quang minh chính đại nuôi dưỡng, một chú Tống đã mất sạch quyền phát ngôn sẽ chẳng thể ngăn cản mọi chuyện.
+Trước mắt hắn cứ tiếp tục lén lút nuôi cậu; đợi đến khi thâu tóm hoàn toàn công ty về tay thì có thể quang minh chính đại nuôi dưỡng, một chú Tống đã mất sạch quyền phát ngôn sẽ chẳng thể ngăn cản mọi chuyện.
 
 Tống Biệt tựa như sắp bị những xô nước bẩn hắt tới kia đè bẹp, gương mặt đầy vẻ tổn thương lảo đảo lùi lại hai bước.
 
@@ -40,7 +40,7 @@ Tống Biệt thoáng vẻ hoang mang nhìn Tống Thính một cái, rồi có 
 
 Tống Cửu Bình cầm lấy tờ phiếu xét nghiệm kia ném thẳng về phía Tống Biệt: “Tự mình xem đi!”
 
-Mép giấy sắc bén rạch lên gò má Tống Biệt một đường tứa máu. Tống Thính thấy vậy liền nhíu mày; tuy trên gương mặt ấy có thêm chút vết thương và vệt máu cũng rất đẹp trai, nhưng anh không thích Tống Biệt bị thương.
+Mép giấy sắc bén rạch lên gò má Tống Biệt một đường tứa máu. Tống Thính thấy vậy liền nhíu mày; tuy trên gương mặt ấy có thêm chút vết thương và vệt máu cũng rất đẹp trai, nhưng cậu không thích Tống Biệt bị thương.
 
 Vào thời khắc adrenaline tăng vọt như thế này, Tống Biệt căn bản chẳng để ý tới việc mình bị rách da. Nhìn tờ kết quả xét nghiệm trong tay, càng xem sắc mặt hắn càng trở nên ngưng trọng, trong lúc đó liên tục ngước nhìn Tống Cửu Bình.
 
@@ -50,7 +50,7 @@ Tống Biệt siết chặt tờ kết quả xét nghiệm trong tay, vẫn khô
 
 Tuy từ nãy đến giờ chú Tống gọi bọn họ tới vẫn chưa nói toạc ra rốt cuộc đã xảy ra chuyện gì, nhưng tới nước này mà còn giả vờ đoán không ra thì đúng là ngu xuẩn.
 
-Tống Thính ngắm nhìn Tống Biệt đang che giấu thay mình; tuy biết rõ hắn đang diễn kịch nhưng anh vẫn thấy rất hài lòng.
+Tống Thính ngắm nhìn Tống Biệt đang che giấu thay mình; tuy biết rõ hắn đang diễn kịch nhưng cậu vẫn thấy rất hài lòng.
 
 “Là cháu có lỗi với chú, chú đánh cháu mắng cháu thế nào cũng được, xin chú đừng giận lây sang Tiểu Thính.”
 
@@ -68,11 +68,11 @@ Ngược lại, Tống Biệt quả thực có lý do để làm như vậy: T�
 
 Hai người chạm mắt nhau. Ai mà tin nổi ẩn sau hai đôi mắt rưng rưng ngấn lệ kia lại chứa đầy mưu mô tính toán. Tống Biệt chuyển tờ phiếu xét nghiệm sang bàn tay bên kia: “Không liên quan tới em.”
 
-Hắn còn cố gượng nở với Tống Thính một nụ cười gượng gạo nhưng dịu dàng, tựa như đang nhắn nhủ rằng mọi chuyện đã có hắn ở đây, hắn gánh vác nổi, hắn có thể chống đỡ cả bầu trời cho anh.
+Hắn còn cố gượng nở với Tống Thính một nụ cười gượng gạo nhưng dịu dàng, tựa như đang nhắn nhủ rằng mọi chuyện đã có hắn ở đây, hắn gánh vác nổi, hắn có thể chống đỡ cả bầu trời cho cậu.
 
 Thế nhưng Tống Thính lại cố chấp: “Nhưng có liên quan tới anh!”
 
-Trong sự bướng bỉnh của anh chất chứa đầy nỗi lo lắng cho Tống Biệt. Lúc bản thân bị chất vấn anh chỉ biết khóc, giờ chuyện dính líu đến Tống Biệt lại cuống cuồng vươn tay ra giật lấy, rõ ràng sự quan tâm dành cho Tống Biệt còn vượt xa chính mình.
+Trong sự bướng bỉnh của cậu chất chứa đầy nỗi lo lắng cho Tống Biệt. Lúc bản thân bị chất vấn cậu chỉ biết khóc, giờ chuyện dính líu đến Tống Biệt lại cuống cuồng vươn tay ra giật lấy, rõ ràng sự quan tâm dành cho Tống Biệt còn vượt xa chính mình.
 
 Tống Cửu Bình lạnh lùng đứng nhìn. Nhìn Tống Biệt cản tay Tống Thính lại rồi nắm chặt, nhìn Tống Thính nước mắt giàn giụa ngẩng đầu nhìn hắn rồi xót xa thốt lên: “Mặt anh bị thương rồi.”
 
@@ -90,7 +90,7 @@ Chiếc điện thoại suýt bị Tống Cửu Bình bóp nát.
 
 Khóe mắt Tống Biệt liếc sang quan sát tình hình bên phía Tống Cửu Bình. Xem ra chú Tống đã nhận được bằng chứng xác thực nhất. Năm xưa sau khi phát hiện việc Tống Thính làm, hắn không chỉ dọn sạch chỗ bột thuốc vương vãi bên ngoài mà còn lưu lại cả camera giám sát — chiếc camera mới được lắp đặt không lâu để tiện theo dõi sinh hoạt cho Tống Thính đi lại bất tiện.
 
-Tống Thính cũng để ý thấy ba anh nhìn chằm chằm điện thoại một lúc lâu. Lẽ nào hồi đó Tống Biệt còn chụp ảnh quay video lại sao?
+Tống Thính cũng để ý thấy ba cậu nhìn chằm chằm điện thoại một lúc lâu. Lẽ nào hồi đó Tống Biệt còn chụp ảnh quay video lại sao?
 
 Bong Bóng: Chà, ký chủ này chẳng thèm tìm tôi giúp đỡ luôn kìa~
 
@@ -104,33 +104,33 @@ Chiếc điện thoại từ bàn trà trượt rơi xuống sàn nhà. Tống T
 
 Tống Cửu Bình giận dữ ngập trời chất vấn: “Mày còn định diễn trò gì nữa!”
 
-Tống Biệt nhặt điện thoại lên rồi ngoảnh đầu nhìn Tống Thính. Hai người sau lưng Tống Cửu Bình lén lút trao đổi ánh mắt. Đây chính là lý do hắn không đưa thẳng bằng chứng then chốt ra ngay từ đầu: không có chứng cứ quyết định thì Tống Thính chắc chắn sẽ không nhận, còn màn biểu diễn vừa rồi của anh giờ đây đã khắc sâu ấn tượng kẻ dối trá đầy miệng trong lòng chú Tống, chỉ khiến ông càng thêm bất tín nhiệm lời anh nói.
+Tống Biệt nhặt điện thoại lên rồi ngoảnh đầu nhìn Tống Thính. Hai người sau lưng Tống Cửu Bình lén lút trao đổi ánh mắt. Đây chính là lý do hắn không đưa thẳng bằng chứng then chốt ra ngay từ đầu: không có chứng cứ quyết định thì Tống Thính chắc chắn sẽ không nhận, còn màn biểu diễn vừa rồi của cậu giờ đây đã khắc sâu ấn tượng kẻ dối trá đầy miệng trong lòng chú Tống, chỉ khiến ông càng thêm bất tín nhiệm lời cậu nói.
 
-Anh càng ngụy biện thì sơ hở sẽ càng nhiều.
+Cậu càng ngụy biện thì sơ hở sẽ càng nhiều.
 
 Hắn mỉm cười đưa điện thoại cho Tống Thính; trận chiến này xem ra là hắn thắng.
 
-Khi Tống Thính đón lấy chiếc điện thoại, ngón tay anh từ mu bàn tay Tống Biệt chậm rãi vuốt dọc tới đầu ngón tay. Trái tim Tống Biệt như bị vuốt ngược lên một lớp vảy mềm, suýt chút nữa đã giống mọi khi ôm chầm lấy Tống Thính rồi gối đầu lên đầu gối anh.
+Khi Tống Thính đón lấy chiếc điện thoại, ngón tay cậu từ mu bàn tay Tống Biệt chậm rãi vuốt dọc tới đầu ngón tay. Trái tim Tống Biệt như bị vuốt ngược lên một lớp vảy mềm, suýt chút nữa đã giống mọi khi ôm chầm lấy Tống Thính rồi gối đầu lên đầu gối cậu.
 
 Hắn kìm lại, đứng thẳng người dậy.
 
-Tống Thính lập tức thu lại nụ cười nhìn vào màn hình điện thoại. Quả nhiên là video thật. Anh nhìn chính mình trong đoạn phim, hồi đó bản thân gầy gò quá đỗi……
+Tống Thính lập tức thu lại nụ cười nhìn vào màn hình điện thoại. Quả nhiên là video thật. Cậu nhìn chính mình trong đoạn phim, hồi đó bản thân gầy gò quá đỗi……
 
 “Mày còn gì để nói nữa không?” Tống Cửu Bình đập bàn đứng phắt dậy, gân xanh trên trán nổi cuồn cuộn.
 
-Cách một lớp màn hình, Tống Thính khẽ vuốt ve bản thân của ngày xưa từng suýt bị bức đến đường cùng. Anh ngẩng đầu lên, thu sạch mọi biểu cảm diễn kịch, bình tĩnh nhìn thẳng vào Tống Cửu Bình: “Không sai, chính con đã hạ thuốc ba. Đời này ba không thể nào có thêm đứa con thứ hai được nữa đâu.”
+Cách một lớp màn hình, Tống Thính khẽ vuốt ve bản thân của ngày xưa từng suýt bị bức đến đường cùng. Cậu ngẩng đầu lên, thu sạch mọi biểu cảm diễn kịch, bình tĩnh nhìn thẳng vào Tống Cửu Bình: “Không sai, chính con đã hạ thuốc ba. Đời này ba không thể nào có thêm đứa con thứ hai được nữa đâu.”
 
-Anh khẽ nhếch khóe môi, đôi mắt sáng ngời cười cong cong.
+Cậu khẽ nhếch khóe môi, đôi mắt sáng ngời cười cong cong.
 
 Bình tĩnh mà lại điên cuồng.
 
-Tống Cửu Bình bị sự thẳng thắn đột ngột của anh làm cho sững sờ, ngay sau đó gầm lên thịnh nộ: “Thằng súc sinh này!”
+Tống Cửu Bình bị sự thẳng thắn đột ngột của cậu làm cho sững sờ, ngay sau đó gầm lên thịnh nộ: “Thằng súc sinh này!”
 
 Ông vung bàn tay định tát thẳng về phía Tống Thính: “Tao đánh chết mày!”
 
 “Chú Tống!”
 
-Trước sự thừa nhận thẳng thừng của Tống Thính, Tống Biệt không kịp kinh ngạc, sải một bước ngang chắn ngay trước mặt anh. Nhưng vì phận làm con cháu, hắn không dám giơ tay bắt lấy cái tát Tống Cửu Bình vung tới. Thấy cái tát kia sắp giáng thẳng xuống mặt Tống Biệt, Tống Thính dựa vào sức lực của mình kéo nhẹ Tống Biệt dạt ra, đồng thời tự điều khiển xe lăn né tránh.
+Trước sự thừa nhận thẳng thừng của Tống Thính, Tống Biệt không kịp kinh ngạc, sải một bước ngang chắn ngay trước mặt cậu. Nhưng vì phận làm con cháu, hắn không dám giơ tay bắt lấy cái tát Tống Cửu Bình vung tới. Thấy cái tát kia sắp giáng thẳng xuống mặt Tống Biệt, Tống Thính dựa vào sức lực của mình kéo nhẹ Tống Biệt dạt ra, đồng thời tự điều khiển xe lăn né tránh.
 
 Khung cảnh nhất thời trở nên hỗn loạn.
 
@@ -138,9 +138,9 @@ Cái tát của Tống Cửu Bình hụt vào khoảng không, ông trừng mắ
 
 Ông lại lần nữa vung tay lên.
 
-“Cuối cùng cũng tìm được cơ hội đánh chết thứ phế vật như con rồi sao?” Tống Thính tựa như một lưỡi dao sắc lẹm, chỉ một câu nói đã đâm thủng lớp vỏ bọc cha từ con hiếu giả tạo suốt bao năm qua giữa anh và ba mình.
+“Cuối cùng cũng tìm được cơ hội đánh chết thứ phế vật như con rồi sao?” Tống Thính tựa như một lưỡi dao sắc lẹm, chỉ một câu nói đã đâm thủng lớp vỏ bọc cha từ con hiếu giả tạo suốt bao năm qua giữa cậu và ba mình.
 
-Cái tát đang giơ cao khựng lại giữa không trung. Tống Cửu Bình chấn động bởi câu nói ấy của Tống Thính, càng chấn động bởi dáng vẻ lúc này của anh. Ông chẳng ngờ suốt ngần ấy năm Tống Thính lại nghĩ như vậy……
+Cái tát đang giơ cao khựng lại giữa không trung. Tống Cửu Bình chấn động bởi câu nói ấy của Tống Thính, càng chấn động bởi dáng vẻ lúc này của cậu. Ông chẳng ngờ suốt ngần ấy năm Tống Thính lại nghĩ như vậy……
 
 Cánh tay Tống Biệt giơ lên định cản cái tát của Tống Cửu Bình cũng không hạ xuống, phòng trường hợp lại bị Tống Thính kéo ra; lần này có lẽ hắn buộc phải ra tay giữ chú Tống lại.
 
@@ -148,33 +148,33 @@ Cái tát của Tống Cửu Bình không giáng xuống nên hắn cũng đứn
 
 Sau một hồi im lặng, Tống Thính thu lại khí thế bùng nổ, điềm nhiên nói: “Ba không thể thay đổi sự thật mình không sinh được con, cũng không thể thay đổi sự thật con là huyết mạch duy nhất của ba. Hà tất phải ầm ĩ làm ra cảnh tượng khó coi thế này, sau này gặp mặt nhau cũng thêm ngượng ngùng.”
 
-Thái độ này của anh khiến bàn tay vẫn chưa hạ xuống của Tống Cửu Bình lại run lên, sắp không kìm nén nổi nữa.
+Thái độ này của cậu khiến bàn tay vẫn chưa hạ xuống của Tống Cửu Bình lại run lên, sắp không kìm nén nổi nữa.
 
 Tống Biệt chăm chú theo dõi, sẵn sàng ra tay bất cứ lúc nào.
 
-Tâm trạng Tống Thính lúc này cực kỳ tốt; những lời này anh đã kìm nén suốt nhiều năm, nhân cơ hội này trút ra hết cũng thấy sảng khoái hẳn.
+Tâm trạng Tống Thính lúc này cực kỳ tốt; những lời này cậu đã kìm nén suốt nhiều năm, nhân cơ hội này trút ra hết cũng thấy sảng khoái hẳn.
 
 “Huống hồ chỉ là khiến ba không thể sinh con thôi, con không hề thật lòng muốn hại mạng ba. Ba phải hiểu cho con chứ, dù sao hoàn cảnh của con lúc đó là như vậy, nếu ba có thêm đứa con khác không cùng mẹ với con, con chẳng thể không tính đường cho tương lai của mình.”
 
 “Ngoài chuyện đó ra, mấy năm nay con chưa từng làm một việc gì có lỗi với ba hay ngỗ nghịch với ba. Ba à, con đã đủ ngoan ngoãn nghe lời lắm rồi.”
 
-Anh quả thực là đứa con trai ngoan ngoãn nhất trên đời: bảo anh dọn ra khỏi nhà là anh dọn ngay, bảo mang về một người mẹ kế anh liền mỉm cười đón nhận, chung sống hòa thuận với cả hai đời mẹ kế, suốt ngần ấy năm chưa từng gây ra chuyện gì phiền toái.
+Cậu quả thực là đứa con trai ngoan ngoãn nhất trên đời: bảo cậu dọn ra khỏi nhà là cậu dọn ngay, bảo mang về một người mẹ kế cậu liền mỉm cười đón nhận, chung sống hòa thuận với cả hai đời mẹ kế, suốt ngần ấy năm chưa từng gây ra chuyện gì phiền toái.
 
-Anh thấy mình xứng đáng nhận danh hiệu Mười người con hiếu thảo tiêu biểu, chỉ tại ba anh — người cha âm mười điểm kia — quá mức được voi đòi tiên.
+Cậu thấy mình xứng đáng nhận danh hiệu Mười người con hiếu thảo tiêu biểu, chỉ tại ba cậu — người cha âm mười điểm kia — quá mức được voi đòi tiên.
 
-Tống Biệt lắng nghe anh nói những lời ấy, cảm thấy Tống Thính lúc này hẳn đang thấy vui. Hắn biết những lời này anh sớm đã muốn nói từ lâu, chẳng qua nhẫn nhịn vốn là trạng thái thường nhật trong cuộc đời bọn họ.
+Tống Biệt lắng nghe cậu nói những lời ấy, cảm thấy Tống Thính lúc này hẳn đang thấy vui. Hắn biết những lời này cậu sớm đã muốn nói từ lâu, chẳng qua nhẫn nhịn vốn là trạng thái thường nhật trong cuộc đời bọn họ.
 
 Tống Thính xòe tay cười khẽ: “Cuộc thẩm vấn kết thúc chưa ạ? Nếu xong rồi thì con về đây, con hơi buồn ngủ.”
 
 Bong Bóng thật sự không nhịn được: 【Anh không sợ ông ấy không giao công ty cho anh à?】
 
-Các ngón chân trong giày của Tống Thính khẽ cử động. Không đời nào; chỉ cần bản thân anh đứng dậy được, ba anh chắc chắn sẽ nuốt trôi cục tức này. Ông ta chỉ mất đi một đứa con vốn chẳng hề tồn tại, còn anh — đứa con trai đang sống sờ sờ khỏe mạnh — mới là sự tồn tại chân thực.
+Các ngón chân trong giày của Tống Thính khẽ cử động. Không đời nào; chỉ cần bản thân cậu đứng dậy được, ba cậu chắc chắn sẽ nuốt trôi cục tức này. Ông ta chỉ mất đi một đứa con vốn chẳng hề tồn tại, còn cậu — đứa con trai đang sống sờ sờ khỏe mạnh — mới là sự tồn tại chân thực.
 
-Ba anh vừa biết sự thật nên đang lúc nổi trận lôi đình, qua một thời gian sẽ nguôi ngoai dần. Ở giai đoạn hiện tại, anh có xin lỗi nhận sai thế nào cũng vô ích; đã vậy chi bằng trút sạch cảm xúc ra ngoài cho hả dạ, dù sao qua cơ hội này cũng chẳng còn dịp khác.
+Ba cậu vừa biết sự thật nên đang lúc nổi trận lôi đình, qua một thời gian sẽ nguôi ngoai dần. Ở giai đoạn hiện tại, cậu có xin lỗi nhận sai thế nào cũng vô ích; đã vậy chi bằng trút sạch cảm xúc ra ngoài cho hả dạ, dù sao qua cơ hội này cũng chẳng còn dịp khác.
 
-Bàn tay định tát anh của Tống Cửu Bình chuyển sang chỉ thẳng mặt anh: “Ngụy biện! Đồ khốn nạn! Mày tưởng tao không có đứa con nào khác thì chỉ có thể trông cậy vào mình mày sao!”
+Bàn tay định tát cậu của Tống Cửu Bình chuyển sang chỉ thẳng mặt cậu: “Ngụy biện! Đồ khốn nạn! Mày tưởng tao không có đứa con nào khác thì chỉ có thể trông cậy vào mình mày sao!”
 
-Tay ông run bần bật. Cứ hễ nghĩ tới chuyện anh dám hạ thuốc mình, giờ lại còn ngang nhiên lý sự như thế!
+Tay ông run bần bật. Cứ hễ nghĩ tới chuyện cậu dám hạ thuốc mình, giờ lại còn ngang nhiên lý sự như thế!
 
 Sinh ra một đứa con thế này đúng là ông tạo nghiệt!
 

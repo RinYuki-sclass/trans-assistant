@@ -2,9 +2,9 @@ Chương 67: Bong Bóng: Hay cho cậu đấy, nhân cơ hội giúp Tống Bi�
 
 Bong Bóng: Hay cho cậu đấy, nhân cơ hội giúp Tống Biệt công khai luôn, cậu đúng là nhiệt tình quá mức.
 
-Tên ký chủ này của nó quả thực còn giỏi giở trò vặt hơn cả nó; câu nói này vừa thốt ra, còn ai nhớ nổi ban đầu Tống Cửu Bình gọi anh tới đây làm gì nữa chứ, e rằng chính bản thân Tống Cửu Bình cũng quên sạch.
+Tên ký chủ này của nó quả thực còn giỏi giở trò vặt hơn cả nó; câu nói này vừa thốt ra, còn ai nhớ nổi ban đầu Tống Cửu Bình gọi cậu tới đây làm gì nữa chứ, e rằng chính bản thân Tống Cửu Bình cũng quên sạch.
 
-Sau khi quăng ra quả bom này, Tống Thính liền hóa thành mỹ nam tử im lặng nhất thế gian, mặc kệ tế bào não của ba mình và Tống Biệt nổ tung. Lần này để anh xem ba anh định giao công ty cho Tống Biệt kiểu gì~ Anh lén lút nén khóe môi, lúc này tuyệt đối không được cười thành tiếng, khẽ bóp chặt mấy ngón tay để kìm nén tâm trạng hóng kịch hay.
+Sau khi quăng ra quả bom này, Tống Thính liền hóa thành mỹ nam tử im lặng nhất thế gian, mặc kệ tế bào não của ba mình và Tống Biệt nổ tung. Lần này để cậu xem ba cậu định giao công ty cho Tống Biệt kiểu gì~ Cậu lén lút nén khóe môi, lúc này tuyệt đối không được cười thành tiếng, khẽ bóp chặt mấy ngón tay để kìm nén tâm trạng hóng kịch hay.
 
 Trong tòa biệt thự rộng lớn, tiếng vọng của câu nói “Tống Biệt thích con, muốn ngủ với con” dường như vẫn chưa tan đi, dội thẳng vào màng nhĩ và lý trí của hai người còn lại.
 
@@ -12,25 +12,25 @@ Tống Biệt kinh hãi nhìn về phía Tống Thính, ngay sau đó nỗi ho�
 
 Thứ hắn sợ là——
 
-Tống Thính biết hắn thích anh.
+Tống Thính biết hắn thích cậu.
 
-Hắn nhìn người đang cúi đầu kia: anh biết sao? Biết từ lúc nào? Vậy anh cảm thấy thế nào? Chán ghét đến mức ghê tởm? Kinh tởm đến mức hận thấu xương, cứ nghĩ tới là muốn nôn? Hay là……
+Hắn nhìn người đang cúi đầu kia: cậu biết sao? Biết từ lúc nào? Vậy cậu cảm thấy thế nào? Chán ghét đến mức ghê tởm? Kinh tởm đến mức hận thấu xương, cứ nghĩ tới là muốn nôn? Hay là……
 
 Cánh tay vẫn còn giơ lên, sẵn sàng ngăn cản Tống Cửu Bình động thủ bất cứ lúc nào kia dần siết chặt thành nắm đấm. Hắn dốc toàn bộ sức lực kiềm chế cảm xúc cuồn cuộn phức tạp trong lòng; trong đôi mắt hoảng loạn bất an ấy ánh lên tia hy vọng và sự mong chờ dè dặt.
 
-Hay là đối với chuyện hắn thích anh, anh thấy vui mừng, thấy ngượng ngùng, thấy cam tâm tình nguyện.
+Hay là đối với chuyện hắn thích cậu, cậu thấy vui mừng, thấy ngượng ngùng, thấy cam tâm tình nguyện.
 
 Hắn không biết sẽ là trường hợp nào.
 
 Hắn mấp máy môi định hỏi cho ra nhẽ nhưng lại chẳng dám hỏi rõ, hắn đã biến thành một kẻ hèn nhát không dám mở lời.
 
-Chỉ biết lặng lẽ tự nhủ trong lòng rằng hắn không bận tâm câu trả lời của Tống Thính: nếu anh vui mừng thì đúng là gấm thêm hoa, hai người tâm đầu ý hợp ắt là chuyện tốt đẹp nhất trên đời; còn nếu anh chán ghét thì—— thì anh cũng chỉ có thể vừa chán ghét vừa tiếp tục ở lại bên cạnh hắn.
+Chỉ biết lặng lẽ tự nhủ trong lòng rằng hắn không bận tâm câu trả lời của Tống Thính: nếu cậu vui mừng thì đúng là gấm thêm hoa, hai người tâm đầu ý hợp ắt là chuyện tốt đẹp nhất trên đời; còn nếu cậu chán ghét thì—— thì cậu cũng chỉ có thể vừa chán ghét vừa tiếp tục ở lại bên cạnh hắn.
 
-Nhưng nếu anh ghét, hắn sẽ không có bất kỳ đụng chạm cơ thể nào ngoài việc chăm sóc anh; còn nếu anh thích…… Ánh mắt Tống Biệt như thể đã lột sạch quần áo của người đàn ông, nhìn thấu thân thể tựa bình sứ thanh hoa kia.
+Nhưng nếu cậu ghét, hắn sẽ không có bất kỳ đụng chạm cơ thể nào ngoài việc chăm sóc cậu; còn nếu cậu thích…… Ánh mắt Tống Biệt như thể đã lột sạch quần áo của người đàn ông, nhìn thấu thân thể tựa bình sứ thanh hoa kia.
 
 Dục vọng đang sôi trào.
 
-Thế nên hắn vẫn muốn biết rốt cuộc Tống Thính có cảm nhận gì về việc hắn thích anh.
+Thế nên hắn vẫn muốn biết rốt cuộc Tống Thính có cảm nhận gì về việc hắn thích cậu.
 
 “Em……”
 
@@ -40,7 +40,7 @@ Tiếng gầm chất vấn của Tống Cửu Bình át đi giọng nói căng t
 
 Đôi con ngươi đen láy liếc sang Tống Cửu Bình rồi lại quay về trên người Tống Thính, lập tức hiểu ra Tống Thính đang kéo hắn xuống nước.
 
-Có lẽ anh căn bản không biết hắn thật sự thích anh. Trong lòng thoáng dâng lên chút chua xót, nhưng hắn cũng thở phào nhẹ nhõm; hắn không hề muốn để Tống Thính biết chuyện này, bởi hắn vẫn chưa dẫn dắt Tống Thính thích mình. Hắn cho rằng thời điểm tốt nhất để Tống Thính biết hắn thích anh là sau khi anh yêu hắn và hai người đã phát sinh quan hệ.
+Có lẽ cậu căn bản không biết hắn thật sự thích cậu. Trong lòng thoáng dâng lên chút chua xót, nhưng hắn cũng thở phào nhẹ nhõm; hắn không hề muốn để Tống Thính biết chuyện này, bởi hắn vẫn chưa dẫn dắt Tống Thính thích mình. Hắn cho rằng thời điểm tốt nhất để Tống Thính biết hắn thích cậu là sau khi cậu yêu hắn và hai người đã phát sinh quan hệ.
 
 Như vậy mới ổn thỏa an toàn, hắn không ngại làm một kẻ ti tiện trong chuyện này.
 
@@ -60,11 +60,11 @@ Mặt Tống Cửu Bình đỏ bừng chuyển sang tím tái. Đêm nay đối 
 
 Chỉ cần Tống Biệt dám thốt ra một chữ “có”, ông lập tức tống cổ hắn ra khỏi cửa!
 
-Tống Thính ngẩng cái đầu nãy giờ vẫn cúi gằm lên, nhân lúc Tống Cửu Bình không để ý liền nở một nụ cười vô tội với Tống Biệt. Lúc nhặt điện thoại đưa cho anh, hắn chẳng phải cười đắc ý lắm sao, cứ như nắm chắc phần thắng trong tay; giờ thì phong thủy luân chuyển đến lượt anh~
+Tống Thính ngẩng cái đầu nãy giờ vẫn cúi gằm lên, nhân lúc Tống Cửu Bình không để ý liền nở một nụ cười vô tội với Tống Biệt. Lúc nhặt điện thoại đưa cho cậu, hắn chẳng phải cười đắc ý lắm sao, cứ như nắm chắc phần thắng trong tay; giờ thì phong thủy luân chuyển đến lượt cậu~
 
 Nhưng chắc chắn Tống Biệt sẽ phủ nhận. Vào thời khắc mấu chốt thế này mà thừa nhận thì khác gì trực tiếp từ bỏ công ty. Song hắn phủ nhận cũng chẳng sao, bởi vì——
 
-Dưới ánh mắt dõi theo của Tống Biệt, anh đưa tay luồn vào cổ áo len dùng sức véo mạnh một cái. Nụ cười vô tội dần trở nên xấu xa, đầy tính khiêu khích, bàn tay rời khỏi cổ lần xuống chạm vào trước ngực.
+Dưới ánh mắt dõi theo của Tống Biệt, cậu đưa tay luồn vào cổ áo len dùng sức véo mạnh một cái. Nụ cười vô tội dần trở nên xấu xa, đầy tính khiêu khích, bàn tay rời khỏi cổ lần xuống chạm vào trước ngực.
 
 “Tống Biệt! Nói mau!”
 
@@ -80,7 +80,7 @@ Thế nhưng người đàn ông nãy giờ vẫn câm lặng là Tống Biệt 
 
 Tia hy vọng cuối cùng trong mắt Tống Cửu Bình tan vỡ. Trong khoảnh khắc ấy, ông như già đi thêm mấy tuổi, ngay cả những nếp nhăn trên mặt cũng hằn sâu hơn.
 
-Đến nước này mà Tống Biệt vẫn từng giây từng phút chú ý tới cơ thể Tống Thính, còn đặt anh làm ưu tiên hàng đầu.
+Đến nước này mà Tống Biệt vẫn từng giây từng phút chú ý tới cơ thể Tống Thính, còn đặt cậu làm ưu tiên hàng đầu.
 
 Chuyện hắn có thích Tống Thính hay không chẳng cần phải trả lời nữa, đáp án nằm trọn trong mọi hành động của hắn. Trong đầu Tống Cửu Bình hiện lên từng khung cảnh quá khứ; ông vậy mà không hề nhận ra sự chăm sóc của Tống Biệt dành cho Tống Thính sớm đã vượt quá giới hạn bình thường.
 
@@ -88,35 +88,35 @@ Giờ đây ông hối hận không kịp: sớm biết có ngày hôm nay, ban 
 
 Tống Biệt sờ thử chất vải trên người Tống Thính; không thể nào dị ứng được, Tống Thính có rất nhiều quần áo may từ loại vải này: “Ngứa lắm sao?”
 
-Hắn nắm chặt tay Tống Thính không để anh gãi.
+Hắn nắm chặt tay Tống Thính không để cậu gãi.
 
-Tống Thính nhìn thấy nỗi lo lắng và quan tâm trong mắt Tống Biệt. Hóa ra hắn không nhận ra; anh cố tình tạo ra vết hằn mập mờ giả ngay trước mặt hắn mà hắn lại tưởng anh bị dị ứng đang gãi ngứa. Trong lòng anh ấm áp hẳn lên, ánh mắt rơi trên người Tống Biệt cũng trở nên dịu dàng.
+Tống Thính nhìn thấy nỗi lo lắng và quan tâm trong mắt Tống Biệt. Hóa ra hắn không nhận ra; cậu cố tình tạo ra vết hằn mập mờ giả ngay trước mặt hắn mà hắn lại tưởng cậu bị dị ứng đang gãi ngứa. Trong lòng cậu ấm áp hẳn lên, ánh mắt rơi trên người Tống Biệt cũng trở nên dịu dàng.
 
 Cái đồ ngốc này, đồ ngốc lớn.
 
 Trong lòng khoan khoái, ngọt ngào biết bao~
 
-Câu “ngực em ngứa quá, anh gãi giúp em đi” suýt chút nữa đã buột miệng thốt ra, anh vội liếc nhìn người ba đang như bị sét đánh rồi nuốt ngược lời vào bụng.
+Câu “ngực em ngứa quá, anh gãi giúp em đi” suýt chút nữa đã buột miệng thốt ra, cậu vội liếc nhìn người ba đang như bị sét đánh rồi nuốt ngược lời vào bụng.
 
 Thực ra cũng chẳng phải ngực ngứa, mà là trái tim bên dưới lồng ngực đang ngứa ngáy.
 
-Anh lập tức quay lại trạng thái diễn kịch, giật tay khỏi tay Tống Biệt: “Anh đừng như vậy, anh Biệt, anh rất tốt nhưng em thích con gái.”
+Cậu lập tức quay lại trạng thái diễn kịch, giật tay khỏi tay Tống Biệt: “Anh đừng như vậy, anh Biệt, anh rất tốt nhưng em thích con gái.”
 
 Sắc mặt Tống Biệt lập tức xám ngoét như tro tàn.
 
-Đôi mắt ảm đạm của Tống Cửu Bình ngược lại bừng sáng trở lại. Chuyện Tống Thính hạ thuốc khiến ông không thể sinh con đã thành ván đóng thuyền; đúng như lời Tống Thính nói, anh hiện tại là đứa con duy nhất của ông, nhà họ Tống muốn có người nối dõi chỉ có thể trông cậy vào anh. Chỉ cần anh sinh được một đứa cháu để nhà họ Tống không bị tuyệt hậu, chuyện anh hạ thuốc kia ông cũng có thể tha thứ.
+Đôi mắt ảm đạm của Tống Cửu Bình ngược lại bừng sáng trở lại. Chuyện Tống Thính hạ thuốc khiến ông không thể sinh con đã thành ván đóng thuyền; đúng như lời Tống Thính nói, cậu hiện tại là đứa con duy nhất của ông, nhà họ Tống muốn có người nối dõi chỉ có thể trông cậy vào cậu. Chỉ cần cậu sinh được một đứa cháu để nhà họ Tống không bị tuyệt hậu, chuyện cậu hạ thuốc kia ông cũng có thể tha thứ.
 
-Giờ thấy anh từ chối Tống Biệt còn tuyên bố mình thích phụ nữ, Tống Cửu Bình liền nảy sinh lại tình phụ tử với Tống Thính! Cho dù anh vẫn là một kẻ tàn phế, lúc này ông nhìn Tống Thính cũng thấy thuận mắt hẳn lên.
+Giờ thấy cậu từ chối Tống Biệt còn tuyên bố mình thích phụ nữ, Tống Cửu Bình liền nảy sinh lại tình phụ tử với Tống Thính! Cho dù cậu vẫn là một kẻ tàn phế, lúc này ông nhìn Tống Thính cũng thấy thuận mắt hẳn lên.
 
-Nhìn anh thuận mắt thì nhìn Tống Biệt lại chướng mắt vô cùng.
+Nhìn cậu thuận mắt thì nhìn Tống Biệt lại chướng mắt vô cùng.
 
-Tuy Tống Biệt từng tự nhủ không bận tâm Tống Thính có thích mình hay không, nhưng khi thật sự bị từ chối đẩy ra, hắn đau đớn đến mức muốn chết đi sống lại, kèm theo cả cơn phẫn nộ! Chính hắn đã luôn ở bên cạnh anh! Anh lấy tư cách gì không thích hắn mà đi thích kẻ khác!
+Tuy Tống Biệt từng tự nhủ không bận tâm Tống Thính có thích mình hay không, nhưng khi thật sự bị từ chối đẩy ra, hắn đau đớn đến mức muốn chết đi sống lại, kèm theo cả cơn phẫn nộ! Chính hắn đã luôn ở bên cạnh cậu! Cậu lấy tư cách gì không thích hắn mà đi thích kẻ khác!
 
-Hắn nhìn chằm chằm Tống Thính: nhốt lại thôi! Đưa tới một nơi vắng bóng người, từ nay về sau trong thế giới của anh ngoại trừ hắn ra sẽ không bao giờ nhìn thấy người thứ hai nữa. Như vậy cũng chẳng cần tranh giành công ty làm gì, cứ trực tiếp cướp người mang đi là xong.
+Hắn nhìn chằm chằm Tống Thính: nhốt lại thôi! Đưa tới một nơi vắng bóng người, từ nay về sau trong thế giới của cậu ngoại trừ hắn ra sẽ không bao giờ nhìn thấy người thứ hai nữa. Như vậy cũng chẳng cần tranh giành công ty làm gì, cứ trực tiếp cướp người mang đi là xong.
 
-Thấy gương mặt Tống Biệt thoáng chốc mất sạch huyết sắc, Tống Thính hơi thắc mắc: sao hắn lại có phản ứng như vậy? Anh chỉ nói mình thích con gái để khéo léo từ chối hắn thôi mà……
+Thấy gương mặt Tống Biệt thoáng chốc mất sạch huyết sắc, Tống Thính hơi thắc mắc: sao hắn lại có phản ứng như vậy? Cậu chỉ nói mình thích con gái để khéo léo từ chối hắn thôi mà……
 
-Một suy đoán “bịch” một tiếng trỗi dậy khiến tim anh rung lên một nhịp, nhìn gương mặt tái nhợt kia của Tống Biệt mà anh dần trở nên hưng phấn.
+Một suy đoán “bịch” một tiếng trỗi dậy khiến tim cậu rung lên một nhịp, nhìn gương mặt tái nhợt kia của Tống Biệt mà cậu dần trở nên hưng phấn.
 
 Lẽ nào hắn thật sự thích mình?!
 
@@ -148,9 +148,9 @@ Con hươu nhỏ trong lòng đang chạy loạn điên cuồng.
 
 Bong Bóng: 【Không nói nhiều nữa, đè hắn đi.】
 
-Tống Thính chẳng nghe lọt nổi Bong Bóng đang nói gì. Tống Biệt thích anh, Tống Biệt vậy mà…… chẳng có gì đáng ngạc nhiên, hoàn toàn hợp tình hợp lý. Anh đẹp trai, tính tình lại tốt, từ nhỏ đã gắn bó cùng Tống Biệt, lại còn mang ơn cứu mạng với hắn, nụ hôn đầu của hắn cũng là của anh, tuy bị tàn phế nhưng đâu ảnh hưởng gì đến chuyện hành sự.
+Tống Thính chẳng nghe lọt nổi Bong Bóng đang nói gì. Tống Biệt thích cậu, Tống Biệt vậy mà…… chẳng có gì đáng ngạc nhiên, hoàn toàn hợp tình hợp lý. Cậu đẹp trai, tính tình lại tốt, từ nhỏ đã gắn bó cùng Tống Biệt, lại còn mang ơn cứu mạng với hắn, nụ hôn đầu của hắn cũng là của cậu, tuy bị tàn phế nhưng đâu ảnh hưởng gì đến chuyện hành sự.
 
-Nghĩ kỹ lại thì hắn không thích anh mới là có vấn đề.
+Nghĩ kỹ lại thì hắn không thích cậu mới là có vấn đề.
 
 Không nhận được câu trả lời, Tống Biệt định đứng lên đi tìm hộp thuốc; lúc này điều quan trọng nhất là sức khỏe của Tống Thính.
 
@@ -158,7 +158,7 @@ Không nhận được câu trả lời, Tống Biệt định đứng lên đi 
 
 “Không có bị dị ứng.”
 
-Tống Thính không muốn hắn lo lắng cho mình, nhưng trước mặt ba, anh cố tình đổi giọng nói trở nên cứng nhắc lạnh nhạt.
+Tống Thính không muốn hắn lo lắng cho mình, nhưng trước mặt ba, cậu cố tình đổi giọng nói trở nên cứng nhắc lạnh nhạt.
 
 “Ba thấy không phải con dị ứng mà là đầu óc con không tỉnh táo đấy.” Tống Cửu Bình chớp lấy cơ hội lên tiếng, “Tống Biệt sao có thể thích con được, con là em trai nó! Nó chăm sóc con là vì nó nợ con, chỉ có con là hay nghĩ linh tinh thôi!”
 
@@ -168,7 +168,7 @@ Tống Thính không muốn hắn lo lắng cho mình, nhưng trước mặt ba,
 
 Việc ông làm thế này cả hai đều không bất ngờ, xét trên mặt nổi đây là cách xử lý tối ưu nhất.
 
-Tống Thính cúi đầu nghe mắng; lần này là anh — Tống Thính — lật ngược thế cờ giành chiến thắng.
+Tống Thính cúi đầu nghe mắng; lần này là cậu — Tống Thính — lật ngược thế cờ giành chiến thắng.
 
 “Được rồi, hai đứa về trước đi.”
 
@@ -186,7 +186,7 @@ Hắn bế Tống Thính đặt vào hàng ghế sau rộng rãi của chiếc x
 
 Tống Thính: “Sao anh lại……”
 
-Tống Biệt chui theo vào trong xe liền quỳ xuống trước mặt anh, cởi bỏ giày và tất của anh.
+Tống Biệt chui theo vào trong xe liền quỳ xuống trước mặt cậu, cởi bỏ giày và tất của cậu.
 
 Tống Biệt đỏ bừng mặt, mắt cũng đỏ hoe, bàn tay to lớn nắm lấy bàn chân trắng trẻo kia, trân trọng nâng niu đặt lên.
 

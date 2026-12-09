@@ -16,13 +16,13 @@ Phần còn lại của câu “ngại quá” chưa kịp thốt ra hết, Tố
 
 Hắn chấn kinh nhìn Tống Thính.
 
-Không, hắn tạm thời chưa định cho Tống Thính nếm chút ngon ngọt này... Thứ hắn có thể trao đi quá ít ỏi, chẳng qua chỉ là bàn tay, đôi môi, đôi chân và... phải nhả ra từng chút một thì mới câu dẫn được Tống Thính khao khát hắn không dứt, câu đến khi anh thích mình mới thôi.
+Không, hắn tạm thời chưa định cho Tống Thính nếm chút ngon ngọt này... Thứ hắn có thể trao đi quá ít ỏi, chẳng qua chỉ là bàn tay, đôi môi, đôi chân và... phải nhả ra từng chút một thì mới câu dẫn được Tống Thính khao khát hắn không dứt, câu đến khi cậu thích mình mới thôi.
 
-Tống Thính khẽ rên trầm một tiếng, đôi mày mắt xinh đẹp nhuốm đầy vẻ khoái trá; anh Biệt của anh đúng thật là toàn thân đều là báu vật.
+Tống Thính khẽ rên trầm một tiếng, đôi mày mắt xinh đẹp nhuốm đầy vẻ khoái trá; anh Biệt của cậu đúng thật là toàn thân đều là báu vật.
 
-Anh lùi lại, sắp sửa rút ra hoàn toàn thì bàn chân bỗng trượt thêm một cái nữa. Hết cách, vừa mới tắm xong nên phòng vệ sinh này thật sự quá trơn; để tiện cho xe lăn của Tống Biệt nên phòng tắm vốn không hề ngăn khu khô và khu ướt.
+Cậu lùi lại, sắp sửa rút ra hoàn toàn thì bàn chân bỗng trượt thêm một cái nữa. Hết cách, vừa mới tắm xong nên phòng vệ sinh này thật sự quá trơn; để tiện cho xe lăn của Tống Biệt nên phòng tắm vốn không hề ngăn khu khô và khu ướt.
 
-Anh thật sự không hề nói dối đâu nha~
+Cậu thật sự không hề nói dối đâu nha~
 
 Hai bàn chân trượt tới trượt lui trên sàn cố gắng đứng vững, thứ đỏ thẫm kia đương nhiên cũng loạng choạng mà trượt ra trượt vào theo.
 
@@ -42,19 +42,19 @@ Cơn ho vừa sắp ngớt của Tống Biệt lại trở nên dữ dội hơn,
 
 Tống Biệt dứt cơn ho, vô cùng hiểu chuyện lên tiếng. Hắn ngước đầu nhìn Tống Thính, chiếc lưỡi mềm mại thè ra khẽ liếm lên khóe miệng: “Chỉ là khóe miệng anh hơi đau, có phải bị nứt rồi không?”
 
-Tống Thính nheo mắt lại; quả thật bị nứt một vết nhỏ. Lập tức anh hối hận vì sự thô lỗ và lỗ mãng vừa nãy của bản thân, đau lòng đến tột cùng.
+Tống Thính nheo mắt lại; quả thật bị nứt một vết nhỏ. Lập tức cậu hối hận vì sự thô lỗ và lỗ mãng vừa nãy của bản thân, đau lòng đến tột cùng.
 
 Lần này là thật lòng thật dạ: “Xin lỗi anh Biệt.”
 
 Tống Biệt mỉm cười: “Không sao đâu, anh biết em cũng không phải cố ý.”
 
-Người đàn ông bụng dạ hẹp hòi còn nhỏ hơn lỗ kim lập tức trả nguyên vẹn câu nói ấy lại cho anh. Tống Thính—kẻ cũng bụng dạ chẳng lớn hơn lỗ kim là bao—nhận ra ngay tức khắc, nhưng lúc này toàn bộ tâm trí anh đều dồn vào vết nứt trên khóe miệng Tống Biệt nên chẳng buồn vắt óc đáp trả hắn thêm nữa.
+Người đàn ông bụng dạ hẹp hòi còn nhỏ hơn lỗ kim lập tức trả nguyên vẹn câu nói ấy lại cho cậu. Tống Thính—kẻ cũng bụng dạ chẳng lớn hơn lỗ kim là bao—nhận ra ngay tức khắc, nhưng lúc này toàn bộ tâm trí cậu đều dồn vào vết nứt trên khóe miệng Tống Biệt nên chẳng buồn vắt óc đáp trả hắn thêm nữa.
 
-Anh ngoan ngoãn lau khô người cho Tống Biệt, mặc áo choàng ngủ vào cho hắn rồi bước ra khỏi phòng vệ sinh: “Em đi lấy tuýp thuốc mỡ.”
+Cậu ngoan ngoãn lau khô người cho Tống Biệt, mặc áo choàng ngủ vào cho hắn rồi bước ra khỏi phòng vệ sinh: “Em đi lấy tuýp thuốc mỡ.”
 
-Trong khoảng thời gian Tống Thính đi lấy thuốc, Tống Biệt ngồi suy ngẫm xem bản thân có nên tiếp tục quyến rũ anh nữa hay không. Chuyện vừa rồi hiển nhiên không phải tai nạn, nhưng hắn không chắc Tống Thính làm thế là vì chấp nhận sự quyến rũ của hắn, hay đơn thuần chỉ vì anh là đàn ông, mang bản tính xấu xa của đàn ông là cứ hễ thấy bot là muốn lao vào.
+Trong khoảng thời gian Tống Thính đi lấy thuốc, Tống Biệt ngồi suy ngẫm xem bản thân có nên tiếp tục quyến rũ cậu nữa hay không. Chuyện vừa rồi hiển nhiên không phải tai nạn, nhưng hắn không chắc Tống Thính làm thế là vì chấp nhận sự quyến rũ của hắn, hay đơn thuần chỉ vì cậu là đàn ông, mang bản tính xấu xa của đàn ông là cứ hễ thấy bot là muốn lao vào.
 
-Tống Thính cầm tuýp thuốc mỡ chạy trở về, bế Tống Biệt từ xe lăn lên mép giường, anh ngồi xuống bên cạnh nặn thuốc ra đầu tăm bông trước. Đối với một người mong manh như đồ sứ tựa anh Biệt, chuyện gì cũng phải cẩn thận tỉ mỉ; anh cầm tăm bông bôi nhẹ lên khóe miệng Tống Biệt.
+Tống Thính cầm tuýp thuốc mỡ chạy trở về, bế Tống Biệt từ xe lăn lên mép giường, cậu ngồi xuống bên cạnh nặn thuốc ra đầu tăm bông trước. Đối với một người mong manh như đồ sứ tựa anh Biệt, chuyện gì cũng phải cẩn thận tỉ mỉ; cậu cầm tăm bông bôi nhẹ lên khóe miệng Tống Biệt.
 
 Anh Biệt khi mới đến nhà họ Tống là một đứa trẻ cao lớn hơn hẳn bạn bè cùng trang lứa, hồi đó hắn khỏe mạnh biết bao; thế mà lúc này trước mặt Tống Thính chỉ còn lại một người đàn ông hai mươi tám tuổi u ám và gầy guộc.
 
@@ -62,7 +62,7 @@ Trai tân.
 
 Đầu tăm bông chạm lên vết nứt nơi khóe miệng, Tống Thính ngước mắt nhìn Tống Biệt; khoảng cách quá gần khiến hàng mi của cả hai gần như chạm vào nhau.
 
-“Đau không?” anh hỏi.
+“Đau không?” cậu hỏi.
 
 Hai chữ “không đau” xoay một vòng nơi đầu môi Tống Biệt rồi biến thành một tiếng nũng nịu: “Đau.”
 
@@ -78,7 +78,7 @@ Lớp thuốc mỡ màu trắng được tán đều trên vết nứt đỏ tư
 
 Đôi bàn tay đặt trên đùi của Tống Biệt lộ rõ vẻ căng thẳng và ngượng ngùng đến xoắn xuýt vào nhau: “Chắc là—— thổi thổi một chút sẽ hết đau.”
 
-Nói xong hắn chẳng dám nhìn Tống Thính nữa, cụp mắt xuống. Dù hắn cố ý quyến rũ Tống Thính nhưng nhịp tim lại loạn nhịp không ra thể thống gì. Tống Thính là một người đàn ông hoàn mỹ: anh ưu tú, khỏe mạnh, cao ráo; giá như bản thân không phải kẻ tàn phế, có lẽ hắn cũng sẽ trở thành một người đàn ông như vậy, còn lúc này chính mình lại đang dùng tâm tư và thủ đoạn ti tiện để tranh giành sự chú ý, trái tim và tình yêu của một người đàn ông hoàn mỹ đến thế.
+Nói xong hắn chẳng dám nhìn Tống Thính nữa, cụp mắt xuống. Dù hắn cố ý quyến rũ Tống Thính nhưng nhịp tim lại loạn nhịp không ra thể thống gì. Tống Thính là một người đàn ông hoàn mỹ: cậu ưu tú, khỏe mạnh, cao ráo; giá như bản thân không phải kẻ tàn phế, có lẽ hắn cũng sẽ trở thành một người đàn ông như vậy, còn lúc này chính mình lại đang dùng tâm tư và thủ đoạn ti tiện để tranh giành sự chú ý, trái tim và tình yêu của một người đàn ông hoàn mỹ đến thế.
 
 Hắn xứng sao?
 
@@ -86,15 +86,15 @@ Bỗng nhiên luồng hơi nóng bỏng khẽ phả tới cắt ngang dòng suy 
 
 Môi Tống Thính hơi chúm lại nhẹ nhàng thổi khí lên khóe miệng Tống Biệt, đôi mắt màu trà nhạt tràn ngập cảm giác xâm lược nhìn chằm chằm vào hắn.
 
-Anh nhịn!
+Cậu nhịn!
 
-Anh phải đứng trên đỉnh cao đạo đức trong mối quan hệ này, sau này nếu Tống Biệt dám rời bỏ anh, anh mới có thể đường đường chính chính mà tóm chặt lấy hắn.
+Cậu phải đứng trên đỉnh cao đạo đức trong mối quan hệ này, sau này nếu Tống Biệt dám rời bỏ cậu, cậu mới có thể đường đường chính chính mà tóm chặt lấy hắn.
 
 ‘Rõ ràng là anh quyến rũ em! Anh dựa vào đâu mà rời bỏ em! Hửm? Tống Biệt! Em đối xử với anh còn chưa đủ tốt sao! Bao nhiêu năm nay là ai chăm sóc anh! Sao anh có thể lừa dối tình cảm của em! Làm tổn thương em!’
 
 ‘Thế nên em nhốt anh lại, giam cầm anh, cưỡng ép anh đều là do anh nợ em, đều là thứ anh đáng phải chịu.’
 
-Tống Thính đặt bàn tay còn lại lên đôi chân mất hết tri giác của Tống Biệt; nhưng Tống Biệt căn bản cũng chẳng có cách nào rời khỏi anh, hắn vốn đã đang bị anh nuôi nhốt, mà đôi chân của hắn thì không thể đưa hắn chạy thoát khỏi chiếc lồng giam này, chạy thoát khỏi bên cạnh anh.
+Tống Thính đặt bàn tay còn lại lên đôi chân mất hết tri giác của Tống Biệt; nhưng Tống Biệt căn bản cũng chẳng có cách nào rời khỏi cậu, hắn vốn đã đang bị cậu nuôi nhốt, mà đôi chân của hắn thì không thể đưa hắn chạy thoát khỏi chiếc lồng giam này, chạy thoát khỏi bên cạnh cậu.
 
 Bôi thuốc xong xuôi.
 
@@ -112,15 +112,15 @@ Tống Thính chưa từng ngờ anh Biệt của mình lại biết diễn kị
 
 Tống Thính bị cù đến co rúm người lại, nhịn không được bật cười thành tiếng, né tới né lui trơn tuột như sợi miến bản to giảo hoạt, liên tục van xin gọi hai tiếng anh Biệt.
 
-Tống Biệt không buông tha cho anh, sắc mặt dần thay đổi; những ngón tay đang chọc lét duỗi thẳng ra giống như đang vuốt ve, hơn nữa còn là kiểu vuốt ve yêu thích không nỡ rời tay.
+Tống Biệt không buông tha cho cậu, sắc mặt dần thay đổi; những ngón tay đang chọc lét duỗi thẳng ra giống như đang vuốt ve, hơn nữa còn là kiểu vuốt ve yêu thích không nỡ rời tay.
 
-Tiếng cười của Tống Thính im bặt, ánh mắt sắc lạnh lại như một con mãnh thú lao tới đè sập Tống Biệt xuống giường. Người đàn ông bị bờ vai rộng lớn của anh che khuất hoàn toàn, ngã vào vùng bóng tối do anh phủ xuống, bị anh bá chiếm; muốn nhìn thấy ánh sáng cũng phải đợi anh rộng lòng từ bi nhường đường mới được.
+Tiếng cười của Tống Thính im bặt, ánh mắt sắc lạnh lại như một con mãnh thú lao tới đè sập Tống Biệt xuống giường. Người đàn ông bị bờ vai rộng lớn của cậu che khuất hoàn toàn, ngã vào vùng bóng tối do cậu phủ xuống, bị cậu bá chiếm; muốn nhìn thấy ánh sáng cũng phải đợi cậu rộng lòng từ bi nhường đường mới được.
 
-Nhưng thế giới của Tống Biệt sớm đã chẳng còn ánh sáng, hắn từ lâu đã bén rễ thậm chí mục rữa trong bóng tối; giờ đây anh muốn kéo Tống Biệt cùng sa xuống, cùng thối rữa chung một chỗ với mình.
+Nhưng thế giới của Tống Biệt sớm đã chẳng còn ánh sáng, hắn từ lâu đã bén rễ thậm chí mục rữa trong bóng tối; giờ đây cậu muốn kéo Tống Biệt cùng sa xuống, cùng thối rữa chung một chỗ với mình.
 
 Tống Biệt hoàn hồn, bàn tay hệt như bị bỏng mà rụt lại.
 
-Lòng bàn tay Tống Thính chống bên cạnh đầu Tống Biệt, bất cứ lúc nào cũng có thể tóm gọn lấy hắn. Anh biết rõ còn cố hỏi: “Anh Biệt, anh đang sờ gì thế?”
+Lòng bàn tay Tống Thính chống bên cạnh đầu Tống Biệt, bất cứ lúc nào cũng có thể tóm gọn lấy hắn. Cậu biết rõ còn cố hỏi: “Anh Biệt, anh đang sờ gì thế?”
 
 Tống Biệt đương nhiên không thể nói thật, chẳng lẽ lại bảo mình quyến rũ người ta không thành mà trái lại bị thân thể tuyệt mỹ của Tống Thính làm cho thất thần? Thế chẳng khác nào dê tự nộp mình vào miệng hổ, hắn vẫn rất tự biết lượng sức.
 
@@ -128,9 +128,9 @@ Sắc mặt hắn tối sầm xuống: “Chỉ là thấy cơ thể em rất kh
 
 Đây chính là lá bài tẩy của hắn; chỉ cần hắn lôi chuyện bản thân tàn phế ra nói, Tống Thính dù có phải hái sao trên trời cũng hái xuống cho hắn.
 
-Bầu không khí mập mờ vừa rồi tan biến sạch sành sanh, trong mắt Tống Thính chỉ còn lại nỗi xót xa. Anh nhấc đôi chân Tống Biệt từ mép giường lên rồi ôm chặt lấy hắn: “Anh Biệt, em chính là đôi chân của anh.”
+Bầu không khí mập mờ vừa rồi tan biến sạch sành sanh, trong mắt Tống Thính chỉ còn lại nỗi xót xa. Cậu nhấc đôi chân Tống Biệt từ mép giường lên rồi ôm chặt lấy hắn: “Anh Biệt, em chính là đôi chân của anh.”
 
-Nói đoạn anh cầm lấy tay Tống Biệt đặt lên đùi mình: “Anh sờ xem, đôi chân của anh rất cường tráng khỏe mạnh.”
+Nói đoạn cậu cầm lấy tay Tống Biệt đặt lên đùi mình: “Anh sờ xem, đôi chân của anh rất cường tráng khỏe mạnh.”
 
 Tống Biệt không cảm nhận được sự tồn tại của đôi chân mình; cứ thế không nhìn mà chỉ dựa vào xúc giác thì thật sự sẽ ngỡ ngàng như đây chính là chân của hắn, cơ bắp chẳng hề teo tóp, tràn đầy đàn hồi, có thể đưa hắn đi bất cứ nơi đâu.
 
@@ -142,7 +142,7 @@ Tống Biệt giả vờ bất ngờ luống cuống buông tay ra: “Xin lỗi
 
 Đèn tắt.
 
-Cả hai người nhắm mắt nhưng chẳng ai ngủ nổi. Tống Thính thì hưng phấn đến mất ngủ, anh tràn đầy mong đợi vào những ngày sắp tới, không biết anh Biệt còn định quyến rũ anh bằng cách nào nữa đây?
+Cả hai người nhắm mắt nhưng chẳng ai ngủ nổi. Tống Thính thì hưng phấn đến mất ngủ, cậu tràn đầy mong đợi vào những ngày sắp tới, không biết anh Biệt còn định quyến rũ cậu bằng cách nào nữa đây?
 
 Tống Biệt chưa ngủ được là vì lo âu đến mất ngủ: lỡ như Tống Thính có ngủ với hắn xong cũng không muốn chịu trách nhiệm thì sao? Lỡ như chú Tống cưỡng ép chia rẽ bọn họ thì phải làm thế nào?
 
@@ -150,7 +150,7 @@ Phải giải quyết vấn đề từ tận gốc rễ; làm sao mới có th�
 
 Ngoại hình, gia thế, học vấn, năng lực, tuổi tác, vóc dáng—Tống Thính không có một điểm nào để trừ điểm cả.
 
-Nửa tiếng sau, bàn tay đặt trên ngực của Tống Biệt bỗng siết chặt: vậy nếu như anh không thể sinh con thì sao?
+Nửa tiếng sau, bàn tay đặt trên ngực của Tống Biệt bỗng siết chặt: vậy nếu như cậu không thể sinh con thì sao?
 
 Nhịp tim Tống Biệt lại bắt đầu tăng tốc, hắn quay sang nhìn người bên cạnh; trong bóng tối, đôi mắt ấy sáng rực đến đáng sợ.
 
@@ -158,7 +158,7 @@ Nhịp tim Tống Biệt lại bắt đầu tăng tốc, hắn quay sang nhìn n
 
 Tống Thính kết thúc cuộc họp trở về văn phòng, vừa đi về phía bàn làm việc vừa kéo lỏng cà vạt; ngán nhất là họp hành với đám lão già kia, kẻ nào kẻ nấy chỉ biết ngồi chỉ trỏ giang sơn.
 
-Anh vừa ngồi xuống, trợ lý liền mang một tách cà phê vào.
+Cậu vừa ngồi xuống, trợ lý liền mang một tách cà phê vào.
 
 Tống Thính vừa uống cà phê vừa mở ứng dụng camera giám sát trên điện thoại, tìm thấy Tống Biệt giữa từng khung màn hình nhỏ.
 
@@ -168,7 +168,7 @@ Phóng to màn hình phòng ngủ lên, liền thấy Tống Biệt đang nhíu 
 
 Tống Thính rút thêm một chiếc điện thoại khác từ ngăn kéo bàn làm việc ra, nhấn mở ứng dụng duy nhất trên màn hình.
 
-Đôi mắt anh nheo lại.
+Đôi mắt cậu nheo lại.
 
 【Tôi muốn mua loại thuốc khiến đàn ông không thể sinh con.】
 

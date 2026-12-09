@@ -17,7 +17,7 @@
 - **Thụ:** Tra Alpha — Kiêu ngạo, độc đoán, cuối cùng bị vệ sĩ của chính mình áp đảo. Ngôi 3: **hắn / gã Alpha**.
 
 ### 🌟 Đơn nguyên 2: Tàn tật xe lăn công x Điên cuồng nhạy cảm tra công thụ
-- **Công:** **Tống Thính (宋听)** — Người vì cứu Tống Biệt mà bị thọt chân phải ngồi xe lăn (không lùn, không yếu). Tiếp nhận nhiệm vụ hệ thống để giáo huấn lại Tống Biệt. Ngôi 3: **anh**.
+- **Công:** **Tống Thính (宋听)** — Người vì cứu Tống Biệt mà bị thọt chân phải ngồi xe lăn (không lùn, không yếu). Tiếp nhận nhiệm vụ hệ thống để giáo huấn lại Tống Biệt. Ngôi 3: **cậu**.
 - **Thụ:** **Tống Biệt (宋别)** — Tra công tính cách điên cuồng, nhạy cảm, thích theo dõi kiểm soát đối phương. Sau khi bị Tống Thính nắm thóp, cứ mỗi lần chuông báo thức reo là phải lập tức báo cáo không dám chậm một giây. Ngôi 3: **cậu ta / hắn**.
 
 ### 🌟 Đơn nguyên 3: Giả S đè tra công

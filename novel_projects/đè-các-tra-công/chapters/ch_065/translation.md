@@ -4,19 +4,19 @@ Tiếng lốp xe ma sát trên mặt đường vang lên chói tai, chiếc xe d
 
 Đây cũng là một trong những lý do khiến Tống Thính dám quăng ra quả bom này.
 
-Anh tiếp tục nghịch ngợm những ngón tay đỏ ửng như sắp nhỏ máu trong lòng bàn tay mình, chỉ là lúc này các ngón tay ấy hơi cứng đờ. Anh đang tự hỏi lúc này ngực của Tống Biệt có cảm giác gì? Cơ thể hắn liệu có nhớ lại cảm giác căng trướng ngày hôm đó không?
+Cậu tiếp tục nghịch ngợm những ngón tay đỏ ửng như sắp nhỏ máu trong lòng bàn tay mình, chỉ là lúc này các ngón tay ấy hơi cứng đờ. Cậu đang tự hỏi lúc này ngực của Tống Biệt có cảm giác gì? Cơ thể hắn liệu có nhớ lại cảm giác căng trướng ngày hôm đó không?
 
 Câu trả lời là có.
 
-Ngay sau khi nghe anh nhắc tới, bầu ngực bên dưới lớp áo cổ lọ mỏng màu đen của Tống Biệt bỗng chốc căng tức và ngứa ngáy lạ thường. Trước kia hắn cứ tưởng là dị ứng rượu nên chẳng bận tâm, giờ biết được sự thật rồi thì cảm thấy từng luồng khí luân chuyển qua lồng ngực đều nóng rực như thiêu đốt.
+Ngay sau khi nghe cậu nhắc tới, bầu ngực bên dưới lớp áo cổ lọ mỏng màu đen của Tống Biệt bỗng chốc căng tức và ngứa ngáy lạ thường. Trước kia hắn cứ tưởng là dị ứng rượu nên chẳng bận tâm, giờ biết được sự thật rồi thì cảm thấy từng luồng khí luân chuyển qua lồng ngực đều nóng rực như thiêu đốt.
 
 Bàn tay đang nắm vô lăng càng siết chặt hơn, cố nén không đưa tay lên gãi một cái để giải quyết cơn ngứa chết tiệt bất ngờ ập tới này.
 
-So với chuyện đó, hắn càng phải xử lý cái tên Tống Thính này trước. Tuy hắn thích Tống Thính, nhưng hễ nghĩ tới chuyện anh nhân lúc mình uống say ngủ mất mà làm ra loại chuyện này với mình……
+So với chuyện đó, hắn càng phải xử lý cái tên Tống Thính này trước. Tuy hắn thích Tống Thính, nhưng hễ nghĩ tới chuyện cậu nhân lúc mình uống say ngủ mất mà làm ra loại chuyện này với mình……
 
-Hắn không sao hiểu nổi mà liếc nhìn sang Tống Thính, bất giác tưởng tượng ra khung cảnh ấy: gương mặt thanh tú thuần khiết kia vùi trước ngực hắn, hắn còn nhớ sáng hôm sau lúc tỉnh dậy nhìn thấy chỏm đầu nhỏ của anh còn thấy anh ngoan biết bao.
+Hắn không sao hiểu nổi mà liếc nhìn sang Tống Thính, bất giác tưởng tượng ra khung cảnh ấy: gương mặt thanh tú thuần khiết kia vùi trước ngực hắn, hắn còn nhớ sáng hôm sau lúc tỉnh dậy nhìn thấy chỏm đầu nhỏ của cậu còn thấy cậu ngoan biết bao.
 
-Kết quả anh lại là——
+Kết quả cậu lại là——
 
 Ánh mắt rơi trên đôi môi nhạt màu kia, đúng là thứ gì cũng dám mút!
 
@@ -28,11 +28,11 @@ Nhiệt độ trong xe dần tăng cao, luồng khí lạnh bên ngoài càng v�
 
 Thế giới này tựa hồ chỉ còn lại hai người họ.
 
-Đầu lưỡi của Tống Thính tiếp tục phơi bày giữa không trung tự mình đùa nghịch, đôi mắt lẳng lơ câu hồn nhìn Tống Biệt. Anh rõ ràng sở hữu một gương mặt không nhiễm bụi trần nhất trên đời, thế nhưng giờ đây anh lại từ từ thu lưỡi vào rồi chu môi làm động tác mút ống hút; rõ ràng trước miệng chẳng có gì ngoài không khí mà anh vẫn mút đến say sưa thích thú, mút vô cùng ra sức.
+Đầu lưỡi của Tống Thính tiếp tục phơi bày giữa không trung tự mình đùa nghịch, đôi mắt lẳng lơ câu hồn nhìn Tống Biệt. Cậu rõ ràng sở hữu một gương mặt không nhiễm bụi trần nhất trên đời, thế nhưng giờ đây cậu lại từ từ thu lưỡi vào rồi chu môi làm động tác mút ống hút; rõ ràng trước miệng chẳng có gì ngoài không khí mà cậu vẫn mút đến say sưa thích thú, mút vô cùng ra sức.
 
 Trong khoang xe tĩnh lặng, màn trình diễn không tiếng động này khiến hơi thở của Tống Biệt dần trở nên nặng nề.
 
-Giữa ghế lái và ghế phụ có bệ điều khiển trung tâm ngăn cách, khoảng cách tính ra cũng khá xa. Trong lúc Tống Thính mải miết diễn cảnh mút không khí, Tống Biệt lại vô thức ưỡn ngực về phía anh một chút; biên độ động tác rất nhỏ, có thể nói là kín đáo, dễ bị hiểu lầm là vừa rồi hắn chỉ thở mạnh hơn chút nên lồng ngực mới phập phồng rõ rệt.
+Giữa ghế lái và ghế phụ có bệ điều khiển trung tâm ngăn cách, khoảng cách tính ra cũng khá xa. Trong lúc Tống Thính mải miết diễn cảnh mút không khí, Tống Biệt lại vô thức ưỡn ngực về phía cậu một chút; biên độ động tác rất nhỏ, có thể nói là kín đáo, dễ bị hiểu lầm là vừa rồi hắn chỉ thở mạnh hơn chút nên lồng ngực mới phập phồng rõ rệt.
 
 Thế nên Tống Thính đang tập trung biểu diễn không hề phát hiện ra.
 
@@ -42,29 +42,29 @@ Tống Thính cố tình chọn đúng thời điểm này để nói ra chuyệ
 
 Hắn chậm rãi hít một hơi rồi thở ra, khẽ nhướng mày, điều khiển chiếc xe chạy ổn định trở lại trên đường: “Anh biết rồi.”
 
-Giọng điệu hắn vô cùng thờ ơ, cứ như thể đó chẳng phải chuyện gì to tát. Tống Thính ngừng diễn, nhìn chằm chằm Tống Biệt một lát; phản ứng cố tỏ ra bình thản này thật sự khiến anh phấn khích tột độ.
+Giọng điệu hắn vô cùng thờ ơ, cứ như thể đó chẳng phải chuyện gì to tát. Tống Thính ngừng diễn, nhìn chằm chằm Tống Biệt một lát; phản ứng cố tỏ ra bình thản này thật sự khiến cậu phấn khích tột độ.
 
-Mình phải lén làm chuyện xấu đến mức nào thì hắn mới không giữ nổi bình tĩnh đây? Ngoài mặt gồng mình giữ vững rồi lén lút sụp đổ cũng thú vị lắm, anh sẽ tóm gọn hắn ngay lúc hắn sụp đổ sau lưng người khác, khóe môi khẽ nhếch lên nụ cười tinh quái đầy ý xấu.
+Mình phải lén làm chuyện xấu đến mức nào thì hắn mới không giữ nổi bình tĩnh đây? Ngoài mặt gồng mình giữ vững rồi lén lút sụp đổ cũng thú vị lắm, cậu sẽ tóm gọn hắn ngay lúc hắn sụp đổ sau lưng người khác, khóe môi khẽ nhếch lên nụ cười tinh quái đầy ý xấu.
 
 Về tới nhà cũ, Tống Thính lập tức nhận ra điểm bất thường: đám người làm đều không có mặt, cả tòa biệt thự trống hoác chỉ có đèn đóm vẫn bật sáng trưng.
 
-Anh được Tống Biệt đẩy vào trong biệt thự, bánh xe lăn chạy về phía trước dường như còn vọng lại tiếng vang. Trước khi giông bão ập tới thường có khởi đầu tĩnh lặng nhất. Bước vào phòng khách, Tống Thính liếc mắt một cái liền trông thấy trên bàn trà đặt một lọ thuốc, một tờ giấy viết chữ cùng một bản báo cáo xét nghiệm.
+Cậu được Tống Biệt đẩy vào trong biệt thự, bánh xe lăn chạy về phía trước dường như còn vọng lại tiếng vang. Trước khi giông bão ập tới thường có khởi đầu tĩnh lặng nhất. Bước vào phòng khách, Tống Thính liếc mắt một cái liền trông thấy trên bàn trà đặt một lọ thuốc, một tờ giấy viết chữ cùng một bản báo cáo xét nghiệm.
 
 Đặt ở đó hệt như vật chứng.
 
-Anh nhìn chằm chằm lọ thuốc kia một lát, bên tai vang lên tiếng Tống Biệt chào ba anh. Ba anh chẳng đáp lời mà chỉ nhìn chằm chằm anh bằng đôi mắt vằn đầy tia máu, sắc lạnh và âm u.
+Cậu nhìn chằm chằm lọ thuốc kia một lát, bên tai vang lên tiếng Tống Biệt chào ba cậu. Ba cậu chẳng đáp lời mà chỉ nhìn chằm chằm cậu bằng đôi mắt vằn đầy tia máu, sắc lạnh và âm u.
 
 “Ba.”
 
-Anh cứ coi như mình chẳng nhìn ra điều gì. Anh thật sự không ngờ Tống Biệt lại nói chuyện này cho ba anh biết; suốt dọc đường anh nghĩ đủ mọi khả năng nhưng chưa từng nghĩ tới hướng này, bởi một khi để ba anh biết chuyện này thì e rằng ông sẽ đoạn tuyệt quan hệ cha con với anh. Xem ra 2% cổ phần kia thật sự khiến Tống Biệt phát điên đến mức bất chấp tất cả.
+Cậu cứ coi như mình chẳng nhìn ra điều gì. Cậu thật sự không ngờ Tống Biệt lại nói chuyện này cho ba cậu biết; suốt dọc đường cậu nghĩ đủ mọi khả năng nhưng chưa từng nghĩ tới hướng này, bởi một khi để ba cậu biết chuyện này thì e rằng ông sẽ đoạn tuyệt quan hệ cha con với cậu. Xem ra 2% cổ phần kia thật sự khiến Tống Biệt phát điên đến mức bất chấp tất cả.
 
 Tống Cửu Bình dò xét nhìn đứa con trai quý hóa của mình. Cho dù từng món chứng cứ đã bày ra rành rành trước mắt, ông vẫn không tài nào tin nổi Tống Thính lại dám làm ra chuyện như thế với mình!
 
-Việc phát hiện ra chuyện này cũng là một sự tình cờ. Tuy hai người họ đã dọn ra ngoài sống nhưng phòng của họ vẫn luôn được giữ nguyên, hằng ngày đều có người vào quét dọn. Người giúp việc mới tới khi dọn phòng Tống Thính vô tình làm rơi một chiếc hộp trên giá sách của anh, va hỏng mất ổ khóa nên đồ bên trong rơi hết ra ngoài.
+Việc phát hiện ra chuyện này cũng là một sự tình cờ. Tuy hai người họ đã dọn ra ngoài sống nhưng phòng của họ vẫn luôn được giữ nguyên, hằng ngày đều có người vào quét dọn. Người giúp việc mới tới khi dọn phòng Tống Thính vô tình làm rơi một chiếc hộp trên giá sách của cậu, va hỏng mất ổ khóa nên đồ bên trong rơi hết ra ngoài.
 
 Tống Thính: “Một ly nước chanh mật ong.”
 
-Người làm không có ở đây, nghe anh nói vậy, Tống Biệt liền đi về phía quầy pha chế. Trước khi rời đi, hắn còn hỏi Tống Cửu Bình một câu: “Chú Tống, chú có muốn uống gì không ạ?”
+Người làm không có ở đây, nghe cậu nói vậy, Tống Biệt liền đi về phía quầy pha chế. Trước khi rời đi, hắn còn hỏi Tống Cửu Bình một câu: “Chú Tống, chú có muốn uống gì không ạ?”
 
 Tống Cửu Bình nhìn sang Tống Biệt, không rõ chuyện này hắn có biết hay không? Nếu biết thì biết đến mức nào?
 
@@ -76,9 +76,9 @@ Tống Cửu Bình quả thực cần uống chút gì đó. Từ lúc biết ch
 
 Tống Biệt đi chuẩn bị đồ uống, trước lúc xoay người còn liếc nhìn Tống Thính một cái. Tống Thính cũng hơi ngẩng đầu, trên mặt nở nụ cười dịu dàng nhìn hắn.
 
-Bước chân rời đi của hắn khựng lại. Tống Thính nhìn thấy mấy thứ trên bàn hẳn đã biết xảy ra chuyện gì; tuy anh không biết hắn đã nắm thóp chuyện này từ lâu, nhưng chắc chắn anh cũng đoán được tình cảnh hiện tại là do hắn giở trò.
+Bước chân rời đi của hắn khựng lại. Tống Thính nhìn thấy mấy thứ trên bàn hẳn đã biết xảy ra chuyện gì; tuy cậu không biết hắn đã nắm thóp chuyện này từ lâu, nhưng chắc chắn cậu cũng đoán được tình cảnh hiện tại là do hắn giở trò.
 
-Vậy mà anh vẫn cười với hắn.
+Vậy mà cậu vẫn cười với hắn.
 
 Tống Biệt gần như bỏ chạy bán sống bán chết vì sự ti tiện của chính mình. Đúng lúc tới quầy nước thì nhận được tin nhắn của Tống Thính.
 
@@ -88,7 +88,7 @@ Tống Biệt gần như bỏ chạy bán sống bán chết vì sự ti tiện 
 
 “Thứ này con có nhận ra không?” Tống Cửu Bình cầm lọ thuốc kia nhích lên phía trước, các ngón tay dùng sức mạnh đến mức sắp bóp nát cả vỏ lọ. Chính thứ thuốc này đã hại ông không thể sinh con nữa, mà khả năng rất lớn là do chính con trai ông hạ thuốc ông.
 
-Ông nhìn chằm chằm Tống Thính, chỉ cần câu trả lời của anh……
+Ông nhìn chằm chằm Tống Thính, chỉ cần câu trả lời của cậu……
 
 Tống Thính đặt điện thoại xuống, thậm chí chẳng thèm cầm lọ thuốc lên xem viên thuốc bên trong: “Nhận ra ạ.”
 
@@ -114,17 +114,17 @@ Hai người họ ở đây hất nước bẩn qua lại cho nhau, khiến Tố
 
 Tống Thính đón lấy tờ giấy đó, bên trên viết: Ba chê con là một kẻ tàn phế, con ghét ba rồi, không! Con hận ông ấy! Ông ấy còn muốn kết hôn với người khác để sinh con, nếu ông ấy có đứa con mới chắc chắn sẽ bỏ rơi con, giá như ông ấy vĩnh viễn không sinh nổi con nữa thì tốt biết mấy.
 
-Cả tờ giấy câu đông câu tây viết lộn xộn chẳng ra hàng lối, nhưng đại ý chính là như vậy. Quả thực đây là thứ anh viết; trong quãng ngày u tối mù mịt ấy, viết nhật ký là lối thoát cho linh hồn anh, giúp anh có thể thở nổi một hơi sau khi trút hết những dòng này xuống giấy.
+Cả tờ giấy câu đông câu tây viết lộn xộn chẳng ra hàng lối, nhưng đại ý chính là như vậy. Quả thực đây là thứ cậu viết; trong quãng ngày u tối mù mịt ấy, viết nhật ký là lối thoát cho linh hồn cậu, giúp cậu có thể thở nổi một hơi sau khi trút hết những dòng này xuống giấy.
 
-Sắc mặt anh dần tái nhợt, bàn tay cầm tờ nhật ký khẽ run rẩy. Đôi mắt nhanh chóng ngấn lệ ngơ ngác nhìn về phía Tống Biệt, đầy vẻ nghi hoặc khó hiểu: “Tờ này chẳng phải được anh cất đi rồi sao, sao lại ở chỗ ba em thế này?”
+Sắc mặt cậu dần tái nhợt, bàn tay cầm tờ nhật ký khẽ run rẩy. Đôi mắt nhanh chóng ngấn lệ ngơ ngác nhìn về phía Tống Biệt, đầy vẻ nghi hoặc khó hiểu: “Tờ này chẳng phải được anh cất đi rồi sao, sao lại ở chỗ ba em thế này?”
 
-Bộ dạng đáng thương của anh khiến lời phản bác nơi đầu môi Tống Biệt nghẹn lại chẳng thốt ra nổi.
+Bộ dạng đáng thương của cậu khiến lời phản bác nơi đầu môi Tống Biệt nghẹn lại chẳng thốt ra nổi.
 
 Tống Thính hổ thẹn cúi gằm đầu xuống: “Lúc ấy con sợ lắm, con sợ ba không cần con nữa. Con không còn mẹ rồi, ngay cả đôi chân cũng tàn phế, ba ơi, lúc đó con chỉ còn mỗi mình ba là người thân thôi……”
 
-Anh nước mắt giàn giụa ngước nhìn Tống Cửu Bình: “Ánh mắt ba nhìn con hồi đó tràn đầy thất vọng, con sắp phát điên, chính vì phát điên nên con mới viết ra những lời này.”
+Cậu nước mắt giàn giụa ngước nhìn Tống Cửu Bình: “Ánh mắt ba nhìn con hồi đó tràn đầy thất vọng, con sắp phát điên, chính vì phát điên nên con mới viết ra những lời này.”
 
-Lời khóc lóc kể lể của anh khiến cơn giận của Tống Cửu Bình dịu xuống đôi chút, hiếm hoi lắm trong mấy năm nay ông mới lộ ra vẻ xót xa với Tống Thính, gần như theo bản năng lên tiếng thanh minh cho mình: “Ba không hề thất vọng về con, lúc đó là ba thấy có lỗi với con nên không dám đối mặt với con.”
+Lời khóc lóc kể lể của cậu khiến cơn giận của Tống Cửu Bình dịu xuống đôi chút, hiếm hoi lắm trong mấy năm nay ông mới lộ ra vẻ xót xa với Tống Thính, gần như theo bản năng lên tiếng thanh minh cho mình: “Ba không hề thất vọng về con, lúc đó là ba thấy có lỗi với con nên không dám đối mặt với con.”
 
 Dẫu sự chán ghét của ông đối với Tống Thính là sự thật cả hai đều ngầm hiểu rõ trong lòng, nhưng Tống Cửu Bình luôn tự nhận mình là một người cha đạt chuẩn tuyệt đối không cho phép chuyện đó bị phơi bày ra ngoài ánh sáng.
 
@@ -144,7 +144,7 @@ Tống Thính ôm mặt khóc nức nở: “Nhưng sau này con đã tự hòa 
 
 “Ba ơi, con xin lỗi, ba tha thứ cho con của lúc đó đi……”
 
-Các ngón tay đang che mặt của anh hơi tách ra một khe hở; nhân lúc Tống Cửu Bình đang trừng mắt nhìn chằm chằm Tống Biệt, anh tinh nghịch nháy mắt với Tống Biệt một cái.
+Các ngón tay đang che mặt của cậu hơi tách ra một khe hở; nhân lúc Tống Cửu Bình đang trừng mắt nhìn chằm chằm Tống Biệt, cậu tinh nghịch nháy mắt với Tống Biệt một cái.
 
 Tiếp theo đến lượt anh diễn rồi đấy.
 
