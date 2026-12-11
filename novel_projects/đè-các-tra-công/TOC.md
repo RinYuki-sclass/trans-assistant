@@ -27,26 +27,26 @@
 | 21 | 第21章 第 21 章:本性暴露（加更） | 101 | Chờ dịch (RAW) |
 | 22 | 第22章 第 22 章:證明你喜歡我 | 189 | Chờ dịch (RAW) |
 | 23 | 第23章 第 23 章:糟糕，是心動啊~ | 149 | Chờ dịch (RAW) |
-| 24 | 第24章 第 24 章:你也喜歡我一點點好不好 | 121 | Chờ dịch (RAW) |
-| 25 | 第25章 第 25 章:大事很妙 | 115 | Chờ dịch (RAW) |
-| 26 | 第26章 第 26 章:還不夠 | 137 | Chờ dịch (RAW) |
-| 27 | 第27章 第 27 章:任務完成 | 257 | Chờ dịch (RAW) |
-| 28 | 第28章 第 28 章:回家 | 102 | Chờ dịch (RAW) |
-| 29 | 第29章 第 29 章:你有沒有對象？ | 158 | Chờ dịch (RAW) |
-| 30 | 第30章 第 30 章:見面 | 112 | Chờ dịch (RAW) |
-| 31 | 第31章 第 31 章:打情罵俏 | 153 | Chờ dịch (RAW) |
-| 32 | 第32章 第 32 章:我贏了他也沒有輸 | 151 | Chờ dịch (RAW) |
-| 33 | 第33章 第 33 章: 薛懷瑾的尾巴都要翹到了天上去。 蕭回被他将了 | 136 | Chờ dịch (RAW) |
-| 34 | 第34章 第 34 章:還是看薛懷瑾演戲有意思 | 108 | Chờ dịch (RAW) |
-| 35 | 第35章 第 35 章:告白 | 172 | Chờ dịch (RAW) |
-| 36 | 第36章 第 36 章:确認戀愛關系 | 98 | Chờ dịch (RAW) |
-| 37 | 第37章 第 37 章:先檢查下有沒有懷孕 | 172 | Chờ dịch (RAW) |
-| 38 | 第38章 第 38 章:要當爸爸媽媽了 | 141 | Chờ dịch (RAW) |
-| 39 | 第39章 第 39 章:這個月份可以了 | 114 | Chờ dịch (RAW) |
-| 40 | 第40章 第 40 章:婚禮（完結） | 242 | Chờ dịch (RAW) |
-| 41 | 第41章 番外:竹馬if線（1） | 91 | Chờ dịch (RAW) |
-| 42 | 第42章 番外:竹馬if線（完） | 81 | Chờ dịch (RAW) |
-| 43 | 第43章 番外:接正文海島蜜月篇 | 84 | Chờ dịch (RAW) |
+| 24 | Chương 24: Em cũng thích anh một chút đi được không | 121 | Đã dịch (QC Passed) |
+| 25 | Chương 25: Đại sự rất ổn | 115 | Đã dịch (QC Passed) |
+| 26 | Chương 26: Vẫn chưa đủ | 137 | Đã dịch (QC Passed) |
+| 27 | Chương 27: Nhiệm vụ hoàn thành | 257 | Đã dịch (QC Passed) |
+| 28 | Chương 28: Về nhà | 102 | Đã dịch (QC Passed) |
+| 29 | Chương 29: Cậu có người yêu chưa? | 158 | Đã dịch (QC Passed) |
+| 30 | Chương 30: Gặp mặt | 112 | Đã dịch (QC Passed) |
+| 31 | Chương 31: Đưa đẩy tình cảm | 153 | Đã dịch (QC Passed) |
+| 32 | Chương 32: Tôi thắng rồi, cậu ta cũng chẳng thua | 151 | Đã dịch (QC Passed) |
+| 33 | Chương 33: Đuôi của Tiết Hoài Cẩn sắp vểnh lên tận trời | 136 | Đã dịch (QC Passed) |
+| 34 | Chương 34: Vẫn là xem Tiết Hoài Cẩn diễn kịch thú vị nhất | 108 | Đã dịch (QC Passed) |
+| 35 | Chương 35: Tỏ tình | 172 | Đã dịch (QC Passed) |
+| 36 | Chương 36: Xác nhận quan hệ yêu đương | 98 | Đã dịch (QC Passed) |
+| 37 | Chương 37: Kiểm tra trước xem có mang thai không | 172 | Đã dịch (QC Passed) |
+| 38 | Chương 38: Sắp làm cha mẹ rồi | 141 | Đã dịch (QC Passed) |
+| 39 | Chương 39: Số tháng này được rồi | 114 | Đã dịch (QC Passed) |
+| 40 | Chương 40: Hôn lễ (Hoàn chính văn) | 242 | Đã dịch (QC Passed) |
+| 41 | Chương 41: Ngoại truyện: Trúc mã IF (1) | 91 | Đã dịch (QC Passed) |
+| 42 | Chương 42: Ngoại truyện: Trúc mã IF (Hoàn) | 81 | Đã dịch (QC Passed) |
+| 43 | Chương 43: Ngoại truyện: Tuần trăng mật hải đảo | 84 | Đã dịch (QC Passed) |
 | 44 | Chương 44: Chuông báo thức reo lúc 7 giờ 30 phút. Tống Thính lại vùi đầu vào ... | 144 | Đã dịch (QC Passed) |
 | 45 | Chương 45: Bong Bóng: 【Oa, quỳ thật rồi kìa, ngoan thế.】 Bàn tay đặt trên đầu... | 117 | Đã dịch (QC Passed) |
 | 46 | Chương 46: Hai người ăn tối xong ngồi thêm một lát liền chuẩn bị về, Dư Điềm ... | 101 | Đã dịch (QC Passed) |
