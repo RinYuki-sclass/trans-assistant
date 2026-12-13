@@ -22,7 +22,7 @@ Trong văn phòng, Tống Thính vừa nghe báo cáo vừa nhìn bóng dáng l�
 
 Báo cáo của thư ký khựng lại một giây, liếc nhìn Tống Thính một cái rồi tiếp tục, trong lòng thầm lẩm bẩm một câu: tâm trạng sếp hôm nay hình như rất tốt.
 
-Có kịch hay để xem nên tâm trạng Tống Thính quả thật không tệ; anh đâu có biết anh Biệt của mình từ bao giờ lại thích món đồ đáng yêu như thú bông thế này. Tiếc thay, anh Biệt của anh chỉ biết trong nhà có camera giám sát chứ hoàn toàn không hay biết điện thoại của mình cũng đang bị anh theo dõi.
+Có kịch hay để xem nên tâm trạng Tống Thính quả thật không tệ; cậu đâu có biết anh Biệt của mình từ bao giờ lại thích món đồ đáng yêu như thú bông thế này. Tiếc thay, anh Biệt của cậu chỉ biết trong nhà có camera giám sát chứ hoàn toàn không hay biết điện thoại của mình cũng đang bị cậu theo dõi.
 
 Tống Biệt đặt con thú bông vào giữa hai chiếc gối. Đến trưa hắn quay lại giường ngủ trưa, ngủ được một lát liền ôm con thú bông vào lòng, lát sau nữa lại như thấy ánh sáng hơi chói mắt nên kéo chăn trùm kín cả người lại.
 
@@ -34,15 +34,15 @@ Tống Biệt lén lút ở trong chăn lấy lọ thuốc ngụy trang thành l
 
 Mọi thứ đã sẵn sàng, chỉ còn thiếu bước cho Tống Thính uống chỗ thuốc này nữa.
 
-Tống Thính đặt điện thoại sang một bên, cứ như thể Tống Biệt cũng đang ở đây ngủ cùng anh vậy.
+Tống Thính đặt điện thoại sang một bên, cứ như thể Tống Biệt cũng đang ở đây ngủ cùng cậu vậy.
 
 ——
 
-Tống Thính bước xuống xe, ngước nhìn lên phòng ngủ trên tầng hai; bóng dáng mơ hồ ấy vĩnh viễn ở nguyên nơi đó. Thông thường khoảng bảy giờ tối Tống Biệt sẽ ra đứng ở vị trí ấy, nhìn mãi ra ngoài cho tới khi thấy anh về mới rời đi.
+Tống Thính bước xuống xe, ngước nhìn lên phòng ngủ trên tầng hai; bóng dáng mơ hồ ấy vĩnh viễn ở nguyên nơi đó. Thông thường khoảng bảy giờ tối Tống Biệt sẽ ra đứng ở vị trí ấy, nhìn mãi ra ngoài cho tới khi thấy cậu về mới rời đi.
 
-Anh nhếch khóe môi.
+Cậu nhếch khóe môi.
 
-Lúc đầu anh còn báo trước cho Tống Biệt biết đại khái mấy giờ mình về, sau này anh chẳng báo nữa; anh cố ý để Tống Biệt thấp thỏm bất an chờ đợi, để hắn mỗi ngày trong lúc chờ mong càng thấm thía hơn anh quan trọng với hắn nhường nào, hắn không thể rời xa anh ra sao.
+Lúc đầu cậu còn báo trước cho Tống Biệt biết đại khái mấy giờ mình về, sau này cậu chẳng báo nữa; cậu cố ý để Tống Biệt thấp thỏm bất an chờ đợi, để hắn mỗi ngày trong lúc chờ mong càng thấm thía hơn cậu quan trọng với hắn nhường nào, hắn không thể rời xa cậu ra sao.
 
 Tống Thính bước vào biệt thự, nhìn nhau mỉm cười với Tống Biệt đã xuống tầng chờ sẵn.
 
@@ -60,7 +60,7 @@ Nụ cười trên mặt quản gia Vương hiền từ ấm áp; tuy đã là T
 
 “Anh không tốt với em thì tốt với ai, mau uống đi.”
 
-Cảnh tượng trước mắt chẳng khác gì ngày thường; mọi năm cứ vào thu là Tống Biệt lại thay đổi đủ kiểu nấu đủ loại canh bổ cho Tống Thính, một nửa là thật lòng quan tâm anh, một nửa là thể hiện giá trị của bản thân để Tống Thính biết hắn đang dốc lòng đối đãi tốt với anh.
+Cảnh tượng trước mắt chẳng khác gì ngày thường; mọi năm cứ vào thu là Tống Biệt lại thay đổi đủ kiểu nấu đủ loại canh bổ cho Tống Thính, một nửa là thật lòng quan tâm cậu, một nửa là thể hiện giá trị của bản thân để Tống Thính biết hắn đang dốc lòng đối đãi tốt với cậu.
 
 Tống Biệt giữ nụ cười ôn hòa trên môi nhìn Tống Thính, trái tim đã căng thẳng đến mức đập loạn nhịp cả lên; kiếp này nợ Tống Thính thì kiếp sau hắn trả lại sau.
 
@@ -72,7 +72,7 @@ Tống Thính bưng chén trà khẽ thổi nhẹ làn hơi nóng, đưa miệng
 
 “Hơi nóng, để nguội chút rồi em uống.” Tống Thính cười tít mắt nhìn Tống Biệt; sốt ruột đến chết đi được đúng không, anh Biệt của em~
 
-“Hôm nay ở nhà anh làm những gì thế?” Anh thoải mái ngả lưng ra ghế sofa, nghiêng đầu tán gẫu với Tống Biệt. Làn hơi nóng từ chén trà trên bàn trà chậm rãi bốc lên; bột thuốc bên trong đã hòa tan hoàn toàn triệt để.
+“Hôm nay ở nhà anh làm những gì thế?” Cậu thoải mái ngả lưng ra ghế sofa, nghiêng đầu tán gẫu với Tống Biệt. Làn hơi nóng từ chén trà trên bàn trà chậm rãi bốc lên; bột thuốc bên trong đã hòa tan hoàn toàn triệt để.
 
 Làm những gì à?
 
@@ -92,9 +92,9 @@ Chén trà lại một lần nữa bị đặt xuống. Ngụm khí Tống Biệ
 
 “À phải rồi anh Biệt, bố em gửi ảnh đối tượng xem mắt cho em xem rồi, anh có muốn xem thử không?” Khóe miệng không nén nổi của Tống Thính mượn đà nói chuyện mà tự nhiên nhếch lên, thưởng thức vẻ mặt lập tức căng cứng của Tống Biệt.
 
-Anh Biệt muốn quyến rũ anh; trong đó ngoài việc muốn phát sinh quan hệ để giữ anh lại, quan trọng hơn chính là để bản thân trở thành người vô tội.
+Anh Biệt muốn quyến rũ cậu; trong đó ngoài việc muốn phát sinh quan hệ để giữ cậu lại, quan trọng hơn chính là để bản thân trở thành người vô tội.
 
-Nhưng anh sẽ không cho Tống Biệt thời gian bố trí từng bước, giăng bẫy từng chút một đâu; anh muốn dùng tốc độ nhanh nhất đánh cho hắn trở tay không kịp, khiến hắn chỉ còn duy nhất một con đường để đi.
+Nhưng cậu sẽ không cho Tống Biệt thời gian bố trí từng bước, giăng bẫy từng chút một đâu; cậu muốn dùng tốc độ nhanh nhất đánh cho hắn trở tay không kịp, khiến hắn chỉ còn duy nhất một con đường để đi.
 
 Tống Thính thong thả cầm chén trà lên: ‘Làm sao bây giờ anh Biệt ơi?’
 
@@ -108,15 +108,15 @@ Tống Thính lật tìm ảnh: “Xinh đẹp hơn em tưởng đấy.”
 
 Tống Thính: “Nhà cô ấy làm ăn chuỗi khách sạn, dạo trước vừa từ nước ngoài trở về, còn có một anh trai và một em gái.”
 
-Bố anh rất có tâm, quả thực đã cân nhắc từ mọi phương diện để chọn cho anh một người rất tốt, rất xứng đôi.
+Bố cậu rất có tâm, quả thực đã cân nhắc từ mọi phương diện để chọn cho cậu một người rất tốt, rất xứng đôi.
 
 “Về nước xong liền vào công ty gia đình làm việc, nghe nói năng lực không tồi.”
 
 Tống Biệt lắng nghe Tống Thính kể từng điều từng điều về thông tin đối phương, trái tim như bị ngâm trong nước đắng. Tống Thính đã hiểu rõ về cô ta đến thế, đợi họ gặp mặt rồi sẽ tìm hiểu tính cách của nhau; nếu hợp nhau thì họ sẽ đính hôn, kết hôn, còn bản thân hắn sẽ chẳng còn lấy một chỗ dung thân.
 
-Thế nên từ trong dòng nước đắng liền nảy sinh ác ý; nhân danh tự bảo vệ bản thân, hắn tuyệt đối không cho phép Tống Thính xem mắt thành công rồi ở bên người khác. Anh dựa vào cái gì mà bỏ mặc hắn để đi hưởng cuộc sống hạnh phúc tốt đẹp chứ? Chính anh năm xưa đã không cứu được hắn! Chính anh chăm sóc hắn tỉ mỉ từng li từng tí khiến hắn ỷ lại vào anh, không rời xa anh được!
+Thế nên từ trong dòng nước đắng liền nảy sinh ác ý; nhân danh tự bảo vệ bản thân, hắn tuyệt đối không cho phép Tống Thính xem mắt thành công rồi ở bên người khác. Cậu dựa vào cái gì mà bỏ mặc hắn để đi hưởng cuộc sống hạnh phúc tốt đẹp chứ? Chính cậu năm xưa đã không cứu được hắn! Chính cậu chăm sóc hắn tỉ mỉ từng li từng tí khiến hắn ỷ lại vào cậu, không rời xa cậu được!
 
-Anh bắt buộc phải chịu trách nhiệm với hắn đến cùng!
+Cậu bắt buộc phải chịu trách nhiệm với hắn đến cùng!
 
 “Anh Biệt thấy thế nào?”
 
@@ -124,13 +124,13 @@ Tống Biệt đè nén cảm xúc cuộn trào: “Tốt lắm, người chú T
 
 Chén trà trên bàn trà lại được nhấc lên một lần nữa, chẳng còn chút hơi nóng nào bốc ra nữa. Tống Thính lẩm bẩm một câu: “Người bố em chọn cho em đúng thật là không tệ.”
 
-Anh đưa chén trà lên bên miệng.
+Cậu đưa chén trà lên bên miệng.
 
-Tâm địa xấu xa không tính, dám hạ thuốc anh cũng không tính, những chuyện này anh đều có thể thấu hiểu và chấp nhận.
+Tâm địa xấu xa không tính, dám hạ thuốc cậu cũng không tính, những chuyện này cậu đều có thể thấu hiểu và chấp nhận.
 
 Tống Biệt lại một lần nữa nín thở chờ đợi Tống Thính uống cạn chén trà này. Chỉ cần một tháng, một tháng sau Tống Thính sẽ mất đi khả năng sinh sản; đến lúc đó... cho dù họ có kết hôn, phía nhà gái biết sự thật cũng sẽ ly hôn!
 
-Hắn sẽ nhặt Tống Thính bị ruồng bỏ trở về, sẽ an ủi anh, khuyên nhủ anh, nói cho anh biết mình sẽ mãi mãi ở bên cạnh anh. Chú Tống tuổi đã cao chắc chắn sẽ qua đời trước họ, chỉ có mình hắn mới có thể bầu bạn bên anh mãi mãi.
+Hắn sẽ nhặt Tống Thính bị ruồng bỏ trở về, sẽ an ủi cậu, khuyên nhủ cậu, nói cho cậu biết mình sẽ mãi mãi ở bên cạnh cậu. Chú Tống tuổi đã cao chắc chắn sẽ qua đời trước họ, chỉ có mình hắn mới có thể bầu bạn bên cậu mãi mãi.
 
 Lần này chén trà không bị đặt xuống; Tống Thính nhấp một ngụm nhỏ rồi quay đầu nói với Tống Biệt: “Nguội rồi uống hình như không ngon lắm thật.”
 
@@ -138,9 +138,9 @@ Lần này chén trà không bị đặt xuống; Tống Thính nhấp một ng�
 
 Tống Thính như thể bị mắng oan mà bĩu môi một cái, ngay trước khi định uống tiếp lại nói: “À đúng rồi, em chưa kể với anh nhỉ, hôm nay ở công ty có một nhân viên uống nhầm thuốc phải gọi cấp cứu 120, suýt nữa thì mất mạng.”
 
-Anh cảm khái: “Lớn từng ấy tuổi rồi mà vẫn còn uống nhầm thuốc, nhưng đúng là có một số loại thuốc không thể uống bừa bãi được.”
+Cậu cảm khái: “Lớn từng ấy tuổi rồi mà vẫn còn uống nhầm thuốc, nhưng đúng là có một số loại thuốc không thể uống bừa bãi được.”
 
-Anh nâng chén trà thong thả chuẩn bị uống ngụm thứ hai. ‘Tống Biệt, nếu anh không ngăn lại, sau này em sẽ làm nát anh.’
+Cậu nâng chén trà thong thả chuẩn bị uống ngụm thứ hai. ‘Tống Biệt, nếu anh không ngăn lại, sau này em sẽ làm nát anh.’
 
 Mồ hôi lạnh lăn dài từ trán Tống Biệt xuống; uống nhầm thuốc... suýt nữa thì chết... thấy Tống Thính sắp sửa uống cạn cả chén trà này đến nơi.
 
@@ -152,7 +152,7 @@ Một mặt vui sướng vì trong lòng anh Biệt mình quả nhiên là quan 
 
 Hắn đáng bị trừng phạt.
 
-Tống Biệt vươn tay giật lấy chén trà từ tay anh: “Nguội rồi uống mất ngon, anh sợ em uống vào lại khó chịu.”
+Tống Biệt vươn tay giật lấy chén trà từ tay cậu: “Nguội rồi uống mất ngon, anh sợ em uống vào lại khó chịu.”
 
 Loại thuốc này suy cho cùng hắn cũng chưa gửi tới cơ quan chuyên môn kiểm nghiệm bao giờ; lỡ như thật sự xảy ra chuyện gì, hắn nghĩ thôi cũng không dám nghĩ tới.
 
@@ -170,4 +170,4 @@ Tống Biệt lại đang mua thuốc.
 
 Thứ mua lần này là—— xuân dược.
 
-Yết hầu anh khẽ trượt lên xuống.
+Yết hầu cậu khẽ trượt lên xuống.

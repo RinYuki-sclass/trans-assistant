@@ -6,19 +6,19 @@ Bong Bóng: Được tổ chức của chúng tôi chọn làm công mới là n
 
 Bong Bóng: 【Mau! Giật đứt cà vạt hôn hắn đi, đè nát bông hoa nhỏ cho hắn khóc thét luôn đi.】
 
-Tống Thính suy nghĩ mất một giây mới hiểu ra Bong Bóng đang nói gì trong đầu mình, anh vừa giữ nguyên bộ dạng trừng mắt nhìn Tống Biệt vừa thong thả nói chuyện với Bong Bóng trong đầu: 【Chú ý dùng từ, đừng làm bẩn đầu óc tôi.】
+Tống Thính suy nghĩ mất một giây mới hiểu ra Bong Bóng đang nói gì trong đầu mình, cậu vừa giữ nguyên bộ dạng trừng mắt nhìn Tống Biệt vừa thong thả nói chuyện với Bong Bóng trong đầu: 【Chú ý dùng từ, đừng làm bẩn đầu óc tôi.】
 
 Tống Thính: 【Ngoài ra đính chính lại cách dùng từ của cậu chút.】
 
-Anh trừng mắt nhìn Tống Biệt đang đinh ninh chỉ cần mình trở mặt phản kháng là có thể giành chiến thắng để trở thành chủ nhân cái nhà này, trở thành chủ nhân của Tống Thính anh: 【Không phải đè cho khóc —— mà là đè cho nát bét.】
+Cậu trừng mắt nhìn Tống Biệt đang đinh ninh chỉ cần mình trở mặt phản kháng là có thể giành chiến thắng để trở thành chủ nhân cái nhà này, trở thành chủ nhân của Tống Thính cậu: 【Không phải đè cho khóc —— mà là đè cho nát bét.】
 
 Bong Bóng: !
 
 Bong Bóng: Là Bong Bóng Đại Vương tôi đây chưa đủ táo bạo, tôi xin kiểm điểm.
 
-Bong Bóng rất hài lòng với vị ký chủ biết điều này, anh chắc chắn không cần nó phải dùng mấy thủ đoạn nhỏ nhặt như Tiêu Hồi, dù nó đã kịp dùng vài chiêu, nó háo hức hỏi: 【Thế bây giờ anh định làm gì?】
+Bong Bóng rất hài lòng với vị ký chủ biết điều này, cậu chắc chắn không cần nó phải dùng mấy thủ đoạn nhỏ nhặt như Tiêu Hồi, dù nó đã kịp dùng vài chiêu, nó háo hức hỏi: 【Thế bây giờ anh định làm gì?】
 
-Tống Biệt thấy Tống Thính vẫn mang vẻ mặt không phục, chẳng sao cả, động tác vuốt ve vết hằn ngón tay của hắn càng thêm dịu dàng, bắt đầu từ bây giờ hắn sẽ khiến anh khuất phục từng chút một, khiến anh hiểu một đạo lý mà lẽ ra anh phải hiểu từ lâu, so với bố anh, so với bất kỳ ai, bản thân hắn mới là chỗ dựa của anh.
+Tống Biệt thấy Tống Thính vẫn mang vẻ mặt không phục, chẳng sao cả, động tác vuốt ve vết hằn ngón tay của hắn càng thêm dịu dàng, bắt đầu từ bây giờ hắn sẽ khiến cậu khuất phục từng chút một, khiến cậu hiểu một đạo lý mà lẽ ra cậu phải hiểu từ lâu, so với bố cậu, so với bất kỳ ai, bản thân hắn mới là chỗ dựa của cậu.
 
 Hơi thở mang theo hương thơm của Tống Thính không ngừng phả qua gò má hắn.
 
@@ -32,7 +32,7 @@ Con thiên nga tự chọn cách tách đàn sao có thể chủ động cúi đ
 
 Sự chắc mẩm của Tống Biệt bị cơn hoảng loạn thay thế, vội vàng buông bàn tay đang bóp cằm Tống Thính ra: “Đừng khóc.”
 
-Nước mắt Tống Thính theo câu nói đừng khóc của hắn mà rơi xuống, trong mắt liền lập tức đọng lại một vũng nước khác, Tống Biệt hễ thấy anh khóc là hơi cuống quýt tay chân, bao nhiêu năm qua cũng chưa từng làm ngơ nổi trước nước mắt của anh, hắn đưa tay định lau nước mắt cho Tống Thính.
+Nước mắt Tống Thính theo câu nói đừng khóc của hắn mà rơi xuống, trong mắt liền lập tức đọng lại một vũng nước khác, Tống Biệt hễ thấy cậu khóc là hơi cuống quýt tay chân, bao nhiêu năm qua cũng chưa từng làm ngơ nổi trước nước mắt của cậu, hắn đưa tay định lau nước mắt cho Tống Thính.
 
 Thế nhưng Tống Thính lại ngoảnh đầu đi, không chịu để hắn chạm vào.
 
@@ -50,13 +50,13 @@ Mặc cho tay mình bị nước mắt của Tống Thính làm ướt đẫm, h
 
 Tống Biệt ném lại câu nói này liền rời khỏi phòng ngủ, sải bước đi xuống lầu.
 
-Sau khi hắn đi, Tống Thính chớp mắt một cái nước mắt đã biến sạch, nghi hoặc ngơ ngác nhìn ra phía cửa, chuyện gì vậy? Tại sao Tống Biệt không dỗ anh? Tại sao không chịu nhận lỗi?
+Sau khi hắn đi, Tống Thính chớp mắt một cái nước mắt đã biến sạch, nghi hoặc ngơ ngác nhìn ra phía cửa, chuyện gì vậy? Tại sao Tống Biệt không dỗ cậu? Tại sao không chịu nhận lỗi?
 
 Bong Bóng: 【... Mạn phép nói một câu, hình như anh không tóm gọn được hắn rồi.】
 
-Ánh mắt Tống Thính dần trở nên ai oán, ngay sau đó liền tự giễu cười khẽ, phải đấy, sao anh lại quên mất, Tống Biệt chẳng còn là Tống Biệt của ngày xưa nữa.
+Ánh mắt Tống Thính dần trở nên ai oán, ngay sau đó liền tự giễu cười khẽ, phải đấy, sao cậu lại quên mất, Tống Biệt chẳng còn là Tống Biệt của ngày xưa nữa.
 
-Anh dùng tay quệt đi nước mắt trên mặt, bây giờ hắn chẳng còn biết xót nước mắt của anh nữa.
+Cậu dùng tay quệt đi nước mắt trên mặt, bây giờ hắn chẳng còn biết xót nước mắt của cậu nữa.
 
 Tống Biệt xuống tới lầu không thấy chàng trai kia đâu, đang tưởng cậu ta biết điều mà rời đi rồi, ngoảnh mắt nhìn lại, ngoài cửa sổ sát đất, chàng trai đó đang đi dạo trong vườn hoa.
 
@@ -88,15 +88,15 @@ Quản gia Vương gật đầu: “Vâng thưa cậu.”
 
 “Qua một thời gian nữa rồi hãy nói chuyện này.” Tống Biệt bỏ lại câu này rồi vội vã lên lầu, quản gia Vương mỉm cười hiền hậu, ông hiểu dụng ý làm vậy của ông chủ là sợ nói ngay lúc này sẽ khiến cô Lương khó xử.
 
-Tống Thính nghe thấy tiếng bước chân liền úp mặt xuống ghế sofa, phát ra tiếng khóc nức nở, thử lại lần nữa xem, nếu Tống Biệt vẫn chẳng coi nước mắt của anh ra gì, sau này lúc thao cho hắn khóc, anh cũng chẳng thèm coi nước mắt của Tống Biệt ra gì đâu.
+Tống Thính nghe thấy tiếng bước chân liền úp mặt xuống ghế sofa, phát ra tiếng khóc nức nở, thử lại lần nữa xem, nếu Tống Biệt vẫn chẳng coi nước mắt của cậu ra gì, sau này lúc thao cho hắn khóc, cậu cũng chẳng thèm coi nước mắt của Tống Biệt ra gì đâu.
 
 Tống Biệt biết mình đã hiểu lầm Tống Thính đứng ở cửa, tuy hắn sai nhưng sắc mặt hắn đã dịu lại nhiều, nhìn người đang nằm vẹo vọ trên ghế sofa khóc hu hu kia, nhưng hai người sớm muộn gì cũng sẽ trở mặt, ý định muốn mình là người nắm quyền quyết định trong cái nhà này của hắn cũng không thay đổi, đã thế thì...
 
 Hắn bước tới tháo chiếc cà vạt đang trói Tống Thính ra: “Đừng giả vờ khóc nữa.”
 
-Đột ngột bị vạch trần, tiếng khóc của Tống Thính khựng lại một nhịp, ngay sau đó anh đã bị Tống Biệt cưỡng chế đỡ ngồi dậy.
+Đột ngột bị vạch trần, tiếng khóc của Tống Thính khựng lại một nhịp, ngay sau đó cậu đã bị Tống Biệt cưỡng chế đỡ ngồi dậy.
 
-Tống Biệt lau đi vệt nước mắt trên mặt anh, tuy nước mắt là thật nhưng Tống Thính chẳng phải đang khóc thật lòng, bao nhiêu năm nay anh khóc thật hay khóc giả hắn vẫn phân biệt rành rọt.
+Tống Biệt lau đi vệt nước mắt trên mặt cậu, tuy nước mắt là thật nhưng Tống Thính chẳng phải đang khóc thật lòng, bao nhiêu năm nay cậu khóc thật hay khóc giả hắn vẫn phân biệt rành rọt.
 
 Chỉ là phần lớn thời gian Tống Thính giả vờ khóc hắn cũng sẵn lòng phối hợp.
 
@@ -104,7 +104,7 @@ Tống Thính vẫn chưa chịu thua: “Ai giả vờ khóc chứ!”
 
 Tiếp đó liền đổi trắng thay đen đổ ngược lại: “Anh bắt nạt em chưa đủ còn vu oan cho em, Tống Biệt anh quá đáng lắm!”
 
-Tống Biệt lúc này tâm trạng khá tốt, nghe lời buộc tội ngang ngược của anh liền bật cười, một tay chống đầu tạo tư thế thoải mái: “Ồ, còn gì nữa không? Kể kỹ xem nào.”
+Tống Biệt lúc này tâm trạng khá tốt, nghe lời buộc tội ngang ngược của cậu liền bật cười, một tay chống đầu tạo tư thế thoải mái: “Ồ, còn gì nữa không? Kể kỹ xem nào.”
 
 Tống Thính: ...
 
@@ -112,11 +112,11 @@ Bong Bóng: 【Xin mạn phép thêm một câu nữa, hình như anh bị hắn
 
 Tống Thính: 【Tôi cấm cậu mạn phép nữa.】
 
-Tống Thính nhìn Tống Biệt đang ngồi chờ xem mình diễn trò, nhận ra hôm nay không lừa nổi hắn nữa, hóa ra hắn biết anh khóc giả nên mới không dỗ anh, chứ không phải hắn chẳng còn để tâm đến nước mắt của anh, tâm trạng vốn đang tồi tệ bỗng chốc tốt hẳn lên.
+Tống Thính nhìn Tống Biệt đang ngồi chờ xem mình diễn trò, nhận ra hôm nay không lừa nổi hắn nữa, hóa ra hắn biết cậu khóc giả nên mới không dỗ cậu, chứ không phải hắn chẳng còn để tâm đến nước mắt của cậu, tâm trạng vốn đang tồi tệ bỗng chốc tốt hẳn lên.
 
-Anh hừ một tiếng: “Anh muốn em nói thì em lại không thèm nói đấy.”
+Cậu hừ một tiếng: “Anh muốn em nói thì em lại không thèm nói đấy.”
 
-Tống Biệt nhìn vệt nước mắt vẫn còn hằn rõ trên gò má anh: “Nói đi chứ, dù sao anh cũng tội ác tày trời thế cơ mà.”
+Tống Biệt nhìn vệt nước mắt vẫn còn hằn rõ trên gò má cậu: “Nói đi chứ, dù sao anh cũng tội ác tày trời thế cơ mà.”
 
 Tống Thính tiếp tục làm giá: “Anh cầu xin em đi, em sẽ nói.”
 
@@ -126,9 +126,9 @@ Tống Thính đột ngột quay đầu nhìn Tống Biệt, liền thấy trên
 
 Tống Biệt hôm nay thật sự quá đáng ghét!
 
-Tống Thính trực tiếp nghiêng nửa thân trên lao thẳng sang đập vào người hắn, đây là một trong những cách anh tấn công Tống Biệt suốt nhiều năm nay, lấy chính cơ thể mình làm vũ khí.
+Tống Thính trực tiếp nghiêng nửa thân trên lao thẳng sang đập vào người hắn, đây là một trong những cách cậu tấn công Tống Biệt suốt nhiều năm nay, lấy chính cơ thể mình làm vũ khí.
 
-Tống Biệt thấy vậy lập tức phản ứng, giang rộng vòng tay đón trọn lấy anh, tuy Tống Thính chẳng có mấy thịt nhưng khung xương của anh vẫn có trọng lượng nhất định, Tống Biệt bị đâm trúng khẽ rên trầm một tiếng, còn Tống Thính đã đấm thùm thụp lên cơ ngực hắn bắt đầu kể tội từng điều một.
+Tống Biệt thấy vậy lập tức phản ứng, giang rộng vòng tay đón trọn lấy cậu, tuy Tống Thính chẳng có mấy thịt nhưng khung xương của cậu vẫn có trọng lượng nhất định, Tống Biệt bị đâm trúng khẽ rên trầm một tiếng, còn Tống Thính đã đấm thùm thụp lên cơ ngực hắn bắt đầu kể tội từng điều một.
 
 Điều đầu tiên chính là: “Trước mặt người ngoài không giữ thể diện cho em.”
 
@@ -142,7 +142,7 @@ Cuộc xét xử hôm đó cuối cùng vẫn kết thúc bằng lời xin lỗi
 
 Tống Biệt bảo vẫn chưa ấn định được, chớp mắt trôi qua một tuần lễ mà chuyện này cũng chẳng được nhắc lại thêm lần nào.
 
-Ban ngày Tống Thính ghé qua nhà cũ một chuyến, bố anh đã xuất viện, hiện tại công ty cũng mặc kệ giao hoàn toàn cho Tống Biệt, chỉ một lòng một dạ muốn giới thiệu đối tượng xem mắt cho anh.
+Ban ngày Tống Thính ghé qua nhà cũ một chuyến, bố cậu đã xuất viện, hiện tại công ty cũng mặc kệ giao hoàn toàn cho Tống Biệt, chỉ một lòng một dạ muốn giới thiệu đối tượng xem mắt cho cậu.
 
 “Bố, thật ra con có người mình thích rồi.” Tống Thính hơi ngại ngùng mở album ảnh trên điện thoại, “Bố xem, đây chính là con dâu của bố.”
 
@@ -212,7 +212,7 @@ Tống Thính: 【Tôi biết rồi, lát nữa tôi trả lời cậu sau.】
 
 Chu Thập Ức: 【Vâng.】
 
-Tống Thính bấm tắt màn hình điện thoại, trong lòng tính toán chuyện này, cơ mà tối nay có lẽ anh ăn phải thứ gì không hợp rồi, tim hơi khó chịu, cứ như bị một tảng đá lớn đè nặng.
+Tống Thính bấm tắt màn hình điện thoại, trong lòng tính toán chuyện này, cơ mà tối nay có lẽ cậu ăn phải thứ gì không hợp rồi, tim hơi khó chịu, cứ như bị một tảng đá lớn đè nặng.
 
 Tối hôm đó Tống Biệt về nhà liền nói thẳng chuyện này với Tống Thính: “Anh định để Chu Thập Ức dọn vào đây ở với thân phận người của anh.”
 

@@ -18,13 +18,13 @@ Một người đàn ông xưa nay chỉ biết cắm đầu làm việc, thi th
 
 Chân tình pha lẫn giả tạo khiến hai người họ nhìn qua cũng ra dáng cha từ con hiếu.
 
-Tống Thính lại hạ thêm một nét cọ lên giấy vẽ. Mặt trời ló dạng sau tầng mây cũng hắt xuống người anh một vệt nắng, khiến cả con người anh trông càng thêm ấm áp, cụ thể hóa trọn vẹn bốn chữ năm tháng tĩnh lặng.
+Tống Thính lại hạ thêm một nét cọ lên giấy vẽ. Mặt trời ló dạng sau tầng mây cũng hắt xuống người cậu một vệt nắng, khiến cả con người cậu trông càng thêm ấm áp, cụ thể hóa trọn vẹn bốn chữ năm tháng tĩnh lặng.
 
-Tống Biệt bị ba anh gọi đi. Tuy cả hai đều không nói chuyện này cho anh biết, nhưng đâu phải chỉ một mình Tống Biệt có tai mắt.
+Tống Biệt bị ba cậu gọi đi. Tuy cả hai đều không nói chuyện này cho cậu biết, nhưng đâu phải chỉ một mình Tống Biệt có tai mắt.
 
-Tống Biệt trên trang giấy sống động như người thật. Anh dùng cọ chấm sáng đôi đồng tử đen kịt như mực kia, cặp mắt sâu thẳm ấy lập tức sắc bén như lưỡi dao vừa tuốt vỏ nhìn thẳng về phía anh. Tống Thính chẳng hề e sợ ánh nhìn sắc sảo lộ liễu đó của Tống Biệt; anh thích dáng vẻ hăng hái tự tin, nắm chắc phần thắng của Tống Biệt, thích Tống Biệt đặt tâm tư lên người mình, kể cả đó là tâm tư tính toán.
+Tống Biệt trên trang giấy sống động như người thật. Cậu dùng cọ chấm sáng đôi đồng tử đen kịt như mực kia, cặp mắt sâu thẳm ấy lập tức sắc bén như lưỡi dao vừa tuốt vỏ nhìn thẳng về phía cậu. Tống Thính chẳng hề e sợ ánh nhìn sắc sảo lộ liễu đó của Tống Biệt; cậu thích dáng vẻ hăng hái tự tin, nắm chắc phần thắng của Tống Biệt, thích Tống Biệt đặt tâm tư lên người mình, kể cả đó là tâm tư tính toán.
 
-Anh tiếp tục vẽ xuống dưới.
+Cậu tiếp tục vẽ xuống dưới.
 
 Đầu cọ chấm màu hồng sẫm điểm lên trang giấy, tô vẽ điểm nhấn quan trọng nhất trên khuôn ngực.
 
@@ -38,21 +38,21 @@ Nó cảm thấy Tống Thính cực kỳ chấp niệm với ngực của Tốn
 
 Bong Bóng chờ đợi Tống Thính kinh ngạc thốt lên: Á! Sao cậu biết hay vậy? Bong Bóng Đại Vương thông minh quá đi mất~
 
-Tống Thính đang dùng cọ chấm thêm điểm sáng lên bầu ngực trên trang giấy, suy đoán của Bong Bóng khiến anh thoáng ngẩn ra rồi khẽ bật cười: 【Nếu cậu đoán sai thì tôi có thể nhận thêm một phần thưởng nữa không?】
+Tống Thính đang dùng cọ chấm thêm điểm sáng lên bầu ngực trên trang giấy, suy đoán của Bong Bóng khiến cậu thoáng ngẩn ra rồi khẽ bật cười: 【Nếu cậu đoán sai thì tôi có thể nhận thêm một phần thưởng nữa không?】
 
 Bong Bóng: 【Ký chủ, anh biết điểm dừng một chút đi.】
 
-Tống Thính ngắm nhìn bầu ngực đã vẽ xong trên trang giấy, lời của Bong Bóng lại gợi cho anh thêm cảm hứng, thế là anh dùng màu pha ra sắc trắng đục của sữa rồi tiếp tục vẽ.
+Tống Thính ngắm nhìn bầu ngực đã vẽ xong trên trang giấy, lời của Bong Bóng lại gợi cho cậu thêm cảm hứng, thế là cậu dùng màu pha ra sắc trắng đục của sữa rồi tiếp tục vẽ.
 
 【Tôi muốn thiên phú và năng lực kinh doanh.】
 
-Giọng điệu anh trở lại nghiêm túc, tuy bức tranh anh đang vẽ trông có vẻ chẳng đứng đắn chút nào. Một phần thưởng quan trọng nhường này đương nhiên phải dùng lên chính bản thân mình. Trước kia anh chưa từng nghĩ tới chuyện tranh giành công ty, đằng nào ba anh cũng không sinh con được nữa, giao công ty cho Tống Biệt thì bản thân anh cũng chẳng có gì phải sợ, vì vậy anh không hề học bất cứ thứ gì liên quan đến kinh doanh.
+Giọng điệu cậu trở lại nghiêm túc, tuy bức tranh cậu đang vẽ trông có vẻ chẳng đứng đắn chút nào. Một phần thưởng quan trọng nhường này đương nhiên phải dùng lên chính bản thân mình. Trước kia cậu chưa từng nghĩ tới chuyện tranh giành công ty, đằng nào ba cậu cũng không sinh con được nữa, giao công ty cho Tống Biệt thì bản thân cậu cũng chẳng có gì phải sợ, vì vậy cậu không hề học bất cứ thứ gì liên quan đến kinh doanh.
 
-Mãi đến hai năm trước, khi nhận ra sự thay đổi của Tống Biệt, anh mới bắt đầu cảm thấy bất an. Sau khi xác định bản thân phải tranh giành công ty với Tống Biệt, tuy anh đã đăng ký học các khóa trực tuyến về lĩnh vực này, nhưng Tống Biệt đã bỏ xa anh quá nhiều. Hơn nữa, chuyện làm ăn mà chỉ học qua mạng thì rốt cuộc vẫn là lý thuyết suông, anh không giống Tống Biệt có cơ hội tích lũy kinh nghiệm và trưởng thành thần tốc qua từng trận thực chiến.
+Mãi đến hai năm trước, khi nhận ra sự thay đổi của Tống Biệt, cậu mới bắt đầu cảm thấy bất an. Sau khi xác định bản thân phải tranh giành công ty với Tống Biệt, tuy cậu đã đăng ký học các khóa trực tuyến về lĩnh vực này, nhưng Tống Biệt đã bỏ xa cậu quá nhiều. Hơn nữa, chuyện làm ăn mà chỉ học qua mạng thì rốt cuộc vẫn là lý thuyết suông, cậu không giống Tống Biệt có cơ hội tích lũy kinh nghiệm và trưởng thành thần tốc qua từng trận thực chiến.
 
-Vốn dĩ anh đã chuẩn bị sẵn mấy phương án, có tốt, có xấu, có cả bất chấp tất cả.
+Vốn dĩ cậu đã chuẩn bị sẵn mấy phương án, có tốt, có xấu, có cả bất chấp tất cả.
 
-Nhưng giờ đây, sự xuất hiện của Bong Bóng giúp anh có thể nắm chắc phần thắng một cách vững vàng hơn. Anh cầm cọ vẽ giọt sữa đầu tiên lên trang giấy; giọt sữa ấy căng mọng đến cực điểm, gần như sắp trào ra khỏi mặt giấy, hệt như thật.
+Nhưng giờ đây, sự xuất hiện của Bong Bóng giúp cậu có thể nắm chắc phần thắng một cách vững vàng hơn. Cậu cầm cọ vẽ giọt sữa đầu tiên lên trang giấy; giọt sữa ấy căng mọng đến cực điểm, gần như sắp trào ra khỏi mặt giấy, hệt như thật.
 
 Tống Thính: 【Làm được không?】
 
@@ -62,11 +62,11 @@ Bong Bóng lập tức gửi yêu cầu nhận phần thưởng nằm ngoài d�
 
 【36%.】
 
-Trong khi thanh tiến độ trong đầu không ngừng nhích lên, tay Tống Thính vẫn vững vàng vẽ tiếp dòng sữa trên trang giấy. Vẽ tranh là nghệ thuật chứ đâu phải chuyện gì không đứng đắn, mà sữa nuôi con lớn khôn lại càng thiêng liêng. Dòng sữa chậm rãi chảy xuống ở một bên đã được anh vẽ xong, đạt đến trình độ thật giả khó phân.
+Trong khi thanh tiến độ trong đầu không ngừng nhích lên, tay Tống Thính vẫn vững vàng vẽ tiếp dòng sữa trên trang giấy. Vẽ tranh là nghệ thuật chứ đâu phải chuyện gì không đứng đắn, mà sữa nuôi con lớn khôn lại càng thiêng liêng. Dòng sữa chậm rãi chảy xuống ở một bên đã được cậu vẽ xong, đạt đến trình độ thật giả khó phân.
 
-Bên còn lại anh đổi sang một lối vẽ khác. Đúng khoảnh khắc thanh tiến độ đạt 100%, gói phần thưởng Kỳ tài kinh doanh trói định thành công, Tống Thính dựa vào kỹ nghệ hội họa điêu luyện vẽ ra hiệu ứng dòng sữa bên kia phun trào mạnh mẽ, thậm chí còn bắn lên hàng mi của đôi mắt sắc bén nơi nhân vật trong tranh, khiến bức họa càng thêm sống động.
+Bên còn lại cậu đổi sang một lối vẽ khác. Đúng khoảnh khắc thanh tiến độ đạt 100%, gói phần thưởng Kỳ tài kinh doanh trói định thành công, Tống Thính dựa vào kỹ nghệ hội họa điêu luyện vẽ ra hiệu ứng dòng sữa bên kia phun trào mạnh mẽ, thậm chí còn bắn lên hàng mi của đôi mắt sắc bén nơi nhân vật trong tranh, khiến bức họa càng thêm sống động.
 
-Tống Thính cảm thấy trong đầu mình chợt xuất hiện thêm rất nhiều thứ, đủ loại kiến thức liên quan đến kinh doanh cứ thế bén rễ trong tâm trí anh. Cảm giác ấy vô cùng kỳ diệu, anh chẳng hề thấy xa lạ với lượng tri thức này, không cần mất công lục tìm mà cảm giác như mình có thể tùy ý ứng dụng ngay lập tức.
+Tống Thính cảm thấy trong đầu mình chợt xuất hiện thêm rất nhiều thứ, đủ loại kiến thức liên quan đến kinh doanh cứ thế bén rễ trong tâm trí cậu. Cảm giác ấy vô cùng kỳ diệu, cậu chẳng hề thấy xa lạ với lượng tri thức này, không cần mất công lục tìm mà cảm giác như mình có thể tùy ý ứng dụng ngay lập tức.
 
 Bong Bóng: 【Tôi lợi hại lắm đúng không~】
 
@@ -96,7 +96,7 @@ Cậu ta giật mình không dám nhận; lần này ngài Tống tìm cậu ta 
 
 “Không sao đâu, đây là thứ cậu xứng đáng được nhận.”
 
-Tống Thính vẫn nhớ mang máng chuyện cậu ta vì bảo vệ mình mà bắt Tống Biệt buông anh xuống, tấm lòng này đáng giá một vạn tệ, thậm chí còn hơn thế.
+Tống Thính vẫn nhớ mang máng chuyện cậu ta vì bảo vệ mình mà bắt Tống Biệt buông cậu xuống, tấm lòng này đáng giá một vạn tệ, thậm chí còn hơn thế.
 
 “Cậu có hứng thú tới tập đoàn Tống thị làm việc không?”
 
@@ -104,33 +104,33 @@ Lần này Chu Thập Ức càng kinh ngạc tột độ, là nỗi kinh ngạc 
 
 Cậu ta chỉ tốt nghiệp một trường đại học bình thường, không đạt yêu cầu tuyển dụng của tập đoàn Tống thị, riêng tấm bằng học vấn đã chặn đứng cậu ta ở ngoài cửa.
 
-“Cậu có thể hay không, rốt cuộc vẫn phải xem bản thân cậu.” Qua phản ứng của Chu Thập Ức, Tống Thính tin chắc cậu ta đã hiểu ẩn ý trong lời mình. Chàng trai trầm ngâm giây lát rồi trong mắt bùng lên chí lớn sục sôi. Phản ứng này khiến anh rất hài lòng; nếu cậu ta nhụt chí, anh thật sự sẽ không giữ lại.
+“Cậu có thể hay không, rốt cuộc vẫn phải xem bản thân cậu.” Qua phản ứng của Chu Thập Ức, Tống Thính tin chắc cậu ta đã hiểu ẩn ý trong lời mình. Chàng trai trầm ngâm giây lát rồi trong mắt bùng lên chí lớn sục sôi. Phản ứng này khiến cậu rất hài lòng; nếu cậu ta nhụt chí, cậu thật sự sẽ không giữ lại.
 
 Tống Thính cho rằng giá trị nhân phẩm của Chu Thập Ức vượt xa giá trị bằng cấp của cậu ta: “Khoảng thời gian này cậu tìm hiểu trước nội dung công việc của trợ lý đi. Nếu thể hiện tốt, cậu có thể từ trợ lý từng bước chuyển sang vị trí quản lý.”
 
-Một triều thiên tử một triều thần, đợi đến lúc anh đăng cơ — ồ không, đợi đến khi anh vào công ty, chắc chắn phải bồi dưỡng một đội ngũ người của riêng mình.
+Một triều thiên tử một triều thần, đợi đến lúc cậu đăng cơ — ồ không, đợi đến khi cậu vào công ty, chắc chắn phải bồi dưỡng một đội ngũ người của riêng mình.
 
-Anh thấy Chu Thập Ức rất đáng để bồi dưỡng.
+Cậu thấy Chu Thập Ức rất đáng để bồi dưỡng.
 
 Bong Bóng: Diễn biến gì thế này? Hai người bọn họ sao lại thành bạn bè với nhau luôn thế?
 
 Chu Thập Ức sắp khóc đến nơi, đây đúng là vị thần tiên nào vậy chứ. Vào khoảnh khắc này, cậu ta thậm chí cảm thấy hơn hai mươi năm sống ăn nhờ ở đậu trước kia của mình chẳng còn khổ cực nữa. Trên đời này sao lại có người tốt đến thế, cậu ta nguyện làm trâu làm ngựa, tận tụy đến chết cho ngài Tống!
 
-Cậu ta thậm chí còn nghĩ vẩn vơ một cách điên rồ rằng, nếu như ngài Tống bảo mình đi theo anh, có lẽ cậu ta thật sự sẽ đồng ý chỉ sau một giây do dự.
+Cậu ta thậm chí còn nghĩ vẩn vơ một cách điên rồ rằng, nếu như ngài Tống bảo mình đi theo cậu, có lẽ cậu ta thật sự sẽ đồng ý chỉ sau một giây do dự.
 
 “Ngài Tống……”
 
 “Tống Thính.”
 
-Giọng nói nồng nặc mùi rượu của Tống Biệt vang lên, gọi hai chữ Tống Thính có phần dính chữ lè nhè. Tống Thính lập tức ngoảnh đầu lại, vừa thấy Tống Biệt bước chân loạng choạng được quản gia Vương dìu lấy, anh vội vàng điều khiển xe lăn lao tới.
+Giọng nói nồng nặc mùi rượu của Tống Biệt vang lên, gọi hai chữ Tống Thính có phần dính chữ lè nhè. Tống Thính lập tức ngoảnh đầu lại, vừa thấy Tống Biệt bước chân loạng choạng được quản gia Vương dìu lấy, cậu vội vàng điều khiển xe lăn lao tới.
 
 “Dì Lương, chuẩn bị canh giải rượu.”
 
-Anh vừa nói vừa tiến đến trước mặt Tống Biệt. Chẳng phải đi gặp ba anh sao, sao lại uống nhiều rượu đến mức này? Anh nhìn gương mặt say khướt của Tống Biệt, sao trông hắn lại không vui đến thế?
+Cậu vừa nói vừa tiến đến trước mặt Tống Biệt. Chẳng phải đi gặp ba cậu sao, sao lại uống nhiều rượu đến mức này? Cậu nhìn gương mặt say khướt của Tống Biệt, sao trông hắn lại không vui đến thế?
 
-Dưới sự đỡ đần của quản gia Vương, Tống Biệt lảo đảo khuỵu người xuống. Tống Thính nắm lấy cánh tay hắn kéo mạnh một cái, trực tiếp lôi thẳng người ngồi xuống lòng mình, dọa quản gia Vương suýt thì kinh hô thành tiếng, lo lắng nhìn đôi chân anh đang bị Tống Biệt đè lên, định bước tới đỡ Tống Biệt dậy.
+Dưới sự đỡ đần của quản gia Vương, Tống Biệt lảo đảo khuỵu người xuống. Tống Thính nắm lấy cánh tay hắn kéo mạnh một cái, trực tiếp lôi thẳng người ngồi xuống lòng mình, dọa quản gia Vương suýt thì kinh hô thành tiếng, lo lắng nhìn đôi chân cậu đang bị Tống Biệt đè lên, định bước tới đỡ Tống Biệt dậy.
 
-Tống Thính ngăn ông ta lại, nghiêng đầu nhìn người đang ngồi nghiêng trên đùi mình. Tống Biệt say đến mức chẳng biết mình đang ngồi ở đâu, đôi mắt lờ đờ mất tiêu cự chỉ chăm chăm nhìn anh.
+Tống Thính ngăn ông ta lại, nghiêng đầu nhìn người đang ngồi nghiêng trên đùi mình. Tống Biệt say đến mức chẳng biết mình đang ngồi ở đâu, đôi mắt lờ đờ mất tiêu cự chỉ chăm chăm nhìn cậu.
 
 “Tống Thính.”
 
@@ -138,9 +138,9 @@ Tống Biệt nâng lấy khuôn mặt Tống Thính: “Em có nhìn thấy anh
 
 Cho dù say đến mức ý thức gần như mơ hồ, Tống Thính vẫn có thể cảm nhận được niềm mong mỏi bức thiết trong câu nói ấy của hắn.
 
-Anh một tay ôm lấy eo Tống Biệt, một tay điều khiển xe lăn hướng về phía thang máy. Tống Biệt chưa từng say rượu nên tự nhiên cũng chưa từng làm loạn khi say; đám người làm đang tò mò lén lút ngó nghiêng, anh không thể để Tống Biệt mất mặt thế này.
+Cậu một tay ôm lấy eo Tống Biệt, một tay điều khiển xe lăn hướng về phía thang máy. Tống Biệt chưa từng say rượu nên tự nhiên cũng chưa từng làm loạn khi say; đám người làm đang tò mò lén lút ngó nghiêng, cậu không thể để Tống Biệt mất mặt thế này.
 
-Tống Biệt vẫn cố chấp hỏi anh: “Em có nhìn thấy anh không?”
+Tống Biệt vẫn cố chấp hỏi cậu: “Em có nhìn thấy anh không?”
 
 Trong sự mong mỏi ấy đã xen lẫn nét đáng thương, tựa như giây tiếp theo hắn sẽ thốt ra câu cầu xin em hãy nhìn anh đi.
 
@@ -154,11 +154,11 @@ Tống Biệt thoáng sững sờ trong giây lát, sau đó cười khổ lắc
 
 Tống Thính: “Em nói em nhìn thấy anh rồi.”
 
-Anh nhìn thấy sự hy sinh và nỗ lực của Tống Biệt suốt những năm qua, thấy nỗi vất vả và tâm sự của hắn, thấy dục vọng và sự đổi thay của hắn. Anh Biệt của anh cũng là lớn lên ngay dưới mí mắt anh.
+Cậu nhìn thấy sự hy sinh và nỗ lực của Tống Biệt suốt những năm qua, thấy nỗi vất vả và tâm sự của hắn, thấy dục vọng và sự đổi thay của hắn. Anh Biệt của cậu cũng là lớn lên ngay dưới mí mắt cậu.
 
-Anh chậm rãi ghé sát lại gần môi Tống Biệt, hôn lên đó. Men rượu nồng mang theo ngọn lửa tủi thân của Tống Biệt thiêu đốt sang người anh, khiến anh cũng đau lòng theo.
+Cậu chậm rãi ghé sát lại gần môi Tống Biệt, hôn lên đó. Men rượu nồng mang theo ngọn lửa tủi thân của Tống Biệt thiêu đốt sang người cậu, khiến cậu cũng đau lòng theo.
 
-Anh cắn mút đôi môi của Tống Biệt.
+Cậu cắn mút đôi môi của Tống Biệt.
 
 “Em nhìn thấy anh rồi.”
 
@@ -168,9 +168,9 @@ Sắc mặt Tống Biệt xúc động. Đây là dáng vẻ yếu đuối hiế
 
 Tống Thính đặt lên môi Tống Biệt một nụ hôn dịu dàng rồi tách ra, đôi mắt không chớp lấy một cái nhìn Tống Biệt: “Anh chỉ cần được em nhìn thấy là đủ rồi.”
 
-Anh lại hôn lên, rồi tách ra: “Hiểu chưa?”
+Cậu lại hôn lên, rồi tách ra: “Hiểu chưa?”
 
-Tống Biệt nhìn anh, từ chậm rãi chuyển sang gật đầu kiên định. Dù đầu óc vẫn chưa thể vận hành trơn tru, nhưng câu nói này hắn hiểu được, hơn nữa hắn cho rằng Tống Thính nói không hề sai.
+Tống Biệt nhìn cậu, từ chậm rãi chuyển sang gật đầu kiên định. Dù đầu óc vẫn chưa thể vận hành trơn tru, nhưng câu nói này hắn hiểu được, hơn nữa hắn cho rằng Tống Thính nói không hề sai.
 
 Hắn vô thức đáp lại nụ hôn của Tống Thính. Cửa thang máy mở ra rồi lại khép vào, hắn quả thực chỉ cần được Tống Thính nhìn thấy là đủ.
 
@@ -190,53 +190,53 @@ Vẫn luôn nhìn anh, từ trước khi em thích anh thì em đã luôn nhìn 
 
 Hai người dùng nụ hôn nồng nhiệt thay thế cho những lời chưa kịp nói thành câu.
 
-Hôn một hồi, bàn tay đang nâng má Tống Biệt của Tống Thính liền có động tác mới; thứ ban nãy được anh tỉ mỉ vẽ lên giấy giờ đang nằm trọn trong tay anh.
+Hôn một hồi, bàn tay đang nâng má Tống Biệt của Tống Thính liền có động tác mới; thứ ban nãy được cậu tỉ mỉ vẽ lên giấy giờ đang nằm trọn trong tay cậu.
 
 Tống Biệt đầu óc ngâm trong men rượu đến cả tiếng rên cũng chậm mất nửa nhịp mới bật ra, nhưng hắn chẳng kịp phản ứng xem chuyện gì đã xảy ra, gần như ngay lập tức bị nụ hôn đột ngột mãnh liệt của Tống Thính cướp sạch mọi sự chú ý. Cơ thể cũng bị cồn ăn mòn đến mềm nhũn không còn chút sức lực, dựa hẳn vào lòng Tống Thính.
 
 Vách thang máy bóng loáng như gương phản chiếu bóng dáng hai người. Một bên chân dài của Tống Biệt trượt xuống, mũi giày da chạm mặt sàn, để lộ một đoạn cổ chân bọc trong tất tây đen; bàn chân đặt trên bàn đạp xe lăn bên cạnh lại đang mang đôi dép đi trong nhà hình chim cánh cụt đáng yêu.
 
-Người đàn ông cao lớn tuấn tú ngả nghiêng dựa vào lồng ngực gầy gò của Tống Thính, mặc anh hưởng dụng, mặc anh nếm trải. Chiếc áo khoác hơi tuột khỏi vai để lộ bầu ngực bị nắn bóp đến biến dạng.
+Người đàn ông cao lớn tuấn tú ngả nghiêng dựa vào lồng ngực gầy gò của Tống Thính, mặc cậu hưởng dụng, mặc cậu nếm trải. Chiếc áo khoác hơi tuột khỏi vai để lộ bầu ngực bị nắn bóp đến biến dạng.
 
 Mãi đến khi Tống Biệt thiếp đi dưới tác dụng của men rượu, Tống Thính nhìn đôi mắt nhắm nghiền của hắn, hôn thêm một lúc nữa mới chậm rãi lùi lại, muôn phần lưu luyến kết thúc nụ hôn này.
 
-Anh tựa trán mình lên trán Tống Biệt, cứ thế lặng lẽ nán lại một lát, trong lòng dâng lên cảm giác thỏa mãn ngập tràn. Đợi đến khi nhịp thở ổn định hơn chút, anh mới bế Tống Biệt ra khỏi thang máy.
+Cậu tựa trán mình lên trán Tống Biệt, cứ thế lặng lẽ nán lại một lát, trong lòng dâng lên cảm giác thỏa mãn ngập tràn. Đợi đến khi nhịp thở ổn định hơn chút, cậu mới bế Tống Biệt ra khỏi thang máy.
 
-Lột bỏ bộ quần áo dính mùi rượu trên người Tống Biệt xuống rồi lau người cho hắn, hệt như cách Tống Biệt vẫn thường chăm sóc anh. Nói thật, công việc này đúng là chẳng nhẹ nhàng chút nào.
+Lột bỏ bộ quần áo dính mùi rượu trên người Tống Biệt xuống rồi lau người cho hắn, hệt như cách Tống Biệt vẫn thường chăm sóc cậu. Nói thật, công việc này đúng là chẳng nhẹ nhàng chút nào.
 
-Lo liệu xong xuôi anh mới đi vệ sinh cá nhân.
+Lo liệu xong xuôi cậu mới đi vệ sinh cá nhân.
 
-Anh vẫn chưa rõ hôm nay tại sao Tống Biệt lại uống nhiều rượu đến vậy. Tai mắt của anh ở nhà cũ chỉ báo rằng hai người ở trong thư phòng một lúc, sau đó Tống Biệt đỏ mắt bước ra nhưng trông không giống cãi vã, thậm chí Tống Biệt còn ở lại ăn cơm tối, không khí trên bàn ăn cũng khá vui vẻ hòa thuận.
+Cậu vẫn chưa rõ hôm nay tại sao Tống Biệt lại uống nhiều rượu đến vậy. Tai mắt của cậu ở nhà cũ chỉ báo rằng hai người ở trong thư phòng một lúc, sau đó Tống Biệt đỏ mắt bước ra nhưng trông không giống cãi vã, thậm chí Tống Biệt còn ở lại ăn cơm tối, không khí trên bàn ăn cũng khá vui vẻ hòa thuận.
 
-Anh từ phòng vệ sinh bước ra; tuy không biết rốt cuộc đã xảy ra chuyện gì, nhưng chắc chắn là ba anh bắt nạt Tống Biệt.
+Cậu từ phòng vệ sinh bước ra; tuy không biết rốt cuộc đã xảy ra chuyện gì, nhưng chắc chắn là ba cậu bắt nạt Tống Biệt.
 
-Tống Thính ngồi bên mép giường ngắm nhìn Tống Biệt đang ngủ. Tống Biệt có tính cách thế nào anh hiểu rõ nhất, nếu không phải bị ức hiếp quá đáng thì hắn sẽ không như vậy. Anh giơ tay gạt mấy lọn tóc lòa xòa trước trán Tống Biệt sang một bên. Ba anh có lẽ đã nhầm rồi; tuy năm xưa ông là người đưa Tống Biệt về, nhưng Tống Biệt ở lại là vì anh.
+Tống Thính ngồi bên mép giường ngắm nhìn Tống Biệt đang ngủ. Tống Biệt có tính cách thế nào cậu hiểu rõ nhất, nếu không phải bị ức hiếp quá đáng thì hắn sẽ không như vậy. Cậu giơ tay gạt mấy lọn tóc lòa xòa trước trán Tống Biệt sang một bên. Ba cậu có lẽ đã nhầm rồi; tuy năm xưa ông là người đưa Tống Biệt về, nhưng Tống Biệt ở lại là vì cậu.
 
-Cho nên Tống Biệt là của anh.
+Cho nên Tống Biệt là của cậu.
 
-Ba anh lú lẫn rồi, đến lúc thoái vị nhường ngôi.
+Ba cậu lú lẫn rồi, đến lúc thoái vị nhường ngôi.
 
 Tống Thính nằm xuống bên cạnh Tống Biệt, xót xa sờ soạng khắp khuôn mặt hắn, sờ một hồi liền tự sờ luôn vào trong lòng Tống Biệt, nhìn chằm chằm thứ mà trong mơ mình đã ăn lấy ăn để……
 
-Đằng nào Tống Biệt cũng là của anh, chẳng có lý do gì phải bạc đãi bản thân.
+Đằng nào Tống Biệt cũng là của cậu, chẳng có lý do gì phải bạc đãi bản thân.
 
 Chỉ với một ý nghĩ ấy, Tống Thính đã tự thuyết phục được chính mình, chẳng chút do dự hay chột dạ mà há miệng cắn xuống. Rượu lúc này đúng là thứ tốt, khiến người đàn ông bình thường chỉ cần chút gió lay cỏ động đã tỉnh giấc nay lại ngủ say như chết.
 
-Anh nhân lúc người đàn ông ngủ say bắt đầu ăn bữa khuya. Vốn là một đứa tham ăn, anh ăn rất vội vã, bên này cắn một ngụm, bên kia mút một ngụm, trong miệng đang ngậm mà tay vẫn phải nắm lấy bên còn lại, vô cùng tham lam.
+Cậu nhân lúc người đàn ông ngủ say bắt đầu ăn bữa khuya. Vốn là một đứa tham ăn, cậu ăn rất vội vã, bên này cắn một ngụm, bên kia mút một ngụm, trong miệng đang ngậm mà tay vẫn phải nắm lấy bên còn lại, vô cùng tham lam.
 
 Người đang ngủ dường như cảm nhận được gì đó, đôi mày khẽ nhíu lại đầy khó chịu.
 
 Tống Thính sợ bị hắn phát hiện mình đang ăn vụng bữa khuya nên cẩn thận hạ nhẹ động tác.
 
-Qua thêm một lát, Tống Biệt muốn xoay người lại liền bị Tống Thính ôm chặt cứng. Đương nhiên anh sẽ không dễ dàng tha cho Tống Biệt như vậy; người đang say giấc không trở mình được nên cũng im ắng trở lại.
+Qua thêm một lát, Tống Biệt muốn xoay người lại liền bị Tống Thính ôm chặt cứng. Đương nhiên cậu sẽ không dễ dàng tha cho Tống Biệt như vậy; người đang say giấc không trở mình được nên cũng im ắng trở lại.
 
 Tống Thính nhìn chằm chằm Tống Biệt một lát, cảm thấy người đàn ông lúc này thật ngoan ngoãn. Hồi Tống Biệt mới đến nhà họ Tống cũng rất ngoan, rụt rè e dè.
 
-Anh không nhịn được hôn lên mặt Tống Biệt một cái.
+Cậu không nhịn được hôn lên mặt Tống Biệt một cái.
 
-Việc anh phải bận rộn lại tăng thêm một hạng mục. Có lẽ vì ăn quá ngon miệng nên lần này đến nhanh lạ thường, nhưng anh chợt kìm lại, đảo mắt một vòng. Lần này khi liếc sang gương mặt Tống Biệt, anh mang theo chút chột dạ.
+Việc cậu phải bận rộn lại tăng thêm một hạng mục. Có lẽ vì ăn quá ngon miệng nên lần này đến nhanh lạ thường, nhưng cậu chợt kìm lại, đảo mắt một vòng. Lần này khi liếc sang gương mặt Tống Biệt, cậu mang theo chút chột dạ.
 
-Bởi vì anh muốn làm một chuyện xấu.
+Bởi vì cậu muốn làm một chuyện xấu.
 
 Tống Thính rón rén bò dậy quỳ bên cạnh Tống Biệt, dán mắt vào gương mặt hắn, tinh quái cọ thứ đỏ sẫm trong tay lên món ăn của mình.
 
@@ -248,11 +248,11 @@ Người trong giấc mộng vẫn hoàn toàn không hay biết, mãi đến kh
 
 Tống Thính nheo đôi mắt nóng rực nhìn cảnh tượng trước mắt.
 
-Khung cảnh trong bức tranh đã biến thành hiện thực, chỉ khác ở chỗ màu vẽ lần này là do chính thân thể anh tạo ra.
+Khung cảnh trong bức tranh đã biến thành hiện thực, chỉ khác ở chỗ màu vẽ lần này là do chính thân thể cậu tạo ra.
 
 ——
 
-Gần sáng Tống Thính mới ngủ nên chuông báo thức reo anh cũng chẳng nghe thấy, ngay cả khi ngủ say trên mặt vẫn lộ rõ vẻ thỏa mãn khoan khoái.
+Gần sáng Tống Thính mới ngủ nên chuông báo thức reo cậu cũng chẳng nghe thấy, ngay cả khi ngủ say trên mặt vẫn lộ rõ vẻ thỏa mãn khoan khoái.
 
 Tống Biệt mở mắt, giơ tay ấn lên cái đầu đau nhức vì dư âm cơn say. Ngẩn người một lát rồi cúi đầu xuống, thứ lọt vào tầm mắt là chỏm đầu nhỏ của Tống Thính đang ngoan ngoãn dán vào ngực hắn. Bàn tay đang ôm đầu vô thức đặt lên mái tóc Tống Thính.
 
@@ -276,33 +276,33 @@ Tống Thính nắm lấy bàn tay hắn đưa tới định bế mình dậy: �
 
 “Chú Tống chuyển nhượng cổ phần cho anh, anh vui quá.”
 
-Hắn bế Tống Thính lên nhưng không vội đặt anh xuống xe lăn. Tống Thính thuận thế vòng tay ôm lấy cổ hắn: “Ba em cho anh bao nhiêu cổ phần?”
+Hắn bế Tống Thính lên nhưng không vội đặt cậu xuống xe lăn. Tống Thính thuận thế vòng tay ôm lấy cổ hắn: “Ba em cho anh bao nhiêu cổ phần?”
 
-Anh đoán chắc chắn rất ít, nếu không Tống Biệt đã chẳng buồn bã đến thế, lẽ nào là 5%?
+Cậu đoán chắc chắn rất ít, nếu không Tống Biệt đã chẳng buồn bã đến thế, lẽ nào là 5%?
 
 “2%.”
 
 Tống Biệt khẽ cười, đại khái là 1% thì quá nực cười nên chú Tống cũng chẳng nỡ làm đến mức đó. Hắn thấy sắc mặt Tống Thính khựng lại, ngay sau đó giữa đôi mày lan tỏa vẻ áy náy và xót xa, khuôn mặt ấy cũng nhanh chóng đỏ bừng, không phải đỏ vì giận mà là đỏ vì xấu hổ mất mặt.
 
-Tống Thính cúi đầu xuống, khoảnh khắc này anh không còn mặt mũi nào nhìn Tống Biệt. 2%, anh thấy ba anh không phải lú lẫn mà là phát điên rồi. Thảo nào Tống Biệt lại đau lòng đến vậy; điều này chẳng khác nào niêm yết giá rõ ràng cho tất cả những gì Tống Biệt làm suốt ngần ấy năm, mà mức giá đưa ra lại thấp đến nực cười, khác gì phủ nhận sạch trơn công lao của Tống Biệt.
+Tống Thính cúi đầu xuống, khoảnh khắc này cậu không còn mặt mũi nào nhìn Tống Biệt. 2%, cậu thấy ba cậu không phải lú lẫn mà là phát điên rồi. Thảo nào Tống Biệt lại đau lòng đến vậy; điều này chẳng khác nào niêm yết giá rõ ràng cho tất cả những gì Tống Biệt làm suốt ngần ấy năm, mà mức giá đưa ra lại thấp đến nực cười, khác gì phủ nhận sạch trơn công lao của Tống Biệt.
 
-Trái tim anh thắt lại đau nhói khiến sắc mặt dần trắng bệch.
+Trái tim cậu thắt lại đau nhói khiến sắc mặt dần trắng bệch.
 
 Phản ứng của Tống Thính khiến Tống Biệt xót xa, nhưng việc Tống Thính xót xa cho mình lại khiến Tống Biệt vui sướng. Hắn dịu giọng dỗ dành Tống Thính: “Chuyện này không liên quan tới em, không sao đâu, không cho anh thì anh tự cướp.”
 
 Rõ ràng là cướp công ty nhà họ Tống, cướp thứ của Tống Cửu Bình và của Tống Thính, vậy mà hắn nói ra lại thản nhiên đến thế. Tống Thính nghe xong chẳng những không giận mà còn cổ vũ tiếp sức cho hắn: “Vậy anh phải cố gắng cướp cho khéo đấy, ba em lú lẫn rồi, phải cướp về tay trước khi ông ấy phá sạch Tống thị.”
 
-Ngay sau đó anh tinh nghịch làm ra bộ dạng như vừa sực nhớ ra: “Nhưng chắc anh không cướp lại em đâu~”
+Ngay sau đó cậu tinh nghịch làm ra bộ dạng như vừa sực nhớ ra: “Nhưng chắc anh không cướp lại em đâu~”
 
 Tống Biệt: “Anh sẽ cố gắng.”
 
 ——
 
-Chiều tối hôm sau, Tống Thính nhận được điện thoại của ba anh bảo anh về nhà cũ một chuyến. Anh cảm thấy giọng điệu của ba mình không bình thường lắm.
+Chiều tối hôm sau, Tống Thính nhận được điện thoại của ba cậu bảo cậu về nhà cũ một chuyến. Cậu cảm thấy giọng điệu của ba mình không bình thường lắm.
 
 “Sao thế?”
 
-Anh nhìn Tống Biệt đang lên tiếng hỏi. Hôm nay Tống Biệt về từ công ty rất sớm, đã thay quần áo xong xuôi, cũng không vào thư phòng mà ngồi ở phòng khách bầu bạn với anh: “Ba em gọi em về nhà một chuyến.”
+Cậu nhìn Tống Biệt đang lên tiếng hỏi. Hôm nay Tống Biệt về từ công ty rất sớm, đã thay quần áo xong xuôi, cũng không vào thư phòng mà ngồi ở phòng khách bầu bạn với cậu: “Ba em gọi em về nhà một chuyến.”
 
 Tống Biệt: “Ngay bây giờ?”
 
@@ -310,9 +310,9 @@ Tống Thính nhìn chằm chằm hắn một lúc, thấu hiểu nói: “Đừ
 
 Tống Biệt không tiếp tục màn kịch của mình nữa, vỗ nhẹ lên bàn tay Tống Thính đang đặt trên tay vịn xe lăn: “Anh đi lấy áo khoác cho em.”
 
-Trên đường về nhà cũ, Tống Thính định dò hỏi tin tức từ chỗ tai mắt của mình, nhưng đối phương đúng hôm nay lại có việc xin nghỉ phép. Anh bấm tắt màn hình điện thoại; xem ra chưa đợi ba anh phát hiện, Tống Biệt đã sớm lần ra tai mắt của anh.
+Trên đường về nhà cũ, Tống Thính định dò hỏi tin tức từ chỗ tai mắt của mình, nhưng đối phương đúng hôm nay lại có việc xin nghỉ phép. Cậu bấm tắt màn hình điện thoại; xem ra chưa đợi ba cậu phát hiện, Tống Biệt đã sớm lần ra tai mắt của cậu.
 
-Nhất thời anh chưa nghĩ ra được Tống Biệt có thể làm gì? Sẽ làm gì? Nhưng hỏi thẳng Tống Biệt thì chẳng còn gì thú vị.
+Nhất thời cậu chưa nghĩ ra được Tống Biệt có thể làm gì? Sẽ làm gì? Nhưng hỏi thẳng Tống Biệt thì chẳng còn gì thú vị.
 
 “Lát nữa em có bị đánh không?”
 
@@ -320,17 +320,17 @@ Bàn tay Tống Biệt đang nắm vô lăng siết chặt: “Không đâu.”
 
 Chú Tống có thể sẽ ra tay, nhưng có hắn ở đây thì Tống Thính sẽ không bị đánh.
 
-“Vậy anh có đứng về phía em không?” Tống Thính bình tĩnh hỏi, rồi lại không nhịn được bật cười; Tống Biệt tính kế anh mà anh còn hỏi Tống Biệt có đứng về phía mình không.
+“Vậy anh có đứng về phía em không?” Tống Thính bình tĩnh hỏi, rồi lại không nhịn được bật cười; Tống Biệt tính kế cậu mà cậu còn hỏi Tống Biệt có đứng về phía mình không.
 
-Tiếng cười của anh chẳng hề mang chút chua chát nào, chỉ đơn thuần thấy thú vị.
+Tiếng cười của cậu chẳng hề mang chút chua chát nào, chỉ đơn thuần thấy thú vị.
 
-“50%.” Tống Biệt cũng cho anh một câu trả lời vô cùng chuẩn xác. Hắn vươn tay sang phía Tống Thính, nắm lấy bàn tay anh đang đặt trên đùi.
+“50%.” Tống Biệt cũng cho cậu một câu trả lời vô cùng chuẩn xác. Hắn vươn tay sang phía Tống Thính, nắm lấy bàn tay cậu đang đặt trên đùi.
 
 “Đừng sợ.”
 
 Tống Thính túm lấy các ngón tay hắn bóp nghịch chơi: “Sao hôm sau khi uống say ngực anh lại sưng thế?”
 
-Tống Biệt nghi hoặc sao anh lại biết? Một ý nghĩ táo bạo, điên rồ, khiến người ta đỏ mặt tía tai chợt lóe lên trong đầu hắn, nhưng lại lập tức bị hắn phủ nhận.
+Tống Biệt nghi hoặc sao cậu lại biết? Một ý nghĩ táo bạo, điên rồ, khiến người ta đỏ mặt tía tai chợt lóe lên trong đầu hắn, nhưng lại lập tức bị hắn phủ nhận.
 
 “Sắp tới nhà cũ rồi.”
 

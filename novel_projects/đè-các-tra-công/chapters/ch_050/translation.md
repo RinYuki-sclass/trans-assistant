@@ -1,20 +1,20 @@
-Tống Cửu Bình vẫn đang giới thiệu cô gái kia cho Tống Biệt, còn Tống Thính chẳng hề nghe lọt tai chữ nào, đáy lòng như bị khoét mất một lỗ khiến anh thấp thỏm bất an.
+Tống Cửu Bình vẫn đang giới thiệu cô gái kia cho Tống Biệt, còn Tống Thính chẳng hề nghe lọt tai chữ nào, đáy lòng như bị khoét mất một lỗ khiến cậu thấp thỏm bất an.
 
-Anh đang sợ, sợ Tống Biệt sẽ đồng ý chuyện bắt anh dọn ra ngoài, nhưng trong hoàn cảnh này vẻ mặt anh tuyệt đối không thể để lộ bất cứ sơ hở nào. Anh gắng gượng giữ nguyên độ cong nụ cười bên khóe miệng, ra vẻ như đang chăm chú lắng nghe hai người họ trò chuyện.
+Cậu đang sợ, sợ Tống Biệt sẽ đồng ý chuyện bắt cậu dọn ra ngoài, nhưng trong hoàn cảnh này vẻ mặt cậu tuyệt đối không thể để lộ bất cứ sơ hở nào. Cậu gắng gượng giữ nguyên độ cong nụ cười bên khóe miệng, ra vẻ như đang chăm chú lắng nghe hai người họ trò chuyện.
 
-Trong nỗi bất an bùng lên ngọn lửa phẫn nộ. Vốn dĩ anh chẳng cần phải lo lắng chuyện như thế này; nếu là trước kia, sau khi nghe lời bố mình nói, anh chỉ cười thầm trong bụng rằng đùa cái gì thế, làm sao Tống Biệt có thể để anh dọn ra ngoài.
+Trong nỗi bất an bùng lên ngọn lửa phẫn nộ. Vốn dĩ cậu chẳng cần phải lo lắng chuyện như thế này; nếu là trước kia, sau khi nghe lời bố mình nói, cậu chỉ cười thầm trong bụng rằng đùa cái gì thế, làm sao Tống Biệt có thể để cậu dọn ra ngoài.
 
-Là sự thay đổi của Tống Biệt, chính Tống Biệt đã tước đi sự tự tin này của anh, đẩy anh vào hoàn cảnh đáng thương, nực cười và bi thảm như thế!
+Là sự thay đổi của Tống Biệt, chính Tống Biệt đã tước đi sự tự tin này của cậu, đẩy cậu vào hoàn cảnh đáng thương, nực cười và bi thảm như thế!
 
-Nụ cười trên môi anh càng sâu hơn theo tiếng cười của hai người kia, tức đến mức chỉ muốn bóp chết Tống Biệt! Sau đó anh cũng xuống địa ngục tìm hắn! Muốn bắt anh dọn đi hả, được thôi, để xem xuống địa ngục rồi hắn bắt anh dọn đi đâu, đợi Diêm Vương đại nhân hỏi tội anh thì anh nhất định sẽ kiện Tống Biệt!
+Nụ cười trên môi cậu càng sâu hơn theo tiếng cười của hai người kia, tức đến mức chỉ muốn bóp chết Tống Biệt! Sau đó cậu cũng xuống địa ngục tìm hắn! Muốn bắt cậu dọn đi hả, được thôi, để xem xuống địa ngục rồi hắn bắt cậu dọn đi đâu, đợi Diêm Vương đại nhân hỏi tội cậu thì cậu nhất định sẽ kiện Tống Biệt!
 
-Là Tống Biệt ép anh... là Tống Biệt ép anh!
+Là Tống Biệt ép cậu... là Tống Biệt ép cậu!
 
 Tống Biệt hùa theo lời Tống Cửu Bình, trong lòng càng thêm thất vọng về ông chú Tống này. Ông ta vậy mà lại định bắt đứa con trai đi lại bất tiện của mình dọn ra ngoài ở riêng; giá như ông ta bảo Tống Thính chuyển về nhà cũ thì còn nghe hợp lý hơn đôi chút, đương nhiên kể cả có chuyển về thì hắn cũng tuyệt đối không đồng ý.
 
-Chẳng ai biết cách chăm sóc Tống Thính hơn hắn, chẳng ai có thể chăm sóc Tống Thính tốt hơn hắn. Bao năm nay Tống Thính ở bên hắn cơm bưng nước rót, áo đưa tận tay, ngay cả đi vệ sinh cũng có người bế vào. Cho dù những việc đó có thể sắp xếp người túc trực chăm sóc hai bốn trên hai bốn bên cạnh anh, nhưng ban đêm anh gặp ác mộng thì ai dỗ anh ngủ lại?
+Chẳng ai biết cách chăm sóc Tống Thính hơn hắn, chẳng ai có thể chăm sóc Tống Thính tốt hơn hắn. Bao năm nay Tống Thính ở bên hắn cơm bưng nước rót, áo đưa tận tay, ngay cả đi vệ sinh cũng có người bế vào. Cho dù những việc đó có thể sắp xếp người túc trực chăm sóc hai bốn trên hai bốn bên cạnh cậu, nhưng ban đêm cậu gặp ác mộng thì ai dỗ cậu ngủ lại?
 
-Tống Thính gặp ác mộng nhất định phải được ôm ấp mới ngủ lại được, ai đủ tư cách ôm anh? Chẳng lẽ bắt người chăm sóc anh nằm lên giường ôm anh vào lòng hay sao?
+Tống Thính gặp ác mộng nhất định phải được ôm ấp mới ngủ lại được, ai đủ tư cách ôm cậu? Chẳng lẽ bắt người chăm sóc cậu nằm lên giường ôm cậu vào lòng hay sao?
 
 Đương nhiên là chuyện không tưởng.
 
@@ -36,7 +36,7 @@ Tống Thính lúc này đang kể tội Tống Biệt với Diêm Vương đạ
 
 Tống Cửu Bình bật dậy mạnh mẽ, bộ dạng như vừa có đại sự xảy ra mà lại chẳng phải chuyện tốt lành gì. Tống Thính tạm dừng cuộc đối thoại với Diêm Vương đại nhân, liếc nhìn Tống Cửu Bình một cái rồi nhìn sang Tống Biệt.
 
-Ánh mắt hai người chạm nhau trong tích tắc rồi tách ra. Tống Biệt lập tức đứng dậy, Tống Thính cũng thay nụ cười bằng vẻ lo lắng. Chỉ thấy hai cánh mũi bố anh phập phồng dữ dội, hiển nhiên đang giận tới cực điểm, còn đôi mắt đã hằn đầy tia máu đỏ ngầu kia đang trừng trừng nhìn thẳng về phía Tống Biệt.
+Ánh mắt hai người chạm nhau trong tích tắc rồi tách ra. Tống Biệt lập tức đứng dậy, Tống Thính cũng thay nụ cười bằng vẻ lo lắng. Chỉ thấy hai cánh mũi bố cậu phập phồng dữ dội, hiển nhiên đang giận tới cực điểm, còn đôi mắt đã hằn đầy tia máu đỏ ngầu kia đang trừng trừng nhìn thẳng về phía Tống Biệt.
 
 Động tác vung tay tát của Tống Cửu Bình có biên độ cực lớn. Tuy Tống Biệt nhận ra cái tát này nhắm thẳng vào mình nhưng hắn không thể né, kể cả lúc này hắn hoàn toàn chưa biết nguyên nhân khiến Tống Cửu Bình nổi trận lôi đình, hắn vẫn không thể né.
 
@@ -58,19 +58,19 @@ Tống Biệt và Tống Thính nhìn nhau. Rõ ràng bọn họ định để �
 
 Tống Biệt đẩy Tống Thính nhanh chóng xuống lầu. Tống Cửu Bình vừa định lên xe, khóe mắt thoáng thấy Tống Biệt bế Tống Thính lên đưa vào xe. Lúc nào rồi mà còn bày đặt bồng bế nó! Ông vừa gấp gáp vừa giận dữ: “Đưa nó theo làm cái tích sự gì! Còn không mau lên xe đi!”
 
-Sắc mặt Tống Biệt lộ rõ vẻ kinh ngạc và phẫn nộ. Kẻ giỏi đè nén kiểm soát cảm xúc như hắn lần này cũng không quản nổi biểu cảm trên gương mặt, chỉ là lúc này hắn đang bế Tống Thính nên chẳng thể nào bịt tai anh lại, ngăn không cho anh nghe thấy.
+Sắc mặt Tống Biệt lộ rõ vẻ kinh ngạc và phẫn nộ. Kẻ giỏi đè nén kiểm soát cảm xúc như hắn lần này cũng không quản nổi biểu cảm trên gương mặt, chỉ là lúc này hắn đang bế Tống Thính nên chẳng thể nào bịt tai cậu lại, ngăn không cho cậu nghe thấy.
 
 Chiếc xe của Tống Cửu Bình lao đi.
 
-Tống Thính ngồi ở ghế phụ, câu nói của bố anh vẫn văng vẳng bên tai, từng chữ từng chữ biến thành những cái tát, sau bao năm lại một lần nữa giáng xuống mặt anh rõ mồn một.
+Tống Thính ngồi ở ghế phụ, câu nói của bố cậu vẫn văng vẳng bên tai, từng chữ từng chữ biến thành những cái tát, sau bao năm lại một lần nữa giáng xuống mặt cậu rõ mồn một.
 
-Một kẻ phế vật như anh thì làm được tích sự gì...
+Một kẻ phế vật như cậu thì làm được tích sự gì...
 
-Hai má bất chợt được bàn tay ấm áp nâng lên, cái đầu đang cúi gằm của anh được đỡ ngẩng dậy đôi chút liền trông thấy gương mặt của Tống Biệt: “Đừng bận tâm ông ấy, ông ấy già lú lẫn cả rồi.”
+Hai má bất chợt được bàn tay ấm áp nâng lên, cái đầu đang cúi gằm của cậu được đỡ ngẩng dậy đôi chút liền trông thấy gương mặt của Tống Biệt: “Đừng bận tâm ông ấy, ông ấy già lú lẫn cả rồi.”
 
-Đây là lần đầu tiên Tống Thính nghe Tống Biệt nói về bố mình thiếu khách khí đến thế. Anh bật cười thành tiếng; anh cười, Tống Biệt cũng cười theo.
+Đây là lần đầu tiên Tống Thính nghe Tống Biệt nói về bố mình thiếu khách khí đến thế. Cậu bật cười thành tiếng; cậu cười, Tống Biệt cũng cười theo.
 
-Phải đấy, bố anh quả thực già lú lẫn, mà người già lú lẫn thì cũng sắp đến lúc thoái vị nhường ngôi.
+Phải đấy, bố cậu quả thực già lú lẫn, mà người già lú lẫn thì cũng sắp đến lúc thoái vị nhường ngôi.
 
 Thế nhưng chiếc ghế chỉ có một, người có thể leo lên cũng chỉ có duy nhất một người.
 
@@ -80,7 +80,7 @@ Tống Thính đọc lên cho hắn nghe: “Dư Điềm do bị kích thích b�
 
 Tống Thính nhanh chóng đưa ra phán đoán: “Cô ta cố tình dàn dựng vụ dị ứng này.”
 
-Anh biết dự tính ban đầu của Tống Biệt và cũng biết Tống Biệt không phải kẻ ngu ngốc; hắn tuyệt đối không bao giờ gửi thứ gì khiến Dư Điềm bị dị ứng cho cô ta, vậy nên chân tướng đằng sau vụ dị ứng này chỉ có một.
+Cậu biết dự tính ban đầu của Tống Biệt và cũng biết Tống Biệt không phải kẻ ngu ngốc; hắn tuyệt đối không bao giờ gửi thứ gì khiến Dư Điềm bị dị ứng cho cô ta, vậy nên chân tướng đằng sau vụ dị ứng này chỉ có một.
 
 Tống Biệt tranh thủ vượt qua ngã tư trước khi đèn chuyển màu: “Đứa bé của cô ta không phải tám tháng.”
 
@@ -102,9 +102,9 @@ Tống Biệt bấm còi một tiếng, chặn chiếc xe phía trước định
 
 Hai người tiếp tục giả vờ ngây ngô dù trong lòng rõ như ban ngày, bàn bạc tiếp. Tống Thính nói: “Giờ thì cô ta đã có lý do sinh non, nguyên nhân là tại Tống Biệt anh biệt hữu cư tâm, nhẫn tâm hãm hại.”
 
-Bốn chữ ‘biệt hữu cư tâm’ được anh cố tình nhấn giọng thật nặng. Tống Biệt nghe hiểu liền khẽ cười không thành tiếng. Chữ Biệt trong Tống Biệt là biệt hữu cư tâm, vậy chữ Thính trong Tống Thính chính là bất thính thoại.
+Bốn chữ ‘biệt hữu cư tâm’ được cậu cố tình nhấn giọng thật nặng. Tống Biệt nghe hiểu liền khẽ cười không thành tiếng. Chữ Biệt trong Tống Biệt là biệt hữu cư tâm, vậy chữ Thính trong Tống Thính chính là bất thính thoại.
 
-Tống Thính nghĩ thầm, bố anh coi trọng đứa bé này như vậy, đến lúc đó chắc chắn sẽ phân tán sự chú ý để xử lý Tống Biệt, và chính sự phân tâm này sẽ giúp Dư Điềm dễ bề qua mặt ông hơn.
+Tống Thính nghĩ thầm, bố cậu coi trọng đứa bé này như vậy, đến lúc đó chắc chắn sẽ phân tán sự chú ý để xử lý Tống Biệt, và chính sự phân tâm này sẽ giúp Dư Điềm dễ bề qua mặt ông hơn.
 
 Đúng là một người phụ nữ thông minh lại dám nghĩ dám làm.
 
@@ -112,7 +112,7 @@ Tống Thính nghĩ thầm, bố anh coi trọng đứa bé này như vậy, đ�
 
 Bộ dạng làm màu giả tạo của Tống Thính trông khá là ăn đòn.
 
-Trong hàng loạt lời nói châm chọc ngầm nhắm vào Tống Biệt của anh, ẩn chứa một chút dẫn dắt hữu ích cho quy trình tiếp theo.
+Trong hàng loạt lời nói châm chọc ngầm nhắm vào Tống Biệt của cậu, ẩn chứa một chút dẫn dắt hữu ích cho quy trình tiếp theo.
 
 “Hai hôm trước đúng là bên đó có gửi một tập tài liệu qua, nhưng dạo này anh bận xử lý một người không biết nghe lời nên vẫn chưa kịp xem.”
 
@@ -136,11 +136,11 @@ Cửa phòng sinh mở ra, tin vui cùng tiếng khóc trẻ sơ sinh đồng lo
 
 “Ba cân tám, là một bé trai mập mạp kháu khỉnh.” Nữ y tá vui vẻ đưa đứa bé trên tay cho Tống Cửu Bình xem. Tống Cửu Bình vừa nghe là con trai liền mừng đến mức lệ già lưng tròng.
 
-Tống Thính mang tâm trạng phức tạp đứng bên cạnh dõi theo. Anh tin rằng năm xưa khi mình chào đời, bố anh hẳn cũng từng vui mừng khôn xiết như thế, chỉ là...
+Tống Thính mang tâm trạng phức tạp đứng bên cạnh dõi theo. Cậu tin rằng năm xưa khi mình chào đời, bố cậu hẳn cũng từng vui mừng khôn xiết như thế, chỉ là...
 
-Một bàn tay to lớn ấm áp bất chợt đặt lên vai anh, nắm nhẹ một cái với lực vừa đủ, truyền tới cơ thể anh nguồn sức mạnh tuôn chảy không ngừng.
+Một bàn tay to lớn ấm áp bất chợt đặt lên vai cậu, nắm nhẹ một cái với lực vừa đủ, truyền tới cơ thể cậu nguồn sức mạnh tuôn chảy không ngừng.
 
-Không sao cả, anh vẫn còn Tống Biệt.
+Không sao cả, cậu vẫn còn Tống Biệt.
 
 Nhìn thấy đứa bé, Tống Cửu Bình quên sạch bách mọi thứ, quên luôn cả cô vợ vừa mới vượt cạn. Khi Dư Điềm được đẩy ra khỏi phòng sinh, chính Tống Thính là người đầu tiên tiến lên: “Dì Dư vất vả rồi, dì yên tâm, em bé rất khỏe mạnh.”
 
@@ -156,7 +156,7 @@ Vốn dĩ Tống Thính không định làm gì trong khoảng thời gian cô t
 
 Tống Thính ghé sát bên chiếc nôi nhỏ của em bé, ánh mắt tràn ngập vẻ vui mừng yêu thích: “Em trai trông lớn quá trời, chẳng giống trẻ sinh non chút nào, con thấy to ngang với trẻ sinh đủ tháng ấy.”
 
-Anh hỏi với vẻ mặt ngây thơ vô số tội: “Bố, dì Dư, hai người có tính nhầm tháng không vậy ạ?”
+Cậu hỏi với vẻ mặt ngây thơ vô số tội: “Bố, dì Dư, hai người có tính nhầm tháng không vậy ạ?”
 
 Sắc mặt Dư Điềm cứng đờ trong giây lát, liếc nhìn Tống Cửu Bình vừa khựng bước lại, sau đó gượng gạo nặn ra một nụ cười: “Cháu còn nhỏ không hiểu đâu, chuyện này không nhầm được...”
 
@@ -178,9 +178,9 @@ Gã đàn ông quay sang nhìn đứa bé, vẻ mặt lập tức trở nên d�
 
 Gã lao về phía đứa bé, nhưng giữa đường đã bị Tống Biệt chạy ùa vào ôm chặt từ phía sau ngăn không cho lại gần: “Cút ra xa con của chú Tống!”
 
-Tống Thính hoảng hốt, ngơ ngác nhìn Tống Biệt đang vật lộn giằng co với gã đàn ông. Gã này là diễn viên do bọn họ thuê tới; nếu tung thẳng bằng chứng ra sẽ làm lộ việc bọn họ sớm đã 【biệt hữu cư tâm】. Còn việc gã đàn ông là thật hay giả không quan trọng, điều quan trọng là khiến bố anh nảy sinh nghi ngờ, mà bố anh nhất định sẽ nghi ngờ. Suy cho cùng, đây là tương lai của nhà họ Tống mà ông gửi gắm biết bao kỳ vọng, thân phận tuyệt đối không được phép có bất kỳ sai sót nào.
+Tống Thính hoảng hốt, ngơ ngác nhìn Tống Biệt đang vật lộn giằng co với gã đàn ông. Gã này là diễn viên do bọn họ thuê tới; nếu tung thẳng bằng chứng ra sẽ làm lộ việc bọn họ sớm đã 【biệt hữu cư tâm】. Còn việc gã đàn ông là thật hay giả không quan trọng, điều quan trọng là khiến bố cậu nảy sinh nghi ngờ, mà bố cậu nhất định sẽ nghi ngờ. Suy cho cùng, đây là tương lai của nhà họ Tống mà ông gửi gắm biết bao kỳ vọng, thân phận tuyệt đối không được phép có bất kỳ sai sót nào.
 
-Anh liếc nhìn bố mình, quả nhiên bắt gặp sự ngờ vực trong đôi mắt đang đảo qua đảo lại đầy dò xét kia.
+Cậu liếc nhìn bố mình, quả nhiên bắt gặp sự ngờ vực trong đôi mắt đang đảo qua đảo lại đầy dò xét kia.
 
 “Anh nói bậy bạ gì thế! Tôi hoàn toàn không quen biết anh!” Dư Điềm cuống quýt hét toáng lên. Gã đàn ông bị Tống Biệt ghì chặt bắt đầu tuôn ra một tràng câu chuyện bịa đặt về quá trình hai người qua lại với nhau.
 

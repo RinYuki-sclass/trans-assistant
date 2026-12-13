@@ -8,9 +8,9 @@ Bong Bóng: (#^.^#)
 
 Tống Thính dùng chính chiếc lưỡi vừa liếm môi Tống Biệt liếm nhẹ lên môi mình, ngay trước mặt Tống Biệt, chậm rãi từng chút một lướt qua, gương mặt thanh thuần mà hàng mày khóe mắt lại đầy vẻ trêu ngươi quyến rũ.
 
-Tống Biệt từ chối để anh đè, vậy anh cần phải đập vỡ bức tường cao sừng sững kia từng viên gạch một, bắt đầu từ việc tập làm quen với chuyện hôn nhau cùng anh, làm mờ nhòa quan hệ giữa hai người, làm mờ nhòa ranh giới chung sống và làm mờ nhòa trái tim của Tống Biệt.
+Tống Biệt từ chối để cậu đè, vậy cậu cần phải đập vỡ bức tường cao sừng sững kia từng viên gạch một, bắt đầu từ việc tập làm quen với chuyện hôn nhau cùng cậu, làm mờ nhòa quan hệ giữa hai người, làm mờ nhòa ranh giới chung sống và làm mờ nhòa trái tim của Tống Biệt.
 
-Anh không còn nhiều thời gian, nhiệm vụ không cho phép cưỡng ép, anh bắt buộc phải gấp rút.
+Cậu không còn nhiều thời gian, nhiệm vụ không cho phép cưỡng ép, cậu bắt buộc phải gấp rút.
 
 Cơ mà môi Tống Biệt mềm thật đấy.
 
@@ -30,11 +30,11 @@ Vậy nên Tống Thính hiện tại dưới mí mắt hắn đã lớn thành 
 
 Tâm trạng Tống Biệt rối bời hỗn loạn, những câu hỏi nối đuôi nhau bật ra trong đầu cũng rối bời hỗn loạn, khiến gương mặt vốn có phần bạc tình kia vì quá nhiều câu hỏi mà trở nên nặng nề bi phẫn, ngược lại trông hắn có vẻ nặng tình hơn đôi chút.
 
-Nụ hôn đầu tiên, Tống Thính biết điểm dừng. Anh buông bàn tay đang khống chế đầu Tống Biệt ra, ngả người tựa lại vào tay vịn ghế sofa.
+Nụ hôn đầu tiên, Tống Thính biết điểm dừng. Cậu buông bàn tay đang khống chế đầu Tống Biệt ra, ngả người tựa lại vào tay vịn ghế sofa.
 
-Anh cầm điện thoại lên xem giờ.
+Cậu cầm điện thoại lên xem giờ.
 
-Ngày 13 tháng 10 năm 3078, 20 giờ 13 phút 14 giây, anh và Tống Biệt đã hôn nhau.
+Ngày 13 tháng 10 năm 3078, 20 giờ 13 phút 14 giây, cậu và Tống Biệt đã hôn nhau.
 
 Nụ hôn đầu.
 
@@ -46,13 +46,13 @@ Người sắp chạm ngưỡng ba mươi không còn là thằng nhóc vắt m�
 
 Ví dụ như lúc này.
 
-Ánh mắt hắn nhìn chằm chằm Tống Thính mang theo vài phần oán trách. Bầu không khí tưởng chừng như quay về thuở trước vừa nãy giờ đã tan biến sạch sẽ, anh cứ cố tình chọn đúng lúc này để làm mình làm mẩy! Chọn đúng lúc này để gây sự!
+Ánh mắt hắn nhìn chằm chằm Tống Thính mang theo vài phần oán trách. Bầu không khí tưởng chừng như quay về thuở trước vừa nãy giờ đã tan biến sạch sẽ, cậu cứ cố tình chọn đúng lúc này để làm mình làm mẩy! Chọn đúng lúc này để gây sự!
 
 Hắn hừ nặng một tiếng, thu hồi ánh mắt định đặt chân Tống Thính xuống.
 
 Tống Thính lên tiếng: “Anh vẫn chưa xoa bóp cho em.”
 
-Chuyện nào ra chuyện nấy, việc anh hôn Tống Biệt là chuyện của anh, việc Tống Biệt phải xoa bóp cho anh là chuyện của Tống Biệt, hai việc không thể đánh đồng.
+Chuyện nào ra chuyện nấy, việc cậu hôn Tống Biệt là chuyện của cậu, việc Tống Biệt phải xoa bóp cho cậu là chuyện của Tống Biệt, hai việc không thể đánh đồng.
 
 Tống Biệt liếc nhìn đôi chân kia, cuối cùng vẫn cầm lấy lọ dầu xoa bóp. Hắn thuần thục xoa ấm dầu trong lòng bàn tay trước rồi mới đặt tay lên đầu gối Tống Thính bắt đầu xoa bóp. Hắn đã đặc biệt đi học qua, động tác vô cùng chuyên nghiệp.
 
@@ -60,19 +60,19 @@ Chỉ dựa vào đủ loại kỹ năng mà bao năm nay hắn học được �
 
 Bàn tay chậm rãi xoa nắn nhưng lực phải giữ căng đều, như vậy mới xoa dầu thấm sâu vào bên trong. Đây không phải công việc nhẹ nhõm gì, mỗi lần nhân viên tới xoa bóp đều phải đi hai người cùng lúc, mỗi người phụ trách một bên chân.
 
-Tống Thính cảm nhận được hơi ấm từ dưới lòng bàn tay Tống Biệt len lỏi vào đầu gối mình, vô cùng dễ chịu, dễ chịu đến mức anh muốn rên rỉ thành tiếng.
+Tống Thính cảm nhận được hơi ấm từ dưới lòng bàn tay Tống Biệt len lỏi vào đầu gối mình, vô cùng dễ chịu, dễ chịu đến mức cậu muốn rên rỉ thành tiếng.
 
 Nhưng thôi bỏ đi.
 
-Chắc chắn Tống Biệt mà nghe thấy sẽ dựng lông lên cho xem, anh cứ ngoan ngoãn tận hưởng màn xoa bóp cho lành. Kẻ rảnh rỗi không có việc gì làm lúc này mới để ý tới dấu bàn tay trên mặt Tống Biệt mà nãy giờ anh bỏ qua, Tống Thính liền gửi một tin nhắn cho Quản gia Vương.
+Chắc chắn Tống Biệt mà nghe thấy sẽ dựng lông lên cho xem, cậu cứ ngoan ngoãn tận hưởng màn xoa bóp cho lành. Kẻ rảnh rỗi không có việc gì làm lúc này mới để ý tới dấu bàn tay trên mặt Tống Biệt mà nãy giờ cậu bỏ qua, Tống Thính liền gửi một tin nhắn cho Quản gia Vương.
 
 Tống Biệt xoa bóp xong đầu gối lại đổ thêm chút dầu ra tay, tiếp tục xoa bóp xuôi xuống dưới. Dưới lòng bàn tay có thể cảm nhận được độ gồ ghề của những vết sẹo; một đôi chân vốn dĩ lành lặn có thể nhảy nhót chạy nhảy, vì hắn mà biến thành thế này.
 
 Khi tai nạn xảy ra năm đó, họ được đưa tới bệnh viện. Hắn chỉ bị vài vết trầy xước nhẹ, còn Tống Thính nằm trong phòng phẫu thuật sống chết chưa rõ. Thật ra hắn không nhớ quá rõ ràng rốt cuộc tai nạn xảy ra cụ thể thế nào, mấy ngày ở bệnh viện đã diễn ra những chuyện gì, lúc ấy mọi thứ đều quá hỗn loạn.
 
-Hắn chỉ nhớ gương mặt trắng bệch của Tống Thính khi được đẩy ra khỏi phòng phẫu thuật, nhớ ngày hôm đó bác sĩ và y tá ra vào phòng bệnh tổng cộng mười hai lần, nhớ chú Tống đã khóc rất lâu, nhớ lúc Tống Thính tỉnh lại là ba giờ sáng. Anh mở mắt ra, câu đầu tiên nói là “Con chết rồi sao?”, câu thứ hai là “Anh Biệt đâu?”, câu thứ ba là “Con thấy hơi khó chịu.”
+Hắn chỉ nhớ gương mặt trắng bệch của Tống Thính khi được đẩy ra khỏi phòng phẫu thuật, nhớ ngày hôm đó bác sĩ và y tá ra vào phòng bệnh tổng cộng mười hai lần, nhớ chú Tống đã khóc rất lâu, nhớ lúc Tống Thính tỉnh lại là ba giờ sáng. Cậu mở mắt ra, câu đầu tiên nói là “Con chết rồi sao?”, câu thứ hai là “Anh Biệt đâu?”, câu thứ ba là “Con thấy hơi khó chịu.”
 
-Lúc đó thuốc tê vẫn còn tác dụng nên anh chưa thấy đau. Thuốc bắt đầu tan vào khoảng tám giờ sáng, tiếng kêu gào thảm thiết của Tống Thính vang vọng khắp cả tòa nhà. Từ giây phút ấy, thế giới của Tống Thính không còn ngày nắng nữa, nước mắt của anh là một cơn mưa chẳng bao giờ tạnh, dẫu không còn rơi xuống từ khóe mắt thì vẫn luôn tuôn chảy từ tận đáy lòng.
+Lúc đó thuốc tê vẫn còn tác dụng nên cậu chưa thấy đau. Thuốc bắt đầu tan vào khoảng tám giờ sáng, tiếng kêu gào thảm thiết của Tống Thính vang vọng khắp cả tòa nhà. Từ giây phút ấy, thế giới của Tống Thính không còn ngày nắng nữa, nước mắt của cậu là một cơn mưa chẳng bao giờ tạnh, dẫu không còn rơi xuống từ khóe mắt thì vẫn luôn tuôn chảy từ tận đáy lòng.
 
 Hắn nhớ chú Tống hận hắn thấu xương, đỏ mắt đòi đuổi hắn đi.
 
@@ -80,7 +80,7 @@ Hắn quả thực không còn mặt mũi nào ở lại nhà họ Tống, nhưn
 
 Chính là Tống Thính.
 
-Tống Thính đã mở lời cầu xin chú Tống, anh nói: “Bố, con không đứng dậy được nữa, vậy hãy để anh Biệt làm đôi chân của con đi.”
+Tống Thính đã mở lời cầu xin chú Tống, cậu nói: “Bố, con không đứng dậy được nữa, vậy hãy để anh Biệt làm đôi chân của con đi.”
 
 Tống Biệt xoa nắn bắp chân Tống Thính. Những chuyện cũ ấy bao năm qua hắn cứ hết lần này tới lần khác nhớ lại. Cuộc đời của hắn và Tống Thính dường như đã dừng hẳn lại ở khoảnh khắc đó, không bao giờ tiến về phía trước thêm được nữa. Tất cả những gì họ làm hiện tại chẳng qua chỉ là trồng một cái cây, cắm một bông hoa tại nơi ấy, tạo dựng một cảnh tượng phồn vinh giả tạo, nhưng thực chất họ chưa hề bước tiếp một bước nào.
 
@@ -94,7 +94,7 @@ Tống Biệt hỏi: “Em va vào đâu à?”
 
 Tống Thính ngồi thẳng lưng nghiêng người lại gần hắn. Có kinh nghiệm từ lần trước, Tống Biệt theo bản năng ngả người ra sau. Tống Thính bĩu môi: “Dùng cho anh đấy, Tổng giám đốc Tống định ngày mai vác dấu bàn tay trên mặt tới công ty à?”
 
-Tống Biệt lộ ra vẻ mặt kiểu ‘coi như em vẫn còn chút lương tâm’, dù hắn nghĩ kể cả có bôi thuốc thì vết hằn bàn tay này ngày mai cũng chưa chắc đã tan hết. Nhưng xét đến sức lực mà Tống Thính vừa thể hiện ban nãy, anh không vung một tát đánh bay cả răng hắn thì đã tính là nương tay lắm.
+Tống Biệt lộ ra vẻ mặt kiểu ‘coi như em vẫn còn chút lương tâm’, dù hắn nghĩ kể cả có bôi thuốc thì vết hằn bàn tay này ngày mai cũng chưa chắc đã tan hết. Nhưng xét đến sức lực mà Tống Thính vừa thể hiện ban nãy, cậu không vung một tát đánh bay cả răng hắn thì đã tính là nương tay lắm.
 
 Nhưng mà...
 
@@ -102,39 +102,39 @@ Nhưng mà...
 
 Tống Thính xịt thuốc lên tay mình hai nhát rồi đưa lên xoa đều lên mặt Tống Biệt, vẻ mặt nghiêm túc đáp: “Em ăn rau chân vịt tăng lực đấy.”
 
-Tống Biệt cảm thấy anh nên uống chút thuốc tâm thần thì hơn, không hỏi thêm nữa, vừa để mặc Tống Thính xoa mặt cho mình vừa tiếp tục xoa bóp chân anh.
+Tống Biệt cảm thấy cậu nên uống chút thuốc tâm thần thì hơn, không hỏi thêm nữa, vừa để mặc Tống Thính xoa mặt cho mình vừa tiếp tục xoa bóp chân cậu.
 
-Tống Thính lắc lư bàn tay xoa qua xoa lại trên má Tống Biệt. Đây là lần đầu tiên anh đánh Tống Biệt, nhưng hẳn là cái tát thứ hai Tống Biệt phải hứng chịu kể từ khi bước chân vào nhà họ Tống. Cái đầu tiên là do bố anh đánh, ngay trong ngày họ gặp nạn.
+Tống Thính lắc lư bàn tay xoa qua xoa lại trên má Tống Biệt. Đây là lần đầu tiên cậu đánh Tống Biệt, nhưng hẳn là cái tát thứ hai Tống Biệt phải hứng chịu kể từ khi bước chân vào nhà họ Tống. Cái đầu tiên là do bố cậu đánh, ngay trong ngày họ gặp nạn.
 
-Ngoài phòng phẫu thuật, Tống Biệt nhận lỗi và xin lỗi bố anh vừa vội vã chạy tới, bị ông tát một phát ngã nhào xuống đất, thế là hắn quỳ rạp dưới sàn dập đầu xin lỗi ông.
+Ngoài phòng phẫu thuật, Tống Biệt nhận lỗi và xin lỗi bố cậu vừa vội vã chạy tới, bị ông tát một phát ngã nhào xuống đất, thế là hắn quỳ rạp dưới sàn dập đầu xin lỗi ông.
 
-Anh từng xem đoạn video ấy.
+Cậu từng xem đoạn video ấy.
 
-Quần áo trên người Tống Biệt dính đầy máu của anh, hoảng sợ và áy náy dập đầu liên tục đến mức rách cả trán.
+Quần áo trên người Tống Biệt dính đầy máu của cậu, hoảng sợ và áy náy dập đầu liên tục đến mức rách cả trán.
 
 Đó là tai nạn ngoài ý muốn, kỳ thực không thể trách lên đầu Tống Biệt.
 
-Họ chỉ đang chơi đùa bên ngoài như thường lệ, chẳng qua khi chiếc xe lao thẳng về phía Tống Biệt, anh chẳng kịp nghĩ ngợi gì đã đẩy Tống Biệt không hề hay biết kia ra.
+Họ chỉ đang chơi đùa bên ngoài như thường lệ, chẳng qua khi chiếc xe lao thẳng về phía Tống Biệt, cậu chẳng kịp nghĩ ngợi gì đã đẩy Tống Biệt không hề hay biết kia ra.
 
 Nếu biết trước hậu quả nghiêm trọng đến nhường này...
 
-Bàn tay Tống Thính đang xoa mặt Tống Biệt tăng thêm chút lực. Anh thấy Tống Biệt vì đau mà khẽ nhíu mày nhưng không hề hé răng. Đôi đồng tử nằm sâu trong hốc mắt kia sớm đã chẳng còn vẻ hoảng loạn bất an năm nào, hắn đã học được cách che giấu cảm xúc. Đến khi bản thân anh nhận ra điều này thì nhiều năm đã trôi qua, chiếc mặt nạ kia gắn chặt chết cứng trên gương mặt Tống Biệt. Ngoài ra, trái tim chất chứa đầy áy náy của người đàn ông bị bỏ bê quá lâu, thiếu hụt dưỡng chất nên xuất hiện những vết nứt, và hắn đã dùng tham vọng để lấp đầy những kẽ nứt ấy.
+Bàn tay Tống Thính đang xoa mặt Tống Biệt tăng thêm chút lực. Cậu thấy Tống Biệt vì đau mà khẽ nhíu mày nhưng không hề hé răng. Đôi đồng tử nằm sâu trong hốc mắt kia sớm đã chẳng còn vẻ hoảng loạn bất an năm nào, hắn đã học được cách che giấu cảm xúc. Đến khi bản thân cậu nhận ra điều này thì nhiều năm đã trôi qua, chiếc mặt nạ kia gắn chặt chết cứng trên gương mặt Tống Biệt. Ngoài ra, trái tim chất chứa đầy áy náy của người đàn ông bị bỏ bê quá lâu, thiếu hụt dưỡng chất nên xuất hiện những vết nứt, và hắn đã dùng tham vọng để lấp đầy những kẽ nứt ấy.
 
 Nếu biết trước...
 
 Tống Thính năm mười ba tuổi có lẽ vẫn sẽ làm như vậy, nhưng Tống Thính của hiện tại...
 
-Tống Thính năm mười ba tuổi sau khi tỉnh lại không nỡ thấy Tống Biệt bị bố mình đuổi đi, anh suy đi tính lại mới chọn một lý do mà bố anh không thể từ chối.
+Tống Thính năm mười ba tuổi sau khi tỉnh lại không nỡ thấy Tống Biệt bị bố mình đuổi đi, cậu suy đi tính lại mới chọn một lý do mà bố cậu không thể từ chối.
 
 Tống Thính của hiện tại khẽ đặt một nụ hôn lên mắt Tống Biệt: “Tống Biệt, anh làm em rất thất vọng.”
 
 Cả người Tống Biệt chấn động.
 
-Chiếc mặt nạ đâm sâu vào da thịt hắn xuất hiện vết rạn. Tống Thính lại nhìn thấy nỗi hoảng loạn bất an trong đôi mắt ấy, dường như chỉ giây tiếp theo thôi là hắn sẽ quỳ sụp xuống đất xin lỗi nhận sai với mình hệt như cách hắn từng làm với bố anh năm xưa.
+Chiếc mặt nạ đâm sâu vào da thịt hắn xuất hiện vết rạn. Tống Thính lại nhìn thấy nỗi hoảng loạn bất an trong đôi mắt ấy, dường như chỉ giây tiếp theo thôi là hắn sẽ quỳ sụp xuống đất xin lỗi nhận sai với mình hệt như cách hắn từng làm với bố cậu năm xưa.
 
-Bàn tay bôi thuốc cho Tống Biệt khẽ vỗ nhẹ lên gương mặt kia, anh ngả người dựa lại vào tay vịn ghế sofa. Thật ra anh không bận tâm chuyện Tống Biệt có tham vọng, cho dù thứ hắn mưu cầu là công ty nhà họ Tống, là tất cả những gì vốn thuộc về anh; anh thậm chí còn tán thưởng tham vọng của Tống Biệt, bởi anh cho rằng tham vọng là món trang sức đẹp đẽ nhất của loài người.
+Bàn tay bôi thuốc cho Tống Biệt khẽ vỗ nhẹ lên gương mặt kia, cậu ngả người dựa lại vào tay vịn ghế sofa. Thật ra cậu không bận tâm chuyện Tống Biệt có tham vọng, cho dù thứ hắn mưu cầu là công ty nhà họ Tống, là tất cả những gì vốn thuộc về cậu; cậu thậm chí còn tán thưởng tham vọng của Tống Biệt, bởi cậu cho rằng tham vọng là món trang sức đẹp đẽ nhất của loài người.
 
-Nhưng Tống Biệt không được phép vì người khác mà bắt anh chịu ấm ức.
+Nhưng Tống Biệt không được phép vì người khác mà bắt cậu chịu ấm ức.
 
 Đó là tội chết.
 
@@ -156,9 +156,9 @@ Hai trái tim chung chăn gối đều mang đầy ấm ức nhưng chẳng th�
 
 Tống Thính nhận được tin nhắn của Chu Thập Ức: 【Ngài Tống, bước tiếp theo tôi cần làm gì ạ?】
 
-Anh nhìn chằm chằm dòng tin nhắn này. Kỳ thực không còn cần thiết phải thử lòng nữa, Tống Biệt vốn luôn đứng sau lưng anh nay đã bước chân về phía người khác, nếu tiếp tục dò xét chỉ khiến bản thân anh thêm khó coi. Nếu có một ngày Tống Biệt thật sự vì Chu Thập Ức mà quát mắng anh, dùng ánh mắt căm ghét phẫn nộ nhìn anh, triệt để không đứng về phía anh nữa.
+Cậu nhìn chằm chằm dòng tin nhắn này. Kỳ thực không còn cần thiết phải thử lòng nữa, Tống Biệt vốn luôn đứng sau lưng cậu nay đã bước chân về phía người khác, nếu tiếp tục dò xét chỉ khiến bản thân cậu thêm khó coi. Nếu có một ngày Tống Biệt thật sự vì Chu Thập Ức mà quát mắng cậu, dùng ánh mắt căm ghét phẫn nộ nhìn cậu, triệt để không đứng về phía cậu nữa.
 
-Có lẽ anh sẽ giết chết Tống Biệt.
+Có lẽ cậu sẽ giết chết Tống Biệt.
 
 【Tạm thời chưa cần làm gì, cứ nghỉ ngơi cho tốt.】
 
@@ -166,19 +166,19 @@ Có lẽ anh sẽ giết chết Tống Biệt.
 
 【Ngủ ngon.】
 
-Tống Thính nhét điện thoại xuống dưới gối. Qua mấy lần tiếp xúc, anh cũng phần nào hiểu được con người Chu Thập Ức: một người tích cực lạc quan như vậy mà lại bị Tống Biệt bức ép đến mức trầm cảm nhảy lầu.
+Tống Thính nhét điện thoại xuống dưới gối. Qua mấy lần tiếp xúc, cậu cũng phần nào hiểu được con người Chu Thập Ức: một người tích cực lạc quan như vậy mà lại bị Tống Biệt bức ép đến mức trầm cảm nhảy lầu.
 
-Anh nghĩ đến những chuyện Bong Bóng kể về những việc Tống Biệt từng làm: bắt Chu Thập Ức chuyện gì cũng phải báo cáo. Bản thân anh nếu có ý định ra ngoài trong lúc Tống Biệt không thể đi cùng thì cũng phải báo trước, và lịch trình của Tống Biệt cũng cần báo cho anh biết.
+Cậu nghĩ đến những chuyện Bong Bóng kể về những việc Tống Biệt từng làm: bắt Chu Thập Ức chuyện gì cũng phải báo cáo. Bản thân cậu nếu có ý định ra ngoài trong lúc Tống Biệt không thể đi cùng thì cũng phải báo trước, và lịch trình của Tống Biệt cũng cần báo cho cậu biết.
 
-Còn về chuyện giám sát: người làm trong nhà, vệ sĩ khi ra ngoài, những người này dẫu không báo cáo nhất cử nhất động của anh cho Tống Biệt, nhưng chỉ cần anh có biểu hiện gì khác ngày thường là họ sẽ lập tức bẩm báo. Với chuyện này anh sớm đã quen thuộc, thậm chí còn thấy an tâm.
+Còn về chuyện giám sát: người làm trong nhà, vệ sĩ khi ra ngoài, những người này dẫu không báo cáo nhất cử nhất động của cậu cho Tống Biệt, nhưng chỉ cần cậu có biểu hiện gì khác ngày thường là họ sẽ lập tức bẩm báo. Với chuyện này cậu sớm đã quen thuộc, thậm chí còn thấy an tâm.
 
-Cứ hễ nghĩ tới việc bất kể mình ở đâu làm gì thì Tống Biệt đều nắm rõ tình hình của mình, anh liền chẳng còn sợ hãi điều gì.
+Cứ hễ nghĩ tới việc bất kể mình ở đâu làm gì thì Tống Biệt đều nắm rõ tình hình của mình, cậu liền chẳng còn sợ hãi điều gì.
 
-Không gian riêng tư ư? Không gian riêng tư của anh và Tống Biệt chính là bộ não của mỗi người, cơ mà đại khái họ cũng đoán được đối phương đang nghĩ gì.
+Không gian riêng tư ư? Không gian riêng tư của cậu và Tống Biệt chính là bộ não của mỗi người, cơ mà đại khái họ cũng đoán được đối phương đang nghĩ gì.
 
-Không tin tưởng đối phương ư? Nghi kỵ lẫn nhau vốn là trò chơi thú vị nhất trên thế giới này, anh và Tống Biệt đã chơi với nhau suốt bao lâu nay.
+Không tin tưởng đối phương ư? Nghi kỵ lẫn nhau vốn là trò chơi thú vị nhất trên thế giới này, cậu và Tống Biệt đã chơi với nhau suốt bao lâu nay.
 
-Anh xâu chuỗi lại một lượt: chuyện đó thật sự có thể ép người ta đến mức trầm cảm rồi nhảy lầu sao?
+Cậu xâu chuỗi lại một lượt: chuyện đó thật sự có thể ép người ta đến mức trầm cảm rồi nhảy lầu sao?
 
 Hôm sau, dấu bàn tay trên mặt Tống Biệt quả nhiên chưa tan. Chẳng những chưa tan mà hốc mắt hắn còn hơi ửng đỏ. Rửa mặt xong, hắn không vuốt phần tóc trước trán ra sau theo kiểu rẽ ngôi bảy ba như mọi khi.
 
@@ -188,11 +188,11 @@ Tống Biệt đáp: “Anh có quyền và tự do quyết định kiểu tóc 
 
 Tống Thính: “...Anh đang tuổi nổi loạn à?”
 
-Sau khi anh đánh răng rửa mặt bước ra, Tống Biệt đã thay quần áo chỉnh tề đi tới bên anh. Mái tóc trước trán rũ xuống khiến Tống Biệt trông rất giống một cậu nam sinh đại học, một cậu nam sinh đại học dáng người cực chuẩn mặc bộ vest xám đậm, trên mặt còn vương một vết tát gợi cho người ta bao suy nghĩ miên man.
+Sau khi cậu đánh răng rửa mặt bước ra, Tống Biệt đã thay quần áo chỉnh tề đi tới bên cậu. Mái tóc trước trán rũ xuống khiến Tống Biệt trông rất giống một cậu nam sinh đại học, một cậu nam sinh đại học dáng người cực chuẩn mặc bộ vest xám đậm, trên mặt còn vương một vết tát gợi cho người ta bao suy nghĩ miên man.
 
 Tống Thính nói: “Em hơi thiếu ngủ.”
 
-Tống Biệt vừa khom người ghé sát lại chuẩn bị thay đồ cho anh, vừa nói: “Đợi ăn sáng xong rồi...”
+Tống Biệt vừa khom người ghé sát lại chuẩn bị thay đồ cho cậu, vừa nói: “Đợi ăn sáng xong rồi...”
 
 Tống Thính chộp ngay lấy cà vạt của hắn quấn hai vòng lên tay, đồng thời hôn thẳng lên môi Tống Biệt, hơn nữa còn nhân cơ hội hắn đang mở miệng nói chuyện mà trực tiếp đánh chiếm thành trì. Chiếc lưỡi mềm mại hóa thành tên cường đạo, hóa thành vị tướng quân, hóa thành tên thổ phỉ hung hãn xông vào khoang miệng Tống Biệt càn quét, vơ vét, chiếm hữu và nếm trải.
 
@@ -204,9 +204,9 @@ Bàn tay còn lại càng vòng lên câu lấy cổ Tống Biệt, rõ ràng l�
 
 Cà vạt bị túm chặt nên đầu không nhấc lên nổi, thế là cánh tay hắn dồn lực chống mạnh lên xe lăn. Tuy đã tự nâng được người lên nhưng Tống Thính đang đu trên cổ hắn cũng bị nhấc bổng theo. Hai người chẳng hề tách rời lấy một phân, chẳng qua từ việc Tống Thính kéo hắn xuống hôn biến thành trông như hắn đang ôm Tống Thính mà hôn.
 
-Tống Thính xưa nay toàn tự chơi một mình. Hồi xem phim thấy người ta cứ hôn tới hôn lui còn thấy tốn thời gian, giờ anh mới hoàn toàn thấu hiểu: hôn môi thật sự rất sướng, cho dù trong đó không hề chứa đựng chút tình cảm nào.
+Tống Thính xưa nay toàn tự chơi một mình. Hồi xem phim thấy người ta cứ hôn tới hôn lui còn thấy tốn thời gian, giờ cậu mới hoàn toàn thấu hiểu: hôn môi thật sự rất sướng, cho dù trong đó không hề chứa đựng chút tình cảm nào.
 
-Anh kéo đầu lưỡi Tống Biệt vào trong khoang miệng mình. Chiếc lưỡi đang cuống quýt muốn chạy trốn kia hoảng loạn mất phương hướng, gần như đảo một vòng, liếm một vòng trong miệng anh, sướng đến mức các ngón chân trong đôi dép lê của anh cũng quắp chặt lại.
+Cậu kéo đầu lưỡi Tống Biệt vào trong khoang miệng mình. Chiếc lưỡi đang cuống quýt muốn chạy trốn kia hoảng loạn mất phương hướng, gần như đảo một vòng, liếm một vòng trong miệng cậu, sướng đến mức các ngón chân trong đôi dép lê của cậu cũng quắp chặt lại.
 
 Mãi đến khi không khí cạn dần, cảm giác ngạt thở từng đợt truyền tới, Tống Thính mới kết thúc nụ hôn lưỡi ướt át này.
 
@@ -238,7 +238,7 @@ Hắn bắt đầu thay quần áo cho Tống Thính, cả hai không ai nói th
 
 Tổng giám đốc Tống ở nhà có thể bị đánh, bị mắng, bị hôn đến sưng đỏ cả môi, nhưng ra ngoài giao thiệp vẫn phải giữ thể diện.
 
-Tống Thính vốn định lén trốn ra ngoài chơi, nào ngờ bố anh lại đến. Kể từ khi anh và Tống Biệt dọn ra ở riêng, bố anh chưa từng ghé qua bao giờ. Đúng là vô sự bất đăng tam bảo điện, chỉ là nhất thời Tống Thính cũng chưa đoán ra lý do ông tới đây.
+Tống Thính vốn định lén trốn ra ngoài chơi, nào ngờ bố cậu lại đến. Kể từ khi cậu và Tống Biệt dọn ra ở riêng, bố cậu chưa từng ghé qua bao giờ. Đúng là vô sự bất đăng tam bảo điện, chỉ là nhất thời Tống Thính cũng chưa đoán ra lý do ông tới đây.
 
 Huống hồ vừa tới nơi, ông đã đi tham quan một lượt căn nhà của họ.
 
@@ -246,17 +246,17 @@ Tống Thính đi cùng ông dạo hết chỗ này tới chỗ khác, rồi lê
 
 Tống Cửu Bình nhìn chằm chằm chiếc giường lớn kia hồi lâu, quay đầu nhìn về phía Tống Thính, ông thật sự không ngờ tới: “Bây giờ hai đứa vẫn ngủ chung à?”
 
-Câu hỏi này suýt nữa khiến Tống Thính bật cười. Năm mười sáu tuổi dọn ra ngoài, năm nay anh hai mươi lăm tuổi, đến cả việc anh ngủ ở đâu mà bố anh còn chẳng biết.
+Câu hỏi này suýt nữa khiến Tống Thính bật cười. Năm mười sáu tuổi dọn ra ngoài, năm nay cậu hai mươi lăm tuổi, đến cả việc cậu ngủ ở đâu mà bố cậu còn chẳng biết.
 
 “Vâng ạ.”
 
 Tống Cửu Bình ngồi xuống ghế sofa trong phòng ngủ rồi bảo Tống Thính đóng cửa lại. Tống Thính lâu lắm rồi mới bị sai vặt làm việc, trong lòng thầm nghĩ hẳn là Tống Biệt sắp về tới nơi.
 
-Bố anh đến, chắc chắn sẽ có người mật báo cho Tống Biệt, hắn nhất định sẽ quay về, sẽ không để anh một mình đối mặt với ông.
+Bố cậu đến, chắc chắn sẽ có người mật báo cho Tống Biệt, hắn nhất định sẽ quay về, sẽ không để cậu một mình đối mặt với ông.
 
 Tống Thính điều khiển xe lăn tới đối diện Tống Cửu Bình, vẻ mặt cung kính ngoan ngoãn: “Bố, mấy hôm nay dì Dư thế nào rồi ạ? Con cũng đang định qua thăm dì.”
 
-Nghe anh nhắc tới cô vợ đang mang thai đứa con của mình, Tống Cửu Bình bật cười: “Dì Dư con khỏe lắm. Lần này bố qua đây là có chuyện muốn bàn với con.”
+Nghe cậu nhắc tới cô vợ đang mang thai đứa con của mình, Tống Cửu Bình bật cười: “Dì Dư con khỏe lắm. Lần này bố qua đây là có chuyện muốn bàn với con.”
 
 “Bố có việc cứ gọi con qua là được rồi, việc gì phải đích thân chạy một chuyến thế này.”
 
@@ -272,11 +272,11 @@ Tống Thính bừng tỉnh đại ngộ, hóa ra là vì chuyện này mà ông
 
 “Đây là chuyện tốt mà bố, dù sao anh Biệt cũng chẳng còn nhỏ nữa, vả lại người bố thấy hợp thì chắc chắn là hợp.”
 
-Tống Cửu Bình không nhìn ra manh mối gì trên gương mặt anh: “Con nghĩ thế thật à?”
+Tống Cửu Bình không nhìn ra manh mối gì trên gương mặt cậu: “Con nghĩ thế thật à?”
 
-“Đương nhiên rồi ạ, lập gia đình, sinh con đẻ cái là chuyện quá đỗi bình thường.” Biểu hiện của Tống Thính vô cùng tự nhiên. Anh quả thật nghĩ như vậy, miễn là Tống Biệt bằng lòng, và miễn là vị trí của anh không bị lung lay.
+“Đương nhiên rồi ạ, lập gia đình, sinh con đẻ cái là chuyện quá đỗi bình thường.” Biểu hiện của Tống Thính vô cùng tự nhiên. Cậu quả thật nghĩ như vậy, miễn là Tống Biệt bằng lòng, và miễn là vị trí của cậu không bị lung lay.
 
-Vì thế phản ứng trên gương mặt anh không hề có lấy một kẽ hở. Tống Cửu Bình ít nhiều cũng yên tâm đôi phần: “Bố hỏi vậy vì sợ con nghĩ ngợi chuyện bố mai mối cho nó mà chưa tìm cho con. Bố chỉ thấy con còn nhỏ nên chưa vội thôi.”
+Vì thế phản ứng trên gương mặt cậu không hề có lấy một kẽ hở. Tống Cửu Bình ít nhiều cũng yên tâm đôi phần: “Bố hỏi vậy vì sợ con nghĩ ngợi chuyện bố mai mối cho nó mà chưa tìm cho con. Bố chỉ thấy con còn nhỏ nên chưa vội thôi.”
 
 “Con đều nghe theo sắp xếp của bố hết ạ.”
 
@@ -294,7 +294,7 @@ Hắn tươi cười rạng rỡ đi tới: “Vừa nghe tin chú qua là cháu
 
 Tống Thính ngẩng đầu nhìn Tống Biệt: “Anh Biệt, có tin vui nhé, bố em định giới thiệu đối tượng cho anh đấy, còn đổi chỗ ở mới cho em để tiện cho anh hẹn hò yêu đương.”
 
-Giọng điệu anh trêu chọc, hệt như đang chọc ghẹo Tống Biệt.
+Giọng điệu cậu trêu chọc, hệt như đang chọc ghẹo Tống Biệt.
 
 Tống Biệt liếc nhìn Tống Thính một cái, động tác tự nhiên ngồi xuống bên cạnh: “Thật ạ? Chú Tống định giới thiệu đại mỹ nhân nào cho cháu thế?”
 
@@ -304,7 +304,7 @@ Tống Biệt liếc nhìn Tống Thính một cái, động tác tự nhiên ng
 
 Tống Thính cười nhạo trong lòng: câu này chẳng đến lượt một kẻ cưới cô vợ bằng tuổi con trai mình lên tiếng dạy đời.
 
-Đuổi anh dọn ra ngoài à!
+Đuổi cậu dọn ra ngoài à!
 
 Em mách ngay chuyện vợ ông đi ngoại tình cho ông nghe bây giờ!
 

@@ -1,4 +1,4 @@
-Trong phòng bệnh hỗn loạn tưng bừng. Tống Thính che lấy cái đầu nhỏ xíu của em bé để thằng nhóc khỏi bị dọa sợ. Sau khi gã đàn ông thốt ra hai chữ xét nghiệm huyết thống, bố anh bỗng bước nhanh hai bước lên trước, vung thẳng một cú đấm vào mặt gã đàn ông đang bị Tống Biệt giữ chặt.
+Trong phòng bệnh hỗn loạn tưng bừng. Tống Thính che lấy cái đầu nhỏ xíu của em bé để thằng nhóc khỏi bị dọa sợ. Sau khi gã đàn ông thốt ra hai chữ xét nghiệm huyết thống, bố cậu bỗng bước nhanh hai bước lên trước, vung thẳng một cú đấm vào mặt gã đàn ông đang bị Tống Biệt giữ chặt.
 
 Một chiếc mũ xanh mơn mởn lờ mờ sắp chụp lên đầu, Tống Cửu Bình hận không thể đánh chết gã đàn ông này ngay tại chỗ.
 
@@ -6,7 +6,7 @@ Gã đàn ông bị đấm lệch cả đầu, khóe miệng rách toạc. Gã n
 
 Tống Cửu Bình giận đến trợn trừng hai mắt đỏ ngầu, vung nắm đấm định lao tới đánh gã tiếp. Tống Thính run rẩy cất tiếng gọi: “Bố!”
 
-Khi Tống Cửu Bình ngoái lại nhìn, đôi mắt đong đầy xót xa của anh ngấn lệ long lanh: “Đừng làm em bé sợ.”
+Khi Tống Cửu Bình ngoái lại nhìn, đôi mắt đong đầy xót xa của cậu ngấn lệ long lanh: “Đừng làm em bé sợ.”
 
 Đôi mắt đỏ ngầu như máu của Tống Cửu Bình hướng về phía sinh linh bé bỏng vừa mới chào đời kia. Tuy hiện giờ huyết thống đứa bé còn bỏ ngỏ, nhưng dù sao đây cũng là đứa con ông mong ngóng bấy lâu, cuối cùng ông vẫn kìm nén được cơn giận mà bình tĩnh lại.
 
@@ -42,7 +42,7 @@ Dư Điềm ngồi không vững, người lảo đảo nghiêng ngả: “Cậu
 
 Bị ngắt lời, Tống Cửu Bình bất mãn quay sang nhìn Tống Thính. Tống Thính—kẻ bị gạt hoàn toàn ra rìa trong 【cuộc chiến tranh giành quyền thừa kế tập đoàn tương lai】 này—lên tiếng: “Bố, sắc mặt dì Dư không ổn lắm, hay là gọi bác sĩ vào xem trước đi ạ.”
 
-Cái đầu đang lắc lư không kiểm soát của Dư Điềm xoay về phía anh. Vẻ mặt dữ tợn trên khuôn mặt người phụ nữ thoáng dịu đi trong tích tắc, giây tiếp theo cô ta liền kiệt sức đổ gục xuống giường, nhưng ý thức vẫn còn tỉnh táo, trong lòng điên cuồng tự nhủ lúc này tuyệt đối không được ngất xỉu, tuyệt đối không được ngất xỉu.
+Cái đầu đang lắc lư không kiểm soát của Dư Điềm xoay về phía cậu. Vẻ mặt dữ tợn trên khuôn mặt người phụ nữ thoáng dịu đi trong tích tắc, giây tiếp theo cô ta liền kiệt sức đổ gục xuống giường, nhưng ý thức vẫn còn tỉnh táo, trong lòng điên cuồng tự nhủ lúc này tuyệt đối không được ngất xỉu, tuyệt đối không được ngất xỉu.
 
 Tống Thính bấm chuông gọi, bác sĩ và y tá nhanh chóng chạy tới.
 
@@ -50,9 +50,9 @@ Gã diễn viên kia thấy vậy liền vô cùng tận tâm với nghề mà g
 
 Tống Thính lặng lẽ nhướng mày: tự thêm thoại cơ đấy.
 
-Anh đâu có sắp xếp cho gã hai câu thoại này, cơ mà hai câu này thêm vào hay lắm, bố anh đã tức đến mức đưa tay ôm ngực. Ngẫm lại bố anh cả đời sĩ diện hão; trước đây nỗi nhục duy nhất khiến ông không ngóc đầu lên nổi là có một đứa con trai tàn phế, giờ thì lại thêm một chuyện mất mặt nữa: đứa con trai thứ hai của ông hóa ra chẳng phải giống nòi của ông.
+Cậu đâu có sắp xếp cho gã hai câu thoại này, cơ mà hai câu này thêm vào hay lắm, bố cậu đã tức đến mức đưa tay ôm ngực. Ngẫm lại bố cậu cả đời sĩ diện hão; trước đây nỗi nhục duy nhất khiến ông không ngóc đầu lên nổi là có một đứa con trai tàn phế, giờ thì lại thêm một chuyện mất mặt nữa: đứa con trai thứ hai của ông hóa ra chẳng phải giống nòi của ông.
 
-Tống Biệt vẫn miệt mài giữ chặt gã đàn ông, tranh thủ liếc trộm Tống Thính một cái không hề lộ liễu, vừa khéo bắt gặp anh đang làm mặt quỷ trêu đứa trẻ sơ sinh.
+Tống Biệt vẫn miệt mài giữ chặt gã đàn ông, tranh thủ liếc trộm Tống Thính một cái không hề lộ liễu, vừa khéo bắt gặp cậu đang làm mặt quỷ trêu đứa trẻ sơ sinh.
 
 Bác sĩ khám xong liền nói: “Không sao đâu, nhưng mà...”
 
@@ -74,7 +74,7 @@ Tống Biệt phải trông chừng 【gian phu】, còn Tống Thính trong m�
 
 Ông vừa đi khuất, gã gian phu liền ngừng khóc ngay. Khóc mãi cũng mệt, huống hồ gã vừa phải ăn một đấm. Tuy nhiên trước khi tới đây đã giao kèo trước với gã về khả năng bị đánh và cũng đã trả sẵn chi phí chịu đòn. Ba người trao đổi ánh mắt im lặng; dù trong phòng lúc này chỉ còn một Dư Điềm đang ngủ say, bọn họ vẫn tiếp tục giữ vững vai diễn của mình.
 
-Tống Thính cụp mắt nhìn bàn tay đang gõ nhịp liên hồi trên đầu gối, không bao giờ chán cảm giác chân thực từ đầu gối truyền về. Chẳng mấy chốc nữa em trai anh sẽ bị loại khỏi cuộc chơi, không biết Tống Biệt sẽ an phận ẩn mình thêm một thời gian hay lập tức hành động?
+Tống Thính cụp mắt nhìn bàn tay đang gõ nhịp liên hồi trên đầu gối, không bao giờ chán cảm giác chân thực từ đầu gối truyền về. Chẳng mấy chốc nữa em trai cậu sẽ bị loại khỏi cuộc chơi, không biết Tống Biệt sẽ an phận ẩn mình thêm một thời gian hay lập tức hành động?
 
 Những ngón tay đang gõ nhịp chợt khựng lại, viết lên đầu gối một chữ 【Biệt】.
 
@@ -104,7 +104,7 @@ Tống Cửu Bình nhìn Tống Thính đang chăm chú dỗ em. Giá như khôn
 
 “Mấy năm nay con gầy như vậy mãi, có đi kiểm tra sức khỏe xem sao chưa?”
 
-Tống Thính chậm nửa nhịp mới phản ứng ra ông đang nói chuyện với mình, anh bèn quay sang nhìn Tống Cửu Bình.
+Tống Thính chậm nửa nhịp mới phản ứng ra ông đang nói chuyện với mình, cậu bèn quay sang nhìn Tống Cửu Bình.
 
 Tống Cửu Bình thấy rõ nét mừng rỡ như được sủng ái hờ trên gương mặt trẻ tuổi kia. Ông sững người, không hiểu sao Tống Thính lại có phản ứng như vậy? Rõ ràng ngày xưa nó thích bố nhất cơ mà. Ý nghĩ vừa nảy ra, ông mới sực nhận ra cái ‘ngày xưa’ ấy đã trôi qua quá lâu.
 
@@ -112,11 +112,11 @@ Hai cha con họ đã rất lâu chưa từng ở riêng với nhau, tử tế t
 
 Tống Thính biểu lộ niềm vui khi được quan tâm nhưng lại có chút rụt rè kiềm chế cảm xúc trên mặt: “Bố, con không sao đâu, bố đừng lo.”
 
-Tống Cửu Bình đứng dậy bước tới bên cạnh anh, đặt tay lên bờ vai gầy guộc của Tống Thính: “Mấy năm qua, bố quan tâm đến con quá ít.”
+Tống Cửu Bình đứng dậy bước tới bên cạnh cậu, đặt tay lên bờ vai gầy guộc của Tống Thính: “Mấy năm qua, bố quan tâm đến con quá ít.”
 
-Đôi mắt Tống Thính lập tức đỏ hoe. Đúng vậy, cuối cùng ông cũng biết, nhưng con chẳng còn bận tâm tới sự quan tâm của ông nữa, từ rất lâu rất lâu về trước con đã chẳng còn để tâm. Anh rơi lệ tựa đầu vào lòng Tống Cửu Bình, nghẹn ngào gọi một tiếng: “Bố.”
+Đôi mắt Tống Thính lập tức đỏ hoe. Đúng vậy, cuối cùng ông cũng biết, nhưng con chẳng còn bận tâm tới sự quan tâm của ông nữa, từ rất lâu rất lâu về trước con đã chẳng còn để tâm. Cậu rơi lệ tựa đầu vào lòng Tống Cửu Bình, nghẹn ngào gọi một tiếng: “Bố.”
 
-Anh dựa dẫm vào cha mình như một đứa trẻ nhưng chẳng còn chút tình cảm quyến luyến thuở ấu thơ. Tuy không để tâm, nhưng ở giai đoạn này việc ông quan tâm anh nhiều hơn đôi chút luôn có lợi cho anh.
+Cậu dựa dẫm vào cha mình như một đứa trẻ nhưng chẳng còn chút tình cảm quyến luyến thuở ấu thơ. Tuy không để tâm, nhưng ở giai đoạn này việc ông quan tâm cậu nhiều hơn đôi chút luôn có lợi cho cậu.
 
 Cảnh tượng hai cha con hòa hoãn quan hệ này lọt trọn vào mắt Tống Biệt đứng ngoài cửa.
 
@@ -126,7 +126,7 @@ Tống Biệt quy kết hành động đó là khiêu khích, luồng khí áp t
 
 Hắn rất mong chờ xem tiếp theo Tống Thính sẽ làm gì?
 
-Năm xưa khi biết anh lén bỏ thứ thuốc gì cho chú Tống, hắn đã vô cùng chấn động. Trong lòng hắn, Tống Thính vốn là đứa trẻ lương thiện đơn thuần và hiếu thảo, nhưng nghĩ tới hoàn cảnh của anh cùng thái độ của chú Tống, hắn cũng chẳng thể không thông cảm. Lúc đó hắn đã làm gì nhỉ?
+Năm xưa khi biết cậu lén bỏ thứ thuốc gì cho chú Tống, hắn đã vô cùng chấn động. Trong lòng hắn, Tống Thính vốn là đứa trẻ lương thiện đơn thuần và hiếu thảo, nhưng nghĩ tới hoàn cảnh của cậu cùng thái độ của chú Tống, hắn cũng chẳng thể không thông cảm. Lúc đó hắn đã làm gì nhỉ?
 
 Tống Biệt cụp mắt nhìn chiếc đồng hồ đeo tay, bên dưới ẩn chứa vài vết cứa đã gần như mờ hẳn. Khoảng thời gian đó hắn suýt bị nỗi tự trách và áy náy bức đến phát điên, nhưng mạng của hắn là do đôi chân của Tống Thính đổi lấy, hơn nữa Tống Thính cần hắn, hắn không được phép chết.
 
@@ -134,7 +134,7 @@ Hắn chỉ tự rạch từng nhát nông hết đường này tới đường 
 
 Về sau hắn có chút tức giận, hắn tự hỏi loại chuyện như thế tại sao không để hắn làm? Tại sao không bàn bạc với hắn một tiếng?
 
-Hắn cứ ngỡ Tống Thính làm vậy chỉ vì anh quá sợ hãi, quá bất an, sợ chú Tống có thêm con sẽ vứt bỏ anh. Thế nhưng thực tế là chú Tống còn tàn nhẫn hơn bọn họ tưởng tượng gấp bội: chú Tống mới chỉ ở giai đoạn tìm vợ thôi đã bỏ rơi anh, hoàn toàn có thể hình dung khi ông có thêm đứa con khác, xác suất rất cao Tống Thính sẽ bị ông lãng quên hoàn toàn.
+Hắn cứ ngỡ Tống Thính làm vậy chỉ vì cậu quá sợ hãi, quá bất an, sợ chú Tống có thêm con sẽ vứt bỏ cậu. Thế nhưng thực tế là chú Tống còn tàn nhẫn hơn bọn họ tưởng tượng gấp bội: chú Tống mới chỉ ở giai đoạn tìm vợ thôi đã bỏ rơi cậu, hoàn toàn có thể hình dung khi ông có thêm đứa con khác, xác suất rất cao Tống Thính sẽ bị ông lãng quên hoàn toàn.
 
 Hắn từng tưởng Tống Thính sẽ ỷ lại vào mình, ủng hộ mình đoạt lấy Tập đoàn Tống Thị vào tay.
 
@@ -158,13 +158,13 @@ Dì Hàn là quản gia ở nhà cũ, từ lúc chưa có Tống Thính thì bà
 
 Tống Cửu Bình ngẫm thấy cũng phải, chẳng việc gì bắt Tống Thính phải vất vả mệt nhọc nên định gật đầu đồng ý.
 
-“Không sao đâu ạ, con làm được.” Tống Thính không muốn tự mình quay về, như vậy chẳng lẽ anh phải ngủ một mình hay sao.
+“Không sao đâu ạ, con làm được.” Tống Thính không muốn tự mình quay về, như vậy chẳng lẽ cậu phải ngủ một mình hay sao.
 
-Anh không chịu đâu.
+Cậu không chịu đâu.
 
-Dưới ánh nhìn của hai người, anh nói: “Con không sao đâu, tin con một lần đi.”
+Dưới ánh nhìn của hai người, cậu nói: “Con không sao đâu, tin con một lần đi.”
 
-Đôi mắt trong veo như nước mùa xuân tràn đầy kỳ vọng nhìn hai người họ, mong mỏi họ có thể cho mình một cơ hội, cơ hội không coi anh là kẻ phế nhân.
+Đôi mắt trong veo như nước mùa xuân tràn đầy kỳ vọng nhìn hai người họ, mong mỏi họ có thể cho mình một cơ hội, cơ hội không coi cậu là kẻ phế nhân.
 
 Ánh mắt như thế khiến người ta căn bản không tài nào từ chối nổi.
 
@@ -186,17 +186,17 @@ Thay vì trông chờ Tống Cửu Bình tha thứ cho mình, chi bằng tìm m�
 
 Cô ta vừa cầm điện thoại lên thì nghe thấy tiếng động vọng ra từ gian phòng nghỉ bên trong, là tiếng bánh xe lăn ma sát trên sàn nhà.
 
-Tống Thính không ngủ được, bên cạnh thiếu mất một người khiến lòng anh trống trải hẳn đi.
+Tống Thính không ngủ được, bên cạnh thiếu mất một người khiến lòng cậu trống trải hẳn đi.
 
-Anh đi ra tìm Tống Biệt. Thấy Dư Điềm đã tỉnh, anh mỉm cười điều khiển xe lăn tới gần: “Dì thấy trong người thế nào?”
+Cậu đi ra tìm Tống Biệt. Thấy Dư Điềm đã tỉnh, cậu mỉm cười điều khiển xe lăn tới gần: “Dì thấy trong người thế nào?”
 
 Tròng mắt dưới mí mắt Tống Biệt khẽ động đậy nhưng vẫn không mở ra.
 
-Dư Điềm chưa từng coi Tống Thính là vật cản đường. Tống Cửu Bình lấy việc có đứa con trai tàn phế làm nỗi nhục, kỳ thực anh ta cũng đáng thương lắm.
+Dư Điềm chưa từng coi Tống Thính là vật cản đường. Tống Cửu Bình lấy việc có đứa con trai tàn phế làm nỗi nhục, kỳ thực cậu ta cũng đáng thương lắm.
 
 “Cũng tạm.” Dư Điềm tựa lưng ra sau chỉnh một tư thế thoải mái, “Bố cháu đi làm xét nghiệm huyết thống rồi à?”
 
-“Vâng.” Tống Thính cầm bình nước lên. Chị bảo mẫu thấy thế vội vã bước tới, đỡ lấy bình nước từ tay anh rót ra cốc rồi đưa lại cho anh.
+“Vâng.” Tống Thính cầm bình nước lên. Chị bảo mẫu thấy thế vội vã bước tới, đỡ lấy bình nước từ tay cậu rót ra cốc rồi đưa lại cho cậu.
 
 Tống Thính ra hiệu đưa cho Dư Điềm.
 
@@ -210,7 +210,7 @@ Câu này là thật lòng, cô ta thấy tiếc thật sự; Tống Thính ch�
 
 Tống Thính đáp: “Dì đừng nghĩ mấy chuyện đó, điều quan trọng nhất với dì bây giờ là dưỡng cho tốt sức khỏe.”
 
-Khi mẹ anh sinh anh đúng lúc ông ngoại qua đời, mẹ anh quá đau lòng nên không kiêng cữ ở cữ tử tế để hồi phục sức khỏe, về sau thể trạng mãi chẳng tốt lên, đến cuối cùng...
+Khi mẹ cậu sinh cậu đúng lúc ông ngoại qua đời, mẹ cậu quá đau lòng nên không kiêng cữ ở cữ tử tế để hồi phục sức khỏe, về sau thể trạng mãi chẳng tốt lên, đến cuối cùng...
 
 Tống Thính nói: “Em bé vẫn còn cần dì.”
 
@@ -224,7 +224,7 @@ Hắn nói với Dư Điềm đang nhìn sang: “Một luật sư giỏi đến
 
 Dư Điềm lộ vẻ khó hiểu.
 
-Tống Thính hiểu rõ tại sao Tống Biệt lại làm như thế: hắn muốn gây rắc rối cho bố anh; không có đứa con để làm bố anh phân tâm thì hắn dùng vụ kiện ly hôn để khiến ông phân tâm, sau đó thâu tóm thêm nhiều quyền lực về tay mình.
+Tống Thính hiểu rõ tại sao Tống Biệt lại làm như thế: hắn muốn gây rắc rối cho bố cậu; không có đứa con để làm bố cậu phân tâm thì hắn dùng vụ kiện ly hôn để khiến ông phân tâm, sau đó thâu tóm thêm nhiều quyền lực về tay mình.
 
 Tống Thính gật đầu: “Anh ấy nói thật đấy, không lừa dì đâu.”
 
@@ -246,7 +246,7 @@ Trước khi xé phong bì, Tống Cửu Bình hỏi Dư Điềm: “Cô còn g�
 
 Dư Điềm im lặng không đáp. Những gì cần nói tối qua cô ta đã nói hết, kể cả chuyện cô ta cố tình dẫn dắt để Tống Cửu Bình hiểu lầm quan hệ giữa Tống Thính và Tống Biệt không bình thường.
 
-Tống Thính đã hiểu nguyên nhân vì sao bố mình đột nhiên đuổi anh ra ngoài. Biết thế tối qua cứ đưa nước lạnh cho Dư Điềm uống cho xong—nói đùa thôi, anh cũng chẳng đến mức tàn nhẫn với một người phụ nữ vừa sinh con xong lại sắp ly hôn như thế.
+Tống Thính đã hiểu nguyên nhân vì sao bố mình đột nhiên đuổi cậu ra ngoài. Biết thế tối qua cứ đưa nước lạnh cho Dư Điềm uống cho xong—nói đùa thôi, cậu cũng chẳng đến mức tàn nhẫn với một người phụ nữ vừa sinh con xong lại sắp ly hôn như thế.
 
 “Bố em vậy mà lại nghi ngờ quan hệ giữa chúng ta không bình thường.”
 
@@ -302,9 +302,9 @@ Bước chân vừa ra khỏi phòng bệnh, trên gương mặt hắn liền n�
 
 Hắn đứng đợi thang máy. Cửa thang máy vừa mở liền trông thấy Tống Thính.
 
-Tống Thính điều khiển xe lăn đi ra mà chẳng buồn phanh, mãi tới khi bàn chân anh chạm trúng Tống Biệt mới chịu dừng lại: “Vất vả cho anh rồi, bận rộn thế mà vẫn chạy đi chạy lại suốt.”
+Tống Thính điều khiển xe lăn đi ra mà chẳng buồn phanh, mãi tới khi bàn chân cậu chạm trúng Tống Biệt mới chịu dừng lại: “Vất vả cho anh rồi, bận rộn thế mà vẫn chạy đi chạy lại suốt.”
 
-“Nên làm mà.” Tống Biệt xoay hướng xe lăn của anh lại, “Mấy giờ em về?”
+“Nên làm mà.” Tống Biệt xoay hướng xe lăn của cậu lại, “Mấy giờ em về?”
 
 “Mấy giờ anh tan làm thì em về giờ đó.”
 
@@ -312,7 +312,7 @@ Tống Thính điều khiển xe lăn đi ra mà chẳng buồn phanh, mãi tớ
 
 Tống Biệt không nấn ná thêm thời gian, hắn thực sự rất bận.
 
-Tống Thính nghiêng đầu nhìn cánh cửa thang máy khép lại, khóe môi nhếch lên nụ cười nhạt rồi đẩy xe tiến về phía phòng bệnh. Nhìn người bố tóc đã hoa râm nằm trên giường bệnh, anh cúi mắt nhìn đôi chân mình.
+Tống Thính nghiêng đầu nhìn cánh cửa thang máy khép lại, khóe môi nhếch lên nụ cười nhạt rồi đẩy xe tiến về phía phòng bệnh. Nhìn người bố tóc đã hoa râm nằm trên giường bệnh, cậu cúi mắt nhìn đôi chân mình.
 
 “Bố, con có một tin vui.”
 
@@ -326,7 +326,7 @@ Sắc mặt Tống Cửu Bình càng thêm sa sầm. Câu này mà lọt vào ta
 
 Tống Thính lắc đầu: “Cũng có thể là cháu nội ruột của bố mà.”
 
-Anh liền trông thấy đôi mắt bố mình sáng bừng lên, bèn nói tiếp: “Bố, con tuy tàn phế nhưng cái đó của con đâu có phế.”
+Cậu liền trông thấy đôi mắt bố mình sáng bừng lên, bèn nói tiếp: “Bố, con tuy tàn phế nhưng cái đó của con đâu có phế.”
 
 ——
 

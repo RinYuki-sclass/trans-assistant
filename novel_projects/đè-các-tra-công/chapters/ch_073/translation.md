@@ -14,7 +14,7 @@ Hắn không quát mắng Tống Thính nữa, chỉ trừng mắt nhìn tên T�
 
 Hắn không tin Tống Thính dám làm loạn đến mức lật trời!
 
-Chu Thập Ức lau nước mắt, nhưng dáng vẻ vừa nãy của Tống tiên sinh khi kéo Tống tổng lên lầu trông có vẻ rất tức giận. Giờ chân Tống tiên sinh đã khỏi rồi, liệu Tống tổng có còn nhường anh nữa không?
+Chu Thập Ức lau nước mắt, nhưng dáng vẻ vừa nãy của Tống tiên sinh khi kéo Tống tổng lên lầu trông có vẻ rất tức giận. Giờ chân Tống tiên sinh đã khỏi rồi, liệu Tống tổng có còn nhường cậu nữa không?
 
 Cậu ta ngước nhìn lên tầng, lại bắt đầu lo lắng không biết Tống tiên sinh có bị ăn đòn hay không.
 
@@ -26,7 +26,7 @@ Nhưng thứ đỏ thẫm là một kẻ tinh nghịch: dọa cho kẻ địch g
 
 Trong lúc thứ đỏ thẫm đang đùa giỡn kẻ địch.
 
-Đám người làm lại mang một bầu không khí hoàn toàn khác. Sau khi hoàn hồn khỏi cơn chấn động, chẳng riêng gì Chu Thập Ức xúc động mừng đến rơi nước mắt mà những người khác cũng thấy vui lây cho Tống Thính. Một người trẻ tuổi như vậy, suốt bao nhiêu năm trời, cuối cùng anh cũng có thể đứng dậy trở lại, đây quả thực là chuyện đại hỷ tày trời.
+Đám người làm lại mang một bầu không khí hoàn toàn khác. Sau khi hoàn hồn khỏi cơn chấn động, chẳng riêng gì Chu Thập Ức xúc động mừng đến rơi nước mắt mà những người khác cũng thấy vui lây cho Tống Thính. Một người trẻ tuổi như vậy, suốt bao nhiêu năm trời, cuối cùng cậu cũng có thể đứng dậy trở lại, đây quả thực là chuyện đại hỷ tày trời.
 
 Chuyện mọi người không biết là hai người trên lầu đang đánh nhau.
 
@@ -40,19 +40,19 @@ Người đàn ông hiếm khi rơi vào cảnh bị áp chế hoàn toàn như 
 
 Nhưng hắn biết thứ đỏ thẫm chỉ là quân tiên phong, hắn hướng ánh mắt về phía kẻ đứng sau giật dây thực sự.
 
-Người đàn ông kia cũng đang nhìn hắn, rủ hàng mi thanh tú thu hết sự chật vật và phản kháng yếu ớt của hắn vào đáy mắt. Từ gương mặt ửng hồng đó, hắn nhìn ra được vẻ hưởng thụ—anh đang tận hưởng việc quân tiên phong của mình ra sức bắt nạt hắn, đúng là một kẻ xấu xa thấu tận xương tủy.
+Người đàn ông kia cũng đang nhìn hắn, rủ hàng mi thanh tú thu hết sự chật vật và phản kháng yếu ớt của hắn vào đáy mắt. Từ gương mặt ửng hồng đó, hắn nhìn ra được vẻ hưởng thụ—cậu đang tận hưởng việc quân tiên phong của mình ra sức bắt nạt hắn, đúng là một kẻ xấu xa thấu tận xương tủy.
 
 “Tống Thính!”
 
-Tống Biệt xấu hổ đến mức sắp bốc cháy. Hắn không phải chưa từng tưởng tượng cảnh sau khi chân Tống Thính bình phục, thậm chí từng tưởng tượng vô số lần, nhưng chưa từng có lần nào là cảnh sau khi chân khỏi hẳn, anh ung dung quỳ ngay tại đây dùng thứ kia của anh.
+Tống Biệt xấu hổ đến mức sắp bốc cháy. Hắn không phải chưa từng tưởng tượng cảnh sau khi chân Tống Thính bình phục, thậm chí từng tưởng tượng vô số lần, nhưng chưa từng có lần nào là cảnh sau khi chân khỏi hẳn, cậu ung dung quỳ ngay tại đây dùng thứ kia của cậu.
 
-Mình quỳ trước anh bao nhiêu lần rồi, anh quỳ trước mình một lần này kể ra cũng hời quá nhỉ!
+Mình quỳ trước cậu bao nhiêu lần rồi, cậu quỳ trước mình một lần này kể ra cũng hời quá nhỉ!
 
-Trên gương mặt anh tuấn của Tống Biệt vẫn còn thoáng chút khuất nhục, và chút khuất nhục này lại chính là chất kích thích đối với Tống Thính. Anh biết tỏng Tống Biệt đang nghĩ gì: làm anh trai sao có thể bị em trai bắt nạt thế này, làm anh trai sao có thể bị “thằng em” của em trai bắt nạt, Tống tổng lợi hại làm sao có thể bị một tên phế vật chỉ biết ở nhà chơi chim bắt nạt được.
+Trên gương mặt anh tuấn của Tống Biệt vẫn còn thoáng chút khuất nhục, và chút khuất nhục này lại chính là chất kích thích đối với Tống Thính. Cậu biết tỏng Tống Biệt đang nghĩ gì: làm anh trai sao có thể bị em trai bắt nạt thế này, làm anh trai sao có thể bị “thằng em” của em trai bắt nạt, Tống tổng lợi hại làm sao có thể bị một tên phế vật chỉ biết ở nhà chơi chim bắt nạt được.
 
 Nhưng hắn quên mất, chó thì có thể bị chủ nhân bắt nạt.
 
-Anh nhìn Tống Biệt, chầm chậm nghiêng đầu hôn nhẹ lên chiếc chân đang bị mình giam giữ: “Em đây.”
+Cậu nhìn Tống Biệt, chầm chậm nghiêng đầu hôn nhẹ lên chiếc chân đang bị mình giam giữ: “Em đây.”
 
 Đầu óc Tống Biệt ầm một tiếng, đồng tử đột ngột co rút lại một vòng. Chiếc chân vừa được hôn bỗng tê dại như mất hết xương cốt lẫn sức lực, chẳng còn cách nào phản kháng hay giãy giụa được nữa.
 
@@ -74,13 +74,13 @@ Tống Biệt lúc này đang chẳng còn mặt mũi nào gặp ai, bởi vì t
 
 Chỉ vì mỗi lần thứ đỏ thẫm lao tới đều cọ trúng chỗ đó của hắn. Hắn đưa đôi tay bị trói lên che ngang mặt, căn bản không thể đối diện với Tống Thính. Chuyện này khiến những lời quát mắng và phản kháng ban nãy của hắn biến thành trò cười: hắn thậm chí còn hưng phấn hơn cả tên đầu têu bày trò là Tống Thính, lúc này hắn có nói lời từ chối nào cũng đều giống giả vờ, giống lạt mềm buộc chặt, giống miệng nói một đằng lòng nghĩ một nẻo.
 
-Tống Thính hơi bất ngờ, anh không ngờ anh Biệt của mình lại nhạy cảm đến thế.
+Tống Thính hơi bất ngờ, cậu không ngờ anh Biệt của mình lại nhạy cảm đến thế.
 
-Nhìn gương mặt bị che đi một nửa kia, anh thấy hành động tự giấu mình của Tống Biệt thật đáng yêu, đáng yêu đến mức khiến anh muốn……
+Nhìn gương mặt bị che đi một nửa kia, cậu thấy hành động tự giấu mình của Tống Biệt thật đáng yêu, đáng yêu đến mức khiến cậu muốn……
 
 Không được.
 
-Anh khẽ đẩy lưỡi vào má trong. Tuy anh rất chắc chắn dù mình có làm tới bến thì Tống Biệt vẫn sẽ tha thứ cho anh, nhưng quy tắc bên chỗ Bong Bóng tuyệt đối không thể vi phạm.
+Cậu khẽ đẩy lưỡi vào má trong. Tuy cậu rất chắc chắn dù mình có làm tới bến thì Tống Biệt vẫn sẽ tha thứ cho cậu, nhưng quy tắc bên chỗ Bong Bóng tuyệt đối không thể vi phạm.
 
 Đôi mắt màu trà nhạt đảo một vòng liền nảy ra ý tưởng mới.
 
@@ -92,11 +92,11 @@ Còn Tống Thính thì chọn nhìn về chỗ kia của Tống Biệt.
 
 *
 
-Anh chằm chằm nhìn không chớp mắt; đây có lẽ là sắc màu non nớt nhất trên cơ thể Tống Biệt. Đột nhiên anh thấy hai người quen biết nhau nhiều năm như vậy, trên người Tống Biệt vậy mà vẫn tồn tại nơi mà anh chưa từng thấy qua, điều này thật chẳng ổn chút nào, không nên chút nào, mức độ am hiểu của anh về Tống Biệt phải vượt xa sự thấu hiểu về chính bản thân anh mới đúng.
+Cậu chằm chằm nhìn không chớp mắt; đây có lẽ là sắc màu non nớt nhất trên cơ thể Tống Biệt. Đột nhiên cậu thấy hai người quen biết nhau nhiều năm như vậy, trên người Tống Biệt vậy mà vẫn tồn tại nơi mà cậu chưa từng thấy qua, điều này thật chẳng ổn chút nào, không nên chút nào, mức độ am hiểu của cậu về Tống Biệt phải vượt xa sự thấu hiểu về chính bản thân cậu mới đúng.
 
 Nhưng bây giờ nhìn thấy cũng chưa tính là muộn.
 
-Anh tiến sát lại gần.
+Cậu tiến sát lại gần.
 
 Bong Bóng đang chờ đợi: nếu Tống Biệt giữ im lặng thì chẳng khác nào đồng ý, mọi chuyện sẽ thuận lý thành chương, nước chảy thành sông……
 
@@ -114,27 +114,27 @@ Bong Bóng: 【Nếu anh cố tình làm thế, Bong Bóng Đại Vương tôi �
 
 Bong Bóng: 【Đồng thời anh sẽ mất tư cách ký chủ, mất quyền hoàn thành nhiệm vụ, tôi cũng sẽ thu hồi phần thưởng của anh.】
 
-Tống Thính nhìn nơi đột ngột siết chặt lại kia, hơi thở cũng theo đó nặng nề hơn. Đối với Tống Biệt, anh thật sự chẳng có gì là không dám, Tống Biệt mãi mãi sẽ tha thứ và chấp nhận anh; huống hồ Tống Biệt vốn dĩ đâu có bài xích đến thế, bằng không ban nãy hắn cũng chẳng đến nỗi như vậy.
+Tống Thính nhìn nơi đột ngột siết chặt lại kia, hơi thở cũng theo đó nặng nề hơn. Đối với Tống Biệt, cậu thật sự chẳng có gì là không dám, Tống Biệt mãi mãi sẽ tha thứ và chấp nhận cậu; huống hồ Tống Biệt vốn dĩ đâu có bài xích đến thế, bằng không ban nãy hắn cũng chẳng đến nỗi như vậy.
 
-Anh hơi lùi lại một chút.
+Cậu hơi lùi lại một chút.
 
 Nhìn Tống Biệt trông như giận đến nứt cả khóe mắt, thực ra Tống Biệt phần nhiều là không bỏ xuống được thể diện, vẫn còn bận tâm đến thân phận anh Biệt của mình cộng thêm chút sợ hãi.
 
-Sợ hãi là lẽ đương nhiên, thứ này của anh quả thật rất có sức uy hiếp.
+Sợ hãi là lẽ đương nhiên, thứ này của cậu quả thật rất có sức uy hiếp.
 
-Nhưng đối với lời đe dọa thu hồi phần thưởng của Bong Bóng thì anh sợ thật, sợ muốn chết, sợ đến phát run; cứ thế run rẩy mà lại dán sát vào, thế là Tống Biệt cũng bắt đầu run rẩy theo.
+Nhưng đối với lời đe dọa thu hồi phần thưởng của Bong Bóng thì cậu sợ thật, sợ muốn chết, sợ đến phát run; cứ thế run rẩy mà lại dán sát vào, thế là Tống Biệt cũng bắt đầu run rẩy theo.
 
-Tống Thính rất hưởng thụ phản ứng của Tống Biệt; anh thích nhìn Tống tổng chín chắn, tài giỏi, anh tuấn phải sợ hãi, hổ thẹn, phẫn nộ nhưng bất lực, phản kháng nhưng vô hiệu.
+Tống Thính rất hưởng thụ phản ứng của Tống Biệt; cậu thích nhìn Tống tổng chín chắn, tài giỏi, anh tuấn phải sợ hãi, hổ thẹn, phẫn nộ nhưng bất lực, phản kháng nhưng vô hiệu.
 
 *
 
-Như thể sắp cắn lấy anh vậy.
+Như thể sắp cắn lấy cậu vậy.
 
 【Yên tâm.】
 
 【Tôi chỉ lượn lờ ngoài cửa thôi mà.】
 
-Cánh cửa hoa xinh đẹp thế này, ai mà chẳng nhịn không nổi muốn lượn lờ quanh đây đôi vòng; nhưng nơi này chỉ tiếp đón duy nhất một vị khách là anh, tuy hiện tại chủ nhà đang đóng cửa từ chối tiếp khách, song chẳng hề cản trở việc anh kiên trì gõ cửa liên tục.
+Cánh cửa hoa xinh đẹp thế này, ai mà chẳng nhịn không nổi muốn lượn lờ quanh đây đôi vòng; nhưng nơi này chỉ tiếp đón duy nhất một vị khách là cậu, tuy hiện tại chủ nhà đang đóng cửa từ chối tiếp khách, song chẳng hề cản trở việc cậu kiên trì gõ cửa liên tục.
 
 Bong Bóng nhất thời hơi ngơ ra: ừm? Cái này? Hình như hơi giẫm vạch một chút rồi, nhưng mà…… đúng là vẫn chưa chạm tới ngưỡng vi phạm quy tắc thật.
 
@@ -146,15 +146,15 @@ Nó công nhận Tống Thính làm như vậy không hề vi phạm quy tắc.
 
 Thứ đỏ thẫm hết lần này đến lần khác tới gõ cửa; kẻ thô lỗ ấy gõ đến mức cánh cửa rung bần bật, trông đáng thương như sắp sụp đổ đến nơi, nhưng chẳng hề đổi lại được chút đồng cảm hay thương xót nào từ vị khách không mời.
 
-Tống Thính cắn môi nhìn Tống Biệt không chịu mở cửa cho mình. Có lẽ vì sợ bị anh đánh lén phá nhà, cơ bắp toàn thân người đàn ông đều căng cứng; những đường nét cơ bắp đẹp đẽ và tràn đầy sức mạnh kia vậy mà lại đang run rẩy vì sợ hãi trước anh.
+Tống Thính cắn môi nhìn Tống Biệt không chịu mở cửa cho mình. Có lẽ vì sợ bị cậu đánh lén phá nhà, cơ bắp toàn thân người đàn ông đều căng cứng; những đường nét cơ bắp đẹp đẽ và tràn đầy sức mạnh kia vậy mà lại đang run rẩy vì sợ hãi trước cậu.
 
-Điều này khiến anh vô cùng hưng phấn.
+Điều này khiến cậu vô cùng hưng phấn.
 
-Cụ thể từ lúc nào anh muốn đè đầu cưỡi cổ Tống Biệt, muốn hung hăng áp chế hắn, muốn giẫm hắn dưới chân, chính Tống Thính cũng chẳng nhớ rõ nữa.
+Cụ thể từ lúc nào cậu muốn đè đầu cưỡi cổ Tống Biệt, muốn hung hăng áp chế hắn, muốn giẫm hắn dưới chân, chính Tống Thính cũng chẳng nhớ rõ nữa.
 
-Chắc là lúc vóc dáng hắn tập luyện ngày càng hoàn mỹ, bế anh nhẹ tựa lông hồng, còn anh thì chỉ có thể ngồi trên xe lăn.
+Chắc là lúc vóc dáng hắn tập luyện ngày càng hoàn mỹ, bế cậu nhẹ tựa lông hồng, còn cậu thì chỉ có thể ngồi trên xe lăn.
 
-Cũng có thể là khi người đàn ông trở nên ngày càng điềm đạm sắc sảo, lộ rõ khí chất tinh anh thương trường, trong khi anh chỉ là một gánh nặng phụ thuộc.
+Cũng có thể là khi người đàn ông trở nên ngày càng điềm đạm sắc sảo, lộ rõ khí chất tinh anh thương trường, trong khi cậu chỉ là một gánh nặng phụ thuộc.
 
 Thứ đỏ thẫm lại một lần nữa tới gõ cửa, để lại dấu vết của mình trên cánh cửa.
 
@@ -164,7 +164,7 @@ Giọt sương đọng dần trên cánh cửa bị tiếng gõ cửa chấn rơ
 
 Tống Thính nheo mắt lại.
 
-Anh biết ngay anh Biệt của anh mà, hừ——
+Cậu biết ngay anh Biệt của cậu mà, hừ——
 
 Thứ đỏ thẫm lại tiến đến trước cửa, lần này không gõ ngay mà hỏi Tống Biệt: “Tại sao anh lại đồng ý để em đi xem mắt.”
 

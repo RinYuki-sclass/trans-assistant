@@ -1,10 +1,10 @@
-Chương 70: Người đàn ông kia anh ấy đứng dậy rồi!!!
+Chương 70: Người đàn ông kia cậu ấy đứng dậy rồi!!!
 
 Lúc trước Tống Biệt không hiểu vì sao đột nhiên Tống Thính lại nói những lời đó, còn bây giờ……
 
-Tống Thính thật sự biết hắn thích anh sao? Không đơn thuần chỉ là để kéo hắn xuống nước?
+Tống Thính thật sự biết hắn thích cậu sao? Không đơn thuần chỉ là để kéo hắn xuống nước?
 
-Vậy câu nói “chỉ hợp để đối phương cưỡi lên” kia của anh có nghĩa là——khéo léo từ chối hắn sao?
+Vậy câu nói “chỉ hợp để đối phương cưỡi lên” kia của cậu có nghĩa là——khéo léo từ chối hắn sao?
 
 Rốt cuộc bản thân hắn cũng đâu thể nào ngồi lên trên……
 
@@ -28,13 +28,13 @@ Nhưng hai hôm nay bận rộn như vậy chắc chắn Tống Biệt mệt l�
 
 Tống Thính chụp một bức ảnh gửi cho Tống Biệt: “Em không hề ra ngoài đâu nhé, ngoan lắm đó~”
 
-Tống Biệt tin chắc Tống Thính tuy hận chú Tống nhưng tuyệt đối chưa hận đến mức chú Tống chết cũng mặc kệ; người thân của Tống Thính vốn chẳng có mấy ai — chú Tống là con một, cha của chú Tống cũng là con một, năm thứ hai sau khi mẹ Tống Thính qua đời thì bà ngoại anh cũng mất, mất cả ông bà ngoại nên Tống Thính cũng ít qua lại với họ hàng bên ngoại, đặc biệt là sau khi Tống Thính bị tàn phế anh gần như cắt đứt liên lạc với mọi người.
+Tống Biệt tin chắc Tống Thính tuy hận chú Tống nhưng tuyệt đối chưa hận đến mức chú Tống chết cũng mặc kệ; người thân của Tống Thính vốn chẳng có mấy ai — chú Tống là con một, cha của chú Tống cũng là con một, năm thứ hai sau khi mẹ Tống Thính qua đời thì bà ngoại cậu cũng mất, mất cả ông bà ngoại nên Tống Thính cũng ít qua lại với họ hàng bên ngoại, đặc biệt là sau khi Tống Thính bị tàn phế cậu gần như cắt đứt liên lạc với mọi người.
 
 Nếu chú Tống thật sự xảy ra chuyện, Tống Thính nhất định sẽ rất đau lòng, bản thân hắn cũng sẽ đau lòng, hắn vẫn chưa đến mức cầm thú tới độ mong chú Tống chết quách đi cho xong.
 
 Tâm trí Tống Biệt xoay chuyển dồn dập đến mức gần như ngạt thở; dẫu biết chú Tống không đời nào thật sự đi tìm chết, nhưng với tình trạng sức khỏe hiện tại của ông, một khi bị kích động mạnh thì hậu quả chẳng còn nằm trong tầm kiểm soát của chính ông nữa.
 
-Bàn tay vẫn nắm mép chăn siết chặt như muốn vò nát tấm chăn; toàn bộ dự tính trước đó đều rời xa hắn: hắn không thể cướp Tống Thính đi rồi giấu anh lại, bởi làm thế thứ hắn đợi được có lẽ chẳng phải cái gật đầu nhượng bộ của chú Tống mà là tin dữ về cái chết của ông.
+Bàn tay vẫn nắm mép chăn siết chặt như muốn vò nát tấm chăn; toàn bộ dự tính trước đó đều rời xa hắn: hắn không thể cướp Tống Thính đi rồi giấu cậu lại, bởi làm thế thứ hắn đợi được có lẽ chẳng phải cái gật đầu nhượng bộ của chú Tống mà là tin dữ về cái chết của ông.
 
 Sự im lặng cùng phản ứng của Tống Biệt khiến Tống Cửu Bình hoàn toàn xác định hắn thật sự thích Tống Thính; ông vốn quý mạng mình, cố gắng kìm nén cảm xúc không để bản thân nổi nóng — giá mà trẻ lại năm tuổi, ông nhất định đánh chết thằng súc sinh này.
 
@@ -76,7 +76,7 @@ Hắn hận, hận bản thân không phải một thằng khốn nạn triệt 
 
 Trong phòng bệnh, Tống Cửu Bình bấm chuông gọi y tá; bác sĩ chạy tới trông thấy Tống Biệt bèn dặn y tá để ý giúp hắn, còn mình đi thẳng vào phòng bệnh trước.
 
-Tim Tống Thính bỗng nhói lên một cái, anh chẳng biết diễn tả thế nào chỉ thấy lòng bồn chồn bất an dữ dội; mặc kệ có làm phiền Tống Biệt hay không, anh cuống quýt gọi điện thoại cho hắn.
+Tim Tống Thính bỗng nhói lên một cái, cậu chẳng biết diễn tả thế nào chỉ thấy lòng bồn chồn bất an dữ dội; mặc kệ có làm phiền Tống Biệt hay không, cậu cuống quýt gọi điện thoại cho hắn.
 
 Tống Biệt vừa đứng dậy ra hiệu với cô y tá rằng mình không sao, nhìn thấy hai chữ “Tiểu Thính” trên màn hình, con người tả tơi rách nát ấy liền gượng dậy tinh thần; hắn hít sâu lấy một hơi rồi bấm nghe máy: “Ừm? Sao thế em?”
 
@@ -84,7 +84,7 @@ Tống Biệt vừa đứng dậy ra hiệu với cô y tá rằng mình không 
 
 “Không có gì đâu, công việc giải quyết xong xuôi, anh đang chuẩn bị quay về đây, sao thế?” Giọng điệu hắn bình thản như thường; về khoản diễn kịch tỏ ra không có chuyện gì, suốt ngần ấy năm nay hắn sớm đã tôi luyện thành thục.
 
-Nếu đứng trước mặt Tống Thính, chắc chắn Tống Thính sẽ nhìn thấu ngay; nhưng chỉ nghe qua giọng nói lại còn qua điện thoại nên Tống Thính không nhận ra, vừa nghe hắn bảo không có chuyện gì và đang trên đường về, trái tim thắt chặt của anh liền giãn ra: “Đừng vội, trời đang có tuyết, anh cứ đi từ từ về nhé.”
+Nếu đứng trước mặt Tống Thính, chắc chắn Tống Thính sẽ nhìn thấu ngay; nhưng chỉ nghe qua giọng nói lại còn qua điện thoại nên Tống Thính không nhận ra, vừa nghe hắn bảo không có chuyện gì và đang trên đường về, trái tim thắt chặt của cậu liền giãn ra: “Đừng vội, trời đang có tuyết, anh cứ đi từ từ về nhé.”
 
 “Em ở nhà đợi anh.”
 
@@ -98,21 +98,21 @@ Tống Biệt quay lại phòng bệnh; Tống Cửu Bình liếc nhìn hắn, t
 
 Tống Biệt ngay cả một nụ cười khổ cũng chẳng nặn ra nổi.
 
-Tống Thính hóa thành hòn vọng phu đứng bên cửa sổ ngóng trông mòn mỏi, cuối cùng cũng thấy xe Tống Biệt chạy về tới sân; anh vui mừng đến suýt nữa nhảy phắt khỏi xe lăn lao ra bổ nhào vào lòng hắn, bắt hắn bế bổng mình lên xoay mấy vòng, cuối cùng còn chụt một cái thật kêu lên má hắn.
+Tống Thính hóa thành hòn vọng phu đứng bên cửa sổ ngóng trông mòn mỏi, cuối cùng cũng thấy xe Tống Biệt chạy về tới sân; cậu vui mừng đến suýt nữa nhảy phắt khỏi xe lăn lao ra bổ nhào vào lòng hắn, bắt hắn bế bổng mình lên xoay mấy vòng, cuối cùng còn chụt một cái thật kêu lên má hắn.
 
-Nhưng anh vẫn kìm lại được, điều khiển xe lăn tới bên cửa thang máy; chẳng mấy chốc cửa thang máy mở ra, khoảnh khắc nhìn thấy Tống Biệt, vẻ mặt vốn có chút tủi thân vì xa nhau suốt một ngày của anh lập tức chuyển thành xót xa — mới chỉ một ngày không gặp mà Tống Biệt đã tiều tụy đến thảm hại.
+Nhưng cậu vẫn kìm lại được, điều khiển xe lăn tới bên cửa thang máy; chẳng mấy chốc cửa thang máy mở ra, khoảnh khắc nhìn thấy Tống Biệt, vẻ mặt vốn có chút tủi thân vì xa nhau suốt một ngày của cậu lập tức chuyển thành xót xa — mới chỉ một ngày không gặp mà Tống Biệt đã tiều tụy đến thảm hại.
 
-Anh giơ hai tay về phía Tống Biệt.
+Cậu giơ hai tay về phía Tống Biệt.
 
-Tống Biệt theo bản năng định bước tới ôm anh lại khựng lại: “Bộ quần áo này của anh bẩn.”
+Tống Biệt theo bản năng định bước tới ôm cậu lại khựng lại: “Bộ quần áo này của anh bẩn.”
 
 Hắn ở bệnh viện lâu như vậy, nào dám chạm vào Tống Thính; thế nhưng Tống Thính vẫn kiên quyết giơ cao hai cánh tay như một đứa trẻ bướng bỉnh: “Không bẩn.”
 
-Tống Biệt lặng lẽ nhìn anh; thực ra đến giờ hắn vẫn chưa hiểu rốt cuộc câu nói anh hợp để đối phương cưỡi lên hơn kia mang ý nghĩa gì, nhưng ở hoàn cảnh hiện tại điều đó chẳng còn quan trọng nữa — hắn không thể bước thêm bước cuối cùng kia, chẳng bao lâu nữa Tống Thính sẽ đi xem mắt, kết hôn và rời xa hắn.
+Tống Biệt lặng lẽ nhìn cậu; thực ra đến giờ hắn vẫn chưa hiểu rốt cuộc câu nói cậu hợp để đối phương cưỡi lên hơn kia mang ý nghĩa gì, nhưng ở hoàn cảnh hiện tại điều đó chẳng còn quan trọng nữa — hắn không thể bước thêm bước cuối cùng kia, chẳng bao lâu nữa Tống Thính sẽ đi xem mắt, kết hôn và rời xa hắn.
 
 Thời khắc chia ly của bọn họ đã bắt đầu đếm ngược.
 
-Hắn nên trân trọng quãng thời gian cuối cùng này; Tống Biệt cởi áo khoác ngoài, khom lưng định bế Tống Thính lên lại bị anh ôm chầm lấy cổ, hắn sững sờ đứng yên bất động.
+Hắn nên trân trọng quãng thời gian cuối cùng này; Tống Biệt cởi áo khoác ngoài, khom lưng định bế Tống Thính lên lại bị cậu ôm chầm lấy cổ, hắn sững sờ đứng yên bất động.
 
 Tống Thính khẽ vuốt ve mái đầu hắn, dỗ dành: “Vất vả cho anh rồi, anh Biệt của em.”
 
@@ -124,19 +124,19 @@ Hắn nên thấy may mắn, may mắn vì Tống Thính không thích hắn; b�
 
 Chớp mắt một cái Tống Cửu Bình đã xuất viện; việc đầu tiên sau khi xuất viện ông làm là gọi cả Tống Thính lẫn Tống Biệt tới nhà cũ.
 
-Tống Thính nhạy bén nhận ra giữa Tống Biệt và ba anh có dòng chảy ngầm đang cuộn trào; chắc chắn ba anh đã tìm Tống Biệt nói chuyện riêng, mấy ngày nay tuy Tống Biệt cố tỏ ra như chẳng có chuyện gì xảy ra, nhưng làm sao qua nổi cặp mắt tinh tường của anh — anh dò hỏi bóng gió vài câu cũng đều bị Tống Biệt gạt đi.
+Tống Thính nhạy bén nhận ra giữa Tống Biệt và ba cậu có dòng chảy ngầm đang cuộn trào; chắc chắn ba cậu đã tìm Tống Biệt nói chuyện riêng, mấy ngày nay tuy Tống Biệt cố tỏ ra như chẳng có chuyện gì xảy ra, nhưng làm sao qua nổi cặp mắt tinh tường của cậu — cậu dò hỏi bóng gió vài câu cũng đều bị Tống Biệt gạt đi.
 
-Thế nhưng ba anh lại chẳng tìm anh nói chuyện riêng.
+Thế nhưng ba cậu lại chẳng tìm cậu nói chuyện riêng.
 
-Anh nhìn sang ba mình: xem ra chuyện này khiến ba anh bốc hỏa không nhẹ, người gầy đi trông thấy nhưng tinh thần nhìn vẫn tạm ổn.
+Cậu nhìn sang ba mình: xem ra chuyện này khiến ba cậu bốc hỏa không nhẹ, người gầy đi trông thấy nhưng tinh thần nhìn vẫn tạm ổn.
 
-Trái lại Tống Biệt từ lúc tới nhà cũ cứ cúi gằm đầu suốt; mấy hôm nay qua phản ứng của Tống Biệt, anh đã đoán được kết quả cuộc nói chuyện chắc chắn chẳng vui vẻ gì, bây giờ thì hoàn toàn xác nhận chắc chắn.
+Trái lại Tống Biệt từ lúc tới nhà cũ cứ cúi gằm đầu suốt; mấy hôm nay qua phản ứng của Tống Biệt, cậu đã đoán được kết quả cuộc nói chuyện chắc chắn chẳng vui vẻ gì, bây giờ thì hoàn toàn xác nhận chắc chắn.
 
-Hai tay đặt trên đùi khẽ đan vào nhau, khí thế quanh người anh lạnh xuống: hóa ra Tống Biệt đã bị ba anh thuyết phục sao?
+Hai tay đặt trên đùi khẽ đan vào nhau, khí thế quanh người cậu lạnh xuống: hóa ra Tống Biệt đã bị ba cậu thuyết phục sao?
 
 Tống Cửu Bình: “Tiểu Thính, con còn nhớ chú Cao không? Con gái chú ấy mới từ quê lên dạo trước, hai ngày nữa hai đứa gặp mặt nhau một chuyến đi.”
 
-Tống Thính không nhớ cũng chẳng đáp lời, anh quay mắt nhìn sang Tống Biệt.
+Tống Thính không nhớ cũng chẳng đáp lời, cậu quay mắt nhìn sang Tống Biệt.
 
 Người đàn ông vẫn cúi gằm đầu, chỉ có hai bàn tay đặt trên đùi là mười ngón đan chặt vào nhau đến mức các đầu ngón tay trắng bệch.
 
@@ -144,15 +144,15 @@ Thế nhưng hắn chẳng nói lấy một lời.
 
 Đôi mắt màu trà nhạt của Tống Thính một khi cạn sạch cảm xúc liền lạnh lẽo tựa đồ thủy tinh, lạnh đến mức khiến người ta ớn lạnh khắp sống lưng.
 
-Tống Cửu Bình thấy anh nhìn chằm chằm Tống Biệt, sắc mặt có phần khó coi bèn hắng giọng một tiếng: “Tống Biệt, hồ sơ trước đó tôi đưa cậu xem qua, cậu thấy thế nào? Có phải rất xứng đôi với Tiểu Thính không?”
+Tống Cửu Bình thấy cậu nhìn chằm chằm Tống Biệt, sắc mặt có phần khó coi bèn hắng giọng một tiếng: “Tống Biệt, hồ sơ trước đó tôi đưa cậu xem qua, cậu thấy thế nào? Có phải rất xứng đôi với Tiểu Thính không?”
 
 Ông nở nụ cười chẳng hề mang theo ý cười.
 
-Tống Biệt không dám ngẩng đầu lên; hắn sợ chỉ cần nhìn thấy Tống Thính, hắn sẽ không nhịn được mà bất chấp ý nguyện của anh, bất chấp sống chết của chú Tống, bất chấp tội danh nặng nề đè chết người kia để bế anh bỏ trốn khỏi nơi này — các ngón tay siết chặt đến mức như sắp gãy lìa.
+Tống Biệt không dám ngẩng đầu lên; hắn sợ chỉ cần nhìn thấy Tống Thính, hắn sẽ không nhịn được mà bất chấp ý nguyện của cậu, bất chấp sống chết của chú Tống, bất chấp tội danh nặng nề đè chết người kia để bế cậu bỏ trốn khỏi nơi này — các ngón tay siết chặt đến mức như sắp gãy lìa.
 
 Tống Thính vô cảm nhìn hắn: nói không xứng đi! Nói anh thấy không tốt đi! Nói anh thích em! Yêu em! Nói cả đời này anh sẽ không bao giờ rời xa em! Không bao giờ nhường em cho kẻ khác!
 
-Bên trong tròng mắt màu trà nhạt hằn lên những tia máu đỏ, khiến gương mặt thanh tú thuần khiết của anh trông có phần vặn vẹo đáng sợ.
+Bên trong tròng mắt màu trà nhạt hằn lên những tia máu đỏ, khiến gương mặt thanh tú thuần khiết của cậu trông có phần vặn vẹo đáng sợ.
 
 Đừng im lặng!
 
@@ -176,9 +176,9 @@ Tống Thính vẫn trừng trừng nhìn chằm chằm Tống Biệt.
 
 “Nhìn thẳng vào mắt em mà nói anh thấy cô ta hợp!”
 
-Giọng điệu của anh vẫn coi như bình tĩnh, nhưng lúc này anh sắp tức chết, hận chết, oán chết đến nơi!
+Giọng điệu của cậu vẫn coi như bình tĩnh, nhưng lúc này cậu sắp tức chết, hận chết, oán chết đến nơi!
 
-Tống Biệt không nghe theo lời anh.
+Tống Biệt không nghe theo lời cậu.
 
 “Tống Biệt!”
 

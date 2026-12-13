@@ -87,6 +87,6 @@
 | Đơn nguyên | Phạm vi | Công chính (Ngôi 3) | Thụ chính / Tra công bị đè (Ngôi 3) | Quy tắc xưng hô cốt lõi |
 | :--- | :--- | :--- | :--- | :--- |
 | **Đơn nguyên 1** *(chính văn + PN)* | `ch_001` – `ch_043` | **Tiêu Hồi** (`anh`) | **Tiết Hoài Cẩn** (`hắn`) | Chi tiết ở bảng trên (`tôi – anh/ngài`, sau lật kèo `anh – em` tùy ngữ cảnh). Ch 41–43: PN Trúc mã IF & Tuần trăng mật. |
-| **Đơn nguyên 2** *(chính văn + PN)* | `ch_044` – `ch_083` | **Tống Thính** (`cậu` / `anh`) | **Tống Biệt** (`hắn`) | Anh em cùng nhà (Tống Thính là em, ngồi xe lăn lúc đầu rồi hồi phục). Đối thoại `em – anh / anh Biệt`, kiểm soát ngược tra công. Ch 79–83: PN Tống Biệt tàn phế IF. |
+| **Đơn nguyên 2** *(chính văn + PN)* | `ch_044` – `ch_083` | **Tống Thính** (`cậu`) | **Tống Biệt** (`hắn`) | Anh em cùng nhà (Tống Thính là em, ngồi xe lăn lúc đầu rồi hồi phục). Đối thoại `em – anh / anh Biệt`, kiểm soát ngược tra công. Ch 79–83: PN Tống Biệt tàn phế IF. |
 | **Đơn nguyên 3** | `ch_084` – `ch_130` | **Thẩm Trầm** (`anh`) | **Tra công nguyên tác** (`hắn`) | Thẩm Trầm là anh trai sinh đôi của thụ nguyên tác, giả S trừng trị tra công bảo vệ em. |
 | **Đơn nguyên 4** *(chính văn + PN)* | `ch_131` – `ch_165` | **Tạ Tranh** (`cậu` / `anh`) | **Minh Hồi Ý** (`hắn`) | Tạ Tranh bị Ôn Bạc Hà cắm sừng, quay sang đè luôn anh trai cùng mẹ khác cha của Ôn Bạc Hà là **Minh Hồi Ý** (thể chất **Mị Ma**). Ch 163–165: PN nghỉ dưỡng, Tạ Tranh thuở nhỏ & hậu truyện Tống Thính – Tống Biệt. |

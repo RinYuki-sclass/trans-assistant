@@ -8,11 +8,11 @@ Dưới áp lực ấy cùng nỗi đau mất đi ông nội, hắn đổ bệnh
 
 Hôm sau là cuối tuần không phải đi học, mọi người cứ ngỡ hắn ngủ nướng nên không gọi. Tống Cửu Bình ăn sáng xong liền tới công ty.
 
-Cuối cùng vẫn là do Tống Thính quá muốn rủ hắn chơi cùng. Sau khi gõ cửa hai tiếng mà không thấy hồi âm, anh bèn lén lút mở cửa phòng hắn như làm chuyện mờ ám, thò cái đầu nhỏ tròn vo từ sau cánh cửa vào, mắt tròn xoe ngóng về phía giường hắn.
+Cuối cùng vẫn là do Tống Thính quá muốn rủ hắn chơi cùng. Sau khi gõ cửa hai tiếng mà không thấy hồi âm, cậu bèn lén lút mở cửa phòng hắn như làm chuyện mờ ám, thò cái đầu nhỏ tròn vo từ sau cánh cửa vào, mắt tròn xoe ngóng về phía giường hắn.
 
 “Anh Biệt ơi, anh vẫn còn ngủ nướng à? Mặt trời chiếu tới mông rồi kìa~”
 
-Tống Thính là một đứa trẻ nhất cử nhất động đều rất ngoan ngoãn, điều này khiến anh trông có cảm giác nhỏ hơn tuổi thật một chút, dù thực tế chiều cao của anh đã gần đuổi kịp Tống Biệt mười ba tuổi.
+Tống Thính là một đứa trẻ nhất cử nhất động đều rất ngoan ngoãn, điều này khiến cậu trông có cảm giác nhỏ hơn tuổi thật một chút, dù thực tế chiều cao của cậu đã gần đuổi kịp Tống Biệt mười ba tuổi.
 
 Tống Biệt lơ mơ thò đầu ra khỏi chăn, từng lọn tóc ướt đẫm nhỏ nước xuống. Tống Thính lập tức phát hiện ra sự bất thường, chạy ùa tới sờ lên trán hắn: “Anh Biệt, anh bị sốt rồi.”
 
@@ -22,7 +22,7 @@ Tống Thính quay người chạy vút đi, nhanh tới mức Tống Biệt cò
 
 Rất nhanh sau đó, bác sĩ gia đình xuất hiện. Tống Thính như một người lớn thu nhỏ túc trực bên cạnh từ đầu tới cuối, bình tĩnh hỏi bác sĩ về tình trạng bệnh, dùng thuốc gì, tiêm mũi nào cùng những điều cần lưu ý. Tống Biệt nằm trong chăn dõi theo, chỉ cảm thấy cậu em trai mười tuổi này thật lợi hại.
 
-Đợi bác sĩ rời đi, Tống Thính bước tới ngồi xuống bên cạnh hắn: “Anh Biệt, anh cứ ngủ ngon đi nhé.” Anh lấy khăn lau mặt cho Tống Biệt, “Đừng sợ, em sẽ luôn ở đây bên cạnh anh.”
+Đợi bác sĩ rời đi, Tống Thính bước tới ngồi xuống bên cạnh hắn: “Anh Biệt, anh cứ ngủ ngon đi nhé.” Cậu lấy khăn lau mặt cho Tống Biệt, “Đừng sợ, em sẽ luôn ở đây bên cạnh anh.”
 
 Tống Biệt vốn đang gồng mình chịu đựng bỗng trào nước mắt. Hắn không muốn khóc trước mặt người khác, càng không muốn khóc trước mặt một đứa em nhỏ mới mười tuổi. Để giấu đi những giọt lệ, chẳng hiểu sao hắn lại vùi đầu vào đùi Tống Thính.
 
@@ -42,9 +42,9 @@ Giọt nước lạnh lẽo, còn nước mắt của Tống Thính lại nóng 
 
 Cánh tay đang ôm hờ quanh người Tống Thính của hắn siết chặt lại, giống như một đứa trẻ bám víu trong vòng tay mẹ: “Xin lỗi, câu vừa rồi anh rút lại.”
 
-Nước mắt Tống Thính lúc này mới ngừng rơi, anh lại xoa đầu Tống Biệt: “Lần này em tha thứ cho anh.”
+Nước mắt Tống Thính lúc này mới ngừng rơi, cậu lại xoa đầu Tống Biệt: “Lần này em tha thứ cho anh.”
 
-Anh bất chợt hắt hơi một cái. Tống Biệt vội ngẩng đầu lên, lúc này mới để ý nước trên người mình đã làm ướt đẫm ống quần Tống Thính, cộng thêm gió đêm từng cơn thổi tới.
+Cậu bất chợt hắt hơi một cái. Tống Biệt vội ngẩng đầu lên, lúc này mới để ý nước trên người mình đã làm ướt đẫm ống quần Tống Thính, cộng thêm gió đêm từng cơn thổi tới.
 
 Tống Biệt nói: “Chúng ta vào nhà trước đã.”
 
@@ -54,27 +54,27 @@ Mái tóc ướt sũng cùng thân thể đang run rẩy của cậu ta đều c
 
 Tống Thính trợn tròn mắt không thể tin nổi: “Cậu!”
 
-Anh tức đến mức ôm ngực, vội vàng quay đầu nhìn về phía Tống Biệt. Đôi mắt vừa mới khóc vẫn còn đỏ hoe, nỗi tủi thân vì bị vu oan lại trào dâng, mong muốn Tống Biệt đứng ra đòi lại công bằng cho mình, giống như trước kia vẫn luôn đứng về phía anh.
+Cậu tức đến mức ôm ngực, vội vàng quay đầu nhìn về phía Tống Biệt. Đôi mắt vừa mới khóc vẫn còn đỏ hoe, nỗi tủi thân vì bị vu oan lại trào dâng, mong muốn Tống Biệt đứng ra đòi lại công bằng cho mình, giống như trước kia vẫn luôn đứng về phía cậu.
 
 Chu Thập Ức quấn chiếc khăn tắm trắng khóc nức nở, hệt như một đóa hoa trắng nhỏ bé vỡ nát: “Tôi không biết bơi, suýt chút nữa tôi đã...”
 
 “Cậu bị kinh hãi nên tinh thần chưa tỉnh táo.” Tống Biệt cắt ngang lời cậu ta, “Quản gia Vương, đưa cậu ta đến bệnh viện kiểm tra một lượt, những chuyện khác để ngày mai tính.”
 
-Tia kỳ vọng trong mắt Tống Thính ảm đạm đi đôi chút. Anh không hài lòng với cách nói và cách làm của Tống Biệt, nhưng... Tống Biệt đã rất lâu không thân mật và chủ động dựa vào anh như lúc nãy, cứ như thể quay về khoảng thời gian Tống Biệt vẫn còn cần đến anh, còn bản thân anh vẫn còn giá trị.
+Tia kỳ vọng trong mắt Tống Thính ảm đạm đi đôi chút. Cậu không hài lòng với cách nói và cách làm của Tống Biệt, nhưng... Tống Biệt đã rất lâu không thân mật và chủ động dựa vào cậu như lúc nãy, cứ như thể quay về khoảng thời gian Tống Biệt vẫn còn cần đến cậu, còn bản thân cậu vẫn còn giá trị.
 
-Vì vậy, anh vẫn ra hiệu cho Chu Thập Ức một ánh mắt. Chu Thập Ức nhận được tín hiệu liền không nói thêm gì nữa, ngoan ngoãn đi theo Quản gia Vương tới bệnh viện.
+Vì vậy, cậu vẫn ra hiệu cho Chu Thập Ức một ánh mắt. Chu Thập Ức nhận được tín hiệu liền không nói thêm gì nữa, ngoan ngoãn đi theo Quản gia Vương tới bệnh viện.
 
-Tống Biệt bế Tống Thính lên lầu, đưa anh vào phòng vệ sinh: “Em tắm nước nóng trước đi.”
+Tống Biệt bế Tống Thính lên lầu, đưa cậu vào phòng vệ sinh: “Em tắm nước nóng trước đi.”
 
 Tống Thính đáp: “Vâng.”
 
-Cánh cửa phòng vệ sinh vừa khép lại, sắc mặt Tống Thính lập tức sa sầm. Đáng lẽ Tống Biệt phải đuổi việc Chu Thập Ức ngay tại chỗ và truy cứu tội vu khống anh mới đúng, đó mới là cách Tống Biệt xưa nay vẫn luôn bảo vệ anh!
+Cánh cửa phòng vệ sinh vừa khép lại, sắc mặt Tống Thính lập tức sa sầm. Đáng lẽ Tống Biệt phải đuổi việc Chu Thập Ức ngay tại chỗ và truy cứu tội vu khống cậu mới đúng, đó mới là cách Tống Biệt xưa nay vẫn luôn bảo vệ cậu!
 
 Hắn thật sự thay đổi...
 
 Sao hắn dám thay đổi chứ?!
 
-Tống Thính không thể chấp nhận được. Sao hắn có thể sau khi khiến anh mất đi đôi chân, khiến anh quen với sự chăm sóc của hắn, nuôi anh thành một phế nhân không thể rời xa hắn, khiến anh toàn tâm toàn ý tin tưởng hắn, lại lặng lẽ nói đổi là đổi như vậy!
+Tống Thính không thể chấp nhận được. Sao hắn có thể sau khi khiến cậu mất đi đôi chân, khiến cậu quen với sự chăm sóc của hắn, nuôi cậu thành một phế nhân không thể rời xa hắn, khiến cậu toàn tâm toàn ý tin tưởng hắn, lại lặng lẽ nói đổi là đổi như vậy!
 
 Chuyện này thật bất công!
 
@@ -120,9 +120,9 @@ Tống Thính cũng đã quen chẳng có phản ứng gì, mắt thậm chí kh
 
 Tống Biệt đi lấy dầu xoa bóp.
 
-Chân Tống Thính không cử động được, mỗi tuần ba lần sẽ có nhân viên chuyên nghiệp tới tận nhà xoa bóp cho anh; ngoài ra, hễ có thời gian thì Tống Biệt cũng tự tay xoa bóp giúp anh.
+Chân Tống Thính không cử động được, mỗi tuần ba lần sẽ có nhân viên chuyên nghiệp tới tận nhà xoa bóp cho cậu; ngoài ra, hễ có thời gian thì Tống Biệt cũng tự tay xoa bóp giúp cậu.
 
-Tống Biệt cầm dầu xoa bóp quay lại ngồi xuống, trực tiếp cởi quần ngủ của Tống Thính ra rồi đặt chân anh lên đùi mình. Dù bao năm qua đã nhìn vô số lần, dù những vết sẹo trên đôi chân này hắn có nhắm mắt cũng vẽ lại trên giấy chính xác từng ly từng tý, thế nhưng lúc này ánh mắt hắn vẫn khẽ rung động dừng lại trên đó.
+Tống Biệt cầm dầu xoa bóp quay lại ngồi xuống, trực tiếp cởi quần ngủ của Tống Thính ra rồi đặt chân cậu lên đùi mình. Dù bao năm qua đã nhìn vô số lần, dù những vết sẹo trên đôi chân này hắn có nhắm mắt cũng vẽ lại trên giấy chính xác từng ly từng tý, thế nhưng lúc này ánh mắt hắn vẫn khẽ rung động dừng lại trên đó.
 
 Hắn chạm vào vết sẹo trên đầu gối Tống Thính.
 
@@ -138,15 +138,15 @@ Có chết cũng là số phận của hắn.
 
 Tống Thính biết rõ vào thời khắc này, Tống Biệt cảm thấy có lỗi với mình nhất: “Em không đẩy cậu ta, là cậu ta tự nhảy xuống.”
 
-Anh nhìn chằm chằm Tống Biệt, căng thẳng mím nhẹ môi.
+Cậu nhìn chằm chằm Tống Biệt, căng thẳng mím nhẹ môi.
 
 Tống Biệt sẽ tin ai?
 
-Câu hỏi ấy vừa nảy ra, nét mờ mịt thoáng hiện trên gương mặt Tống Thính khiến anh trở nên đờ đẫn.
+Câu hỏi ấy vừa nảy ra, nét mờ mịt thoáng hiện trên gương mặt Tống Thính khiến cậu trở nên đờ đẫn.
 
 Trong khi đó, tâm trí Tống Biệt lại hiện lên cảnh tượng mà chính mắt hắn đã nhìn thấy.
 
-Tống Thính nhận ra mình không thể thắng nổi. Ngay khoảnh khắc anh không chắc Tống Biệt sẽ chọn ai, Tống Biệt đã khiến anh thua cuộc.
+Tống Thính nhận ra mình không thể thắng nổi. Ngay khoảnh khắc cậu không chắc Tống Biệt sẽ chọn ai, Tống Biệt đã khiến cậu thua cuộc.
 
 “Anh thấy em đẩy cậu ta.” Tống Biệt nhìn Tống Thính, giọng đầy khó hiểu, “Tại sao em lại làm thế? Nếu cậu ta thật sự xảy ra chuyện thì bây giờ em đã là kẻ giết người.”
 
@@ -154,11 +154,11 @@ Nói đến câu sau, giọng điệu và sắc mặt Tống Biệt đã vô cù
 
 Đối diện với kẻ đã khiến mình trở thành người thua cuộc, Tống Thính vô cùng tức giận, vô cùng phẫn nộ: “Anh nhìn thấy? Em đang kéo cậu ta chứ không phải đẩy cậu ta, anh chắc chắn là anh nhìn thấy chứ! Anh nhìn cho rõ lại xem!”
 
-Giọng anh mỗi lúc một cao hơn. Hay là từ tận đáy lòng, Tống Biệt anh luôn cho rằng Tống Thính này chỉ biết hại người chứ không biết cứu người!
+Giọng cậu mỗi lúc một cao hơn. Hay là từ tận đáy lòng, Tống Biệt anh luôn cho rằng Tống Thính này chỉ biết hại người chứ không biết cứu người!
 
-Anh thấy nét do dự thoáng hiện trên gương mặt Tống Biệt.
+Cậu thấy nét do dự thoáng hiện trên gương mặt Tống Biệt.
 
-Nhưng chẳng còn quan trọng nữa, dù sao anh cũng đã thua, thứ duy nhất quan trọng với anh lúc này chỉ còn lại — nhiệm vụ.
+Nhưng chẳng còn quan trọng nữa, dù sao cậu cũng đã thua, thứ duy nhất quan trọng với cậu lúc này chỉ còn lại — nhiệm vụ.
 
 “Tống Biệt.”
 
@@ -172,7 +172,7 @@ Tống Thính khẽ cử động các ngón tay: “Anh có phiền nếu nụ h
 
 “Em không phiền.”
 
-Vừa dứt lời, Tống Thính đã nhào tới, hai tay ôm lấy má Tống Biệt, những ngón tay linh hoạt luồn sâu vào mái tóc đen nhánh siết chặt. Khi đầu Tống Biệt không thể nhúc nhích, anh không chút do dự hôn thẳng lên môi hắn.
+Vừa dứt lời, Tống Thính đã nhào tới, hai tay ôm lấy má Tống Biệt, những ngón tay linh hoạt luồn sâu vào mái tóc đen nhánh siết chặt. Khi đầu Tống Biệt không thể nhúc nhích, cậu không chút do dự hôn thẳng lên môi hắn.
 
 Cảm giác mềm mại ập vào đại não hai người, làm chấn động nhận thức của cả hai, khiến ánh mắt đối diện nhau trong khoảnh khắc bộc lộ bản chất thật.
 
@@ -188,4 +188,4 @@ Hắn không thể phân tâm được nữa, gò má càng đỏ lựng thêm m
 
 Tống Thính rời khỏi đôi môi mềm mại ấy, nhìn chằm chằm Tống Biệt: “Từ hôm nay trở đi, ngày nào em cũng sẽ hôn anh.”
 
-Chiếc lưỡi hồng phấn thè ra, giống hệt ánh mắt anh lúc này, vừa mềm mại lại vừa gợi tình, chậm rãi liếm qua bờ môi Tống Biệt, để lại lớp nước óng ánh ẩm ướt cùng cảm giác ngứa ngáy cào xé tận tâm can.
+Chiếc lưỡi hồng phấn thè ra, giống hệt ánh mắt cậu lúc này, vừa mềm mại lại vừa gợi tình, chậm rãi liếm qua bờ môi Tống Biệt, để lại lớp nước óng ánh ẩm ướt cùng cảm giác ngứa ngáy cào xé tận tâm can.
