@@ -711,6 +711,72 @@ def mn_run_local_deai_and_consistency_audit(en_text: str, raw_text: str, gl_data
     }
 
 
+def _mn_render_reader_paragraphs(
+    en_paras: list[str],
+    gl_data: dict,
+    hl_glossary: bool = False,
+    hl_deai: bool = False,
+) -> str:
+    """Render escaped HTML paragraphs with optional Glossary & De-AI inline highlights."""
+    term_map: dict[str, str] = {}
+    if hl_glossary and gl_data:
+        for c in gl_data.get("characters", []):
+            cn = (c.get("cn") or "").strip()
+            role = (c.get("role") or "").strip()
+            tip = f"{cn} ({role})" if (cn and role) else (cn or role or "Nhân vật")
+            for raw_n in [c.get("en", "")] + str(c.get("alias_en", "")).split("/"):
+                n = raw_n.strip()
+                if len(n) >= 2 and n.lower() not in term_map:
+                    term_map[n] = tip
+        for cn_t, en_t in (gl_data.get("terms") or {}).items():
+            for raw_t in str(en_t).split("/"):
+                t = raw_t.strip()
+                if len(t) >= 3 and t.lower() not in term_map:
+                    term_map[t] = str(cn_t or "Glossary")
+
+    gl_pattern = None
+    if term_map:
+        sorted_terms = sorted(term_map.keys(), key=len, reverse=True)
+        gl_pattern = re.compile(
+            r"(?<![A-Za-z0-9_])(" + "|".join(re.escape(x) for x in sorted_terms) + r")(?![A-Za-z0-9_])",
+            flags=re.IGNORECASE,
+        )
+        lower_tip = {k.lower(): v for k, v in term_map.items()}
+    else:
+        lower_tip = {}
+
+    deai_pattern = None
+    if hl_deai:
+        deai_pattern = re.compile(
+            r"(—(?![\"”'])|\b(?:none other than|it couldn'?t be helped|a flicker of|a hint of|a trace of|unmistakable|palpable|sent shivers down|let out a sigh|testament to|tapestry|delve)\b)",
+            flags=re.IGNORECASE,
+        )
+
+    rendered = []
+    for p in en_paras:
+        safe = html_lib.escape(p)
+        if gl_pattern is not None:
+            def _rep_gl(m):
+                txt = m.group(1)
+                tip = html_lib.escape(lower_tip.get(txt.lower(), "Glossary"), quote=True)
+                return f'<span class="mn-gl-term" title="{tip}">{txt}</span>'
+            safe = gl_pattern.sub(_rep_gl, safe)
+        if deai_pattern is not None:
+            def _rep_deai(m):
+                txt = m.group(1)
+                return f'<span class="mn-deai-flag" title="Cảnh báo De-AI: cân nhắc gọt tự nhiên hơn">{txt}</span>'
+            if "<span" in safe:
+                parts = re.split(r"(<[^>]+>)", safe)
+                safe = "".join(
+                    part if part.startswith("<") else deai_pattern.sub(_rep_deai, part)
+                    for part in parts
+                )
+            else:
+                safe = deai_pattern.sub(_rep_deai, safe)
+        rendered.append(f"<p>{safe}</p>")
+    return "".join(rendered)
+
+
 def _mn_render_side_by_side(left_paras: list[str], right_paras: list[str], left_label: str, right_label: str, height: int = 560):
     max_len = max(len(left_paras), len(right_paras))
     if max_len == 0:
@@ -738,42 +804,128 @@ def _mn_render_side_by_side(left_paras: list[str], right_paras: list[str], left_
 
 
 def render_monetize_novel_hub():
-    """Main renderer for Tab 💰 Monetize Novel — matching 🤖 Novel Agent (Novel Project) UI 1:1."""
-    st.markdown(
-        """
-        <div style='background:linear-gradient(135deg,#0D9488 0%,#0B7A70 100%);
-             border:1px solid #D1CFC7;border-radius:12px;padding:1.2rem 1.6rem;margin-bottom:1rem;color:#ffffff'>
-          <h2 style='margin:0;color:#ffffff;font-size:1.5rem'>💰 Monetize Novel</h2>
-          <p style='margin:0.3rem 0 0;color:rgba(255,255,255,0.88);font-size:0.9rem'>
-            Quản lý dự án dịch & xuất bản kiếm tiền (Foxaholic · Novel Updates · Ko-fi · TruyenHD) — Khử mùi AI · Khóa Glossary 100% · Zero API Key
-          </p>
-        </div>
-        """,
-        unsafe_allow_html=True,
-    )
+    """Main renderer for Tab 💰 Monetize Novel — Warm Editorial Studio."""
+    try:
+        from ui_theme import render_editorial_page_header, render_kpi_strip, render_section_header
+    except ImportError:
+        try:
+            from scripts.ui_theme import render_editorial_page_header, render_kpi_strip, render_section_header
+        except ImportError:
+            def render_editorial_page_header(title, subtitle="", **kwargs):
+                st.markdown(f"## {title}")
+                if subtitle:
+                    st.caption(subtitle)
+            def render_kpi_strip(items):
+                cols = st.columns(len(items))
+                for c, it in zip(cols, items):
+                    c.metric(it.get("label", ""), it.get("value", ""))
+            def render_section_header(title, subtitle="", **kwargs):
+                st.markdown(f"### {title}")
+                if subtitle:
+                    st.caption(subtitle)
 
-    mn_sub = st.tabs([
+    MN_VIEWS = [
         "📁 Projects",
         "📥 Import & Prompt Dịch",
         "🌐 Đọc & Biên Tập Chương",
         "🧠 Memory & Glossary",
         "📊 Publish Tracker",
-    ])
+    ]
+    active_view = st.session_state.get("mn_active_view", MN_VIEWS[0])
+    if active_view not in MN_VIEWS:
+        active_view = MN_VIEWS[0]
+        st.session_state["mn_active_view"] = active_view
+
+    is_focus_reader = bool(
+        active_view == "🌐 Đọc & Biên Tập Chương"
+        and st.session_state.get("mn_reader_focus_mode", False)
+    )
+
+    if st.session_state.pop("mn_scroll_to_top", False):
+        import streamlit.components.v1 as _mn_components
+        _mn_scroll_ts = int(time.time() * 1000)
+        _mn_components.html(
+            f"""<script>
+            (function() {{
+                const _ts = {_mn_scroll_ts};
+                try {{
+                    const doc = window.parent.document;
+                    const targets = [
+                        window.parent,
+                        doc.documentElement,
+                        doc.body,
+                        doc.querySelector('[data-testid="stMain"]'),
+                        doc.querySelector('section.main'),
+                        doc.querySelector('.main'),
+                        doc.querySelector('[data-testid="stAppViewContainer"]')
+                    ];
+                    const doScroll = () => {{
+                        targets.forEach(el => {{
+                            if (!el) return;
+                            try {{
+                                if (typeof el.scrollTo === 'function') el.scrollTo({{ top: 0, behavior: 'instant' }});
+                                if ('scrollTop' in el) el.scrollTop = 0;
+                            }} catch(e) {{}}
+                        }});
+                    }};
+                    doScroll();
+                    setTimeout(doScroll, 60);
+                    setTimeout(doScroll, 180);
+                }} catch(e) {{}}
+            }})();
+            </script>""",
+            height=0,
+        )
+
+    if is_focus_reader:
+        f_proj = st.session_state.get("mn_project", "")
+        f_cfg = mn_load_config(f_proj) if f_proj else {}
+        f_title = html_lib.escape(f_cfg.get("title", f_proj or "Chưa chọn truyện"))
+        fc1, fc2, fc3 = st.columns([1.25, 3.3, 1.45], vertical_alignment="center")
+        with fc1:
+            if st.button("← Về Kệ Sách", key="mn_focus_back_shelf", use_container_width=True):
+                st.session_state["mn_reader_focus_mode"] = False
+                st.session_state["mn_active_view"] = MN_VIEWS[0]
+                st.session_state["mn_scroll_to_top"] = True
+                st.rerun()
+        with fc2:
+            st.markdown(
+                f"<div style='text-align:center;font-family:\"Merriweather\",Georgia,serif;font-weight:700;font-size:1.05rem;color:#2D2A26;'>"
+                f"📖 {f_title}</div>",
+                unsafe_allow_html=True,
+            )
+        with fc3:
+            if st.button("⚙️ Hiện Menu Tab", key="mn_focus_show_tabs", use_container_width=True):
+                st.session_state["mn_reader_focus_mode"] = False
+                st.rerun()
+    else:
+        render_editorial_page_header(
+            "💰 Monetize Novel",
+            "Quản lý dự án dịch & xuất bản kiếm tiền (Foxaholic · Novel Updates · Ko-fi · TruyenHD) — Khử mùi AI · Khóa Glossary 100% · Zero API Key.",
+            badge="● Monetize Studio",
+            badge_tone="teal",
+        )
+        nav_cols = st.columns(len(MN_VIEWS))
+        for idx_v, v_name in enumerate(MN_VIEWS):
+            with nav_cols[idx_v]:
+                is_cur_v = (active_view == v_name)
+                if st.button(
+                    v_name,
+                    key=f"mn_top_nav_{idx_v}",
+                    type="primary" if is_cur_v else "secondary",
+                    use_container_width=True,
+                ):
+                    st.session_state["mn_active_view"] = v_name
+                    st.session_state["mn_reader_focus_mode"] = False
+                    st.rerun()
 
     all_projects_active = mn_list_projects(include_dropped=True, include_completed=True)
 
     # ===================== SUB-TAB 0: PROJECTS (MONETIZE LIBRARY HUB) =====================
-    with mn_sub[0]:
-        st.markdown(
-            """
-            <div style='display:flex;justify-content:space-between;align-items:center;margin-bottom:0.8rem;'>
-              <div>
-                <h3 style='margin:0;color:#2D2A26;font-size:1.35rem;'>📚 Thư Viện Tiểu Thuyết Kiếm Tiền (Monetize Library Hub)</h3>
-                <span style='color:#6B7280;font-size:0.88rem;'>Quản lý toàn bộ dự án kiếm tiền trong <code>monetize_projects/</code>, lọc theo sàn đăng, tác giả, theo dõi tiến độ Coin & mở nhanh studio</span>
-              </div>
-            </div>
-            """,
-            unsafe_allow_html=True,
+    if active_view == MN_VIEWS[0]:
+        render_section_header(
+            "📚 Thư Viện Tiểu Thuyết Kiếm Tiền (Monetize Library Hub)",
+            "Quản lý toàn bộ dự án kiếm tiền trong monetize_projects/, lọc theo sàn đăng, tác giả, theo dõi tiến độ Coin & mở nhanh studio",
         )
 
         all_summaries = mn_get_all_projects_summary(include_archived=True)
@@ -797,21 +949,41 @@ def render_monetize_novel_hub():
         total_chapters_cnt = sum(p["n_chapters"] for p in active_summaries)
         total_trans_cnt = sum(p["n_translated"] for p in active_summaries)
 
-        # --- TOP METRIC BANNER (5 METRICS — IDENTICAL TO NOVEL PROJECT) ---
-        col_m1, col_m2, col_m3, col_m4, col_m5 = st.columns(5)
-        with col_m1:
-            st.metric("Đang Theo Dõi", f"{total_active_cnt} truyện", help="Các bộ tiểu thuyết đang triển khai dịch & xuất bản kiếm tiền")
-        with col_m2:
-            st.metric("Đã Hoàn Thành", f"{total_completed_cnt} bộ", help="Những bộ đã dịch & đăng hoàn tất (giữ nguyên 100% file)")
-        with col_m3:
-            st.metric("Drop List", f"{total_dropped_cnt} bộ", help="Những bộ tạm dừng / ngừng khai thác (giữ nguyên 100% file)")
-        with col_m4:
-            pct_str = f"{int(total_trans_cnt / total_chapters_cnt * 100)}%" if total_chapters_cnt > 0 else "0%"
-            st.metric("Chương Đã Dịch", f"{total_trans_cnt} / {total_chapters_cnt}", pct_str)
-        with col_m5:
-            curr_act = st.session_state.get("mn_project")
-            curr_title = next((p["title"] for p in all_summaries if p["slug"] == curr_act), "Chưa chọn")
-            st.metric("Dự Án Đang Mở", curr_title[:16] + ("..." if len(curr_title) > 16 else ""))
+        # --- TOP KPI STRIP (Warm Editorial Studio) ---
+        pct_str = f"{int(total_trans_cnt / total_chapters_cnt * 100)}%" if total_chapters_cnt > 0 else "0%"
+        curr_act = st.session_state.get("mn_project")
+        curr_title = next((p["title"] for p in all_summaries if p["slug"] == curr_act), "Chưa chọn")
+        render_kpi_strip([
+            {"icon": "📚", "label": "Đang Theo Dõi", "value": f"{total_active_cnt}", "pill": f"{total_completed_cnt} hoàn thành · {total_dropped_cnt} drop", "tone": "teal"},
+            {"icon": "✍️", "label": "Chương Đã Dịch", "value": f"{total_trans_cnt} / {total_chapters_cnt}", "pill": f"{pct_str} hoàn tất", "tone": "green"},
+            {"icon": "📖", "label": "Dự Án Đang Mở", "value": curr_title[:20] + ("..." if len(curr_title) > 20 else ""), "pill": "Monetize Workspace", "tone": "amber"},
+        ])
+
+        # --- CONTINUE READING QUICK BAR (1-CLICK INTO FOCUS READER) ---
+        readable_projs = [p for p in all_summaries if p["n_translated"] > 0]
+        if readable_projs:
+            cont_p = next((p for p in readable_projs if p["slug"] == curr_act), readable_projs[0])
+            cont_chs = mn_list_en_chapters(cont_p["slug"])
+            cont_ch = st.session_state.get(f"mn_active_ch_{cont_p['slug']}")
+            if cont_ch not in cont_chs and cont_chs:
+                cont_ch = cont_chs[0]
+            cr1, cr2 = st.columns([3.8, 1.2], vertical_alignment="center")
+            with cr1:
+                st.markdown(
+                    f"<div style='background:#FCFBF7;border:1px solid rgba(13,148,136,0.28);border-left:4px solid #0D9488;"
+                    f"border-radius:10px;padding:0.6rem 0.95rem;font-size:0.86rem;color:#2D2A26;'>"
+                    f"📖 <strong>Đọc tiếp nhanh:</strong> {html_lib.escape(cont_p['title'])} "
+                    f"<span style='color:#6E675F;'>· {html_lib.escape(cont_ch or '')} ({cont_p['n_translated']} chương EN)</span>"
+                    f"</div>",
+                    unsafe_allow_html=True,
+                )
+            with cr2:
+                if st.button("📖 Đọc tiếp →", key="mn_btn_continue_read", type="primary", use_container_width=True):
+                    st.session_state["mn_project"] = cont_p["slug"]
+                    st.session_state["mn_active_view"] = MN_VIEWS[2]
+                    st.session_state["mn_reader_focus_mode"] = True
+                    st.session_state["mn_scroll_to_top"] = True
+                    st.rerun()
 
         # --- EXPANDER TẠO PROJECT MONETIZE MỚI ---
         with st.expander("➕ Tạo Project Monetize Mới (Liên kết từ Kho Raw hoặc Tạo Mới)", expanded=False):
@@ -1117,8 +1289,11 @@ def render_monetize_novel_hub():
                     if sel_obj:
                         mn_show_synopsis_dialog(sel_obj)
             with col_ts2:
-                if st.button("🚀 Mở Dự Án Này", key="mn_btn_open_tb", type="primary", use_container_width=True):
+                if st.button("📖 Đọc Ngay", key="mn_btn_read_tb", type="primary", use_container_width=True):
                     st.session_state["mn_project"] = sel_tb_proj
+                    st.session_state["mn_active_view"] = MN_VIEWS[2]
+                    st.session_state["mn_reader_focus_mode"] = True
+                    st.session_state["mn_scroll_to_top"] = True
                     st.rerun()
         else:
             # 2-COLUMN MODERN SHELF CARDS (EXACT VISUAL MATCH WITH NOVEL PROJECT)
@@ -1236,12 +1411,22 @@ def render_monetize_novel_hub():
                         )
                         st.markdown(card_html, unsafe_allow_html=True)
 
-                        # Card Action Buttons (Identical layout to Novel Project)
-                        c_top1, c_top_va, c_top2 = st.columns([1.8, 1.8, 2.6])
+                        # Card Action Buttons (1-Click Read + Studio Open + Synopsis + EPUB)
+                        c_read, c_top1, c_top_va, c_top2 = st.columns([1.5, 1.5, 1.6, 2.0])
+                        with c_read:
+                            if p["n_translated"] > 0:
+                                if st.button("📖 Đọc", key=f"mn_read_grid_{cur_lib_tab}_{p['slug']}", type="primary", use_container_width=True):
+                                    st.session_state["mn_project"] = p["slug"]
+                                    st.session_state["mn_active_view"] = MN_VIEWS[2]
+                                    st.session_state["mn_reader_focus_mode"] = True
+                                    st.session_state["mn_scroll_to_top"] = True
+                                    st.rerun()
+                            else:
+                                st.button("📖 Đọc", key=f"mn_read_dis_{cur_lib_tab}_{p['slug']}", disabled=True, help="Chưa có chương EN để đọc", use_container_width=True)
                         with c_top1:
                             if cur_lib_tab in ("completed", "dropped"):
                                 lbl_rest = "🔄 Đọc Lại" if cur_lib_tab == "completed" else "🔄 Khôi Phục"
-                                if st.button(lbl_rest, key=f"mn_rest_grid_{p['slug']}", type="primary", use_container_width=True):
+                                if st.button(lbl_rest, key=f"mn_rest_grid_{p['slug']}", type="secondary", use_container_width=True):
                                     if cur_lib_tab == "completed":
                                         mn_set_project_completed(p["slug"], False)
                                     else:
@@ -1249,7 +1434,7 @@ def render_monetize_novel_hub():
                                     st.rerun()
                             else:
                                 if not is_active:
-                                    if st.button("✅ Mở", key=f"mn_open_grid_{p['slug']}", type="primary", use_container_width=True):
+                                    if st.button("✅ Mở", key=f"mn_open_grid_{p['slug']}", type="secondary", use_container_width=True):
                                         st.session_state["mn_project"] = p["slug"]
                                         st.rerun()
                                 else:
@@ -1375,7 +1560,7 @@ def render_monetize_novel_hub():
         return p
 
     # ===================== SUB-TAB 1: IMPORT & PROMPT DỊCH SUBAGENTS =====================
-    with mn_sub[1]:
+    if active_view == MN_VIEWS[1]:
         st.markdown("### 📥 Nạp Chương Dịch & Sinh Lệnh Subagents Chuẩn (Zero API Key)")
         mn_proj = _mn_require_project()
         if mn_proj:
@@ -1463,7 +1648,7 @@ def render_monetize_novel_hub():
                     st.dataframe(pd.DataFrame(status_rows), use_container_width=True, hide_index=True)
 
     # ===================== SUB-TAB 2: ĐỌC & BIÊN TẬP CHƯƠNG (READER, 1:1 DIFF & LOCAL QC) =====================
-    with mn_sub[2]:
+    if active_view == MN_VIEWS[2]:
         st.markdown("### 🌐 Đọc, Đối Chiếu 1:1 & Kiểm Duyệt Chương Xuất Bản")
         mn_proj = _mn_require_project()
         if mn_proj:
@@ -1472,28 +1657,40 @@ def render_monetize_novel_hub():
             if not en_chs:
                 st.info(f"Dự án **{mn_cfg.get('title', mn_proj)}** hiện chưa có chương nào trong `chapters_en/`. Hãy nạp hoặc dịch chương ở tab **📥 Import & Prompt Dịch**.")
             else:
-                cur_ch_idx = 0
-                saved_ch = st.session_state.get(f"mn_active_ch_{mn_proj}")
-                if saved_ch in en_chs:
-                    cur_ch_idx = en_chs.index(saved_ch)
+                active_key = f"mn_active_ch_{mn_proj}"
+                box_key = f"mn_sel_ch_box_{mn_proj}"
+                pending_key = f"mn_pending_ch_{mn_proj}"
 
-                c_nav1, c_nav2, c_nav3 = st.columns([1.2, 4, 1.2], vertical_alignment="bottom")
+                pending_ch = st.session_state.pop(pending_key, None)
+                if pending_ch in en_chs:
+                    st.session_state[active_key] = pending_ch
+                    st.session_state[box_key] = pending_ch
+                elif box_key not in st.session_state or st.session_state[box_key] not in en_chs:
+                    fallback_ch = st.session_state.get(active_key)
+                    st.session_state[box_key] = fallback_ch if fallback_ch in en_chs else en_chs[0]
+
+                cur_ch_idx = en_chs.index(st.session_state[box_key])
+
+                def _mn_jump_to_ch(target_ch: str):
+                    st.session_state[pending_key] = target_ch
+                    st.session_state["mn_scroll_to_top"] = True
+                    st.rerun()
+
+                c_nav1, c_nav2, c_nav3 = st.columns([1.3, 3.4, 1.3], vertical_alignment="bottom")
                 with c_nav1:
-                    if st.button("⬅️ Chương trước", key=f"mn_prev_ch_{mn_proj}", disabled=(cur_ch_idx <= 0), use_container_width=True):
-                        st.session_state[f"mn_active_ch_{mn_proj}"] = en_chs[cur_ch_idx - 1]
-                        st.rerun()
+                    if st.button("⬅️ Trước", key=f"mn_prev_ch_{mn_proj}", disabled=(cur_ch_idx <= 0), use_container_width=True):
+                        _mn_jump_to_ch(en_chs[cur_ch_idx - 1])
                 with c_nav2:
                     sel_ch = st.selectbox(
                         f"Chọn chương ({len(en_chs)} chương đã có trong `chapters_en/`):",
                         en_chs,
-                        index=cur_ch_idx,
-                        key=f"mn_sel_ch_box_{mn_proj}",
+                        key=box_key,
                     )
-                    st.session_state[f"mn_active_ch_{mn_proj}"] = sel_ch
+                    st.session_state[active_key] = sel_ch
+                    cur_ch_idx = en_chs.index(sel_ch)
                 with c_nav3:
-                    if st.button("Chương sau ➡️", key=f"mn_next_ch_{mn_proj}", disabled=(cur_ch_idx >= len(en_chs) - 1), use_container_width=True):
-                        st.session_state[f"mn_active_ch_{mn_proj}"] = en_chs[cur_ch_idx + 1]
-                        st.rerun()
+                    if st.button("Sau ➡️", key=f"mn_next_ch_{mn_proj}", disabled=(cur_ch_idx >= len(en_chs) - 1), use_container_width=True):
+                        _mn_jump_to_ch(en_chs[cur_ch_idx + 1])
 
                 en_path = os.path.join(mn_project_dir(mn_proj), "chapters_en", f"{sel_ch}.md")
                 raw_path = os.path.join(mn_raw_project_dir(mn_proj), "chapters", sel_ch, "source.md")
@@ -1510,55 +1707,235 @@ def render_monetize_novel_hub():
                 gl_curr = mn_load_glossary(mn_proj)
                 audit = mn_run_local_deai_and_consistency_audit(en_full, raw_full, gl_curr)
 
-                # Metrics bar for current chapter
-                mc1, mc2, mc3, mc4 = st.columns(4)
-                mc1.metric("Số từ (Word Count)", f"{len(en_clean_body.split()):,} words")
+                # Metrics bar for current chapter (Warm Editorial KPI strip — no truncation)
+                word_cnt_top = len(en_clean_body.split())
                 if raw_paras:
                     diff_n = abs(len(en_paras) - len(raw_paras))
-                    mc2.metric(
-                        "Khớp đoạn 1:1 vs Raw",
-                        "✅ Khớp 100%" if diff_n == 0 else f"⚠️ Lệch {diff_n} đoạn",
-                        f"{len(en_paras)} / {len(raw_paras)} đoạn",
-                    )
+                    align_val = "Khớp 100%" if diff_n == 0 else f"Lệch {diff_n} đoạn"
+                    align_pill = f"{len(en_paras)} / {len(raw_paras)} đoạn"
+                    align_tone = "green" if diff_n == 0 else "amber"
                 else:
-                    mc2.metric("Số đoạn EN", f"{len(en_paras)} đoạn", "Chưa có raw đối chiếu")
-                mc3.metric(
-                    "Dấu '—' trần thuật (De-AI)",
-                    "✅ 0 dấu (Sạch)" if len(audit["narrative_em_dashes"]) == 0 else f"⚠️ {len(audit['narrative_em_dashes'])} đoạn",
-                )
-                mc4.metric(
-                    "Cụm từ sáo rỗng AI",
-                    "✅ 0 cụm (Sạch)" if len(audit["cliche_hits"]) == 0 else f"⚠️ {len(audit['cliche_hits'])} vị trí",
-                )
+                    align_val = f"{len(en_paras)} đoạn"
+                    align_pill = "Chưa có raw"
+                    align_tone = "neutral"
+                em_cnt = len(audit["narrative_em_dashes"])
+                cliche_cnt = len(audit["cliche_hits"])
+                render_kpi_strip([
+                    {"icon": "📝", "label": "Số từ", "value": f"{word_cnt_top:,}", "pill": f"~{max(1, round(word_cnt_top / 220))} phút đọc", "tone": "teal"},
+                    {"icon": "⚖️", "label": "Khớp đoạn 1:1", "value": align_val, "pill": align_pill, "tone": align_tone},
+                    {"icon": "✒️", "label": "Dấu '—' trần thuật", "value": "Sạch (0)" if em_cnt == 0 else f"{em_cnt} đoạn", "pill": "De-AI Check", "tone": "green" if em_cnt == 0 else "amber"},
+                    {"icon": "🛡️", "label": "Cụm sáo rỗng AI", "value": "Sạch (0)" if cliche_cnt == 0 else f"{cliche_cnt} vị trí", "pill": "Humanizer", "tone": "green" if cliche_cnt == 0 else "amber"},
+                ])
 
                 ch_modes = st.tabs([
-                    "📖 Đọc Chương & Copy Foxaholic",
+                    "📖 Đọc Truyện",
                     "⚖️ Đối Chiếu Song Ngữ 1:1",
                     "✏️ Chỉnh Sửa Trực Tiếp",
                     "🛡️ Báo Cáo De-AI & Nhất Quán",
                 ])
 
                 with ch_modes[0]:
-                    st.markdown(f"#### {html_lib.escape(ch_title)}")
-                    reader_html = "".join(
-                        f"<p style='margin:0 0 1.05em 0;line-height:1.8;font-size:1.02rem;color:#1E293B;'>{html_lib.escape(p)}</p>"
-                        for p in en_paras
-                    )
+                    # --- Reader Controls Bar (2 crisp rows so labels never wrap or truncate) ---
+                    rc1, rc2, rc3, rc4 = st.columns([1.3, 1.5, 1.1, 1.1], vertical_alignment="bottom")
+                    with rc1:
+                        paper_theme = st.selectbox(
+                            "Nền giấy",
+                            ["Warm Paper", "Sepia Cổ Điển", "Night Ink"],
+                            key=f"mn_rdr_theme_{mn_proj}",
+                        )
+                    with rc2:
+                        font_choice = st.selectbox(
+                            "Font chữ",
+                            ["Merriweather (Serif)", "Georgia (Serif)", "Inter (Sans)"],
+                            key=f"mn_rdr_font_{mn_proj}",
+                        )
+                    with rc3:
+                        font_px = st.select_slider(
+                            "Cỡ chữ",
+                            options=[15, 16, 17, 18, 19, 20, 22],
+                            value=18,
+                            key=f"mn_rdr_size_{mn_proj}",
+                        )
+                    with rc4:
+                        col_width = st.selectbox(
+                            "Khổ trang",
+                            ["680px (Sách)", "820px (Vừa)", "100% (Rộng)"],
+                            key=f"mn_rdr_width_{mn_proj}",
+                        )
+
+                    tg1, tg2, tg_toc, tg_copy, tg3 = st.columns([1.05, 1.05, 1.25, 1.30, 1.35], vertical_alignment="center")
+                    with tg1:
+                        hl_glossary = st.toggle("✨ Glossary", value=True, key=f"mn_rdr_hl_gl_{mn_proj}")
+                    with tg2:
+                        hl_deai = st.toggle("🛡️ Soi De-AI", value=False, key=f"mn_rdr_hl_deai_{mn_proj}")
+                    with tg_toc:
+                        @st.dialog("📑 Mục Lục Chương")
+                        def _mn_open_toc_dialog():
+                            toc_filter = st.text_input("Tìm chương:", placeholder="VD: 12 hoặc ch_012...", key=f"mn_toc_q_{mn_proj}")
+                            filtered_chs = [
+                                c for c in en_chs
+                                if not toc_filter.strip() or toc_filter.strip().lower() in c.lower()
+                            ]
+                            st.caption(f"Hiển thị {len(filtered_chs)} / {len(en_chs)} chương trong `chapters_en/` — bấm để nhảy tới chương.")
+                            with st.container(height=360):
+                                toc_cols = st.columns(3)
+                                for idx_c, ch_id in enumerate(filtered_chs):
+                                    is_cur = (ch_id == sel_ch)
+                                    btn_lbl = f"● {ch_id}" if is_cur else ch_id
+                                    with toc_cols[idx_c % 3]:
+                                        if st.button(
+                                            btn_lbl,
+                                            key=f"mn_toc_jump_{mn_proj}_{ch_id}",
+                                            type="primary" if is_cur else "secondary",
+                                            use_container_width=True,
+                                        ):
+                                            _mn_jump_to_ch(ch_id)
+
+                        if st.button("📑 Mục Lục", key=f"mn_btn_open_toc_{mn_proj}", use_container_width=True):
+                            _mn_open_toc_dialog()
+                    with tg_copy:
+                        with st.popover("📋 Copy / Tải", use_container_width=True):
+                            st.text_input("Post Title:", value=ch_title, key=f"mn_cp_title_{mn_proj}_{sel_ch}")
+                            st.text_area("Body sạch (Foxaholic / WP / Ko-fi):", value=en_clean_body, height=200, key=f"mn_cp_body_{mn_proj}_{sel_ch}")
+                            st.download_button(
+                                "⬇️ Tải file (.md)",
+                                data=en_full,
+                                file_name=f"{mn_proj}_{sel_ch}.md",
+                                mime="text/markdown",
+                                key=f"mn_dl_ch_{mn_proj}_{sel_ch}",
+                                use_container_width=True,
+                            )
+                    with tg3:
+                        is_clean_deai = (
+                            not audit["narrative_em_dashes"]
+                            and not audit["cliche_hits"]
+                            and not audit["missing_chars"]
+                            and not audit["missing_terms"]
+                            and audit["para_aligned"]
+                        )
+                        st_pill = "🟢 Sạch De-AI" if is_clean_deai else "🟡 Cần soát"
+                        word_cnt = len(en_clean_body.split())
+                        read_mins = max(1, round(word_cnt / 220))
+                        st.markdown(
+                            f"<div style='text-align:right;font-size:0.8rem;color:#6E675F;'>"
+                            f"{st_pill} · {word_cnt:,} từ · ~{read_mins}p</div>",
+                            unsafe_allow_html=True,
+                        )
+
+                    theme_tokens = {
+                        "Warm Paper": ("#FCFBF7", "#2D2A26", "#6E675F", "rgba(45,42,38,0.10)", "#0D9488", "rgba(166,112,30,0.14)"),
+                        "Sepia Cổ Điển": ("#F4ECD8", "#3B2F23", "#6E5D4F", "rgba(59,47,35,0.14)", "#0F766E", "rgba(166,112,30,0.18)"),
+                        "Night Ink": ("#1E1D1B", "#E5E0D8", "#9E978E", "rgba(229,224,216,0.12)", "#2DD4BF", "rgba(245,158,11,0.18)"),
+                    }[paper_theme]
+                    bg_c, ink_c, muted_c, bdr_c, accent_c, gl_bg = theme_tokens
+
+                    font_css = {
+                        "Merriweather (Serif)": "'Merriweather', Georgia, serif",
+                        "Georgia (Serif)": "Georgia, 'Times New Roman', serif",
+                        "Inter (Sans)": "'Inter', -apple-system, BlinkMacSystemFont, sans-serif",
+                    }[font_choice]
+                    max_w_css = {
+                        "680px (Sách)": "680px",
+                        "820px (Vừa)": "820px",
+                        "100% (Rộng)": "100%",
+                    }[col_width]
+
+                    book_title_disp = html_lib.escape(mn_cfg.get("title", mn_proj))
+                    ch_title_disp = html_lib.escape(ch_title)
+                    reader_body_html = _mn_render_reader_paragraphs(en_paras, gl_data=gl_curr, hl_glossary=hl_glossary, hl_deai=hl_deai)
+
                     st.markdown(
-                        f"<div style='background:#FFFFFF;border:1px solid #E2E8F0;border-radius:12px;padding:24px 30px;max-height:600px;overflow-y:auto;box-shadow:0 1px 3px rgba(0,0,0,0.04);'>"
-                        f"{reader_html}</div>",
+                        f"""
+                        <style>
+                        .mn-book-canvas {{
+                            background: {bg_c};
+                            color: {ink_c};
+                            border: 1px solid {bdr_c};
+                            border-radius: 16px;
+                            padding: 2.2rem clamp(1.2rem, 4vw, 3.2rem);
+                            margin: 0.5rem auto 1rem auto;
+                            max-width: {max_w_css};
+                            box-shadow: 0 2px 12px rgba(45, 42, 38, 0.05);
+                            font-family: {font_css};
+                            font-size: {font_px}px;
+                            line-height: 1.85;
+                        }}
+                        .mn-book-eyebrow {{
+                            font-family: 'Inter', sans-serif;
+                            font-size: 0.72rem;
+                            font-weight: 700;
+                            letter-spacing: 0.1em;
+                            text-transform: uppercase;
+                            color: {accent_c};
+                            margin-bottom: 0.45rem;
+                        }}
+                        .mn-book-title {{
+                            font-family: 'Merriweather', Georgia, serif;
+                            font-size: 1.55em;
+                            font-weight: 700;
+                            line-height: 1.35;
+                            color: {ink_c};
+                            margin: 0 0 1.1rem 0;
+                            padding-bottom: 0.9rem;
+                            border-bottom: 1px solid {bdr_c};
+                        }}
+                        .mn-book-canvas p {{
+                            margin: 0 0 1.15em 0;
+                            text-align: left;
+                        }}
+                        .mn-gl-term {{
+                            background: {gl_bg};
+                            border-bottom: 1.5px dashed #A6701E;
+                            border-radius: 3px;
+                            padding: 0 2px;
+                            cursor: help;
+                        }}
+                        .mn-deai-flag {{
+                            background: rgba(198, 40, 40, 0.12);
+                            border-bottom: 2px wavy #C62828;
+                            border-radius: 3px;
+                            padding: 0 2px;
+                            cursor: help;
+                        }}
+                        </style>
+                        <div class="mn-book-canvas">
+                            <div class="mn-book-eyebrow">{book_title_disp} &nbsp;·&nbsp; {html_lib.escape(sel_ch)} &nbsp;·&nbsp; {word_cnt:,} words</div>
+                            <h2 class="mn-book-title">{ch_title_disp}</h2>
+                            {reader_body_html}
+                        </div>
+                        """,
                         unsafe_allow_html=True,
                     )
-                    with st.expander("📋 Khung Copy Nhanh Đăng Foxaholic / WordPress / Ko-fi (Title + Body sạch)", expanded=False):
-                        st.text_input("Tiêu đề chương (Post Title):", value=ch_title, key=f"mn_cp_title_{mn_proj}_{sel_ch}")
-                        st.text_area("Nội dung sạch đăng bài (Body):", value=en_clean_body, height=220, key=f"mn_cp_body_{mn_proj}_{sel_ch}")
-                        st.download_button(
-                            "⬇️ Tải file chương (.md)",
-                            data=en_full,
-                            file_name=f"{mn_proj}_{sel_ch}.md",
-                            mime="text/markdown",
-                            key=f"mn_dl_ch_{mn_proj}_{sel_ch}",
+
+                    # --- Bottom Reading Progress & Chapter Navigation ---
+                    prog_pct = round(((cur_ch_idx + 1) / len(en_chs)) * 100)
+                    st.markdown(
+                        f"""
+                        <div style="max-width:{max_w_css};margin:0 auto 0.65rem auto;">
+                            <div style="display:flex;justify-content:space-between;font-size:0.78rem;color:#6E675F;margin-bottom:0.3rem;">
+                                <span>Tiến độ đọc</span>
+                                <span>Chương {cur_ch_idx + 1} / {len(en_chs)} ({prog_pct}%)</span>
+                            </div>
+                            <div style="width:100%;height:5px;background:#EFECE6;border-radius:999px;overflow:hidden;">
+                                <div style="width:{prog_pct}%;height:100%;background:#0D9488;border-radius:999px;"></div>
+                            </div>
+                        </div>
+                        """,
+                        unsafe_allow_html=True,
+                    )
+                    bn1, bn2, bn3 = st.columns([1.4, 2.2, 1.4])
+                    with bn1:
+                        if st.button("⬅️ Chương trước", key=f"mn_bot_prev_{mn_proj}_{sel_ch}", disabled=(cur_ch_idx <= 0), use_container_width=True):
+                            _mn_jump_to_ch(en_chs[cur_ch_idx - 1])
+                    with bn2:
+                        st.markdown(
+                            f"<div style='text-align:center;font-size:0.84rem;color:#6E675F;padding-top:0.45rem;'>"
+                            f"Đang đọc <strong>{html_lib.escape(sel_ch)}</strong></div>",
+                            unsafe_allow_html=True,
                         )
+                    with bn3:
+                        if st.button("Chương sau ➡️", type="primary", key=f"mn_bot_next_{mn_proj}_{sel_ch}", disabled=(cur_ch_idx >= len(en_chs) - 1), use_container_width=True):
+                            _mn_jump_to_ch(en_chs[cur_ch_idx + 1])
 
                 with ch_modes[1]:
                     pair_mode = st.radio(
@@ -1619,7 +1996,7 @@ def render_monetize_novel_hub():
                                 st.markdown("**Thuật ngữ khớp chuẩn:** " + " · ".join(f"`{x}`" for x in audit["matched_terms"]))
 
     # ===================== SUB-TAB 3: MEMORY & GLOSSARY (glossary_en.json & meta_en.md) =====================
-    with mn_sub[3]:
+    if active_view == MN_VIEWS[3]:
         st.markdown("### 🧠 Quản Lý Glossary Khóa Cứng & Hồ Sơ Xuất Bản")
         mn_proj = _mn_require_project()
         if mn_proj:
@@ -1701,7 +2078,7 @@ def render_monetize_novel_hub():
                 st.json(mn_cfg)
 
     # ===================== SUB-TAB 4: PUBLISH TRACKER & QUY TẮC KIẾM TIỀN =====================
-    with mn_sub[4]:
+    if active_view == MN_VIEWS[4]:
         st.markdown("### 📊 Bảng Điều Khiển Xuất Bản & Doanh Thu (`PUBLISH_TRACKER.md`)")
         col_pt1, col_pt2 = st.columns([3, 1])
         with col_pt1:

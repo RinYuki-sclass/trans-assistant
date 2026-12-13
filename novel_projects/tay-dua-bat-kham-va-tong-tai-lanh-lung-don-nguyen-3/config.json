@@ -1,0 +1,27 @@
+{
+  "title": "Chuyện Tình Tay Đua Bất Kham Và Tổng Tài Lạnh Lùng (Đơn Nguyên 3)",
+  "chinese_title": "一篇主攻单元文（第三单元：钟情×江霄）",
+  "author": "Nhất Hải Chanh Tử (一海橙子)",
+  "slug": "tay-dua-bat-kham-va-tong-tai-lanh-lung-don-nguyen-3",
+  "source_lang": "Chinese",
+  "target_lang": "Vietnamese",
+  "genre": [
+    "Đam mỹ",
+    "Chủ công",
+    "Đơn nguyên văn",
+    "Xuyên thư",
+    "Đô thị",
+    "Cường cường",
+    "Điềm văn",
+    "1v1",
+    "HE"
+  ],
+  "description": "Đơn nguyên 3 của bộ 《一篇主攻单元文》 (Nhất Thiên Chủ Công Đơn Nguyên Văn), xoay quanh cặp đôi Chung Tình (công) × Giang Tiêu (thụ). Chung Tình xuyên vào một cuốn tiểu thuyết đô thị Hải Đường, không xu dính túi lại còn gánh nợ năm triệu, tình cờ nhận kèo đua xe giúp Tô Vấn Cảnh và đánh bại cậu ấm ngông cuồng Giang Nhất Khác — để rồi chạm mặt anh trai của cậu ta là tổng tài lạnh lùng nắm giữ đại quyền nhà họ Giang: Giang Tiêu. Một kẻ lãng tử bất kham chán ghét cuộc sống tẻ nhạt gặp một kẻ lạnh lùng có ham muốn kiểm soát mạnh mẽ, từ thăm dò, kéo co đến từng bước chinh phục và yêu nhau.",
+  "style_guide": "Chủ công, đô thị cường cường, kéo co tình cảm sắc bén.\n1. Định dạng \\n\\n giữa các đoạn văn, 1:1 khớp đoạn gốc.\n2. Lời thoại dùng ngoặc kép cong “...”.\n3. Xưng hô: Chung Tình (công) & Giang Tiêu (thụ) giữ ranh giới xưng hô 'tôi - anh' / 'tôi - cậu' phù hợp bối cảnh tổng tài - lãng tử.",
+  "confidence_threshold": 0.8,
+  "chunk_size": 20,
+  "created_at": "2026-12-13T23:14:00",
+  "chapters_count": 18,
+  "is_completed": false,
+  "is_dropped": false
+}

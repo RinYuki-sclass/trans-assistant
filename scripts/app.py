@@ -194,7 +194,7 @@ st.set_page_config(
     page_title="Trans-Tool | AI Novel Translator",
     page_icon="📖",
     layout="wide",
-    initial_sidebar_state="collapsed"
+    initial_sidebar_state="expanded"
 )
 
 # ============================================================
@@ -284,132 +284,28 @@ PATHS = {
 HIDE_LOCAL_FILE_OPTION = str(get_env("HIDE_LOCAL_FILE_OPTION")).strip().lower() in ("true", "1", "yes")
 
 # ============================================================
-# CUSTOM CSS
+# CUSTOM CSS (Warm Editorial Studio Design System)
 # ============================================================
-st.markdown("""
-<style>
-    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
-    /* Chặn triệt để popup Clear Cache */
-    [data-testid="stClearCacheDialog"],
-    div[role="dialog"]:has([data-testid="stClearCacheDialog"]) {
-        display: none !important;
-        visibility: hidden !important;
-        pointer-events: none !important;
-    }
-    .stApp { font-family: 'Inter', sans-serif; }
-    .app-header {
-        background: linear-gradient(135deg, #0D9488 0%, #0B7A70 100%);
-        padding: 1.5rem 2rem; border-radius: 12px; margin-bottom: 1.5rem; color: #ffffff;
-    }
-    .app-header h1 { margin: 0; font-size: 1.8rem; font-weight: 700; }
-    .app-header p { margin: 0.3rem 0 0; opacity: 0.85; font-size: 0.95rem; }
-    .diff-container {
-        font-family: 'Consolas', 'Courier New', monospace; font-size: 13px;
-        line-height: 1.6; border-radius: 10px; overflow: hidden;
-        border: 1px solid #D1CFC7; max-height: 600px; overflow-y: auto;
-    }
-    .diff-add { background: rgba(46,125,50,0.08); color: #2e7d32; padding: 3px 12px; border-left: 3px solid #2e7d32; }
-    .diff-del { background: rgba(198,40,40,0.08); color: #c62828; padding: 3px 12px; border-left: 3px solid #c62828; }
-    .diff-info { background: rgba(13,148,136,0.1); color: #0D9488; padding: 3px 12px; font-weight: 600; }
-    .diff-ctx { color: #5c564d; padding: 3px 12px; }
-    .glossary-box {
-        background: #EFECE6; border: 1px solid #D1CFC7; border-radius: 10px;
-        padding: 1rem; max-height: 500px; overflow-y: auto;
-    }
-    /* Side-by-side comparison */
-    .sbs-table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.7; }
-    .sbs-table th {
-        background: #0D9488; color: #ffffff;
-        padding: 10px 14px; text-align: left; position: sticky; top: 0; z-index: 1;
-    }
-    .sbs-table td {
-        padding: 8px 14px; border-bottom: 1px solid #D1CFC7;
-        vertical-align: top; word-wrap: break-word;
-    }
-    .sbs-table tr:hover td { background: rgba(13,148,136,0.08); }
-    .sbs-num { color: #8c8273; font-size: 12px; text-align: center; min-width: 35px; user-select: none; }
-    .sbs-src { color: #5c564d; max-width: 45%; }
-    .sbs-vi { color: #a6701e; max-width: 45%; }
-    .sbs-empty { color: #8c8273; font-style: italic; }
-    .sbs-wrap {
-        max-height: 650px; overflow-y: auto; border-radius: 10px;
-        border: 1px solid #D1CFC7; background: #F8F6F0;
-    }
-    .term-hl {
-        background-color: rgba(166, 112, 30, 0.1);
-        color: #a6701e;
-        border-bottom: 1px dashed #a6701e;
-        border-radius: 2px;
-        padding: 0 2px;
-        cursor: help;
-        transition: background-color 0.2s;
-    }
-    /* Sticky Manhwa Logic */
-    /* 1. The Column MUST be tall (matching the image) to act as a 'runway' */
-    div[data-testid="stColumn"]:has(.sticky-anchor) {
-        height: inherit !important;
-        min-height: 100% !important;
-    }
-    
-    /* 2. Target the inner block to be sticky and small enough to slide */
-    div[data-testid="stColumn"]:has(.sticky-anchor) [data-testid="stVerticalBlock"] {
-        position: -webkit-sticky !important;
-        position: sticky !important;
-        top: 80px !important;
-        z-index: 999;
-        background: #EFECE6; /* Light theme secondary background */
-        padding: 15px;
-        border-radius: 12px;
-        box-shadow: 0 8px 32px rgba(0,0,0,0.1);
-        border: 1px solid #D1CFC7;
-        height: auto !important;
-        width: 100% !important; /* Ensure it fills the column width */
-    }
+try:
+    from ui_theme import (
+        inject_editorial_theme,
+        render_sidebar_navigation,
+        render_slim_topbar,
+        render_editorial_page_header,
+        render_kpi_strip,
+        render_section_header,
+    )
+except ImportError:
+    from scripts.ui_theme import (
+        inject_editorial_theme,
+        render_sidebar_navigation,
+        render_slim_topbar,
+        render_editorial_page_header,
+        render_kpi_strip,
+        render_section_header,
+    )
 
-    /* 3. Broadly allow overflow and prevent clipping */
-    [data-testid="stHorizontalBlock"],
-    [data-testid="stColumn"],
-    [data-testid="stVerticalBlock"],
-    [data-baseweb="tab-panel"],
-    .main .block-container {
-        overflow: visible !important;
-    }
-    /* Ngăn chặn chớp/mờ nháy khi click trên Streamlit (vô hiệu hóa Stale Dimming) */
-    [data-testid="stApp"] [data-stale="true"],
-    [data-stale="true"],
-    iframe {
-        opacity: 1 !important;
-        filter: none !important;
-        transition: none !important;
-    }
-    /* QC Diff Review cards */
-    .qcd-card {
-        border: 1px solid #D1CFC7; border-radius: 12px; padding: 1rem 1.2rem;
-        margin-bottom: 0.8rem; background: #F8F6F0; transition: border-color 0.2s;
-    }
-    .qcd-card:hover { border-color: #0D9488; }
-    .qcd-card-approved { border-color: #2e7d32; background: rgba(46,125,50,0.04); }
-    .qcd-card-discarded { border-color: #c62828; background: rgba(198,40,40,0.04); opacity: 0.6; }
-    .qcd-card-edited { border-color: #a6701e; background: rgba(166,112,30,0.04); }
-    .qcd-card-manual { border-color: #d08400; background: rgba(208,132,0,0.06); }
-    .qcd-diff-del { background: rgba(198,40,40,0.12); color: #c62828; text-decoration: line-through; padding: 1px 3px; border-radius: 3px; }
-    .qcd-diff-add { background: rgba(46,125,50,0.12); color: #2e7d32; padding: 1px 3px; border-radius: 3px; font-weight: 500; }
-    .qcd-badge {
-        display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 11px;
-        font-weight: 600; letter-spacing: 0.3px;
-    }
-    .qcd-badge-name { background: rgba(30,136,229,0.15); color: #1e88e5; }
-    .qcd-badge-glossary { background: rgba(92,86,77,0.15); color: #5c564d; }
-    .qcd-badge-honorific { background: rgba(166,112,30,0.15); color: #a6701e; }
-    .qcd-badge-pronoun { background: rgba(138,59,168,0.15); color: #8a3ba8; }
-    .qcd-badge-typo { background: rgba(198,40,40,0.15); color: #c62828; }
-    .qcd-badge-grammar { background: rgba(46,125,50,0.15); color: #2e7d32; }
-    .qcd-badge-spacing { background: rgba(140,130,115,0.15); color: #8c8273; }
-    .qcd-badge-punctuation { background: rgba(216,67,21,0.15); color: #d84315; }
-    .qcd-badge-consistency { background: rgba(13,148,136,0.15); color: #0D9488; }
-    .qcd-badge-needs_manual_review { background: rgba(208,132,0,0.2); color: #d08400; }
-</style>
-""", unsafe_allow_html=True)
+inject_editorial_theme()
 
 # ============================================================
 # API KEY ROTATOR + RPD TRACKER
@@ -1349,205 +1245,8 @@ def build_highlight_pattern(gl_text, notes_text):
         return None
 
 # ============================================================
-# HEADER
-# ============================================================
-st.markdown("""<div class="app-header">
-    <h1>📖 Trans-Tool</h1>
-    <p>AI Novel Translation Tool — Dịch thuật tiểu thuyết thông minh với Diff View</p>
-</div>""", unsafe_allow_html=True)
-
-# ============================================================
-# SIDEBAR
-# ============================================================
-with st.sidebar:
-    st.markdown("### ⚙️ Cấu hình")
-    if rotator:
-        if rotator.total == 1:
-            st.success("🟢 API Key OK (1 key)")
-        else:
-            st.success(f"🟢 {rotator.total} API Keys — Key {rotator.current_idx + 1} đang dùng")
-    else:
-        st.error("🔴 Thiếu API Key!")
-        
-    if st.button("🔄 Tải lại API Keys", use_container_width=True, help="Click nếu bạn mới cập nhật file .env"):
-        init_rotator.clear()
-        st.rerun()
-
-    # ⚡ Quick Test Key & Model Widget
-    with st.expander("⚡ Quick Test Key & Model", expanded=False):
-        st.caption("Kiểm tra phản hồi thực tế từ Google GenAI API cho từng Key và Model.")
-        test_type = st.radio("Chế độ test:", ["Test API Keys", "Test Models"], horizontal=True, key="quick_test_mode")
-        
-        if test_type == "Test API Keys":
-            if not rotator or rotator.total == 0:
-                st.warning("Chưa cấu hình API Key nào trong file .env.")
-            else:
-                test_model = st.selectbox(
-                    "Model dùng để test:",
-                    [
-                        "gemini-3.6-flash",
-                        "gemini-3.1-flash-lite",
-                        "gemini-3.5-flash-lite",
-                        # "gemini-2.5-flash",
-                    ],
-                    key="quick_test_key_model"
-                )
-                if st.button("🧪 Test Tất Cả API Keys", key="run_test_keys_btn", type="primary", use_container_width=True):
-                    import time
-                    results = []
-                    with st.spinner(f"Đang kiểm tra {rotator.total} API keys với model `{test_model}`..."):
-                        for idx, client_obj in enumerate(rotator.clients):
-                            t0 = time.time()
-                            try:
-                                resp = client_obj.models.generate_content(model=test_model, contents="Ping")
-                                elapsed = time.time() - t0
-                                if resp and resp.text:
-                                    results.append((idx + 1, True, f"OK ({elapsed:.2f}s)"))
-                                else:
-                                    results.append((idx + 1, False, "Rỗng (No response)"))
-                            except Exception as ex:
-                                err = str(ex)
-                                if "429" in err:
-                                    status_msg = "429 Hết Quota (Rate Limit)"
-                                elif "404" in err:
-                                    status_msg = "404 Model không hỗ trợ"
-                                else:
-                                    status_msg = err[:60]
-                                results.append((idx + 1, False, status_msg))
-                    
-                    for k_idx, is_ok, msg in results:
-                        if is_ok:
-                            st.success(f"🟢 **Key {k_idx}**: {msg}")
-                        else:
-                            st.error(f"🔴 **Key {k_idx}**: {msg}")
-
-        else:  # Test Models
-            cand_models = [
-                "gemini-3.6-flash",
-                "gemini-3-flash-preview",
-                "gemini-3.5-flash-lite",
-                "gemini-3.1-flash-lite",
-                "gemini-flash-lite-latest",
-                # "gemini-2.5-flash",
-                "gemini-2.5-pro"
-            ]
-            selected_models = st.multiselect(
-                "Chọn Models cần test:",
-                cand_models,
-                default=["gemini-3.6-flash", "gemini-3-flash-preview", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"],
-                key="quick_test_mod_sel"
-            )
-            if st.button("🧪 Test Models Được Chọn", key="run_test_models_btn", type="primary", use_container_width=True):
-                if not rotator or rotator.total == 0:
-                    st.warning("Chưa cấu hình API Key nào trong file .env.")
-                else:
-                    import time
-                    with st.spinner(f"Đang kiểm tra {len(selected_models)} models..."):
-                        mod_results = []
-                        test_client = rotator.current
-                        for m in selected_models:
-                            t0 = time.time()
-                            try:
-                                resp = test_client.models.generate_content(model=m, contents="Ping")
-                                elapsed = time.time() - t0
-                                if resp and resp.text:
-                                    mod_results.append((m, True, f"Khả dụng ({elapsed:.2f}s)"))
-                                else:
-                                    mod_results.append((m, False, "Không phản hồi"))
-                            except Exception as ex:
-                                err = str(ex)
-                                if "429" in err:
-                                    msg = "429 Hết Quota (Rate Limit)"
-                                elif "404" in err:
-                                    msg = "404 Không tồn tại / Bị ngưng"
-                                else:
-                                    msg = err[:60]
-                                mod_results.append((m, False, msg))
-                        
-                        for m_name, is_ok, msg in mod_results:
-                            if is_ok:
-                                st.success(f"🟢 **{m_name}**: {msg}")
-                            else:
-                                st.error(f"🔴 **{m_name}**: {msg}")
-
-    # User-facing Model Selection & RPD guide
-    model_guide = {
-        # "gemini-2.5-flash": "🔍 QC Review / Standard Flash",
-        "gemini-3.6-flash": "🚀 Gemini 3.6 Flash",
-        "gemini-3-flash-preview": "📝 Gemini 3 Flash Preview",
-        "gemini-3.5-flash-lite": "🎨 Truyện Tranh (3.5 Lite)",
-        "gemini-3.1-flash-lite": "🛡️ Trợ thủ Fallback (3.1 Lite)",
-        "gemini-flash-lite-latest": "💎 Flash Lite Latest"
-    }
-    
-    st.markdown("**🤖 AI Models / Tự động điều phối**")
-    st.caption("Ứng dụng tự động chọn model phù hợp nhất cho từng tác vụ và tự động chạy sang Fallback khi hết Rate Limit.")
-    
-    # RPD Usage tracker for ALL models — real-time via fragment
-    if rotator and rotator.total > 0:
-        @st.fragment(run_every=10)
-        def _rpd_tracker():
-            counts = get_rpd_counts()
-            for mod, desc in model_guide.items():
-                with st.expander(f"{desc} ({mod})", expanded=True):
-                    lim = RPD_LIMITS.get(mod, 20)
-                    for idx in range(rotator.total):
-                        used = counts.get(f"{idx}_{mod}", 0)
-                        label = f"Key {idx+1}"
-                        pct = min(used / lim, 1.0) if lim > 0 else 0
-                        if pct >= 0.95:
-                            color = "#c62828"   # đỏ
-                        elif pct >= 0.75:
-                            color = "#d08400"   # cam
-                        else:
-                            color = "#2f9e44"   # xanh
-                        st.markdown(
-                            f"""
-                            <div style='margin-bottom:6px'>
-                            <div style='font-size:11px;color:#5c564d;display:flex;justify-content:space-between'>
-                                <span>{label}</span><span style='color:{color}'>{used:,} / {lim:,}</span></div>
-                            <div style='background:#D1CFC7;border-radius:4px;height:4px;overflow:hidden'>
-                                <div style='width:{pct*100:.1f}%;background:{color};height:100%;border-radius:4px;
-                                transition:width 0.3s'></div></div></div>
-                            """,
-                            unsafe_allow_html=True
-                        )
-        _rpd_tracker()
-
-    chunk_size = st.slider("Đoạn/chunk (dịch)", 5, 30, 15, 5)
-
-
-    st.divider()
-    # Log viewer
-    st.markdown("### 📋 Activity Logs")
-    log_dates = sorted(
-        [f.replace('.log', '') for f in os.listdir(LOGS_DIR) if f.endswith('.log')],
-        reverse=True
-    )
-    if not log_dates:
-        st.caption("Chưa có log nào.")
-    else:
-        selected_date = st.selectbox("Chọn ngày:", log_dates, key="log_date_sel")
-        log_path = os.path.join(LOGS_DIR, f"{selected_date}.log")
-        if os.path.exists(log_path):
-            with open(log_path, 'r', encoding='utf-8') as f:
-                lines = [l for l in f if "Truy cập" not in l]
-            st.caption(f"{len(lines)} sự kiện (đã lọc Truy cập)")
-            # Show last 50 entries, newest first
-            log_text = "".join(reversed(lines[-50:]))
-            st.code(log_text.strip(), language=None)
-            st.download_button(
-                "⬇️ Tải log", ''.join(lines),
-                f"log_{selected_date}.txt",
-                key="log_dl"
-            )
-    st.divider()
-    st.caption(f"📅 {now_gmt7().strftime('%d/%m/%Y %H:%M')}")
-
-# ============================================================
 # ROUTING & WORKSPACE MODE (Howl Portal vs Rin Workspace)
 # ============================================================
-# Check URL query param or session state
 query_page = st.query_params.get("page", "").strip().lower()
 if query_page == "rin":
     st.session_state["is_rin_mode"] = True
@@ -1556,51 +1255,10 @@ elif query_page == "howl":
 
 is_rin_mode = st.session_state.get("is_rin_mode", False)
 
-# JavaScript automatic redirection if URL path ends with /rin
-sync_routing_js = """
-<script>
-(function() {
-    try {
-        const path = window.parent.location.pathname;
-        if ((path.endsWith('/rin') || path.endsWith('/rin/')) && !window.parent.location.search.includes('page=rin')) {
-            window.parent.location.href = '/?page=rin';
-        }
-    } catch(e) {}
-})();
-</script>
-"""
-import streamlit.components.v1 as components
-components.html(sync_routing_js, height=0)
-
-# Header bar with workspace title and quick-switch action
-col_head1, col_head2 = st.columns([3.8, 1.2])
-with col_head1:
-    if is_rin_mode:
-        st.markdown("### 📖 RIN TRANSLATION WORKSPACE")
-        st.caption("Bộ công cụ dịch thuật cá nhân thông minh tích hợp AI (Novel, Manhwa, Audio, WordPress)")
-    else:
-        st.markdown("### 🦉 LAZY HOWL TEAM PORTAL")
-        st.caption("Cổng thông tin quản lý tiến độ, deadline & công cụ dịch thuật nhóm Howl")
-
-with col_head2:
-    if is_rin_mode:
-        if st.button("🦉 Về Howl Portal", key="btn_switch_to_howl", use_container_width=True, help="Quay lại giao diện dành cho thành viên nhóm Howl"):
-            st.query_params.clear()
-            st.session_state["is_rin_mode"] = False
-            st.rerun()
-    # else:
-    #     if st.button("🔐 Mở Rin Workspace", key="btn_switch_to_rin", use_container_width=True, help="Mở không gian làm việc cá nhân của Rin"):
-    #         st.query_params["page"] = "rin"
-    #         st.session_state["is_rin_mode"] = True
-    #         st.rerun()
-
-# ============================================================
-# MAIN NAVIGATION CONFIG
-# ============================================================
 if is_rin_mode:
     MENU_ITEMS = [
         "🏠 Hướng Dẫn Rin Tool",
-        "📖 Novel Workflow",
+        # "📖 Novel Workflow",
         "🤖 Novel Agent",
         "💰 Monetize Novel",
         "🎨 Truyện Tranh",
@@ -1650,6 +1308,220 @@ else:
         18: "🧹 Xóa Raw"
     }
 
+# ============================================================
+# SIDEBAR (Editorial Rail + Settings Expander)
+# ============================================================
+with st.sidebar:
+    active_nav_item = render_sidebar_navigation(is_rin_mode, MENU_ITEMS)
+
+    if is_rin_mode:
+        st.markdown("<div style='height:6px'></div>", unsafe_allow_html=True)
+        if st.button("🦉 Về Howl Portal", key="btn_switch_to_howl", use_container_width=True, help="Quay lại giao diện dành cho thành viên nhóm Howl"):
+            st.query_params.clear()
+            st.session_state["is_rin_mode"] = False
+            st.session_state.pop("active_nav_item", None)
+            st.rerun()
+
+    st.divider()
+    with st.expander("⚙️ Cấu hình API & Logs", expanded=False):
+        if rotator:
+            if rotator.total == 1:
+                st.success("🟢 API Key OK (1 key)")
+            else:
+                st.success(f"🟢 {rotator.total} API Keys — Key {rotator.current_idx + 1} đang dùng")
+        else:
+            st.error("🔴 Thiếu API Key!")
+            
+        if st.button("🔄 Tải lại API Keys", use_container_width=True, help="Click nếu bạn mới cập nhật file .env"):
+            init_rotator.clear()
+            st.rerun()
+
+        # ⚡ Quick Test Key & Model Widget
+        with st.expander("⚡ Quick Test Key & Model", expanded=False):
+            st.caption("Kiểm tra phản hồi thực tế từ Google GenAI API cho từng Key và Model.")
+            test_type = st.radio("Chế độ test:", ["Test API Keys", "Test Models"], horizontal=True, key="quick_test_mode")
+            
+            if test_type == "Test API Keys":
+                if not rotator or rotator.total == 0:
+                    st.warning("Chưa cấu hình API Key nào trong file .env.")
+                else:
+                    test_model = st.selectbox(
+                        "Model dùng để test:",
+                        [
+                            "gemini-3.6-flash",
+                            "gemini-3.1-flash-lite",
+                            "gemini-3.5-flash-lite",
+                        ],
+                        key="quick_test_key_model"
+                    )
+                    if st.button("🧪 Test Tất Cả API Keys", key="run_test_keys_btn", type="primary", use_container_width=True):
+                        import time
+                        results = []
+                        with st.spinner(f"Đang kiểm tra {rotator.total} API keys với model `{test_model}`..."):
+                            for idx, client_obj in enumerate(rotator.clients):
+                                t0 = time.time()
+                                try:
+                                    resp = client_obj.models.generate_content(model=test_model, contents="Ping")
+                                    elapsed = time.time() - t0
+                                    if resp and resp.text:
+                                        results.append((idx + 1, True, f"OK ({elapsed:.2f}s)"))
+                                    else:
+                                        results.append((idx + 1, False, "Rỗng (No response)"))
+                                except Exception as ex:
+                                    err = str(ex)
+                                    if "429" in err:
+                                        status_msg = "429 Hết Quota (Rate Limit)"
+                                    elif "404" in err:
+                                        status_msg = "404 Model không hỗ trợ"
+                                    else:
+                                        status_msg = err[:60]
+                                    results.append((idx + 1, False, status_msg))
+                        
+                        for k_idx, is_ok, msg in results:
+                            if is_ok:
+                                st.success(f"🟢 **Key {k_idx}**: {msg}")
+                            else:
+                                st.error(f"🔴 **Key {k_idx}**: {msg}")
+
+            else:  # Test Models
+                cand_models = [
+                    "gemini-3.6-flash",
+                    "gemini-3-flash-preview",
+                    "gemini-3.5-flash-lite",
+                    "gemini-3.1-flash-lite",
+                    "gemini-flash-lite-latest",
+                    # "gemini-2.5-flash",
+                    "gemini-2.5-pro"
+                ]
+                selected_models = st.multiselect(
+                    "Chọn Models cần test:",
+                    cand_models,
+                    default=["gemini-3.6-flash", "gemini-3-flash-preview", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"],
+                    key="quick_test_mod_sel"
+                )
+                if st.button("🧪 Test Models Được Chọn", key="run_test_models_btn", type="primary", use_container_width=True):
+                    if not rotator or rotator.total == 0:
+                        st.warning("Chưa cấu hình API Key nào trong file .env.")
+                    else:
+                        import time
+                        with st.spinner(f"Đang kiểm tra {len(selected_models)} models..."):
+                            mod_results = []
+                            test_client = rotator.current
+                            for m in selected_models:
+                                t0 = time.time()
+                                try:
+                                    resp = test_client.models.generate_content(model=m, contents="Ping")
+                                    elapsed = time.time() - t0
+                                    if resp and resp.text:
+                                        mod_results.append((m, True, f"Khả dụng ({elapsed:.2f}s)"))
+                                    else:
+                                        mod_results.append((m, False, "Không phản hồi"))
+                                except Exception as ex:
+                                    err = str(ex)
+                                    if "429" in err:
+                                        msg = "429 Hết Quota (Rate Limit)"
+                                    elif "404" in err:
+                                        msg = "404 Không tồn tại / Bị ngưng"
+                                    else:
+                                        msg = err[:60]
+                                    mod_results.append((m, False, msg))
+                        
+                            for m_name, is_ok, msg in mod_results:
+                                if is_ok:
+                                    st.success(f"🟢 **{m_name}**: {msg}")
+                                else:
+                                    st.error(f"🔴 **{m_name}**: {msg}")
+
+        # User-facing Model Selection & RPD guide
+        model_guide = {
+            # "gemini-2.5-flash": "🔍 QC Review / Standard Flash",
+            "gemini-3.6-flash": "🚀 Gemini 3.6 Flash",
+            "gemini-3-flash-preview": "📝 Gemini 3 Flash Preview",
+            "gemini-3.5-flash-lite": "🎨 Truyện Tranh (3.5 Lite)",
+            "gemini-3.1-flash-lite": "🛡️ Trợ thủ Fallback (3.1 Lite)",
+            "gemini-flash-lite-latest": "💎 Flash Lite Latest"
+        }
+    
+        st.markdown("**🤖 AI Models / Tự động điều phối**")
+        st.caption("Ứng dụng tự động chọn model phù hợp nhất cho từng tác vụ và tự động chạy sang Fallback khi hết Rate Limit.")
+    
+        # RPD Usage tracker for ALL models — real-time via fragment
+        if rotator and rotator.total > 0:
+            @st.fragment(run_every=10)
+            def _rpd_tracker():
+                counts = get_rpd_counts()
+                for mod, desc in model_guide.items():
+                    with st.expander(f"{desc} ({mod})", expanded=True):
+                        lim = RPD_LIMITS.get(mod, 20)
+                        for idx in range(rotator.total):
+                            used = counts.get(f"{idx}_{mod}", 0)
+                            label = f"Key {idx+1}"
+                            pct = min(used / lim, 1.0) if lim > 0 else 0
+                            if pct >= 0.95:
+                                color = "#c62828"   # đỏ
+                            elif pct >= 0.75:
+                                color = "#d08400"   # cam
+                            else:
+                                color = "#2f9e44"   # xanh
+                            st.markdown(
+                                f"""
+                                <div style='margin-bottom:6px'>
+                                <div style='font-size:11px;color:#5c564d;display:flex;justify-content:space-between'>
+                                    <span>{label}</span><span style='color:{color}'>{used:,} / {lim:,}</span></div>
+                                <div style='background:#D1CFC7;border-radius:4px;height:4px;overflow:hidden'>
+                                    <div style='width:{pct*100:.1f}%;background:{color};height:100%;border-radius:4px;
+                                    transition:width 0.3s'></div></div></div>
+                                """,
+                                unsafe_allow_html=True
+                            )
+            _rpd_tracker()
+
+        chunk_size = st.slider("Đoạn/chunk (dịch)", 5, 30, 15, 5)
+
+        st.divider()
+        # Log viewer
+        st.markdown("### 📋 Activity Logs")
+        log_dates = sorted(
+            [f.replace('.log', '') for f in os.listdir(LOGS_DIR) if f.endswith('.log')],
+            reverse=True
+        )
+        if not log_dates:
+            st.caption("Chưa có log nào.")
+        else:
+            selected_date = st.selectbox("Chọn ngày:", log_dates, key="log_date_sel")
+            log_path = os.path.join(LOGS_DIR, f"{selected_date}.log")
+            if os.path.exists(log_path):
+                with open(log_path, 'r', encoding='utf-8') as f:
+                    lines = [l for l in f if "Truy cập" not in l]
+                st.caption(f"{len(lines)} sự kiện (đã lọc Truy cập)")
+                # Show last 50 entries, newest first
+                log_text = "".join(reversed(lines[-50:]))
+                st.code(log_text.strip(), language=None)
+                st.download_button(
+                    "⬇️ Tải log", ''.join(lines),
+                    f"log_{selected_date}.txt",
+                    key="log_dl"
+                )
+    st.caption(f"📅 {now_gmt7().strftime('%d/%m/%Y %H:%M')}")
+
+# JavaScript automatic redirection if URL path ends with /rin
+sync_routing_js = """
+<script>
+(function() {
+    try {
+        const path = window.parent.location.pathname;
+        if ((path.endsWith('/rin') || path.endsWith('/rin/')) && !window.parent.location.search.includes('page=rin')) {
+            window.parent.location.href = '/?page=rin';
+        }
+    } catch(e) {}
+})();
+</script>
+"""
+import streamlit.components.v1 as components
+components.html(sync_routing_js, height=0)
+
+render_slim_topbar(active_nav_item, is_rin_mode)
+
 # Deadline Notification Helper
 try:
     from deadline_helper import (
@@ -1678,26 +1550,20 @@ except ImportError:
 # Hiển thị banner cảnh báo nếu có chap quá hạn hoặc mất file
 render_deadline_alert_banner()
 
-_raw_tabs = st.tabs(MENU_ITEMS)
-_tab_dict = {name: tab for name, tab in zip(MENU_ITEMS, _raw_tabs)}
-
 class _SmartTabProxy:
-    def __init__(self, tab_dict, name_map):
-        self._tab_dict = tab_dict
+    def __init__(self, active_item, name_map):
+        self._active_item = active_item
         self._name_map = name_map
     def is_active(self, idx):
         name = self._name_map.get(idx) if isinstance(idx, int) else idx
-        return bool(name and name in self._tab_dict)
+        return bool(name and name == self._active_item)
     def __contains__(self, idx):
         return self.is_active(idx)
     def __getitem__(self, idx):
-        name = self._name_map.get(idx) if isinstance(idx, int) else idx
-        if name and name in self._tab_dict:
-            return self._tab_dict[name]
         return st.container()
 
-tabs = _SmartTabProxy(_tab_dict, TAB_NAMES_MAP)
-current_menu = None # Not used
+tabs = _SmartTabProxy(active_nav_item, TAB_NAMES_MAP)
+current_menu = active_nav_item
 
 # Log page visit (once per session)
 if 'session_logged' not in st.session_state:
@@ -1708,147 +1574,113 @@ if 'session_logged' not in st.session_state:
 if tabs.is_active(0):
     with tabs[0]:
         if not is_rin_mode:
-            # HƯỚNG DẪN DÀNH CHO HOWL TEAM
-            st.markdown("""
-            ## 🦉 Cẩm Nang Sử Dụng Dành Cho Thành Viên Howl Team 👋  
-            *Chào mừng các thành viên Howl Team đến với cổng hỗ trợ tiến độ và công cụ dịch thuật.*
-
-            ---
-
-            ### 📌 1. Quản Lý Tiến Độ & Xem Phân Công (Tab "⏰ Deadline & Tiến Độ")
-            - **📋 Bảng Phân Công**:
-              - Tra cứu nhanh các chương bạn được phân công (`Chap đang làm` ⭐ và `Chap sẽ làm` 📝).
-              - Sử dụng thanh tìm kiếm hoặc bộ lọc theo vai trò (`Trans` / `Beta`) và trạng thái (`Chưa xong` / `Đã xong`).
-              - Nút bấm nhanh để mở ngay link **Source Raw EN / KR** và file dịch **Google Docs**.
-            - **⏳ Các Chap Đang Làm & Huy Hiệu Cảnh Báo**:
-              - 🟢 **Đang làm (0 - 7 ngày)**: Tiến độ đảm bảo trong hạn deadline.
-              - 🔴 **Dí deadline (> 7 ngày)**: Quá hạn 7 ngày, cần ưu tiên hoàn thành gấp.
-            - **✅ Các Chap Đã Xong**: Danh sách các chương đã nộp file lên Google Drive thành công.
-            - **📅 Lịch Release Dự Kiến**: Lịch trình dự kiến phát hành các chương theo tuần.
-
-            ---
-
-            ### 📤 2. Nộp File Bản Dịch Lên Google Drive (Bên trong Tab "⏰ Deadline & Tiến Độ")
-            *Không cần mở Google Drive thủ công — nộp trực tiếp ngay trên web:*
-            - **2 Phương Thức Tiện Lợi**:
-              - **📁 Tải file từ máy**: Chọn file `.txt`, `.docx`, hoặc `.md`.
-              - **📋 Dán nội dung trực tiếp**: Copy nội dung bản dịch và dán vào ô nhập liệu. Hệ thống sẽ tự động tạo file chuẩn và nộp.
-            - **Tự Động Nhận Diện Tên Chương & Phân Loại Thư Mục**:
-              - Hệ thống tự đọc tiêu đề (VD: `Chương 347`, `Chap 348`) và tự động lưu vào đúng thư mục `Trans/` hoặc `Beta/`.
-              - Thành viên có thể kiểm tra danh sách file đã nộp gần đây ngay trong giao diện.
-
-            ---
-
-            ### 🔀 3. Ghép Xen Kẽ Song Ngữ (Tab "🔀 Ghép Xen Kẽ Song Ngữ")
-            *Công cụ tạo file đối chiếu song ngữ phục vụ việc kiểm tra và hậu kỳ:*
-            - **Cách Sử Dụng**:
-              - Dán văn bản gốc (Raw / KR / EN) vào ô bên trái.
-              - Dán bản dịch Tiếng Việt vào ô bên phải.
-              - Hệ thống tự động ghép từng cặp đoạn theo định dạng:
-                ```
-                Raw: [Nội dung câu gốc]
-                [Bản dịch tiếng Việt tương ứng]
-                ```
-            - **Tính Năng Nổi Bật**:
-              - 🔄 **Cuộn Song Song (Sync Scroll)**: Hai khung nhập liệu cuộn đồng bộ giúp dễ dàng đối chiếu từng dòng.
-              - 🔍 **Bộ So Sánh Đối Chiếu (Diff Inspector)**: Tự động cảnh báo nếu hai bên lệch số đoạn và chỉ ra chính xác vị trí bị lệch.
-              - 🧹 **Tải Bản Dịch Sạch**: Tự động bóc tách loại bỏ tag `Raw:` để lấy bản dịch tiếng Việt thuần túy 100%.
-
-            ---
-
-            ### 💡 Lưu Ý Quan Trọng
-            - Luôn ưu tiên phương thức **📋 Copy/Paste** hoặc kéo thả file để thao tác nhanh nhất.
-            """)
+            # HƯỚNG DẪN DÀNH CHO HOWL TEAM — Warm Editorial Studio
+            render_editorial_page_header(
+                "🦉 Cẩm Nang Howl Team Portal",
+                "Cổng hỗ trợ theo dõi tiến độ phân công, nộp bản dịch Google Drive và tiện ích song ngữ dành cho thành viên Howl Team.",
+                badge="● Portal Ready",
+                badge_tone="teal",
+                meta_text="Howl Team",
+            )
+            render_kpi_strip([
+                {"icon": "⏰", "label": "Tiến Độ & Deadline", "value": "Real-time", "pill": "Theo dõi Trans / Beta", "tone": "teal"},
+                {"icon": "📤", "label": "Nộp File Drive", "value": "Auto Docs", "pill": "Chuẩn hóa tên chương", "tone": "green"},
+                {"icon": "🔀", "label": "Tiện Ích Song Ngữ", "value": "1:1 Sync", "pill": "Ghép & Xóa Raw nhanh", "tone": "amber"},
+            ])
+            render_section_header("Quy Trình Làm Việc Cốt Lõi", "Chọn công cụ tương ứng ở thanh điều hướng bên trái để bắt đầu.")
+            st.markdown(
+                """
+                <div class="wes-guide-grid">
+                    <div class="wes-editorial-card">
+                        <h4>⏰ 1. Quản Lý Tiến Độ &amp; Phân Công</h4>
+                        <ul>
+                            <li><strong>Bảng Phân Công:</strong> Tra cứu nhanh các chương được giao (<code>Chap đang làm</code> &amp; <code>Chap sẽ làm</code>), lọc theo vai trò <code>Trans</code> / <code>Beta</code>.</li>
+                            <li><strong>Link Nhanh:</strong> Mở trực tiếp <strong>Source Raw EN / KR</strong> và file <strong>Google Docs</strong> ngay trên thẻ chương.</li>
+                            <li><strong>Cảnh Báo Deadline:</strong> 🟢 Đang làm (0–7 ngày) · 🔴 Quá hạn (&gt; 7 ngày) cần ưu tiên xử lý.</li>
+                        </ul>
+                    </div>
+                    <div class="wes-editorial-card">
+                        <h4>📤 2. Nộp Bản Dịch Lên Google Drive</h4>
+                        <ul>
+                            <li><strong>2 Phương Thức:</strong> Kéo thả file (<code>.txt</code>, <code>.docx</code>, <code>.md</code>) hoặc dán nội dung trực tiếp.</li>
+                            <li><strong>Tự Động Phân Loại:</strong> Đọc số chương (VD: <code>Chương 347</code>) và lưu đúng thư mục <code>Trans/</code> hoặc <code>Beta/</code>.</li>
+                            <li><strong>Google Docs:</strong> Tự động chuyển đổi sang định dạng Docs để nhóm đọc và duyệt ngay.</li>
+                        </ul>
+                    </div>
+                    <div class="wes-editorial-card">
+                        <h4>🔀 3. Ghép Xen Kẽ Song Ngữ</h4>
+                        <ul>
+                            <li><strong>Ghép Cặp 1:1:</strong> Dán bản gốc (Raw / KR / EN) bên trái và bản dịch tiếng Việt bên phải để tạo định dạng <code>Raw: ...</code>.</li>
+                            <li><strong>So Sánh Lệch Đoạn:</strong> Tự động cảnh báo vị trí lệch số đoạn giữa hai bên.</li>
+                            <li><strong>Đồng Bộ Format:</strong> Chuẩn hóa khoảng cách dòng trống <code>\\n\\n</code> chỉ với 1 click.</li>
+                        </ul>
+                    </div>
+                    <div class="wes-editorial-card">
+                        <h4>🧹 4. Xóa Raw &amp; Mẹo Thao Tác</h4>
+                        <ul>
+                            <li><strong>Lọc Sạch 100%:</strong> Tự động nhận diện và loại bỏ dòng <code>Raw:</code>, <code>KR:</code>, <code>EN:</code> hoặc chữ Hàn/Anh không tag.</li>
+                            <li><strong>Bảo Toàn Tiếng Việt:</strong> Giữ nguyên lời thoại, dấu câu và đường phân cách chương.</li>
+                            <li><strong>Ưu Tiên Copy/Paste:</strong> Thao tác dán văn bản trực tiếp luôn nhanh và ít lỗi định dạng nhất.</li>
+                        </ul>
+                    </div>
+                </div>
+                """,
+                unsafe_allow_html=True,
+            )
         else:
-            # HƯỚNG DẪN DÀNH CHO RIN TOOL
-            st.markdown("""
-            ## Chào mừng bạn đến với **Rin Translation Workspace** 👋  
-            *Bộ công cụ cá nhân hỗ trợ Dịch thuật, Kiểm duyệt QC, Quét Truyện Tranh và Quản lý Novel Agent thông minh tích hợp AI cực mạnh.*
-
-            Dưới đây là cẩm nang nhanh để bạn nắm rõ các chức năng và cách vận hành:
-
-            ---
-
-            ### 🧩 Các Tính Năng Cốt Lõi
-
-            #### **1. 📝 Dịch Thuật (Bám sát Source Eng & Hàn)**  
-            - AI nhận song song **Tiếng Anh (EN)** và **Tiếng Hàn (KR)** để cho ra bản dịch Tiếng Việt chuẩn xác nhất.
-            - AI tuân thủ nghiêm ngặt từ điển thuật ngữ (`Glossary`) và các ghi chú dịch thuật riêng (`Notes`).
-            - Tính năng **Re-Refine** hữu ích khi bạn đã có 1 bản dịch từ trước mà chỉ muốn AI sửa lại cấu trúc/văn phong, giúp tiết kiệm chi phí! 
-
-            #### **2. 🔍 QC Review (Trợ lý bắt lỗi tinh vi)**
-            - Ném cho AI bản dịch Tiếng Việt của bạn cùng với bản gốc. AI sẽ chỉ ra cụ thể: *Dòng nào sai sót, sai ý nghĩa, sai tên nhân vật hay bỏ sót hậu tố?*
-            - **QC** cực kỳ khắt khe: Sẽ liên tục check chéo với Glossary của nhóm.
-            - Đồng thời nó cũng tự động nhặt ra các **"Thuật ngữ mới"** chưa có trong từ điển để báo cáo cho Lead cập nhật!
-
-            #### **3. 🎨 Dịch Truyện Tranh (Manhwa Translator)**
-            - Quét và trích xuất chữ Hàn từ bong bóng thoại trong hình ảnh, sau đó dịch trực tiếp sang Tiếng Việt.
-            - Chữ thoại sẽ được sắp xếp và dịch gọn gàng, liền mạch theo chuẩn khung tranh! Rất tiết kiệm công sức gõ text.
-
-            #### **4. 📖 Đối Chiếu (Side-by-Side Review)**
-            - Hỗ trợ dàn trang **Bản Dịch Tiếng Việt** nằm CẠNH **Bản Dịch Tiếng Anh/Hàn** để Edit/QC tự soát.
-            - *Có tích hợp Highlight màu* cho những từ ngữ thuộc phạm vi Glossary, giúp bạn soi lỗi thuật ngữ siêu dễ.
-
-            #### **5. 🤖 Novel Agent (Dịch Tiểu Thuyết Thông Minh)**
-            - Hệ thống dịch tiểu thuyết dài hạn với **bộ nhớ xuyên suốt** — AI ghi nhớ nhân vật, thuật ngữ, mối quan hệ qua từng chương.
-            - Quy trình **Human-in-the-loop**: AI phân tích trước, hỏi bạn những chỗ mơ hồ, rồi mới dịch — đảm bảo chất lượng cao nhất.
-            - Gồm **6 sub-tab** với luồng làm việc tuần tự:
-
-            **📁 Projects** — Tạo & quản lý project tiểu thuyết  
-            - Bấm **🚀 Tạo Project** để tạo mới: đặt tên, chọn ngôn ngữ gốc/dịch, viết Style Guide (tùy chọn).  
-            - Điều chỉnh **Ngưỡng tự động dịch (%)**: AI sẽ hỏi bạn khi confidence thấp hơn ngưỡng này.  
-            - Chọn **Kích thước chunk** (số đoạn/chunk) — tiểu thuyết dài nên để 15-25.  
-            - Bấm **✅ Chọn** để kích hoạt project trước khi sang các tab khác.
-
-            **📥 Import Chapter** — Nhập chương mới vào project  
-            - Đặt Chapter ID (tự động tăng: ch_001, ch_002...) và tiêu đề chương (tùy chọn).  
-            - Dán văn bản gốc hoặc upload file .txt/.md → Hệ thống tự cắt thành chunks.  
-            - Bấm **💾 Lưu Chapter & Tạo Chunks** để hoàn tất.
-
-            **🔬 Analyze** — AI phân tích chương TRƯỚC khi dịch  
-            - Chọn chapter rồi bấm **🔬 Chạy Context Analysis**.  
-            - AI sẽ phát hiện: nhân vật mới, địa điểm, thuật ngữ, xưng hô mơ hồ, sự kiện timeline.  
-            - Những mục có confidence thấp sẽ hiện ở mục **❓ Cần làm rõ** → Chuyển sang tab Clarifications.
-
-            **❓ Clarifications** — Trả lời câu hỏi của AI  
-            - AI liệt kê các thuật ngữ/xưng hô cần bạn chọn cách dịch (radio button hoặc nhập tay).  
-            - Thuật ngữ đã được **approved** trong Glossary Memory sẽ tự động bỏ qua — AI đã học!  
-            - Bấm **✅ Lưu tất cả câu trả lời** khi xong.
-
-            **🌐 Translate** — Dịch chapter  
-            - Kiểm tra pre-flight (Chunks ✅, Analysis ✅, Clarifications ✅) rồi chọn AI Model.  
-            - Bấm **🌐 Dịch N chunks** để bắt đầu — AI dịch song song, có context chéo giữa các chunk.  
-            - Sau khi dịch xong: review bản dịch, tải về .md, và bấm **🧠 Accept & Update Memory** để AI cập nhật bộ nhớ.  
-            - Hỗ trợ **Batch translate** nhiều chapter cùng lúc.
-
-            **🧠 Memory** — Bộ nhớ dài hạn của novel  
-            - **Nhân vật**: Tên, giới tính, bí danh, xưng hô, phong cách nói — chỉnh sửa trực tiếp trong bảng.  
-            - **Glossary**: Thuật ngữ gốc → dịch, loại, confidence, trạng thái Approved — có thể xuất ra .md.  
-            - **Timeline**: Các sự kiện quan trọng theo chapter.  
-            - **Quan hệ**: Biểu đồ quan hệ giữa các nhân vật.  
-            - **Arc Summary**: Tóm tắt các arc/chương đã dịch.  
-            - **Cấu hình Project**: Chỉnh Style Guide, ngưỡng confidence, chunk size...  
-            - *Lưu ý: Memory được tích lũy qua từng chapter — càng dịch nhiều, AI càng chính xác!*
-
-            #### **6. 🔎 QC Diff Review (Sửa lỗi dịch kiểu Git Diff)**
-            - AI **không viết lại** cả đoạn — chỉ đề xuất **sửa tối thiểu** (minimal patch) giống Git diff.
-            - Mỗi đoạn văn hiện dưới dạng **review card** với: diff inline (đỏ = xóa, xanh = thêm), loại lỗi, confidence, lý do.
-
-            #### **7. 🌐 Đăng WordPress (Tự động hóa đăng bài)**
-            - Tự động chuẩn hóa văn bản copy từ Notepad++ sang định dạng HTML WordPress.
-            - Giữ nguyên dấu gạch đầu dòng `-` cho lời thoại, tách từng đoạn `<p>`, bọc chú thích footnotes `[1], [2]`.
-            - Tự động gán Chuyên mục (Category `S-class`), Ảnh đại diện (Thumbnail) và đăng thẳng lên `lazyhowlteam.com`.
-
-            ---
-
-            ### 📋 Cách Sử Dụng
-            * Hệ thống đã được cấu hình chung từ điển AI (Glossary) siêu xịn, nên các bạn dịch cứ thỏa sức nhé.
-            * **Tuyệt đối ưu tiên tính năng Mặc định: 📋 PASTE (Dán Văn Bản)** ở tất cả các tab vì việc Copy/Paste trực tiếp nhanh hơn rất nhiều trong một quy trình làm việc Team.
-        
-            ### 🛡️ Cơ chế điều phối API Keys (Tự động)
-            - App được tích hợp siêu luân phiên tới **20 API Keys** để tự động nhảy sang key khác khi một key hết hạn ngạch.
-            - Cột `Cấu Hình` bên tay trái biểu thị sức khỏe (máu báo hiệu xanh/đỏ) của các Models thông minh, bạn có thể tự tin sử dụng mà chẳng âu lo.
-            """)
+            # HƯỚNG DẪN DÀNH CHO RIN TOOL — Warm Editorial Studio
+            render_editorial_page_header(
+                "📖 Cẩm Nang Rin Translation Studio",
+                "Không gian biên dịch tiểu thuyết, truyện tranh Manhwa, Audio TTS và xuất bản WordPress theo chuẩn Warm Editorial Studio.",
+                badge="● Studio Ready",
+                badge_tone="teal",
+                meta_text="4 Nhóm Công Cụ",
+            )
+            render_kpi_strip([
+                {"icon": "📚", "label": "Tiểu Thuyết & Xuất Bản", "value": "4 Modules", "pill": "Workflow · Agent · Monetize · WP", "tone": "teal"},
+                {"icon": "🎨", "label": "Truyện Tranh Manhwa", "value": "3 Modules", "pill": "OCR · Cắt Ảnh · Reformat", "tone": "amber"},
+                {"icon": "🎧", "label": "Audio & Tiện Ích", "value": "4 Modules", "pill": "TTS · Song Ngữ · Xóa Raw · Tracker", "tone": "green"},
+            ])
+            render_section_header("Hệ Sinh Thái Công Cụ", "Toàn bộ công cụ được phân nhóm trực quan tại thanh điều hướng bên trái.")
+            st.markdown(
+                """
+                <div class="wes-guide-grid">
+                    <div class="wes-editorial-card">
+                        <h4>📖 Novel Workflow &amp; Novel Agent</h4>
+                        <ul>
+                            <li><strong>Novel Workflow SOP:</strong> Quy trình dịch &amp; QC 1:1 liền mạch, kiểm tra căn lề đoạn và cập nhật Long-term Memory.</li>
+                            <li><strong>Novel Agent:</strong> Quản lý thư viện tiểu thuyết, nhân vật, glossary, timeline và biên tập chương.</li>
+                            <li><strong>Monetize Novel:</strong> Quản lý dự án xuất bản kiếm tiền (Ko-fi, Foxaholic, Novel Updates) chuẩn khử mùi AI.</li>
+                        </ul>
+                    </div>
+                    <div class="wes-editorial-card">
+                        <h4>🎨 Truyện Tranh Manhwa</h4>
+                        <ul>
+                            <li><strong>Truyện Tranh:</strong> OCR chữ Hàn từ bong bóng thoại, gắn tag <code>[Người nói]</code> và dịch tiếng Việt theo ngữ cảnh.</li>
+                            <li><strong>Cắt Ảnh Strip:</strong> Đánh dấu nét cắt trực tiếp trên ảnh dài ngay trên trình duyệt.</li>
+                            <li><strong>Reformat Script:</strong> Lọc bỏ header khung thoại và dòng <code>KR:</code> để xuất bản dịch sạch.</li>
+                        </ul>
+                    </div>
+                    <div class="wes-editorial-card">
+                        <h4>🎧 Audio Converter &amp; EPUB</h4>
+                        <ul>
+                            <li><strong>Google Cloud TTS:</strong> Chuyển chương truyện thành audio MP3 chất lượng cao, lưu trữ trên Cloudflare R2.</li>
+                            <li><strong>Crawl &amp; Export EPUB:</strong> Đóng gói Ebook <code>.epub</code> chuẩn từ nhiều nguồn truyện hoặc từ Novel Agent.</li>
+                            <li><strong>Trình Phát Tích Hợp:</strong> Nghe trực tiếp với playlist và tự động chuyển chương.</li>
+                        </ul>
+                    </div>
+                    <div class="wes-editorial-card">
+                        <h4>🌐 WordPress &amp; Team Tracker</h4>
+                        <ul>
+                            <li><strong>Đăng WordPress:</strong> Chuẩn hóa text Notepad++ sang HTML chuẩn <code>&lt;p&gt;</code>, footnotes và đăng thẳng lên <code>lazyhowlteam.com</code>.</li>
+                            <li><strong>Howl Team Tracker:</strong> Giám sát tiến độ phân công, deadline Trans/Beta của cả team.</li>
+                            <li><strong>Ghép Song Ngữ &amp; Xóa Raw:</strong> Bộ đôi tiện ích xử lý văn bản đối chiếu nhanh 1:1.</li>
+                        </ul>
+                    </div>
+                </div>
+                """,
+                unsafe_allow_html=True,
+            )
 
     # =================== TAB 1: DỊCH THUẬT ===================
 if tabs.is_active(1):
@@ -2419,15 +2251,24 @@ if tabs.is_active(5):
         if not client:
             st.warning("⚠️ Cấu hình API Key trước.")
         else:
-            st.markdown("#### 🎨 Dịch Truyện Tranh (Manhwa Translator)")
-            st.caption("Tải lên các ảnh của chapter. AI sẽ nhìn ảnh, nhận diện bong bóng thoại (OCR Hàn) và dịch sang tiếng Việt.")
-        
             mh_hist_dir = os.path.join(BASE_DIR, 'output', 'manhwa_history')
             os.makedirs(mh_hist_dir, exist_ok=True)
         
             sessions = sorted([d for d in os.listdir(mh_hist_dir) if os.path.isdir(os.path.join(mh_hist_dir, d))], reverse=True)
-        
-            st.divider()
+
+            render_editorial_page_header(
+                "🎨 Dịch Truyện Tranh (Manhwa Studio)",
+                "Tải ảnh chapter hoặc chọn phiên bản đã lưu để OCR thoại Hàn, gắn tag nhân vật và biên tập bản dịch tiếng Việt.",
+                badge="● Manhwa OCR",
+                badge_tone="teal",
+                meta_text=f"{len(sessions)} Chapters",
+            )
+            _cur_mh = st.session_state.get('current_mh_sess', '+ TẠO PHIÊN BẢN MỚI')
+            render_kpi_strip([
+                {"icon": "🗂️", "label": "Chapter Đã Lưu", "value": str(len(sessions)), "pill": "output/manhwa_history", "tone": "teal"},
+                {"icon": "📖", "label": "Phiên Bản Đang Mở", "value": _cur_mh[:22] if _cur_mh != "+ TẠO PHIÊN BẢN MỚI" else "Tạo mới", "pill": "Sẵn sàng biên tập", "tone": "amber"},
+                {"icon": "💬", "label": "Chuẩn Thoại", "value": "[Speaker]", "pill": "KR + VI Single Line", "tone": "green"},
+            ])
             c_sess1, c_sess2 = st.columns([5, 3])
             with c_sess1:
                 opts = ["+ TẠO PHIÊN BẢN MỚI"] + sessions
@@ -3264,8 +3105,12 @@ if tabs.is_active(7):
     # =================== TAB 8: CẮT ẢNH ===================
 if tabs.is_active(8):
     with tabs[8]:
-        st.markdown("#### ✂️ Cắt Ảnh Dạng Strip (Giao diện Web)")
-        st.caption("Công cụ được tích hợp trực tiếp trên Web. Bạn chỉ cần tải ảnh lên và dùng chuột click vào ảnh để đánh dấu nét cắt.")
+        render_editorial_page_header(
+            "✂️ Cắt Ảnh Dạng Strip",
+            "Tải ảnh manhwa dài lên và click trực tiếp vào ảnh để đánh dấu các đường cắt khung chuẩn xác.",
+            badge="● Web Cutter",
+            badge_tone="teal",
+        )
     
         try:
             from streamlit_image_coordinates import streamlit_image_coordinates
@@ -3323,6 +3168,7 @@ if tabs.is_active(8):
             c1, c2 = st.columns([2, 1])
         
             with c2:
+                st.markdown('<div class="sticky-anchor"></div>', unsafe_allow_html=True)
                 st.markdown("### 🎛️ Bảng Điều Khiển")
             
                 cb1, cb2 = st.columns(2)
@@ -3460,8 +3306,12 @@ if tabs.is_active(8):
     # =================== TAB 9: REFORMAT SCRIPT ===================
 if tabs.is_active(9):
     with tabs[9]:
-        st.subheader("📋 Reformat Script")
-        st.caption("Lọc script dịch: giữ lại chỉ phần dịch tiếng Việt, bỏ header [Khung thoại] và dòng KR:.")
+        render_editorial_page_header(
+            "📋 Reformat Script",
+            "Lọc script dịch manhwa: giữ lại chỉ phần thoại tiếng Việt, loại bỏ tag [Khung thoại] và dòng KR:.",
+            badge="● Text Formatter",
+            badge_tone="amber",
+        )
 
         def reformat_translation_script(raw: str, case_mode: str, remove_empty_and_double_space: bool = False) -> str:
             import re
@@ -3549,232 +3399,209 @@ if tabs.is_active(9):
                 key="reformat_download"
             )
 
-    # =================== TAB 10: NOVEL AGENT ===================
-    # ============================================================
-    # NOVEL AGENT — Helper functions (isolated, no global glossary)
-    # ============================================================
-    import sys as _sys
-    _audio_mod_dir = os.path.join(BASE_DIR, 'scripts')
-    if _audio_mod_dir not in _sys.path:
-        _sys.path.insert(0, _audio_mod_dir)
-    try:
-        from audio.crawler import crawl_chapter, fetch_series_chapters
-    except Exception:
-        pass
+# =================== TAB 10: NOVEL AGENT ===================
+# ============================================================
+# NOVEL AGENT — Helper functions (isolated, no global glossary)
+# ============================================================
+import sys as _sys
+_audio_mod_dir = os.path.join(BASE_DIR, 'scripts')
+if _audio_mod_dir not in _sys.path:
+    _sys.path.insert(0, _audio_mod_dir)
+try:
+    from audio.crawler import crawl_chapter, fetch_series_chapters
+except Exception:
+    pass
 
-    NOVEL_PROJECTS_DIR = os.path.join(BASE_DIR, 'novel_projects')
-    os.makedirs(NOVEL_PROJECTS_DIR, exist_ok=True)
+NOVEL_PROJECTS_DIR = os.path.join(BASE_DIR, 'novel_projects')
+os.makedirs(NOVEL_PROJECTS_DIR, exist_ok=True)
 
-    def na_project_dir(slug: str) -> str:
-        return os.path.join(NOVEL_PROJECTS_DIR, slug)
+def na_project_dir(slug: str) -> str:
+    return os.path.join(NOVEL_PROJECTS_DIR, slug)
 
-    def na_load_json(path: str, default=None):
-        if os.path.exists(path):
+def na_load_json(path: str, default=None):
+    if os.path.exists(path):
+        try:
+            with open(path, 'r', encoding='utf-8-sig') as f:
+                return json.load(f)
+        except Exception:
+            pass
+    return default if default is not None else {}
+
+def na_save_json(path: str, data):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, 'w', encoding='utf-8') as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+
+def na_get_project_last_updated_ts(slug: str) -> float:
+    """Return the latest modification timestamp (epoch seconds) across project files."""
+    p_dir = na_project_dir(slug)
+    last_mtime = 0.0
+    for fname in ('config.json', 'TOC.md', 'AGENTS.md'):
+        fpath = os.path.join(p_dir, fname)
+        if os.path.exists(fpath):
             try:
-                with open(path, 'r', encoding='utf-8-sig') as f:
-                    return json.load(f)
-            except Exception:
+                last_mtime = max(last_mtime, os.path.getmtime(fpath))
+            except OSError:
                 pass
-        return default if default is not None else {}
+    mem_dir = os.path.join(p_dir, 'memory')
+    if os.path.isdir(mem_dir):
+        try:
+            last_mtime = max(last_mtime, os.path.getmtime(mem_dir))
+            for entry in os.scandir(mem_dir):
+                if entry.is_file():
+                    last_mtime = max(last_mtime, entry.stat().st_mtime)
+        except OSError:
+            pass
+    ch_dir = os.path.join(p_dir, 'chapters')
+    if os.path.isdir(ch_dir):
+        try:
+            last_mtime = max(last_mtime, os.path.getmtime(ch_dir))
+            for ch_entry in os.scandir(ch_dir):
+                if ch_entry.is_dir():
+                    last_mtime = max(last_mtime, ch_entry.stat().st_mtime)
+                    for f_entry in os.scandir(ch_entry.path):
+                        if f_entry.is_file():
+                            last_mtime = max(last_mtime, f_entry.stat().st_mtime)
+        except OSError:
+            pass
+    return last_mtime
 
-    def na_save_json(path: str, data):
-        os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, indent=2)
-
-    def na_get_project_last_updated_ts(slug: str) -> float:
-        """Return the latest modification timestamp (epoch seconds) across project files."""
-        p_dir = na_project_dir(slug)
-        last_mtime = 0.0
-        for fname in ('config.json', 'TOC.md', 'AGENTS.md'):
-            fpath = os.path.join(p_dir, fname)
-            if os.path.exists(fpath):
+def na_list_projects(include_dropped: bool = False, include_completed: bool = False) -> list:
+    if not os.path.exists(NOVEL_PROJECTS_DIR):
+        return []
+    items = []
+    for name in os.listdir(NOVEL_PROJECTS_DIR):
+        cfg_path = os.path.join(NOVEL_PROJECTS_DIR, name, 'config.json')
+        if os.path.exists(cfg_path):
+            if not include_dropped or not include_completed:
                 try:
-                    last_mtime = max(last_mtime, os.path.getmtime(fpath))
-                except OSError:
+                    cfg = na_load_config(name)
+                    if not include_dropped and cfg.get('is_dropped', False):
+                        continue
+                    if not include_completed and cfg.get('is_completed', False):
+                        continue
+                except Exception:
                     pass
-        mem_dir = os.path.join(p_dir, 'memory')
-        if os.path.isdir(mem_dir):
-            try:
-                last_mtime = max(last_mtime, os.path.getmtime(mem_dir))
-                for entry in os.scandir(mem_dir):
-                    if entry.is_file():
-                        last_mtime = max(last_mtime, entry.stat().st_mtime)
-            except OSError:
-                pass
-        ch_dir = os.path.join(p_dir, 'chapters')
-        if os.path.isdir(ch_dir):
-            try:
-                last_mtime = max(last_mtime, os.path.getmtime(ch_dir))
-                for ch_entry in os.scandir(ch_dir):
-                    if ch_entry.is_dir():
-                        last_mtime = max(last_mtime, ch_entry.stat().st_mtime)
-                        for f_entry in os.scandir(ch_entry.path):
-                            if f_entry.is_file():
-                                last_mtime = max(last_mtime, f_entry.stat().st_mtime)
-            except OSError:
-                pass
-        return last_mtime
+            items.append((na_get_project_last_updated_ts(name), name))
+    items.sort(key=lambda x: (-x[0], x[1].lower()))
+    return [name for _, name in items]
 
-    def na_list_projects(include_dropped: bool = False, include_completed: bool = False) -> list:
-        if not os.path.exists(NOVEL_PROJECTS_DIR):
-            return []
-        items = []
-        for name in os.listdir(NOVEL_PROJECTS_DIR):
-            cfg_path = os.path.join(NOVEL_PROJECTS_DIR, name, 'config.json')
-            if os.path.exists(cfg_path):
-                if not include_dropped or not include_completed:
-                    try:
-                        cfg = na_load_config(name)
-                        if not include_dropped and cfg.get('is_dropped', False):
-                            continue
-                        if not include_completed and cfg.get('is_completed', False):
-                            continue
-                    except Exception:
-                        pass
-                items.append((na_get_project_last_updated_ts(name), name))
-        items.sort(key=lambda x: (-x[0], x[1].lower()))
-        return [name for _, name in items]
+def na_load_config(slug: str) -> dict:
+    return na_load_json(os.path.join(na_project_dir(slug), 'config.json'), {})
 
-    def na_load_config(slug: str) -> dict:
-        return na_load_json(os.path.join(na_project_dir(slug), 'config.json'), {})
+def na_save_config(slug: str, cfg: dict):
+    na_save_json(os.path.join(na_project_dir(slug), 'config.json'), cfg)
 
-    def na_save_config(slug: str, cfg: dict):
-        na_save_json(os.path.join(na_project_dir(slug), 'config.json'), cfg)
+def na_set_project_dropped(slug: str, is_dropped: bool = True, drop_reason: str = None) -> bool:
+    """Mark a project as dropped or active in its config.json, optionally saving drop_reason."""
+    try:
+        cfg = na_load_config(slug)
+        cfg['is_dropped'] = is_dropped
+        if is_dropped:
+            cfg['is_completed'] = False
+            if drop_reason is not None:
+                cfg['drop_reason'] = drop_reason.strip()
+        na_save_config(slug, cfg)
+        return True
+    except Exception:
+        return False
 
-    def na_set_project_dropped(slug: str, is_dropped: bool = True, drop_reason: str = None) -> bool:
-        """Mark a project as dropped or active in its config.json, optionally saving drop_reason."""
+def na_set_project_completed(slug: str, is_completed: bool = True) -> bool:
+    """Mark a project as completed (finished reading) or active in its config.json."""
+    try:
+        cfg = na_load_config(slug)
+        cfg['is_completed'] = is_completed
+        if is_completed:
+            cfg['is_dropped'] = False
+        na_save_config(slug, cfg)
+        return True
+    except Exception:
+        return False
+
+def na_load_pronunciation_map(slug: str) -> str:
+    """Load the saved pronunciation map text for a project, or '' if none exists."""
+    path = os.path.join(na_project_dir(slug), 'pronunciation_map.txt')
+    if os.path.exists(path):
         try:
-            cfg = na_load_config(slug)
-            cfg['is_dropped'] = is_dropped
-            if is_dropped:
-                cfg['is_completed'] = False
-                if drop_reason is not None:
-                    cfg['drop_reason'] = drop_reason.strip()
-            na_save_config(slug, cfg)
-            return True
+            with open(path, 'r', encoding='utf-8') as f:
+                return f.read().strip()
         except Exception:
-            return False
+            pass
+    return ""
 
-    def na_set_project_completed(slug: str, is_completed: bool = True) -> bool:
-        """Mark a project as completed (finished reading) or active in its config.json."""
-        try:
-            cfg = na_load_config(slug)
-            cfg['is_completed'] = is_completed
-            if is_completed:
-                cfg['is_dropped'] = False
-            na_save_config(slug, cfg)
-            return True
-        except Exception:
-            return False
+def na_save_pronunciation_map(slug: str, text: str):
+    """Persist the pronunciation map text for a project."""
+    path = os.path.join(na_project_dir(slug), 'pronunciation_map.txt')
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, 'w', encoding='utf-8') as f:
+        f.write(text)
 
-    def na_load_pronunciation_map(slug: str) -> str:
-        """Load the saved pronunciation map text for a project, or '' if none exists."""
-        path = os.path.join(na_project_dir(slug), 'pronunciation_map.txt')
-        if os.path.exists(path):
-            try:
-                with open(path, 'r', encoding='utf-8') as f:
-                    return f.read().strip()
-            except Exception:
-                pass
-        return ""
+def na_chapter_dir(slug: str, chapter_id: str) -> str:
+    return os.path.join(na_project_dir(slug), 'chapters', chapter_id)
 
-    def na_save_pronunciation_map(slug: str, text: str):
-        """Persist the pronunciation map text for a project."""
-        path = os.path.join(na_project_dir(slug), 'pronunciation_map.txt')
-        os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, 'w', encoding='utf-8') as f:
-            f.write(text)
+def na_list_chapters(slug: str) -> list:
+    ch_root = os.path.join(na_project_dir(slug), 'chapters')
+    if not os.path.exists(ch_root):
+        return []
+    import re as _re
+    def _nat_key(s):
+        return [int(text) if text.isdigit() else text.lower() for text in _re.split(r'(\d+)', s)]
+    return sorted([d for d in os.listdir(ch_root)
+                   if os.path.isdir(os.path.join(ch_root, d))], key=_nat_key)
 
-    def na_chapter_dir(slug: str, chapter_id: str) -> str:
-        return os.path.join(na_project_dir(slug), 'chapters', chapter_id)
+def na_load_memory(slug: str) -> dict:
+    mem_dir = os.path.join(na_project_dir(slug), 'memory')
 
-    def na_list_chapters(slug: str) -> list:
-        ch_root = os.path.join(na_project_dir(slug), 'chapters')
-        if not os.path.exists(ch_root):
-            return []
-        import re as _re
-        def _nat_key(s):
-            return [int(text) if text.isdigit() else text.lower() for text in _re.split(r'(\d+)', s)]
-        return sorted([d for d in os.listdir(ch_root)
-                       if os.path.isdir(os.path.join(ch_root, d))], key=_nat_key)
-
-    def na_load_memory(slug: str) -> dict:
-        mem_dir = os.path.join(na_project_dir(slug), 'memory')
-
-        # Characters normalization
-        chars_raw = na_load_json(os.path.join(mem_dir, 'characters.json'), [])
-        if isinstance(chars_raw, dict):
-            if 'characters' in chars_raw and isinstance(chars_raw['characters'], list):
-                chars_raw = chars_raw['characters']
-            else:
-                chars_norm = []
-                for k, v in chars_raw.items():
-                    if isinstance(v, dict):
-                        item = dict(v)
-                        if 'name' not in item:
-                            item['name'] = str(k)
-                        chars_norm.append(item)
-                    else:
-                        chars_norm.append({'name': str(k), 'notes': str(v)})
-                chars_raw = chars_norm
-
-        if isinstance(chars_raw, list):
-            norm_chars = []
-            for c in chars_raw:
-                if isinstance(c, dict):
-                    item = dict(c)
-                    if 'name' not in item:
-                        item['name'] = item.get('name_hv') or item.get('name_vi') or item.get('name_cn') or item.get('id', '')
-                    norm_chars.append(item)
-                else:
-                    norm_chars.append({'name': str(c)})
-            chars_raw = norm_chars
+    # Characters normalization
+    chars_raw = na_load_json(os.path.join(mem_dir, 'characters.json'), [])
+    if isinstance(chars_raw, dict):
+        if 'characters' in chars_raw and isinstance(chars_raw['characters'], list):
+            chars_raw = chars_raw['characters']
         else:
-            chars_raw = []
+            chars_norm = []
+            for k, v in chars_raw.items():
+                if isinstance(v, dict):
+                    item = dict(v)
+                    if 'name' not in item:
+                        item['name'] = str(k)
+                    chars_norm.append(item)
+                else:
+                    chars_norm.append({'name': str(k), 'notes': str(v)})
+            chars_raw = chars_norm
 
-        # Glossary normalization
-        gl_raw = na_load_json(os.path.join(mem_dir, 'glossary.json'), [])
-        if isinstance(gl_raw, dict):
-            if 'glossary' in gl_raw and isinstance(gl_raw['glossary'], list):
-                gl_raw = gl_raw['glossary']
-            elif 'terms' in gl_raw and isinstance(gl_raw['terms'], list):
-                gl_raw = gl_raw['terms']
+    if isinstance(chars_raw, list):
+        norm_chars = []
+        for c in chars_raw:
+            if isinstance(c, dict):
+                item = dict(c)
+                if 'name' not in item:
+                    item['name'] = item.get('name_hv') or item.get('name_vi') or item.get('name_cn') or item.get('id', '')
+                norm_chars.append(item)
             else:
-                gl_norm = []
-                for k, v in gl_raw.items():
-                    if isinstance(v, dict):
-                        item = dict(v)
-                        if 'original' not in item:
-                            item['original'] = str(k)
-                        gl_norm.append(item)
-                    else:
-                        gl_norm.append({
-                            'original': str(k),
-                            'translation': str(v),
-                            'hanviet': '',
-                            'category': 'Thuật ngữ',
-                            'confidence': 1.0,
-                            'approved': True,
-                            'chapter_first_seen': '',
-                            'notes': ''
-                        })
-                gl_raw = gl_norm
+                norm_chars.append({'name': str(c)})
+        chars_raw = norm_chars
+    else:
+        chars_raw = []
 
-        if isinstance(gl_raw, list):
+    # Glossary normalization
+    gl_raw = na_load_json(os.path.join(mem_dir, 'glossary.json'), [])
+    if isinstance(gl_raw, dict):
+        if 'glossary' in gl_raw and isinstance(gl_raw['glossary'], list):
+            gl_raw = gl_raw['glossary']
+        elif 'terms' in gl_raw and isinstance(gl_raw['terms'], list):
+            gl_raw = gl_raw['terms']
+        else:
             gl_norm = []
-            for item in gl_raw:
-                if isinstance(item, dict):
-                    norm_item = dict(item)
-                    if 'original' not in norm_item:
-                        norm_item['original'] = norm_item.get('cn') or norm_item.get('kr') or norm_item.get('en', '')
-                    if 'translation' not in norm_item:
-                        norm_item['translation'] = norm_item.get('vi', '')
-                    gl_norm.append(norm_item)
-                elif isinstance(item, str):
+            for k, v in gl_raw.items():
+                if isinstance(v, dict):
+                    item = dict(v)
+                    if 'original' not in item:
+                        item['original'] = str(k)
+                    gl_norm.append(item)
+                else:
                     gl_norm.append({
-                        'original': item,
-                        'translation': item,
+                        'original': str(k),
+                        'translation': str(v),
                         'hanviet': '',
                         'category': 'Thuật ngữ',
                         'confidence': 1.0,
@@ -3783,698 +3610,736 @@ if tabs.is_active(9):
                         'notes': ''
                     })
             gl_raw = gl_norm
+
+    if isinstance(gl_raw, list):
+        gl_norm = []
+        for item in gl_raw:
+            if isinstance(item, dict):
+                norm_item = dict(item)
+                if 'original' not in norm_item:
+                    norm_item['original'] = norm_item.get('cn') or norm_item.get('kr') or norm_item.get('en', '')
+                if 'translation' not in norm_item:
+                    norm_item['translation'] = norm_item.get('vi', '')
+                gl_norm.append(norm_item)
+            elif isinstance(item, str):
+                gl_norm.append({
+                    'original': item,
+                    'translation': item,
+                    'hanviet': '',
+                    'category': 'Thuật ngữ',
+                    'confidence': 1.0,
+                    'approved': True,
+                    'chapter_first_seen': '',
+                    'notes': ''
+                })
+        gl_raw = gl_norm
+    else:
+        gl_raw = []
+
+    # Timeline normalization
+    tl_raw = na_load_json(os.path.join(mem_dir, 'timeline.json'), [])
+    if isinstance(tl_raw, dict):
+        if 'timeline' in tl_raw and isinstance(tl_raw['timeline'], list):
+            tl_raw = tl_raw['timeline']
+        elif 'events' in tl_raw and isinstance(tl_raw['events'], list):
+            tl_raw = tl_raw['events']
         else:
-            gl_raw = []
-
-        # Timeline normalization
-        tl_raw = na_load_json(os.path.join(mem_dir, 'timeline.json'), [])
-        if isinstance(tl_raw, dict):
-            if 'timeline' in tl_raw and isinstance(tl_raw['timeline'], list):
-                tl_raw = tl_raw['timeline']
-            elif 'events' in tl_raw and isinstance(tl_raw['events'], list):
-                tl_raw = tl_raw['events']
-            else:
-                tl_norm = []
-                for k, v in tl_raw.items():
-                    if isinstance(v, dict):
-                        for sub_k, sub_v in v.items():
-                            tl_norm.append({'chapter_id': str(sub_k), 'event': str(sub_v)})
-                    else:
-                        tl_norm.append({'chapter_id': str(k), 'event': str(v)})
-                tl_raw = tl_norm
-
-        if isinstance(tl_raw, list):
             tl_norm = []
-            for t in tl_raw:
-                if isinstance(t, dict):
-                    ev = t.get('event') or t.get('events') or t.get('description') or t.get('title') or ''
-                    if isinstance(ev, list):
-                        ev = '; '.join(str(x) for x in ev)
-                    ch_id = t.get('chapter_id') or t.get('chapter') or ''
-                    tl_norm.append({'chapter_id': str(ch_id), 'event': str(ev)})
+            for k, v in tl_raw.items():
+                if isinstance(v, dict):
+                    for sub_k, sub_v in v.items():
+                        tl_norm.append({'chapter_id': str(sub_k), 'event': str(sub_v)})
                 else:
-                    tl_norm.append({'chapter_id': '', 'event': str(t)})
+                    tl_norm.append({'chapter_id': str(k), 'event': str(v)})
             tl_raw = tl_norm
-        else:
-            tl_raw = []
 
-        # Relationships normalization
-        rel_raw = na_load_json(os.path.join(mem_dir, 'relationships.json'), [])
-        if isinstance(rel_raw, dict):
-            if 'relationships' in rel_raw and isinstance(rel_raw['relationships'], list):
-                rel_raw = rel_raw['relationships']
+    if isinstance(tl_raw, list):
+        tl_norm = []
+        for t in tl_raw:
+            if isinstance(t, dict):
+                ev = t.get('event') or t.get('events') or t.get('description') or t.get('title') or ''
+                if isinstance(ev, list):
+                    ev = '; '.join(str(x) for x in ev)
+                ch_id = t.get('chapter_id') or t.get('chapter') or ''
+                tl_norm.append({'chapter_id': str(ch_id), 'event': str(ev)})
             else:
-                rel_norm = []
-                for k, v in rel_raw.items():
-                    parts = str(k).split(' - ') if ' - ' in str(k) else str(k).split('-')
-                    char_a = parts[0].strip() if len(parts) > 0 else str(k)
-                    char_b = parts[1].strip() if len(parts) > 1 else ''
-                    qhe = str(v) if isinstance(v, (str, int, float)) else (v.get('Quan hệ', '') if isinstance(v, dict) else str(v))
-                    gchu = '' if isinstance(v, (str, int, float)) else (v.get('Ghi chú', '') if isinstance(v, dict) else '')
-                    rel_norm.append({
-                        'Nhân vật A': char_a,
-                        'Quan hệ': qhe,
-                        'Nhân vật B': char_b,
-                        'Ghi chú': gchu
-                    })
-                rel_raw = rel_norm
+                tl_norm.append({'chapter_id': '', 'event': str(t)})
+        tl_raw = tl_norm
+    else:
+        tl_raw = []
 
-        if isinstance(rel_raw, list):
+    # Relationships normalization
+    rel_raw = na_load_json(os.path.join(mem_dir, 'relationships.json'), [])
+    if isinstance(rel_raw, dict):
+        if 'relationships' in rel_raw and isinstance(rel_raw['relationships'], list):
+            rel_raw = rel_raw['relationships']
+        else:
             rel_norm = []
-            for r in rel_raw:
-                if isinstance(r, dict):
-                    if 'Nhân vật A' in r or 'char_a' in r:
-                        rel_norm.append(r)
-                    elif 'source' in r or 'target' in r:
-                        rel_norm.append({
-                            'Nhân vật A': r.get('source', ''),
-                            'Quan hệ': r.get('type') or r.get('relationship', ''),
-                            'Nhân vật B': r.get('target', ''),
-                            'Ghi chú': r.get('description') or r.get('notes', '')
-                        })
-                    else:
-                        rel_norm.append(r)
-                elif isinstance(r, (list, tuple)) and len(r) >= 2:
-                    rel_norm.append({
-                        'Nhân vật A': str(r[0]),
-                        'Quan hệ': str(r[1]) if len(r) > 1 else '',
-                        'Nhân vật B': str(r[2]) if len(r) > 2 else '',
-                        'Ghi chú': str(r[3]) if len(r) > 3 else ''
-                    })
+            for k, v in rel_raw.items():
+                parts = str(k).split(' - ') if ' - ' in str(k) else str(k).split('-')
+                char_a = parts[0].strip() if len(parts) > 0 else str(k)
+                char_b = parts[1].strip() if len(parts) > 1 else ''
+                qhe = str(v) if isinstance(v, (str, int, float)) else (v.get('Quan hệ', '') if isinstance(v, dict) else str(v))
+                gchu = '' if isinstance(v, (str, int, float)) else (v.get('Ghi chú', '') if isinstance(v, dict) else '')
+                rel_norm.append({
+                    'Nhân vật A': char_a,
+                    'Quan hệ': qhe,
+                    'Nhân vật B': char_b,
+                    'Ghi chú': gchu
+                })
             rel_raw = rel_norm
-        else:
-            rel_raw = []
 
-        return {
-            'characters': chars_raw,
-            'glossary':   gl_raw,
-            'timeline':   tl_raw,
-            'relationships': rel_raw,
-        }
+    if isinstance(rel_raw, list):
+        rel_norm = []
+        for r in rel_raw:
+            if isinstance(r, dict):
+                if 'Nhân vật A' in r or 'char_a' in r:
+                    rel_norm.append(r)
+                elif 'source' in r or 'target' in r:
+                    rel_norm.append({
+                        'Nhân vật A': r.get('source', ''),
+                        'Quan hệ': r.get('type') or r.get('relationship', ''),
+                        'Nhân vật B': r.get('target', ''),
+                        'Ghi chú': r.get('description') or r.get('notes', '')
+                    })
+                else:
+                    rel_norm.append(r)
+            elif isinstance(r, (list, tuple)) and len(r) >= 2:
+                rel_norm.append({
+                    'Nhân vật A': str(r[0]),
+                    'Quan hệ': str(r[1]) if len(r) > 1 else '',
+                    'Nhân vật B': str(r[2]) if len(r) > 2 else '',
+                    'Ghi chú': str(r[3]) if len(r) > 3 else ''
+                })
+        rel_raw = rel_norm
+    else:
+        rel_raw = []
 
-    def na_save_memory(slug: str, memory: dict):
-        mem_dir = os.path.join(na_project_dir(slug), 'memory')
-        os.makedirs(mem_dir, exist_ok=True)
-        for key in ['characters', 'glossary', 'timeline', 'relationships']:
-            if key in memory:
-                na_save_json(os.path.join(mem_dir, f'{key}.json'), memory[key])
+    return {
+        'characters': chars_raw,
+        'glossary':   gl_raw,
+        'timeline':   tl_raw,
+        'relationships': rel_raw,
+    }
 
-    def na_merge_character_entry(char_list: list, new_entry: dict) -> dict:
-        """Safely merge or append a character entry to prevent duplicates (name/hanviet/alias match)."""
-        c_name = (new_entry.get('name') or '').strip()
-        c_hv = (new_entry.get('hanviet_name') or '').strip()
-        c_aliases = [a.strip() for a in new_entry.get('aliases', []) if isinstance(a, str) and a.strip()]
+def na_save_memory(slug: str, memory: dict):
+    mem_dir = os.path.join(na_project_dir(slug), 'memory')
+    os.makedirs(mem_dir, exist_ok=True)
+    for key in ['characters', 'glossary', 'timeline', 'relationships']:
+        if key in memory:
+            na_save_json(os.path.join(mem_dir, f'{key}.json'), memory[key])
 
-        if not (c_name or c_hv):
-            return None
+def na_merge_character_entry(char_list: list, new_entry: dict) -> dict:
+    """Safely merge or append a character entry to prevent duplicates (name/hanviet/alias match)."""
+    c_name = (new_entry.get('name') or '').strip()
+    c_hv = (new_entry.get('hanviet_name') or '').strip()
+    c_aliases = [a.strip() for a in new_entry.get('aliases', []) if isinstance(a, str) and a.strip()]
 
-        new_keys = set()
+    if not (c_name or c_hv):
+        return None
+
+    new_keys = set()
+    for val in [c_name, c_hv] + c_aliases:
+        if val:
+            new_keys.add(val.lower())
+
+    matched_entry = None
+    for item in char_list:
+        item_keys = set()
+        for k in ['name', 'hanviet_name']:
+            v = (item.get(k) or '').strip()
+            if v:
+                item_keys.add(v.lower())
+        for a in item.get('aliases', []):
+            if isinstance(a, str) and a.strip():
+                item_keys.add(a.strip().lower())
+        if new_keys & item_keys:
+            matched_entry = item
+            break
+
+    if matched_entry:
+        if c_hv and not matched_entry.get('hanviet_name'):
+            matched_entry['hanviet_name'] = c_hv
+        if c_name and not matched_entry.get('name'):
+            matched_entry['name'] = c_name
+        
+        existing_aliases = matched_entry.setdefault('aliases', [])
+        existing_aliases_lower = {a.lower() for a in existing_aliases if isinstance(a, str)}
         for val in [c_name, c_hv] + c_aliases:
-            if val:
-                new_keys.add(val.lower())
-
-        matched_entry = None
-        for item in char_list:
-            item_keys = set()
-            for k in ['name', 'hanviet_name']:
-                v = (item.get(k) or '').strip()
-                if v:
-                    item_keys.add(v.lower())
-            for a in item.get('aliases', []):
-                if isinstance(a, str) and a.strip():
-                    item_keys.add(a.strip().lower())
-            if new_keys & item_keys:
-                matched_entry = item
-                break
-
-        if matched_entry:
-            if c_hv and not matched_entry.get('hanviet_name'):
-                matched_entry['hanviet_name'] = c_hv
-            if c_name and not matched_entry.get('name'):
-                matched_entry['name'] = c_name
-            
-            existing_aliases = matched_entry.setdefault('aliases', [])
-            existing_aliases_lower = {a.lower() for a in existing_aliases if isinstance(a, str)}
-            for val in [c_name, c_hv] + c_aliases:
-                if val and val.lower() not in existing_aliases_lower:
-                    existing_aliases.append(val)
-                    existing_aliases_lower.add(val.lower())
-            
-            if new_entry.get('gender') and not matched_entry.get('gender'):
-                matched_entry['gender'] = new_entry['gender']
-            if new_entry.get('third_person_pronoun'):
-                matched_entry['third_person_pronoun'] = new_entry['third_person_pronoun']
-            if new_entry.get('honorifics') and not matched_entry.get('honorifics'):
-                matched_entry['honorifics'] = new_entry['honorifics']
-            if new_entry.get('speech_style') and not matched_entry.get('speech_style'):
-                matched_entry['speech_style'] = new_entry['speech_style']
-            if new_entry.get('notes') and not matched_entry.get('notes'):
-                matched_entry['notes'] = new_entry['notes']
-            return matched_entry
-        else:
-            aliases = list(dict.fromkeys([v for v in [c_name, c_hv] + c_aliases if v]))
-            entry = {
-                'name': c_name or c_hv,
-                'hanviet_name': c_hv,
-                'gender': new_entry.get('gender', ''),
-                'third_person_pronoun': new_entry.get('third_person_pronoun', ''),
-                'aliases': aliases,
-                'honorifics': new_entry.get('honorifics', ''),
-                'speech_style': new_entry.get('speech_style', ''),
-                'notes': new_entry.get('notes', '')
-            }
-            char_list.append(entry)
-            return entry
-
-    def na_merge_glossary_entry(glossary_list: list, new_entry: dict) -> dict:
-        """Safely merge or append a glossary entry to prevent duplicates (case-insensitive concept match)."""
-        t_orig = (new_entry.get('original') or '').strip()
-        t_trans = (new_entry.get('translation') or '').strip()
-        t_hanviet = (new_entry.get('hanviet') or '').strip()
-
-        if not (t_orig or t_trans or t_hanviet):
-            return None
-
-        new_keys = set()
-        for val in [t_orig, t_trans, t_hanviet]:
-            if val:
-                new_keys.add(val.lower())
-
-        matched_entry = None
-        for item in glossary_list:
-            item_keys = set()
-            for k in ['original', 'translation', 'hanviet']:
-                v = (item.get(k) or '').strip()
-                if v:
-                    item_keys.add(v.lower())
-            if new_keys & item_keys:
-                matched_entry = item
-                break
-
-        if matched_entry:
-            if t_hanviet and not matched_entry.get('hanviet'):
-                matched_entry['hanviet'] = t_hanviet
-            if t_trans and not matched_entry.get('translation'):
-                matched_entry['translation'] = t_trans
-            if t_orig and not matched_entry.get('original'):
-                matched_entry['original'] = t_orig
-            if new_entry.get('category') and matched_entry.get('category', 'other') in ('', 'other'):
-                matched_entry['category'] = new_entry.get('category')
-            return matched_entry
-        else:
-            entry = {
-                'original': t_orig or t_trans or t_hanviet,
-                'translation': t_trans,
-                'hanviet': t_hanviet,
-                'category': new_entry.get('category', 'other'),
-                'confidence': new_entry.get('confidence', 0.8),
-                'approved': new_entry.get('approved', True)
-            }
-            if 'chapter_first_seen' in new_entry:
-                entry['chapter_first_seen'] = new_entry['chapter_first_seen']
-            glossary_list.append(entry)
-            return entry
-
-    def na_merge_relationship_entry(rel_list: list, new_entry: dict) -> dict:
-        """Safely merge or append a character relationship / address entry."""
-        p_from = (new_entry.get('from') or '').strip()
-        p_to = (new_entry.get('to') or '').strip()
-        pair = (new_entry.get('pair') or '').strip()
-        address = (new_entry.get('address') or '').strip()
-
-        if not pair and p_from and p_to:
-            pair = f"{p_from} → {p_to}"
-        elif pair and (not p_from or not p_to):
-            import re
-            m = re.search(r'^(.*?)\s*(?:→|->)\s*(.*?)$', pair)
-            if m:
-                p_from = m.group(1).strip()
-                p_to = m.group(2).strip()
-
-        if not (pair or (p_from and p_to)):
-            return None
-
-        for r in rel_list:
-            if (r.get('pair', '').lower() == pair.lower()) or (
-                p_from and p_to and r.get('from', '').lower() == p_from.lower() and r.get('to', '').lower() == p_to.lower()
-            ):
-                if address:
-                    r['address'] = address
-                if p_from and not r.get('from'):
-                    r['from'] = p_from
-                if p_to and not r.get('to'):
-                    r['to'] = p_to
-                return r
-
+            if val and val.lower() not in existing_aliases_lower:
+                existing_aliases.append(val)
+                existing_aliases_lower.add(val.lower())
+        
+        if new_entry.get('gender') and not matched_entry.get('gender'):
+            matched_entry['gender'] = new_entry['gender']
+        if new_entry.get('third_person_pronoun'):
+            matched_entry['third_person_pronoun'] = new_entry['third_person_pronoun']
+        if new_entry.get('honorifics') and not matched_entry.get('honorifics'):
+            matched_entry['honorifics'] = new_entry['honorifics']
+        if new_entry.get('speech_style') and not matched_entry.get('speech_style'):
+            matched_entry['speech_style'] = new_entry['speech_style']
+        if new_entry.get('notes') and not matched_entry.get('notes'):
+            matched_entry['notes'] = new_entry['notes']
+        return matched_entry
+    else:
+        aliases = list(dict.fromkeys([v for v in [c_name, c_hv] + c_aliases if v]))
         entry = {
-            'pair': pair or f"{p_from} → {p_to}",
-            'from': p_from,
-            'to': p_to,
-            'address': address
+            'name': c_name or c_hv,
+            'hanviet_name': c_hv,
+            'gender': new_entry.get('gender', ''),
+            'third_person_pronoun': new_entry.get('third_person_pronoun', ''),
+            'aliases': aliases,
+            'honorifics': new_entry.get('honorifics', ''),
+            'speech_style': new_entry.get('speech_style', ''),
+            'notes': new_entry.get('notes', '')
         }
-        rel_list.append(entry)
+        char_list.append(entry)
         return entry
 
-    def na_clean_entity_name(s: str) -> str:
-        """Strip parenthetical annotations like '(ngôi thứ 3)', '(tên dịch)', '(đối thoại)', '(thú tinh thần)', etc."""
-        if not s:
-            return ''
-        import re as _re
-        cleaned = _re.sub(r'[\(\[\{]\s*(?:ngôi\s*(?:thứ\s*)?[123]|3rd\s*person|lời\s*kể|văn\s*kể|trần\s*thuật|tên\s*dịch|tên\s*nhân\s*vật|tên\s*gốc|đối\s*thoại|xưng\s*hô|nhân\s*vật|thú\s*tinh\s*thần).*?[\)\]\}]', '', s, flags=_re.IGNORECASE).strip()
-        return cleaned or s.strip()
+def na_merge_glossary_entry(glossary_list: list, new_entry: dict) -> dict:
+    """Safely merge or append a glossary entry to prevent duplicates (case-insensitive concept match)."""
+    t_orig = (new_entry.get('original') or '').strip()
+    t_trans = (new_entry.get('translation') or '').strip()
+    t_hanviet = (new_entry.get('hanviet') or '').strip()
 
-    def na_extract_char_name_from_pronoun(orig_str: str) -> str:
-        """Strip '(ngôi thứ 3)', '(ngôi 3)', '(3rd person)', etc. from pronoun/entity question string."""
-        return na_clean_entity_name(orig_str)
-
-    def na_is_character_known(name_str: str, characters: list) -> dict | None:
-        """Check if a character name/alias is already recognized in characters list."""
-        if not name_str:
-            return None
-        target = name_str.strip().lower()
-        clean_target = na_clean_entity_name(target).lower()
-        for c in characters:
-            names_to_check = [c.get('name', ''), c.get('hanviet_name', '')] + list(c.get('aliases', []))
-            for n in names_to_check:
-                if not n:
-                    continue
-                n_clean = n.strip().lower()
-                n_clean_sub = na_clean_entity_name(n_clean).lower()
-                if n_clean in (target, clean_target) or (n_clean_sub and n_clean_sub in (target, clean_target)):
-                    return c
+    if not (t_orig or t_trans or t_hanviet):
         return None
 
-    def na_format_known_characters_for_analysis(memory: dict) -> list[str]:
-        """Format known characters list comprehensively for LLM prompt with pronouns, Han-Viet and roles."""
-        result = []
-        for c in memory.get('characters', []):
-            name = (c.get('name') or '').strip()
-            hv = (c.get('hanviet_name') or '').strip()
-            pronoun = (c.get('third_person_pronoun') or '').strip()
-            gender = (c.get('gender') or '').strip()
-            role = (c.get('role') or c.get('speech_style') or '').strip()
-            aliases = [a for a in c.get('aliases', []) if a and a != name and a != hv]
-            
-            parts = [name]
-            if hv and hv != name:
-                parts.append(f"Hán-Việt: {hv}")
-            if pronoun:
-                parts.append(f"đại từ ngôi 3 kể chuyện: {pronoun}")
-            if gender:
-                parts.append(f"giới tính: {gender}")
-            if role:
-                parts.append(f"vai trò: {role}")
-            if aliases:
-                parts.append(f"bí danh/tên khác: {', '.join(aliases[:3])}")
-            result.append(" | ".join(parts))
-        return result
+    new_keys = set()
+    for val in [t_orig, t_trans, t_hanviet]:
+        if val:
+            new_keys.add(val.lower())
 
-    def na_load_all_project_clarifications(slug: str, exclude_chapter: str = None) -> dict:
-        """Load and aggregate all past clarification questions and their confirmed answers across all chapters."""
-        all_resolved = {}
-        import re as _re
-        for ch in na_list_chapters(slug):
-            if exclude_chapter and ch == exclude_chapter:
+    matched_entry = None
+    for item in glossary_list:
+        item_keys = set()
+        for k in ['original', 'translation', 'hanviet']:
+            v = (item.get(k) or '').strip()
+            if v:
+                item_keys.add(v.lower())
+        if new_keys & item_keys:
+            matched_entry = item
+            break
+
+    if matched_entry:
+        if t_hanviet and not matched_entry.get('hanviet'):
+            matched_entry['hanviet'] = t_hanviet
+        if t_trans and not matched_entry.get('translation'):
+            matched_entry['translation'] = t_trans
+        if t_orig and not matched_entry.get('original'):
+            matched_entry['original'] = t_orig
+        if new_entry.get('category') and matched_entry.get('category', 'other') in ('', 'other'):
+            matched_entry['category'] = new_entry.get('category')
+        return matched_entry
+    else:
+        entry = {
+            'original': t_orig or t_trans or t_hanviet,
+            'translation': t_trans,
+            'hanviet': t_hanviet,
+            'category': new_entry.get('category', 'other'),
+            'confidence': new_entry.get('confidence', 0.8),
+            'approved': new_entry.get('approved', True)
+        }
+        if 'chapter_first_seen' in new_entry:
+            entry['chapter_first_seen'] = new_entry['chapter_first_seen']
+        glossary_list.append(entry)
+        return entry
+
+def na_merge_relationship_entry(rel_list: list, new_entry: dict) -> dict:
+    """Safely merge or append a character relationship / address entry."""
+    p_from = (new_entry.get('from') or '').strip()
+    p_to = (new_entry.get('to') or '').strip()
+    pair = (new_entry.get('pair') or '').strip()
+    address = (new_entry.get('address') or '').strip()
+
+    if not pair and p_from and p_to:
+        pair = f"{p_from} → {p_to}"
+    elif pair and (not p_from or not p_to):
+        import re
+        m = re.search(r'^(.*?)\s*(?:→|->)\s*(.*?)$', pair)
+        if m:
+            p_from = m.group(1).strip()
+            p_to = m.group(2).strip()
+
+    if not (pair or (p_from and p_to)):
+        return None
+
+    for r in rel_list:
+        if (r.get('pair', '').lower() == pair.lower()) or (
+            p_from and p_to and r.get('from', '').lower() == p_from.lower() and r.get('to', '').lower() == p_to.lower()
+        ):
+            if address:
+                r['address'] = address
+            if p_from and not r.get('from'):
+                r['from'] = p_from
+            if p_to and not r.get('to'):
+                r['to'] = p_to
+            return r
+
+    entry = {
+        'pair': pair or f"{p_from} → {p_to}",
+        'from': p_from,
+        'to': p_to,
+        'address': address
+    }
+    rel_list.append(entry)
+    return entry
+
+def na_clean_entity_name(s: str) -> str:
+    """Strip parenthetical annotations like '(ngôi thứ 3)', '(tên dịch)', '(đối thoại)', '(thú tinh thần)', etc."""
+    if not s:
+        return ''
+    import re as _re
+    cleaned = _re.sub(r'[\(\[\{]\s*(?:ngôi\s*(?:thứ\s*)?[123]|3rd\s*person|lời\s*kể|văn\s*kể|trần\s*thuật|tên\s*dịch|tên\s*nhân\s*vật|tên\s*gốc|đối\s*thoại|xưng\s*hô|nhân\s*vật|thú\s*tinh\s*thần).*?[\)\]\}]', '', s, flags=_re.IGNORECASE).strip()
+    return cleaned or s.strip()
+
+def na_extract_char_name_from_pronoun(orig_str: str) -> str:
+    """Strip '(ngôi thứ 3)', '(ngôi 3)', '(3rd person)', etc. from pronoun/entity question string."""
+    return na_clean_entity_name(orig_str)
+
+def na_is_character_known(name_str: str, characters: list) -> dict | None:
+    """Check if a character name/alias is already recognized in characters list."""
+    if not name_str:
+        return None
+    target = name_str.strip().lower()
+    clean_target = na_clean_entity_name(target).lower()
+    for c in characters:
+        names_to_check = [c.get('name', ''), c.get('hanviet_name', '')] + list(c.get('aliases', []))
+        for n in names_to_check:
+            if not n:
                 continue
-            clar_path = os.path.join(na_chapter_dir(slug, ch), 'clarifications.json')
-            if os.path.exists(clar_path):
-                c_data = na_load_json(clar_path, {})
-                answers = c_data.get('answers', {})
-                questions = {q.get('id'): q for q in c_data.get('questions', []) if q.get('id')}
-                for qid, ans in answers.items():
-                    val = (ans.get('custom') or ans.get('choice') or '').strip()
-                    if not val or val == 'Custom':
-                        continue
-                    q_obj = questions.get(qid)
-                    if q_obj:
-                        orig = (q_obj.get('original') or '').strip()
-                        cat = (q_obj.get('category') or '').strip()
-                        if orig:
-                            all_resolved[orig.lower()] = {'value': val, 'category': cat, 'chapter': ch}
-                            clean_orig = na_clean_entity_name(orig)
-                            if clean_orig:
-                                all_resolved[clean_orig.lower()] = {'value': val, 'category': cat, 'chapter': ch}
-                            if cat == 'pronoun' or 'ngôi' in orig.lower():
-                                all_resolved[f"{clean_orig.lower()}_pronoun"] = {'value': val, 'category': 'pronoun', 'chapter': ch}
-                            if cat == 'relationship' or '→' in orig or '->' in orig or '-' in orig:
-                                m = _re.search(r'(.+?)\s*(?:→|->|—|--|-)\s*(.+)', orig)
-                                if m:
-                                    rf = na_clean_entity_name(m.group(1)).lower()
-                                    rt = na_clean_entity_name(m.group(2)).lower()
-                                    if rf and rt:
-                                        all_resolved[f"rel::{rf}::{rt}"] = {'value': val, 'category': 'relationship', 'chapter': ch}
-                                        all_resolved[f"{rf} → {rt}"] = {'value': val, 'category': 'relationship', 'chapter': ch}
-                                        all_resolved[f"{rf} -> {rt}"] = {'value': val, 'category': 'relationship', 'chapter': ch}
-        return all_resolved
+            n_clean = n.strip().lower()
+            n_clean_sub = na_clean_entity_name(n_clean).lower()
+            if n_clean in (target, clean_target) or (n_clean_sub and n_clean_sub in (target, clean_target)):
+                return c
+    return None
 
-    def na_get_resolved_answer(item: dict, memory: dict, all_past_answers: dict) -> dict | None:
-        """Find confirmed answer for an ambiguous item/question from past answers or project memory."""
-        orig = (item.get('original') or '').strip()
-        cat = (item.get('category') or '').strip().lower()
-        if not orig:
-            return None
+def na_format_known_characters_for_analysis(memory: dict) -> list[str]:
+    """Format known characters list comprehensively for LLM prompt with pronouns, Han-Viet and roles."""
+    result = []
+    for c in memory.get('characters', []):
+        name = (c.get('name') or '').strip()
+        hv = (c.get('hanviet_name') or '').strip()
+        pronoun = (c.get('third_person_pronoun') or '').strip()
+        gender = (c.get('gender') or '').strip()
+        role = (c.get('role') or c.get('speech_style') or '').strip()
+        aliases = [a for a in c.get('aliases', []) if a and a != name and a != hv]
+        
+        parts = [name]
+        if hv and hv != name:
+            parts.append(f"Hán-Việt: {hv}")
+        if pronoun:
+            parts.append(f"đại từ ngôi 3 kể chuyện: {pronoun}")
+        if gender:
+            parts.append(f"giới tính: {gender}")
+        if role:
+            parts.append(f"vai trò: {role}")
+        if aliases:
+            parts.append(f"bí danh/tên khác: {', '.join(aliases[:3])}")
+        result.append(" | ".join(parts))
+    return result
 
-        import re as _re
-        orig_lower = orig.lower()
-        clean_orig = na_clean_entity_name(orig)
-        clean_lower = clean_orig.lower()
+def na_load_all_project_clarifications(slug: str, exclude_chapter: str = None) -> dict:
+    """Load and aggregate all past clarification questions and their confirmed answers across all chapters."""
+    all_resolved = {}
+    import re as _re
+    for ch in na_list_chapters(slug):
+        if exclude_chapter and ch == exclude_chapter:
+            continue
+        clar_path = os.path.join(na_chapter_dir(slug, ch), 'clarifications.json')
+        if os.path.exists(clar_path):
+            c_data = na_load_json(clar_path, {})
+            answers = c_data.get('answers', {})
+            questions = {q.get('id'): q for q in c_data.get('questions', []) if q.get('id')}
+            for qid, ans in answers.items():
+                val = (ans.get('custom') or ans.get('choice') or '').strip()
+                if not val or val == 'Custom':
+                    continue
+                q_obj = questions.get(qid)
+                if q_obj:
+                    orig = (q_obj.get('original') or '').strip()
+                    cat = (q_obj.get('category') or '').strip()
+                    if orig:
+                        all_resolved[orig.lower()] = {'value': val, 'category': cat, 'chapter': ch}
+                        clean_orig = na_clean_entity_name(orig)
+                        if clean_orig:
+                            all_resolved[clean_orig.lower()] = {'value': val, 'category': cat, 'chapter': ch}
+                        if cat == 'pronoun' or 'ngôi' in orig.lower():
+                            all_resolved[f"{clean_orig.lower()}_pronoun"] = {'value': val, 'category': 'pronoun', 'chapter': ch}
+                        if cat == 'relationship' or '→' in orig or '->' in orig or '-' in orig:
+                            m = _re.search(r'(.+?)\s*(?:→|->|—|--|-)\s*(.+)', orig)
+                            if m:
+                                rf = na_clean_entity_name(m.group(1)).lower()
+                                rt = na_clean_entity_name(m.group(2)).lower()
+                                if rf and rt:
+                                    all_resolved[f"rel::{rf}::{rt}"] = {'value': val, 'category': 'relationship', 'chapter': ch}
+                                    all_resolved[f"{rf} → {rt}"] = {'value': val, 'category': 'relationship', 'chapter': ch}
+                                    all_resolved[f"{rf} -> {rt}"] = {'value': val, 'category': 'relationship', 'chapter': ch}
+    return all_resolved
 
-        # 1. Direct past answer match
-        if orig_lower in all_past_answers:
-            ans = all_past_answers[orig_lower]
+def na_get_resolved_answer(item: dict, memory: dict, all_past_answers: dict) -> dict | None:
+    """Find confirmed answer for an ambiguous item/question from past answers or project memory."""
+    orig = (item.get('original') or '').strip()
+    cat = (item.get('category') or '').strip().lower()
+    if not orig:
+        return None
+
+    import re as _re
+    orig_lower = orig.lower()
+    clean_orig = na_clean_entity_name(orig)
+    clean_lower = clean_orig.lower()
+
+    # 1. Direct past answer match
+    if orig_lower in all_past_answers:
+        ans = all_past_answers[orig_lower]
+        return {'choice': ans['value'], 'source': f"Chapter {ans.get('chapter', '')}"}
+    if clean_lower in all_past_answers:
+        ans = all_past_answers[clean_lower]
+        return {'choice': ans['value'], 'source': f"Chapter {ans.get('chapter', '')}"}
+
+    # 2. Pronoun match
+    if cat == 'pronoun' or 'ngôi' in orig_lower:
+        if f"{clean_lower}_pronoun" in all_past_answers:
+            ans = all_past_answers[f"{clean_lower}_pronoun"]
             return {'choice': ans['value'], 'source': f"Chapter {ans.get('chapter', '')}"}
-        if clean_lower in all_past_answers:
-            ans = all_past_answers[clean_lower]
-            return {'choice': ans['value'], 'source': f"Chapter {ans.get('chapter', '')}"}
-
-        # 2. Pronoun match
-        if cat == 'pronoun' or 'ngôi' in orig_lower:
-            if f"{clean_lower}_pronoun" in all_past_answers:
-                ans = all_past_answers[f"{clean_lower}_pronoun"]
+        matched_c = na_is_character_known(clean_orig, memory.get('characters', []))
+        if matched_c:
+            c_name = (matched_c.get('name') or '').lower()
+            c_hv = (matched_c.get('hanviet_name') or '').lower()
+            if f"{c_name}_pronoun" in all_past_answers:
+                ans = all_past_answers[f"{c_name}_pronoun"]
                 return {'choice': ans['value'], 'source': f"Chapter {ans.get('chapter', '')}"}
-            matched_c = na_is_character_known(clean_orig, memory.get('characters', []))
-            if matched_c:
-                c_name = (matched_c.get('name') or '').lower()
-                c_hv = (matched_c.get('hanviet_name') or '').lower()
-                if f"{c_name}_pronoun" in all_past_answers:
-                    ans = all_past_answers[f"{c_name}_pronoun"]
-                    return {'choice': ans['value'], 'source': f"Chapter {ans.get('chapter', '')}"}
-                if c_hv and f"{c_hv}_pronoun" in all_past_answers:
-                    ans = all_past_answers[f"{c_hv}_pronoun"]
-                    return {'choice': ans['value'], 'source': f"Chapter {ans.get('chapter', '')}"}
-                if matched_c.get('third_person_pronoun'):
-                    return {'choice': matched_c['third_person_pronoun'], 'source': f"Memory: {matched_c.get('name')}"}
+            if c_hv and f"{c_hv}_pronoun" in all_past_answers:
+                ans = all_past_answers[f"{c_hv}_pronoun"]
+                return {'choice': ans['value'], 'source': f"Chapter {ans.get('chapter', '')}"}
+            if matched_c.get('third_person_pronoun'):
+                return {'choice': matched_c['third_person_pronoun'], 'source': f"Memory: {matched_c.get('name')}"}
 
-        # 3. Character name match
-        if cat == 'name':
-            matched_c = na_is_character_known(clean_orig, memory.get('characters', []))
-            if matched_c and (matched_c.get('hanviet_name') or matched_c.get('name')):
-                val = matched_c.get('hanviet_name') or matched_c.get('name')
-                return {'choice': val, 'source': f"Memory: {matched_c.get('name')}"}
+    # 3. Character name match
+    if cat == 'name':
+        matched_c = na_is_character_known(clean_orig, memory.get('characters', []))
+        if matched_c and (matched_c.get('hanviet_name') or matched_c.get('name')):
+            val = matched_c.get('hanviet_name') or matched_c.get('name')
+            return {'choice': val, 'source': f"Memory: {matched_c.get('name')}"}
 
-        # 4. Relationship match (directional & bidirectional alias cross-reference)
-        if cat == 'relationship' or '→' in orig or '->' in orig or '-' in orig:
-            m = _re.search(r'(.+?)\s*(?:→|->|—|--|-)\s*(.+)', orig)
-            if m:
-                from_name = na_clean_entity_name(m.group(1))
-                to_name = na_clean_entity_name(m.group(2))
-                
-                c_from = na_is_character_known(from_name, memory.get('characters', []))
-                c_to = na_is_character_known(to_name, memory.get('characters', []))
+    # 4. Relationship match (directional & bidirectional alias cross-reference)
+    if cat == 'relationship' or '→' in orig or '->' in orig or '-' in orig:
+        m = _re.search(r'(.+?)\s*(?:→|->|—|--|-)\s*(.+)', orig)
+        if m:
+            from_name = na_clean_entity_name(m.group(1))
+            to_name = na_clean_entity_name(m.group(2))
+            
+            c_from = na_is_character_known(from_name, memory.get('characters', []))
+            c_to = na_is_character_known(to_name, memory.get('characters', []))
 
-                from_aliases = {from_name.lower()}
-                if c_from:
-                    for a in [c_from.get('name'), c_from.get('hanviet_name')] + list(c_from.get('aliases', [])):
-                        if a:
-                            from_aliases.add(a.strip().lower())
-                
-                to_aliases = {to_name.lower()}
-                if c_to:
-                    for a in [c_to.get('name'), c_to.get('hanviet_name')] + list(c_to.get('aliases', [])):
-                        if a:
-                            to_aliases.add(a.strip().lower())
+            from_aliases = {from_name.lower()}
+            if c_from:
+                for a in [c_from.get('name'), c_from.get('hanviet_name')] + list(c_from.get('aliases', [])):
+                    if a:
+                        from_aliases.add(a.strip().lower())
+            
+            to_aliases = {to_name.lower()}
+            if c_to:
+                for a in [c_to.get('name'), c_to.get('hanviet_name')] + list(c_to.get('aliases', [])):
+                    if a:
+                        to_aliases.add(a.strip().lower())
 
-                for fa in from_aliases:
-                    for ta in to_aliases:
-                        k1 = f"rel::{fa}::{ta}"
-                        if k1 in all_past_answers:
-                            ans = all_past_answers[k1]
-                            return {'choice': ans['value'], 'source': f"Chapter {ans.get('chapter', '')}"}
-                        if f"{fa} → {ta}" in all_past_answers:
-                            ans = all_past_answers[f"{fa} → {ta}"]
-                            return {'choice': ans['value'], 'source': f"Chapter {ans.get('chapter', '')}"}
-                        if f"{fa} -> {ta}" in all_past_answers:
-                            ans = all_past_answers[f"{fa} -> {ta}"]
-                            return {'choice': ans['value'], 'source': f"Chapter {ans.get('chapter', '')}"}
+            for fa in from_aliases:
+                for ta in to_aliases:
+                    k1 = f"rel::{fa}::{ta}"
+                    if k1 in all_past_answers:
+                        ans = all_past_answers[k1]
+                        return {'choice': ans['value'], 'source': f"Chapter {ans.get('chapter', '')}"}
+                    if f"{fa} → {ta}" in all_past_answers:
+                        ans = all_past_answers[f"{fa} → {ta}"]
+                        return {'choice': ans['value'], 'source': f"Chapter {ans.get('chapter', '')}"}
+                    if f"{fa} -> {ta}" in all_past_answers:
+                        ans = all_past_answers[f"{fa} -> {ta}"]
+                        return {'choice': ans['value'], 'source': f"Chapter {ans.get('chapter', '')}"}
 
-                for r in memory.get('relationships', []):
-                    if not r.get('address'):
-                        continue
-                    rf = (r.get('from') or '').strip().lower()
-                    rt = (r.get('to') or '').strip().lower()
-                    rp = (r.get('pair') or '').strip().lower()
-                    if rf in from_aliases and rt in to_aliases:
+            for r in memory.get('relationships', []):
+                if not r.get('address'):
+                    continue
+                rf = (r.get('from') or '').strip().lower()
+                rt = (r.get('to') or '').strip().lower()
+                rp = (r.get('pair') or '').strip().lower()
+                if rf in from_aliases and rt in to_aliases:
+                    return {'choice': r['address'], 'source': f"Memory: {r.get('pair', '')}"}
+                m_r = _re.search(r'(.+?)\s*(?:→|->|—|--|-)\s*(.+)', rp)
+                if m_r:
+                    r1 = na_clean_entity_name(m_r.group(1)).lower()
+                    r2 = na_clean_entity_name(m_r.group(2)).lower()
+                    if r1 in from_aliases and r2 in to_aliases:
                         return {'choice': r['address'], 'source': f"Memory: {r.get('pair', '')}"}
-                    m_r = _re.search(r'(.+?)\s*(?:→|->|—|--|-)\s*(.+)', rp)
-                    if m_r:
-                        r1 = na_clean_entity_name(m_r.group(1)).lower()
-                        r2 = na_clean_entity_name(m_r.group(2)).lower()
-                        if r1 in from_aliases and r2 in to_aliases:
-                            return {'choice': r['address'], 'source': f"Memory: {r.get('pair', '')}"}
-                        if '-' in rp and not ('→' in rp or '->' in rp):
-                            if r1 in to_aliases and r2 in from_aliases:
-                                return {'choice': r['address'], 'source': f"Memory (đối thoại 2 chiều): {r.get('pair', '')}"}
+                    if '-' in rp and not ('→' in rp or '->' in rp):
+                        if r1 in to_aliases and r2 in from_aliases:
+                            return {'choice': r['address'], 'source': f"Memory (đối thoại 2 chiều): {r.get('pair', '')}"}
 
-        # 5. Glossary match
-        for g in memory.get('glossary', []):
-            if g.get('approved', False) or g.get('translation'):
-                g_orig = (g.get('original') or '').strip().lower()
-                g_hv = (g.get('hanviet') or '').strip().lower()
-                if g_orig in (orig_lower, clean_lower) or (g_hv and g_hv in (orig_lower, clean_lower)):
-                    val = g.get('translation') or g.get('hanviet')
-                    return {'choice': val, 'source': 'Memory Glossary'}
+    # 5. Glossary match
+    for g in memory.get('glossary', []):
+        if g.get('approved', False) or g.get('translation'):
+            g_orig = (g.get('original') or '').strip().lower()
+            g_hv = (g.get('hanviet') or '').strip().lower()
+            if g_orig in (orig_lower, clean_lower) or (g_hv and g_hv in (orig_lower, clean_lower)):
+                val = g.get('translation') or g.get('hanviet')
+                return {'choice': val, 'source': 'Memory Glossary'}
 
-        return None
+    return None
 
-    def na_is_item_already_resolved(item: dict, memory: dict, all_past_answers: dict) -> bool:
-        """Check if an ambiguous item or clarification question has already been answered or established in memory."""
-        res = na_get_resolved_answer(item, memory, all_past_answers)
-        return bool(res)
+def na_is_item_already_resolved(item: dict, memory: dict, all_past_answers: dict) -> bool:
+    """Check if an ambiguous item or clarification question has already been answered or established in memory."""
+    res = na_get_resolved_answer(item, memory, all_past_answers)
+    return bool(res)
 
-    def na_propagate_clarifications_to_all_chapters(slug: str, memory: dict = None) -> dict:
-        """
-        Auto-propagate confirmed clarifications and memory definitions
-        to all chapters across the project.
-        Ensures that once a question is answered in any chapter (e.g. ch 11),
-        all subsequent chapters (12, 13, 14, 15...) will have those questions
-        automatically answered / resolved without asking again.
-        """
-        if not memory:
-            memory = na_load_memory(slug)
-        all_past = na_load_all_project_clarifications(slug)
-        total_propagated = 0
-        affected_chapters = []
+def na_propagate_clarifications_to_all_chapters(slug: str, memory: dict = None) -> dict:
+    """
+    Auto-propagate confirmed clarifications and memory definitions
+    to all chapters across the project.
+    Ensures that once a question is answered in any chapter (e.g. ch 11),
+    all subsequent chapters (12, 13, 14, 15...) will have those questions
+    automatically answered / resolved without asking again.
+    """
+    if not memory:
+        memory = na_load_memory(slug)
+    all_past = na_load_all_project_clarifications(slug)
+    total_propagated = 0
+    affected_chapters = []
 
-        for ch in na_list_chapters(slug):
-            ch_dir = na_chapter_dir(slug, ch)
-            analysis_path = os.path.join(ch_dir, 'analysis.json')
-            clar_path = os.path.join(ch_dir, 'clarifications.json')
+    for ch in na_list_chapters(slug):
+        ch_dir = na_chapter_dir(slug, ch)
+        analysis_path = os.path.join(ch_dir, 'analysis.json')
+        clar_path = os.path.join(ch_dir, 'clarifications.json')
 
-            if not os.path.exists(analysis_path) and not os.path.exists(clar_path):
+        if not os.path.exists(analysis_path) and not os.path.exists(clar_path):
+            continue
+
+        analysis_data = na_load_json(analysis_path, {}) if os.path.exists(analysis_path) else {}
+        clar_data = na_load_json(clar_path, {'chapter_id': ch, 'questions': [], 'answers': {}})
+
+        questions = clar_data.setdefault('questions', [])
+        existing_q_ids = {q.get('id') for q in questions if q.get('id')}
+
+        for a in analysis_data.get('ambiguous', []):
+            if a.get('id') not in existing_q_ids:
+                questions.append(a)
+                existing_q_ids.add(a.get('id'))
+
+        answers = clar_data.setdefault('answers', {})
+        newly_resolved_in_ch = 0
+
+        for q in questions:
+            qid = q.get('id')
+            if not qid:
+                continue
+            # If already manually answered, keep user's manual answer
+            if qid in answers and answers[qid].get('choice') and not answers[qid].get('auto_propagated'):
                 continue
 
-            analysis_data = na_load_json(analysis_path, {}) if os.path.exists(analysis_path) else {}
-            clar_data = na_load_json(clar_path, {'chapter_id': ch, 'questions': [], 'answers': {}})
+            res = na_get_resolved_answer(q, memory, all_past)
+            if res and res.get('choice'):
+                answers[qid] = {
+                    'choice': res['choice'],
+                    'custom': res.get('custom'),
+                    'auto_propagated': True,
+                    'propagated_from': res.get('source', 'Memory / Previous Chapter')
+                }
+                newly_resolved_in_ch += 1
 
-            questions = clar_data.setdefault('questions', [])
-            existing_q_ids = {q.get('id') for q in questions if q.get('id')}
+        if newly_resolved_in_ch > 0:
+            clar_data['answers'] = answers
+            clar_data['updated_at'] = now_gmt7().isoformat()
+            na_save_json(clar_path, clar_data)
+            total_propagated += newly_resolved_in_ch
+            affected_chapters.append(ch)
 
-            for a in analysis_data.get('ambiguous', []):
-                if a.get('id') not in existing_q_ids:
-                    questions.append(a)
-                    existing_q_ids.add(a.get('id'))
+    return {'total_propagated': total_propagated, 'affected_chapters': affected_chapters}
 
-            answers = clar_data.setdefault('answers', {})
-            newly_resolved_in_ch = 0
+def na_find_character_context(item: dict, chapter_analysis: dict, memory: dict) -> list[dict]:
+    """Find character information (gender, role, description) for a question to display context in Clarification Center."""
+    orig = (item.get('original') or '').strip()
+    cat = (item.get('category') or '').strip().lower()
+    results = []
 
-            for q in questions:
-                qid = q.get('id')
-                if not qid:
-                    continue
-                # If already manually answered, keep user's manual answer
-                if qid in answers and answers[qid].get('choice') and not answers[qid].get('auto_propagated'):
-                    continue
-
-                res = na_get_resolved_answer(q, memory, all_past)
-                if res and res.get('choice'):
-                    answers[qid] = {
-                        'choice': res['choice'],
-                        'custom': res.get('custom'),
-                        'auto_propagated': True,
-                        'propagated_from': res.get('source', 'Memory / Previous Chapter')
-                    }
-                    newly_resolved_in_ch += 1
-
-            if newly_resolved_in_ch > 0:
-                clar_data['answers'] = answers
-                clar_data['updated_at'] = now_gmt7().isoformat()
-                na_save_json(clar_path, clar_data)
-                total_propagated += newly_resolved_in_ch
-                affected_chapters.append(ch)
-
-        return {'total_propagated': total_propagated, 'affected_chapters': affected_chapters}
-
-    def na_find_character_context(item: dict, chapter_analysis: dict, memory: dict) -> list[dict]:
-        """Find character information (gender, role, description) for a question to display context in Clarification Center."""
-        orig = (item.get('original') or '').strip()
-        cat = (item.get('category') or '').strip().lower()
-        results = []
-
-        names_to_find = []
-        if cat == 'relationship' or '→' in orig:
-            import re as _re
-            m = _re.search(r'(.+?)\s*(?:→|->)\s*(.+)', orig)
-            if m:
-                names_to_find.append((m.group(1).strip(), "Người gọi"))
-                names_to_find.append((m.group(2).strip(), "Người được gọi"))
-            else:
-                names_to_find.append((orig, "Nhân vật"))
+    names_to_find = []
+    if cat == 'relationship' or '→' in orig:
+        import re as _re
+        m = _re.search(r'(.+?)\s*(?:→|->)\s*(.+)', orig)
+        if m:
+            names_to_find.append((m.group(1).strip(), "Người gọi"))
+            names_to_find.append((m.group(2).strip(), "Người được gọi"))
         else:
-            clean_name = na_extract_char_name_from_pronoun(orig)
-            names_to_find.append((clean_name or orig, "Nhân vật"))
+            names_to_find.append((orig, "Nhân vật"))
+    else:
+        clean_name = na_extract_char_name_from_pronoun(orig)
+        names_to_find.append((clean_name or orig, "Nhân vật"))
 
-        new_chars = chapter_analysis.get('new_characters', []) if isinstance(chapter_analysis, dict) else []
-        mem_chars = memory.get('characters', []) if isinstance(memory, dict) else []
+    new_chars = chapter_analysis.get('new_characters', []) if isinstance(chapter_analysis, dict) else []
+    mem_chars = memory.get('characters', []) if isinstance(memory, dict) else []
 
-        for name_query, role_label in names_to_find:
-            q_clean = name_query.strip().lower()
-            found = None
-            is_new = False
+    for name_query, role_label in names_to_find:
+        q_clean = name_query.strip().lower()
+        found = None
+        is_new = False
 
-            # Search in new_characters first
-            for nc in new_chars:
-                nc_names = [nc.get('name', ''), nc.get('hanviet_name', '')] + list(nc.get('aliases', []))
-                if any(n and n.strip().lower() == q_clean for n in nc_names):
-                    found = dict(nc)
-                    is_new = True
+        # Search in new_characters first
+        for nc in new_chars:
+            nc_names = [nc.get('name', ''), nc.get('hanviet_name', '')] + list(nc.get('aliases', []))
+            if any(n and n.strip().lower() == q_clean for n in nc_names):
+                found = dict(nc)
+                is_new = True
+                break
+
+        # Search in memory if not in new_characters
+        if not found:
+            for mc in mem_chars:
+                mc_names = [mc.get('name', ''), mc.get('hanviet_name', '')] + list(mc.get('aliases', []))
+                if any(n and n.strip().lower() == q_clean for n in mc_names):
+                    found = dict(mc)
+                    is_new = False
                     break
 
-            # Search in memory if not in new_characters
-            if not found:
-                for mc in mem_chars:
-                    mc_names = [mc.get('name', ''), mc.get('hanviet_name', '')] + list(mc.get('aliases', []))
-                    if any(n and n.strip().lower() == q_clean for n in mc_names):
-                        found = dict(mc)
-                        is_new = False
-                        break
+        if found:
+            found['query_role_label'] = role_label
+            found['is_new'] = is_new
+            results.append(found)
 
-            if found:
-                found['query_role_label'] = role_label
-                found['is_new'] = is_new
-                results.append(found)
+    return results
 
-        return results
+def na_auto_update_memory_for_chapter(slug: str, chapter_id: str, translation_text: str, analysis_data: dict = None):
+    """Auto extract characters, pronouns/honorifics and glossary terms after batch translation."""
+    try:
+        memory = na_load_memory(slug)
+        if not analysis_data:
+            analysis_path = os.path.join(na_chapter_dir(slug, chapter_id), 'analysis.json')
+            analysis_data = na_load_json(analysis_path, {})
 
-    def na_auto_update_memory_for_chapter(slug: str, chapter_id: str, translation_text: str, analysis_data: dict = None):
-        """Auto extract characters, pronouns/honorifics and glossary terms after batch translation."""
+        if analysis_data:
+            for nc in analysis_data.get('new_characters', []):
+                na_merge_character_entry(memory.get('characters', []), nc)
+            
+            for nt in analysis_data.get('new_terms', []):
+                g_dict = {
+                    'original': nt.get('original'),
+                    'translation': nt.get('suggested', ''),
+                    'hanviet': nt.get('hanviet', ''),
+                    'category': nt.get('category', 'other'),
+                    'confidence': nt.get('confidence', 0.8),
+                    'approved': True,
+                    'chapter_first_seen': chapter_id
+                }
+                na_merge_glossary_entry(memory.get('glossary', []), g_dict)
+
+        sys_mem = (
+            "You are a memory manager for a novel translation project.\n"
+            "Extract from the translation sample:\n"
+            "1. New characters with name, hanviet_name (Sino-Vietnamese Hán-Việt name for Chinese names if applicable), gender, speech_style, honorifics (xưng hô)\n"
+            "2. New glossary terms with original, translation, hanviet (Sino-Vietnamese Hán-Việt translation for Chinese terms if applicable)\n"
+            "Output ONLY valid JSON:\n"
+            "{\"new_characters\": [{\"name\":\"\",\"hanviet_name\":\"\",\"gender\":\"\",\"aliases\":[],\"speech_style\":\"\",\"honorifics\":\"\",\"notes\":\"\"}],"
+            "\"new_glossary\": [{\"original\":\"\",\"translation\":\"\",\"hanviet\":\"\",\"category\":\"\",\"confidence\":0.9}]}"
+        )
+        prompt_mem = f"=== CHAPTER {chapter_id} TRANSLATION ===\n{translation_text[:3500]}"
+        # mem_raw = generate_with_retry("gemini-2.5-flash", prompt_mem, sys_mem, None, retries=2, temp=0.2)
+        mem_raw = generate_with_retry("gemini-3.5-flash-lite", prompt_mem, sys_mem, None, retries=2, temp=0.2)
+        if mem_raw:
+            new_mem_data = na_safe_parse_json(mem_raw)
+            for nc in new_mem_data.get('new_characters', []):
+                na_merge_character_entry(memory.get('characters', []), nc)
+
+            for ng in new_mem_data.get('new_glossary', []):
+                ng['approved'] = True
+                ng['chapter_first_seen'] = chapter_id
+                na_merge_glossary_entry(memory.get('glossary', []), ng)
+
+        na_save_memory(slug, memory)
+        na_save_json(os.path.join(na_chapter_dir(slug, chapter_id), 'memory_synced.json'), {
+            'chapter_id': chapter_id,
+            'synced_at': now_gmt7().isoformat()
+        })
+        return True
+    except Exception as e:
+        print(f"[auto_memory] Error updating memory for {chapter_id}: {e}")
+        return False
+
+def na_export_quick_epub_bytes(slug: str) -> tuple[bytes, str] | None:
+    """Quickly compile translated chapters of a project into EPUB bytes."""
+    cfg = na_load_config(slug)
+    p_dir = na_project_dir(slug)
+    ch_list = na_list_chapters(slug)
+    tr_chs = []
+    for ch in ch_list:
+        tp = os.path.join(p_dir, 'chapters', ch, 'translation.md')
+        if os.path.exists(tp):
+            tr_chs.append((ch, tp))
+    if not tr_chs:
+        return None
+    from epub_generator import create_epub, parse_translation_md_for_epub
+    epub_ch_list = []
+    for ch, tp in tr_chs:
         try:
-            memory = na_load_memory(slug)
-            if not analysis_data:
-                analysis_path = os.path.join(na_chapter_dir(slug, chapter_id), 'analysis.json')
-                analysis_data = na_load_json(analysis_path, {})
+            meta_p = os.path.join(p_dir, 'chapters', ch, 'meta.json')
+            epub_ch_list.append(parse_translation_md_for_epub(tp, ch, meta_p))
+        except Exception:
+            pass
+    if not epub_ch_list:
+        return None
+    fname = f"{na_slugify(cfg.get('title') or slug)}.epub"
+    ep_bytes = create_epub(
+        title=cfg.get('title') or slug,
+        author=cfg.get('author') or "Web Novel / Rin Translation",
+        chapters=epub_ch_list,
+        description=cfg.get('description') or "",
+        language="vi"
+    )
+    info = na_save_and_get_epub_download_info(fname, ep_bytes)
+    return ep_bytes, fname, info
 
-            if analysis_data:
-                for nc in analysis_data.get('new_characters', []):
-                    na_merge_character_entry(memory.get('characters', []), nc)
-                
-                for nt in analysis_data.get('new_terms', []):
-                    g_dict = {
-                        'original': nt.get('original'),
-                        'translation': nt.get('suggested', ''),
-                        'hanviet': nt.get('hanviet', ''),
-                        'category': nt.get('category', 'other'),
-                        'confidence': nt.get('confidence', 0.8),
-                        'approved': True,
-                        'chapter_first_seen': chapter_id
-                    }
-                    na_merge_glossary_entry(memory.get('glossary', []), g_dict)
+def na_render_bookshelf_epub_widget(p: dict, key_suffix: str = ""):
+    """Render standard EPUB download, repack, direct links and QR code widget for bookshelf cards."""
+    if p.get('n_translated', 0) <= 0:
+        st.button("📚 EPUB", key=f"na_gen_ep_dis_{key_suffix}_{p['slug']}", disabled=True, help="Chưa có chương nào được dịch để xuất EPUB", use_container_width=True)
+        return
 
-            sys_mem = (
-                "You are a memory manager for a novel translation project.\n"
-                "Extract from the translation sample:\n"
-                "1. New characters with name, hanviet_name (Sino-Vietnamese Hán-Việt name for Chinese names if applicable), gender, speech_style, honorifics (xưng hô)\n"
-                "2. New glossary terms with original, translation, hanviet (Sino-Vietnamese Hán-Việt translation for Chinese terms if applicable)\n"
-                "Output ONLY valid JSON:\n"
-                "{\"new_characters\": [{\"name\":\"\",\"hanviet_name\":\"\",\"gender\":\"\",\"aliases\":[],\"speech_style\":\"\",\"honorifics\":\"\",\"notes\":\"\"}],"
-                "\"new_glossary\": [{\"original\":\"\",\"translation\":\"\",\"hanviet\":\"\",\"category\":\"\",\"confidence\":0.9}]}"
-            )
-            prompt_mem = f"=== CHAPTER {chapter_id} TRANSLATION ===\n{translation_text[:3500]}"
-            # mem_raw = generate_with_retry("gemini-2.5-flash", prompt_mem, sys_mem, None, retries=2, temp=0.2)
-            mem_raw = generate_with_retry("gemini-3.5-flash-lite", prompt_mem, sys_mem, None, retries=2, temp=0.2)
-            if mem_raw:
-                new_mem_data = na_safe_parse_json(mem_raw)
-                for nc in new_mem_data.get('new_characters', []):
-                    na_merge_character_entry(memory.get('characters', []), nc)
-
-                for ng in new_mem_data.get('new_glossary', []):
-                    ng['approved'] = True
-                    ng['chapter_first_seen'] = chapter_id
-                    na_merge_glossary_entry(memory.get('glossary', []), ng)
-
-            na_save_memory(slug, memory)
-            na_save_json(os.path.join(na_chapter_dir(slug, chapter_id), 'memory_synced.json'), {
-                'chapter_id': chapter_id,
-                'synced_at': now_gmt7().isoformat()
-            })
-            return True
-        except Exception as e:
-            print(f"[auto_memory] Error updating memory for {chapter_id}: {e}")
-            return False
-
-    def na_export_quick_epub_bytes(slug: str) -> tuple[bytes, str] | None:
-        """Quickly compile translated chapters of a project into EPUB bytes."""
-        cfg = na_load_config(slug)
-        p_dir = na_project_dir(slug)
-        ch_list = na_list_chapters(slug)
-        tr_chs = []
-        for ch in ch_list:
-            tp = os.path.join(p_dir, 'chapters', ch, 'translation.md')
-            if os.path.exists(tp):
-                tr_chs.append((ch, tp))
-        if not tr_chs:
-            return None
-        from epub_generator import create_epub, parse_translation_md_for_epub
-        epub_ch_list = []
-        for ch, tp in tr_chs:
+    epub_ready_key = f"na_quick_ep_{p['slug']}"
+    if epub_ready_key not in st.session_state:
+        found_ep = na_find_existing_epub(p['slug'], p.get('title'))
+        if found_ep:
+            epub_disk_p, expected_slug_fname = found_ep
             try:
-                meta_p = os.path.join(p_dir, 'chapters', ch, 'meta.json')
-                epub_ch_list.append(parse_translation_md_for_epub(tp, ch, meta_p))
+                with open(epub_disk_p, 'rb') as _f_ep:
+                    _disk_bytes = _f_ep.read()
+                _disk_info = na_save_and_get_epub_download_info(expected_slug_fname, _disk_bytes)
+                st.session_state[epub_ready_key] = (_disk_bytes, expected_slug_fname, _disk_info)
             except Exception:
                 pass
-        if not epub_ch_list:
-            return None
-        fname = f"{na_slugify(cfg.get('title') or slug)}.epub"
-        ep_bytes = create_epub(
-            title=cfg.get('title') or slug,
-            author=cfg.get('author') or "Web Novel / Rin Translation",
-            chapters=epub_ch_list,
-            description=cfg.get('description') or "",
-            language="vi"
-        )
-        info = na_save_and_get_epub_download_info(fname, ep_bytes)
-        return ep_bytes, fname, info
 
-    def na_render_bookshelf_epub_widget(p: dict, key_suffix: str = ""):
-        """Render standard EPUB download, repack, direct links and QR code widget for bookshelf cards."""
-        if p.get('n_translated', 0) <= 0:
-            st.button("📚 EPUB", key=f"na_gen_ep_dis_{key_suffix}_{p['slug']}", disabled=True, help="Chưa có chương nào được dịch để xuất EPUB", use_container_width=True)
-            return
+    if epub_ready_key in st.session_state:
+        ep_data = st.session_state[epub_ready_key]
+        ep_bytes = ep_data[0]
+        ep_fname = ep_data[1]
+        ep_info = ep_data[2] if len(ep_data) > 2 else na_save_and_get_epub_download_info(ep_fname, ep_bytes)
+        safe_ep_fname = os.path.basename(ep_fname if ep_fname.lower().endswith('.epub') else f"{ep_fname}.epub")
+        local_ep_path = os.path.normpath(os.path.join(BASE_DIR, 'output', 'epub', safe_ep_fname))
 
-        epub_ready_key = f"na_quick_ep_{p['slug']}"
-        if epub_ready_key not in st.session_state:
-            found_ep = na_find_existing_epub(p['slug'], p.get('title'))
-            if found_ep:
-                epub_disk_p, expected_slug_fname = found_ep
-                try:
-                    with open(epub_disk_p, 'rb') as _f_ep:
-                        _disk_bytes = _f_ep.read()
-                    _disk_info = na_save_and_get_epub_download_info(expected_slug_fname, _disk_bytes)
-                    st.session_state[epub_ready_key] = (_disk_bytes, expected_slug_fname, _disk_info)
-                except Exception:
-                    pass
+        def _open_local_epub_in_explorer():
+            import subprocess
+            os.makedirs(os.path.dirname(local_ep_path), exist_ok=True)
+            if not os.path.exists(local_ep_path) and ep_bytes:
+                with open(local_ep_path, 'wb') as _f_loc:
+                    _f_loc.write(ep_bytes)
+            if os.name == 'nt':
+                subprocess.Popen(['explorer', '/select,', local_ep_path])
+            elif sys.platform == 'darwin':
+                subprocess.Popen(['open', '-R', local_ep_path])
+            else:
+                subprocess.Popen(['xdg-open', os.path.dirname(local_ep_path)])
 
-        if epub_ready_key in st.session_state:
-            ep_data = st.session_state[epub_ready_key]
-            ep_bytes = ep_data[0]
-            ep_fname = ep_data[1]
-            ep_info = ep_data[2] if len(ep_data) > 2 else na_save_and_get_epub_download_info(ep_fname, ep_bytes)
-            safe_ep_fname = os.path.basename(ep_fname if ep_fname.lower().endswith('.epub') else f"{ep_fname}.epub")
-            is_card_synced = os.path.exists(os.path.join(BASE_DIR, 'output', 'epub_sync', safe_ep_fname))
-            col_dl, col_re, col_sync = st.columns([1, 1, 1])
+        with st.container(key=f"wes_desktop_ep_{key_suffix}_{p['slug']}"):
+            col_dl, col_re, col_loc = st.columns([1, 1, 1])
             with col_dl:
-                st.download_button("⬇️ Tải Máy", data=ep_bytes, file_name=ep_fname, mime="application/epub+zip", key=f"na_dl_ep_btn_{key_suffix}_{p['slug']}", use_container_width=True)
+                st.download_button("⬇️ Tải", data=ep_bytes, file_name=ep_fname, mime="application/epub+zip", key=f"na_dl_ep_btn_{key_suffix}_{p['slug']}", help="Tải file EPUB về máy", use_container_width=True)
             with col_re:
-                if st.button("🔄 Gói Lại", key=f"na_re_ep_{key_suffix}_{p['slug']}", help="Đóng gói lại toàn bộ các chương đã dịch sang file EPUB mới nhất", use_container_width=True):
+                if st.button("🔄 Gói", key=f"na_re_ep_{key_suffix}_{p['slug']}", help="Đóng gói lại toàn bộ các chương đã dịch sang file EPUB mới nhất", use_container_width=True):
                     with st.spinner("Đang đóng gói lại EPUB..."):
                         res_ep = na_export_quick_epub_bytes(p['slug'])
                         if res_ep:
@@ -4483,791 +4348,790 @@ if tabs.is_active(9):
                             st.rerun()
                         else:
                             st.warning("Không có chương dịch để xuất EPUB")
-            with col_sync:
-                if st.button(
-                    "🔄 Sync lại" if is_card_synced else "📤 Sync",
-                    key=f"na_sync_ep_{key_suffix}_{p['slug']}",
-                    help="Chép file EPUB vào output/epub_sync để Syncthing tự đẩy sang máy đọc sách",
-                    use_container_width=True
-                ):
-                    na_push_epub_to_sync(safe_ep_fname, ep_bytes)
-                    st.toast(f"✅ Đã đẩy vào thư mục Sync: {safe_ep_fname}", icon="📤")
+            with col_loc:
+                if st.button("💻 Local", key=f"na_loc_ep_{key_suffix}_{p['slug']}", help=f"Mở Explorer dẫn thẳng tới file: {local_ep_path}", use_container_width=True):
+                    try:
+                        _open_local_epub_in_explorer()
+                        st.toast(f"📂 Đã mở Explorer tới: {safe_ep_fname}", icon="💻")
+                    except Exception as _ex_loc:
+                        st.error(f"❌ Không mở được Explorer: {_ex_loc}")
+            if ep_info and ep_info.get('lan_url'):
+                st.link_button("🔗 LAN Link", ep_info.get('lan_url', ''), use_container_width=True, help="Tải trực tiếp qua mạng LAN/Wifi cho điện thoại, iPad, Kindle")
+
+        with st.container(key=f"wes_mobile_ep_{key_suffix}_{p['slug']}"):
+            m_col_dl, m_col_re, m_col_loc = st.columns([1.2, 1, 1])
+            with m_col_dl:
+                st.download_button("⬇️ Tải EPUB", data=ep_bytes, file_name=ep_fname, mime="application/epub+zip", key=f"na_dl_ep_mob_{key_suffix}_{p['slug']}", use_container_width=True)
+            with m_col_re:
+                if st.button("🔄 Gói", key=f"na_re_ep_mob_{key_suffix}_{p['slug']}", use_container_width=True):
+                    with st.spinner("Đang đóng gói lại EPUB..."):
+                        res_ep = na_export_quick_epub_bytes(p['slug'])
+                        if res_ep:
+                            st.session_state[epub_ready_key] = res_ep
+                            st.toast("🎉 Đã đóng gói lại EPUB thành công!", icon="📚")
+                            st.rerun()
+                        else:
+                            st.warning("Không có chương dịch để xuất EPUB")
+            with m_col_loc:
+                if st.button("💻 Local", key=f"na_loc_ep_mob_{key_suffix}_{p['slug']}", use_container_width=True):
+                    try:
+                        _open_local_epub_in_explorer()
+                        st.toast(f"📂 Đã mở Explorer tới: {safe_ep_fname}", icon="💻")
+                    except Exception as _ex_loc:
+                        st.error(f"❌ Không mở được Explorer: {_ex_loc}")
+            if ep_info and ep_info.get('lan_url'):
+                st.link_button("🔗 LAN Link", ep_info.get('lan_url', ''), use_container_width=True)
+
+        if ep_info:
+            with st.expander("🔗 LAN Link & QR (Wifi / Mobile)", expanded=False):
+                st.markdown(f"**LAN Link (Wifi/Mobile):**\n`{ep_info.get('lan_url','')}`")
+                st.markdown(f"**Streamlit Server:**\n`{ep_info.get('streamlit_lan_url','')}`")
+                if ep_info.get('qr_url'):
+                    st.image(ep_info.get('qr_url', ''), width=130, caption="Quét bằng Điện thoại")
+    else:
+        if st.button("📚 EPUB", key=f"na_gen_ep_{key_suffix}_{p['slug']}", help="Đóng gói và tải nhanh EPUB", use_container_width=True):
+            with st.spinner("Đang đóng gói EPUB..."):
+                res_ep = na_export_quick_epub_bytes(p['slug'])
+                if res_ep:
+                    st.session_state[epub_ready_key] = res_ep
+                    st.toast("🎉 Đã đóng gói EPUB thành công!", icon="📚")
                     st.rerun()
-            if ep_info:
-                col_l1, col_l2, col_bt, col_adb = st.columns([1, 1, 1.1, 1])
-                with col_l1:
-                    st.link_button("🔗 LAN", ep_info.get('lan_url', ''), use_container_width=True, help="Tải trực tiếp qua mạng LAN/Wifi cho điện thoại, iPad, Kindle")
-                with col_l2:
-                    st.link_button("💻 Local", ep_info.get('local_url', ''), use_container_width=True, help="Tải trực tiếp trên máy hiện tại")
-                with col_bt:
-                    if st.button("📶 BT", key=f"na_bt_ep_{key_suffix}_{p['slug']}", help="Mở Bluetooth File Transfer để gửi file EPUB sang máy đọc sách", use_container_width=True):
-                        ok_bt, msg_bt = na_send_epub_bluetooth(safe_ep_fname, ep_bytes)
-                        if ok_bt:
-                            st.toast(f"📶 Đã mở Bluetooth gửi: {safe_ep_fname}", icon="📶")
-                        else:
-                            st.error(f"❌ Lỗi Bluetooth: {msg_bt}")
-                with col_adb:
-                    if st.button("📲 ADB", key=f"na_adb_ep_{key_suffix}_{p['slug']}", help="Đẩy thẳng EPUB sang máy đọc sách qua ADB (USB / Wi-Fi)", use_container_width=True):
-                        ok_adb, msg_adb = na_send_epub_adb(safe_ep_fname, ep_bytes)
-                        if ok_adb:
-                            st.toast(f"📲 {msg_adb}", icon="📲")
-                        else:
-                            st.error(f"❌ ADB: {msg_adb}")
-                with st.expander("📱 QR, Link & Cấu hình ADB", expanded=False):
-                    st.markdown(f"**LAN Link (Wifi/Mobile):**\n`{ep_info.get('lan_url','')}`")
-                    st.markdown(f"**Streamlit Server:**\n`{ep_info.get('streamlit_lan_url','')}`")
-                    st.image(ep_info.get('qr_url',''), width=130, caption="Quét bằng Điện thoại")
-                    st.divider()
-                    _adb_cfg = na_load_adb_config()
-                    _adb_ip = st.text_input("IP Wi-Fi ADB (tùy chọn, vd 192.168.1.50:5555):", value=_adb_cfg.get('wifi_ip', ''), key=f"adb_ip_{key_suffix}_{p['slug']}")
-                    _adb_dir = st.text_input("Thư mục lưu trên máy đọc sách:", value=_adb_cfg.get('remote_dir', '/sdcard/Books'), key=f"adb_dir_{key_suffix}_{p['slug']}")
-                    if st.button("💾 Lưu cấu hình ADB", key=f"adb_save_{key_suffix}_{p['slug']}", use_container_width=True):
-                        na_save_adb_config(_adb_ip, _adb_dir)
-                        st.toast("✅ Đã lưu cấu hình ADB!", icon="📲")
-        else:
-            if st.button("📚 EPUB", key=f"na_gen_ep_{key_suffix}_{p['slug']}", help="Đóng gói và tải nhanh EPUB", use_container_width=True):
-                with st.spinner("Đang đóng gói EPUB..."):
-                    res_ep = na_export_quick_epub_bytes(p['slug'])
-                    if res_ep:
-                        st.session_state[epub_ready_key] = res_ep
-                        st.toast("🎉 Đã đóng gói EPUB thành công!", icon="📚")
-                        st.rerun()
-                    else:
-                        st.warning("Không có chương dịch để xuất EPUB")
-
-    def na_get_project_summary_stats(slug: str) -> dict:
-        """Calculate summary statistics for a project: chapter count, translated count, QC count, characters count, etc."""
-        cfg = na_load_config(slug)
-        ch_list = na_list_chapters(slug)
-        n_ch = len(ch_list)
-        
-        n_trans = 0
-        n_qc = 0
-        p_dir = na_project_dir(slug)
-        for ch in ch_list:
-            ch_p = os.path.join(p_dir, 'chapters', ch)
-            if os.path.exists(os.path.join(ch_p, 'translation.md')):
-                n_trans += 1
-            if os.path.exists(os.path.join(ch_p, 'review_report.json')) or os.path.exists(os.path.join(ch_p, 'qc_report.md')):
-                n_qc += 1
-                
-        mem = na_load_memory(slug)
-        n_chars = len(mem.get('characters', []))
-        n_terms = len(mem.get('glossary', []))
-        n_rels = len(mem.get('relationships', []))
-        
-        pct = int((n_trans / n_ch) * 100) if n_ch > 0 else 0
-        
-        raw_author = (cfg.get('author') or '').strip()
-        author_disp = raw_author if raw_author else "Web Novel / Rin Translation"
-
-        last_updated_ts = na_get_project_last_updated_ts(slug)
-        last_updated_disp = (
-            datetime.fromtimestamp(last_updated_ts, tz=timezone(timedelta(hours=7))).strftime('%d/%m/%Y %H:%M')
-            if last_updated_ts > 0 else ''
-        )
-        
-        return {
-            'slug': slug,
-            'title': cfg.get('title') or slug,
-            'chinese_title': cfg.get('chinese_title') or '',
-            'korean_title': cfg.get('korean_title') or '',
-            'author': author_disp,
-            'source_lang': cfg.get('source_lang') or 'Other',
-            'target_lang': cfg.get('target_lang') or 'Vietnamese',
-            'description': cfg.get('description') or '',
-            'created_at': cfg.get('created_at') or '',
-            'last_updated_ts': last_updated_ts,
-            'last_updated': last_updated_disp,
-            'style_guide': cfg.get('style_guide') or '',
-            'raw_links': cfg.get('raw_links', {}),
-            'n_chapters': n_ch,
-            'n_translated': n_trans,
-            'n_qc': n_qc,
-            'progress_pct': pct,
-            'n_chars': n_chars,
-            'n_terms': n_terms,
-            'n_rels': n_rels,
-            'is_dropped': bool(cfg.get('is_dropped', False)),
-            'is_completed': bool(cfg.get('is_completed', False)),
-            'drop_reason': cfg.get('drop_reason', ''),
-            'cover_url': cfg.get('cover_url') or '',
-            'ridi_url': cfg.get('ridi_url') or '',
-        }
-
-    def na_get_all_projects_summary(include_archived: bool = True) -> list[dict]:
-        """Get summary stats for all existing projects."""
-        projects = na_list_projects(include_dropped=include_archived, include_completed=include_archived)
-        summaries = []
-        for p in projects:
-            try:
-                summaries.append(na_get_project_summary_stats(p))
-            except Exception:
-                pass
-        return summaries
-
-    def na_get_unique_authors(all_projects_summary: list) -> list[tuple[str, int]]:
-        """Extract unique authors with counts from all project summaries."""
-        from collections import Counter
-        counts = Counter()
-        for item in all_projects_summary:
-            auth = (item.get('author') or '').strip()
-            if auth:
-                counts[auth] += 1
-            else:
-                counts['Chưa rõ tác giả'] += 1
-        return sorted(counts.items(), key=lambda x: (-x[1], x[0].lower()))
-
-    @st.dialog("📖 Văn Án & Giới Thiệu Tiểu Thuyết", width="large")
-    def na_show_synopsis_dialog(p: dict):
-        """Display full novel synopsis (văn án) in a fast, clean modal dialog."""
-        import html as _html
-        title = p.get('title', 'Tiểu thuyết')
-        orig_title = p.get('chinese_title') or p.get('korean_title') or ''
-        author = p.get('author') or 'Chưa rõ tác giả'
-        src_lang = p.get('source_lang', '')
-        tgt_lang = p.get('target_lang', 'Vietnamese')
-        desc = (p.get('description') or '').strip()
-        n_trans = p.get('n_translated', 0)
-        n_ch = p.get('n_chapters', 0)
-        prog_pct = p.get('progress_pct', 0)
-        slug = p.get('slug', '')
-
-        # Header Info
-        st.markdown(
-            f"<div style='margin-bottom:8px;'>"
-            f"<div style='font-size:1.35rem;font-weight:700;color:#0F172A;line-height:1.3;'>{_html.escape(title)}</div>"
-            f"</div>",
-            unsafe_allow_html=True
-        )
-        
-        info_badges = []
-        if orig_title:
-            info_badges.append(f"<b>Nguyên tác:</b> {_html.escape(orig_title)}")
-        info_badges.append(f"✍️ <b>Tác giả:</b> <span style='color:#0D9488;font-weight:600;'>{_html.escape(author)}</span>")
-        info_badges.append(f"🌐 <b>Ngôn ngữ:</b> {src_lang} → {tgt_lang}")
-        info_badges.append(f"📊 <b>Tiến độ:</b> {n_trans}/{n_ch} chương ({prog_pct}%)")
-
-        st.markdown(
-            f"<div style='font-size:0.85rem;color:#475569;margin-bottom:14px;padding:6px 12px;background:#F1F5F9;border-radius:6px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;'>"
-            f"{' &nbsp;•&nbsp; '.join(info_badges)}"
-            f"</div>",
-            unsafe_allow_html=True
-        )
-
-        # Content: Cover Image (nếu có) + Văn án
-        cover_url = p.get('cover_url') or ''
-        # Kiểm tra cover local trong thư mục novel_projects/<slug>/cover.*
-        if not cover_url:
-            p_dir = na_project_dir(slug)
-            for ext in ['jpg', 'jpeg', 'png', 'webp']:
-                loc_c = os.path.join(p_dir, f'cover.{ext}')
-                if os.path.exists(loc_c):
-                    cover_url = loc_c
-                    break
-
-        if cover_url:
-            col_cov, col_desc = st.columns([1, 2.5])
-            with col_cov:
-                try:
-                    st.image(cover_url, use_container_width=True, caption=f"Bìa: {title}")
-                except Exception:
-                    st.caption("🖼️ [Ảnh bìa không khả dụng]")
-            with col_desc:
-                if desc:
-                    st.markdown(
-                        f"<div style='background:#F8FAFC;border:1px solid #E2E8F0;border-left:4px solid #0D9488;border-radius:8px;padding:16px 20px;font-size:0.92rem;line-height:1.75;color:#1E293B;max-height:480px;overflow-y:auto;white-space:pre-wrap;font-family:system-ui, -apple-system, sans-serif;box-shadow:inset 0 1px 2px rgba(0,0,0,0.03);margin-bottom:18px;'>"
-                        f"{_html.escape(desc)}"
-                        f"</div>",
-                        unsafe_allow_html=True
-                    )
                 else:
-                    st.info("💡 Dự án này hiện chưa có nội dung văn án giới thiệu.")
+                    st.warning("Không có chương dịch để xuất EPUB")
+
+def na_get_project_summary_stats(slug: str) -> dict:
+    """Calculate summary statistics for a project: chapter count, translated count, QC count, characters count, etc."""
+    cfg = na_load_config(slug)
+    ch_list = na_list_chapters(slug)
+    n_ch = len(ch_list)
+    
+    n_trans = 0
+    n_qc = 0
+    p_dir = na_project_dir(slug)
+    for ch in ch_list:
+        ch_p = os.path.join(p_dir, 'chapters', ch)
+        if os.path.exists(os.path.join(ch_p, 'translation.md')):
+            n_trans += 1
+        if os.path.exists(os.path.join(ch_p, 'review_report.json')) or os.path.exists(os.path.join(ch_p, 'qc_report.md')):
+            n_qc += 1
+            
+    mem = na_load_memory(slug)
+    n_chars = len(mem.get('characters', []))
+    n_terms = len(mem.get('glossary', []))
+    n_rels = len(mem.get('relationships', []))
+    
+    pct = int((n_trans / n_ch) * 100) if n_ch > 0 else 0
+    
+    raw_author = (cfg.get('author') or '').strip()
+    author_disp = raw_author if raw_author else "Web Novel / Rin Translation"
+
+    last_updated_ts = na_get_project_last_updated_ts(slug)
+    last_updated_disp = (
+        datetime.fromtimestamp(last_updated_ts, tz=timezone(timedelta(hours=7))).strftime('%d/%m/%Y %H:%M')
+        if last_updated_ts > 0 else ''
+    )
+    
+    return {
+        'slug': slug,
+        'title': cfg.get('title') or slug,
+        'chinese_title': cfg.get('chinese_title') or '',
+        'korean_title': cfg.get('korean_title') or '',
+        'author': author_disp,
+        'source_lang': cfg.get('source_lang') or 'Other',
+        'target_lang': cfg.get('target_lang') or 'Vietnamese',
+        'description': cfg.get('description') or '',
+        'created_at': cfg.get('created_at') or '',
+        'last_updated_ts': last_updated_ts,
+        'last_updated': last_updated_disp,
+        'style_guide': cfg.get('style_guide') or '',
+        'raw_links': cfg.get('raw_links', {}),
+        'n_chapters': n_ch,
+        'n_translated': n_trans,
+        'n_qc': n_qc,
+        'progress_pct': pct,
+        'n_chars': n_chars,
+        'n_terms': n_terms,
+        'n_rels': n_rels,
+        'is_dropped': bool(cfg.get('is_dropped', False)),
+        'is_completed': bool(cfg.get('is_completed', False)),
+        'drop_reason': cfg.get('drop_reason', ''),
+        'cover_url': cfg.get('cover_url') or '',
+        'ridi_url': cfg.get('ridi_url') or '',
+    }
+
+def na_get_all_projects_summary(include_archived: bool = True) -> list[dict]:
+    """Get summary stats for all existing projects."""
+    projects = na_list_projects(include_dropped=include_archived, include_completed=include_archived)
+    summaries = []
+    for p in projects:
+        try:
+            summaries.append(na_get_project_summary_stats(p))
+        except Exception:
+            pass
+    return summaries
+
+def na_get_unique_authors(all_projects_summary: list) -> list[tuple[str, int]]:
+    """Extract unique authors with counts from all project summaries."""
+    from collections import Counter
+    counts = Counter()
+    for item in all_projects_summary:
+        auth = (item.get('author') or '').strip()
+        if auth:
+            counts[auth] += 1
         else:
-            # Synopsis Content Box (Full width)
+            counts['Chưa rõ tác giả'] += 1
+    return sorted(counts.items(), key=lambda x: (-x[1], x[0].lower()))
+
+@st.dialog("📖 Văn Án & Giới Thiệu Tiểu Thuyết", width="large")
+def na_show_synopsis_dialog(p: dict):
+    """Display full novel synopsis (văn án) in a fast, clean modal dialog."""
+    import html as _html
+    title = p.get('title', 'Tiểu thuyết')
+    orig_title = p.get('chinese_title') or p.get('korean_title') or ''
+    author = p.get('author') or 'Chưa rõ tác giả'
+    src_lang = p.get('source_lang', '')
+    tgt_lang = p.get('target_lang', 'Vietnamese')
+    desc = (p.get('description') or '').strip()
+    n_trans = p.get('n_translated', 0)
+    n_ch = p.get('n_chapters', 0)
+    prog_pct = p.get('progress_pct', 0)
+    slug = p.get('slug', '')
+
+    # Header Info
+    st.markdown(
+        f"<div style='margin-bottom:8px;'>"
+        f"<div style='font-size:1.35rem;font-weight:700;color:#0F172A;line-height:1.3;'>{_html.escape(title)}</div>"
+        f"</div>",
+        unsafe_allow_html=True
+    )
+    
+    info_badges = []
+    if orig_title:
+        info_badges.append(f"<b>Nguyên tác:</b> {_html.escape(orig_title)}")
+    info_badges.append(f"✍️ <b>Tác giả:</b> <span style='color:#0D9488;font-weight:600;'>{_html.escape(author)}</span>")
+    info_badges.append(f"🌐 <b>Ngôn ngữ:</b> {src_lang} → {tgt_lang}")
+    info_badges.append(f"📊 <b>Tiến độ:</b> {n_trans}/{n_ch} chương ({prog_pct}%)")
+
+    st.markdown(
+        f"<div style='font-size:0.85rem;color:#475569;margin-bottom:14px;padding:6px 12px;background:#F1F5F9;border-radius:6px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;'>"
+        f"{' &nbsp;•&nbsp; '.join(info_badges)}"
+        f"</div>",
+        unsafe_allow_html=True
+    )
+
+    # Content: Cover Image (nếu có) + Văn án
+    cover_url = p.get('cover_url') or ''
+    # Kiểm tra cover local trong thư mục novel_projects/<slug>/cover.*
+    if not cover_url:
+        p_dir = na_project_dir(slug)
+        for ext in ['jpg', 'jpeg', 'png', 'webp']:
+            loc_c = os.path.join(p_dir, f'cover.{ext}')
+            if os.path.exists(loc_c):
+                cover_url = loc_c
+                break
+
+    if cover_url:
+        col_cov, col_desc = st.columns([1, 2.5])
+        with col_cov:
+            try:
+                st.image(cover_url, use_container_width=True, caption=f"Bìa: {title}")
+            except Exception:
+                st.caption("🖼️ [Ảnh bìa không khả dụng]")
+        with col_desc:
             if desc:
                 st.markdown(
-                    f"<div style='background:#F8FAFC;border:1px solid #E2E8F0;border-left:4px solid #0D9488;border-radius:8px;padding:16px 20px;font-size:0.92rem;line-height:1.75;color:#1E293B;max-height:450px;overflow-y:auto;white-space:pre-wrap;font-family:system-ui, -apple-system, sans-serif;box-shadow:inset 0 1px 2px rgba(0,0,0,0.03);margin-bottom:18px;'>"
+                    f"<div style='background:#F8FAFC;border:1px solid #E2E8F0;border-left:4px solid #0D9488;border-radius:8px;padding:16px 20px;font-size:0.92rem;line-height:1.75;color:#1E293B;max-height:480px;overflow-y:auto;white-space:pre-wrap;font-family:system-ui, -apple-system, sans-serif;box-shadow:inset 0 1px 2px rgba(0,0,0,0.03);margin-bottom:18px;'>"
                     f"{_html.escape(desc)}"
                     f"</div>",
                     unsafe_allow_html=True
                 )
             else:
                 st.info("💡 Dự án này hiện chưa có nội dung văn án giới thiệu.")
+    else:
+        # Synopsis Content Box (Full width)
+        if desc:
+            st.markdown(
+                f"<div style='background:#F8FAFC;border:1px solid #E2E8F0;border-left:4px solid #0D9488;border-radius:8px;padding:16px 20px;font-size:0.92rem;line-height:1.75;color:#1E293B;max-height:450px;overflow-y:auto;white-space:pre-wrap;font-family:system-ui, -apple-system, sans-serif;box-shadow:inset 0 1px 2px rgba(0,0,0,0.03);margin-bottom:18px;'>"
+                f"{_html.escape(desc)}"
+                f"</div>",
+                unsafe_allow_html=True
+            )
+        else:
+            st.info("💡 Dự án này hiện chưa có nội dung văn án giới thiệu.")
 
-        # Action Buttons
-        col_act1, col_act2 = st.columns([2, 1])
-        with col_act1:
-            is_active = (st.session_state.get('na_project') == slug)
-            if not is_active:
-                if st.button("🚀 Mở Dự Án Này Làm Việc", key=f"btn_dlg_open_{slug}", type="primary", use_container_width=True):
-                    st.session_state['na_project'] = slug
-                    st.rerun()
-            else:
-                st.success("🎯 Dự án này hiện đang được mở làm việc")
-        with col_act2:
-            st.caption(f"📁 Slug: `{slug}`")
+    # Action Buttons
+    col_act1, col_act2 = st.columns([2, 1])
+    with col_act1:
+        is_active = (st.session_state.get('na_project') == slug)
+        if not is_active:
+            if st.button("🚀 Mở Dự Án Này Làm Việc", key=f"btn_dlg_open_{slug}", type="primary", use_container_width=True):
+                st.session_state['na_project'] = slug
+                st.rerun()
+        else:
+            st.success("🎯 Dự án này hiện đang được mở làm việc")
+    with col_act2:
+        st.caption(f"📁 Slug: `{slug}`")
 
-    def na_get_address_matrix_data(slug: str) -> dict:
-        """
-        Build a 2-way address matrix for characters in the project.
-        Returns:
-        - characters: list of dicts with name, hanviet_name, display_name, pronoun, gender, role
-        - matrix: dict {from_name: {to_name: address_str}}
-        - pair_status: dict {(from_name, to_name): 'complete' | 'one_way' | 'empty'}
-        """
-        import re as _re
-        memory = na_load_memory(slug)
-        raw_chars = memory.get('characters', [])
+def na_get_address_matrix_data(slug: str) -> dict:
+    """
+    Build a 2-way address matrix for characters in the project.
+    Returns:
+    - characters: list of dicts with name, hanviet_name, display_name, pronoun, gender, role
+    - matrix: dict {from_name: {to_name: address_str}}
+    - pair_status: dict {(from_name, to_name): 'complete' | 'one_way' | 'empty'}
+    """
+    import re as _re
+    memory = na_load_memory(slug)
+    raw_chars = memory.get('characters', [])
+    
+    char_list = []
+    seen_names = set()
+    for c in raw_chars:
+        if not isinstance(c, dict):
+            continue
+        name = (c.get('name') or '').strip()
+        hv = (c.get('hanviet_name') or '').strip()
+        if not (name or hv):
+            continue
+        primary_name = hv or name
+        if primary_name.lower() in seen_names:
+            continue
+        seen_names.add(primary_name.lower())
         
-        char_list = []
-        seen_names = set()
-        for c in raw_chars:
-            if not isinstance(c, dict):
-                continue
-            name = (c.get('name') or '').strip()
-            hv = (c.get('hanviet_name') or '').strip()
-            if not (name or hv):
-                continue
-            primary_name = hv or name
-            if primary_name.lower() in seen_names:
-                continue
-            seen_names.add(primary_name.lower())
-            
-            p3 = (c.get('third_person_pronoun') or c.get('narration_pronoun') or '').strip()
-            gender = (c.get('gender') or '').strip()
-            role = (c.get('role') or '').strip()
-            
-            char_list.append({
-                'name': name,
-                'hanviet_name': hv,
-                'display_name': f"{hv} ({name})" if (hv and name and hv != name) else (hv or name),
-                'key_name': primary_name,
-                'pronoun': p3 or 'chưa đặt',
-                'gender': gender or 'Chưa rõ',
-                'role': role or 'Nhân vật',
-                'raw': c
-            })
+        p3 = (c.get('third_person_pronoun') or c.get('narration_pronoun') or '').strip()
+        gender = (c.get('gender') or '').strip()
+        role = (c.get('role') or '').strip()
+        
+        char_list.append({
+            'name': name,
+            'hanviet_name': hv,
+            'display_name': f"{hv} ({name})" if (hv and name and hv != name) else (hv or name),
+            'key_name': primary_name,
+            'pronoun': p3 or 'chưa đặt',
+            'gender': gender or 'Chưa rõ',
+            'role': role or 'Nhân vật',
+            'raw': c
+        })
 
-        address_map = {}
-        for r in memory.get('relationships', []):
-            if not isinstance(r, dict):
-                continue
-            addr = (r.get('address') or '').strip()
-            if not addr:
-                continue
-            p_from = (r.get('from') or '').strip()
-            p_to = (r.get('to') or '').strip()
-            pair = (r.get('pair') or '').strip()
-            if pair and (not p_from or not p_to):
-                m = _re.search(r'^(.*?)\s*(?:→|->|—|--|-)\s*(.*?)$', pair)
-                if m:
-                    p_from = m.group(1).strip()
-                    p_to = m.group(2).strip()
-            if p_from and p_to:
-                address_map[(p_from.lower(), p_to.lower())] = addr
+    address_map = {}
+    for r in memory.get('relationships', []):
+        if not isinstance(r, dict):
+            continue
+        addr = (r.get('address') or '').strip()
+        if not addr:
+            continue
+        p_from = (r.get('from') or '').strip()
+        p_to = (r.get('to') or '').strip()
+        pair = (r.get('pair') or '').strip()
+        if pair and (not p_from or not p_to):
+            m = _re.search(r'^(.*?)\s*(?:→|->|—|--|-)\s*(.*?)$', pair)
+            if m:
+                p_from = m.group(1).strip()
+                p_to = m.group(2).strip()
+        if p_from and p_to:
+            address_map[(p_from.lower(), p_to.lower())] = addr
 
-        matrix = {}
-        pair_status = {}
-        for c1 in char_list:
-            k1 = c1['key_name']
-            k1_lowers = {k1.lower(), c1['name'].lower(), c1['hanviet_name'].lower()} - {''}
-            matrix[k1] = {}
-            for c2 in char_list:
-                k2 = c2['key_name']
-                k2_lowers = {k2.lower(), c2['name'].lower(), c2['hanviet_name'].lower()} - {''}
-                if k1 == k2:
-                    matrix[k1][k2] = c1['pronoun']
-                    pair_status[(k1, k2)] = 'self'
-                else:
-                    found_addr = ''
-                    for f_low in k1_lowers:
-                        for t_low in k2_lowers:
-                            if (f_low, t_low) in address_map:
-                                found_addr = address_map[(f_low, t_low)]
-                                break
-                        if found_addr:
+    matrix = {}
+    pair_status = {}
+    for c1 in char_list:
+        k1 = c1['key_name']
+        k1_lowers = {k1.lower(), c1['name'].lower(), c1['hanviet_name'].lower()} - {''}
+        matrix[k1] = {}
+        for c2 in char_list:
+            k2 = c2['key_name']
+            k2_lowers = {k2.lower(), c2['name'].lower(), c2['hanviet_name'].lower()} - {''}
+            if k1 == k2:
+                matrix[k1][k2] = c1['pronoun']
+                pair_status[(k1, k2)] = 'self'
+            else:
+                found_addr = ''
+                for f_low in k1_lowers:
+                    for t_low in k2_lowers:
+                        if (f_low, t_low) in address_map:
+                            found_addr = address_map[(f_low, t_low)]
                             break
-                    matrix[k1][k2] = found_addr
+                    if found_addr:
+                        break
+                matrix[k1][k2] = found_addr
 
-        for c1 in char_list:
-            k1 = c1['key_name']
-            for c2 in char_list:
-                k2 = c2['key_name']
-                if k1 == k2:
-                    continue
-                a_to_b = matrix.get(k1, {}).get(k2, '')
-                b_to_a = matrix.get(k2, {}).get(k1, '')
-                if a_to_b and b_to_a:
-                    pair_status[(k1, k2)] = 'complete'
-                elif a_to_b or b_to_a:
-                    pair_status[(k1, k2)] = 'one_way'
+    for c1 in char_list:
+        k1 = c1['key_name']
+        for c2 in char_list:
+            k2 = c2['key_name']
+            if k1 == k2:
+                continue
+            a_to_b = matrix.get(k1, {}).get(k2, '')
+            b_to_a = matrix.get(k2, {}).get(k1, '')
+            if a_to_b and b_to_a:
+                pair_status[(k1, k2)] = 'complete'
+            elif a_to_b or b_to_a:
+                pair_status[(k1, k2)] = 'one_way'
+            else:
+                pair_status[(k1, k2)] = 'empty'
+
+    return {
+        'characters': char_list,
+        'matrix': matrix,
+        'pair_status': pair_status
+    }
+
+def na_save_address_matrix_entry(slug: str, char_a: str, char_b: str, addr_a_to_b: str, addr_b_to_a: str):
+    """Save bi-directional address pairs between Character A and Character B."""
+    memory = na_load_memory(slug)
+    rels = memory.setdefault('relationships', [])
+    gl = memory.setdefault('glossary', [])
+
+    if addr_a_to_b and addr_a_to_b.strip():
+        na_merge_relationship_entry(rels, {
+            'from': char_a.strip(),
+            'to': char_b.strip(),
+            'pair': f"{char_a.strip()} → {char_b.strip()}",
+            'address': addr_a_to_b.strip()
+        })
+        na_merge_glossary_entry(gl, {
+            'original': f"{char_a.strip()} → {char_b.strip()}",
+            'translation': addr_a_to_b.strip(),
+            'category': 'relationship',
+            'confidence': 1.0,
+            'approved': True
+        })
+
+    if addr_b_to_a and addr_b_to_a.strip():
+        na_merge_relationship_entry(rels, {
+            'from': char_b.strip(),
+            'to': char_a.strip(),
+            'pair': f"{char_b.strip()} → {char_a.strip()}",
+            'address': addr_b_to_a.strip()
+        })
+        na_merge_glossary_entry(gl, {
+            'original': f"{char_b.strip()} → {char_a.strip()}",
+            'translation': addr_b_to_a.strip(),
+            'category': 'relationship',
+            'confidence': 1.0,
+            'approved': True
+        })
+
+    na_save_memory(slug, memory)
+    return True
+
+def na_slugify(title: str) -> str:
+    import re
+    s = title.strip().lower()
+    s = re.sub(r'[^\w\s-]', '', s)
+    s = re.sub(r'[\s_-]+', '-', s)
+    return s[:48] or 'novel'
+
+def na_format_memory_for_prompt(memory: dict) -> str:
+    lines = []
+    if memory.get('characters'):
+        lines.append('=== CHARACTERS ===')
+        for c in memory['characters'][:30]:  # cap to avoid huge prompts
+            hv_str = f" / Hán-Việt: {c['hanviet_name']}" if c.get('hanviet_name') else ""
+            pronoun_str = f" | Đại từ ngôi 3: {c['third_person_pronoun']}" if c.get('third_person_pronoun') else ""
+            aliases = ', '.join(c.get('aliases', []))
+            lines.append(f"- {c.get('name','')}{hv_str} ({c.get('gender','')}){pronoun_str} | Aliases: {aliases} | Speech: {c.get('speech_style','')} | Honorifics: {c.get('honorifics','')}")
+    if memory.get('relationships'):
+        lines.append('\n=== CHARACTER FORMS OF ADDRESS (Xưng hô đối thoại 2 chiều) ===')
+        for r in memory['relationships'][:40]:
+            lines.append(f"- {r.get('pair', '')}: {r.get('address', '')}")
+    if memory.get('glossary'):
+        lines.append('\n=== PROJECT GLOSSARY ===')
+        for g in memory['glossary'][:60]:
+            hv_str = f" (Hán-Việt: {g['hanviet']})" if g.get('hanviet') else ""
+            lines.append(f"- {g.get('original','')} → {g.get('translation','')}{hv_str} [{g.get('category','')}]")
+    return '\n'.join(lines)
+
+def na_format_clarifications_for_prompt(clarifications: dict) -> str:
+    answers = clarifications.get('answers', {})
+    questions = clarifications.get('questions', [])
+    lines = []
+    for q in questions:
+        qid = q.get('id', '')
+        if qid in answers:
+            ans = answers[qid]
+            chosen = ans.get('custom') or ans.get('choice', '')
+            if not chosen:
+                continue
+            if "Tự quyết" in str(chosen):
+                sugg = q.get('suggested', '')
+                if sugg:
+                    lines.append(f"- [{q.get('category','').upper()}] \"{q.get('original','')}\" → AI tự quyết định linh hoạt theo ngữ cảnh phù hợp nhất (Gợi ý tham khảo: {sugg})")
                 else:
-                    pair_status[(k1, k2)] = 'empty'
+                    lines.append(f"- [{q.get('category','').upper()}] \"{q.get('original','')}\" → AI tự quyết định linh hoạt theo ngữ cảnh phù hợp nhất")
+            else:
+                lines.append(f"- [{q.get('category','').upper()}] \"{q.get('original','')}\" → Use: {chosen}")
+    return '\n'.join(lines) if lines else 'None'
 
-        return {
-            'characters': char_list,
-            'matrix': matrix,
-            'pair_status': pair_status
-        }
+def na_build_translation_prompt(cfg: dict, memory: dict, prev_summary: str,
+                                 curr_analysis: dict, clarifications: dict,
+                                 prev_chunk_tail: str, chunk_text: str) -> str:
+    target_lang = cfg.get('target_lang', 'Vietnamese')
+    style_guide = cfg.get('style_guide', '')
+    mem_str = na_format_memory_for_prompt(memory)
+    clar_str = na_format_clarifications_for_prompt(clarifications)
+    ch_summary = curr_analysis.get('chapter_summary', '') if curr_analysis else ''
 
-    def na_save_address_matrix_entry(slug: str, char_a: str, char_b: str, addr_a_to_b: str, addr_b_to_a: str):
-        """Save bi-directional address pairs between Character A and Character B."""
-        memory = na_load_memory(slug)
-        rels = memory.setdefault('relationships', [])
-        gl = memory.setdefault('glossary', [])
+    parts = []
+    if style_guide:
+        parts.append(f"=== STYLE GUIDE ===\n{style_guide}")
+    if prev_summary:
+        parts.append(f"=== PREVIOUS CHAPTER SUMMARY ===\n{prev_summary}")
+    if ch_summary:
+        parts.append(f"=== CURRENT CHAPTER CONTEXT ===\n{ch_summary}")
+    if mem_str:
+        parts.append(f"=== NOVEL MEMORY ===\n{mem_str}")
+    if clar_str and clar_str != 'None':
+        parts.append(f"=== USER DECISIONS (Clarifications) ===\n{clar_str}")
+    if prev_chunk_tail:
+        parts.append(f"=== PREVIOUS CONTEXT (DO NOT RETRANSLATE) ===\n{prev_chunk_tail}")
+    parts.append(f"=== TRANSLATE TO {target_lang.upper()} ===\n{chunk_text}")
+    return '\n\n'.join(parts)
 
-        if addr_a_to_b and addr_a_to_b.strip():
-            na_merge_relationship_entry(rels, {
-                'from': char_a.strip(),
-                'to': char_b.strip(),
-                'pair': f"{char_a.strip()} → {char_b.strip()}",
-                'address': addr_a_to_b.strip()
-            })
-            na_merge_glossary_entry(gl, {
-                'original': f"{char_a.strip()} → {char_b.strip()}",
-                'translation': addr_a_to_b.strip(),
-                'category': 'relationship',
-                'confidence': 1.0,
-                'approved': True
-            })
+def na_get_chapter_summary(slug: str, chapter_id: str) -> str:
+    s_path = os.path.join(na_chapter_dir(slug, chapter_id), 'summary.json')
+    s_data = na_load_json(s_path, {})
+    if s_data.get('summary'):
+        return s_data['summary'].strip()
+    a_path = os.path.join(na_chapter_dir(slug, chapter_id), 'analysis.json')
+    a_data = na_load_json(a_path, {})
+    if a_data.get('chapter_summary'):
+        return a_data['chapter_summary'].strip()
+    return ''
 
-        if addr_b_to_a and addr_b_to_a.strip():
-            na_merge_relationship_entry(rels, {
-                'from': char_b.strip(),
-                'to': char_a.strip(),
-                'pair': f"{char_b.strip()} → {char_a.strip()}",
-                'address': addr_b_to_a.strip()
-            })
-            na_merge_glossary_entry(gl, {
-                'original': f"{char_b.strip()} → {char_a.strip()}",
-                'translation': addr_b_to_a.strip(),
-                'category': 'relationship',
-                'confidence': 1.0,
-                'approved': True
-            })
+def na_save_chapter_summary(slug: str, chapter_id: str, summary_text: str):
+    s_path = os.path.join(na_chapter_dir(slug, chapter_id), 'summary.json')
+    os.makedirs(os.path.dirname(s_path), exist_ok=True)
+    na_save_json(s_path, {
+        'chapter_id': chapter_id,
+        'summary': summary_text.strip(),
+        'generated_at': now_gmt7().isoformat()
+    })
 
-        na_save_memory(slug, memory)
-        return True
-
-    def na_slugify(title: str) -> str:
-        import re
-        s = title.strip().lower()
-        s = re.sub(r'[^\w\s-]', '', s)
-        s = re.sub(r'[\s_-]+', '-', s)
-        return s[:48] or 'novel'
-
-    def na_format_memory_for_prompt(memory: dict) -> str:
-        lines = []
-        if memory.get('characters'):
-            lines.append('=== CHARACTERS ===')
-            for c in memory['characters'][:30]:  # cap to avoid huge prompts
-                hv_str = f" / Hán-Việt: {c['hanviet_name']}" if c.get('hanviet_name') else ""
-                pronoun_str = f" | Đại từ ngôi 3: {c['third_person_pronoun']}" if c.get('third_person_pronoun') else ""
-                aliases = ', '.join(c.get('aliases', []))
-                lines.append(f"- {c.get('name','')}{hv_str} ({c.get('gender','')}){pronoun_str} | Aliases: {aliases} | Speech: {c.get('speech_style','')} | Honorifics: {c.get('honorifics','')}")
-        if memory.get('relationships'):
-            lines.append('\n=== CHARACTER FORMS OF ADDRESS (Xưng hô đối thoại 2 chiều) ===')
-            for r in memory['relationships'][:40]:
-                lines.append(f"- {r.get('pair', '')}: {r.get('address', '')}")
-        if memory.get('glossary'):
-            lines.append('\n=== PROJECT GLOSSARY ===')
-            for g in memory['glossary'][:60]:
-                hv_str = f" (Hán-Việt: {g['hanviet']})" if g.get('hanviet') else ""
-                lines.append(f"- {g.get('original','')} → {g.get('translation','')}{hv_str} [{g.get('category','')}]")
-        return '\n'.join(lines)
-
-    def na_format_clarifications_for_prompt(clarifications: dict) -> str:
-        answers = clarifications.get('answers', {})
-        questions = clarifications.get('questions', [])
-        lines = []
-        for q in questions:
-            qid = q.get('id', '')
-            if qid in answers:
-                ans = answers[qid]
-                chosen = ans.get('custom') or ans.get('choice', '')
-                if not chosen:
-                    continue
-                if "Tự quyết" in str(chosen):
-                    sugg = q.get('suggested', '')
-                    if sugg:
-                        lines.append(f"- [{q.get('category','').upper()}] \"{q.get('original','')}\" → AI tự quyết định linh hoạt theo ngữ cảnh phù hợp nhất (Gợi ý tham khảo: {sugg})")
-                    else:
-                        lines.append(f"- [{q.get('category','').upper()}] \"{q.get('original','')}\" → AI tự quyết định linh hoạt theo ngữ cảnh phù hợp nhất")
-                else:
-                    lines.append(f"- [{q.get('category','').upper()}] \"{q.get('original','')}\" → Use: {chosen}")
-        return '\n'.join(lines) if lines else 'None'
-
-    def na_build_translation_prompt(cfg: dict, memory: dict, prev_summary: str,
-                                     curr_analysis: dict, clarifications: dict,
-                                     prev_chunk_tail: str, chunk_text: str) -> str:
-        target_lang = cfg.get('target_lang', 'Vietnamese')
-        style_guide = cfg.get('style_guide', '')
-        mem_str = na_format_memory_for_prompt(memory)
-        clar_str = na_format_clarifications_for_prompt(clarifications)
-        ch_summary = curr_analysis.get('chapter_summary', '') if curr_analysis else ''
-
-        parts = []
-        if style_guide:
-            parts.append(f"=== STYLE GUIDE ===\n{style_guide}")
-        if prev_summary:
-            parts.append(f"=== PREVIOUS CHAPTER SUMMARY ===\n{prev_summary}")
-        if ch_summary:
-            parts.append(f"=== CURRENT CHAPTER CONTEXT ===\n{ch_summary}")
-        if mem_str:
-            parts.append(f"=== NOVEL MEMORY ===\n{mem_str}")
-        if clar_str and clar_str != 'None':
-            parts.append(f"=== USER DECISIONS (Clarifications) ===\n{clar_str}")
-        if prev_chunk_tail:
-            parts.append(f"=== PREVIOUS CONTEXT (DO NOT RETRANSLATE) ===\n{prev_chunk_tail}")
-        parts.append(f"=== TRANSLATE TO {target_lang.upper()} ===\n{chunk_text}")
-        return '\n\n'.join(parts)
-
-    def na_get_chapter_summary(slug: str, chapter_id: str) -> str:
-        s_path = os.path.join(na_chapter_dir(slug, chapter_id), 'summary.json')
-        s_data = na_load_json(s_path, {})
-        if s_data.get('summary'):
-            return s_data['summary'].strip()
-        a_path = os.path.join(na_chapter_dir(slug, chapter_id), 'analysis.json')
-        a_data = na_load_json(a_path, {})
-        if a_data.get('chapter_summary'):
-            return a_data['chapter_summary'].strip()
+def na_get_prev_chapter_summary(slug: str, chapter_id: str) -> str:
+    chapters = na_list_chapters(slug)
+    if chapter_id not in chapters:
         return ''
+    idx = chapters.index(chapter_id)
+    if idx == 0:
+        return ''
+    prev_ch = chapters[idx - 1]
+    return na_get_chapter_summary(slug, prev_ch)
 
-    def na_save_chapter_summary(slug: str, chapter_id: str, summary_text: str):
-        s_path = os.path.join(na_chapter_dir(slug, chapter_id), 'summary.json')
-        os.makedirs(os.path.dirname(s_path), exist_ok=True)
-        na_save_json(s_path, {
-            'chapter_id': chapter_id,
-            'summary': summary_text.strip(),
-            'generated_at': now_gmt7().isoformat()
-        })
+def na_get_story_summary(slug: str) -> str:
+    p = os.path.join(na_project_dir(slug), 'memory', 'story_summary.json')
+    data = na_load_json(p, {})
+    return data.get('summary', '').strip()
 
-    def na_get_prev_chapter_summary(slug: str, chapter_id: str) -> str:
-        chapters = na_list_chapters(slug)
-        if chapter_id not in chapters:
-            return ''
-        idx = chapters.index(chapter_id)
-        if idx == 0:
-            return ''
-        prev_ch = chapters[idx - 1]
-        return na_get_chapter_summary(slug, prev_ch)
+def na_save_story_summary(slug: str, text: str):
+    p = os.path.join(na_project_dir(slug), 'memory', 'story_summary.json')
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    na_save_json(p, {
+        'slug': slug,
+        'summary': text.strip(),
+        'updated_at': now_gmt7().isoformat()
+    })
 
-    def na_get_story_summary(slug: str) -> str:
-        p = os.path.join(na_project_dir(slug), 'memory', 'story_summary.json')
-        data = na_load_json(p, {})
-        return data.get('summary', '').strip()
+# def na_generate_chapter_summary(slug: str, chapter_id: str, model: str = "gemini-2.5-flash", stat_obj=None) -> str:
+def na_generate_chapter_summary(slug: str, chapter_id: str, model: str = "gemini-3.5-flash-lite", stat_obj=None) -> str:
+    tr_path = os.path.join(na_chapter_dir(slug, chapter_id), 'translation.md')
+    text_content = ""
+    if os.path.exists(tr_path):
+        with open(tr_path, 'r', encoding='utf-8') as f:
+            full_md = f.read()
+        text_content = re.sub(r'^---[\s\S]*?---\s*', '', full_md, count=1).strip()
+    if not text_content:
+        raw_path = os.path.join(na_chapter_dir(slug, chapter_id), 'source.md')
+        if os.path.exists(raw_path):
+            with open(raw_path, 'r', encoding='utf-8') as f:
+                text_content = f.read().strip()
+    if not text_content:
+        raise ValueError(f"Chương {chapter_id} chưa có nội dung để tóm tắt.")
 
-    def na_save_story_summary(slug: str, text: str):
-        p = os.path.join(na_project_dir(slug), 'memory', 'story_summary.json')
-        os.makedirs(os.path.dirname(p), exist_ok=True)
-        na_save_json(p, {
-            'slug': slug,
-            'summary': text.strip(),
-            'updated_at': now_gmt7().isoformat()
-        })
+    meta = na_load_json(os.path.join(na_chapter_dir(slug, chapter_id), 'meta.json'), {})
+    ch_title = meta.get('title') or chapter_id
 
-    # def na_generate_chapter_summary(slug: str, chapter_id: str, model: str = "gemini-2.5-flash", stat_obj=None) -> str:
-    def na_generate_chapter_summary(slug: str, chapter_id: str, model: str = "gemini-3.5-flash-lite", stat_obj=None) -> str:
-        tr_path = os.path.join(na_chapter_dir(slug, chapter_id), 'translation.md')
-        text_content = ""
-        if os.path.exists(tr_path):
-            with open(tr_path, 'r', encoding='utf-8') as f:
-                full_md = f.read()
-            text_content = re.sub(r'^---[\s\S]*?---\s*', '', full_md, count=1).strip()
-        if not text_content:
-            raw_path = os.path.join(na_chapter_dir(slug, chapter_id), 'source.md')
-            if os.path.exists(raw_path):
-                with open(raw_path, 'r', encoding='utf-8') as f:
-                    text_content = f.read().strip()
-        if not text_content:
-            raise ValueError(f"Chương {chapter_id} chưa có nội dung để tóm tắt.")
+    sys_prompt = (
+        "Bạn là biên tập viên tiểu thuyết chuyên nghiệp. Nhiệm vụ của bạn là tóm tắt chương truyện sau bằng Tiếng Việt.\n"
+        "Yêu cầu:\n"
+        "1. Tóm tắt súc tích, mạch lạc (khoảng 150 - 280 từ).\n"
+        "2. Nêu bật các sự kiện và hành động chính diễn ra trong chương.\n"
+        "3. Thể hiện sự phát triển tâm lý, lời thoại quan trọng hoặc biến chuyển quan hệ nhân vật.\n"
+        "4. Nêu tình huống kết chương / điểm thắt (cliffhanger) nếu có.\n"
+        "5. Tuyệt đối không mở đầu bằng các câu sáo rỗng như 'Chương này nói về...', 'Sau đây là tóm tắt...', hãy đi thẳng vào nội dung."
+    )
+    user_prompt = f"=== TIÊU ĐỀ: {ch_title} ===\n\n=== NỘI DUNG CHƯƠNG ===\n{text_content[:15000]}"
+    result = generate_with_retry(
+        model,
+        user_prompt,
+        sys_prompt,
+        status_w=stat_obj,
+        retries=3,
+        temp=0.2,
+        max_output_tokens=600
+    )
+    if result:
+        clean_res = result.strip()
+        na_save_chapter_summary(slug, chapter_id, clean_res)
+        return clean_res
+    raise RuntimeError("AI không phản hồi tóm tắt chương.")
 
-        meta = na_load_json(os.path.join(na_chapter_dir(slug, chapter_id), 'meta.json'), {})
-        ch_title = meta.get('title') or chapter_id
+# def na_generate_story_summary(slug: str, model: str = "gemini-2.5-flash", stat_obj=None) -> str:
+def na_generate_story_summary(slug: str, model: str = "gemini-3.5-flash-lite", stat_obj=None) -> str:
+    cfg = na_load_config(slug)
+    title = cfg.get('title', slug)
+    author = cfg.get('author', '')
+    desc = cfg.get('description', '')
+    mem = na_load_memory(slug)
+    chars = mem.get('characters', [])
+    char_info = []
+    for c in chars[:8]:
+        c_name = c.get('name') or c.get('hanviet_name') or ''
+        c_role = c.get('notes') or c.get('speech_style') or ''
+        if c_name:
+            char_info.append(f"- {c_name}: {c_role}")
 
-        sys_prompt = (
-            "Bạn là biên tập viên tiểu thuyết chuyên nghiệp. Nhiệm vụ của bạn là tóm tắt chương truyện sau bằng Tiếng Việt.\n"
-            "Yêu cầu:\n"
-            "1. Tóm tắt súc tích, mạch lạc (khoảng 150 - 280 từ).\n"
-            "2. Nêu bật các sự kiện và hành động chính diễn ra trong chương.\n"
-            "3. Thể hiện sự phát triển tâm lý, lời thoại quan trọng hoặc biến chuyển quan hệ nhân vật.\n"
-            "4. Nêu tình huống kết chương / điểm thắt (cliffhanger) nếu có.\n"
-            "5. Tuyệt đối không mở đầu bằng các câu sáo rỗng như 'Chương này nói về...', 'Sau đây là tóm tắt...', hãy đi thẳng vào nội dung."
-        )
-        user_prompt = f"=== TIÊU ĐỀ: {ch_title} ===\n\n=== NỘI DUNG CHƯƠNG ===\n{text_content[:15000]}"
-        result = generate_with_retry(
-            model,
-            user_prompt,
-            sys_prompt,
-            status_w=stat_obj,
-            retries=3,
-            temp=0.2,
-            max_output_tokens=600
-        )
-        if result:
-            clean_res = result.strip()
-            na_save_chapter_summary(slug, chapter_id, clean_res)
-            return clean_res
-        raise RuntimeError("AI không phản hồi tóm tắt chương.")
+    chapters = na_list_chapters(slug)
+    ch_summaries = []
+    for ch in chapters:
+        s = na_get_chapter_summary(slug, ch)
+        meta = na_load_json(os.path.join(na_chapter_dir(slug, ch), 'meta.json'), {})
+        ch_title = meta.get('title') or ch
+        if s:
+            ch_summaries.append(f"[{ch_title}]: {s}")
 
-    # def na_generate_story_summary(slug: str, model: str = "gemini-2.5-flash", stat_obj=None) -> str:
-    def na_generate_story_summary(slug: str, model: str = "gemini-3.5-flash-lite", stat_obj=None) -> str:
-        cfg = na_load_config(slug)
-        title = cfg.get('title', slug)
-        author = cfg.get('author', '')
-        desc = cfg.get('description', '')
-        mem = na_load_memory(slug)
-        chars = mem.get('characters', [])
-        char_info = []
-        for c in chars[:8]:
-            c_name = c.get('name') or c.get('hanviet_name') or ''
-            c_role = c.get('notes') or c.get('speech_style') or ''
-            if c_name:
-                char_info.append(f"- {c_name}: {c_role}")
+    if not ch_summaries and not desc:
+        raise ValueError("Chưa có tóm tắt chương hoặc văn án nào để tổng hợp tóm tắt cốt truyện.")
 
-        chapters = na_list_chapters(slug)
-        ch_summaries = []
-        for ch in chapters:
-            s = na_get_chapter_summary(slug, ch)
-            meta = na_load_json(os.path.join(na_chapter_dir(slug, ch), 'meta.json'), {})
-            ch_title = meta.get('title') or ch
-            if s:
-                ch_summaries.append(f"[{ch_title}]: {s}")
+    sys_prompt = (
+        "Bạn là biên tập viên văn học và tiểu thuyết gia xuất sắc. Hãy viết một bản Tóm Tắt Toàn Bộ Cốt Truyện (Story Recap / Overview) "
+        "toàn diện và lôi cuốn cho tác phẩm, chuẩn văn phong tiếng Việt mượt mà.\n"
+        "Cấu trúc bản tóm tắt:\n"
+        "1. Bối cảnh & Tiền đề: Thiết lập thế giới, thân phận nhân vật chính, xung đột mở đầu.\n"
+        "2. Diễn biến cốt truyện chính: Các sự kiện trọng tâm theo dòng thời gian qua các chương đã có.\n"
+        "3. Bước ngoặt & Mối quan hệ: Sự phát triển cảm xúc, liên minh, hoặc mâu thuẫn then chốt giữa các nhân vật.\n"
+        "4. Định hướng tiếp theo: Trạng thái hiện tại của câu chuyện.\n"
+        "Viết liền mạch, chia 3-5 đoạn văn chuẩn, độ dài khoảng 300 - 600 từ. Không thêm lời dẫn rườm rà."
+    )
+    user_prompt = (
+        f"=== THÔNG TIN TRUYỆN: {title} ===\n"
+        f"Tác giả: {author}\n"
+        f"Văn án gốc: {desc}\n\n"
+        f"=== NHÂN VẬT CHÍNH ===\n" + "\n".join(char_info) + "\n\n"
+        f"=== TÓM TẮT CÁC CHƯƠNG ĐÃ DỊCH ===\n" + "\n\n".join(ch_summaries)
+    )
+    result = generate_with_retry(
+        model,
+        user_prompt,
+        sys_prompt,
+        status_w=stat_obj,
+        retries=3,
+        temp=0.3,
+        max_output_tokens=1500
+    )
+    if result:
+        clean_res = result.strip()
+        na_save_story_summary(slug, clean_res)
+        return clean_res
+    raise RuntimeError("AI không phản hồi tóm tắt cốt truyện.")
 
-        if not ch_summaries and not desc:
-            raise ValueError("Chưa có tóm tắt chương hoặc văn án nào để tổng hợp tóm tắt cốt truyện.")
+def na_save_chapter_as_md(slug: str, chapter_id: str, content: str):
+    """Save translated chapter as .md with frontmatter."""
+    cfg = na_load_config(slug)
+    title = f"{cfg.get('title', slug)} — {chapter_id}"
+    md_content = f"---\ntitle: {title}\n---\n\n{content}"
+    out_path = os.path.join(na_chapter_dir(slug, chapter_id), 'translation.md')
+    os.makedirs(os.path.dirname(out_path), exist_ok=True)
+    with open(out_path, 'w', encoding='utf-8') as f:
+        f.write(md_content)
+    return out_path
 
-        sys_prompt = (
-            "Bạn là biên tập viên văn học và tiểu thuyết gia xuất sắc. Hãy viết một bản Tóm Tắt Toàn Bộ Cốt Truyện (Story Recap / Overview) "
-            "toàn diện và lôi cuốn cho tác phẩm, chuẩn văn phong tiếng Việt mượt mà.\n"
-            "Cấu trúc bản tóm tắt:\n"
-            "1. Bối cảnh & Tiền đề: Thiết lập thế giới, thân phận nhân vật chính, xung đột mở đầu.\n"
-            "2. Diễn biến cốt truyện chính: Các sự kiện trọng tâm theo dòng thời gian qua các chương đã có.\n"
-            "3. Bước ngoặt & Mối quan hệ: Sự phát triển cảm xúc, liên minh, hoặc mâu thuẫn then chốt giữa các nhân vật.\n"
-            "4. Định hướng tiếp theo: Trạng thái hiện tại của câu chuyện.\n"
-            "Viết liền mạch, chia 3-5 đoạn văn chuẩn, độ dài khoảng 300 - 600 từ. Không thêm lời dẫn rườm rà."
-        )
-        user_prompt = (
-            f"=== THÔNG TIN TRUYỆN: {title} ===\n"
-            f"Tác giả: {author}\n"
-            f"Văn án gốc: {desc}\n\n"
-            f"=== NHÂN VẬT CHÍNH ===\n" + "\n".join(char_info) + "\n\n"
-            f"=== TÓM TẮT CÁC CHƯƠNG ĐÃ DỊCH ===\n" + "\n\n".join(ch_summaries)
-        )
-        result = generate_with_retry(
-            model,
-            user_prompt,
-            sys_prompt,
-            status_w=stat_obj,
-            retries=3,
-            temp=0.3,
-            max_output_tokens=1500
-        )
-        if result:
-            clean_res = result.strip()
-            na_save_story_summary(slug, clean_res)
-            return clean_res
-        raise RuntimeError("AI không phản hồi tóm tắt cốt truyện.")
-
-    def na_save_chapter_as_md(slug: str, chapter_id: str, content: str):
-        """Save translated chapter as .md with frontmatter."""
-        cfg = na_load_config(slug)
-        title = f"{cfg.get('title', slug)} — {chapter_id}"
-        md_content = f"---\ntitle: {title}\n---\n\n{content}"
-        out_path = os.path.join(na_chapter_dir(slug, chapter_id), 'translation.md')
-        os.makedirs(os.path.dirname(out_path), exist_ok=True)
-        with open(out_path, 'w', encoding='utf-8') as f:
-            f.write(md_content)
-        return out_path
-
-    def na_run_consistency_review_for_chapter(slug: str, chapter_id: str, cfg: dict = None, memory: dict = None, stat_obj=None) -> str:
-        """Run consistency review for a single translated chapter and save review_report.json."""
-        ch_dir = na_chapter_dir(slug, chapter_id)
-        trans_path = os.path.join(ch_dir, 'translation.md')
-        if not os.path.exists(trans_path):
-            return None
-        with open(trans_path, 'r', encoding='utf-8') as _f:
-            raw_trans = _f.read()
-        import re as _re
-        clean_trans = _re.sub(r'^---[\s\S]*?---\s*', '', raw_trans, count=1).strip()
-        if not clean_trans:
-            return None
-
-        if not cfg:
-            cfg = na_load_config(slug)
-        if not memory:
-            memory = na_load_memory(slug)
-
-        style_guide = cfg.get('style_guide', '') if cfg else ''
-        sys_rev = (
-            f"You are a strict literary editor reviewing a {cfg.get('target_lang','Vietnamese')} translation.\n"
-            "Review the translation for:\n"
-            "1. Terminology consistency (same terms translated the same way)\n"
-            "2. Character name consistency\n"
-            "3. Honorific consistency\n"
-            "4. Pronoun consistency (đại từ ngôi 3 và xưng hô đối thoại 2 chiều)\n"
-            "5. Missing or repeated sentences\n"
-            "6. Natural flow and readability\n"
-            "7. Any mistranslations based on the glossary provided\n"
-            "8. Sentence length & punctuation flow: Recommend lengthening choppy sentences into smooth compound sentences. Reduce excessive commas or dashes (-) that break reading flow.\n"
-            "9. Forms of address & age hierarchy: Verify dialogue carefully, especially between younger gong (công) and older shou (thụ). Flag any inverted or inappropriate address.\n"
-            "10. Hostile tone restriction: NEVER allow vulgar 'tao - mày' in hostile dialogue; strictly require refined 'ta - ngươi'.\n"
-            "Output a structured report in Markdown with section headers. List each issue with line reference and suggested fix."
-        )
-        mem_str_rev = na_format_memory_for_prompt(memory)
-        prompt_rev_parts = []
-        if style_guide:
-            prompt_rev_parts.append(f"=== STYLE GUIDE & PROJECT RULES ===\n{style_guide}")
-        prompt_rev_parts.append(f"=== NOVEL MEMORY ===\n{mem_str_rev}")
-        prompt_rev_parts.append(f"=== TRANSLATION TO REVIEW ===\n{clean_trans[:8000]}")
-        prompt_rev = "\n\n".join(prompt_rev_parts)
-
-        review_result = generate_with_retry(
-            # "gemini-2.5-flash", prompt_rev, sys_rev,
-            "gemini-3.5-flash-lite", prompt_rev, sys_rev,
-            stat_obj, retries=8, temp=0.1
-        )
-        if review_result:
-            review_path = os.path.join(ch_dir, 'review_report.json')
-            na_save_json(review_path, {
-                'chapter_id': chapter_id,
-                'reviewed_at': now_gmt7().isoformat(),
-                'report': review_result
-            })
-            return review_result
+def na_run_consistency_review_for_chapter(slug: str, chapter_id: str, cfg: dict = None, memory: dict = None, stat_obj=None) -> str:
+    """Run consistency review for a single translated chapter and save review_report.json."""
+    ch_dir = na_chapter_dir(slug, chapter_id)
+    trans_path = os.path.join(ch_dir, 'translation.md')
+    if not os.path.exists(trans_path):
+        return None
+    with open(trans_path, 'r', encoding='utf-8') as _f:
+        raw_trans = _f.read()
+    import re as _re
+    clean_trans = _re.sub(r'^---[\s\S]*?---\s*', '', raw_trans, count=1).strip()
+    if not clean_trans:
         return None
 
-    def na_apply_review_fixes_for_chapter(slug: str, chapter_id: str, cfg: dict = None, memory: dict = None, stat_obj=None) -> str:
-        """Revise and fix a translated chapter according to its review_report.json."""
-        ch_dir = na_chapter_dir(slug, chapter_id)
-        trans_path = os.path.join(ch_dir, 'translation.md')
+    if not cfg:
+        cfg = na_load_config(slug)
+    if not memory:
+        memory = na_load_memory(slug)
+
+    style_guide = cfg.get('style_guide', '') if cfg else ''
+    sys_rev = (
+        f"You are a strict literary editor reviewing a {cfg.get('target_lang','Vietnamese')} translation.\n"
+        "Review the translation for:\n"
+        "1. Terminology consistency (same terms translated the same way)\n"
+        "2. Character name consistency\n"
+        "3. Honorific consistency\n"
+        "4. Pronoun consistency (đại từ ngôi 3 và xưng hô đối thoại 2 chiều)\n"
+        "5. Missing or repeated sentences\n"
+        "6. Natural flow and readability\n"
+        "7. Any mistranslations based on the glossary provided\n"
+        "8. Sentence length & punctuation flow: Recommend lengthening choppy sentences into smooth compound sentences. Reduce excessive commas or dashes (-) that break reading flow.\n"
+        "9. Forms of address & age hierarchy: Verify dialogue carefully, especially between younger gong (công) and older shou (thụ). Flag any inverted or inappropriate address.\n"
+        "10. Hostile tone restriction: NEVER allow vulgar 'tao - mày' in hostile dialogue; strictly require refined 'ta - ngươi'.\n"
+        "Output a structured report in Markdown with section headers. List each issue with line reference and suggested fix."
+    )
+    mem_str_rev = na_format_memory_for_prompt(memory)
+    prompt_rev_parts = []
+    if style_guide:
+        prompt_rev_parts.append(f"=== STYLE GUIDE & PROJECT RULES ===\n{style_guide}")
+    prompt_rev_parts.append(f"=== NOVEL MEMORY ===\n{mem_str_rev}")
+    prompt_rev_parts.append(f"=== TRANSLATION TO REVIEW ===\n{clean_trans[:8000]}")
+    prompt_rev = "\n\n".join(prompt_rev_parts)
+
+    review_result = generate_with_retry(
+        # "gemini-2.5-flash", prompt_rev, sys_rev,
+        "gemini-3.5-flash-lite", prompt_rev, sys_rev,
+        stat_obj, retries=8, temp=0.1
+    )
+    if review_result:
         review_path = os.path.join(ch_dir, 'review_report.json')
-        if not os.path.exists(trans_path) or not os.path.exists(review_path):
-            return None
+        na_save_json(review_path, {
+            'chapter_id': chapter_id,
+            'reviewed_at': now_gmt7().isoformat(),
+            'report': review_result
+        })
+        return review_result
+    return None
 
-        with open(trans_path, 'r', encoding='utf-8') as _f:
-            raw_trans = _f.read()
-        import re as _re
-        clean_trans = _re.sub(r'^---[\s\S]*?---\s*', '', raw_trans, count=1).strip()
-        if not clean_trans:
-            return None
-
-        review_data = na_load_json(review_path, {})
-        report_text = review_data.get('report', '').strip()
-        if not report_text:
-            return None
-
-        if not cfg:
-            cfg = na_load_config(slug)
-        if not memory:
-            memory = na_load_memory(slug)
-
-        style_guide = cfg.get('style_guide', '') if cfg else ''
-        sys_apply = (
-            f"You are an expert literary copyeditor specializing in {cfg.get('target_lang', 'Vietnamese')} translations.\n"
-            "Your task is to revise and correct a novel translation strictly addressing the issues identified in the Consistency Review Report.\n"
-            "RULES:\n"
-            "1. Correct all terminology inconsistencies, character names, honorifics, pronouns, and mistranslations pointed out in the report.\n"
-            "2. Strictly align with the Novel Memory & Glossary.\n"
-            "3. Maintain natural, fluent prose and keep dialogue and narrative formatting properly separated.\n"
-            "4. Lengthen choppy sentences into fluid, engaging prose. Minimize unnecessary commas and dashes (-) that fragment reading flow.\n"
-            "5. Correct all misaddressed dialogue, respecting younger gong (công) vs older shou (thụ) dynamics. Replace any 'tao - mày' with 'ta - ngươi'.\n"
-            "6. Output ONLY the complete revised translation text. Do NOT include any code block fences (```markdown), intro/outro remarks, or notes."
-        )
-        mem_rev_str = na_format_memory_for_prompt(memory)
-        prompt_apply_parts = []
-        if style_guide:
-            prompt_apply_parts.append(f"=== STYLE GUIDE & PROJECT RULES ===\n{style_guide}")
-        prompt_apply_parts.append(f"=== NOVEL MEMORY & GLOSSARY ===\n{mem_rev_str}")
-        prompt_apply_parts.append(f"=== CONSISTENCY REVIEW REPORT ===\n{report_text}")
-        prompt_apply_parts.append(f"=== BẢN DỊCH HIỆN TẠI CẦN CHỈNH SỬA ===\n{clean_trans}")
-        prompt_apply = "\n\n".join(prompt_apply_parts)
-
-        revised_text = generate_with_retry(
-            # "gemini-2.5-flash", prompt_apply, sys_apply,
-            "gemini-3.5-flash-lite", prompt_apply, sys_apply,
-            stat_obj, retries=8, temp=0.2
-        )
-        if revised_text:
-            revised_text = _re.sub(r'^```(?:markdown)?\s*', '', revised_text.strip(), flags=_re.IGNORECASE)
-            revised_text = _re.sub(r'\s*```$', '', revised_text).strip()
-            na_save_chapter_as_md(slug, chapter_id, revised_text)
-
-            fix_note = f"\n\n> 🛠️ **Đã tự động sửa bản dịch theo Review này vào lúc {now_gmt7().strftime('%H:%M:%S %d/%m/%Y')}.**"
-            updated_report = report_text + fix_note
-            review_data['report'] = updated_report
-            review_data['applied_at'] = now_gmt7().isoformat()
-            na_save_json(review_path, review_data)
-            return revised_text
+def na_apply_review_fixes_for_chapter(slug: str, chapter_id: str, cfg: dict = None, memory: dict = None, stat_obj=None) -> str:
+    """Revise and fix a translated chapter according to its review_report.json."""
+    ch_dir = na_chapter_dir(slug, chapter_id)
+    trans_path = os.path.join(ch_dir, 'translation.md')
+    review_path = os.path.join(ch_dir, 'review_report.json')
+    if not os.path.exists(trans_path) or not os.path.exists(review_path):
         return None
 
-    def na_save_chapter(slug: str, chapter_id: str, title_str: str, raw_text: str, chunk_sz: int = 20) -> dict:
-        """Save raw chapter and split into chunk files."""
-        ch_dir = na_chapter_dir(slug, chapter_id)
-        chunks_dir = os.path.join(ch_dir, 'chunks')
-        os.makedirs(chunks_dir, exist_ok=True)
+    with open(trans_path, 'r', encoding='utf-8') as _f:
+        raw_trans = _f.read()
+    import re as _re
+    clean_trans = _re.sub(r'^---[\s\S]*?---\s*', '', raw_trans, count=1).strip()
+    if not clean_trans:
+        return None
 
-        paras = [p.strip() for p in raw_text.split('\n') if p.strip()]
-        n_chunks = (len(paras) + chunk_sz - 1) // chunk_sz if paras else 1
+    review_data = na_load_json(review_path, {})
+    report_text = review_data.get('report', '').strip()
+    if not report_text:
+        return None
 
-        source_md = f"---\ntitle: {title_str}\n---\n\n{raw_text}"
-        with open(os.path.join(ch_dir, 'source.md'), 'w', encoding='utf-8') as _f:
-            _f.write(source_md)
+    if not cfg:
+        cfg = na_load_config(slug)
+    if not memory:
+        memory = na_load_memory(slug)
 
-        for ci in range(n_chunks):
-            s, e = ci * chunk_sz, (ci + 1) * chunk_sz
-            chunk_text = '\n'.join(paras[s:e])
-            with open(os.path.join(chunks_dir, f'chunk_{ci+1:03d}.md'), 'w', encoding='utf-8') as _f:
-                _f.write(f"---\ntitle: {title_str} — Chunk {ci+1}/{n_chunks}\n---\n\n{chunk_text}")
+    style_guide = cfg.get('style_guide', '') if cfg else ''
+    sys_apply = (
+        f"You are an expert literary copyeditor specializing in {cfg.get('target_lang', 'Vietnamese')} translations.\n"
+        "Your task is to revise and correct a novel translation strictly addressing the issues identified in the Consistency Review Report.\n"
+        "RULES:\n"
+        "1. Correct all terminology inconsistencies, character names, honorifics, pronouns, and mistranslations pointed out in the report.\n"
+        "2. Strictly align with the Novel Memory & Glossary.\n"
+        "3. Maintain natural, fluent prose and keep dialogue and narrative formatting properly separated.\n"
+        "4. Lengthen choppy sentences into fluid, engaging prose. Minimize unnecessary commas and dashes (-) that fragment reading flow.\n"
+        "5. Correct all misaddressed dialogue, respecting younger gong (công) vs older shou (thụ) dynamics. Replace any 'tao - mày' with 'ta - ngươi'.\n"
+        "6. Output ONLY the complete revised translation text. Do NOT include any code block fences (```markdown), intro/outro remarks, or notes."
+    )
+    mem_rev_str = na_format_memory_for_prompt(memory)
+    prompt_apply_parts = []
+    if style_guide:
+        prompt_apply_parts.append(f"=== STYLE GUIDE & PROJECT RULES ===\n{style_guide}")
+    prompt_apply_parts.append(f"=== NOVEL MEMORY & GLOSSARY ===\n{mem_rev_str}")
+    prompt_apply_parts.append(f"=== CONSISTENCY REVIEW REPORT ===\n{report_text}")
+    prompt_apply_parts.append(f"=== BẢN DỊCH HIỆN TẠI CẦN CHỈNH SỬA ===\n{clean_trans}")
+    prompt_apply = "\n\n".join(prompt_apply_parts)
 
-        meta = {
-            'chapter_id': chapter_id,
-            'title': title_str,
-            'imported_at': now_gmt7().isoformat(),
-            'n_paragraphs': len(paras),
-            'n_chunks': n_chunks,
-            'chunk_size': chunk_sz,
-        }
-        na_save_json(os.path.join(ch_dir, 'meta.json'), meta)
-        return meta
+    revised_text = generate_with_retry(
+        # "gemini-2.5-flash", prompt_apply, sys_apply,
+        "gemini-3.5-flash-lite", prompt_apply, sys_apply,
+        stat_obj, retries=8, temp=0.2
+    )
+    if revised_text:
+        revised_text = _re.sub(r'^```(?:markdown)?\s*', '', revised_text.strip(), flags=_re.IGNORECASE)
+        revised_text = _re.sub(r'\s*```$', '', revised_text).strip()
+        na_save_chapter_as_md(slug, chapter_id, revised_text)
 
-    def na_safe_parse_json(text: str):
-        """Robustly parse JSON output from AI model with automatic repairs."""
-        if not text or not text.strip():
-            return {}
+        fix_note = f"\n\n> 🛠️ **Đã tự động sửa bản dịch theo Review này vào lúc {now_gmt7().strftime('%H:%M:%S %d/%m/%Y')}.**"
+        updated_report = report_text + fix_note
+        review_data['report'] = updated_report
+        review_data['applied_at'] = now_gmt7().isoformat()
+        na_save_json(review_path, review_data)
+        return revised_text
+    return None
 
-        import re as _re
+def na_save_chapter(slug: str, chapter_id: str, title_str: str, raw_text: str, chunk_sz: int = 20) -> dict:
+    """Save raw chapter and split into chunk files."""
+    ch_dir = na_chapter_dir(slug, chapter_id)
+    chunks_dir = os.path.join(ch_dir, 'chunks')
+    os.makedirs(chunks_dir, exist_ok=True)
 
-        # 1. Extract markdown code block if present
-        match = _re.search(r'```(?:json)?\s*([\s\S]*?)```', text, _re.IGNORECASE)
-        cleaned = match.group(1).strip() if match else text.strip()
+    paras = [p.strip() for p in raw_text.split('\n') if p.strip()]
+    n_chunks = (len(paras) + chunk_sz - 1) // chunk_sz if paras else 1
 
-        if not (cleaned.startswith('{') or cleaned.startswith('[')):
-            m_obj = _re.search(r'(\{[\s\S]*\}|\[[\s\S]*\])', cleaned)
-            if m_obj:
-                cleaned = m_obj.group(1).strip()
+    source_md = f"---\ntitle: {title_str}\n---\n\n{raw_text}"
+    with open(os.path.join(ch_dir, 'source.md'), 'w', encoding='utf-8') as _f:
+        _f.write(source_md)
 
-        # 2. Try standard json.loads
-        try:
-            return json.loads(cleaned)
-        except Exception:
-            pass
+    for ci in range(n_chunks):
+        s, e = ci * chunk_sz, (ci + 1) * chunk_sz
+        chunk_text = '\n'.join(paras[s:e])
+        with open(os.path.join(chunks_dir, f'chunk_{ci+1:03d}.md'), 'w', encoding='utf-8') as _f:
+            _f.write(f"---\ntitle: {title_str} — Chunk {ci+1}/{n_chunks}\n---\n\n{chunk_text}")
 
-        # 3. Try json_repair library
-        try:
-            import json_repair
-            repaired = json_repair.repair_json(cleaned, return_objects=True)
-            if isinstance(repaired, (dict, list)):
-                return repaired
-        except Exception:
-            pass
+    meta = {
+        'chapter_id': chapter_id,
+        'title': title_str,
+        'imported_at': now_gmt7().isoformat(),
+        'n_paragraphs': len(paras),
+        'n_chunks': n_chunks,
+        'chunk_size': chunk_sz,
+    }
+    na_save_json(os.path.join(ch_dir, 'meta.json'), meta)
+    return meta
 
-        # 4. Fallback trailing comma cleanup
-        cleaned_trailing = _re.sub(r',\s*([}\]])', r'\1', cleaned)
-        return json.loads(cleaned_trailing)
+def na_safe_parse_json(text: str):
+    """Robustly parse JSON output from AI model with automatic repairs."""
+    if not text or not text.strip():
+        return {}
 
-    # =================== TAB 11 RENDERING ===================
+    import re as _re
+
+    # 1. Extract markdown code block if present
+    match = _re.search(r'```(?:json)?\s*([\s\S]*?)```', text, _re.IGNORECASE)
+    cleaned = match.group(1).strip() if match else text.strip()
+
+    if not (cleaned.startswith('{') or cleaned.startswith('[')):
+        m_obj = _re.search(r'(\{[\s\S]*\}|\[[\s\S]*\])', cleaned)
+        if m_obj:
+            cleaned = m_obj.group(1).strip()
+
+    # 2. Try standard json.loads
+    try:
+        return json.loads(cleaned)
+    except Exception:
+        pass
+
+    # 3. Try json_repair library
+    try:
+        import json_repair
+        repaired = json_repair.repair_json(cleaned, return_objects=True)
+        if isinstance(repaired, (dict, list)):
+            return repaired
+    except Exception:
+        pass
+
+    # 4. Fallback trailing comma cleanup
+    cleaned_trailing = _re.sub(r',\s*([}\]])', r'\1', cleaned)
+    return json.loads(cleaned_trailing)
+
+# =================== TAB 11 RENDERING ===================
 if tabs.is_active(11):
     with tabs[11]:
         if not client:
@@ -5275,10 +5139,9 @@ if tabs.is_active(11):
             st.stop()
 
         st.markdown("""
-        <div style='background:linear-gradient(135deg,#0D9488 0%,#0B7A70 100%);
-             border:1px solid #D1CFC7;border-radius:12px;padding:1.2rem 1.6rem;margin-bottom:1rem;color:#ffffff'>
-          <h2 style='margin:0;color:#ffffff;font-size:1.5rem'>🤖 Novel Agent</h2>
-          <p style='margin:0.3rem 0 0;color:rgba(255,255,255,0.85);font-size:0.9rem'>
+        <div style='margin-bottom:0.75rem;'>
+          <h2 style='margin:0;color:#2D2A26;font-family:"Merriweather",Georgia,serif;font-size:1.55rem;font-weight:700;'>Thư Viện & Studio Dịch Thuật</h2>
+          <p style='margin:0.2rem 0 0;color:#6E675F;font-size:0.88rem;'>
             AI dịch tiểu thuyết — Ghi nhớ dài hạn · Human-in-the-loop · Nhất quán xuyên suốt
           </p>
         </div>
@@ -5330,20 +5193,31 @@ if tabs.is_active(11):
             total_trans_cnt = sum(p['n_translated'] for p in active_summaries)
             total_authors_cnt = len(unique_authors)
 
-            # --- TOP METRIC BANNER (5 METRICS) ---
-            col_m1, col_m2, col_m3, col_m4, col_m5 = st.columns(5)
-            with col_m1:
-                st.metric("Đang Theo Dõi", f"{total_active_cnt} truyện", help="Các tiểu thuyết đang dịch / hoạt động trong thư viện")
-            with col_m2:
-                st.metric("Đã Đọc Xong", f"{total_completed_cnt} bộ", help="Những bộ đã đọc xong (ẩn khỏi giao diện chính, giữ 100% file trong src)")
-            with col_m3:
-                st.metric("Drop List", f"{total_dropped_cnt} bộ", help="Những bộ đã ngừng theo dõi (ẩn khỏi giao diện chính, giữ 100% file trong src)")
-            with col_m4:
-                st.metric("Chương Đã Dịch", f"{total_trans_cnt} / {total_chapters_cnt}", f"{int(total_trans_cnt/total_chapters_cnt*100)}%" if total_chapters_cnt > 0 else "0%")
-            with col_m5:
-                curr_act = st.session_state.get('na_project')
-                curr_title = next((p['title'] for p in all_summaries if p['slug'] == curr_act), 'Chưa chọn')
-                st.metric("Dự Án Đang Mở", curr_title[:16] + ('...' if len(curr_title) > 16 else ''))
+            # --- TOP KPI STRIP (Warm Editorial Studio) ---
+            _pct_all = int(total_trans_cnt / total_chapters_cnt * 100) if total_chapters_cnt > 0 else 0
+            _kr_cnt = sum(1 for _p in active_summaries if 'korean' in _p.get('source_lang', '').lower())
+            _cn_cnt = sum(1 for _p in active_summaries if 'chinese' in _p.get('source_lang', '').lower())
+            curr_act = st.session_state.get('na_project')
+            curr_title = next((p['title'] for p in all_summaries if p['slug'] == curr_act), 'Chưa chọn')
+            st.markdown(f"""
+            <div class="wes-kpi-grid">
+              <div class="wes-kpi-card">
+                <div class="wes-kpi-label">📖 Chương Đã Dịch</div>
+                <div class="wes-kpi-val">{total_trans_cnt:,} <span style="font-size:0.95rem;font-weight:500;color:#6E675F;">/ {total_chapters_cnt:,}</span></div>
+                <span class="wes-pill wes-pill-teal">{_pct_all}% hoàn thành</span>
+              </div>
+              <div class="wes-kpi-card">
+                <div class="wes-kpi-label">📚 Dự Án Đang Theo Dõi</div>
+                <div class="wes-kpi-val">{total_active_cnt}</div>
+                <span class="wes-pill wes-pill-amber">{_kr_cnt} KR · {_cn_cnt} CN · {total_completed_cnt} Xong</span>
+              </div>
+              <div class="wes-kpi-card">
+                <div class="wes-kpi-label">🎯 Studio Đang Mở</div>
+                <div class="wes-kpi-val" style="font-size:1.15rem;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">{html_lib.escape(curr_title)}</div>
+                <span class="wes-pill wes-pill-neutral">{total_dropped_cnt} Drop · {total_authors_cnt} Tác giả</span>
+              </div>
+            </div>
+            """, unsafe_allow_html=True)
 
             # --- EXPANDER TẠO PROJECT MỚI ---
             with st.expander("➕ Tạo Project Tiểu Thuyết Mới (Nhấn để mở form)", expanded=False):
@@ -5647,100 +5521,95 @@ if tabs.is_active(11):
                                     st.warning("Dự án chưa có chương dịch để xuất EPUB")
 
                 else:
-                    # Grid Shelf View (Modern Cards)
-                    # Render 2 cards per row
-                    for row_idx in range(0, len(filtered), 2):
-                        cols = st.columns(2)
-                        for col_idx in range(2):
+                    # Grid Shelf View (Warm Editorial Studio 2:3 Magazine Cards)
+                    for row_idx in range(0, len(filtered), 3):
+                        cols = st.columns(3)
+                        for col_idx in range(3):
                             item_idx = row_idx + col_idx
                             if item_idx < len(filtered):
                                 p = filtered[item_idx]
                                 with cols[col_idx]:
                                     is_active = (st.session_state.get('na_project') == p['slug'])
-                                    card_border = "#0D9488" if is_active else "#E5E7EB"
-                                    card_bg = "rgba(13, 148, 136, 0.05)" if is_active else "#FFFFFF"
+                                    card_border = "#0D9488" if is_active else "rgba(45,42,38,0.10)"
                                     if cur_lib_tab == 'completed':
-                                        badge_top = "<span style='background:#10B981;color:#ffffff;padding:2px 8px;border-radius:12px;font-size:0.75rem;font-weight:600;'>ĐÃ ĐỌC XONG</span>"
+                                        badge_top = "<span class='wes-book-status-badge' style='color:#0D9488;'>✓ Đã xong</span>"
                                     elif cur_lib_tab == 'dropped':
-                                        badge_top = "<span style='background:#64748B;color:#ffffff;padding:2px 8px;border-radius:12px;font-size:0.75rem;font-weight:600;'>ĐÃ DROP</span>"
+                                        badge_top = "<span class='wes-book-status-badge' style='color:#6E675F;'>Drop</span>"
                                     else:
-                                        badge_top = "<span style='background:#0D9488;color:#ffffff;padding:2px 8px;border-radius:12px;font-size:0.75rem;font-weight:600;'>ĐANG CHỌN</span>" if is_active else ""
-                                    
-                                    # Progress color
+                                        badge_top = "<span class='wes-book-status-badge' style='color:#0D9488;'>● Đang mở</span>" if is_active else ""
+
                                     prog_pct = p['progress_pct']
-                                    prog_bar_color = "#0D9488" if prog_pct >= 80 else ("#F59E0B" if prog_pct >= 40 else "#6B7280")
-                                    
-                                    desc_snip = (p['description'][:110] + '...') if p['description'] else "Chưa có văn án giới thiệu..."
-                                    
-                                    # Language badge clean
+                                    prog_bar_color = "#0D9488" if prog_pct >= 50 else "#A6701E"
+
                                     src_l = p['source_lang']
                                     if 'chinese' in src_l.lower():
-                                        lang_badge = "🇨🇳 CN → VI"
+                                        lang_code = "CN"
+                                        lang_cls = "wes-book-lang-badge wes-book-lang-cn"
                                     elif 'korean' in src_l.lower():
-                                        lang_badge = "🇰🇷 KR → VI"
+                                        lang_code = "KR"
+                                        lang_cls = "wes-book-lang-badge"
                                     elif 'japanese' in src_l.lower():
-                                        lang_badge = "🇯🇵 JA → VI"
+                                        lang_code = "JA"
+                                        lang_cls = "wes-book-lang-badge"
                                     elif 'english' in src_l.lower():
-                                        lang_badge = "🇬🇧 EN → VI"
+                                        lang_code = "EN"
+                                        lang_cls = "wes-book-lang-badge"
                                     else:
-                                        lang_badge = f"{src_l} → VI"
+                                        lang_code = (src_l[:2] or "VN").upper()
+                                        lang_cls = "wes-book-lang-badge"
 
                                     drop_reason_html = ""
                                     if cur_lib_tab == 'dropped':
                                         d_reason = p.get('drop_reason', '').strip()
                                         if d_reason:
-                                            drop_reason_html = f"<div style='margin-bottom:8px;padding:6px 10px;background:#FFF1F2;color:#BE123C;border-radius:6px;font-size:0.8rem;border:1px solid #FECDD3;'>💭 <b>Lý do drop:</b> {d_reason}</div>"
-                                        else:
-                                            drop_reason_html = "<div style='margin-bottom:8px;padding:4px 8px;background:#F1F5F9;color:#64748B;border-radius:6px;font-size:0.78rem;font-style:italic;'>💭 Chưa ghi lý do drop</div>"
+                                            drop_reason_html = f"<div style='margin-top:4px;padding:4px 8px;background:#FFF1F2;color:#BE123C;border-radius:6px;font-size:0.74rem;border:1px solid #FECDD3;'>💭 {html_lib.escape(d_reason)}</div>"
 
-                                    cover_thumb_html = ""
                                     c_url = p.get('cover_url') or ''
+                                    if 'jjwxc.net' in c_url.lower():
+                                        c_url = ''
                                     if not c_url:
                                         p_dir = na_project_dir(p['slug'])
                                         for ext in ['jpg', 'jpeg', 'png', 'webp']:
                                             loc_c = os.path.join(p_dir, f'cover.{ext}')
                                             if os.path.exists(loc_c):
-                                                c_url = loc_c
+                                                try:
+                                                    with open(loc_c, 'rb') as _cf:
+                                                        _b64 = base64.b64encode(_cf.read()).decode('ascii')
+                                                    _mime = 'image/png' if ext == 'png' else ('image/webp' if ext == 'webp' else 'image/jpeg')
+                                                    c_url = f"data:{_mime};base64,{_b64}"
+                                                except Exception:
+                                                    c_url = ''
                                                 break
+
+                                    safe_title = html_lib.escape(p['title'])
+                                    safe_author = html_lib.escape(p['author'])
+                                    fallback_cover = (
+                                        "<div style='position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:1rem;text-align:center;"
+                                        "background:linear-gradient(155deg,#EFECE6 0%,#E3DDD1 100%);'>"
+                                        f"<div style='font-family:\"Merriweather\",Georgia,serif;font-weight:700;font-size:0.92rem;color:#2D2A26;line-height:1.4;'>{safe_title}</div>"
+                                        f"<div style='margin-top:6px;font-size:0.72rem;color:#6E675F;'>{safe_author}</div>"
+                                        "</div>"
+                                    )
                                     if c_url:
-                                        cover_thumb_html = (
-                                            f"<div style='flex-shrink:0;width:72px;height:102px;border-radius:6px;overflow:hidden;box-shadow:0 2px 6px rgba(0,0,0,0.12);margin-right:12px;border:1px solid #E2E8F0;background:#F8FAFC;'>"
-                                            f"<img src='{c_url}' style='width:100%;height:100%;object-fit:cover;' />"
-                                            f"</div>"
-                                        )
+                                        cover_inner = f"{fallback_cover}<img src='{c_url}' alt='{safe_title}' style='position:relative;z-index:1;' />"
+                                    else:
+                                        cover_inner = fallback_cover
 
                                     card_html = (
-                                        f"<div style='border:1px solid {card_border};border-radius:12px;padding:1.1rem 1.25rem;margin-bottom:0.8rem;background:{card_bg};box-shadow:0 1px 3px rgba(0,0,0,0.03);min-height:175px;display:flex;flex-direction:column;justify-content:space-between;'>"
-                                        f"<div>"
-                                        f"<div style='display:flex;align-items:flex-start;'>"
-                                        f"{cover_thumb_html}"
-                                        f"<div style='flex-grow:1;min-width:0;'>"
-                                        f"<div style='display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin-bottom:4px;'>"
-                                        f"<div style='font-size:1.05rem;font-weight:700;color:#1E293B;line-height:1.35;'>{p['title']}</div>"
-                                        f"<div style='display:flex;align-items:center;gap:6px;'>{badge_top}<span style='background:#F1F5F9;color:#475569;padding:2px 8px;border-radius:6px;font-size:0.74rem;font-weight:600;white-space:nowrap;'>{lang_badge}</span></div>"
-                                        f"</div>"
-                                        f"<div style='font-size:0.83rem;color:#64748B;margin-bottom:6px;'>✍️ <b>Tác giả:</b> <span style='color:#0D9488;font-weight:600;'>{p['author']}</span></div>"
+                                        f"<div class='wes-book-card' style='border-color:{card_border};'>"
+                                        f"<div class='wes-book-cover-wrap'>{cover_inner}{badge_top}<span class='{lang_cls}'>{lang_code}</span></div>"
+                                        f"<div class='wes-book-prog-track'><div style='width:{prog_pct}%;background:{prog_bar_color};height:100%;border-radius:999px;'></div></div>"
+                                        f"<div class='wes-book-title' title='{safe_title}'>{safe_title}</div>"
+                                        f"<div class='wes-book-meta'><span>Ch. <b>{p['n_translated']}</b> / {p['n_chapters']}</span><span style='font-weight:700;color:{prog_bar_color};'>{prog_pct}%</span></div>"
+                                        f"<div style='font-size:0.73rem;color:#6E675F;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;'>✍️ {safe_author}</div>"
                                         f"{drop_reason_html}"
-                                        f"<div style='font-size:0.83rem;color:#475569;line-height:1.45;margin-bottom:8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;'>{desc_snip}</div>"
-                                        f"</div>"
-                                        f"</div>"
-                                        f"</div>"
-                                        f"<div>"
-                                        f"<div style='display:flex;justify-content:space-between;font-size:0.78rem;color:#64748B;margin-bottom:4px;margin-top:6px;'>"
-                                        f"<span>Tiến độ dịch: <b>{p['n_translated']} / {p['n_chapters']}</b> chương</span>"
-                                        f"<span><span style='color:#94A3B8;font-size:0.74rem;margin-right:8px;'>🕒 {p.get('last_updated', '')}</span><span style='font-weight:700;color:{prog_bar_color};'>{prog_pct}%</span></span>"
-                                        f"</div>"
-                                        f"<div style='width:100%;background:#F1F5F9;border-radius:4px;height:4px;overflow:hidden;'>"
-                                        f"<div style='width:{prog_pct}%;background:{prog_bar_color};height:100%;border-radius:4px;'></div>"
-                                        f"</div>"
-                                        f"</div>"
                                         f"</div>"
                                     )
                                     st.markdown(card_html, unsafe_allow_html=True)
                                     
                                     # Card Actions
                                     if cur_lib_tab == 'completed':
-                                        c_btn1, c_btn_va, c_btn2, c_btn3, c_btn4 = st.columns([1.8, 1.8, 2.6, 1.8, 0.9])
+                                        c_btn1, c_btn_va, c_btn3, c_btn4 = st.columns([1.6, 1.5, 1.5, 0.8])
                                         with c_btn1:
                                             if st.button("🔄 Đọc Lại", key=f"na_reopen_grid_{p['slug']}", type="primary", help="Khôi phục lại vào Thư viện chính đang theo dõi", use_container_width=True):
                                                 na_set_project_completed(p['slug'], False)
@@ -5748,8 +5617,6 @@ if tabs.is_active(11):
                                         with c_btn_va:
                                             if st.button("📖 Văn Án", key=f"na_va_grid_comp_{p['slug']}", help="Xem toàn bộ văn án giới thiệu của truyện", use_container_width=True):
                                                 na_show_synopsis_dialog(p)
-                                        with c_btn2:
-                                            na_render_bookshelf_epub_widget(p, key_suffix="comp")
                                         with c_btn3:
                                             if st.button("🔍 Tác giả", key=f"na_auth_filter_card_{p['slug']}", help=f"Lọc các truyện của tác giả {p['author']}", use_container_width=True):
                                                 matching_opt = next((opt for opt in author_options if opt.startswith(p['author'])), None)
@@ -5759,9 +5626,10 @@ if tabs.is_active(11):
                                         with c_btn4:
                                             if st.button("🗑️", key=f"na_del_grid_{p['slug']}", help="Xóa vĩnh viễn dự án này khỏi ổ cứng", use_container_width=True):
                                                 st.session_state[f'na_del_confirm_{p["slug"]}'] = True
+                                        na_render_bookshelf_epub_widget(p, key_suffix="comp")
 
                                     elif cur_lib_tab == 'dropped':
-                                        c_btn1, c_btn_va, c_btn2, c_btn3, c_btn4 = st.columns([1.8, 1.8, 2.6, 1.8, 0.9])
+                                        c_btn1, c_btn_va, c_btn3, c_btn4 = st.columns([1.6, 1.5, 1.5, 0.8])
                                         with c_btn1:
                                             if st.button("🔄 Khôi Phục", key=f"na_rest_grid_{p['slug']}", type="primary", help="Khôi phục lại vào Thư viện chính đang theo dõi", use_container_width=True):
                                                 na_set_project_dropped(p['slug'], False)
@@ -5769,8 +5637,6 @@ if tabs.is_active(11):
                                         with c_btn_va:
                                             if st.button("📖 Văn Án", key=f"na_va_grid_drop_{p['slug']}", help="Xem toàn bộ văn án giới thiệu của truyện", use_container_width=True):
                                                 na_show_synopsis_dialog(p)
-                                        with c_btn2:
-                                            na_render_bookshelf_epub_widget(p, key_suffix="comp")
                                         with c_btn3:
                                             if st.button("🔍 Tác giả", key=f"na_auth_filter_card_{p['slug']}", help=f"Lọc các truyện của tác giả {p['author']}", use_container_width=True):
                                                 matching_opt = next((opt for opt in author_options if opt.startswith(p['author'])), None)
@@ -5780,6 +5646,7 @@ if tabs.is_active(11):
                                         with c_btn4:
                                             if st.button("🗑️", key=f"na_del_grid_{p['slug']}", help="Xóa vĩnh viễn dự án này khỏi ổ cứng", use_container_width=True):
                                                 st.session_state[f'na_del_confirm_{p["slug"]}'] = True
+                                        na_render_bookshelf_epub_widget(p, key_suffix="drop")
 
                                         with st.expander("💭 Ghi chú / Đổi lý do drop", expanded=False):
                                             dr_input = st.text_input("Lý do drop:", value=p.get('drop_reason', ''), key=f"na_dr_in_{p['slug']}")
@@ -5805,8 +5672,8 @@ if tabs.is_active(11):
                                                 st.rerun()
 
                                     else:
-                                        # Active Projects: Row 1 (Mở, Văn Án, EPUB) + Row 2 (Tác giả, Đọc Xong, Drop, Xóa)
-                                        c_top1, c_top_va, c_top2 = st.columns([1.8, 1.8, 2.6])
+                                        # Active Projects: Row 1 (Mở, Văn Án) + Row 2 (Tác giả, Đọc Xong, Drop, Xóa) + Row 3 (EPUB full-width)
+                                        c_top1, c_top_va = st.columns([1, 1])
                                         with c_top1:
                                             if not is_active:
                                                 if st.button("✅ Mở", key=f"na_open_grid_{p['slug']}", type="primary", use_container_width=True):
@@ -5817,10 +5684,8 @@ if tabs.is_active(11):
                                         with c_top_va:
                                             if st.button("📖 Văn Án", key=f"na_va_grid_act_{p['slug']}", help="Xem toàn bộ văn án giới thiệu của truyện", use_container_width=True):
                                                 na_show_synopsis_dialog(p)
-                                        with c_top2:
-                                            na_render_bookshelf_epub_widget(p, key_suffix="act")
 
-                                        c_sub1, c_sub2, c_sub3, c_sub4 = st.columns([2, 3, 2, 1])
+                                        c_sub1, c_sub2 = st.columns(2)
                                         with c_sub1:
                                             if st.button("🔍 Tác giả", key=f"na_auth_filter_card_{p['slug']}", help=f"Lọc các truyện của tác giả {p['author']}", use_container_width=True):
                                                 matching_opt = next((opt for opt in author_options if opt.startswith(p['author'])), None)
@@ -5828,11 +5693,12 @@ if tabs.is_active(11):
                                                     st.session_state['na_filter_author'] = matching_opt
                                                     st.rerun()
                                         with c_sub2:
-                                            if st.button("✨ Đọc Xong", key=f"na_done_btn_{p['slug']}", help="Đánh dấu đã đọc xong (chuyển ngay vào Đã Đọc Xong, giữ nguyên file src)", use_container_width=True):
+                                            if st.button("✨ Xong", key=f"na_done_btn_{p['slug']}", help="Đánh dấu đã đọc xong (chuyển ngay vào Đã Đọc Xong, giữ nguyên file src)", use_container_width=True):
                                                 na_set_project_completed(p['slug'], True)
                                                 if st.session_state.get('na_project') == p['slug']:
                                                     del st.session_state['na_project']
                                                 st.rerun()
+                                        c_sub3, c_sub4 = st.columns(2)
                                         with c_sub3:
                                             if st.button("📦 Drop", key=f"na_drop_btn_{p['slug']}", help="Chuyển ngay vào Drop List (ẩn khỏi giao diện chính, giữ nguyên file src)", use_container_width=True):
                                                 na_set_project_dropped(p['slug'], True)
@@ -5840,8 +5706,9 @@ if tabs.is_active(11):
                                                     del st.session_state['na_project']
                                                 st.rerun()
                                         with c_sub4:
-                                            if st.button("🗑️", key=f"na_del_grid_{p['slug']}", help="Xóa dự án này khỏi ổ cứng", use_container_width=True):
+                                            if st.button("🗑️ Xóa", key=f"na_del_grid_{p['slug']}", help="Xóa dự án này khỏi ổ cứng", use_container_width=True):
                                                 st.session_state[f'na_del_confirm_{p["slug"]}'] = True
+                                        na_render_bookshelf_epub_widget(p, key_suffix="act")
 
                                     if st.session_state.get(f'na_del_confirm_{p["slug"]}'):
                                         st.warning(f"Xóa vĩnh viễn dự án **{p['title']}**? Thao tác này không thể hoàn tác!")
@@ -9682,15 +9549,12 @@ if tabs.is_active(12):
             _audio_imports_ok = False
             _audio_import_err = str(_e)
 
-        st.markdown("""
-        <div style='background:linear-gradient(135deg,#1a1a2e 0%,#16213e 60%,#0f3460 100%);
-             border-radius:14px;padding:1.4rem 1.8rem;margin-bottom:1.2rem;color:#fff'>
-          <h2 style='margin:0;font-size:1.6rem'>🎧 Audio Converter</h2>
-          <p style='margin:0.3rem 0 0;color:rgba(255,255,255,0.75);font-size:0.9rem'>
-            Crawl story chapters → Google Cloud TTS → Cloudflare R2 → Stream anywhere
-          </p>
-        </div>
-        """, unsafe_allow_html=True)
+        render_editorial_page_header(
+            "🎧 Audio Converter & EPUB Studio",
+            "Crawl chương truyện → Google Cloud TTS → Cloudflare R2 → Nghe mọi lúc & đóng gói Ebook .EPUB.",
+            badge="● Audio Studio",
+            badge_tone="teal",
+        )
 
         if not _audio_imports_ok:
             st.error(f"❌ Không load được module Audio: `{_audio_import_err}`")
@@ -10460,15 +10324,11 @@ if tabs.is_active(12):
         # ║  SUB-TAB 1 – CRAWL & EXPORT EPUB                           ║
         # ╚══════════════════════════════════════════════════════════════╝
         with aud_sub[1]:
-            st.markdown("""
-            <div style='background:linear-gradient(135deg,#1b2a4a 0%,#243b6b 60%,#0f4c81 100%);
-                 border-radius:14px;padding:1.2rem 1.6rem;margin-bottom:1.2rem;color:#fff'>
-              <h3 style='margin:0;font-size:1.4rem'>📚 Crawl Web & Chuyển Sang EPUB</h3>
-              <p style='margin:0.3rem 0 0;color:rgba(255,255,255,0.8);font-size:0.88rem'>
-                Trích xuất nội dung từ các trang web truyện (Cherry Mist, ZenithTL, Hyacinth Bloom, Mistmint Haven, PIE NOVELS...) và đóng gói thành Ebook chuẩn .EPUB
-              </p>
-            </div>
-            """, unsafe_allow_html=True)
+            render_section_header(
+                "📚 Crawl Web & Chuyển Sang EPUB",
+                "Trích xuất nội dung từ các trang web truyện (Cherry Mist, ZenithTL, Hyacinth Bloom, Mistmint Haven, PIE NOVELS...) và đóng gói thành Ebook chuẩn .EPUB",
+                right_badge="EPUB Builder",
+            )
 
             epub_src_type = st.radio(
                 "Nguồn dữ liệu EPUB:",
@@ -10906,32 +10766,32 @@ if tabs.is_active(12):
                     player_html = f"""<!DOCTYPE html>
     <html><head><meta charset="utf-8"><style>
     *{{box-sizing:border-box;margin:0;padding:0}}
-    body{{font-family:'Segoe UI',sans-serif;background:transparent;color:#fff;padding:2px}}
-    .player-card{{background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);border-radius:16px;padding:1.2rem 1.5rem 1rem;margin-bottom:.9rem;box-shadow:0 8px 32px rgba(0,0,0,.45)}}
-    .now-label{{font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;color:#a78bfa;margin-bottom:.2rem}}
-    .np-title{{font-size:1rem;font-weight:700;color:#e0d7ff;margin-bottom:.15rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
-    .np-meta{{font-size:.72rem;color:rgba(255,255,255,.45);margin-bottom:.75rem}}
-    audio{{width:100%;border-radius:8px;outline:none;margin-bottom:.6rem;accent-color:#a78bfa}}
+    body{{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;background:transparent;color:#2D2A26;padding:2px}}
+    .player-card{{background:#FCFBF7;border:1px solid rgba(45,42,38,0.12);border-radius:14px;padding:1.15rem 1.35rem 1rem;margin-bottom:.9rem;box-shadow:0 2px 10px rgba(45,42,38,0.06)}}
+    .now-label{{font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:#0D9488;font-weight:700;margin-bottom:.25rem}}
+    .np-title{{font-family:'Merriweather',Georgia,serif;font-size:1.02rem;font-weight:700;color:#2D2A26;margin-bottom:.15rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+    .np-meta{{font-size:.74rem;color:#6E675F;margin-bottom:.75rem}}
+    audio{{width:100%;border-radius:8px;outline:none;margin-bottom:.6rem;accent-color:#0D9488}}
     .controls{{display:flex;gap:.4rem;flex-wrap:wrap;align-items:center}}
-    .btn{{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);border-radius:8px;color:#fff;padding:.28rem .7rem;cursor:pointer;font-size:.76rem;transition:background .15s;white-space:nowrap}}
-    .btn:hover{{background:rgba(255,255,255,.22)}}
+    .btn{{background:#EFECE6;border:1px solid rgba(45,42,38,0.14);border-radius:8px;color:#2D2A26;font-weight:500;padding:.3rem .75rem;cursor:pointer;font-size:.76rem;transition:all .15s;white-space:nowrap}}
+    .btn:hover{{background:rgba(13,148,136,0.10);border-color:#0D9488;color:#0F766E}}
     .btn:disabled{{opacity:.35;cursor:not-allowed}}
-    .autoplay-wrap{{margin-left:auto;display:flex;align-items:center;gap:.35rem;font-size:.75rem;color:rgba(255,255,255,.6);cursor:pointer;user-select:none}}
-    .autoplay-wrap input{{accent-color:#a78bfa;cursor:pointer}}
-    .section-label{{font-size:.65rem;letter-spacing:.1em;text-transform:uppercase;color:#64748b;margin:.5rem 0 .3rem}}
-    .playlist{{display:flex;flex-direction:column;gap:.3rem}}
-    .pl-item{{display:flex;align-items:center;gap:.6rem;padding:.45rem .75rem;border-radius:10px;background:#f8fafc;border:1px solid #e2e8f0;transition:background .13s,border-color .13s}}
-    .pl-item:hover{{background:#f1f5f9;border-color:#c4b5fd}}
-    .pl-item.active{{background:#ede9fe;border-color:#8b5cf6}}
-    .pl-play{{display:inline-flex;align-items:center;justify-content:center;width:1.8rem;height:1.8rem;flex:0 0 1.8rem;border:1px solid #c4b5fd;border-radius:999px;background:#fff;color:#6d28d9;font-size:.78rem;cursor:pointer;transition:background .13s,color .13s,border-color .13s}}
-    .pl-play:hover{{background:#7c3aed;color:#fff;border-color:#7c3aed}}
-    .pl-play:focus-visible{{outline:2px solid #7c3aed;outline-offset:2px}}
-    .pl-item.active .pl-play{{background:#7c3aed;color:#fff;border-color:#7c3aed}}
+    .autoplay-wrap{{margin-left:auto;display:flex;align-items:center;gap:.35rem;font-size:.75rem;color:#6E675F;cursor:pointer;user-select:none}}
+    .autoplay-wrap input{{accent-color:#0D9488;cursor:pointer}}
+    .section-label{{font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:#6E675F;font-weight:700;margin:.5rem 0 .35rem}}
+    .playlist{{display:flex;flex-direction:column;gap:.32rem}}
+    .pl-item{{display:flex;align-items:center;gap:.6rem;padding:.48rem .75rem;border-radius:10px;background:#FCFBF7;border:1px solid rgba(45,42,38,0.10);transition:background .13s,border-color .13s}}
+    .pl-item:hover{{background:#EFECE6;border-color:rgba(13,148,136,0.35)}}
+    .pl-item.active{{background:rgba(13,148,136,0.10);border-color:#0D9488}}
+    .pl-play{{display:inline-flex;align-items:center;justify-content:center;width:1.8rem;height:1.8rem;flex:0 0 1.8rem;border:1px solid rgba(13,148,136,0.35);border-radius:999px;background:#FCFBF7;color:#0D9488;font-size:.78rem;cursor:pointer;transition:background .13s,color .13s,border-color .13s}}
+    .pl-play:hover{{background:#0D9488;color:#fff;border-color:#0D9488}}
+    .pl-play:focus-visible{{outline:2px solid #0D9488;outline-offset:2px}}
+    .pl-item.active .pl-play{{background:#0D9488;color:#fff;border-color:#0D9488}}
     .pl-info{{flex:1;min-width:0}}
-    .pl-name{{font-size:.8rem;font-weight:650;color:#1e293b;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
-    .pl-sub{{font-size:.68rem;color:#64748b;margin-top:.03rem}}
-    .pl-dl{{font-size:.68rem;background:#ede9fe;color:#6d28d9;border-radius:5px;padding:.1rem .4rem;white-space:nowrap;text-decoration:none}}
-    .pl-dl:hover{{background:#ddd6fe}}
+    .pl-name{{font-size:.8rem;font-weight:600;color:#2D2A26;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+    .pl-sub{{font-size:.68rem;color:#6E675F;margin-top:.03rem}}
+    .pl-dl{{font-size:.68rem;background:rgba(13,148,136,0.10);color:#0F766E;border-radius:6px;padding:.12rem .45rem;white-space:nowrap;text-decoration:none;font-weight:600}}
+    .pl-dl:hover{{background:rgba(13,148,136,0.20)}}
     </style></head><body>
     <div class="player-card">
       <div class="now-label">▶ NOW PLAYING</div>
@@ -11399,8 +11259,12 @@ if tabs.is_active(12):
     # =================== TAB 13: ĐĂNG WORDPRESS ===================
 if tabs.is_active(13):
     with tabs[13]:
-        st.markdown("### 🌐 Đăng Bài Lên WordPress (`lazyhowlteam.com`)")
-        st.caption("Tự động chuẩn hóa nội dung từ Notepad++, giữ nguyên gạch đầu dòng `-`, tách đoạn chuẩn `<p>`, bọc chú thích footnotes `[1], [2]` và tự động gắn category / thumbnail chuẩn của truyện.")
+        render_editorial_page_header(
+            "🌐 Đăng Bài Lên WordPress",
+            "Chuẩn hóa nội dung từ Notepad++, giữ nguyên gạch đầu dòng -, tách đoạn <p>, bọc chú thích [1], [2] và gắn category / thumbnail tự động.",
+            badge="● lazyhowlteam.com",
+            badge_tone="teal",
+        )
 
         def format_chapter_for_wordpress(
             raw_text: str,
@@ -11876,15 +11740,12 @@ if tabs.is_active(13):
     # ============================================================
 if tabs.is_active(14):
     with tabs[14]:
-        st.markdown("""
-        <div style='background:linear-gradient(135deg,#4F46E5 0%,#7C3AED 100%);
-             border:1px solid #C7D2FE;border-radius:12px;padding:1.2rem 1.6rem;margin-bottom:1rem;color:#ffffff'>
-          <h2 style='margin:0;color:#ffffff;font-size:1.5rem'>📖 Novel Workflow SOP</h2>
-          <p style='margin:0.3rem 0 0;color:rgba(255,255,255,0.9);font-size:0.92rem'>
-            Quy trình Dịch & QC Tiểu Thuyết 1:1 liền mạch · Công cụ chuẩn xác 100% tích hợp theo từng bước · Đồng bộ Long-term Memory
-          </p>
-        </div>
-        """, unsafe_allow_html=True)
+        render_editorial_page_header(
+            "📖 Novel Workflow SOP",
+            "Quy trình Dịch & QC Tiểu Thuyết 1:1 liền mạch · Công cụ chuẩn xác tích hợp theo từng bước · Đồng bộ Long-term Memory.",
+            badge="● 1:1 Pipeline",
+            badge_tone="teal",
+        )
 
         def _nw_get_input_files(subfolder=None):
             files = []

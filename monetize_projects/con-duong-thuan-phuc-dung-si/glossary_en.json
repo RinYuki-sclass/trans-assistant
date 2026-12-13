@@ -9,10 +9,62 @@
       "en": "Sisel",
       "role": "Main Gong",
       "notes": "Demon King, seemingly naive and cute but hides deep strength"
+    },
+    {
+      "cn": "伊洛亚",
+      "en": "Iloya",
+      "alias_cn": "伊伊",
+      "alias_en": "Iyi",
+      "role": "Castle Butler / Guardian",
+      "notes": "Left by the late Demon King to care for Sisel"
+    },
+    {
+      "cn": "撒约",
+      "en": "Sayo",
+      "role": "Great Demon King",
+      "notes": "Adult Demon King who teaches Sisel how to tame heroes"
+    },
+    {
+      "cn": "夏尔",
+      "en": "Ciel",
+      "role": "First Hero Shou",
+      "notes": "Golden-haired, blue-eyed knight"
+    },
+    {
+      "cn": "林斯",
+      "en": "Lince",
+      "role": "Second Hero Shou",
+      "notes": "Mage hero"
+    },
+    {
+      "cn": "罪无",
+      "en": "Zuiwu",
+      "role": "Third Hero Shou",
+      "notes": "Half-demon assassin"
+    },
+    {
+      "cn": "丰柒",
+      "en": "Feng Qi",
+      "role": "Fourth Hero Shou",
+      "notes": "Mage researcher"
+    },
+    {
+      "cn": "琉加",
+      "en": "Luca",
+      "role": "Supporting / Intersex Shou",
+      "notes": "Saint of the Temple of Light, Divine Race"
     }
   ],
   "terms": {
     "魔王": "Demon King",
-    "勇士": "Hero"
+    "大魔王": "Great Demon King",
+    "勇士": "Hero",
+    "魔界": "Demon Realm",
+    "人界": "Human Realm",
+    "亡灵界": "Undead Realm",
+    "普拉西亚": "Prasia",
+    "夏利帝国": "Shari Empire",
+    "光明神殿": "Temple of Light",
+    "小藤": "Little Vine"
   }
 }

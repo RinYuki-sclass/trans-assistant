@@ -1,0 +1,44 @@
+{
+  "terms": [
+    {
+      "source": "反派监察系统",
+      "target": "Hệ thống Giám sát Phản diện",
+      "notes": "Hệ thống 06"
+    },
+    {
+      "source": "系统06",
+      "target": "Hệ thống 06",
+      "notes": "Tên hệ thống"
+    },
+    {
+      "source": "生命集团",
+      "target": "Tập đoàn Sinh Mệnh",
+      "notes": "Đơn nguyên 1"
+    },
+    {
+      "source": "进化研究所",
+      "target": "Viện Nghiên cứu Tiến Hóa",
+      "notes": "Đơn nguyên 1"
+    },
+    {
+      "source": "康势",
+      "target": "Khang Thế",
+      "notes": "Tên thân xác nguyên chủ của Vu Yếm (Đơn nguyên 1)"
+    },
+    {
+      "source": "光明教会",
+      "target": "Giáo hội Quang Minh",
+      "notes": "Đơn nguyên 4"
+    },
+    {
+      "source": "月神",
+      "target": "Nguyệt Thần",
+      "notes": "Đơn nguyên 4"
+    },
+    {
+      "source": "除恶司",
+      "target": "Trừ Ác Ty",
+      "notes": "Đơn nguyên 5"
+    }
+  ]
+}

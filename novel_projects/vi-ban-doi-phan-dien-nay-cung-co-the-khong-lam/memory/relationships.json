@@ -1,0 +1,34 @@
+{
+  "relationships": [
+    {
+      "pair": ["Vu Yếm", "Phản diện Đơn nguyên 1"],
+      "arc": "Đơn nguyên 1 (ch_001 - ch_054)",
+      "dynamic": "Nghiên cứu viên lười biếng x Vật thí nghiệm biến dị gen",
+      "pronouns": "tôi - cậu / anh - em (khi thân thiết)"
+    },
+    {
+      "pair": ["Vu Thực", "Phong Tuyết Hương"],
+      "arc": "Đơn nguyên 2 (ch_055 - ch_106)",
+      "dynamic": "Hộ công thật thà x Bệnh nhân đại gia tộc hóa bướm",
+      "pronouns": "tôi - cậu / anh - em"
+    },
+    {
+      "pair": ["Vu Nhạc", "Mạc Tồn Tri"],
+      "arc": "Đơn nguyên 3 (ch_107 - ch_149)",
+      "dynamic": "Tiểu sư đệ tinh nghịch x Đại sư huynh Ma tộc",
+      "pronouns": "ta/đệ - sư huynh/huynh"
+    },
+    {
+      "pair": ["Vu Mạc", "Phách Lộ Đặc"],
+      "arc": "Đơn nguyên 4 (ch_150 - ch_193)",
+      "dynamic": "Tế tư Nguyệt Thần x Phó giáo chủ gián điệp",
+      "pronouns": "tôi/ta - ngài/anh"
+    },
+    {
+      "pair": ["Vu Quang", "Vu Âm"],
+      "arc": "Đơn nguyên 5 (ch_194 - ch_244)",
+      "dynamic": "Anh cả chính đạo x Phản diện âm u",
+      "pronouns": "anh - em"
+    }
+  ]
+}

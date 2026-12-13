@@ -1,0 +1,67 @@
+{
+  "characters": [
+    {
+      "name": "Vu Yếm",
+      "chinese_name": "于厌",
+      "role": "Anh tư nhà họ Vu / Nhân vật chính Đơn nguyên 1",
+      "third_person_pronoun": "anh",
+      "notes": "Bác sĩ trước khi xuyên, tính cách lười biếng, thích nằm ườn, xuyên thành nghiên cứu viên Khang Thế."
+    },
+    {
+      "name": "Vu Thực",
+      "chinese_name": "于实",
+      "role": "Anh ba nhà họ Vu / Nhân vật chính Đơn nguyên 2",
+      "third_person_pronoun": "anh",
+      "notes": "Thật thà, chăm chỉ, khéo tay làm đồ thủ công và việc nhà, làm hộ công chăm sóc Phong Tuyết Hương."
+    },
+    {
+      "name": "Vu Nhạc",
+      "chinese_name": "于乐",
+      "role": "Em út nhà họ Vu / Nhân vật chính Đơn nguyên 3",
+      "third_person_pronoun": "cậu",
+      "notes": "Tính cách tinh nghịch, ác thú vị, xuyên thành tiểu sư đệ trong giới tu chân."
+    },
+    {
+      "name": "Mạc Tồn Tri",
+      "chinese_name": "莫存知",
+      "role": "Phản diện Đơn nguyên 3 (Đại sư huynh)",
+      "third_person_pronoun": "y",
+      "notes": "Bề ngoài là đại sư huynh gương mẫu cấm dục, thực chất mang huyết thống Ma tộc."
+    },
+    {
+      "name": "Vu Mạc",
+      "chinese_name": "于漠",
+      "role": "Anh hai nhà họ Vu / Nhân vật chính Đơn nguyên 4",
+      "third_person_pronoun": "y",
+      "notes": "Điềm tĩnh, xuyên thành tế tư mặc nữ trang tín ngưỡng Nguyệt Thần ở thế giới Tây huyễn."
+    },
+    {
+      "name": "Phách Lộ Đặc",
+      "chinese_name": "珀露特",
+      "role": "Phản diện Đơn nguyên 4 (Phó giáo chủ Quang Minh)",
+      "third_person_pronoun": "hắn",
+      "notes": "Gián điệp hai mang của Nguyệt Thần trà trộn vào Giáo hội Quang Minh, bề ngoài quý ông, bên trong lụy tình."
+    },
+    {
+      "name": "Vu Quang",
+      "chinese_name": "于光",
+      "role": "Anh cả nhà họ Vu / Nhân vật chính Đơn nguyên 5",
+      "third_person_pronoun": "anh",
+      "notes": "Ánh sáng chính đạo, sảng khoái, hay quan tâm các em."
+    },
+    {
+      "name": "Vu Âm",
+      "chinese_name": "于音",
+      "role": "Phản diện Đơn nguyên 5",
+      "third_person_pronoun": "cậu",
+      "notes": "Phản diện âm u tự ti nhưng về sau được Vu Quang cảm hóa."
+    },
+    {
+      "name": "Hệ thống 06",
+      "chinese_name": "系统06",
+      "role": "Hệ thống giám sát phản diện",
+      "third_person_pronoun": "nó",
+      "notes": "Ký hợp đồng với cả 5 anh em nhà họ Vu."
+    }
+  ]
+}

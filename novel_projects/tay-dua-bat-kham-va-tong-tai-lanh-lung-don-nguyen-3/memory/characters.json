@@ -1,0 +1,22 @@
+{
+  "Chung Tình": {
+    "chinese_name": "钟情 / 鍾情",
+    "role": "Công chính (MC)",
+    "traits": "Tay đua xe, bartender, lãng tử bất kham, xuyên vào tiểu thuyết đô thị Hải Đường"
+  },
+  "Giang Tiêu": {
+    "chinese_name": "江霄",
+    "role": "Thụ chính (ML)",
+    "traits": "Tổng tài tập đoàn Giang thị, anh trai Giang Nhất Khác, lạnh lùng, ham muốn kiểm soát mạnh"
+  },
+  "Giang Nhất Khác": {
+    "chinese_name": "江一恪",
+    "role": "Em trai Giang Tiêu",
+    "traits": "Cậu ấm tóc vàng mắt đào hoa, ngông cuồng thích gây sự"
+  },
+  "Tô Vấn Cảnh": {
+    "chinese_name": "苏问景 / 蘇問景",
+    "role": "Phú nhị đại",
+    "traits": "Thuê Chung Tình đua xe thay mình"
+  }
+}

@@ -7,12 +7,49 @@
     {
       "cn": "阿水",
       "en": "Ah Shui",
+      "alias_cn": "王水 / 水哥",
+      "alias_en": "Wang Shui / Brother Shui",
       "role": "Main Shou",
       "notes": "Timid, married middle-aged man who sells dumplings at a street stall"
+    },
+    {
+      "cn": "秦朗",
+      "en": "Qin Lang",
+      "alias_cn": "狼哥 / 秦总",
+      "alias_en": "Brother Lang / President Qin",
+      "role": "Main Gong",
+      "notes": "25-year-old violent, obsessive corporate executive in a suit"
+    },
+    {
+      "cn": "陈小美",
+      "en": "Chen Xiaomei",
+      "alias_cn": "小美",
+      "alias_en": "Xiaomei",
+      "role": "Ah Shui's Wife",
+      "notes": "Ah Shui's demanding wife"
+    },
+    {
+      "cn": "席泊",
+      "en": "Xi Bo",
+      "alias_cn": "席哥 / 席总",
+      "alias_en": "Brother Xi / President Xi",
+      "role": "Supporting",
+      "notes": "Qin Lang's playboy friend"
+    },
+    {
+      "cn": "尹颜秋",
+      "en": "Yin Yanqiu",
+      "alias_cn": "尹小姐 / 尹董",
+      "alias_en": "Miss Yin / Chairwoman Yin",
+      "role": "Supporting",
+      "notes": "Qin Lang's mother and Ah Shui's middle school senior sister"
     }
   ],
   "terms": {
     "水饺": "dumplings",
-    "大叔": "uncle"
+    "大叔": "uncle",
+    "永夜": "Evernight",
+    "尹氏": "Yin Group",
+    "大鸡巴哥哥": "Big Cock Gege"
   }
 }

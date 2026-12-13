@@ -1,0 +1,30 @@
+{
+  "arcs": [
+    {
+      "name": "Đơn nguyên 1: Vu Yếm (Tương lai dị biến)",
+      "chapters": "ch_001 - ch_054",
+      "extra": "ch_054"
+    },
+    {
+      "name": "Đơn nguyên 2: Vu Thực (Thế giới kỳ quái / Hộ công)",
+      "chapters": "ch_055 - ch_106",
+      "extra": "ch_106"
+    },
+    {
+      "name": "Đơn nguyên 3: Vu Nhạc (Tiên hiệp / Huyền huyễn)",
+      "chapters": "ch_107 - ch_149",
+      "extra": "ch_149"
+    },
+    {
+      "name": "Đơn nguyên 4: Vu Mạc (Tây huyễn / Giáo hội)",
+      "chapters": "ch_150 - ch_193",
+      "extra": "ch_193"
+    },
+    {
+      "name": "Đơn nguyên 5: Vu Quang (Dị biến / Chính đạo)",
+      "chapters": "ch_194 - ch_244",
+      "extra": "ch_244"
+    }
+  ],
+  "events": []
+}

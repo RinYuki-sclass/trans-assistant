@@ -1637,8 +1637,23 @@ def render_deadline_dashboard():
     </style>
     """, unsafe_allow_html=True)
 
-    st.markdown("## ⏰ Báo Cáo & Quản Lý Tiến Độ Deadline")
-    st.caption("Dữ liệu được đồng bộ trực tiếp từ Google Sheet 'Mục lục chương truyện' và 2 folder Google Drive (Trans & Beta).")
+    try:
+        from ui_theme import render_editorial_page_header
+    except ImportError:
+        try:
+            from scripts.ui_theme import render_editorial_page_header
+        except ImportError:
+            def render_editorial_page_header(title, subtitle="", **kwargs):
+                st.markdown(f"## {title}")
+                if subtitle:
+                    st.caption(subtitle)
+
+    render_editorial_page_header(
+        "⏰ Báo Cáo & Quản Lý Tiến Độ Deadline",
+        "Dữ liệu được đồng bộ trực tiếp từ Google Sheet 'Mục lục chương truyện' và 2 folder Google Drive (Trans & Beta).",
+        badge="● Live Tracker",
+        badge_tone="teal",
+    )
 
     c_top1, c_top2 = st.columns([2.6, 1.4])
     with c_top1:
@@ -2034,8 +2049,23 @@ def render_drive_uploader_tool(data: dict = None):
     if data is None:
         data = fetch_deadline_data()
 
-    st.markdown("### 📤 Nộp Bản Dịch / Bản Beta Lên Google Drive")
-    st.caption("Hỗ trợ tải lên file bản dịch (Trans) hoặc bản duyệt (Beta) trực tiếp vào các folder Google Drive của Team.")
+    try:
+        from ui_theme import render_editorial_page_header
+    except ImportError:
+        try:
+            from scripts.ui_theme import render_editorial_page_header
+        except ImportError:
+            def render_editorial_page_header(title, subtitle="", **kwargs):
+                st.markdown(f"### {title}")
+                if subtitle:
+                    st.caption(subtitle)
+
+    render_editorial_page_header(
+        "📤 Nộp Bản Dịch / Bản Beta Lên Google Drive",
+        "Hỗ trợ tải lên file bản dịch (Trans) hoặc bản duyệt (Beta) trực tiếp vào các folder Google Drive của Team.",
+        badge="● Auto Docs",
+        badge_tone="teal",
+    )
 
     # Accordion Guide
     with st.expander("📖 Hướng Dẫn Thao Tác: Cách Nộp File Bản Dịch / Beta Lên Drive", expanded=False):
@@ -2055,17 +2085,17 @@ def render_drive_uploader_tool(data: dict = None):
     col_f1, col_f2 = st.columns(2)
     with col_f1:
         st.markdown(f"""
-        <div style="background: #FFF9F5; border: 1px solid #FED7AA; border-radius: 8px; padding: 12px 16px; margin-bottom: 12px;">
-            <div style="font-weight: 700; color: #EA580C; font-size: 15px; margin-bottom: 4px;">✍️ Thư Mục Trans</div>
-            <div style="font-size: 13px; color: #64748B; margin-bottom: 8px;">Dành cho Trans nộp file bản dịch thô sau khi hoàn thành.</div>
+        <div style="background: #FCFBF7; border: 1px solid rgba(166, 112, 30, 0.25); border-left: 4px solid #A6701E; border-radius: 12px; padding: 14px 18px; margin-bottom: 12px; box-shadow: 0 1px 3px rgba(45,42,38,0.04);">
+            <div style="font-family: 'Merriweather', Georgia, serif; font-weight: 700; color: #A6701E; font-size: 15px; margin-bottom: 4px;">✍️ Thư Mục Trans</div>
+            <div style="font-size: 13px; color: #6E675F; margin-bottom: 10px;">Dành cho Trans nộp file bản dịch thô sau khi hoàn thành.</div>
             <a href="https://drive.google.com/drive/folders/{DeadlineConfig.trans_folder_id}" target="_blank" class="dl-action-pill dl-pill-trans" style="padding: 6px 14px; font-size: 12.5px;">📂 Mở Folder Trans trên Drive ↗</a>
         </div>
         """, unsafe_allow_html=True)
     with col_f2:
         st.markdown(f"""
-        <div style="background: #FAF5FF; border: 1px solid #E9D5FF; border-radius: 8px; padding: 12px 16px; margin-bottom: 12px;">
-            <div style="font-weight: 700; color: #7C3AED; font-size: 15px; margin-bottom: 4px;">🔍 Thư Mục Beta (Dl)</div>
-            <div style="font-size: 13px; color: #64748B; margin-bottom: 8px;">Dành cho Beta nộp file đã kiểm tra, trau chuốt hoàn chỉnh.</div>
+        <div style="background: #FCFBF7; border: 1px solid rgba(13, 148, 136, 0.25); border-left: 4px solid #0D9488; border-radius: 12px; padding: 14px 18px; margin-bottom: 12px; box-shadow: 0 1px 3px rgba(45,42,38,0.04);">
+            <div style="font-family: 'Merriweather', Georgia, serif; font-weight: 700; color: #0D9488; font-size: 15px; margin-bottom: 4px;">🔍 Thư Mục Beta (Dl)</div>
+            <div style="font-size: 13px; color: #6E675F; margin-bottom: 10px;">Dành cho Beta nộp file đã kiểm tra, trau chuốt hoàn chỉnh.</div>
             <a href="https://drive.google.com/drive/folders/{DeadlineConfig.beta_folder_id}" target="_blank" class="dl-action-pill dl-pill-en" style="padding: 6px 14px; font-size: 12.5px;">📂 Mở Folder Beta trên Drive ↗</a>
         </div>
         """, unsafe_allow_html=True)
@@ -2321,8 +2351,23 @@ def render_interleaved_merger_tool():
     Giao diện công cụ ghép song ngữ xen kẽ (Raw: ... / Bản dịch).
     Flow độc lập chuyên ghép văn bản gốc và bản dịch thành từng cặp đoạn có tag Raw:.
     """
-    st.markdown("#### 🔀 Ghép Xen Kẽ Song Ngữ (Raw: ... / Bản Dịch)")
-    st.caption("Công cụ ghép văn bản gốc (Raw / KR / EN) và bản dịch tiếng Việt thành từng cặp đoạn xen kẽ có tiền tố `Raw:` chuẩn để đối chiếu và gửi duyệt.")
+    try:
+        from ui_theme import render_editorial_page_header
+    except ImportError:
+        try:
+            from scripts.ui_theme import render_editorial_page_header
+        except ImportError:
+            def render_editorial_page_header(title, subtitle="", **kwargs):
+                st.markdown(f"#### {title}")
+                if subtitle:
+                    st.caption(subtitle)
+
+    render_editorial_page_header(
+        "🔀 Ghép Xen Kẽ Song Ngữ (Raw: ... / Bản Dịch)",
+        "Ghép văn bản gốc (Raw / KR / EN) và bản dịch tiếng Việt thành từng cặp đoạn xen kẽ chuẩn để đối chiếu và gửi duyệt.",
+        badge="● 1:1 Merger",
+        badge_tone="teal",
+    )
 
     # Accordion Guide
     with st.expander("📖 Hướng Dẫn Thao Tác: Cách Ghép Song Ngữ Xen Kẽ", expanded=False):
@@ -2531,8 +2576,23 @@ def render_clean_raw_tool():
     không tag như tiếng Hàn, Anh, Trung, Nhật...) để xuất ra 100% bản dịch tiếng Việt sạch.
     Flow độc lập riêng biệt.
     """
-    st.markdown("#### 🧹 Xóa Raw")
-    st.caption("Công cụ thông minh tự động nhận diện ngôn ngữ từng dòng để loại bỏ toàn bộ các dòng Raw (kể cả có tag `Raw:`, `KR:`, `EN:` hoặc **không có tag** của **Tiếng Hàn** và **Tiếng Anh**) để thu được 100% bản dịch tiếng Việt thuần sạch.")
+    try:
+        from ui_theme import render_editorial_page_header
+    except ImportError:
+        try:
+            from scripts.ui_theme import render_editorial_page_header
+        except ImportError:
+            def render_editorial_page_header(title, subtitle="", **kwargs):
+                st.markdown(f"#### {title}")
+                if subtitle:
+                    st.caption(subtitle)
+
+    render_editorial_page_header(
+        "🧹 Xóa Raw",
+        "Tự động nhận diện ngôn ngữ từng dòng để loại bỏ toàn bộ dòng Raw (có tag Raw:, KR:, EN: hoặc không tag tiếng Hàn/Anh), xuất 100% bản dịch tiếng Việt sạch.",
+        badge="● Clean Text",
+        badge_tone="amber",
+    )
 
     with st.expander("📖 Hướng Dẫn Thao Tác: Cách Dùng Công Cụ Xóa Raw", expanded=False):
         st.markdown("""

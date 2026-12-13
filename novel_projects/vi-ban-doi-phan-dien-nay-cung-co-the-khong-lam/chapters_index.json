@@ -1,0 +1,1954 @@
+[
+  {
+    "chapter_id": "ch_001",
+    "chapter_num": 1,
+    "chinese_title": "于厌01 我们是正规系统",
+    "title": "Chương 1: Vu Yếm 01 - Chúng tôi là hệ thống chính quy",
+    "status": "translated",
+    "paragraphs": 81
+  },
+  {
+    "chapter_id": "ch_002",
+    "chapter_num": 2,
+    "chinese_title": "于厌02 有翅膀的实验体",
+    "title": "Chương 2: Vu Yếm 02 - Vật thí nghiệm có cánh",
+    "status": "translated",
+    "paragraphs": 95
+  },
+  {
+    "chapter_id": "ch_003",
+    "chapter_num": 3,
+    "chinese_title": "于厌03 有八卦才有工作氛围",
+    "title": "Chương 3: Vu Yếm 03 - Có chuyện hóng hớt mới có không khí làm việc",
+    "status": "translated",
+    "paragraphs": 104
+  },
+  {
+    "chapter_id": "ch_004",
+    "chapter_num": 4,
+    "chinese_title": "于厌04 动物需要穿衣服吗",
+    "title": "Chương 4: Vu Yếm 04 - Động vật có cần mặc quần áo không",
+    "status": "translated",
+    "paragraphs": 97
+  },
+  {
+    "chapter_id": "ch_005",
+    "chapter_num": 5,
+    "chinese_title": "于厌05 一点都不可爱",
+    "title": "Chương 5: Vu Yếm 05 - Chẳng đáng yêu chút nào",
+    "status": "translated",
+    "paragraphs": 89
+  },
+  {
+    "chapter_id": "ch_006",
+    "chapter_num": 6,
+    "chinese_title": "于厌06 我在异世界当动物饲养员",
+    "title": "Chương 6: Vu Yếm 06 - Tôi làm người nuôi thú ở dị giới",
+    "status": "translated",
+    "paragraphs": 95
+  },
+  {
+    "chapter_id": "ch_007",
+    "chapter_num": 7,
+    "chinese_title": "于厌07 都觉得对方不太聪明的样子",
+    "title": "Chương 7: Vu Yếm 07 - Đều thấy đối phương có vẻ không thông minh lắm",
+    "status": "translated",
+    "paragraphs": 101
+  },
+  {
+    "chapter_id": "ch_008",
+    "chapter_num": 8,
+    "chinese_title": "于厌08 一只变色蜥事故",
+    "title": "Chương 8: Vu Yếm 08 - Sự cố một chú thằn lằn đổi màu",
+    "status": "translated",
+    "paragraphs": 91
+  },
+  {
+    "chapter_id": "ch_009",
+    "chapter_num": 9,
+    "chinese_title": "于厌09 厌恶值狠狠加一百（不是）",
+    "title": "Chương 9: Vu Yếm 09 - Điểm chán ghét tăng vọt một trăm (không phải đâu)",
+    "status": "translated",
+    "paragraphs": 91
+  },
+  {
+    "chapter_id": "ch_010",
+    "chapter_num": 10,
+    "chinese_title": "于厌10 没事就去玩蝴蝶吧乖",
+    "title": "Chương 10: Vu Yếm 10 - Rảnh rỗi thì đi chơi bướm đi ngoan nào",
+    "status": "translated",
+    "paragraphs": 86
+  },
+  {
+    "chapter_id": "ch_011",
+    "chapter_num": 11,
+    "chinese_title": "于厌11 治病救人是我们最擅长的",
+    "title": "Chương 11: Vu Yếm (11) - Chữa bệnh cứu người là sở trường của chúng tôi",
+    "status": "translated",
+    "paragraphs": 85
+  },
+  {
+    "chapter_id": "ch_012",
+    "chapter_num": 12,
+    "chinese_title": "于厌12 相信我，他们关系很好的",
+    "title": "Chương 12: Vu Yếm (12) - Tin tôi đi, quan hệ giữa họ tốt lắm",
+    "status": "translated",
+    "paragraphs": 78
+  },
+  {
+    "chapter_id": "ch_013",
+    "chapter_num": 13,
+    "chinese_title": "于厌13 老三啊老三",
+    "title": "Chương 13: Vu Yếm (13) - Thứ ba à thứ ba",
+    "status": "translated",
+    "paragraphs": 81
+  },
+  {
+    "chapter_id": "ch_014",
+    "chapter_num": 14,
+    "chinese_title": "于厌14 情绪稳定如老狗",
+    "title": "Chương 14: Vu Yếm (14) - Cảm xúc ổn định như cún già",
+    "status": "translated",
+    "paragraphs": 86
+  },
+  {
+    "chapter_id": "ch_015",
+    "chapter_num": 15,
+    "chinese_title": "于厌15 真是好孩子",
+    "title": "Chương 15: Vu Yếm (15) - Đúng là đứa trẻ ngoan",
+    "status": "translated",
+    "paragraphs": 96
+  },
+  {
+    "chapter_id": "ch_016",
+    "chapter_num": 16,
+    "chinese_title": "于厌16 织巢",
+    "title": "Chương 16: Vu Yếm 16 - Dệt tổ",
+    "status": "translated",
+    "paragraphs": 86
+  },
+  {
+    "chapter_id": "ch_017",
+    "chapter_num": 17,
+    "chinese_title": "于厌17 他说：啾",
+    "title": "Chương 17: Vu Yếm 17 - Cậu nói: Chiếp",
+    "status": "translated",
+    "paragraphs": 99
+  },
+  {
+    "chapter_id": "ch_018",
+    "chapter_num": 18,
+    "chinese_title": "于厌18 吸引注意力",
+    "title": "Chương 18: Vu Yếm 18 - Thu hút sự chú ý",
+    "status": "translated",
+    "paragraphs": 125
+  },
+  {
+    "chapter_id": "ch_019",
+    "chapter_num": 19,
+    "chinese_title": "于厌19 可以的吧？",
+    "title": "Chương 19: Vu Yếm 19 - Được không vậy?",
+    "status": "translated",
+    "paragraphs": 125
+  },
+  {
+    "chapter_id": "ch_020",
+    "chapter_num": 20,
+    "chinese_title": "于厌20 一部分原因是幺儿太厉害",
+    "title": "Chương 20: Vu Yếm 20 - Một phần nguyên nhân là do nhóc con quá lợi hại",
+    "status": "translated",
+    "paragraphs": 109
+  },
+  {
+    "chapter_id": "ch_021",
+    "chapter_num": 21,
+    "chinese_title": "于厌21 刘师兄：我，扣扣超人",
+    "title": "Chương 21: Vu Yếm (21) - Đàn anh Lưu: Tôi là siêu nhân móc",
+    "status": "translated",
+    "paragraphs": 111
+  },
+  {
+    "chapter_id": "ch_022",
+    "chapter_num": 22,
+    "chinese_title": "于厌22 小子，你态度很猖狂啊",
+    "title": "Chương 22: Vu Yếm (22) - Nhóc con, thái độ ngông cuồng gớm nhỉ",
+    "status": "translated",
+    "paragraphs": 97
+  },
+  {
+    "chapter_id": "ch_023",
+    "chapter_num": 23,
+    "chinese_title": "于厌23 真是很刻薄的人呐",
+    "title": "Chương 23: Vu Yếm (23) - Quả là một kẻ cay nghiệt",
+    "status": "translated",
+    "paragraphs": 94
+  },
+  {
+    "chapter_id": "ch_024",
+    "chapter_num": 24,
+    "chinese_title": "于厌24 嘴里的饭，无法下咽",
+    "title": "Chương 24: Vu Yếm (24) - Cơm trong miệng, nuốt không trôi",
+    "status": "translated",
+    "paragraphs": 99
+  },
+  {
+    "chapter_id": "ch_025",
+    "chapter_num": 25,
+    "chinese_title": "于厌25 一更",
+    "title": "Chương 25: Vu Yếm (25) - Cập nhật 1",
+    "status": "translated",
+    "paragraphs": 95
+  },
+  {
+    "chapter_id": "ch_026",
+    "chapter_num": 26,
+    "chinese_title": "于厌26 二更",
+    "title": "Chương 26: Vu Yếm 26 (Cập nhật 2)",
+    "status": "translated",
+    "paragraphs": 111
+  },
+  {
+    "chapter_id": "ch_027",
+    "chapter_num": 27,
+    "chinese_title": "于厌27 三更",
+    "title": "Chương 27: Vu Yếm 27 (Cập nhật 3)",
+    "status": "translated",
+    "paragraphs": 111
+  },
+  {
+    "chapter_id": "ch_028",
+    "chapter_num": 28,
+    "chinese_title": "于厌28 野生动物放生失败",
+    "title": "Chương 28: Vu Yếm 28 - Thả sinh động vật hoang dã thất bại",
+    "status": "translated",
+    "paragraphs": 100
+  },
+  {
+    "chapter_id": "ch_029",
+    "chapter_num": 29,
+    "chinese_title": "于厌29 跟我一起走，我可以听你的话",
+    "title": "Chương 29: Vu Yếm 29 - Đi cùng tôi đi, tôi có thể nghe lời anh",
+    "status": "translated",
+    "paragraphs": 118
+  },
+  {
+    "chapter_id": "ch_030",
+    "chapter_num": 30,
+    "chinese_title": "于厌30 是你困住了我",
+    "title": "Chương 30: Vu Yếm 30 - Chính anh là người giam cầm tôi",
+    "status": "translated",
+    "paragraphs": 109
+  },
+  {
+    "chapter_id": "ch_031",
+    "chapter_num": 31,
+    "chinese_title": "于厌31 被赶走了，哭哭",
+    "title": "Chương 31: Vu Yếm 31 - Bị đuổi đi rồi, hu hu",
+    "status": "translated",
+    "paragraphs": 111
+  },
+  {
+    "chapter_id": "ch_032",
+    "chapter_num": 32,
+    "chinese_title": "于厌32 不在，但无处不在",
+    "title": "Chương 32: Vu Yếm 32 - Không ở đây, nhưng hiện diện khắp nơi",
+    "status": "translated",
+    "paragraphs": 101
+  },
+  {
+    "chapter_id": "ch_033",
+    "chapter_num": 33,
+    "chinese_title": "于厌33 孤零零空巢老于一只吖",
+    "title": "Chương 33: Vu Yếm 33 - Một ông chú Vu cô đơn giữ tổ trống đây à",
+    "status": "translated",
+    "paragraphs": 101
+  },
+  {
+    "chapter_id": "ch_034",
+    "chapter_num": 34,
+    "chinese_title": "于厌34 地下城",
+    "title": "Chương 34: Vu Yếm 34 - Thành phố Ngầm",
+    "status": "translated",
+    "paragraphs": 91
+  },
+  {
+    "chapter_id": "ch_035",
+    "chapter_num": 35,
+    "chinese_title": "于厌35 三哥：不知道幺儿能不能养活自己（担心",
+    "title": "Chương 35: Vu Yếm 35 - Anh ba: Không biết bé út có tự nuôi nổi bản thân không (lo lắng)",
+    "status": "translated",
+    "paragraphs": 106
+  },
+  {
+    "chapter_id": "ch_036",
+    "chapter_num": 36,
+    "chinese_title": "于厌36 见面！",
+    "title": "Chương 36: Vu Yếm 36 - Gặp mặt!",
+    "status": "translated",
+    "paragraphs": 85
+  },
+  {
+    "chapter_id": "ch_037",
+    "chapter_num": 37,
+    "chinese_title": "于厌37 于厌：他该不会以为我拍他腰是鼓励吧",
+    "title": "Chương 37: Vu Yếm 37 - Vu Yếm: Cậu ta không phải tưởng tôi vỗ eo cậu ta là cổ vũ đấy chứ",
+    "status": "translated",
+    "paragraphs": 98
+  },
+  {
+    "chapter_id": "ch_038",
+    "chapter_num": 38,
+    "chinese_title": "于厌38 别太爱了你",
+    "title": "Chương 38: Vu Yếm 38 - Đừng có yêu quá đà thế chứ",
+    "status": "translated",
+    "paragraphs": 119
+  },
+  {
+    "chapter_id": "ch_039",
+    "chapter_num": 39,
+    "chinese_title": "于厌39 陆：小情侣别来沾边",
+    "title": "Chương 39: Vu Yếm 39 - Lục: Đôi tình nhân nhỏ đừng tới dây vào tôi",
+    "status": "translated",
+    "paragraphs": 103
+  },
+  {
+    "chapter_id": "ch_040",
+    "chapter_num": 40,
+    "chinese_title": "于厌40 你的每一个决定都在改变命运",
+    "title": "Chương 40: Vu Yếm 40 - Mỗi một quyết định của anh đều đang thay đổi vận mệnh",
+    "status": "translated",
+    "paragraphs": 121
+  },
+  {
+    "chapter_id": "ch_041",
+    "chapter_num": 41,
+    "chinese_title": "于厌41 有的人表面上冷酷可怕，回家后……",
+    "title": "Chương 41: Vu Yếm 41 - Có những người bề ngoài lạnh lùng đáng sợ, về nhà rồi…",
+    "status": "translated",
+    "paragraphs": 96
+  },
+  {
+    "chapter_id": "ch_042",
+    "chapter_num": 42,
+    "chinese_title": "于厌42 蜜月期",
+    "title": "Chương 42: Vu Yếm 42 - Tuần trăng mật",
+    "status": "translated",
+    "paragraphs": 107
+  },
+  {
+    "chapter_id": "ch_043",
+    "chapter_num": 43,
+    "chinese_title": "于厌43 小闺女攻是什么登西我笑发财",
+    "title": "Chương 43: Vu Yếm 43 - Công kiểu con gái nhỏ là cái quái gì vậy cười chết mất",
+    "status": "translated",
+    "paragraphs": 130
+  },
+  {
+    "chapter_id": "ch_044",
+    "chapter_num": 44,
+    "chinese_title": "于厌44 评论在干嘛，不确定，再看看",
+    "title": "Chương 44: Vu Yếm 44 - Bình luận: đang làm gì đấy, không chắc lắm, ngó thêm chút đã",
+    "status": "translated",
+    "paragraphs": 98
+  },
+  {
+    "chapter_id": "ch_045",
+    "chapter_num": 45,
+    "chinese_title": "于厌45 死神012",
+    "title": "Chương 45: Vu Yếm 45 - Tử thần 012",
+    "status": "translated",
+    "paragraphs": 117
+  },
+  {
+    "chapter_id": "ch_046",
+    "chapter_num": 46,
+    "chinese_title": "于厌46 你哥还是你哥",
+    "title": "Chương 46: Vu Yếm 46 - Anh cậu vẫn mãi là anh cậu",
+    "status": "translated",
+    "paragraphs": 134
+  },
+  {
+    "chapter_id": "ch_047",
+    "chapter_num": 47,
+    "chinese_title": "于厌47 啊，感觉摄入糖分过多了",
+    "title": "Chương 47: Vu Yếm 47 - À, cảm giác hấp thu quá nhiều đường rồi",
+    "status": "translated",
+    "paragraphs": 125
+  },
+  {
+    "chapter_id": "ch_048",
+    "chapter_num": 48,
+    "chinese_title": "于厌48 小鸟喂食",
+    "title": "Chương 48: Vu Yếm 48 - Chim nhỏ mớm ăn",
+    "status": "translated",
+    "paragraphs": 117
+  },
+  {
+    "chapter_id": "ch_049",
+    "chapter_num": 49,
+    "chinese_title": "于厌49 荒芜区",
+    "title": "Chương 49: Vu Yếm 49 - Vùng Hoang vu",
+    "status": "translated",
+    "paragraphs": 109
+  },
+  {
+    "chapter_id": "ch_050",
+    "chapter_num": 50,
+    "chinese_title": "于厌50 哥，你反派的气质快要掩盖不住了",
+    "title": "Chương 50: Vu Yếm 50 - Anh ơi, khí chất phản diện của anh sắp giấu không nổi nữa rồi",
+    "status": "translated",
+    "paragraphs": 101
+  },
+  {
+    "chapter_id": "ch_051",
+    "chapter_num": 51,
+    "chinese_title": "于厌51 都不按剧本来是吧",
+    "title": "Chương 51: Vu Yếm (51) - Đều không chịu diễn theo kịch bản hết nhỉ",
+    "status": "translated",
+    "paragraphs": 108
+  },
+  {
+    "chapter_id": "ch_052",
+    "chapter_num": 52,
+    "chinese_title": "于厌52 三哥：有爱就可以了吗？我试试",
+    "title": "Chương 52: Vu Yếm (52) - Anh ba: Chỉ cần có tình yêu là được sao? Để tôi thử xem",
+    "status": "translated",
+    "paragraphs": 146
+  },
+  {
+    "chapter_id": "ch_053",
+    "chapter_num": 53,
+    "chinese_title": "于厌53 从小蝙蝠变成小白鸟",
+    "title": "Chương 53: Vu Yếm (53) - Biến từ dơi nhỏ thành chim trắng nhỏ",
+    "status": "translated",
+    "paragraphs": 126
+  },
+  {
+    "chapter_id": "ch_054",
+    "chapter_num": 54,
+    "chinese_title": "番外 于家五兄弟日常&于医生和男大学生012小剧场",
+    "title": "Chương 54: Phiên ngoại - Ngày thường của năm anh em nhà họ Vu & Tiểu kịch trường: Bác sĩ Vu và nam sinh viên 012",
+    "status": "translated",
+    "paragraphs": 117
+  },
+  {
+    "chapter_id": "ch_055",
+    "chapter_num": 55,
+    "chinese_title": "于实01 一款居家必备的男人",
+    "title": "Chương 55: Vu Thực 01 - Mẫu đàn ông không thể thiếu trong nhà",
+    "status": "translated",
+    "paragraphs": 108
+  },
+  {
+    "chapter_id": "ch_056",
+    "chapter_num": 56,
+    "chinese_title": "于实02 风雪乡，一款貌美捏捏人偶",
+    "title": "Chương 56: Vu Thực 02 - Phong Tuyết Hương, một búp bê nắn bóp xinh đẹp",
+    "status": "translated",
+    "paragraphs": 117
+  },
+  {
+    "chapter_id": "ch_057",
+    "chapter_num": 57,
+    "chinese_title": "于实03 唤醒！",
+    "title": "Chương 57: Vu Thực 03 - Đánh thức!",
+    "status": "translated",
+    "paragraphs": 115
+  },
+  {
+    "chapter_id": "ch_058",
+    "chapter_num": 58,
+    "chinese_title": "于实04 小蝴蝶可怜，小蝴蝶害怕",
+    "title": "Chương 58: Vu Thực 04 - Bướm nhỏ đáng thương, bướm nhỏ sợ hãi",
+    "status": "translated",
+    "paragraphs": 116
+  },
+  {
+    "chapter_id": "ch_059",
+    "chapter_num": 59,
+    "chinese_title": "于实05 迷镜之中",
+    "title": "Chương 59: Vu Thực 05 - Trong mê kính",
+    "status": "translated",
+    "paragraphs": 103
+  },
+  {
+    "chapter_id": "ch_060",
+    "chapter_num": 60,
+    "chinese_title": "于实06 捉蝴蝶",
+    "title": "Chương 60: Vu Thực 06 - Bắt bướm",
+    "status": "translated",
+    "paragraphs": 118
+  },
+  {
+    "chapter_id": "ch_061",
+    "chapter_num": 61,
+    "chinese_title": "于实07 风雪乡：扒拉一下",
+    "title": "Chương 61: Vu Thực 07 - Phong Tuyết Hương: Khều nhẹ một cái",
+    "status": "translated",
+    "paragraphs": 101
+  },
+  {
+    "chapter_id": "ch_062",
+    "chapter_num": 62,
+    "chinese_title": "于实08 老四的场合",
+    "title": "Chương 62: Vu Thực 08 - Sân khấu của anh Tư",
+    "status": "translated",
+    "paragraphs": 109
+  },
+  {
+    "chapter_id": "ch_063",
+    "chapter_num": 63,
+    "chinese_title": "于实09 蝴蝶除魔，无污染，无残留",
+    "title": "Chương 63: Vu Thực 09 - Bươm bướm trừ ma, không ô nhiễm, không tồn dư",
+    "status": "translated",
+    "paragraphs": 114
+  },
+  {
+    "chapter_id": "ch_064",
+    "chapter_num": 64,
+    "chinese_title": "于实10 小蝴蝶唯心，老四唯物",
+    "title": "Chương 64: Vu Thực 10 - Bươm bướm nhỏ duy tâm, anh Tư duy vật",
+    "status": "translated",
+    "paragraphs": 121
+  },
+  {
+    "chapter_id": "ch_065",
+    "chapter_num": 65,
+    "chinese_title": "于实11 回到现实",
+    "title": "Chương 65: Vu Thực 11 - Trở về thực tại",
+    "status": "translated",
+    "paragraphs": 125
+  },
+  {
+    "chapter_id": "ch_066",
+    "chapter_num": 66,
+    "chinese_title": "于实12 一起住",
+    "title": "Chương 66: Vu Thực 12 - Ở chung",
+    "status": "translated",
+    "paragraphs": 97
+  },
+  {
+    "chapter_id": "ch_067",
+    "chapter_num": 67,
+    "chinese_title": "于实13 吃饭了！",
+    "title": "Chương 67: Vu Thực 13 - Ăn cơm nào!",
+    "status": "translated",
+    "paragraphs": 110
+  },
+  {
+    "chapter_id": "ch_068",
+    "chapter_num": 68,
+    "chinese_title": "于实14 七哥",
+    "title": "Chương 68: Vu Thực 14 - Anh bảy",
+    "status": "translated",
+    "paragraphs": 113
+  },
+  {
+    "chapter_id": "ch_069",
+    "chapter_num": 69,
+    "chinese_title": "于实15 这就是区别对待",
+    "title": "Chương 69: Vu Thực 15 - Đây chính là đối xử phân biệt",
+    "status": "translated",
+    "paragraphs": 113
+  },
+  {
+    "chapter_id": "ch_070",
+    "chapter_num": 70,
+    "chinese_title": "于实16 老四：我只是一个打工人罢了",
+    "title": "Chương 70: Vu Thực 16 – Anh tư: Tôi chỉ là một kẻ làm thuê",
+    "status": "translated",
+    "paragraphs": 102
+  },
+  {
+    "chapter_id": "ch_071",
+    "chapter_num": 71,
+    "chinese_title": "于实17 新居",
+    "title": "Chương 71: Vu Thực 17 – Nơi ở mới",
+    "status": "translated",
+    "paragraphs": 114
+  },
+  {
+    "chapter_id": "ch_072",
+    "chapter_num": 72,
+    "chinese_title": "于实18 有花无花",
+    "title": "Chương 72: Vu Thực 18 – Có hoa không hoa",
+    "status": "translated",
+    "paragraphs": 127
+  },
+  {
+    "chapter_id": "ch_073",
+    "chapter_num": 73,
+    "chinese_title": "于实19 吓唬人",
+    "title": "Chương 73: Vu Thực 19 – Dọa người",
+    "status": "translated",
+    "paragraphs": 99
+  },
+  {
+    "chapter_id": "ch_074",
+    "chapter_num": 74,
+    "chinese_title": "于实20 反派的修养",
+    "title": "Chương 74: Vu Thực 20 – Tu dưỡng của phản diện",
+    "status": "translated",
+    "paragraphs": 114
+  },
+  {
+    "chapter_id": "ch_075",
+    "chapter_num": 75,
+    "chinese_title": "于实21 改变剧情",
+    "title": "Chương 75: Vu Thực 21 - Thay đổi cốt truyện",
+    "status": "translated",
+    "paragraphs": 113
+  },
+  {
+    "chapter_id": "ch_076",
+    "chapter_num": 76,
+    "chinese_title": "于实22 剧情，怎么这么多剧情",
+    "title": "Chương 76: Vu Thực 22 - Cốt truyện, sao lại lắm cốt truyện thế",
+    "status": "translated",
+    "paragraphs": 131
+  },
+  {
+    "chapter_id": "ch_077",
+    "chapter_num": 77,
+    "chinese_title": "于实23 啊，我这章怎么写这么多字",
+    "title": "Chương 77: Vu Thực 23 - Ôi trời, sao chương này tôi viết lắm chữ thế",
+    "status": "translated",
+    "paragraphs": 148
+  },
+  {
+    "chapter_id": "ch_078",
+    "chapter_num": 78,
+    "chinese_title": "于实24 粘着系小蝴蝶",
+    "title": "Chương 78: Vu Thực 24 - Bươm bướm nhỏ hệ bám người",
+    "status": "translated",
+    "paragraphs": 115
+  },
+  {
+    "chapter_id": "ch_079",
+    "chapter_num": 79,
+    "chinese_title": "于实25 画符暂停，我去接！",
+    "title": "Chương 79: Vu Thực 25 - Tạm dừng vẽ bùa, tôi đi đón đây!",
+    "status": "translated",
+    "paragraphs": 133
+  },
+  {
+    "chapter_id": "ch_080",
+    "chapter_num": 80,
+    "chinese_title": "于实26 嫉妒",
+    "title": "Chương 80: Vu Thực 26 – Ghen tị",
+    "status": "translated",
+    "paragraphs": 123
+  },
+  {
+    "chapter_id": "ch_081",
+    "chapter_num": 81,
+    "chinese_title": "于实27 尽显反派无耻本色",
+    "title": "Chương 81: Vu Thực 27 – Phô bày trọn vẹn bản chất vô liêm sỉ của phản diện",
+    "status": "translated",
+    "paragraphs": 123
+  },
+  {
+    "chapter_id": "ch_082",
+    "chapter_num": 82,
+    "chinese_title": "于实28 风阔：你们私奔跑这么远？",
+    "title": "Chương 82: Vu Thực 28 – Phong Khoát: Hai người dắt nhau bỏ trốn xa thế cơ à?",
+    "status": "translated",
+    "paragraphs": 119
+  },
+  {
+    "chapter_id": "ch_083",
+    "chapter_num": 83,
+    "chinese_title": "于实29 小蝴蝶在用仅剩的一点自己，努力爱你呀",
+    "title": "Chương 83: Vu Thực 29 – Chú bướm nhỏ đang dốc chút bản thân ít ỏi còn sót lại, cố gắng yêu anh đấy",
+    "status": "translated",
+    "paragraphs": 127
+  },
+  {
+    "chapter_id": "ch_084",
+    "chapter_num": 84,
+    "chinese_title": "于实30 只是雪山旅游而已啦",
+    "title": "Chương 84: Vu Thực 30 – Chỉ là đi du lịch núi tuyết thôi mà",
+    "status": "translated",
+    "paragraphs": 107
+  },
+  {
+    "chapter_id": "ch_085",
+    "chapter_num": 85,
+    "chinese_title": "于实31 基友辣评",
+    "title": "Chương 85: Vu Thực 31 - Bình luận cay nghiệt của bạn thân",
+    "status": "translated",
+    "paragraphs": 116
+  },
+  {
+    "chapter_id": "ch_086",
+    "chapter_num": 86,
+    "chinese_title": "于实32 小蝴蝶，好哄，难搞",
+    "title": "Chương 86: Vu Thực 32 - Bướm nhỏ dễ dỗ, nhưng khó chiều",
+    "status": "translated",
+    "paragraphs": 122
+  },
+  {
+    "chapter_id": "ch_087",
+    "chapter_num": 87,
+    "chinese_title": "于实33 你教我的这些，所有的我都不想忘记。",
+    "title": "Chương 87: Vu Thực 33 - Tất cả những điều anh dạy em, em đều không muốn quên.",
+    "status": "translated",
+    "paragraphs": 109
+  },
+  {
+    "chapter_id": "ch_088",
+    "chapter_num": 88,
+    "chinese_title": "于实34 四哥，蛊王",
+    "title": "Chương 88: Vu Thực 34 - Anh tư, Cổ Vương",
+    "status": "translated",
+    "paragraphs": 119
+  },
+  {
+    "chapter_id": "ch_089",
+    "chapter_num": 89,
+    "chinese_title": "于实35 海边和小孩",
+    "title": "Chương 89: Vu Thực 35 - Bờ biển và trẻ nhỏ",
+    "status": "translated",
+    "paragraphs": 109
+  },
+  {
+    "chapter_id": "ch_090",
+    "chapter_num": 90,
+    "chinese_title": "于实36 长和医院",
+    "title": "Chương 90: Vu Thực 36 - Bệnh viện Trường Hòa",
+    "status": "translated",
+    "paragraphs": 131
+  },
+  {
+    "chapter_id": "ch_091",
+    "chapter_num": 91,
+    "chinese_title": "于实37 幸福",
+    "title": "Chương 91: Vu Thực 37 - Hạnh phúc",
+    "status": "translated",
+    "paragraphs": 114
+  },
+  {
+    "chapter_id": "ch_092",
+    "chapter_num": 92,
+    "chinese_title": "于实38 蝴蝶飞飞",
+    "title": "Chương 92: Vu Thực 38 - Bướm bay bay",
+    "status": "translated",
+    "paragraphs": 108
+  },
+  {
+    "chapter_id": "ch_093",
+    "chapter_num": 93,
+    "chinese_title": "于实39 枯叶蝶？",
+    "title": "Chương 93: Vu Thực 39 - Bướm Lá Khô?",
+    "status": "translated",
+    "paragraphs": 139
+  },
+  {
+    "chapter_id": "ch_094",
+    "chapter_num": 94,
+    "chinese_title": "于实40 不好看的蝴蝶也喜欢",
+    "title": "Chương 94: Vu Thực 40 - Bướm không đẹp cũng thích",
+    "status": "translated",
+    "paragraphs": 102
+  },
+  {
+    "chapter_id": "ch_095",
+    "chapter_num": 95,
+    "chinese_title": "于实41 冬至",
+    "title": "Chương 95: Vu Thực 41 – Đông chí",
+    "status": "translated",
+    "paragraphs": 118
+  },
+  {
+    "chapter_id": "ch_096",
+    "chapter_num": 96,
+    "chinese_title": "于实42 蝴蝶蛹",
+    "title": "Chương 96: Vu Thực 42 – Kén bướm",
+    "status": "translated",
+    "paragraphs": 128
+  },
+  {
+    "chapter_id": "ch_097",
+    "chapter_num": 97,
+    "chinese_title": "于实43 到底谁是反派啊",
+    "title": "Chương 97: Vu Thực 43 – Rốt cuộc ai mới là phản diện đây",
+    "status": "translated",
+    "paragraphs": 124
+  },
+  {
+    "chapter_id": "ch_098",
+    "chapter_num": 98,
+    "chinese_title": "于实44 这不就来了",
+    "title": "Chương 98: Vu Thực 44 – Chẳng phải tới ngay đây sao",
+    "status": "translated",
+    "paragraphs": 132
+  },
+  {
+    "chapter_id": "ch_099",
+    "chapter_num": 99,
+    "chinese_title": "于实45 丑样子被看到了！",
+    "title": "Chương 99: Vu Thực 45 - Bộ dạng xấu xí bị nhìn thấy mất rồi!",
+    "status": "translated",
+    "paragraphs": 120
+  },
+  {
+    "chapter_id": "ch_100",
+    "chapter_num": 100,
+    "chinese_title": "于实46 周识？哪位？",
+    "title": "Chương 100: Vu Thực 46 - Chu Thức? Vị nào thế?",
+    "status": "translated",
+    "paragraphs": 130
+  },
+  {
+    "chapter_id": "ch_101",
+    "chapter_num": 101,
+    "chinese_title": "于实47 辛流：真可怕呀",
+    "title": "Chương 101: Vu Thực 47 - Tân Lưu: Đáng sợ quá đi",
+    "status": "translated",
+    "paragraphs": 110
+  },
+  {
+    "chapter_id": "ch_102",
+    "chapter_num": 102,
+    "chinese_title": "于实48 折磨你？是奖励你！",
+    "title": "Chương 102: Vu Thực 48 - Hành hạ em? Là đang thưởng cho em đấy!",
+    "status": "translated",
+    "paragraphs": 118
+  },
+  {
+    "chapter_id": "ch_103",
+    "chapter_num": 103,
+    "chinese_title": "于实49 不是同一个人哈",
+    "title": "Chương 103: Vu Thực 49 - Không phải cùng một người đâu nhé",
+    "status": "translated",
+    "paragraphs": 105
+  },
+  {
+    "chapter_id": "ch_104",
+    "chapter_num": 104,
+    "chinese_title": "于实50 收尾收尾！",
+    "title": "Chương 104: Vu Thực 50 - Thu lưới kết màn!",
+    "status": "translated",
+    "paragraphs": 104
+  },
+  {
+    "chapter_id": "ch_105",
+    "chapter_num": 105,
+    "chinese_title": "于实51 破茧成蝶",
+    "title": "Chương 105: Vu Thực 51 - Phá kén hóa bướm",
+    "status": "translated",
+    "paragraphs": 114
+  },
+  {
+    "chapter_id": "ch_106",
+    "chapter_num": 106,
+    "chinese_title": "番外 老四的礼物",
+    "title": "Chương 106: Phiên ngoại - Món quà của anh Tư",
+    "status": "translated",
+    "paragraphs": 120
+  },
+  {
+    "chapter_id": "ch_107",
+    "chapter_num": 107,
+    "chinese_title": "于乐01 乐子人来了！",
+    "title": "Chương 107: Vu Nhạc 01 - Kẻ thích tìm trò vui đã tới!",
+    "status": "translated",
+    "paragraphs": 115
+  },
+  {
+    "chapter_id": "ch_108",
+    "chapter_num": 108,
+    "chinese_title": "于乐02 姐姐，是我自己摔了，和大师兄没关系的",
+    "title": "Chương 108: Vu Nhạc 02 - Tỷ tỷ, là đệ tự ngã đấy, không liên quan đến đại sư huynh đâu",
+    "status": "translated",
+    "paragraphs": 111
+  },
+  {
+    "chapter_id": "ch_109",
+    "chapter_num": 109,
+    "chinese_title": "于乐03 大师兄与我是同道中人",
+    "title": "Chương 109: Vu Nhạc 03 - Đại sư huynh và đệ là người cùng một đạo",
+    "status": "translated",
+    "paragraphs": 117
+  },
+  {
+    "chapter_id": "ch_110",
+    "chapter_num": 110,
+    "chinese_title": "于乐04 看完后系统和我的基友都震惊了",
+    "title": "Chương 110: Vu Nhạc 04 - Xem xong cả hệ thống lẫn bạn thân của ta đều kinh ngạc",
+    "status": "translated",
+    "paragraphs": 123
+  },
+  {
+    "chapter_id": "ch_111",
+    "chapter_num": 111,
+    "chinese_title": "于乐05 亦正亦邪",
+    "title": "Chương 111: Vu Nhạc 05 - Nửa chính nửa tà",
+    "status": "translated",
+    "paragraphs": 102
+  },
+  {
+    "chapter_id": "ch_112",
+    "chapter_num": 112,
+    "chinese_title": "于乐06 大师兄，小师弟，同行",
+    "title": "Chương 112: Vu Nhạc 06 - Đại sư huynh, tiểu sư đệ, đồng hành",
+    "status": "translated",
+    "paragraphs": 98
+  },
+  {
+    "chapter_id": "ch_113",
+    "chapter_num": 113,
+    "chinese_title": "于乐07 嘴边的小肥羊",
+    "title": "Chương 113: Vu Nhạc 07 - Con cừu béo dâng tận miệng",
+    "status": "translated",
+    "paragraphs": 135
+  },
+  {
+    "chapter_id": "ch_114",
+    "chapter_num": 114,
+    "chinese_title": "于乐08 这怎么不算拯救呢",
+    "title": "Chương 114: Vu Nhạc 08 - Thế này sao lại không tính là cứu rỗi chứ",
+    "status": "translated",
+    "paragraphs": 106
+  },
+  {
+    "chapter_id": "ch_115",
+    "chapter_num": 115,
+    "chinese_title": "于乐09 乐乐我的小甜心",
+    "title": "Chương 115: Vu Nhạc 09 - Nhạc Nhạc, bé cưng ngọt ngào của ta",
+    "status": "translated",
+    "paragraphs": 117
+  },
+  {
+    "chapter_id": "ch_116",
+    "chapter_num": 116,
+    "chinese_title": "于乐10 乐乐，你真是有出息",
+    "title": "Chương 116: Vu Nhạc 10 - Nhạc Nhạc, cậu thật có tiền đồ",
+    "status": "translated",
+    "paragraphs": 107
+  },
+  {
+    "chapter_id": "ch_117",
+    "chapter_num": 117,
+    "chinese_title": "于乐11 大师兄：被老婆欺骗的一生开始了",
+    "title": "Chương 117: Vu Nhạc (11) - Đại sư huynh: Khởi đầu một đời bị vợ lừa",
+    "status": "translated",
+    "paragraphs": 113
+  },
+  {
+    "chapter_id": "ch_118",
+    "chapter_num": 118,
+    "chinese_title": "于乐12 地狱笑话：血脉相连",
+    "title": "Chương 118: Vu Nhạc (12) - Chuyện cười địa ngục: Huyết mạch tương liên",
+    "status": "translated",
+    "paragraphs": 112
+  },
+  {
+    "chapter_id": "ch_119",
+    "chapter_num": 119,
+    "chinese_title": "于乐13 欺诈大师",
+    "title": "Chương 119: Vu Nhạc (13) - Bậc thầy lừa đảo",
+    "status": "translated",
+    "paragraphs": 121
+  },
+  {
+    "chapter_id": "ch_120",
+    "chapter_num": 120,
+    "chinese_title": "于乐14 乐乐坏",
+    "title": "Chương 120: Vu Nhạc (14) - Nhạc Nhạc xấu xa",
+    "status": "translated",
+    "paragraphs": 131
+  },
+  {
+    "chapter_id": "ch_121",
+    "chapter_num": 121,
+    "chinese_title": "于乐15 乐乐：拿捏",
+    "title": "Chương 121: Vu Nhạc (15) - Nhạc Nhạc: Nắm gọn trong tay",
+    "status": "translated",
+    "paragraphs": 114
+  },
+  {
+    "chapter_id": "ch_122",
+    "chapter_num": 122,
+    "chinese_title": "于乐16 大师兄，教我",
+    "title": "Chương 122: Vu Nhạc 16 - Đại sư huynh, dạy đệ",
+    "status": "translated",
+    "paragraphs": 116
+  },
+  {
+    "chapter_id": "ch_123",
+    "chapter_num": 123,
+    "chinese_title": "于乐17 大师兄，你能分清自己在吃谁的醋吗",
+    "title": "Chương 123: Vu Nhạc 17 - Đại sư huynh, huynh có phân biệt nổi mình đang ghen với ai không",
+    "status": "translated",
+    "paragraphs": 104
+  },
+  {
+    "chapter_id": "ch_124",
+    "chapter_num": 124,
+    "chinese_title": "于乐18 赔偿！",
+    "title": "Chương 124: Vu Nhạc 18 - Bồi thường!",
+    "status": "translated",
+    "paragraphs": 121
+  },
+  {
+    "chapter_id": "ch_125",
+    "chapter_num": 125,
+    "chinese_title": "于乐19 孝顺",
+    "title": "Chương 125: Vu Nhạc 19 - Hiếu thuận",
+    "status": "translated",
+    "paragraphs": 120
+  },
+  {
+    "chapter_id": "ch_126",
+    "chapter_num": 126,
+    "chinese_title": "于乐20 商山谢家",
+    "title": "Chương 126: Vu Nhạc 20 - Thương Sơn Tạ gia",
+    "status": "translated",
+    "paragraphs": 118
+  },
+  {
+    "chapter_id": "ch_127",
+    "chapter_num": 127,
+    "chinese_title": "于乐21 谢集被魔修包围的一生",
+    "title": "Chương 127: Vu Nhạc (21) - Một đời bị ma tu vây quanh của Tạ Tập",
+    "status": "translated",
+    "paragraphs": 123
+  },
+  {
+    "chapter_id": "ch_128",
+    "chapter_num": 128,
+    "chinese_title": "于乐22 小师弟他，仍然爱慕着师妹吗？",
+    "title": "Chương 128: Vu Nhạc (22) - Tiểu sư đệ ấy, liệu có vẫn còn ái mộ sư muội hay không?",
+    "status": "translated",
+    "paragraphs": 110
+  },
+  {
+    "chapter_id": "ch_129",
+    "chapter_num": 129,
+    "chinese_title": "于乐23 大师兄确实是一个魔修。",
+    "title": "Chương 129: Vu Nhạc (23) - Đại sư huynh quả thực là một ma tu",
+    "status": "translated",
+    "paragraphs": 195
+  },
+  {
+    "chapter_id": "ch_130",
+    "chapter_num": 130,
+    "chinese_title": "于乐24 大师兄，你是个魔族啊。",
+    "title": "Chương 130: Vu Nhạc (24) - Đại sư huynh, huynh là một ma tộc đấy.",
+    "status": "translated",
+    "paragraphs": 123
+  },
+  {
+    "chapter_id": "ch_131",
+    "chapter_num": 131,
+    "chinese_title": "于乐25 回去好好地当你的大师兄。",
+    "title": "Chương 131: Vu Nhạc (25) - Quay về làm cho tốt đại sư huynh của huynh đi",
+    "status": "translated",
+    "paragraphs": 108
+  },
+  {
+    "chapter_id": "ch_132",
+    "chapter_num": 132,
+    "chinese_title": "于乐26 磨人",
+    "title": "Chương 132: Vu Nhạc (26) - Hành người",
+    "status": "translated",
+    "paragraphs": 113
+  },
+  {
+    "chapter_id": "ch_133",
+    "chapter_num": 133,
+    "chinese_title": "于乐27 竹林野草",
+    "title": "Chương 133: Vu Nhạc 27 - Rừng trúc cỏ dại",
+    "status": "translated",
+    "paragraphs": 124
+  },
+  {
+    "chapter_id": "ch_134",
+    "chapter_num": 134,
+    "chinese_title": "于乐28 极乐国",
+    "title": "Chương 134: Vu Nhạc 28 - Cực Lạc Quốc",
+    "status": "translated",
+    "paragraphs": 110
+  },
+  {
+    "chapter_id": "ch_135",
+    "chapter_num": 135,
+    "chinese_title": "于乐29 乐乐大魔王！",
+    "title": "Chương 135: Vu Nhạc 29 - Đại Ma Vương Nhạc Nhạc!",
+    "status": "translated",
+    "paragraphs": 116
+  },
+  {
+    "chapter_id": "ch_136",
+    "chapter_num": 136,
+    "chinese_title": "于乐30 乐乐：我心慈手软还念旧",
+    "title": "Chương 136: Vu Nhạc 30 - Nhạc Nhạc: Ta lòng từ bi mềm dạ lại trọng tình cũ",
+    "status": "translated",
+    "paragraphs": 120
+  },
+  {
+    "chapter_id": "ch_137",
+    "chapter_num": 137,
+    "chinese_title": "于乐31 乐乐：我的王后",
+    "title": "Chương 137: Vu Nhạc 31 - Nhạc Nhạc: Vương hậu của ta",
+    "status": "translated",
+    "paragraphs": 128
+  },
+  {
+    "chapter_id": "ch_138",
+    "chapter_num": 138,
+    "chinese_title": "于乐32 你心仪之人难道不是师妹？",
+    "title": "Chương 138: Vu Nhạc 32 - Người trong lòng đệ chẳng lẽ không phải sư muội?",
+    "status": "translated",
+    "paragraphs": 116
+  },
+  {
+    "chapter_id": "ch_139",
+    "chapter_num": 139,
+    "chinese_title": "于乐33 大师兄，你为什么而战？",
+    "title": "Chương 139: Vu Nhạc 33 - Đại sư huynh, huynh vì điều gì mà chiến đấu?",
+    "status": "translated",
+    "paragraphs": 111
+  },
+  {
+    "chapter_id": "ch_140",
+    "chapter_num": 140,
+    "chinese_title": "于乐34 乐乐，说服大师",
+    "title": "Chương 140: Vu Nhạc 34 - Nhạc Nhạc, thuyết phục đại sư",
+    "status": "translated",
+    "paragraphs": 106
+  },
+  {
+    "chapter_id": "ch_141",
+    "chapter_num": 141,
+    "chinese_title": "于乐35 像女主爱男主那么爱我",
+    "title": "Chương 141: Vu Nhạc 35 - Yêu ta như cách nữ chính yêu nam chính vậy",
+    "status": "translated",
+    "paragraphs": 110
+  },
+  {
+    "chapter_id": "ch_142",
+    "chapter_num": 142,
+    "chinese_title": "于乐36 大师兄还是太爱了",
+    "title": "Chương 142: Vu Nhạc 36 - Đại sư huynh vẫn là quá yêu rồi",
+    "status": "translated",
+    "paragraphs": 109
+  },
+  {
+    "chapter_id": "ch_143",
+    "chapter_num": 143,
+    "chinese_title": "于乐37 不清醒的小魔王",
+    "title": "Chương 143: Vu Nhạc 37 - Tiểu ma vương không tỉnh táo",
+    "status": "translated",
+    "paragraphs": 128
+  },
+  {
+    "chapter_id": "ch_144",
+    "chapter_num": 144,
+    "chinese_title": "于乐38 狼来了",
+    "title": "Chương 144: Vu Nhạc 38 - Sói tới rồi",
+    "status": "translated",
+    "paragraphs": 112
+  },
+  {
+    "chapter_id": "ch_145",
+    "chapter_num": 145,
+    "chinese_title": "于乐39 谈情说爱啦",
+    "title": "Chương 145: Vu Nhạc 39 - Yêu đương rồi nha",
+    "status": "translated",
+    "paragraphs": 110
+  },
+  {
+    "chapter_id": "ch_146",
+    "chapter_num": 146,
+    "chinese_title": "于乐40 小情侣闹脾气是这样的",
+    "title": "Chương 146: Vu Nhạc 40 - Đôi tình nhân nhỏ giận dỗi là thế đấy",
+    "status": "translated",
+    "paragraphs": 105
+  },
+  {
+    "chapter_id": "ch_147",
+    "chapter_num": 147,
+    "chinese_title": "于乐41 反派乐乐究极进化",
+    "title": "Chương 147: Vu Nhạc 41 - Phản diện Nhạc Nhạc tiến hóa tối thượng",
+    "status": "translated",
+    "paragraphs": 116
+  },
+  {
+    "chapter_id": "ch_148",
+    "chapter_num": 148,
+    "chinese_title": "于乐42 你还是这么听师妹的话",
+    "title": "Chương 148: Vu Nhạc 42 - Huynh vẫn nghe lời sư muội thế nhỉ",
+    "status": "translated",
+    "paragraphs": 127
+  },
+  {
+    "chapter_id": "ch_149",
+    "chapter_num": 149,
+    "chinese_title": "番外 于家兄弟现代番外：小五的早恋情况",
+    "title": "Chương 149: Ngoại truyện - Ngoại truyện hiện đại anh em nhà họ Vu: Tình hình yêu sớm của Tiểu Ngũ",
+    "status": "translated",
+    "paragraphs": 137
+  },
+  {
+    "chapter_id": "ch_150",
+    "chapter_num": 150,
+    "chinese_title": "于漠01 二哥！",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 121
+  },
+  {
+    "chapter_id": "ch_151",
+    "chapter_num": 151,
+    "chinese_title": "于漠02 妹妹！",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 101
+  },
+  {
+    "chapter_id": "ch_152",
+    "chapter_num": 152,
+    "chinese_title": "于漠03 反派的气质根本掩盖不了",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 116
+  },
+  {
+    "chapter_id": "ch_153",
+    "chapter_num": 153,
+    "chinese_title": "于漠04 间谍反派，堂堂登场！",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 110
+  },
+  {
+    "chapter_id": "ch_154",
+    "chapter_num": 154,
+    "chinese_title": "于漠05 赐福洗礼",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 101
+  },
+  {
+    "chapter_id": "ch_155",
+    "chapter_num": 155,
+    "chinese_title": "于漠06 黄毛",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 109
+  },
+  {
+    "chapter_id": "ch_156",
+    "chapter_num": 156,
+    "chinese_title": "于漠07 主角组",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 123
+  },
+  {
+    "chapter_id": "ch_157",
+    "chapter_num": 157,
+    "chinese_title": "于漠08 夜会",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 117
+  },
+  {
+    "chapter_id": "ch_158",
+    "chapter_num": 158,
+    "chinese_title": "于漠09 多疑，但目测有恋爱脑成分",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 103
+  },
+  {
+    "chapter_id": "ch_159",
+    "chapter_num": 159,
+    "chinese_title": "于漠10 我当然是想要接受考验了",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 108
+  },
+  {
+    "chapter_id": "ch_160",
+    "chapter_num": 160,
+    "chinese_title": "于漠11 二哥：安排",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 109
+  },
+  {
+    "chapter_id": "ch_161",
+    "chapter_num": 161,
+    "chinese_title": "于漠12 二哥，真正的魔鬼",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 109
+  },
+  {
+    "chapter_id": "ch_162",
+    "chapter_num": 162,
+    "chinese_title": "于漠13 是谁",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 105
+  },
+  {
+    "chapter_id": "ch_163",
+    "chapter_num": 163,
+    "chinese_title": "于漠14 二哥：搞不懂",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 97
+  },
+  {
+    "chapter_id": "ch_164",
+    "chapter_num": 164,
+    "chinese_title": "于漠15 基友：两天你就写这么点吗？（真没人性啊",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 109
+  },
+  {
+    "chapter_id": "ch_165",
+    "chapter_num": 165,
+    "chinese_title": "于漠16 夏莉的老师人选",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 109
+  },
+  {
+    "chapter_id": "ch_166",
+    "chapter_num": 166,
+    "chinese_title": "于漠17 感情导师怎么不是老师呢",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 104
+  },
+  {
+    "chapter_id": "ch_167",
+    "chapter_num": 167,
+    "chinese_title": "于漠18 贴贴",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 98
+  },
+  {
+    "chapter_id": "ch_168",
+    "chapter_num": 168,
+    "chinese_title": "于漠19 嘴强王者",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 133
+  },
+  {
+    "chapter_id": "ch_169",
+    "chapter_num": 169,
+    "chinese_title": "于漠20 谁做的",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 112
+  },
+  {
+    "chapter_id": "ch_170",
+    "chapter_num": 170,
+    "chinese_title": "于漠21 反派要死了",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 148
+  },
+  {
+    "chapter_id": "ch_171",
+    "chapter_num": 171,
+    "chinese_title": "于漠22 死在这里的话，以后要怎么和我相遇？",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 130
+  },
+  {
+    "chapter_id": "ch_172",
+    "chapter_num": 172,
+    "chinese_title": "于漠23 你不是欲望女神的信徒，是我的。",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 133
+  },
+  {
+    "chapter_id": "ch_173",
+    "chapter_num": 173,
+    "chinese_title": "于漠24 相遇本如露水般短暂",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 152
+  },
+  {
+    "chapter_id": "ch_174",
+    "chapter_num": 174,
+    "chinese_title": "于漠25 终于找到人了。",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 131
+  },
+  {
+    "chapter_id": "ch_175",
+    "chapter_num": 175,
+    "chinese_title": "于漠26 咦，这是什么？更新！",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 111
+  },
+  {
+    "chapter_id": "ch_176",
+    "chapter_num": 176,
+    "chinese_title": "于漠27 二哥房间里的金丝雀",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 102
+  },
+  {
+    "chapter_id": "ch_177",
+    "chapter_num": 177,
+    "chinese_title": "于漠28 注定的死亡",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 111
+  },
+  {
+    "chapter_id": "ch_178",
+    "chapter_num": 178,
+    "chinese_title": "于漠29 为了伴侣，我和他一起成为反派",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 101
+  },
+  {
+    "chapter_id": "ch_179",
+    "chapter_num": 179,
+    "chinese_title": "于漠30 追来了",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 93
+  },
+  {
+    "chapter_id": "ch_180",
+    "chapter_num": 180,
+    "chinese_title": "于漠31 祈祷",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 105
+  },
+  {
+    "chapter_id": "ch_181",
+    "chapter_num": 181,
+    "chinese_title": "于漠32 厄洛伦，不要对我这么残忍",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 115
+  },
+  {
+    "chapter_id": "ch_182",
+    "chapter_num": 182,
+    "chinese_title": "于漠33 厄洛伦，你想当一个神明。",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 122
+  },
+  {
+    "chapter_id": "ch_183",
+    "chapter_num": 183,
+    "chinese_title": "于漠34 冬雪节",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 119
+  },
+  {
+    "chapter_id": "ch_184",
+    "chapter_num": 184,
+    "chinese_title": "于漠35 珀露特，你怎么不笑了",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 111
+  },
+  {
+    "chapter_id": "ch_185",
+    "chapter_num": 185,
+    "chinese_title": "于漠36 醋",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 113
+  },
+  {
+    "chapter_id": "ch_186",
+    "chapter_num": 186,
+    "chinese_title": "于漠37 珀露特：:)",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 109
+  },
+  {
+    "chapter_id": "ch_187",
+    "chapter_num": 187,
+    "chinese_title": "于漠38 这里真好。",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 114
+  },
+  {
+    "chapter_id": "ch_188",
+    "chapter_num": 188,
+    "chinese_title": "于漠39 最冷的季节又要来了",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 108
+  },
+  {
+    "chapter_id": "ch_189",
+    "chapter_num": 189,
+    "chinese_title": "于漠40 因为我爱你",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 136
+  },
+  {
+    "chapter_id": "ch_190",
+    "chapter_num": 190,
+    "chinese_title": "于漠41 去当女王",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 143
+  },
+  {
+    "chapter_id": "ch_191",
+    "chapter_num": 191,
+    "chinese_title": "于漠42 反派夫夫，拯救世界",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 125
+  },
+  {
+    "chapter_id": "ch_192",
+    "chapter_num": 192,
+    "chinese_title": "于漠43 先把这辈子过完吧",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 123
+  },
+  {
+    "chapter_id": "ch_193",
+    "chapter_num": 193,
+    "chinese_title": "番外 于家兄弟番外：你们怎么都喜欢男人？",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 116
+  },
+  {
+    "chapter_id": "ch_194",
+    "chapter_num": 194,
+    "chinese_title": "于光01 神说要有光！",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 111
+  },
+  {
+    "chapter_id": "ch_195",
+    "chapter_num": 195,
+    "chinese_title": "于光02 丝巢",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 115
+  },
+  {
+    "chapter_id": "ch_196",
+    "chapter_num": 196,
+    "chinese_title": "于光03 正道之光迫害反派实录",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 112
+  },
+  {
+    "chapter_id": "ch_197",
+    "chapter_num": 197,
+    "chinese_title": "于光04 洗弟",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 105
+  },
+  {
+    "chapter_id": "ch_198",
+    "chapter_num": 198,
+    "chinese_title": "于光05 真正的坏蛋",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 116
+  },
+  {
+    "chapter_id": "ch_199",
+    "chapter_num": 199,
+    "chinese_title": "于光06 大哥最厉害",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 110
+  },
+  {
+    "chapter_id": "ch_200",
+    "chapter_num": 200,
+    "chinese_title": "于光07 大哥：不好！",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 108
+  },
+  {
+    "chapter_id": "ch_201",
+    "chapter_num": 201,
+    "chinese_title": "于光08 正义的哥和黑暗的饭",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 119
+  },
+  {
+    "chapter_id": "ch_202",
+    "chapter_num": 202,
+    "chinese_title": "于光09 猫",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 115
+  },
+  {
+    "chapter_id": "ch_203",
+    "chapter_num": 203,
+    "chinese_title": "于光10 我也略通一些拳脚",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 119
+  },
+  {
+    "chapter_id": "ch_204",
+    "chapter_num": 204,
+    "chinese_title": "于光11 金刚石大哥",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 115
+  },
+  {
+    "chapter_id": "ch_205",
+    "chapter_num": 205,
+    "chinese_title": "于光12 主角待遇",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 119
+  },
+  {
+    "chapter_id": "ch_206",
+    "chapter_num": 206,
+    "chinese_title": "于光13 锻炼",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 114
+  },
+  {
+    "chapter_id": "ch_207",
+    "chapter_num": 207,
+    "chinese_title": "于光14 弟弟，教材",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 110
+  },
+  {
+    "chapter_id": "ch_208",
+    "chapter_num": 208,
+    "chinese_title": "于光15 猛虎下山",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 112
+  },
+  {
+    "chapter_id": "ch_209",
+    "chapter_num": 209,
+    "chinese_title": "于光16 大哥带班实习",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 146
+  },
+  {
+    "chapter_id": "ch_210",
+    "chapter_num": 210,
+    "chinese_title": "于光17 有毒",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 141
+  },
+  {
+    "chapter_id": "ch_211",
+    "chapter_num": 211,
+    "chinese_title": "于光18 啊，大哥你真打啊？",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 119
+  },
+  {
+    "chapter_id": "ch_212",
+    "chapter_num": 212,
+    "chinese_title": "于光19 主角团成员",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 128
+  },
+  {
+    "chapter_id": "ch_213",
+    "chapter_num": 213,
+    "chinese_title": "于光20 打架！",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 117
+  },
+  {
+    "chapter_id": "ch_214",
+    "chapter_num": 214,
+    "chinese_title": "于光21 未能破防",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 130
+  },
+  {
+    "chapter_id": "ch_215",
+    "chapter_num": 215,
+    "chinese_title": "于光22 屑上司",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 113
+  },
+  {
+    "chapter_id": "ch_216",
+    "chapter_num": 216,
+    "chinese_title": "于光23 说话啦",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 111
+  },
+  {
+    "chapter_id": "ch_217",
+    "chapter_num": 217,
+    "chinese_title": "于光24 大哥：吃我一拳！",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 118
+  },
+  {
+    "chapter_id": "ch_218",
+    "chapter_num": 218,
+    "chinese_title": "于光25 重新集结！",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 125
+  },
+  {
+    "chapter_id": "ch_219",
+    "chapter_num": 219,
+    "chinese_title": "于光26 大哥带你体验一百零八种职业",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 129
+  },
+  {
+    "chapter_id": "ch_220",
+    "chapter_num": 220,
+    "chinese_title": "于光27 时光大法",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 115
+  },
+  {
+    "chapter_id": "ch_221",
+    "chapter_num": 221,
+    "chinese_title": "于光28 大哥，一块钢板",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 102
+  },
+  {
+    "chapter_id": "ch_222",
+    "chapter_num": 222,
+    "chinese_title": "于光29 大哥：没人喜欢我啊",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 114
+  },
+  {
+    "chapter_id": "ch_223",
+    "chapter_num": 223,
+    "chinese_title": "于光30 时代变了，少年",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 108
+  },
+  {
+    "chapter_id": "ch_224",
+    "chapter_num": 224,
+    "chinese_title": "于光31 我要大哥安慰我",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 111
+  },
+  {
+    "chapter_id": "ch_225",
+    "chapter_num": 225,
+    "chinese_title": "于光32 我要大哥和我成亲",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 120
+  },
+  {
+    "chapter_id": "ch_226",
+    "chapter_num": 226,
+    "chinese_title": "于光33 哼哼怪",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 120
+  },
+  {
+    "chapter_id": "ch_227",
+    "chapter_num": 227,
+    "chinese_title": "于光34 小皮筋",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 111
+  },
+  {
+    "chapter_id": "ch_228",
+    "chapter_num": 228,
+    "chinese_title": "于光35 准备开新地图",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 111
+  },
+  {
+    "chapter_id": "ch_229",
+    "chapter_num": 229,
+    "chinese_title": "于光36 杜村",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 119
+  },
+  {
+    "chapter_id": "ch_230",
+    "chapter_num": 230,
+    "chinese_title": "于光37 武劲：吾命休矣",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 116
+  },
+  {
+    "chapter_id": "ch_231",
+    "chapter_num": 231,
+    "chinese_title": "于光38 人面蛇",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 123
+  },
+  {
+    "chapter_id": "ch_232",
+    "chapter_num": 232,
+    "chinese_title": "于光39 大哥！大哥！（挥舞荧光棒）",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 123
+  },
+  {
+    "chapter_id": "ch_233",
+    "chapter_num": 233,
+    "chinese_title": "于光40 风雨欲来，但大哥不惧风雨",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 112
+  },
+  {
+    "chapter_id": "ch_234",
+    "chapter_num": 234,
+    "chinese_title": "于光41 大反派封印，解除！",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 103
+  },
+  {
+    "chapter_id": "ch_235",
+    "chapter_num": 235,
+    "chinese_title": "于光42 你们干嘛要去惹他！",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 129
+  },
+  {
+    "chapter_id": "ch_236",
+    "chapter_num": 236,
+    "chinese_title": "于光43 为了大哥，这个反派也可以不当",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 110
+  },
+  {
+    "chapter_id": "ch_237",
+    "chapter_num": 237,
+    "chinese_title": "于光44 音是阴阳怪气的阴",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 111
+  },
+  {
+    "chapter_id": "ch_238",
+    "chapter_num": 238,
+    "chinese_title": "于光45 睡梦",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 117
+  },
+  {
+    "chapter_id": "ch_239",
+    "chapter_num": 239,
+    "chinese_title": "于光46 就像一场梦，醒来还是很感动",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 135
+  },
+  {
+    "chapter_id": "ch_240",
+    "chapter_num": 240,
+    "chinese_title": "于光47 柳暗花明",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 116
+  },
+  {
+    "chapter_id": "ch_241",
+    "chapter_num": 241,
+    "chinese_title": "于光48 等你回来就结婚",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 129
+  },
+  {
+    "chapter_id": "ch_242",
+    "chapter_num": 242,
+    "chinese_title": "于光49 幸福了吧音子",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 120
+  },
+  {
+    "chapter_id": "ch_243",
+    "chapter_num": 243,
+    "chinese_title": "于光50 蜘蛛学会了只捕捉害虫",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 138
+  },
+  {
+    "chapter_id": "ch_244",
+    "chapter_num": 244,
+    "chinese_title": "番外 大哥：通知一下，有新弟弟",
+    "title": "",
+    "status": "raw",
+    "paragraphs": 180
+  }
+]
