@@ -320,6 +320,7 @@ _rpd_lock = get_rpd_lock()
 # RPD limits for each model per API key
 RPD_LIMITS = {
     # "gemini-2.5-flash": 1500,
+    "gemini-3.8-flash": 1500,
     "gemini-3.6-flash": 1500,
     "gemini-3-flash-preview": 1500,
     "gemini-3.5-flash-lite": 2000,
@@ -932,13 +933,13 @@ def generate_with_retry(model, contents, system_instruction, status_w=None, retr
     
     # Chuỗi dự phòng thông minh (Waterfall)
     model_chain = [
-        # "gemini-2.5-flash",
-        "gemini-3.5-flash-lite",
-        "gemini-2.5-flash-lite",
+        "gemini-3.8-flash",
         "gemini-3.6-flash",
         "gemini-3-flash-preview",
+        "gemini-3.5-flash-lite",
         "gemini-3.1-flash-lite",
-        "gemini-flash-lite-latest"
+        "gemini-flash-lite-latest",
+        "gemini-2.5-flash-lite",
     ]
     if 'invalid_models' not in st.session_state:
         st.session_state['invalid_models'] = set()
@@ -1385,6 +1386,7 @@ with st.sidebar:
 
             else:  # Test Models
                 cand_models = [
+                    "gemini-3.8-flash",
                     "gemini-3.6-flash",
                     "gemini-3-flash-preview",
                     "gemini-3.5-flash-lite",
@@ -1396,7 +1398,7 @@ with st.sidebar:
                 selected_models = st.multiselect(
                     "Chọn Models cần test:",
                     cand_models,
-                    default=["gemini-3.6-flash", "gemini-3-flash-preview", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"],
+                    default=["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3-flash-preview", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"],
                     key="quick_test_mod_sel"
                 )
                 if st.button("🧪 Test Models Được Chọn", key="run_test_models_btn", type="primary", use_container_width=True):
@@ -2409,11 +2411,13 @@ if tabs.is_active(5):
                 with c1:
                     target_model = st.selectbox("🤖 AI Model (Truyện tranh):", 
                                               [
-                                                  # "gemini-2.5-flash",
+                                                  "gemini-3.8-flash",
+                                                  "gemini-3.6-flash",
+                                                  "gemini-3-flash-preview",
                                                   "gemini-3.5-flash-lite",
                                                   "gemini-3.1-flash-lite",
                                               ], 
-                                              index=0, help="gemini-3.5-flash-lite có nhiều quota và tốc độ phản hồi nhanh.")
+                                              index=0, help="Ưu tiên các bản Flash đầy đủ (3.8 -> 3.6 -> 3-preview) để OCR/dịch chính xác; dùng Flash-Lite (3.5 -> 3.1) khi cần nhiều quota.")
                 with c2:
                     process_btn = st.button("🚀 Bắt đầu Quét & Dịch", type="primary", use_container_width=True)
 
@@ -2648,11 +2652,60 @@ if tabs.is_active(5):
                     dt = datetime.fromtimestamp(mtime, tz=timezone(timedelta(hours=7)))
                     script_mtime_str = dt.strftime("%H:%M:%S (%d/%m/%Y)")
 
-                col_title, col_ref_btn = st.columns([3, 1.2])
+                def _render_copy_chapter_btn(text_val: str, dom_id: str, label: str = "📋 Copy toàn bộ chap"):
+                    import json as _json
+                    payload = _json.dumps(text_val or "")
+                    components.html(
+                        f"""
+                        <div style="margin:0;padding:0;">
+                            <button id="{dom_id}" style="
+                                width:100%;height:38px;border-radius:8px;
+                                border:1px solid #d0d7de;background:#ffffff;color:#1f2328;
+                                font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+                                font-size:14px;font-weight:500;cursor:pointer;
+                                display:flex;align-items:center;justify-content:center;gap:6px;
+                                transition:all 0.15s ease;
+                            " onmouseover="this.style.borderColor='#0d9488';this.style.color='#0d9488';"
+                              onmouseout="this.style.borderColor='#d0d7de';this.style.color='#1f2328';">
+                                {label}
+                            </button>
+                        </div>
+                        <script>
+                        (function() {{
+                            const btn = document.getElementById("{dom_id}");
+                            const text = {payload};
+                            btn.addEventListener("click", async () => {{
+                                try {{
+                                    await navigator.clipboard.writeText(text);
+                                }} catch (e) {{
+                                    const ta = document.createElement("textarea");
+                                    ta.value = text;
+                                    ta.style.position = "fixed";
+                                    ta.style.opacity = "0";
+                                    document.body.appendChild(ta);
+                                    ta.select();
+                                    document.execCommand("copy");
+                                    document.body.removeChild(ta);
+                                }}
+                                const orig = btn.innerHTML;
+                                btn.innerHTML = "✅ Đã copy!";
+                                btn.style.borderColor = "#0d9488";
+                                btn.style.color = "#0d9488";
+                                setTimeout(() => {{ btn.innerHTML = orig; }}, 2000);
+                            }});
+                        }})();
+                        </script>
+                        """,
+                        height=44,
+                    )
+
+                col_title, col_copy_top, col_ref_btn = st.columns([2.6, 1.2, 1.2])
                 with col_title:
                     st.markdown(f"#### 📑 Biên tập Chapter: {sess_choice}")
                     if script_mtime_str:
                         st.caption(f"🕒 File `script.txt` cập nhật lần cuối: **{script_mtime_str}**")
+                with col_copy_top:
+                    _render_copy_chapter_btn(mh_content, f"mh_copy_top_{sess_choice}")
                 with col_ref_btn:
                     if st.button("🔄 Nạp lại text (Refresh)", key=f"btn_refresh_header_{sess_choice}", use_container_width=True, help="Tải lại toàn bộ kịch bản từ file script.txt trên ổ đĩa (trong trường hợp vừa sửa trực tiếp trong code/file)."):
                         st.session_state[f'_mh_ver_{sess_choice}'] = st.session_state.get(f'_mh_ver_{sess_choice}', 0) + 1
@@ -2836,9 +2889,9 @@ if tabs.is_active(5):
 
                     # Bottom Actions
                     if _has_gdocs:
-                        col_ref, col_dl, col_gdoc = st.columns([1, 1, 1])
+                        col_ref, col_copy_btm, col_dl, col_gdoc = st.columns([1, 1, 1, 1])
                     else:
-                        col_ref, col_dl = st.columns([1, 1])
+                        col_ref, col_copy_btm, col_dl = st.columns([1, 1, 1])
                         col_gdoc = None
 
                     with col_ref:
@@ -2849,6 +2902,9 @@ if tabs.is_active(5):
                                     del st.session_state[k]
                             st.session_state[f'_mh_refreshed_{sess_choice}'] = True
                             st.rerun()
+
+                    with col_copy_btm:
+                        _render_copy_chapter_btn(reconstructed_script, f"mh_copy_btm_{sess_choice}")
 
                     with col_dl:
                          st.download_button("⬇️ Tải Kịch bản (.txt)", reconstructed_script, 
@@ -2921,12 +2977,14 @@ if tabs.is_active(5):
                     st.info("Chưa có danh sách ảnh nào được ghi nhận cho Lịch sử này.")
                     ver = st.session_state.get(f'_mh_ver_{sess_choice}', 0)
                     mh_raw_edit = st.text_area("Nội dung kịch bản:", mh_content, height=600, key=f"mh_raw_edit_{sess_choice}_v{ver}")
-                    c_raw_save, c_raw_ref = st.columns([1, 1])
+                    c_raw_save, c_raw_copy, c_raw_ref = st.columns([1, 1, 1])
                     with c_raw_save:
                         if st.button("💾 Lưu thay đổi", type="primary", key="mh_raw_save", use_container_width=True):
                             save_file(sess_script_path, mh_raw_edit)
                             st.success("✅ Đã lưu kịch bản!")
                             st.rerun()
+                    with c_raw_copy:
+                        _render_copy_chapter_btn(mh_raw_edit, f"mh_copy_raw_{sess_choice}")
                     with c_raw_ref:
                         if st.button("🔄 Nạp lại text (Refresh)", key=f"mh_raw_refresh_{sess_choice}", use_container_width=True, help="Nạp lại nội dung từ file script.txt"):
                             if f"mh_raw_edit_{sess_choice}" in st.session_state:

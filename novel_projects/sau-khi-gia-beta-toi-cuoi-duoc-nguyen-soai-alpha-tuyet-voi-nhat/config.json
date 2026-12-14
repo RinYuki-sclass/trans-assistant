@@ -1,0 +1,29 @@
+{
+  "title": "Sau Khi Giả Beta, Tôi Cưới Được Nguyên Soái Alpha Tuyệt Vời Nhất",
+  "chinese_title": "装Beta后我迎娶了顶A元帅",
+  "author": "Lục Giác Tuyết (六角雪)",
+  "description": "Đam mỹ, Chủ công, EABO, Tinh tế tương lai, Cơ giáp, Cường cường, Cưới trước yêu sau, Ngọt sủng, 1v1, HE.\n\nNhân vật chính (Enigma giả dạng Beta) bước vào cuộc hôn nhân với vị Nguyên soái Alpha hàng đầu đế quốc. Nguyên soái Alpha ngoài lạnh lùng táo bạo nhưng thực chất cực kỳ sủng công, cặp đôi cường cường phối hợp ăn ý trên chiến trường lẫn trong cuộc sống, ngọt ngào sảng văn.",
+  "slug": "sau-khi-gia-beta-toi-cuoi-duoc-nguyen-soai-alpha-tuyet-voi-nhat",
+  "source_lang": "Chinese",
+  "target_lang": "Vietnamese",
+  "genre": [
+    "Đam mỹ",
+    "Chủ công",
+    "ABO",
+    "EABO",
+    "Tinh tế",
+    "Cơ giáp",
+    "Cường cường",
+    "Ngọt sủng",
+    "1v1",
+    "HE"
+  ],
+  "raw_links": {},
+  "style_guide": "Chủ công, EABO tinh tế cơ giáp, cường cường, ngọt sủng.\n1. Định dạng \\n\\n giữa các đoạn.\n2. Lời thoại “...”.\n3. Trần thuật: Công chính cố định dùng 'y', Nguyên soái Alpha thụ cố định dùng 'hắn'.",
+  "confidence_threshold": 0.8,
+  "chunk_size": 20,
+  "created_at": "2026-12-14T14:00:00+07:00",
+  "chapters_count": 0,
+  "is_completed": false,
+  "is_dropped": false
+}

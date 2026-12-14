@@ -92,6 +92,10 @@
   - `물의 지배자` (Danh hiệu của Park Yerim) $\rightarrow$ Chốt thống nhất là **“Kẻ Trị Thủy”** (không dùng Thống Trị Làn Nước hay Chúa Tể Của Nước).
   - `게이트석` (Gate Stone) $\rightarrow$ Chốt thống nhất là **“Môn thạch”** (theo glossary.md dòng 478, không dùng đá cổng hay đá cổng dịch chuyển).
   - `그림자 없는 낮` (Shadowless Day - Kỹ năng cấp SS của Yerim) $\rightarrow$ Chốt thống nhất là **“Vô Ảnh Nhật”** (theo glossary.md dòng 583, không dùng Bạch Nhật Vô Ảnh).
+  - `체인이` (Biệt danh Sung Hyunjae do Người Mới gọi) $\rightarrow$ Chốt thống nhất là **“Xích”** (không dùng Chain).
+  - `배구공` (Quả bóng chuyền - hình dạng/biệt danh của Người Mới) $\rightarrow$ Chốt thống nhất là **“Bóng Chuyền”** (không dùng Quả Bóng Chuyền).
+  - `은혜` (Tên/danh xưng gắn với Han Yoojin) $\rightarrow$ Chốt thống nhất là **“Eunhye”** (không dịch thành Ân huệ).
+  - `근원` (Root / Origin) $\rightarrow$ Chốt thống nhất là **“Nguồn”** (không dùng Cội Nguồn).
 - **Quy chuẩn Danh từ Chuẩn Xác & Chống Ghép Từ Ngô Nghê (Natural Noun Mandate):**
   - **Tuyệt đối cấm dịch ghép từ máy móc (Morpheme-by-morpheme):** Không tự tiện ghép từng chữ tiếng Hàn tạo ra các danh từ không có trong tiếng Việt đời thường.
   - **Kiến trúc & Nhà cửa:**

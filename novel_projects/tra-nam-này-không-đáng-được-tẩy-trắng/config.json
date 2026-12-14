@@ -18,5 +18,6 @@
   "created_at": "2026-10-11T20:40:00+07:00",
   "chapters_count": 171,
   "is_dropped": true,
-  "is_completed": false
+  "is_completed": false,
+  "drop_reason": "Do lười"
 }

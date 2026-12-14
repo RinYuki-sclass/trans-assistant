@@ -435,13 +435,33 @@ def inject_editorial_theme():
     }
 
     /* Sticky Manhwa Logic */
+    [data-testid="stMainBlockContainer"],
+    [data-testid="stHorizontalBlock"],
+    [data-testid="stColumn"],
+    [data-testid="stVerticalBlock"],
+    [data-testid="stVerticalBlockBorderWrapper"],
+    [data-testid="stElementContainer"],
+    [data-testid="stLayoutWrapper"],
+    [data-baseweb="tabs"],
+    [data-baseweb="tab-panel"] {
+        overflow: visible !important;
+    }
+    div[data-testid="stHorizontalBlock"]:has(.sticky-anchor) {
+        align-items: stretch !important;
+        overflow: visible !important;
+    }
     div[data-testid="stColumn"]:has(.sticky-anchor) {
-        height: inherit !important;
-        min-height: 100% !important;
+        height: auto !important;
         align-self: stretch !important;
+        overflow: visible !important;
+    }
+    div[data-testid="stColumn"]:has(.sticky-anchor) > div:not([data-testid="stVerticalBlock"]) {
+        height: auto !important;
+        overflow: visible !important;
     }
     div[data-testid="stColumn"]:has(.sticky-anchor) > [data-testid="stVerticalBlock"],
-    div[data-testid="stColumn"]:has(.sticky-anchor) > div > [data-testid="stVerticalBlock"] {
+    div[data-testid="stColumn"]:has(.sticky-anchor) > div > [data-testid="stVerticalBlock"],
+    div[data-testid="stColumn"]:has(.sticky-anchor) > [data-testid="stLayoutWrapper"] > [data-testid="stVerticalBlock"] {
         position: -webkit-sticky !important;
         position: sticky !important;
         top: 72px !important;
@@ -455,14 +475,6 @@ def inject_editorial_theme():
         max-height: calc(100vh - 92px) !important;
         overflow-y: auto !important;
         width: 100% !important;
-    }
-
-    [data-testid="stHorizontalBlock"],
-    [data-testid="stColumn"],
-    [data-testid="stVerticalBlock"],
-    [data-testid="stLayoutWrapper"],
-    [data-baseweb="tab-panel"] {
-        overflow: visible !important;
     }
     div[role="dialog"] [data-testid="stVerticalBlock"] {
         overflow-y: auto !important;

@@ -269,7 +269,7 @@ Kẻ trị thuỷ]
 - [Chap 157] 루가 폐야 | Ruka Feiya -> Luga Peya (Tên nhân vật)
 - [Chap 159] 무해의 일족 | Fog Sea Clan -> Chủng tộc Biển Sương Mù (Thuật ngữ)
 - [Chap 162] 장난감 기사단장님 | Toy Knight Captain -> Đồ chơi Chỉ huy Đội kỵ sĩ (Tên ma thú)
-- [Chap 163] 채터박스 | Chatterbox -> Chatterbox (Tên nhân vật)
+- [Chap 163] 채터박스 | Chatterbox -> Hoạt Ngôn Giả (Tên nhân vật)
 - [Chap 164] 사이비종교 | cults -> Dị giáo (Thuật ngữ)
 - [Chap 165] 붉은 모래섬 | Scarlet Sand Island -> Đảo Xích Sa (Địa điểm)
 - [Chap 169] 최동균 | Choi Dongkyun -> Choi Dongkyoon (Tên nhân vật)

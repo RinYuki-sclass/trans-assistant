@@ -29,6 +29,7 @@ Subagent & Skill chuyên trách hậu kiểm, làm sạch và chuẩn hóa toàn
   - **`[Iwahata Gakuto]`**: Kiếm sĩ cấp S Nhật Bản (Hội Amaterasu). Gọi Park Yerim là **"cô"** (xưng tôi/ta - cô). Yerim gọi Gakuto: *tôi - anh*.
   - **`[Noah Rugir]`**: Thợ săn cấp S mang dòng máu rồng, tóc vàng nhạt, rụt rè.
   - **`[Yoo Myungwoo]`**: Thợ rèn cấp SS, bạn thân cùng tuổi Yoojin.
+  - **`[Sigma]`**: Nhân vật nam mặc đồ tác chiến tối màu, xuất hiện từ chap 193 (giọng điệu điềm tĩnh `~군`).
   - **`[Phát thanh viên]` / `[MC]`**: Người bình luận giải đấu/trận đấu.
   - **`[Narrator]` / `[Han Yoojin - Độc thoại]`**: Lời dẫn chuyện / suy nghĩ nội tâm.
 
@@ -40,6 +41,7 @@ Subagent & Skill chuyên trách hậu kiểm, làm sạch và chuẩn hóa toàn
 - **Triệt tiêu vòng lặp Hallucination:** Loại bỏ các chuỗi lặp vô tận (ví dụ hàng trăm/nghìn dòng lặp `[Người nói/narrator] KR: 으음… <Ưm…>`).
 - **Xóa văn bản bịa đặt:** Xóa các đoạn trần thuật giả tưởng không có trong ảnh gốc.
 - **Lược bỏ toàn bộ SFX (Zero SFX Mandate):** Lược bỏ 100% các khối tiếng động `[SFX]` khỏi file `script.txt`. File kịch bản chỉ lưu trữ lời thoại nhân vật, dẫn chuyện/thuyết minh và suy nghĩ nội tâm để phục vụ tương thích tuyệt đối với Web Streamlit và Photoshop Type Tool.
+- **Lược bỏ bóng thoại chỉ có dấu câu (Zero Punctuation-Only Mandate):** Nếu bóng thoại gốc chỉ chứa dấu câu đơn thuần, không có chữ (ví dụ: `?`, `?!`, `……`, `!`, `…`), **KHÔNG ghi vào `script.txt`** để tránh rác kịch bản và thừa thao tác chèn chữ.
 
 ### 3. Bổ sung & phục hồi raw thiếu (Single Line Rule)
 - Khắc phục tình trạng một câu nói bị OCR ngắt thành 5-10 dòng vụn. Ghép lại thành **1 dòng đơn duy nhất** ở cả dòng `KR:` và câu dịch tiếng Việt.
@@ -55,6 +57,11 @@ Subagent & Skill chuyên trách hậu kiểm, làm sạch và chuẩn hóa toàn
   - `게이트석` $\rightarrow$ **Môn thạch**.
   - `그림자 없는 낮` $\rightarrow$ **Vô Ảnh Nhật**.
   - `물의 지배자` $\rightarrow$ **Kẻ Trị Thủy**.
+  - `채터박스` / `Chatterbox` $\rightarrow$ **Hoạt Ngôn Giả**.
+  - `체인이` $\rightarrow$ **Xích** (không dùng Chain).
+  - `배구공` $\rightarrow$ **Bóng Chuyền** (không dùng Quả Bóng Chuyền).
+  - `은혜` $\rightarrow$ **Eunhye** (không dịch thành Ân huệ).
+  - `근원` $\rightarrow$ **Nguồn** (không dùng Cội Nguồn).
   - `수능` $\rightarrow$ **kỳ thi đại học** (không để CSAT thô).
   - Tên bang hội: **Haeyeon (해연)**, **Sesung (세성)**, **Amaterasu (아마테라스)**.
 - **Quy chuẩn Guild (Công hội / Hội):** Chốt duy nhất **"công hội"** hoặc **"hội"**, TUYỆT ĐỐI CẤM dùng *"bang hội"*.
@@ -76,6 +83,7 @@ Subagent & Skill chuyên trách hậu kiểm, làm sạch và chuẩn hóa toàn
 - **Khóa cứng Hậu tố Tên riêng:** BẮT BUỘC giữ nguyên dạng `-ah` / `-yah`. `유현아` **LUÔN CHỐT LÀ `Yoohyun-ah`** (TUYỆT ĐỐI CẤM dịch thành *"Yoohyun à"* hay *"Yoohyun ơi"*), `유진아` $\rightarrow$ `Yoojin-ah`, `예림아` $\rightarrow$ `Yerim-ah`.
 - **Chống lặp từ `참다` (Đa dạng hóa vốn từ nhẫn nại / chịu đựng):** Tuyệt đối không dịch máy móc lặp từ *"chịu đựng"* nhiều lần trong cùng 1 phân cảnh. Phân hóa tinh tế sang: *“cam chịu thiệt thòi”*, *“nén lòng, cắn răng nuốt cay đắng”*, *“gồng mình nén nhịn”*, *“kiên nhẫn chờ đợi”*.
 - **Chống lạm dụng từ "chẳng" (Anti-"chẳng" Overuse):** Quét và thay thế phần lớn từ *"chẳng"* mang tính văn viết/lặp máy móc sang khẩu ngữ tự nhiên theo đúng cá tính nhân vật (*"không"*, *"chưa"*, *"đâu có"*, *"chả"*, *"làm gì có"*, *"không phải ... sao?"*). Chỉ giữ *"chẳng"* tối đa **2–3 lần/chương** ở câu nhấn mạnh thật sự đắt hoặc chất giọng điềm đạm/trịnh trọng, cấm lặp *"chẳng"* ở các bóng thoại gần nhau.
+- **Hạn chế lạm dụng đuôi "thôi mà" (Anti-"thôi mà" Overuse):** Quét và cắt giảm tối đa cụm đuôi *"thôi mà"* mang tính dịch máy/đệm thừa ở cuối câu thoại và độc thoại. Thay bằng cách kết câu tự nhiên, đa dạng theo ngữ khí (*"đấy"*, *"cơ mà"*, *"rồi"*, *"đâu"*, hoặc kết thúc dứt khoát bằng vị ngữ chính). Chỉ giữ lại tối đa **1–2 lần/chương** khi thật sự cần sắc thái nhẹ nhàng, an ủi hoặc làm nũng.
 
 ---
 
