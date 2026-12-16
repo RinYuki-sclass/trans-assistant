@@ -1,3 +1,20 @@
 {
-  "characters": []
+  "characters": [
+    {
+      "name": "沈越",
+      "hanviet_name": "Thẩm Việt",
+      "role": "Công chính",
+      "gender": "Nam (Enigma, giả dạng Beta)",
+      "third_person_pronoun": "y",
+      "notes": "Di cô thời tiền sử ngủ say 10 vạn năm, tỉnh dậy trong thân xác Beta yếu ớt cùng tên, tinh thần lực cực mạnh, dịu dàng nhưng rất biết cách cưng chiều và bảo vệ Tháp Liệt Nhân."
+    },
+    {
+      "name": "塔烈因",
+      "hanviet_name": "Tháp Liệt Nhân",
+      "role": "Thụ chính",
+      "gender": "Nam (Alpha đỉnh cấp)",
+      "third_person_pronoun": "hắn",
+      "notes": "Nguyên soái nắm quyền lớn tại Liên Bang, tính cách ban đầu âm trầm, táo bạo, bất ổn tinh thần lực; sau khi được Thẩm Việt trị liệu và cưng chiều thì trở nên cực kỳ ỷ lại và dính người."
+    }
+  ]
 }

@@ -1,101 +1,101 @@
 # Mục Lục Tiểu Thuyết: Sau Khi Cưỡng Ép Cưới Long Ngạo Thiên
 
 > **Tác giả:** Thập Ma A Lộ (什么阿路 — 《强娶龙傲天之后》)
-> **Tiến độ dịch:** 0/94 Chương (0.0%)
+> **Tiến độ dịch:** 20/94 Chương (21.3%)
 
 ---
 
-- [Chương 1: Sản Tử Đan](chapters/ch_001/source.md) - **Chưa dịch**
-- [Chương 2: Sờ chỗ ấy mà cứ khăng khăng là rắn](chapters/ch_002/source.md) - **Chưa dịch**
-- [Chương 3: Rắn lớn](chapters/ch_003/source.md) - **Chưa dịch**
-- [Chương 4: Ngây thơ](chapters/ch_004/source.md) - **Chưa dịch**
-- [Chương 5: Mách tội](chapters/ch_005/source.md) - **Chưa dịch**
-- [Chương 6: Lại bị lừa](chapters/ch_006/source.md) - **Chưa dịch**
-- [Chương 7: Bôi thuốc](chapters/ch_007/source.md) - **Chưa dịch**
-- [Chương 8: Tướng công](chapters/ch_008/source.md) - **Chưa dịch**
-- [Chương 9: Giáng Thiên](chapters/ch_009/source.md) - **Chưa dịch**
-- [Chương 10: Huynh đệ](chapters/ch_010/source.md) - **Chưa dịch**
-- [Chương 11: Người nhà](chapters/ch_011/source.md) - **Chưa dịch**
-- [Chương 12: Lại mặt](chapters/ch_012/source.md) - **Chưa dịch**
-- [Chương 13: Chuyện gì cũng chiều ngươi](chapters/ch_013/source.md) - **Chưa dịch**
-- [Chương 14: Xoa bụng](chapters/ch_014/source.md) - **Chưa dịch**
-- [Chương 15: Dây leo kiểm tra](chapters/ch_015/source.md) - **Chưa dịch**
-- [Chương 16: Triều Triều](chapters/ch_016/source.md) - **Chưa dịch**
-- [Chương 17: Xuống nước](chapters/ch_017/source.md) - **Chưa dịch**
-- [Chương 18: Lý Vân Thiên bỏ trốn](chapters/ch_018/source.md) - **Chưa dịch**
-- [Chương 19: Mối họa ngầm](chapters/ch_019/source.md) - **Chưa dịch**
-- [Chương 20: Tìm thấy ngươi rồi, Lý Vân Thiên!](chapters/ch_020/source.md) - **Chưa dịch**
-- [Chương 21: Vân Thiên lẳng lơ](chapters/ch_021/source.md) - **Chưa dịch**
-- [Chương 22: Kim ốc tàng Triều](chapters/ch_022/source.md) - **Chưa dịch**
-- [Chương 23: Trêu ghẹo trước mặt mọi người](chapters/ch_023/source.md) - **Chưa dịch**
-- [Chương 24: Biến cố](chapters/ch_024/source.md) - **Chưa dịch**
-- [Chương 25: Cơn giận](chapters/ch_025/source.md) - **Chưa dịch**
-- [Chương 26: Phẫn nộ](chapters/ch_026/source.md) - **Chưa dịch**
-- [Chương 27: Trở mặt](chapters/ch_027/source.md) - **Chưa dịch**
-- [Chương 28: Khảo nghiệm cuối cùng bắt đầu](chapters/ch_028/source.md) - **Chưa dịch**
-- [Chương 29: Vô Tình Đạo](chapters/ch_029/source.md) - **Chưa dịch**
-- [Chương 30: Thù giết cha](chapters/ch_030/source.md) - **Chưa dịch**
-- [Chương 31: Đôi vợ chồng son](chapters/ch_031/source.md) - **Chưa dịch**
-- [Chương 32: Trao đổi ngọc bài](chapters/ch_032/source.md) - **Chưa dịch**
-- [Chương 33: Hôn trước mặt mọi người](chapters/ch_033/source.md) - **Chưa dịch**
-- [Chương 34: Nguy hiểm](chapters/ch_034/source.md) - **Chưa dịch**
-- [Chương 35: Bản thể của Triều Bạch Tẫn](chapters/ch_035/source.md) - **Chưa dịch**
-- [Chương 36: Chia sẻ sức mạnh](chapters/ch_036/source.md) - **Chưa dịch**
-- [Chương 37: Thấu hiểu lòng nhau](chapters/ch_037/source.md) - **Chưa dịch**
-- [Chương 38: Bại lộ](chapters/ch_038/source.md) - **Chưa dịch**
-- [Chương 39: Ta thích y](chapters/ch_039/source.md) - **Chưa dịch**
-- [Chương 40: Cọ qua cọ lại](chapters/ch_040/source.md) - **Chưa dịch**
-- [Chương 41: Làm bậy ngoài vườn rau](chapters/ch_041/source.md) - **Chưa dịch**
-- [Chương 42: Đồng bi](chapters/ch_042/source.md) - **Chưa dịch**
-- [Chương 43: Đẹp thật đấy](chapters/ch_043/source.md) - **Chưa dịch**
-- [Chương 44: Để tâm](chapters/ch_044/source.md) - **Chưa dịch**
-- [Chương 45: Không tin](chapters/ch_045/source.md) - **Chưa dịch**
-- [Chương 46: Bọn họ đều điên rồi](chapters/ch_046/source.md) - **Chưa dịch**
-- [Chương 47: Lộ bụng](chapters/ch_047/source.md) - **Chưa dịch**
-- [Chương 48: Hồ ly con](chapters/ch_048/source.md) - **Chưa dịch**
-- [Chương 49: Tương tác](chapters/ch_049/source.md) - **Chưa dịch**
-- [Chương 50: Muốn bỏ đứa bé](chapters/ch_050/source.md) - **Chưa dịch**
-- [Chương 51: Đứa con đầu lòng](chapters/ch_051/source.md) - **Chưa dịch**
-- [Chương 52: Lý Vân Thiên muốn giết ta](chapters/ch_052/source.md) - **Chưa dịch**
-- [Chương 53: Dỗ dành lừa gạt](chapters/ch_053/source.md) - **Chưa dịch**
-- [Chương 54: Có phải hỏng rồi không](chapters/ch_054/source.md) - **Chưa dịch**
-- [Chương 55: Máu tim](chapters/ch_055/source.md) - **Chưa dịch**
-- [Chương 56: Kiếm Triều Vân hộ chủ](chapters/ch_056/source.md) - **Chưa dịch**
-- [Chương 57: Rơi xuống vực](chapters/ch_057/source.md) - **Chưa dịch**
-- [Chương 58: Di vật](chapters/ch_058/source.md) - **Chưa dịch**
-- [Chương 59: Hung thủ thật sự](chapters/ch_059/source.md) - **Chưa dịch**
-- [Chương 60: Chứng điên](chapters/ch_060/source.md) - **Chưa dịch**
-- [Chương 61: Hai bàn tay trắng](chapters/ch_061/source.md) - **Chưa dịch**
-- [Chương 62: Triều Bạch Tẫn không cần hắn nữa](chapters/ch_062/source.md) - **Chưa dịch**
-- [Chương 63: Người ngoài cuộc](chapters/ch_063/source.md) - **Chưa dịch**
-- [Chương 64: Dây dưa](chapters/ch_064/source.md) - **Chưa dịch**
-- [Chương 65: Tất cả những gì Lý Vân Thiên để lại cho y](chapters/ch_065/source.md) - **Chưa dịch**
-- [Chương 66: Tâm thần bất an](chapters/ch_066/source.md) - **Chưa dịch**
-- [Chương 67: Đau lòng](chapters/ch_067/source.md) - **Chưa dịch**
-- [Chương 68: Ghen tuông](chapters/ch_068/source.md) - **Chưa dịch**
-- [Chương 69: Đối chất](chapters/ch_069/source.md) - **Chưa dịch**
-- [Chương 70: Hận cũ bùng lên](chapters/ch_070/source.md) - **Chưa dịch**
-- [Chương 71: Chủ động](chapters/ch_071/source.md) - **Chưa dịch**
-- [Chương 72: Vẫn muốn có thêm một đứa con](chapters/ch_072/source.md) - **Chưa dịch**
-- [Chương 73: Âm mưu](chapters/ch_073/source.md) - **Chưa dịch**
-- [Chương 74: Phá án](chapters/ch_074/source.md) - **Chưa dịch**
-- [Chương 75: Loại trừ hiềm nghi](chapters/ch_075/source.md) - **Chưa dịch**
-- [Chương 76: Kể công](chapters/ch_076/source.md) - **Chưa dịch**
-- [Chương 77: Ôm cây đợi thỏ](chapters/ch_077/source.md) - **Chưa dịch**
-- [Chương 78: Ẩn nấp](chapters/ch_078/source.md) - **Chưa dịch**
-- [Chương 79: Triều Bạch Tẫn khéo dùng mỹ hồ kế](chapters/ch_079/source.md) - **Chưa dịch**
-- [Chương 80: Phụ thiên hạ](chapters/ch_080/source.md) - **Chưa dịch**
-- [Chương 81: Có được](chapters/ch_081/source.md) - **Chưa dịch**
-- [Chương 82: Giam giữ hồ ly](chapters/ch_082/source.md) - **Chưa dịch**
-- [Chương 83: Đau bụng](chapters/ch_083/source.md) - **Chưa dịch**
-- [Chương 84: Không dám](chapters/ch_084/source.md) - **Chưa dịch**
-- [Chương 85: Nhà tù](chapters/ch_085/source.md) - **Chưa dịch**
-- [Chương 86: Bỏ đứa bé đi](chapters/ch_086/source.md) - **Chưa dịch**
-- [Chương 87: Muốn ôm một cái không](chapters/ch_087/source.md) - **Chưa dịch**
-- [Chương 88: Vấn tội](chapters/ch_088/source.md) - **Chưa dịch**
-- [Chương 89: Tiền bối](chapters/ch_089/source.md) - **Chưa dịch**
-- [Chương 90: Căng trướng](chapters/ch_090/source.md) - **Chưa dịch**
-- [Chương 91: Mẫu thân](chapters/ch_091/source.md) - **Chưa dịch**
-- [Chương 92: Giấc mộng đẹp tan vỡ](chapters/ch_092/source.md) - **Chưa dịch**
-- [Chương 93: Thất hứa](chapters/ch_093/source.md) - **Chưa dịch**
-- [Chương 94: Luân hồi](chapters/ch_094/source.md) - **Chưa dịch**
+- [Chương 1: Chương 1: Sản Tử Đan](chapters/ch_001/translation.md) - **Đã dịch**
+- [Chương 2: Chương 2: Sờ Nhầm Chỗ Kín Lại Cố Cãi Là Rắn](chapters/ch_002/translation.md) - **Đã dịch**
+- [Chương 3: Chương 3: Rắn Lớn](chapters/ch_003/translation.md) - **Đã dịch**
+- [Chương 4: Chương 4: Ngây Thơ](chapters/ch_004/translation.md) - **Đã dịch**
+- [Chương 5: Chương 5: Cáo Trạng](chapters/ch_005/translation.md) - **Đã dịch**
+- [Chương 6: Chương 6: Lại bị lừa](chapters/ch_006/translation.md) - **Đã dịch**
+- [Chương 7: Chương 7: Bôi thuốc](chapters/ch_007/translation.md) - **Đã dịch**
+- [Chương 8: Chương 8: Tướng công](chapters/ch_008/translation.md) - **Đã dịch**
+- [Chương 9: Chương 9: Giáng Thiên](chapters/ch_009/translation.md) - **Đã dịch**
+- [Chương 10: Chương 10: Huynh đệ](chapters/ch_010/translation.md) - **Đã dịch**
+- [Chương 11: Chương 11: Người một nhà](chapters/ch_011/translation.md) - **Đã dịch**
+- [Chương 12: Chương 12: Hồi môn](chapters/ch_012/translation.md) - **Đã dịch**
+- [Chương 13: Chương 13: Chuyện gì cũng chiều ngươi](chapters/ch_013/translation.md) - **Đã dịch**
+- [Chương 14: Chương 14: Sờ bụng](chapters/ch_014/translation.md) - **Đã dịch**
+- [Chương 15: Chương 15: Dùng dây leo kiểm tra](chapters/ch_015/translation.md) - **Đã dịch**
+- [Chương 16: Chương 16: Triều Triều](chapters/ch_016/translation.md) - **Đã dịch**
+- [Chương 17: Chương 17: Xuống Nước](chapters/ch_017/translation.md) - **Đã dịch**
+- [Chương 18: Chương 18: Lý Vân Thiên Bỏ Trốn](chapters/ch_018/translation.md) - **Đã dịch**
+- [Chương 19: Chương 19: Mối Họa Ngầm](chapters/ch_019/translation.md) - **Đã dịch**
+- [Chương 20: Chương 20: Tìm Thấy Ngươi Rồi, Lý Vân Thiên!](chapters/ch_020/translation.md) - **Đã dịch**
+- [Chương 21: 第21章 骚云天](chapters/ch_021/source.md) - **Chưa dịch**
+- [Chương 22: 第22章 金屋藏朝](chapters/ch_022/source.md) - **Chưa dịch**
+- [Chương 23: 第23章 当众调戏](chapters/ch_023/source.md) - **Chưa dịch**
+- [Chương 24: 第24章 变故](chapters/ch_024/source.md) - **Chưa dịch**
+- [Chương 25: 第25章 怒意](chapters/ch_025/source.md) - **Chưa dịch**
+- [Chương 26: 第26章 愤怒](chapters/ch_026/source.md) - **Chưa dịch**
+- [Chương 27: 第27章 闹掰](chapters/ch_027/source.md) - **Chưa dịch**
+- [Chương 28: 第28章 终级测试开始](chapters/ch_028/source.md) - **Chưa dịch**
+- [Chương 29: 第29章 无情道](chapters/ch_029/source.md) - **Chưa dịch**
+- [Chương 30: 第30章 杀父之仇](chapters/ch_030/source.md) - **Chưa dịch**
+- [Chương 31: 第31章 小两口](chapters/ch_031/source.md) - **Chưa dịch**
+- [Chương 32: 第32章 交换玉牌](chapters/ch_032/source.md) - **Chưa dịch**
+- [Chương 33: 第33章 当众亲吻](chapters/ch_033/source.md) - **Chưa dịch**
+- [Chương 34: 第34章 危险](chapters/ch_034/source.md) - **Chưa dịch**
+- [Chương 35: 第35章 朝白烬的本体](chapters/ch_035/source.md) - **Chưa dịch**
+- [Chương 36: 第36章 共享力量](chapters/ch_036/source.md) - **Chưa dịch**
+- [Chương 37: 第37章 互通心意](chapters/ch_037/source.md) - **Chưa dịch**
+- [Chương 38: 第38章 暴露](chapters/ch_038/source.md) - **Chưa dịch**
+- [Chương 39: 第39章 我喜欢他](chapters/ch_039/source.md) - **Chưa dịch**
+- [Chương 40: 第40章 蹭呀蹭](chapters/ch_040/source.md) - **Chưa dịch**
+- [Chương 41: 第41章 菜地胡闹](chapters/ch_041/source.md) - **Chưa dịch**
+- [Chương 42: 第42章 同悲](chapters/ch_042/source.md) - **Chưa dịch**
+- [Chương 43: 第43章 真好看](chapters/ch_043/source.md) - **Chưa dịch**
+- [Chương 44: 第44章 在乎](chapters/ch_044/source.md) - **Chưa dịch**
+- [Chương 45: 第45章 不相信](chapters/ch_045/source.md) - **Chưa dịch**
+- [Chương 46: 第46章 他们都疯了](chapters/ch_046/source.md) - **Chưa dịch**
+- [Chương 47: 第47章 显怀](chapters/ch_047/source.md) - **Chưa dịch**
+- [Chương 48: 第48章 狐狸宝宝](chapters/ch_048/source.md) - **Chưa dịch**
+- [Chương 49: 第49章 互动](chapters/ch_049/source.md) - **Chưa dịch**
+- [Chương 50: 第50章 想把孩子打掉](chapters/ch_050/source.md) - **Chưa dịch**
+- [Chương 51: 第51章 第一个孩子](chapters/ch_051/source.md) - **Chưa dịch**
+- [Chương 52: 第52章 李云天要杀我](chapters/ch_052/source.md) - **Chưa dịch**
+- [Chương 53: 第53章 哄骗](chapters/ch_053/source.md) - **Chưa dịch**
+- [Chương 54: 第54章 是不是坏了](chapters/ch_054/source.md) - **Chưa dịch**
+- [Chương 55: 第55章 心头血](chapters/ch_055/source.md) - **Chưa dịch**
+- [Chương 56: 第56章 朝云剑护主](chapters/ch_056/source.md) - **Chưa dịch**
+- [Chương 57: 第57章 坠崖](chapters/ch_057/source.md) - **Chưa dịch**
+- [Chương 58: 第58章 遗物](chapters/ch_058/source.md) - **Chưa dịch**
+- [Chương 59: 第59章 真凶](chapters/ch_059/source.md) - **Chưa dịch**
+- [Chương 60: 第60章 疯病](chapters/ch_060/source.md) - **Chưa dịch**
+- [Chương 61: 第61章 一无所有](chapters/ch_061/source.md) - **Chưa dịch**
+- [Chương 62: 第62章 朝白烬不要他了](chapters/ch_062/source.md) - **Chưa dịch**
+- [Chương 63: 第63章 局外人](chapters/ch_063/source.md) - **Chưa dịch**
+- [Chương 64: 第64章 纠缠](chapters/ch_064/source.md) - **Chưa dịch**
+- [Chương 65: 第65章 李云天留给他的一切](chapters/ch_065/source.md) - **Chưa dịch**
+- [Chương 66: 第66章 心神不宁](chapters/ch_066/source.md) - **Chưa dịch**
+- [Chương 67: 第67章 心疼](chapters/ch_067/source.md) - **Chưa dịch**
+- [Chương 68: 第68章 嫉妒](chapters/ch_068/source.md) - **Chưa dịch**
+- [Chương 69: 第69章 对峙](chapters/ch_069/source.md) - **Chưa dịch**
+- [Chương 70: 第70章 旧恨复燃](chapters/ch_070/source.md) - **Chưa dịch**
+- [Chương 71: 第71章 主动](chapters/ch_071/source.md) - **Chưa dịch**
+- [Chương 72: 第72章 还想要个孩子](chapters/ch_072/source.md) - **Chưa dịch**
+- [Chương 73: 第73章 阴谋](chapters/ch_073/source.md) - **Chưa dịch**
+- [Chương 74: 第74章 破案](chapters/ch_074/source.md) - **Chưa dịch**
+- [Chương 75: 第75章 排除嫌疑](chapters/ch_075/source.md) - **Chưa dịch**
+- [Chương 76: 第76章 邀功](chapters/ch_076/source.md) - **Chưa dịch**
+- [Chương 77: 第77章 守株待兔](chapters/ch_077/source.md) - **Chưa dịch**
+- [Chương 78: 第78章 潜伏](chapters/ch_078/source.md) - **Chưa dịch**
+- [Chương 79: 第79章 朝白烬巧施美狐计](chapters/ch_079/source.md) - **Chưa dịch**
+- [Chương 80: 第80章 负天下](chapters/ch_080/source.md) - **Chưa dịch**
+- [Chương 81: 第81章 得到](chapters/ch_081/source.md) - **Chưa dịch**
+- [Chương 82: 第82章 囚狐](chapters/ch_082/source.md) - **Chưa dịch**
+- [Chương 83: 第83章 肚子疼](chapters/ch_083/source.md) - **Chưa dịch**
+- [Chương 84: 第84章 不敢](chapters/ch_084/source.md) - **Chưa dịch**
+- [Chương 85: 第85章 牢笼](chapters/ch_085/source.md) - **Chưa dịch**
+- [Chương 86: 第86章 把孩子打掉](chapters/ch_086/source.md) - **Chưa dịch**
+- [Chương 87: 第87章 要抱抱吗](chapters/ch_087/source.md) - **Chưa dịch**
+- [Chương 88: 第88章 问罪](chapters/ch_088/source.md) - **Chưa dịch**
+- [Chương 89: 第89章 前辈](chapters/ch_089/source.md) - **Chưa dịch**
+- [Chương 90: 第90章 涨](chapters/ch_090/source.md) - **Chưa dịch**
+- [Chương 91: 第91章 阿娘](chapters/ch_091/source.md) - **Chưa dịch**
+- [Chương 92: 第92章 美梦碎裂](chapters/ch_092/source.md) - **Chưa dịch**
+- [Chương 93: 第93章 食言](chapters/ch_093/source.md) - **Chưa dịch**
+- [Chương 94: 第94章 轮回](chapters/ch_094/source.md) - **Chưa dịch**

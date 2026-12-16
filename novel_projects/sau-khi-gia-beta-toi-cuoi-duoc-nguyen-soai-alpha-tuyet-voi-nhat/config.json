@@ -18,12 +18,15 @@
     "1v1",
     "HE"
   ],
-  "raw_links": {},
+  "raw_links": {
+    "jjwxc": "https://www.jjwxc.net/onebook.php?novelid=7933325",
+    "52shuku": "https://www.52shuku.net/jiakong/09_b/bjXgr.html"
+  },
   "style_guide": "Chủ công, EABO tinh tế cơ giáp, cường cường, ngọt sủng.\n1. Định dạng \\n\\n giữa các đoạn.\n2. Lời thoại “...”.\n3. Trần thuật: Công chính cố định dùng 'y', Nguyên soái Alpha thụ cố định dùng 'hắn'.",
   "confidence_threshold": 0.8,
   "chunk_size": 20,
   "created_at": "2026-12-14T14:00:00+07:00",
-  "chapters_count": 0,
+  "chapters_count": 103,
   "is_completed": false,
   "is_dropped": false,
   "pov_tag": "Chủ công"

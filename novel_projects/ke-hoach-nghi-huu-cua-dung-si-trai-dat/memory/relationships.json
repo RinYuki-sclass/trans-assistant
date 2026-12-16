@@ -1,0 +1,18 @@
+{
+  "relationships": [
+    {
+      "pair": ["cha_eui_sung", "moon_tae_young"],
+      "stage": "Giai đoạn 1: Khởi đầu / Tiếp cận & Giám sát",
+      "chapter_range": "Ch. 1 - ...",
+      "cha_to_moon": {
+        "self": "tôi",
+        "other": "anh / thầy Moon"
+      },
+      "moon_to_cha": {
+        "self": "tôi",
+        "other": "cậu"
+      },
+      "notes": "Cha Eui-sung chịu ràng buộc không được làm hại Ma Vương nên phải tiếp cận, thuê/giữ chân Moon Tae-young để ngăn tận thế."
+    }
+  ]
+}

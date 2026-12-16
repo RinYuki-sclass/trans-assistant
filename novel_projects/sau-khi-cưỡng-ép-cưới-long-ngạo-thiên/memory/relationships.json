@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "pair": ["Triều Bạch Tẫn", "Lý Vân Thiên"],
+    "stages": [
+      {
+        "stage": "Giai đoạn 1 (Ch 001–027)",
+        "dynamic": "Cưỡng ép thành thân tại Hoa Triều Thành; Triều Bạch Tẫn trêu ghẹo bảo bọc, Lý Vân Thiên ẩn nhẫn phòng bị.",
+        "pronouns": "Triều Bạch Tẫn: ta – ngươi/phu nhân | Lý Vân Thiên: ta – ngươi"
+      },
+      {
+        "stage": "Giai đoạn 2 (Ch 028–056)",
+        "dynamic": "Thông hiểu tâm ý, lộ bản thể hồ ly, mang thai nhưng phát sinh hiểu lầm lớn.",
+        "pronouns": "Triều Bạch Tẫn: ta – ngươi/Vân Thiên | Lý Vân Thiên: ta – ngươi"
+      },
+      {
+        "stage": "Giai đoạn 3 (Ch 057–081)",
+        "dynamic": "Triều Bạch Tẫn rơi vực mất tích; Lý Vân Thiên thống nhất lục giới rồi tái ngộ trong yêu hận đan xen.",
+        "pronouns": "Triều Bạch Tẫn: ta – ngươi/Vân Thiên | Lý Vân Thiên: ta – ngươi"
+      },
+      {
+        "stage": "Giai đoạn 4 (Ch 082–094)",
+        "dynamic": "Phá giải âm mưu, hóa giải hiểu lầm, sinh con và viên mãn HE.",
+        "pronouns": "Triều Bạch Tẫn: ta – ngươi/Vân Thiên/phu nhân | Lý Vân Thiên: ta – ngươi"
+      }
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "characters": [
+    {
+      "id": "cha_eui_sung",
+      "name": "Cha Eui-sung",
+      "korean_name": "차의성",
+      "role": "Thụ chính (Protagonist / [Hero])",
+      "narrative_pronoun": "cậu",
+      "affiliation": "Hiệp hội Thợ săn (Hunter Association)",
+      "rank": "Thợ săn cấp S",
+      "traits": [
+        "Hồi quy lần thứ 2",
+        "Mưu lược, thực dụng",
+        "Khát khao nghỉ hưu an nhàn"
+      ]
+    },
+    {
+      "id": "moon_tae_young",
+      "name": "Moon Tae-young",
+      "korean_name": "문태영",
+      "role": "Công chính ([Demon King])",
+      "narrative_pronoun": "hắn",
+      "affiliation": "Trường làng Cheongseri (Giáo viên)",
+      "rank": "Ma Vương / Đại diện Ngoại Thần",
+      "traits": [
+        "Giấu thực lực",
+        "Vô tâm, lạnh nhạt",
+        "Mang thương tổn quá khứ"
+      ]
+    }
+  ]
+}

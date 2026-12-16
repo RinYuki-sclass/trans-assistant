@@ -5,7 +5,7 @@
     "role": "Công chính",
     "gender": "Nam",
     "third_person_pronoun": "y",
-    "notes": "Thành chủ Hoa Triều Thành, cưỡng ép cưới Long Ngạo Thiên để giữ cơ nghiệp."
+    "notes": "Thành chủ Hoa Triều Thành, bản thể hồ ly, đeo mặt nạ đồng quỷ nanh, tính tình bất kham nhưng thâm tình; cưỡng ép cưới Long Ngạo Thiên để giữ cơ nghiệp và bảo vệ hắn."
   },
   {
     "name": "李云天",
@@ -13,6 +13,22 @@
     "role": "Thụ chính",
     "gender": "Nam",
     "third_person_pronoun": "hắn",
-    "notes": "Long Ngạo Thiên, bị từ hôn rồi bị Triều Bạch Tẫn cưới về, sau thống nhất lục giới và mang thai."
+    "notes": "Long Ngạo Thiên xuất thân Huyền Thiên Tông, bị từ hôn rồi bị Triều Bạch Tẫn cưới về; sau lật đổ thành chủ, thống nhất lục giới và mang thai."
+  },
+  {
+    "name": "苏青葵",
+    "hanviet_name": "Tô Thanh Quỳ",
+    "role": "Nữ phụ",
+    "gender": "Nữ",
+    "third_person_pronoun": "nàng",
+    "notes": "Con gái Tông chủ Hoa Âm Tông, vị hôn thê cũ của Lý Vân Thiên, từng được Triều Bạch Tẫn cứu mạng nên phối hợp từ hôn."
+  },
+  {
+    "name": "阿凡",
+    "hanviet_name": "A Phàm",
+    "role": "Nhân vật phụ",
+    "gender": "Nam",
+    "third_person_pronoun": "cậu",
+    "notes": "Tiểu đồng thân cận đi theo hầu hạ Lý Vân Thiên."
   }
 ]

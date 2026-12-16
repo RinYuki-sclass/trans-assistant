@@ -1,7 +1,12 @@
 [
-  {
-    "source": "花朝城",
-    "target": "Hoa Triều Thành",
-    "category": "Địa danh"
-  }
+  { "source": "花朝城", "target": "Hoa Triều Thành", "category": "Địa danh" },
+  { "source": "玄天宗", "target": "Huyền Thiên Tông", "category": "Tông môn" },
+  { "source": "华阴宗", "target": "Hoa Âm Tông", "category": "Tông môn" },
+  { "source": "寅午门", "target": "cổng Dần Ngọ", "category": "Địa điểm" },
+  { "source": "产子丹", "target": "Sản Tử Đan", "category": "Đan dược" },
+  { "source": "朝云剑", "target": "Triều Vân Kiếm", "category": "Pháp bảo" },
+  { "source": "练气", "target": "Luyện Khí", "category": "Cảnh giới" },
+  { "source": "筑基", "target": "Trúc Cơ", "category": "Cảnh giới" },
+  { "source": "金丹", "target": "Kim Đan", "category": "Cảnh giới" },
+  { "source": "元婴", "target": "Nguyên Anh", "category": "Cảnh giới" }
 ]

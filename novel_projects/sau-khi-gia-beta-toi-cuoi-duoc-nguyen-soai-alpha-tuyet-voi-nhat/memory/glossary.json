@@ -1,3 +1,14 @@
 {
-  "terms": []
+  "terms": [
+    { "source": "凯特帝星", "target": "Đế tinh Kate", "category": "Địa danh" },
+    { "source": "第一军校", "target": "Trường Quân sự Đệ Nhất", "category": "Tổ chức / Địa điểm" },
+    { "source": "联邦", "target": "Liên Bang", "category": "Chính thể" },
+    { "source": "元帅", "target": "Nguyên soái", "category": "Quân hàm" },
+    { "source": "精神力", "target": "tinh thần lực", "category": "Thuật ngữ" },
+    { "source": "精神体", "target": "tinh thần thể", "category": "Thuật ngữ" },
+    { "source": "精神内域", "target": "nội vực tinh thần", "category": "Thuật ngữ" },
+    { "source": "信息素", "target": "tin tức tố", "category": "Thuật ngữ" },
+    { "source": "机甲", "target": "cơ giáp", "category": "Trang bị" },
+    { "source": "史前遗孤", "target": "di cô thời tiền sử", "category": "Thân phận" }
+  ]
 }

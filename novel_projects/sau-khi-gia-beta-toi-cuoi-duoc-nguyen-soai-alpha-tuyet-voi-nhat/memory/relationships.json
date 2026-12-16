@@ -1,3 +1,24 @@
 {
-  "relationships": []
+  "relationships": [
+    {
+      "pair": ["Thẩm Việt", "Tháp Liệt Nhân"],
+      "stages": [
+        {
+          "stage": "Giai đoạn 1 (Ch 001–019)",
+          "dynamic": "Bệnh nhân – Người trị liệu bất đắc dĩ; Thẩm Việt giả Beta, Tháp Liệt Nhân đề phòng nhưng bị thu hút.",
+          "pronouns": "Thẩm Việt: tôi – ngài/Nguyên soái | Tháp Liệt Nhân: tôi – cậu/nhóc"
+        },
+        {
+          "stage": "Giai đoạn 2 (Ch 020–066)",
+          "dynamic": "Thân phận Enigma bại lộ, từ đối đầu/nuôi dưỡng chuyển sang ỷ lại và nảy sinh tình cảm sâu sắc.",
+          "pronouns": "Thẩm Việt: tôi/anh – em | Tháp Liệt Nhân: tôi – cậu/Thẩm Việt"
+        },
+        {
+          "stage": "Giai đoạn 3 (Ch 067–096 & Phiên ngoại)",
+          "dynamic": "Bạn đời chính thức (Enigma × Alpha), mang thai, kề vai tác chiến, ngọt sủng HE.",
+          "pronouns": "Thẩm Việt: anh – em | Tháp Liệt Nhân: em/tôi – anh"
+        }
+      ]
+    }
+  ]
 }
