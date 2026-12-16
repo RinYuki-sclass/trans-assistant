@@ -1,0 +1,16 @@
+{
+  "characters": [
+    {
+      "name": "Rohit",
+      "kr_name": "로히트",
+      "role": "Công chính (Đoàn trưởng kỵ sĩ đoàn)",
+      "description": "Đoàn trưởng kỵ sĩ đoàn tại Haikenes, tính cách hòa đồng hướng ngoại, luôn quan tâm bảo vệ Kliman nhưng mang thân thế bí ẩn liên quan đến hoàng tộc Derkan."
+    },
+    {
+      "name": "Kliman",
+      "kr_name": "클라이만",
+      "role": "Thụ chính (Đại Công tước phương Bắc)",
+      "description": "Chủ nhân lãnh địa phương Bắc Haikenes. Trầm ổn, giàu trách nhiệm, gồng gánh bảo vệ dân chúng khỏi ma vật, cái đói và áp lực từ Hoàng đế."
+    }
+  ]
+}

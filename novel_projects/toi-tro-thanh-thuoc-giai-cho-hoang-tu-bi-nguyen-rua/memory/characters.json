@@ -1,0 +1,16 @@
+{
+  "characters": [
+    {
+      "name": "Leon Teian",
+      "kr_name": "레온 테이안",
+      "role": "Công chính (Đại hoàng tử / Thú nhân hổ)",
+      "description": "Đại hoàng tử đế quốc chịu lời nguyền hóa hổ, chỉ ổn định khi ở cạnh Lucas. Trưởng thành thành Alpha cố chấp, chiếm hữu và si tình Lucas."
+    },
+    {
+      "name": "Lucas Rion",
+      "kr_name": "루카스 리온",
+      "role": "Thụ chính (Đại Công tước phương Bắc)",
+      "description": "Kiếp trước là Kim Woo-jin, chuyển sinh thành Đại Công tước Lucas Rion. Thông minh, chủ động, mạnh mẽ bảo vệ gia tộc và tự tay chữa trị cho Leon."
+    }
+  ]
+}
