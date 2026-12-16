@@ -16,5 +16,9 @@
   "chapters_count": 89,
   "is_completed": true,
   "is_dropped": false,
-  "drop_reason": ""
+  "drop_reason": "",
+  "genre": [
+    "Chủ công"
+  ],
+  "pov_tag": "Chủ công"
 }

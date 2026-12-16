@@ -7,6 +7,7 @@
   "target_lang": "Vietnamese",
   "cover_url": "https://i6-static.jjwxc.net/tmp/backend/authorspace/s1/48/47518/4751723/20230713175311_300_420.jpg",
   "genre": [
+    "Chủ thụ",
     "Đam mỹ",
     "Xuyên nhanh",
     "Đơn nguyên văn",
@@ -23,5 +24,7 @@
   "created_at": "2026-12-13T18:20:00",
   "chapters_count": 244,
   "is_completed": false,
-  "is_dropped": false
+  "is_dropped": true,
+  "pov_tag": "Chủ thụ",
+  "drop_reason": "Chủ thụ chưa hợp gu, dù tính cách thụ hay"
 }

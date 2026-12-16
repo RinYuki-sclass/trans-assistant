@@ -438,6 +438,19 @@ class GeminiKeyRotator:
                     if self._idx == original:
                         break
 
+    def acquire_client(self, model: str, advance: bool = True):
+        """Thread-safely pick a healthy key (round-robin when advance=True) and return (client, idx)."""
+        with self._lock:
+            if self.total > 1 and (advance or self._idx in self._blacklisted or self.is_near_limit(self._idx, model)):
+                original = self._idx
+                for _ in range(self.total):
+                    self._idx = (self._idx + 1) % self.total
+                    if self._idx not in self._blacklisted and not self.is_near_limit(self._idx, model):
+                        break
+                    if self._idx == original:
+                        break
+            return self._clients[self._idx], self._idx
+
 @st.cache_resource
 def init_rotator():
     import json
@@ -911,6 +924,32 @@ def render_epub_download_box(filename: str, epub_bytes: bytes, info: dict, key_p
         
     render_epub_3rd_party_download(info)
 
+_INVALID_MODELS_LOCK = threading.Lock()
+_INVALID_MODELS = set()
+
+
+def _get_invalid_models() -> set:
+    with _INVALID_MODELS_LOCK:
+        mods = set(_INVALID_MODELS)
+    try:
+        if 'invalid_models' in st.session_state:
+            mods |= set(st.session_state['invalid_models'])
+    except Exception:
+        pass
+    return mods
+
+
+def _add_invalid_model(model: str):
+    with _INVALID_MODELS_LOCK:
+        _INVALID_MODELS.add(model)
+    try:
+        if 'invalid_models' not in st.session_state:
+            st.session_state['invalid_models'] = set()
+        st.session_state['invalid_models'].add(model)
+    except Exception:
+        pass
+
+
 def generate_with_retry(model, contents, system_instruction, status_w=None, retries=8, temp=0.3, max_output_tokens=None):
     from google.genai import types
     
@@ -941,9 +980,7 @@ def generate_with_retry(model, contents, system_instruction, status_w=None, retr
         "gemini-flash-lite-latest",
         "gemini-2.5-flash-lite",
     ]
-    if 'invalid_models' not in st.session_state:
-        st.session_state['invalid_models'] = set()
-    invalid_mods = st.session_state['invalid_models']
+    invalid_mods = _get_invalid_models()
     
     if model in invalid_mods or (rotator and rotator.is_exhausted(model)):
         for fallback in model_chain:
@@ -955,6 +992,7 @@ def generate_with_retry(model, contents, system_instruction, status_w=None, retr
 
     for i in range(retries):
         if rotator:
+            invalid_mods = _get_invalid_models()
             if model in invalid_mods or rotator.is_exhausted(model):
                 for fallback in model_chain:
                     if fallback not in invalid_mods and not rotator.is_exhausted(fallback):
@@ -962,9 +1000,7 @@ def generate_with_retry(model, contents, system_instruction, status_w=None, retr
                             status_w.warning(f"⚠️ `{model}` không khả dụng! Chuyển sang `{fallback}`.")
                         model = fallback
                         break
-            rotator.ensure_best_key(model)
-            active_client = rotator.current
-            key_idx = rotator.current_idx
+            active_client, key_idx = rotator.acquire_client(model, advance=True)
         else:
             return ""
 
@@ -993,8 +1029,9 @@ def generate_with_retry(model, contents, system_instruction, status_w=None, retr
                     return ""
             elif "404" in err_str or "not_found" in err_str.lower() or "no longer available" in err_str.lower():
                 # Model không còn tồn tại / 404, đưa vào danh sách đen để không bao giờ retry/switch lại model này
-                st.session_state['invalid_models'].add(model)
-                available = [m for m in model_chain if m not in st.session_state['invalid_models']]
+                _add_invalid_model(model)
+                invalid_mods = _get_invalid_models()
+                available = [m for m in model_chain if m not in invalid_mods]
                 if not available:
                     if status_w: status_w.error(f"❌ Không có model Gemini nào khả dụng!")
                     return ""
@@ -1015,7 +1052,8 @@ def generate_with_retry(model, contents, system_instruction, status_w=None, retr
                 
                 # Chuyển đổi model thông minh khi bị 503 quá tải hoặc hết quota
                 if "503" in err_str or "unavailable" in err_str.lower() or (rotator and rotator.is_exhausted(model)) or i >= 1:
-                    available = [m for m in model_chain if m != model and m not in st.session_state.get('invalid_models', set())]
+                    invalid_mods = _get_invalid_models()
+                    available = [m for m in model_chain if m != model and m not in invalid_mods]
                     if available:
                         next_model = available[0]
                         for m in available:
@@ -1066,9 +1104,9 @@ def optimize_image_for_api(img, max_dimension=3500):
     enhancer = PIL.ImageEnhance.Sharpness(img)
     img = enhancer.enhance(1.5)
 
-    # Resize thông minh cho Manhwa: Giữ Width khoảng 1000-1200px, Height <= 2600px để tránh downscale mờ chữ
+    # Resize thông minh cho Manhwa: Giữ Width khoảng 1000-1200px, Height <= 4800px để tránh downscale mờ chữ
     max_w = 1200
-    max_h = 2600
+    max_h = 4800
     width, height = img.size
     if width > max_w or height > max_h:
         ratio = min(max_w / width, max_h / height)
@@ -2468,7 +2506,7 @@ if tabs.is_active(5):
                             current_chunk = []
                             current_h = 0
                             current_w = 0
-                            MAX_HEIGHT = 2400
+                            MAX_HEIGHT = 4500
                         
                             for f, img in images:
                                 if current_h + img.height > MAX_HEIGHT and current_chunk:
@@ -2513,104 +2551,124 @@ if tabs.is_active(5):
                                     self.img = PIL.Image.open(uf).convert('RGB')
                             files_to_process = [RawImg(uf.name, uf) for uf in uploaded_files]
                 
-                    # --- TẠO THƯ MỤC VÀ LƯU ẢNH GỐC ĐỂ BACKUP ---
+                    # --- TẠO THƯ MỤC VÀ LƯU ẢNH GỐC DẠNG JPEG NHẸ ĐỂ BACKUP ---
                     sess_dir = os.path.join(mh_hist_dir, final_sess_name)
                     sess_img_dir = os.path.join(sess_dir, 'images')
                     os.makedirs(sess_img_dir, exist_ok=True)
                 
+                    used_names = set()
                     for fo in files_to_process:
+                        base_name, ext = os.path.splitext(fo.name)
+                        jpg_name = f"{base_name}.jpg"
+                        if jpg_name in used_names:
+                            jpg_name = fo.name
+                        used_names.add(jpg_name)
+                        fo.name = jpg_name
                         save_path = os.path.join(sess_img_dir, fo.name)
                         if not os.path.exists(save_path):
-                            fo.img.save(save_path, quality=90)
+                            save_img = fo.img.convert('RGB') if fo.img.mode != 'RGB' else fo.img
+                            save_img.save(save_path, format='JPEG', quality=90)
                 
                     glossary = load_file(PATHS['glossary'])
                     notes = load_file(PATHS['notes'])
                 
-                    status = st.status(f"🚀 Đang xử lý {len(files_to_process)} ảnh...", expanded=True)
+                    status = st.status(f"🚀 Đang chuẩn bị cắt và xử lý {len(files_to_process)} ảnh...", expanded=True)
                     bar = st.progress(0)
                 
-                    all_results = []
                     t0 = time.time()
-                
+                    MAX_H_LIMIT = 4500
+                    sys_m = (
+                        "You are an expert Manhwa/Webtoon translator and typesetter assistant. "
+                        "Your primary task is to accurately OCR ALL Korean text from the image and translate it into natural Vietnamese.\n\n"
+                        "CRITICAL EXHAUSTIVE EXTRACTION MANDATE:\n"
+                        "- You MUST detect and extract 100% of all readable text in this image without skipping anything.\n"
+                        "- Scan methodically panel-by-panel, from top to bottom, right to left.\n"
+                        "- Do NOT skip small speech bubbles, whisper dialogues (dotted border), small handwritten side remarks/thoughts next to characters, rectangular narration/caption boxes, or system message/quest windows.\n"
+                        "- If a single speech bubble contains multiple lines of text, join them into a SINGLE line separated by a space in both KR and VI.\n\n"
+                        "Format your output cleanly and exactly like this:\n"
+                        "[Người nói/narrator]\n"
+                        "KR: <Exact Korean transcription in a SINGLE line>\n"
+                        "<Natural Vietnamese translation in a SINGLE line>\n\n"
+                        "CRITICAL RULES:\n"
+                        "1. Speaker Identification: Identify who is speaking [Speaker/narrator] based on balloon tails, character appearance, and context. Use [Narrator] for narration boxes, [Độc thoại] for inner monologue, [SFX] for critical sound effects, or [Bóng thoại] if unsure.\n"
+                        "2. Punctuation Matching (SUPREME RULE): Ensure punctuation marks and counts (!, ?, ..., ~, commas, quotes, ending marks) in the Vietnamese translation strictly match the Korean KR line.\n"
+                        "3. '형' (Hyung): When Han Yoohyun addresses Han Yoojin as '형', always preserve it as 'Hyung' in Vietnamese.\n"
+                        "4. Name Suffixes: Keep Korean name suffixes attached as romanized forms: '-아'/'-야' -> '-ah'/'-yah' (e.g. '유현아' -> 'Yoohyun-ah'), '-씨' -> '-ssi' (e.g. '성현제 씨' -> 'Sung Hyunjae-ssi', '성모 씨' -> 'Sungmo-ssi', '한유진 씨' -> 'Han Yoojin-ssi'), '-군' -> '-gun' (e.g. '한유진 군' -> 'Han Yoojin-gun').\n"
+                        "5. Politeness & Nuance: For sentences ending in -요, do not overuse 'ạ'; keep Vietnamese natural. For formal honorifics like -했습니까, -하십시오, use complete subject-predicate structure and polite phrasing instead of adding 'ạ'.\n"
+                        "6. Pronouns:\n"
+                        "   - Han Yoojin (YJ) <-> Han Yoohyun (YH): Anh - Em (Yoohyun-ah / em trai) & Em - Anh (Hyung).\n"
+                        "   - Sung Hyunjae (HJ) -> Han Yoojin (YJ): Tôi - Cậu (Han Yoojin-gun). Han Yoojin -> Sung Hyunjae: Tôi - Anh (Sung Hyunjae-ssi / Sungmo-ssi).\n"
+                        "   - Park Yerim (YR) -> Han Yoojin (YJ): Tôi/Bọn mình - Chú/Ahjussi. Park Yerim -> Han Yoohyun: Tôi - Anh. Park Yerim -> Sung Hyunjae: Cháu - Chú.\n"
+                        "   - Song Taewon (TW) <-> Han Yoojin (YJ): Tôi - Cậu (Han Yoojin-ssi) & Tôi - Anh.\n"
+                        "   - Yoo Myungwoo (YMW): Tự xưng 'Tôi'."
+                    )
+                    prompt = f"--- GLOSSARY ---\n{glossary}\n\n--- NOTES ---\n{notes}\n\n--- TASK ---\nExtract ALL dialogues, captions, whispers, and side texts from this image exhaustively and translate them to Vietnamese. Keep them in reading order (top to bottom, right to left)."
+
+                    # Cắt trước toàn bộ ảnh để chạy song song theo số API key
+                    slice_tasks = []
+                    results_grid = []
                     for i, file_obj in enumerate(files_to_process):
                         fname = file_obj.name
-                        bar.progress(i / len(files_to_process), f"Đang quét ảnh {i+1}/{len(files_to_process)}...")
-                    
-                        # --- XỬ LÝ SLICING NỘI BỘ CHO ẢNH QUÁ DÀI (CHỐNG MỜ & CHỐNG CHÉM BÓNG THOẠI) ---
-                        MAX_H_LIMIT = 2400
                         raw_img = file_obj.img
                         if raw_img.height > MAX_H_LIMIT:
-                            slices = split_long_image(raw_img, max_h=MAX_H_LIMIT, overlap=150)
-                            status.write(f"✂️ Ảnh `{fname}` dài ({raw_img.height}px), chia thông minh {len(slices)} phần để OCR nét...")
+                            slices = split_long_image(raw_img, max_h=MAX_H_LIMIT, overlap=200)
+                            status.write(f"✂️ Ảnh `{fname}` dài ({raw_img.height}px), chia thông minh {len(slices)} phần (max {MAX_H_LIMIT}px)...")
                         else:
                             slices = [raw_img]
-                    
-                        combined_texts = []
+                        results_grid.append([""] * len(slices))
                         for s_idx, slc_img in enumerate(slices):
-                            part_info = f" (Phần {s_idx+1}/{len(slices)})" if len(slices) > 1 else ""
-                            status.write(f"🖼️ Đang quét: `{fname}`{part_info}")
-                        
-                            max_attempts = 3
-                            slice_res = ""
-                            for attempt in range(1, max_attempts + 1):
-                                try:
-                                    optimized_img = optimize_image_for_api(slc_img)
-                                    sys_m = (
-                                        "You are an expert Manhwa/Webtoon translator and typesetter assistant. "
-                                        "Your primary task is to accurately OCR ALL Korean text from the image and translate it into natural Vietnamese.\n\n"
-                                        "CRITICAL EXHAUSTIVE EXTRACTION MANDATE:\n"
-                                        "- You MUST detect and extract 100% of all readable text in this image without skipping anything.\n"
-                                        "- Scan methodically panel-by-panel, from top to bottom, right to left.\n"
-                                        "- Do NOT skip small speech bubbles, whisper dialogues (dotted border), small handwritten side remarks/thoughts next to characters, rectangular narration/caption boxes, or system message/quest windows.\n"
-                                        "- If a single speech bubble contains multiple lines of text, join them into a SINGLE line separated by a space in both KR and VI.\n\n"
-                                        "Format your output cleanly and exactly like this:\n"
-                                        "[Người nói/narrator]\n"
-                                        "KR: <Exact Korean transcription in a SINGLE line>\n"
-                                        "<Natural Vietnamese translation in a SINGLE line>\n\n"
-                                        "CRITICAL RULES:\n"
-                                        "1. Speaker Identification: Identify who is speaking [Speaker/narrator] based on balloon tails, character appearance, and context. Use [Narrator] for narration boxes, [Độc thoại] for inner monologue, [SFX] for critical sound effects, or [Bóng thoại] if unsure.\n"
-                                        "2. Punctuation Matching (SUPREME RULE): Ensure punctuation marks and counts (!, ?, ..., ~, commas, quotes, ending marks) in the Vietnamese translation strictly match the Korean KR line.\n"
-                                        "3. '형' (Hyung): When Han Yoohyun addresses Han Yoojin as '형', always preserve it as 'Hyung' in Vietnamese.\n"
-                                        "4. Name Suffixes: Keep Korean name suffixes attached as romanized forms: '-아'/'-야' -> '-ah'/'-yah' (e.g. '유현아' -> 'Yoohyun-ah'), '-씨' -> '-ssi' (e.g. '성현제 씨' -> 'Sung Hyunjae-ssi', '성모 씨' -> 'Sungmo-ssi', '한유진 씨' -> 'Han Yoojin-ssi'), '-군' -> '-gun' (e.g. '한유진 군' -> 'Han Yoojin-gun').\n"
-                                        "5. Politeness & Nuance: For sentences ending in -요, do not overuse 'ạ'; keep Vietnamese natural. For formal honorifics like -했습니까, -하십시오, use complete subject-predicate structure and polite phrasing instead of adding 'ạ'.\n"
-                                        "6. Pronouns:\n"
-                                        "   - Han Yoojin (YJ) <-> Han Yoohyun (YH): Anh - Em (Yoohyun-ah / em trai) & Em - Anh (Hyung).\n"
-                                        "   - Sung Hyunjae (HJ) -> Han Yoojin (YJ): Tôi - Cậu (Han Yoojin-gun). Han Yoojin -> Sung Hyunjae: Tôi - Anh (Sung Hyunjae-ssi / Sungmo-ssi).\n"
-                                        "   - Park Yerim (YR) -> Han Yoojin (YJ): Tôi/Bọn mình - Chú/Ahjussi. Park Yerim -> Han Yoohyun: Tôi - Anh. Park Yerim -> Sung Hyunjae: Cháu - Chú.\n"
-                                        "   - Song Taewon (TW) <-> Han Yoojin (YJ): Tôi - Cậu (Han Yoojin-ssi) & Tôi - Anh.\n"
-                                        "   - Yoo Myungwoo (YMW): Tự xưng 'Tôi'."
-                                    )
-                                    prompt = f"--- GLOSSARY ---\n{glossary}\n\n--- NOTES ---\n{notes}\n\n--- TASK ---\nExtract ALL dialogues, captions, whispers, and side texts from this image exhaustively and translate them to Vietnamese. Keep them in reading order (top to bottom, right to left)."
-                                    contents = [optimized_img, prompt]
-                                    res = generate_with_retry(target_model, contents, sys_m, status, temp=0.1)
-                                
-                                    if res and res.strip():
-                                        slice_res = res.strip()
-                                        status.write(f"   ✅ Xong {part_info}")
-                                        time.sleep(12) 
-                                        break 
-                                    else:
-                                        if attempt < max_attempts:
-                                            status.write(f"   ⚠️ Thất bại {part_info} (Lần {attempt}/{max_attempts}). Thử lại...")
-                                            time.sleep(20)
-                                        else:
-                                            slice_res = f"[LỖI: AI KHÔNG TRẢ VỀ KẾT QUẢ PHẦN {s_idx+1}]"
-                                except Exception as e:
-                                    if attempt < max_attempts:
-                                        status.write(f"   ⚠️ Lỗi {part_info}: {e}. Thử lại...")
-                                        time.sleep(20)
-                                    else:
-                                        slice_res = f"[LỖI HỆ THỐNG PHẦN {s_idx+1}: {e}]"
-                        
-                            combined_texts.append(slice_res)
-                    
-                        # Gộp kết quả của tất cả các slice vào 1 entry duy nhất cho ảnh gốc
-                        final_image_text = "\n\n".join(combined_texts)
-                        all_results.append(f"📄 ẢNH: {fname}\n\n{final_image_text}\n")
-                    
-                        # Lưu backup sau mỗi ảnh gốc hoàn tất
-                        save_file(os.path.join(sess_dir, "script.txt"), "\n\n".join(all_results))
-                        
+                            slice_tasks.append((i, s_idx, len(slices), fname, slc_img))
+
+                    max_workers = min(4, rotator.total) if rotator and rotator.total > 0 else 2
+                    total_tasks = len(slice_tasks)
+                    status.write(f"⚡ Chạy song song {total_tasks} lát ảnh trên {max_workers} luồng...")
+
+                    def _process_slice(task):
+                        img_idx, s_idx, n_slices, fname, slc_img = task
+                        optimized_img = optimize_image_for_api(slc_img)
+                        contents = [optimized_img, prompt]
+                        max_attempts = 2
+                        slice_res = ""
+                        for attempt in range(1, max_attempts + 1):
+                            try:
+                                res = generate_with_retry(target_model, contents, sys_m, None, temp=0.1)
+                                if res and res.strip():
+                                    slice_res = res.strip()
+                                    break
+                                if attempt < max_attempts:
+                                    time.sleep(3)
+                                else:
+                                    slice_res = f"[LỖI: AI KHÔNG TRẢ VỀ KẾT QUẢ PHẦN {s_idx+1}]"
+                            except Exception as e:
+                                if attempt < max_attempts:
+                                    time.sleep(3)
+                                else:
+                                    slice_res = f"[LỖI HỆ THỐNG PHẦN {s_idx+1}: {e}]"
+                        return img_idx, s_idx, n_slices, fname, slice_res
+
+                    def _build_script_text():
+                        blocks = []
+                        for idx, fo in enumerate(files_to_process):
+                            parts_done = [p for p in results_grid[idx] if p]
+                            if parts_done:
+                                blocks.append(f"📄 ẢNH: {fo.name}\n\n" + "\n\n".join(parts_done) + "\n")
+                        return "\n\n".join(blocks)
+
+                    import concurrent.futures
+                    completed = 0
+                    with concurrent.futures.ThreadPoolExecutor(max_workers=max_workers) as executor:
+                        futures = [executor.submit(_process_slice, t) for t in slice_tasks]
+                        for future in concurrent.futures.as_completed(futures):
+                            img_idx, s_idx, n_slices, fname, slice_res = future.result()
+                            results_grid[img_idx][s_idx] = slice_res
+                            completed += 1
+                            part_info = f" (Phần {s_idx+1}/{n_slices})" if n_slices > 1 else ""
+                            bar.progress(completed / max(1, total_tasks), f"Đang quét song song {completed}/{total_tasks} lát ảnh...")
+                            status.write(f"   ✅ Xong `{fname}`{part_info}")
+                            if completed % max_workers == 0 or completed == total_tasks:
+                                save_file(os.path.join(sess_dir, "script.txt"), _build_script_text())
+
+                    save_file(os.path.join(sess_dir, "script.txt"), _build_script_text())
                     bar.progress(1.0, "✅ Hoàn tất tiến trình hiện tại!")
                     status.update(label=f"✅ Kết thúc quá trình quét (Save Backup) trong {time.time()-t0:.0f}s", state="complete")
                 
@@ -2657,9 +2715,17 @@ if tabs.is_active(5):
                     payload = _json.dumps(text_val or "")
                     components.html(
                         f"""
+                        <style>
+                            html, body {{
+                                margin: 0;
+                                padding: 0;
+                                overflow: hidden;
+                                background: transparent;
+                            }}
+                        </style>
                         <div style="margin:0;padding:0;">
                             <button id="{dom_id}" style="
-                                width:100%;height:38px;border-radius:8px;
+                                width:100%;height:40px;box-sizing:border-box;border-radius:8px;
                                 border:1px solid #d0d7de;background:#ffffff;color:#1f2328;
                                 font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
                                 font-size:14px;font-weight:500;cursor:pointer;
@@ -2696,7 +2762,7 @@ if tabs.is_active(5):
                         }})();
                         </script>
                         """,
-                        height=44,
+                        height=40,
                     )
 
                 col_title, col_copy_top, col_ref_btn = st.columns([2.6, 1.2, 1.2])
@@ -3531,15 +3597,17 @@ def na_list_projects(include_dropped: bool = False, include_completed: bool = Fa
     for name in os.listdir(NOVEL_PROJECTS_DIR):
         cfg_path = os.path.join(NOVEL_PROJECTS_DIR, name, 'config.json')
         if os.path.exists(cfg_path):
-            if not include_dropped or not include_completed:
-                try:
-                    cfg = na_load_config(name)
-                    if not include_dropped and cfg.get('is_dropped', False):
-                        continue
-                    if not include_completed and cfg.get('is_completed', False):
-                        continue
-                except Exception:
-                    pass
+            try:
+                cfg = na_load_config(name)
+                # Skip monetize-only (English target) projects; their raw chapters stay here for monetize_projects/
+                if (cfg.get('target_lang') or '').strip().lower() == 'english':
+                    continue
+                if not include_dropped and cfg.get('is_dropped', False):
+                    continue
+                if not include_completed and cfg.get('is_completed', False):
+                    continue
+            except Exception:
+                pass
             items.append((na_get_project_last_updated_ts(name), name))
     items.sort(key=lambda x: (-x[0], x[1].lower()))
     return [name for _, name in items]
@@ -4489,6 +4557,22 @@ def na_get_project_summary_stats(slug: str) -> dict:
         if last_updated_ts > 0 else ''
     )
     
+    raw_genre = cfg.get('genre') or []
+    if isinstance(raw_genre, str):
+        genre_list = [g.strip() for g in raw_genre.split(',') if g.strip()]
+    elif isinstance(raw_genre, list):
+        genre_list = [str(g).strip() for g in raw_genre if str(g).strip()]
+    else:
+        genre_list = []
+
+    pov_tag = (cfg.get('pov_tag') or '').strip()
+    if not pov_tag:
+        g_low = [g.lower() for g in genre_list]
+        if any('chủ thụ' in g or 'tổng thụ' in g for g in g_low):
+            pov_tag = 'Chủ thụ'
+        elif any('chủ công' in g or 'tổng công' in g for g in g_low):
+            pov_tag = 'Chủ công'
+
     return {
         'slug': slug,
         'title': cfg.get('title') or slug,
@@ -4497,6 +4581,8 @@ def na_get_project_summary_stats(slug: str) -> dict:
         'author': author_disp,
         'source_lang': cfg.get('source_lang') or 'Other',
         'target_lang': cfg.get('target_lang') or 'Vietnamese',
+        'genre': genre_list,
+        'pov_tag': pov_tag,
         'description': cfg.get('description') or '',
         'created_at': cfg.get('created_at') or '',
         'last_updated_ts': last_updated_ts,
@@ -5413,6 +5499,31 @@ if tabs.is_active(11):
                 sel_lang_code = 'all'
             st.session_state['na_filter_lang_code'] = sel_lang_code
 
+            # POV quick filter pills (Chủ công / Chủ thụ)
+            cnt_cc = sum(1 for p in cur_tab_items if p.get('pov_tag') == 'Chủ công')
+            cnt_ct = sum(1 for p in cur_tab_items if p.get('pov_tag') == 'Chủ thụ')
+            pov_filter_keys = ["all", "Chủ công", "Chủ thụ"]
+            pov_label_map = {
+                "all": f"🏷️ Tất cả góc nhìn ({cnt_all})",
+                "Chủ công": f"🔵 Chủ công ({cnt_cc})",
+                "Chủ thụ": f"🩷 Chủ thụ ({cnt_ct})"
+            }
+            cur_pov_filter = st.session_state.get('na_filter_pov', 'all')
+            if cur_pov_filter not in pov_filter_keys:
+                cur_pov_filter = 'all'
+            sel_pov_code = st.pills(
+                "Lọc theo Chủ công / Chủ thụ:",
+                options=pov_filter_keys,
+                format_func=lambda x: pov_label_map.get(x, x),
+                selection_mode="single",
+                default=cur_pov_filter,
+                key="na_filter_pov_pills",
+                label_visibility="collapsed"
+            )
+            if not sel_pov_code:
+                sel_pov_code = 'all'
+            st.session_state['na_filter_pov'] = sel_pov_code
+
             col_flt1, col_flt2 = st.columns([3, 2])
             
             # Author filter options
@@ -5437,6 +5548,7 @@ if tabs.is_active(11):
                 bool(search_query.strip()) or 
                 sel_author != "Tất cả tác giả" or 
                 sel_lang_code != "all" or 
+                sel_pov_code != "all" or
                 sel_lang_dropdown != "Tất cả ngôn ngữ"
             )
             if has_active_filters:
@@ -5444,6 +5556,7 @@ if tabs.is_active(11):
                     st.session_state['na_lib_search'] = ''
                     st.session_state['na_filter_author'] = "Tất cả tác giả"
                     st.session_state['na_filter_lang_code'] = 'all'
+                    st.session_state['na_filter_pov'] = 'all'
                     st.session_state['na_filter_lang_detail'] = "Tất cả ngôn ngữ"
                     st.rerun()
 
@@ -5485,6 +5598,10 @@ if tabs.is_active(11):
             if sel_lang_dropdown != "Tất cả ngôn ngữ":
                 filtered = [p for p in filtered if (p.get('source_lang') or '').strip().lower() == sel_lang_dropdown.lower()]
 
+            # POV filter (Chủ công / Chủ thụ)
+            if sel_pov_code != 'all':
+                filtered = [p for p in filtered if p.get('pov_tag') == sel_pov_code]
+
             # Default Sort: Mới cập nhật (từ mới nhất đến cũ nhất)
             filtered.sort(key=lambda x: (x.get('last_updated_ts', 0.0), x.get('created_at', '')), reverse=True)
 
@@ -5519,6 +5636,7 @@ if tabs.is_active(11):
                         row_data = {
                             "STT": idx + 1,
                             "Tên tiểu thuyết": ("👉 " if is_active else "") + p['title'],
+                            "Góc nhìn": ("🔵 Chủ công" if p.get('pov_tag') == 'Chủ công' else ("🩷 Chủ thụ" if p.get('pov_tag') == 'Chủ thụ' else "-")),
                             "Tác giả": p['author'],
                             "Trạng thái": p_status,
                         }
@@ -5588,7 +5706,19 @@ if tabs.is_active(11):
                                 p = filtered[item_idx]
                                 with cols[col_idx]:
                                     is_active = (st.session_state.get('na_project') == p['slug'])
-                                    card_border = "#0D9488" if is_active else "rgba(45,42,38,0.10)"
+                                    pov_tag = p.get('pov_tag', '')
+                                    if pov_tag == 'Chủ công':
+                                        card_border = "#3B82F6"
+                                        pov_badge_html = "<span style='position:absolute;bottom:8px;left:8px;z-index:2;background:rgba(37,99,235,0.92);color:#ffffff;padding:2px 8px;border-radius:999px;font-size:0.68rem;font-weight:700;letter-spacing:0.02em;box-shadow:0 2px 6px rgba(0,0,0,0.22);'>Chủ công</span>"
+                                    elif pov_tag == 'Chủ thụ':
+                                        card_border = "#EC4899"
+                                        pov_badge_html = "<span style='position:absolute;bottom:8px;left:8px;z-index:2;background:rgba(219,39,119,0.92);color:#ffffff;padding:2px 8px;border-radius:999px;font-size:0.68rem;font-weight:700;letter-spacing:0.02em;box-shadow:0 2px 6px rgba(0,0,0,0.22);'>Chủ thụ</span>"
+                                    else:
+                                        card_border = "#0D9488" if is_active else "rgba(45,42,38,0.10)"
+                                        pov_badge_html = ""
+                                    card_border_style = f"border:2px solid {card_border};" if (pov_tag or is_active) else f"border-color:{card_border};"
+                                    if is_active:
+                                        card_border_style += "box-shadow:0 0 0 3px rgba(13,148,136,0.25);"
                                     if cur_lib_tab == 'completed':
                                         badge_top = "<span class='wes-book-status-badge' style='color:#0D9488;'>✓ Đã xong</span>"
                                     elif cur_lib_tab == 'dropped':
@@ -5654,8 +5784,8 @@ if tabs.is_active(11):
                                         cover_inner = fallback_cover
 
                                     card_html = (
-                                        f"<div class='wes-book-card' style='border-color:{card_border};'>"
-                                        f"<div class='wes-book-cover-wrap'>{cover_inner}{badge_top}<span class='{lang_cls}'>{lang_code}</span></div>"
+                                        f"<div class='wes-book-card' style='{card_border_style}'>"
+                                        f"<div class='wes-book-cover-wrap'>{cover_inner}{badge_top}<span class='{lang_cls}'>{lang_code}</span>{pov_badge_html}</div>"
                                         f"<div class='wes-book-prog-track'><div style='width:{prog_pct}%;background:{prog_bar_color};height:100%;border-radius:999px;'></div></div>"
                                         f"<div class='wes-book-title' title='{safe_title}'>{safe_title}</div>"
                                         f"<div class='wes-book-meta'><span>Ch. <b>{p['n_translated']}</b> / {p['n_chapters']}</span><span style='font-weight:700;color:{prog_bar_color};'>{prog_pct}%</span></div>"

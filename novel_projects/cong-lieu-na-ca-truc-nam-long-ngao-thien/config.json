@@ -31,5 +31,6 @@
   "is_dropped": false,
   "drop_reason": "",
   "status": "completed",
-  "translated_count": 125
+  "translated_count": 125,
+  "pov_tag": "Chủ công"
 }

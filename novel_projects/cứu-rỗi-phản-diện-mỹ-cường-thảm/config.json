@@ -17,5 +17,9 @@
   "created_at": "2026-10-04T20:41:52.702879+07:00",
   "chapters_count": 124,
   "is_completed": true,
-  "is_dropped": false
+  "is_dropped": false,
+  "genre": [
+    "Chủ công"
+  ],
+  "pov_tag": "Chủ công"
 }

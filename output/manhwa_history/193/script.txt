@@ -1,47 +1,39 @@
 📄 ẢNH: 1.PNG
 
-[Chatterbox]
+[Hoạt Ngôn Giả]
 KR: …눈앞에서 놓쳤어.
-…Để vuột mất ngay trước mắt rồi.
+…Để vuột mất ngay trước mắt.
 
-[Sương mù]
+[Luga Peya]
 KR: 어머나, 저쪽도 대응이 재빠르네.
-Ái chà, phía bên đó ứng phó cũng nhanh nhẹn ghê.
+Ái chà, bên đó ứng phó cũng nhanh nhẹn ghê.
 
-[Sương mù]
+[Luga Peya]
 KR: 던전 시스템을 가로채기 전에 다른 던전을 끼워넣을 줄이야.
 Không ngờ lại chèn thêm ngục tối khác vào trước khi chiếm quyền hệ thống ngục tối.
 
-[Sương mù]
+[Luga Peya]
 KR: 다시 찾아내려면 시간이 조금 걸리겠는데…
-Để tìm lại chắc sẽ mất chút thời gian đấy…
+Để tìm lại chắc sẽ mất chút thời gian…
 
 [Han Yoojin]
 KR: 여긴 대체 어디야…?
 Nơi này rốt cuộc là đâu chứ…?
-
-[Hệ thống]
-KR: PRESS ▶START
-PRESS ▶START
 
 
 📄 ẢNH: 2.PNG
 
 [Han Yoojin]
 KR: 여기도 던전 안인가? 이런 구역은 처음 보는데.
-Ở đây cũng là bên trong ngục tối sao? Khu vực thế này mình mới thấy lần đầu đấy.
+Ở đây cũng là bên trong ngục tối sao? Khu vực thế này mình mới thấy lần đầu.
 
 [Han Yoojin]
 KR: 무슨 게임 시작 화면 같잖아?
-Trông không phải giống hệt màn hình bắt đầu game sao?
-
-[Hệ thống]
-KR: PRESS ▶START
-PRESS ▶START
+Không phải nó giống hệt màn hình bắt đầu game sao?
 
 [Han Yoojin]
 KR: 이것도 던전 오류의 일종인가?
-Cái này cũng là một dạng lỗi ngục tối sao?
+Cái này cũng là lỗi ngục tối à?
 
 [Han Yoojin - Độc thoại]
 KR: 섣불리 눌러 보기엔 무슨 위험이 있을지 몰라.
@@ -49,7 +41,7 @@ Hấp tấp bấm vào thì không biết sẽ có nguy hiểm gì.
 
 [Han Yoojin - Độc thoại]
 KR: 초월자가 관여한 거라면 더더욱…
-Nếu là thứ có Siêu Việt Giả nhúng tay vào thì lại càng…
+Nếu là thứ do Siêu Việt Giả nhúng tay vào thì lại càng…
 
 [Han Yoojin]
 KR: 더구나 다들 정신을 잃은 상태로는…
@@ -57,62 +49,62 @@ Huống chi trong tình trạng ai nấy đều bất tỉnh thế này…
 
 [Han Yoojin]
 KR: 심지어 성현제까지! 이봐요, 세성 길드장님!
-Thậm chí đến cả Sung Hyunjae nữa! Này, Hội trưởng hội Sesung!
+Ngay cả Sung Hyunjae nữa! Này,ngài Hội trưởng hội Sesung!
 
 [Han Yoojin]
 KR: 어이, 현제 씨! 현제 형!
-Này, Hyunjae-ssi! Hyunjae hyung!
+Ê, Hyunjae-ssi! Hyunjae hyung!
 
 [Han Yoojin]
 KR: 현제야
-Hyunjae-yah
+Hyunjae-ya
 
 [Han Yoojin]
 KR: 현제 놈아
-Thằng Hyunjae này
+Gã Hyunjae này
 
 [Người Mới]
 KR: 찾았다! 여기 있네!
-Tìm thấy rồi! Ở đây này!
+Tìm thấy rồi! Ở đây nè!
 
-[Han Yoojin]
+[Người Mới]
 KR: 우왁!
 Oái!
 
 [Người Mới]
 KR: 깜짝이야! 그런 걸 던지면 위험해요!
-Hết cả hồn! Ném thứ đó thì nguy hiểm lắm đấy!
+Hết cả hồn! Ném thứ đó nguy hiểm lắm đấy!
 
 [Han Yoojin - Độc thoại]
 KR: 몬스터… 는 아니고. 초월자인가? 어느 쪽이야?
-Quái vật… thì không phải. Là Siêu Việt Giả sao? Thuộc phe nào đây?
+Quái vật… không phải. Là Siêu Việt Giả sao? Thuộc phe nào?
 
 [Han Yoojin - Độc thoại]
 KR: 상대할 수 있을까? 은혜가 있어도 모두를 무사히 지키기에는…
-Liệu có đối phó nổi không? Dù có Eunhye đi nữa, để bảo vệ tất cả an toàn thì…
+Liệu có đối phó nổi không? Dù có Eunhye đi nữa thì để bảo vệ tất cả an toàn…
 
 [Hệ thống]
-KR: CHARACTER INFORMATION 탑에 갇힌 왕
-CHARACTER INFORMATION: Vị vua bị giam cầm trong tháp
+KR: 탑에 갇힌 왕
+CHARACTER INFORMATION: Vua bị giam trong tháp
 
 [Người Mới]
 KR: 허니, 저예요, 저! 신입이에요!
-Cục cưng, tôi đây, tôi nè! Người Mới đây!
+Cục cưng, tôi đây, là tôi! Người Mới!
 
 
 📄 ẢNH: 3.PNG
 
 [Han Yoojin]
 KR: …뭐? 신입?
-…Gì cơ? Người Mới?
+…Hả? Người Mới?
 
 [Người Mới]
 KR: 네! 배구공요! 상황이 급해서 원래 모습으로 왔어요.
-Vâng! Bóng Chuyền đây! Tình hình gấp quá nên tôi đến bằng hình dạng ban đầu.
+Ừ! Bóng Chuyền đây! Tình hình gấp quá nên tôi đến bằng hình dạng gốc.
 
 [Người Mới]
 KR: 며칠 전에도 동생이랑 체인이랑 같이 만났잖아요!
-Mấy hôm trước chúng ta cũng gặp nhau cùng em trai và Xích mà!
+Mấy hôm trước chúng ta vừa gặp nhau cùng em trai và Xích mà!
 
 [Han Yoojin - Độc thoại]
 KR: 말하는 걸 보면 가짜는 아닌 것 같은데.
@@ -120,35 +112,35 @@ Nghe cách nói chuyện thì có vẻ không phải giả.
 
 [Han Yoojin - Độc thoại]
 KR: ‘탑에 갇힌 왕’은 초월자의 칭호 같은 건가?
-'Vị vua bị giam cầm trong tháp' là kiểu danh hiệu của Siêu Việt Giả sao?
+'Vua bị giam trong tháp' là kiểu danh hiệu của Siêu Việt Giả sao?
 
 [Han Yoojin - Độc thoại]
 KR: 저주독룡왕이나 인어여왕 같은…
-Giống như Độc Nguyền Long Vương hay Nữ Vương Nhân Ngư…
+Giống Độc Nguyền Long Vương hay Nữ Vương Nhân Ngư…
 
 [Han Yoojin - Độc thoại]
 KR: 저거 촉수냐? 손 맞아?
-Cái đó là xúc tu hả? Có phải tay không thế?
+Đó là xúc tu hay là tay vậy?
 
 [Người Mới]
 KR: 그때 던전 안에서 느껴졌다는 시선요, 효도중독자 짓이 맞았어요!
-Ánh mắt mà Cục cưng bảo cảm nhận được trong ngục tối lúc ấy, đúng là trò của Kẻ Nghiện Hiếu Thảo rồi!
+Ánh mắt mà Cục cưng bảo đã cảm nhận được trong ngục tối lúc ấy, chính là trò của Kẻ Hiếu Đạo!
 
 [Người Mới]
 KR: 방금 허니와 허니의 일행이 들어간 던전에도 간섭해 왔죠?
-Ngục tối mà Cục cưng cùng những người đồng hành vừa bước vào cũng bị can thiệp rồi đúng không?
+Ngục tối mà Cục cưng cùng bạn bè vừa bước vào cũng bị can thiệp đúng không?
 
 [Han Yoojin]
 KR: !! 그럼 아까 이건 해파리가?
-!! Vậy cái vừa rồi là do Sứa sao?
+!! Vậy vừa rồi là do Sứa sao?
 
 [Người Mới]
 KR: 그건 아닐 거예요. 해파리는 시스템에 손댈 줄 몰라요.
-Chắc không phải vậy đâu. Sứa không biết cách can thiệp vào hệ thống đâu.
+Chắc là không đâu. Sứa không biết cách can thiệp vào hệ thống.
 
 [Người Mới]
 KR: 분명 다른 협력자가 있어요. 그가 방금 던전을 장악하려 들었고…
-Chắc chắn có kẻ hợp tác khác. Hắn vừa định chiếm quyền kiểm soát ngục tối, và…
+Chắc chắn có kẻ khác hỗ trợ. Hắn vừa định chiếm quyền kiểm soát ngục tối nên…
 
 [Người Mới]
 KR: 그걸 제가 급히 끼어들어 막아냈어요.
@@ -160,30 +152,30 @@ Nói chính xác hơn là tôi đã nẫng tay trên bằng cách nhét một ng
 
 [Người Mới]
 KR: 마침 허니에게 만들어 주려던 보상 던전이 있었으니까요.
-Vừa hay tôi vốn đang định tạo một ngục tối phần thưởng cho Cục cưng mà.
+Vừa hay tôi vốn đang định tạo một ngục tối phần thưởng cho Cục cưng.
 
 [Han Yoojin - Độc thoại]
 KR: 아, 그때 말했던…
-À, chuyện hồi đó đã nói…
+À, lúc đó có nói qua…
 
 
 📄 ẢNH: 4.PNG
 
 [Người Mới]
 KR: 허니의 일행은 이미 그 던전에 들어갔어요.
-Nhóm của Cục cưng đã vào ngục tối đó rồi.
+Nhóm của Cục cưng đã tiến vào ngục tối đó.
 
 [Người Mới]
 KR: 다들 잠들어 있는 건 그 때문이고요.
-Mọi người đang ngủ say cũng là vì thế đấy.
+Mọi người đang ngủ say cũng là vì thế.
 
 [Người Mới]
 KR: 정신만 분리해 진입하는 방식의 던전이거든요.
-Vì đó là ngục tối theo cơ chế chỉ tách riêng tinh thần để tiến vào.
+Đây là ngục tối theo cơ chế chỉ tách riêng tinh thần để tiến vào.
 
 [Người Mới]
 KR: 육체는 두고 정신만 들어가니 다칠 염려 없이 안전하죠!
-Để lại cơ thể mà chỉ đưa tinh thần vào nên rất an toàn, không lo bị thương đâu!
+Vì để lại cơ thể và chỉ đưa tinh thần vào nên rất an toàn, không lo bị thương đâu!
 
 [Người Mới]
 KR: 허니의 일행들은 그곳의 주민 중 한 명의 몸을 빌려 활동하게 돼요.
@@ -191,19 +183,19 @@ Nhóm của Cục cưng sẽ mượn cơ thể của một trong những cư dâ
 
 [Người Mới]
 KR: 외모는 그곳의 주민과도, 본체와도 비슷하게 미세 조정되니
-Vì ngoại hình được tinh chỉnh cho giống cả cư dân ở đó lẫn bản thể gốc,
+Ngoại hình sẽ được tinh chỉnh để vừa hợp với người ở đó, vừa giữ nét của bản thể thật
 
 [Người Mới]
 KR: 그곳 주민에게도, 허니에게도 자연스럽게 인식될 거고요.
-nên cả cư dân ở đó lẫn Cục cưng đều sẽ nhìn nhận một cách tự nhiên thôi.
+nên cả cư dân ở đó lẫn Cục cưng nhìn vào đều sẽ thấy tự nhiên thôi.
 
 [Người Mới]
 KR: 다들 여러 구역으로 뿔뿔이 흩어진 상태지만
-Tuy mọi người đang bị phân tán rải rác ở nhiều khu vực khác nhau,
+Tuy mọi người đang tản ra nhiều khu vực khác nhau,
 
 [Người Mới]
 KR: 효도중독자들이 간섭할지 모르니 지금은 그 편이 안전할 거예요.
-nhưng không biết bọn Kẻ Nghiện Hiếu Thảo có can thiệp hay không, nên hiện tại như vậy sẽ an toàn hơn.
+nhưng không biết bọn Hiếu Đạo có can thiệp hay không, nên hiện tại như vậy sẽ an toàn hơn.
 
 [Người Mới]
 KR: …다만
@@ -215,11 +207,11 @@ vì vội vàng nhét một ngục tối chưa hoàn thiện vào nên tôi đã
 
 [Người Mới]
 KR: 이대로라면 다들 던전에서 공략 정보 없이 헤매게 될 거예요.
-Cứ đà này thì mọi người sẽ bị lạc trong ngục tối mà không có thông tin công lược nào cả.
+Cứ đà này thì mọi người sẽ bị lạc trong ngục tối mà không có thông tin chinh phục nào cả.
 
 [Han Yoojin]
 KR: 뭐?!
-Cái gì?!
+Gì?!
 
 [Han Yoojin]
 KR: 그러면 나도 얼른 들어가서 합류해야지!
@@ -227,7 +219,7 @@ Vậy thì tôi cũng phải mau vào hợp sức với họ thôi!
 
 [Người Mới]
 KR: 그, 그게…!
-Chuyện, chuyện đó…!
+C-chuyện đó…!
 
 
 📄 ẢNH: 5.PNG
@@ -237,20 +229,16 @@ KR: 다들 찾아내서 설명을 해 줘야 할 거 아냐…
 Phải tìm mọi người rồi giải thích cho họ hiểu chứ…
 
 [Han Yoojin]
-KR: ?!
-?!
-
-[Han Yoojin]
 KR: 뭐야, 이건?
 Cái quái gì thế này?
 
 [Hệ thống]
 KR: 이대로 들어가시겠습니까?
-Bạn có muốn tiến vào như thế này không?
+Tiếp tục tiến vào như thế này sao?
 
 [Người Mới]
 KR: 허니 심장의 마석이에요!
-Là ma thạch trong tim Cục cưng đấy!
+Là ma thạch trong ngực Cục cưng đó!
 
 [Người Mới]
 KR: 허니의 정신을 분리하려는 걸 그 마석의 마수가 막고 있어요.
@@ -258,11 +246,11 @@ Ma thú của viên ma thạch đó đang ngăn cản việc tách rời tinh th
 
 [Người Mới]
 KR: 생각보다 강력한 마수라 저도 어찌할 수가 없어서,
-Vì đó là ma thú mạnh hơn tôi tưởng nên tôi cũng không làm gì được,
+Ma thú đó mạnh hơn tôi tưởng nên tôi cũng không làm gì được,
 
 [Người Mới]
 KR: 그래서 허니는 그 몸으로 직접 들어가는 수밖에 없어요…
-thế nên Cục cưng chỉ còn cách tự mình đi vào bằng cơ thể đó thôi…
+Cục cưng chỉ còn cách tự mình đi vào bằng cơ thể đó thôi…
 
 [Han Yoojin]
 KR: 그럴 수가…
@@ -270,19 +258,19 @@ Không thể nào…
 
 [Han Yoojin]
 KR: 뭐, 그래도 은혜 있으니 어떻게든
-Chà, dù sao cũng có Eunhye nên kiểu gì cũng
+Chà, dù sao cũng có Eunhye nên kiểu gì cũng...
 
 [Người Mới]
 KR: 그게… 은혜도 못 써요.
-Chuyện đó… Eunhye cũng không dùng được đâu.
+Không… Eunhye cũng không dùng được.
 
 [Han Yoojin]
 KR: 뭐라고! 나 F급이야! 들어가자마자 죽을 일 있냐!
-Cái gì cơ! Tôi là cấp F đấy! Định để tôi vừa bước vào là chết luôn à?!
+Cái giề?! Tôi là cấp F đấy! Định để tôi vừa bước vào là bán muối luôn hả?!
 
 [Người Mới]
 KR: 죄, 죄송해요!
-Xin, xin lỗi!
+X-xin lỗi!
 
 [Người Mới]
 KR: 직접 들어가려면 저쪽 세계에 맞춰서 장비를 바꿔야 하는데 은혜는 대체 불가라…!
@@ -293,7 +281,7 @@ Nếu muốn tự mình tiến vào thì phải đổi trang bị cho phù hợp
 
 [Người Mới]
 KR: 그래서 허니를 위해 추가로 이걸 준비했어요!
-Thế nên tôi đã chuẩn bị thêm cái này cho Cục cưng đấy!
+Nên là tôi đã chuẩn bị thêm cái này cho Cục cưng nè!
 
 [Người Mới]
 KR: 여분 생명 다섯 개! 도중에 죽더라도 5번까지는 부활할 수 있어요.
@@ -305,11 +293,11 @@ Cả trang bị và chỉ số cấp S cho thuê nữa! Để Cục cưng cứng
 
 [Người Mới]
 KR: 그리고 들어가면 이걸…
-Và khi vào trong, cái này…
+Và khi vào trong,…
 
 [Người Mới]
 KR: 이 원반을 가지고 가서 각 지역에 설치해 주세요.
-Hãy mang những chiếc đĩa này đi và lắp đặt tại từng khu vực nhé.
+Hãy mang theo những chiếc đĩa này và lắp đặt tại từng khu vực nhé.
 
 [Người Mới]
 KR: 설치한 지역은 제가 간섭할 수 있게 되니까,
@@ -317,11 +305,11 @@ Vì tôi có thể can thiệp vào những khu vực đã lắp đặt,
 
 [Người Mới]
 KR: 그때마다 던전을 확인하고 공략 정보를 보내 드릴게요.
-nên mỗi khi đó tôi sẽ kiểm tra ngục tối và gửi thông tin công lược cho Cục cưng.
+nên những lúc đó tôi sẽ kiểm tra ngục tối và gửi thông tin chinh phạt cho Cục cưng.
 
 [Người Mới]
 KR: 그걸 바탕으로 일행들과 합류해서 던전을 공략하면 될 거예요.
-Dựa vào đó, chỉ cần tập hợp với mọi người rồi công lược ngục tối là được.
+Dựa vào đó, chỉ cần tập hợp với mọi người rồi công lược ngục tối là xong.
 
 
 📄 ẢNH: 7.PNG
@@ -336,27 +324,27 @@ Bối cảnh ngục tối được tạo ra dựa trên dữ liệu của một 
 
 [Người Mới]
 KR: 하지만 어느 세계인지는 알 수 없고,
-Nhưng không thể biết đó là thế giới nào,
+Nhưng không biết đó là thế giới nào,
 
 [Người Mới]
 KR: 얼마나 위험할지, 공략에 시간이 얼마나 걸릴지도 몰라요.
-cũng không biết nguy hiểm đến mức nào, hay mất bao lâu để công lược.
+cũng không rõ nguy hiểm đến mức nào, hay mất bao lâu để chinh phạt.
 
 [Người Mới]
 KR: 그래서 사실은 들여보내고 싶지 않은데,
-Nên thực ra tôi không muốn để Cục cưng vào đâu,
+Thực ra tôi cũng không muốn Cục cưng vào đâu,
 
 [Người Mới]
-KR: 일행들을 포기하고 허니 한 명이라면 던전 밖으로 빼낼 수 있는데, 그건 허니가…
-nếu bỏ mặc nhóm kia thì tôi có thể đưa một mình Cục cưng ra ngoài ngục tối, nhưng mà Cục cưng lại…
+KR: 일행들을 포기하고 허니 한 명이라면 던전 밖으로 빼낼 수 있는데, 그건 허니가 …
+nếu bỏ mặc nhóm kia thì tôi có thể đưa một mình Cục cưng ra ngoài ngục tối, nhưng mà Cục cưng sẽ…
 
 [Han Yoojin - Độc thoại]
 KR: 그래.
-Phải rồi.
+Rồi rồi.
 
 [Han Yoojin - Độc thoại]
 KR: 내가 그걸 거부할 걸 알고 다른 대책을 준비해 준 거구나.
-Biết mình sẽ từ chối điều đó nên cậu ta đã chuẩn bị sẵn phương án khác.
+Biết tôi sẽ từ chối điều đó nên cậu đã chuẩn bị sẵn phương án khác.
 
 [Han Yoojin]
 KR: 내 입장에서 생각해 줘서 고맙다.
@@ -368,19 +356,19 @@ Cục cưng…
 
 [Han Yoojin]
 KR: 너희들이 날 이용하고 있다는 것쯤은 알고 있어.
-Tôi biết thừa chuyện các người đang lợi dụng tôi.
+Tôi thừa biết chuyện các cậu đang lợi dụng tôi.
 
 [Han Yoojin]
 KR: S급 50명을 모으라는 것도 뭔가 다른 꿍꿍이가 있는 거지?
-Việc bảo tôi tập hợp 50 người cấp S cũng là có mưu đồ gì khác đúng không?
+Kêu tôi tập hợp 50 cấp S cũng là có mưu đồ gì khác đúng không?
 
 [Người Mới]
 KR: 그, 그건…!
-Chuyện, chuyện đó…!
+C-chuyện đó…!
 
 [Han Yoojin]
 KR: 그래도 네가 나와 내 주변을 많이 도와준 건 사실이니까
-Dù vậy, sự thật là cậu đã giúp đỡ tôi và những người xung quanh rất nhiều
+Nhưng dù sao cậu cũng đã giúp tôi và mọi người xung quanh rất nhiều
 
 [Han Yoojin]
 KR: 한 번쯤은 고맙다는 말을 하고 싶었어.
@@ -399,11 +387,11 @@ KR: 맞아요, 허니. 저…!
 
 [Người Mới]
 KR: … 모쪼록 조심하세요!
-… Xin hãy thật cẩn thận nhé!
+… Hãy cẩn thận nhé!
 
 [Người Mới]
 KR: 원반 설치하는 거 기다리고 있을게요!
-Tôi sẽ đợi Cục cưng lắp đặt đĩa nhé!
+Tôi sẽ đợi Cục cưng lắp đặt đĩa!
 
 [Narrator]
 KR: 주어진 목숨은 5개.
@@ -438,11 +426,11 @@ Trước tiên là kiểm tra chỉ số và trang bị đã…
 
 [Han Yoojin - Độc thoại]
 KR: 오, 이 정도 스탯이면 C급이잖아!
-Ồ, chỉ số tầm này thì là cấp C rồi còn gì!
+Ồ, Tầm này đạt cấp C luôn còn gì!
 
 [Han Yoojin - Độc thoại]
 KR: 여기에 아까 받은 장비를 더하면…
-Cộng thêm trang bị vừa nhận lúc nãy vào đây thì…
+Cộng thêm trang bị vừa nhận lúc nãy…
 
 [Han Yoojin]
 KR: 총?!
@@ -450,7 +438,7 @@ Súng?!
 
 [Han Yoojin - Độc thoại]
 KR: 이 세계에 맞춰 장비를 바꿨군…
-Đã đổi trang bị cho phù hợp với thế giới này…
+phải đổi trang bị cho phù hợp với thế giới bên kia…
 
 [Han Yoojin - Độc thoại]
 KR: 장비 형태가 이 세계에 맞춰 조정됐지. 총이 나온 걸 보면 현대에 가까운 모양인데…
@@ -458,7 +446,7 @@ Hình dạng trang bị đã được điều chỉnh cho khớp với thế gi�
 
 [Han Yoojin]
 KR: 어떻게 쓰는 거야? 안전 장치는?
-Dùng cái này kiểu gì đây? Chốt an toàn đâu?
+Dùng kiểu gì đây? Chốt an toàn đâu?
 
 [Han Yoojin]
 KR: 총알도 없어? 미친! 뭐야, 이게
@@ -466,14 +454,14 @@ Không có cả đạn à? Điên thật! Cái quái gì thế này?
 
 [Han Yoojin]
 KR: 일단 냅다 쏘고 보면…!
-Cứ bắn bừa một phát xem sao…!
+Bắn đại một phát xem sao…!
 
 
 📄 ẢNH: 10.PNG
 
 [Han Yoojin]
 KR: 과연… 마력을 빨아들여 장전하는 거구나.
-Quả nhiên là… hút ma lực vào để nạp đạn nhỉ.
+Quả nhiên là… hút ma lực vào để nạp đạn nhỉ?
 
 [Han Yoojin]
 KR: 쓸 만한데? 그리고 무엇보다,
@@ -481,16 +469,16 @@ Dùng được đấy chứ? Và hơn hết là,
 
 [Han Yoojin]
 KR: 스탯 C급 몸뚱이 최고잖아?
-cái thân xác chỉ số cấp C này tuyệt nhất còn gì?
+cái cơ thể chỉ số cấp C này là tuyệt nhất còn gì?
 
 [Han Yoojin]
 KR: 이대로 가볍게 스킬이랑 장비들 성능부터 확인해 볼까!
-Cứ thế này thử kiểm tra sơ qua hiệu năng của kỹ năng và trang bị xem sao!
+Kiểm tra sơ hiệu năng của kỹ năng và trang bị xem nào!
 
 [Sigma]
 KR: 저쪽인가.
-Là phía đó sao?
+Ở bên kia à?
 
 [Sigma]
 KR: 깊은 밤중에 상당히 요란한 등장군.
-Giữa đêm khuya thế này mà xuất hiện ồn ào ghê nhỉ.
+Đêm hôm khuya khoắt mà ồn ào thật.

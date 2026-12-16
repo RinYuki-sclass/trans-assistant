@@ -13,5 +13,9 @@
   "is_completed": false,
   "is_dropped": false,
   "ridi_url": "https://ridibooks.com/books/4621003797",
-  "cover_url": "https://img.ridicdn.net/cover/4621003797/xxlarge"
+  "cover_url": "https://img.ridicdn.net/cover/4621003797/xxlarge",
+  "genre": [
+    "Chủ thụ"
+  ],
+  "pov_tag": "Chủ thụ"
 }

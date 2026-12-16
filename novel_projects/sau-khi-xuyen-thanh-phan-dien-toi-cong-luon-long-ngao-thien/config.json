@@ -16,5 +16,9 @@
   "is_completed": true,
   "is_dropped": true,
   "drop_reason": "game dễ",
-  "chapters_count": 250
+  "chapters_count": 250,
+  "genre": [
+    "Chủ công"
+  ],
+  "pov_tag": "Chủ công"
 }

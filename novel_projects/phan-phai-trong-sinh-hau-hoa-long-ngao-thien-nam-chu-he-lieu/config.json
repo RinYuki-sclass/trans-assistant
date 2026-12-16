@@ -28,5 +28,6 @@
   "chapters_count": 102,
   "is_completed": false,
   "is_dropped": true,
-  "drop_reason": "User requested drop"
+  "drop_reason": "User requested drop",
+  "pov_tag": "Chủ công"
 }

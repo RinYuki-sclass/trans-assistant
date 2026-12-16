@@ -6,6 +6,7 @@
   "source_lang": "Chinese",
   "target_lang": "Vietnamese",
   "genre": [
+    "Chủ thụ",
     "Đam mỹ",
     "Trọng sinh",
     "Mạt thế phế thổ",
@@ -24,5 +25,6 @@
   "created_at": "2026-11-15T18:30:00",
   "chapters_count": 111,
   "is_completed": false,
-  "is_dropped": false
+  "is_dropped": false,
+  "pov_tag": "Chủ thụ"
 }

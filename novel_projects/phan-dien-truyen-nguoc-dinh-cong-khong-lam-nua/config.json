@@ -12,5 +12,9 @@
   "chapters_count": 90,
   "is_dropped": true,
   "is_completed": false,
-  "drop_reason": "Game quá dễ"
+  "drop_reason": "Game quá dễ",
+  "genre": [
+    "Chủ công"
+  ],
+  "pov_tag": "Chủ công"
 }

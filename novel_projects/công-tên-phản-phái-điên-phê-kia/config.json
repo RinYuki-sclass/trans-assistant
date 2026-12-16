@@ -17,5 +17,9 @@
   "chapters_count": 170,
   "is_completed": false,
   "is_dropped": true,
-  "drop_reason": "Do lười"
+  "drop_reason": "Do lười",
+  "genre": [
+    "Chủ công"
+  ],
+  "pov_tag": "Chủ công"
 }

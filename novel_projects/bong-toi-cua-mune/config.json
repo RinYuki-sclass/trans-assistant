@@ -18,5 +18,9 @@
   "is_dropped": false,
   "drop_reason": "",
   "cover_url": "https://img.ridicdn.net/cover/2336006278/xxlarge",
-  "ridi_url": "https://ridibooks.com/books/2336006278"
+  "ridi_url": "https://ridibooks.com/books/2336006278",
+  "genre": [
+    "Chủ thụ"
+  ],
+  "pov_tag": "Chủ thụ"
 }

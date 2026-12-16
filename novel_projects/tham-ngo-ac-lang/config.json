@@ -10,7 +10,7 @@
   },
   "description": "[Violent, Perverted, Well-Dressed Beast Gong × Timid, Married Uncle Shou]\n\nAh Shui sets up a humble stall selling dumplings, only to cross paths with an utter pervert who refuses to let him go, day and night, without a moment's rest.\n\nA dark, explicit smut story featuring a violent, NTR-loving beast in a suit and a cowardly, married middle-aged man. (Note: Light start before diving straight into heavy explicit content. Mind the dark themes and moral ambiguity.)",
   "is_completed": false,
-  "is_dropped": false,
+  "is_dropped": true,
   "vi_title": "Thảm Ngộ Ác Lang",
   "target_lang": "English",
   "tags": [
@@ -30,5 +30,9 @@
     "gong": "Violent, Perverted, Well-Dressed Beast Gong",
     "shou": "Ah Shui (阿水 — Timid, Married Uncle Shou)"
   },
-  "style_guide": "Modern dark R-18 English prose. Zero narrative em-dashes (—). 1:1 paragraph alignment with double newline (\\n\\n). Strictly follow glossary_en.json."
+  "style_guide": "Modern dark R-18 English prose. Zero narrative em-dashes (—). 1:1 paragraph alignment with double newline (\\n\\n). Strictly follow glossary_en.json.",
+  "genre": [
+    "Chủ thụ"
+  ],
+  "pov_tag": "Chủ thụ"
 }

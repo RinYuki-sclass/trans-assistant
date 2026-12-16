@@ -144,23 +144,23 @@ Nước mắt lưng tròng vì đủ mọi nỗi tủi thân. Người ta bảo 
 
 Sợ rằng đã làm sai mà còn khóc lóc thì sẽ rất đáng ghét, tôi cố kìm nước mắt và sụt sịt mũi, rồi từ đôi môi đẹp trai của Kayden, người đang đăm đăm nhìn mặt tôi, một tiếng thở dài khẽ vang lên.
 
-Khi tôi trợn tròn mắt hết mức nhìn lên Kayden, thanh kiếm của anh ta chậm rãi rời khỏi cổ tôi. Tôi chớp mắt tự hỏi có chuyện gì, thì cảm nhận được những giọt nước lăn dài trên má như thể đã chờ đợi từ lâu.
+Khi tôi trợn tròn mắt hết mức nhìn lên Kayden, thanh kiếm của anh chậm rãi rời khỏi cổ tôi. Tôi chớp mắt tự hỏi có chuyện gì, thì cảm nhận được những giọt nước lăn dài trên má như thể đã chờ đợi từ lâu.
 
-Kayden tra kiếm vào bao rồi quỳ một gối xuống để nhìn thẳng vào mắt tôi. Chẳng mấy chốc, một bàn tay ấm áp chạm vào má tôi. Bàn tay to lớn giữ lấy má tôi, nhẹ nhàng lướt qua khóe mắt để lau đi những giọt lệ. Tôi kinh ngạc, chỉ biết chớp mắt liên hồi nhìn vào mặt anh ta. Giọng nói dịu dàng của Kayden vang lên bên tai tôi, người đang bối rối không biết phải làm sao.
+Kayden tra kiếm vào bao rồi quỳ một gối xuống để nhìn thẳng vào mắt tôi. Chẳng mấy chốc, một bàn tay ấm áp chạm vào má tôi. Bàn tay to lớn giữ lấy má tôi, nhẹ nhàng lướt qua khóe mắt để lau đi những giọt lệ. Tôi kinh ngạc, chỉ biết chớp mắt liên hồi nhìn vào mặt anh. Giọng nói dịu dàng của Kayden vang lên bên tai tôi, người đang bối rối không biết phải làm sao.
 
 “Đừng khóc. Vì hễ em khóc, ta lại muốn đáp ứng mọi điều cho em.”
 
-Kayden vác tôi đang sụt sùi lên vai rồi tự nhiên đi về phía cỗ xe ngựa mà anh ta đã đi đến. Bị đặt lên bờ vai rắn chắc như một bao bột mì rồi đi xuống cầu thang khiến bụng tôi đau thắt lại, cuối cùng tôi đành phải yêu cầu anh ta đổi tư thế khác.
+Kayden vác tôi đang sụt sùi lên vai rồi tự nhiên đi về phía cỗ xe ngựa mà anh đã đi đến. Bị đặt lên bờ vai rắn chắc như một bao bột mì rồi đi xuống cầu thang khiến bụng tôi đau thắt lại, cuối cùng tôi đành phải yêu cầu anh đổi tư thế khác.
 
-Sau một hồi suy nghĩ về lời phàn nàn của tôi, anh ta bế thốc tôi lên theo kiểu bế công chúa. Dù nói là hầu như không có sự khác biệt, nhưng tôi vẫn cao hơn anh ta một chút, vậy mà dáng vẻ Kayden nhấc bổng tôi lên mà không hề lộ vẻ khó khăn trông thật đáng tin cậy.
+Sau một hồi suy nghĩ về lời phàn nàn của tôi, anh bế thốc tôi lên theo kiểu bế công chúa. Dù nói là hầu như không có sự khác biệt, nhưng tôi vẫn cao hơn anh một chút, vậy mà dáng vẻ Kayden nhấc bổng tôi lên mà không hề lộ vẻ khó khăn trông thật đáng tin cậy.
 
 Thế nhưng, bị bế trong tư thế đó thì lần này lại khó che đi khuôn mặt xấu xí vì khóc lóc, nên tôi lại tiếp tục đưa ra khiếu nại với Kayden.
 
-Kayden, người đã dừng lại mà không một lời phàn nàn trước những yêu cầu dồn dập của một kẻ khiếu nại ác ý, sau một hồi thảo luận ngắn với tôi, đã đổi sang cách để tôi quấn chân quanh eo anh ta rồi ôm lấy.
+Kayden, người đã dừng lại mà không một lời phàn nàn trước những yêu cầu dồn dập của một kẻ khiếu nại ác ý, sau một hồi thảo luận ngắn với tôi, đã đổi sang cách để tôi quấn chân quanh eo anh rồi ôm lấy.
 
 Tôi cảm thấy hơi hoài nghi về bản thân khi trông giống như một con koala bám trên cây, nhưng có vẻ vẫn tốt hơn là cứ để khuôn mặt lem luốc nước mắt cho Kayden nhìn suốt quãng đường.
 
-Trên đường đến xe ngựa, ánh mắt của các hiệp sĩ phía sau Kayden đang nhìn tôi—người đang nép vào lòng cấp trên của họ như một con koala con—khiến tôi thấy áp lực, cuối cùng tôi vùi mặt vào vai Kayden. Tôi cảm nhận được vai của Kayden đang ướt đẫm, nhưng tin rằng anh ta sẽ bỏ qua cho mình đến mức này, tôi hỏi anh ta.
+Trên đường đến xe ngựa, ánh mắt của các hiệp sĩ phía sau Kayden đang nhìn tôi—người đang nép vào lòng cấp trên của họ như một con koala con—khiến tôi thấy áp lực, cuối cùng tôi vùi mặt vào vai Kayden. Tôi cảm nhận được vai của Kayden đang ướt đẫm, nhưng tin rằng anh sẽ bỏ qua cho mình đến mức này, tôi hỏi anh.
 
 “Ngài sẽ không mắng tôi thêm nữa chứ...?”
 
@@ -170,7 +170,7 @@ Hai mươi tuổi. Tôi thấy hơi oan ức. Tôi đã hồi quy bốn mươi h
 
 Nhưng vì đã quá quen với việc Kayden đối xử khắc nghiệt thế nào với những người lớn tuổi hơn mình trong suốt bốn mươi hai lần hồi quy trước đó, nên tôi đã ngậm miệng lại. Nếu tôi mà lớn tuổi hơn Kayden, thì chỉ cần lộ ra chút dấu hiệu muốn khóc thôi là đầu đã lìa khỏi cổ rồi.
 
-Khi ngẫm lại những kinh nghiệm trong quá khứ, thay vì lỡ lời nhắc đến chuyện lớn tuổi hơn với Kayden, thì việc im lặng để anh ta bế đi sẽ sáng suốt hơn. Hồi quy cũng đã xảy ra vấn đề rồi, giờ mình phải biết giữ thân thôi...
+Khi ngẫm lại những kinh nghiệm trong quá khứ, thay vì lỡ lời nhắc đến chuyện lớn tuổi hơn với Kayden, thì việc im lặng để anh bế đi sẽ sáng suốt hơn. Hồi quy cũng đã xảy ra vấn đề rồi, giờ mình phải biết giữ thân thôi...
 
 Kayden, người đã đưa tôi vào xe ngựa, tự nhiên ngồi xuống đối diện tôi. Dù không nói phải đi đâu, nhưng điểm đến của cỗ xe đang khởi hành có lẽ là dinh thự Công tước.
 
@@ -182,11 +182,11 @@ Hình ảnh hầm ngục của dinh thự Công tước mà tôi từng thấy m
 
 “Nếu như em không bỏ trốn, thì giờ này chắc đã dùng bữa xong và đang đi dạo trong vườn rồi nhỉ?”
 
-“Vâng ạ... Lát nữa ngài hãy cho em xem vườn nhé.”
+“Vâng ạ... Lát nữa ngài hãy cho tôi xem vườn nhé.”
 
 Nghĩ lại thì, tình cảnh hiện tại khi đứng giữa ngã rẽ là hầm ngục hay khách quý của dinh thự Công tước mà chưa kịp ăn uống gì cũng là lỗi của tôi, nên tôi chọn cách tỏ ra hèn mọn bằng cách lảng sang chuyện khác. Tôi nghe thấy tiếng Kayden bật cười vì cạn lời trước câu nói của mình, nhưng tôi vẫn cụp mắt xuống vờ như không biết gì.
 
-Sau câu nói đó, sự im lặng bao trùm trong xe ngựa. Kayden vốn không phải kiểu người thích nói chuyện phiếm, còn tôi thì đang mải mê quan sát sắc mặt anh ta, nên chuyện này cũng là lẽ đương nhiên.
+Sau câu nói đó, sự im lặng bao trùm trong xe ngựa. Kayden vốn không phải kiểu người thích nói chuyện phiếm, còn tôi thì đang mải mê quan sát sắc mặt anh, nên chuyện này cũng là lẽ đương nhiên.
 
 Sau một lúc im lặng và lấy lại được chút bình tĩnh, tôi khẽ ngẩng đầu lên nhìn Kayden. Anh đang ngắm nhìn phong cảnh bên ngoài xe ngựa.
 
@@ -344,15 +344,15 @@ Mà chắc chắn lời chúc mừng không phải là tất cả mục đích c
 
 Ngay khi vừa chào Ravi xong, tôi nhanh chóng rảo bước. Tôi sẽ hỏi Kayden xem anh ấy đã nghe được chuyện gì... Hôm nay nên rủ anh ấy làm gì đây nhỉ?
 
-Nhìn người đàn ông đang tự nhiên tiến về phía văn phòng của Công tước Amir, Ravi nheo mắt lại. Liam Carter. Đó là một người đàn ông có quá khứ bất minh, ngoại trừ việc anh ta là một pháp sư tài giỏi xuất thân từ Ma tháp.
+Nhìn người đàn ông đang tự nhiên tiến về phía văn phòng của Công tước Amir, Ravi nheo mắt lại. Liam Carter. Đó là một người đàn ông có quá khứ bất minh, ngoại trừ việc cậu ta là một pháp sư tài giỏi xuất thân từ Ma tháp.
 
-Mỗi khi nhìn cậu ta, Ravi thường cảm thấy như đang đối mặt với một mê cung không lối thoát. Chắc chắn theo những gì đã trải qua cho đến nay, anh ta là một người hoạt bát và tươi mới, nhưng nếu hỏi liệu có thể hoàn toàn tin tưởng anh ta không thì. Chà? Ravi không thực sự nghĩ Liam Carter là một người đáng tin cậy.
+Mỗi khi nhìn cậu ta, Ravi thường cảm thấy như đang đối mặt với một mê cung không lối thoát. Chắc chắn theo những gì đã trải qua cho đến nay, cậu ta là một người hoạt bát và tươi mới, nhưng nếu hỏi liệu có thể hoàn toàn tin tưởng cậu ta không thì. Chà? Ravi không thực sự nghĩ Liam Carter là một người đáng tin cậy.
 
 Ravi nhớ những khoảnh khắc thoáng thấy sự điên rồ rò rỉ ra từ cậu ta. Liam Carter không coi trọng mạng sống con người cho lắm.
 
 Nếu cậu ta chỉ coi thường mạng sống của người khác, Ravi có lẽ đã hiểu được phần nào. Vì những người như vậy không hề ít.
 
-Nhưng, cậu ta thường xem nhẹ ngay cả mạng sống của chính mình như thể nó chẳng là gì cả. Nó khác với việc không biết sợ hãi. Anh ta coi mạng sống của mình như một loại hàng hóa. Loại thứ mà cậu ta sẵn lòng chi trả để đạt được điều gì đó.
+Nhưng, cậu ta thường xem nhẹ ngay cả mạng sống của chính mình như thể nó chẳng là gì cả. Nó khác với việc không biết sợ hãi. Cậu ta coi mạng sống của mình như một loại hàng hóa. Loại thứ mà cậu ta sẵn lòng chi trả để đạt được điều gì đó.
 
 Những gì Liam Carter mà anh biết coi trọng, nếu có, chính là Công tước Kayden và Ravi. Không, chính xác mà nói thì đó là ‘Công tước Kayden’ và ‘mạng sống của Ravi’.
 
@@ -410,13 +410,13 @@ Nghe những lời phàn nàn của Công tước, Ravi cảm thấy vấn đề
 
 “Quốc vương bệ hạ đang lo ngại về việc Công tước nộp giấy tờ xin kết hôn với một người tình mà ngài mới chỉ gặp được một ngày.”
 
-“Dù ta và cậu ấy mới trở thành người tình được vài ngày, nhưng nhân duyên đã được kết nối từ trước đó lâu rồi, sao người lại có thể chỉ trích đó là một quyết định vội vàng cơ chứ.”
+“Dù ta và em ấy mới trở thành người tình được vài ngày, nhưng nhân duyên đã được kết nối từ trước đó lâu rồi, sao người lại có thể chỉ trích đó là một quyết định vội vàng cơ chứ.”
 
 Công tước tặc lưỡi với vẻ không hài lòng, rồi dời tầm mắt nhìn ra ngoài cửa sổ.
 
 Nhìn theo ngài ra ngoài cửa sổ, có thể thấy nhiều chiếc đèn lồng mà dinh thự Công tước đã treo lên để đón Lễ hội mùa màng cho đến tận ngày hôm qua, cùng những món đồ chưa được dọn dẹp xong ở khắp nơi. Nhìn những người thợ đang bận rộn tháo dỡ đồ trang trí, Công tước cất lời bằng giọng trầm thấp.
 
-“Ngươi có biết nguồn gốc của Lễ hội mùa màng không?”
+“Cậu có biết nguồn gốc của Lễ hội mùa màng không?”
 
 “Vâng. Chẳng phải đó là lễ hội được bắt đầu để an ủi Nữ thần Đất mẹ, người đang đau buồn vì con gái mình phải xuống âm phủ bốn tháng mỗi năm do đã lỡ ăn quả lựu mà Vua âm phủ đưa cho, đồng thời để cầu nguyện cho một mùa màng bội thu sao ạ.”
 

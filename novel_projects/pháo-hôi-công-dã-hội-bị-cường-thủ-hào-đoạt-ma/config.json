@@ -7,12 +7,24 @@
   "slug": "pháo-hôi-công-dã-hội-bị-cường-thủ-hào-đoạt-ma",
   "source_lang": "Chinese",
   "target_lang": "Vietnamese",
-  "genre": "Đam mỹ, Xuyên thư, Khoái xuyên / Đơn nguyên văn, Chủ công, Cường thủ hào đoạt, Cưỡng chế ái, Điên phê thụ, Cẩu huyết kích thích, 1v1 song khiết, HE",
+  "genre": [
+    "Đam mỹ",
+    "Xuyên thư",
+    "Khoái xuyên / Đơn nguyên văn",
+    "Chủ công",
+    "Cường thủ hào đoạt",
+    "Cưỡng chế ái",
+    "Điên phê thụ",
+    "Cẩu huyết kích thích",
+    "1v1 song khiết",
+    "HE"
+  ],
   "style_guide": "Đơn nguyên văn đa thế giới (ABO, Hiện đại, Mạt thế, Trùng tộc), giọng văn sắc sảo, kịch tính, nhịp độ dồn dập, đối thoại căng thẳng giữa sự chống cự của công và sự độc chiếm điên cuồng của thụ.\n\nQUY TẮC BẮT BUỘC:\n1. Định dạng đoạn văn: Bắt buộc cách nhau đúng 1 dòng trống (\\n\\n) giữa các đoạn văn và lời thoại. Tuyệt đối không dính liền dòng (\\n).\n2. Dấu ngoặc thoại: Lời thoại dùng ngoặc kép chuẩn “...”, không dùng gạch ngang đầu câu (— ...).\n3. Ngôi 3 trần thuật (Tự sự chủ công POV):\n   - Nhân vật Công trung tâm từng thế giới: Luôn dùng 'hắn'.\n   - Nhân vật Thụ phản diện / Cường thủ hào đoạt: Luôn dùng 'y' để phân biệt rạch ròi với 'hắn'.\n4. Đối thoại: Tuân thủ sắc thái từng thế giới (ABO hiện đại, mạt thế, trùng tộc).\n5. Đoạn văn 1:1: Bảo toàn tuyệt đối số đoạn đối chiếu với source.md.",
   "confidence_threshold": 0.8,
   "chunk_size": 20,
   "created_at": "2026-11-13T15:36:00+07:00",
   "chapters_count": 117,
   "is_completed": false,
-  "is_dropped": false
+  "is_dropped": false,
+  "pov_tag": "Chủ công"
 }

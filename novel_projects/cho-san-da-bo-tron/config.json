@@ -30,5 +30,9 @@
   "is_completed": false,
   "is_dropped": false,
   "drop_reason": "",
-  "cover_url": "https://img.ridicdn.net/cover/1632014329/xxlarge"
+  "cover_url": "https://img.ridicdn.net/cover/1632014329/xxlarge",
+  "genre": [
+    "Chủ thụ"
+  ],
+  "pov_tag": "Chủ thụ"
 }

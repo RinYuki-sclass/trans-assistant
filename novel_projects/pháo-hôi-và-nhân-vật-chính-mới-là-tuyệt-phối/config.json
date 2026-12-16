@@ -17,5 +17,9 @@
   "chapters_count": 152,
   "is_completed": false,
   "is_dropped": true,
-  "drop_reason": "Đã có raw eng"
+  "drop_reason": "Đã có raw eng",
+  "genre": [
+    "Chủ công"
+  ],
+  "pov_tag": "Chủ công"
 }

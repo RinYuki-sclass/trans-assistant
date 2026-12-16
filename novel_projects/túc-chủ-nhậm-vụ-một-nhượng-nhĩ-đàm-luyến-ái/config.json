@@ -7,7 +7,19 @@
   "slug": "túc-chủ-nhậm-vụ-một-nhượng-nhĩ-đàm-luyến-ái",
   "source_lang": "Chinese",
   "target_lang": "Vietnamese",
-  "genre": "Đam mỹ, Cổ trang Tiên hiệp tu chân, Xuyên thư, Hệ thống, Chủ công, Hài hước sa điêu, Quần tượng, Song khiết, Nước chảy mây trôi, 1v1, HE",
+  "genre": [
+    "Đam mỹ",
+    "Cổ trang Tiên hiệp tu chân",
+    "Xuyên thư",
+    "Hệ thống",
+    "Chủ công",
+    "Hài hước sa điêu",
+    "Quần tượng",
+    "Song khiết",
+    "Nước chảy mây trôi",
+    "1v1",
+    "HE"
+  ],
   "style_guide": "Tiên hiệp tu chân hài hước, sa điêu, nhẹ nhàng, đối thoại dí dỏm, tương tác thầy trò và tình cảm tự nhiên mượt mà.\n\nQUY TẮC BẮT BUỘC:\n1. Định dạng đoạn văn: Bắt buộc cách nhau đúng 1 dòng trống (\\n\\n) giữa các đoạn văn và lời thoại. Tuyệt đối không dính liền dòng (\\n).\n2. Dấu ngoặc thoại: Lời thoại dùng ngoặc kép chuẩn “...”, không dùng gạch ngang đầu câu (— ...).\n3. Ngôi 3 trần thuật (Tự sự chủ công POV):\n   - Giản Tri (Chủ công - POV chính): Luôn dùng 'hắn'.\n   - Ân Trường Tư (Thụ chính): Luôn dùng 'y' trong văn trần thuật ngôi 3 để phân biệt rạch ròi với 'hắn'.\n   - Lạc Thiên Sơn: Dùng 'y' / 'Lạc Thiên Sơn'.\n   - Giang Lâm Hề: Dùng 'hắn' / 'y' / 'Giang Lâm Hề'.\n4. Đối thoại Công - Thụ: Xưng hô cổ phong 'ta - ngươi', sư môn xưng 'sư tôn - đồ nhi', 'tiền bối - vãn bối'. Tuyệt đối KHÔNG mang đại từ đối thoại (mày, tao, anh, em) vào câu trần thuật ngôi 3.\n5. Đoạn văn 1:1: Bảo toàn tuyệt đối số đoạn đối chiếu với source.md.",
   "confidence_threshold": 0.8,
   "chunk_size": 20,
@@ -17,5 +29,6 @@
   "is_dropped": false,
   "raw_links": {
     "52shuku": "https://www.52shuku.net/chongsheng/13_b/bkehq.html"
-  }
+  },
+  "pov_tag": "Chủ công"
 }

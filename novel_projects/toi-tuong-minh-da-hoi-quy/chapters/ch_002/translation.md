@@ -126,7 +126,7 @@ Trong lúc tôi vẫn còn đang ngồi thẫn thờ, đã có thêm ba bốn ng
 
 Thế nhưng nghĩ lại thì lòng tự trọng là một chuyện, còn việc từ chối số tiền từ trên trời rơi xuống do người ta tự nguyện cho lại là chuyện khác. Thế là tôi cởi chiếc áo choàng đang khoác trên người trải xuống đất, rồi đặt những đồng xu nhận được lên trên đó.
 
-Vậy là tôi đã chính thức trở thành một kẻ ăn mày đúng nghĩa. Nếu để Kaden bắt gặp bộ dạng này, tôi dám cá toàn bộ gia tài ít ỏi của mình rằng lần này anh ta chắc chắn sẽ tống giam tôi vào ngục tối.
+Vậy là tôi đã chính thức trở thành một kẻ ăn mày đúng nghĩa. Nếu để Kayden bắt gặp bộ dạng này, tôi dám cá toàn bộ gia tài ít ỏi của mình rằng lần này anh chắc chắn sẽ tống giam tôi vào ngục tối.
 
 Ngồi lì dưới đất khoảng một tiếng đồng hồ, thu nhập cũng khá khẩm đấy chứ. Số tiền tôi kiếm được sau khi đi dọn ống khói là 10 bạc, vậy mà chỉ cần ngồi yên, thỉnh thoảng liếc mắt nhìn người qua đường rồi nói lời cảm ơn, tôi đã kiếm được 11 bạc.
 
@@ -200,7 +200,7 @@ Tôi cười tươi rói, đặt tay lên ngực cúi chào lịch sự với m�
 
 Tôi vội vàng nhìn quanh, những người cùng biểu diễn đường phố ở gần đó cho đến tận lúc tôi bắt đầu buổi diễn giờ đã không thấy đâu nữa. Khoảnh khắc đó, sống lưng tôi lạnh toát. Chẳng lẽ, cái này là...
 
-“Ở quảng trường, chỉ những người có giấy phép biểu diễn mới được phép biểu diễn. Anh/cô đã nhận được giấy phép từ trước chưa?”
+“Ở quảng trường, chỉ những người có giấy phép biểu diễn mới được phép biểu diễn. Cậu đã nhận được giấy phép từ trước chưa?”
 
 “...Nhưng ngoài tôi ra thì ở đây cũng có nhiều người biểu diễn mà ạ.”
 
@@ -236,19 +236,19 @@ Nghe thấy âm thanh quen thuộc, tôi ngẩng phắt đầu lên. Khi giọng
 
 Phía sau cánh cửa trại tạm giam, một mỹ nam tóc vàng kim rực rỡ trong bộ âu phục tôn lên vóc dáng, tay cầm chiếc gậy chống màu hạt dẻ có trang trí vàng, đang dùng ánh mắt cứng đờ quét nhìn vào bên trong.
 
-Đôi mắt đỏ sắc lạnh nheo lại như dã thú bắt được con mồi khi phát hiện ra tôi đang ở tư thế lúng túng, chỉ thò mỗi cái đầu ra. Cùng lúc đó, thấy khóe môi anh ta nhếch lên một cách lệch lạc, tôi vội đưa tay lên che mặt và tránh ánh nhìn.
+Đôi mắt đỏ sắc lạnh nheo lại như dã thú bắt được con mồi khi phát hiện ra tôi đang ở tư thế lúng túng, chỉ thò mỗi cái đầu ra. Cùng lúc đó, thấy khóe môi anh nhếch lên một cách lệch lạc, tôi vội đưa tay lên che mặt và tránh ánh nhìn.
 
-Khi anh ta hất cằm về phía tôi và nói gì đó với viên cảnh vệ phụ trách trại tạm giam, viên cảnh vệ mở cửa bước vào đã khúm núm bảo tôi ra ngoài với thái độ cung kính không thể so sánh với lúc nãy.
+Khi anh hất cằm về phía tôi và nói gì đó với viên cảnh vệ phụ trách trại tạm giam, viên cảnh vệ mở cửa bước vào đã khúm núm bảo tôi ra ngoài với thái độ cung kính không thể so sánh với lúc nãy.
 
 Vừa đi được một nửa, vừa bị viên cảnh vệ kéo đi, ánh mắt tôi tự nhiên hướng xuống dưới. Hay là bây giờ cắn lưỡi chết quách cho xong nhỉ...
 
 “Vị tân lang nhỏ bé của ta quả là bận rộn trăm công nghìn việc, đến mức hành tung không thể nào nắm bắt được.”
 
-Kayden mỉm cười, đôi mắt cong lại nói với tôi khi tôi đang bị kéo dở dang ra khỏi trại tạm giam. Anh ta cất lời với giọng điệu khá dịu dàng, nhưng chẳng hiểu sao cả người tôi lại nổi da gà.
+Kayden mỉm cười, đôi mắt cong lại nói với tôi khi tôi đang bị kéo dở dang ra khỏi trại tạm giam. Anh cất lời với giọng điệu khá dịu dàng, nhưng chẳng hiểu sao cả người tôi lại nổi da gà.
 
-Dù có mười cái miệng cũng không biết nói gì, tôi gượng cười nhìn vào mắt anh ta, nhưng khi bắt gặp đôi mắt đỏ lạnh lẽo, tôi nhanh chóng quay mặt đi. Tiêu rồi. Anh ta đang giận dữ mà phải kìm nén đấy.
+Dù có mười cái miệng cũng không biết nói gì, tôi gượng cười nhìn vào mắt anh, nhưng khi bắt gặp đôi mắt đỏ lạnh lẽo, tôi nhanh chóng quay mặt đi. Tiêu rồi. Anh đang giận dữ mà phải kìm nén đấy.
 
-Khi tôi đứng trân trối như một cái cây cắm chặt xuống đất, cảm nhận được viên cảnh vệ đưa tôi ra ngoài đang nhìn mình đầy khó hiểu, tôi lúng túng bước về phía anh ta.
+Khi tôi đứng trân trối như một cái cây cắm chặt xuống đất, cảm nhận được viên cảnh vệ đưa tôi ra ngoài đang nhìn mình đầy khó hiểu, tôi lúng túng bước về phía anh.
 
 Ánh mắt Kayden nhìn chằm chằm vào tôi khi tôi tiến lại gần khiến tôi đổ mồ hôi hột vì nóng rát. Lạ thật. Trong trại tạm giam lạnh lẽo thế mà sao ra ngoài lại nóng thế này.
 
@@ -260,7 +260,7 @@ Bất chấp tâm trạng muốn trì hoãn việc đối mặt riêng với Kay
 
 Từ chỗ đội trưởng cảnh vệ đang khom người bên cạnh Kayden, có thể cảm nhận rõ ràng mong muốn rằng không cần thêm giấy tờ gì cả, chỉ cần Kayden mau chóng rời khỏi đồn cảnh vệ là được.
 
-Có lẽ họ cũng đang khá căng thẳng lúc này. Chỉ vì bắt giữ một pháp sư biểu diễn trái phép ở quảng trường mà người đó lại chính là hôn thê của Công tước Amir, thật là xui xẻo. Dù tôi không có tư cách để nói điều đó.
+Có lẽ họ cũng đang khá căng thẳng lúc này. Chỉ vì bắt giữ một pháp sư biểu diễn trái phép ở quảng trường mà người đó lại chính là hôn phu của Công tước Amir, thật là xui xẻo. Dù tôi không có tư cách để nói điều đó.
 
 Nghe nói không còn thủ tục nào cần thiết nữa, Kayden khẽ gật đầu rồi nắm lấy bàn tay đang cứng đờ vì căng thẳng của tôi.
 
@@ -342,7 +342,7 @@ Nghe lời tôi, anh cười tinh quái rồi đặt một nụ hôn nhẹ lên 
 
 Anh khoanh tay, nhướng một bên mày, cố tình làm ra vẻ nghiêm nghị. Thấy tôi bĩu môi vì ấm ức trước lời đó, anh chỉ nhún vai. Trước thái độ kiên quyết của anh, những lời lẽ như đang làm nũng cứ thế tuôn ra.
 
-“Nhưng ngài ơi, đây là công việc em muốn mà. Em cũng có thể làm được đến mức này chứ, phải không? Ngày mai em sẽ đến Ma tháp để lấy giấy chứng minh thân phận, nên sẽ không còn chuyện như hôm nay nữa đâu.”
+“Nhưng thưa ngài, đây là công việc em muốn mà. Em cũng có thể làm được đến mức này chứ, phải không? Ngày mai em sẽ đến Ma tháp để lấy giấy chứng minh thân phận, nên sẽ không còn chuyện như hôm nay nữa đâu.”
 
 “Ta không thể nhượng bộ thêm được nữa. Hy vọng em cũng cân nhắc đến lập trường của ta.”
 

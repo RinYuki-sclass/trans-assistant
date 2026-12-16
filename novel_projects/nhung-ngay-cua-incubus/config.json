@@ -18,5 +18,9 @@
   "is_dropped": false,
   "drop_reason": "",
   "cover_url": "https://img.ridicdn.net/cover/1632010506/xxlarge",
-  "ridi_url": "https://ridibooks.com/books/1632010506"
+  "ridi_url": "https://ridibooks.com/books/1632010506",
+  "genre": [
+    "Chủ công"
+  ],
+  "pov_tag": "Chủ công"
 }

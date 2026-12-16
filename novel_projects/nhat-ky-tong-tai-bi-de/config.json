@@ -32,5 +32,9 @@
     "gong": "Xu Zhiwei (许至微) & Lin Yusheng (林予声) [plus Gu Qingning (顾倾宁), Ye Qing (叶清)]",
     "shou": "Xiao Hao (萧皓 — Transmigrated Fudan Fake-Domineering CEO Power Bottom)"
   },
-  "style_guide": "Modern comedic R-18 English prose with lively inner monologue. Zero narrative em-dashes (—). 1:1 paragraph alignment with double newline (\\n\\n). Strictly follow glossary_en.json locked character names and terms."
+  "style_guide": "Modern comedic R-18 English prose with lively inner monologue. Zero narrative em-dashes (—). 1:1 paragraph alignment with double newline (\\n\\n). Strictly follow glossary_en.json locked character names and terms.",
+  "genre": [
+    "Chủ thụ"
+  ],
+  "pov_tag": "Chủ thụ"
 }

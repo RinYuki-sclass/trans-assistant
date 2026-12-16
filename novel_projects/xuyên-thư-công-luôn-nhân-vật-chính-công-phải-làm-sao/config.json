@@ -12,8 +12,12 @@
   "chapters_count": 0,
   "is_completed": false,
   "is_dropped": true,
-  "drop_reason": "User requested drop",
+  "drop_reason": "Nhây với nhau",
   "raw_links": {
     "52shuku": "https://www.52shuku.net/chongsheng/am/h5m4.html"
-  }
+  },
+  "genre": [
+    "Chủ công"
+  ],
+  "pov_tag": "Chủ công"
 }

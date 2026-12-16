@@ -19,5 +19,9 @@
   "chapters_count": 5,
   "is_completed": true,
   "is_dropped": false,
-  "drop_reason": ""
+  "drop_reason": "",
+  "genre": [
+    "Chủ thụ"
+  ],
+  "pov_tag": "Chủ thụ"
 }

@@ -18,6 +18,8 @@
 | **Yoo Myungwoo (유명우)** | Tóc nâu/đen bù xù, đeo kính cận tròn dày; ban đầu rụt rè tự ti, sau khi thức dũng mãnh và tự tin hơn. | Mặc trang phục thợ rèn, đeo tạp dề da chống nhiệt, tay áo xắn cao, mang búa thợ rèn ma thuật. | Bạn thân cùng tuổi của Yoojin, luôn lo lắng Yoojin không biết quý trọng bản thân. |
 | **Park Hayool (박하율)** | Nam, 20 tuổi, khuôn mặt thư sinh, nụ cười ngây thơ ngọt ngào kiểu thần tượng/diễn viên. | Mặc đồ thời trang trẻ trung, vẻ ngoài ngoan ngoãn dễ thương. | Kỹ năng tinh thần mê hoặc (tâm cơ ngầm, giả vờ làm em trai ngoan để thao túng). |
 | **Sigma** | Nam, tóc ngắn tối màu, ánh mắt sắc lạnh, điềm tĩnh. | Vóc dáng cao lớn, mặc trang phục chiến đấu/tác chiến tối màu. | Giọng điệu điềm đạm (`~군`), xuất hiện từ chap 193 trong ngục tối thế giới diệt vong. |
+| **Luga Peya** | Nữ, ngoại hình bán trong suốt phát sáng màu tím xanh như sương mù/tinh linh. | Thân hình mảnh mai bay lơ lửng, trang phục như dải sương tím. | Siêu Việt Giả (bóng thoại màu tím xanh), hay gọi `Chatterbox` là **Hoạt Ngôn Giả**. |
+| **Hoạt Ngôn Giả** | Nhân vật mặc áo choàng trùm kín đầu tối màu, che khuất mặt. | Áo choàng đen/tím thẫm có họa tiết chòm sao. | Bóng thoại nền tối/tím, đồng hành cùng **Luga Peya**. |
 
 ---
 

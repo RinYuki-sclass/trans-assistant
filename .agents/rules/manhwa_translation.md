@@ -75,6 +75,8 @@
     - Thoại trẻ trung, bực dọc, đời thường (Yerim, Yoojin lẩm bẩm): dùng **"chả"**, **"đâu"**, **"làm gì có"**.
     - Câu hỏi tu từ / xác nhận: dùng **"không phải ... sao?"**, **"chưa ... à?"** thay vì mặc định *"chẳng phải ... sao?"*.
   - **Giới hạn tần suất:** Chỉ giữ **"chẳng"** khi cần nhấn mạnh cảm xúc mạnh hoặc chất giọng điềm đạm/trịnh trọng (ví dụ Sung Hyunjae), tối đa **2–3 lần/chương** và **tuyệt đối không** dùng *"chẳng"* ở 2 bóng thoại gần nhau.
+- **Quy tắc chống lạm dụng từ "rồi" và "đấy" (Anti-"rồi"/"đấy" Overuse Mandate):**
+  - Hạn chế tối đa việc đệm trợ từ **"rồi"**, **"đấy"** ở cuối câu/cuối vế theo quán tính dịch đuôi tiếng Hàn (`~었어`, `~했네요`, `~군요`, `~거든`). Khi câu đã có từ chỉ thời gian/trạng thái hoàn thành (*"đã"*, *"xong"*, *"vừa"*), lược bỏ **"rồi"** / **"đấy"** hoặc kết câu dứt khoát (*"đúng không?"*, *"nè!"*, *"đó!"*). Chỉ giữ *"rồi"* khi thật sự cần thiết về nghĩa hoặc nối vế (*"...rồi..."*), và giữ *"đấy"* tối đa 2–3 lần/chương ở chỗ thật sự đắt.
 - **Quy tắc chống lặp từ `참다` (Đa dạng hóa vốn từ nhẫn nại / chịu đựng):**
   - Khi bản gốc tiếng Hàn dùng lặp lại nhiều biến thể của động từ `참다` (`참으며`, `참고`, `참지 않아도`, `참는`...) trong cùng một phân cảnh tâm lý, **TUYỆT ĐỐI KHÔNG dịch rập khuôn thành một từ "chịu đựng" liên tục**.
   - Bắt buộc khai thác vốn từ phong phú, giàu cảm xúc của tiếng Việt theo từng sắc thái:
@@ -96,6 +98,9 @@
   - `배구공` (Quả bóng chuyền - hình dạng/biệt danh của Người Mới) $\rightarrow$ Chốt thống nhất là **“Bóng Chuyền”** (không dùng Quả Bóng Chuyền).
   - `은혜` (Tên/danh xưng gắn với Han Yoojin) $\rightarrow$ Chốt thống nhất là **“Eunhye”** (không dịch thành Ân huệ).
   - `근원` (Root / Origin) $\rightarrow$ Chốt thống nhất là **“Nguồn”** (không dùng Cội Nguồn).
+  - `채터박스` (Chatterbox) $\rightarrow$ Chốt thống nhất là **“Hoạt Ngôn Giả”** (không để Chatterbox).
+  - `안개` (Sương mù - Siêu Việt Giả đồng hành cùng Hoạt Ngôn Giả) $\rightarrow$ Chốt thống nhất là **“Luga Peya”** (không dịch là Sương mù).
+  - `효도중독자` $\rightarrow$ Chốt thống nhất là **“Kẻ Hiếu Đạo”** (không dùng Kẻ Nghiện Hiếu Thảo).
 - **Quy chuẩn Danh từ Chuẩn Xác & Chống Ghép Từ Ngô Nghê (Natural Noun Mandate):**
   - **Tuyệt đối cấm dịch ghép từ máy móc (Morpheme-by-morpheme):** Không tự tiện ghép từng chữ tiếng Hàn tạo ra các danh từ không có trong tiếng Việt đời thường.
   - **Kiến trúc & Nhà cửa:**

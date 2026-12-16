@@ -7,7 +7,19 @@
   "slug": "xuyên-vào-pháo-hôi-của-truyện-tổng-thụ-và-chính-bài-công-1v1",
   "source_lang": "Chinese",
   "target_lang": "Vietnamese",
-  "genre": "Đam mỹ, Cổ đại, Tiên hiệp tu chân, Xuyên thư, Chủ công, Thăng cấp lưu, Chủng điền làm giàu, Luyện khí, Tiên tố hậu ái, 1v1, HE",
+  "genre": [
+    "Đam mỹ",
+    "Cổ đại",
+    "Tiên hiệp tu chân",
+    "Xuyên thư",
+    "Chủ công",
+    "Thăng cấp lưu",
+    "Chủng điền làm giàu",
+    "Luyện khí",
+    "Tiên tố hậu ái",
+    "1v1",
+    "HE"
+  ],
   "style_guide": "Tiên hiệp tu chân cổ phong, điềm tĩnh, mạch lạc, câu từ gãy gọn trau chuốt, giữ vững phong vị tu chân thuần chính.\n\nQUY TẮC BẮT BUỘC:\n1. Định dạng đoạn văn: Bắt buộc cách nhau đúng 1 dòng trống (\\n\\n) giữa các đoạn văn và lời thoại. Tuyệt đối không dính liền dòng (\\n).\n2. Dấu ngoặc thoại: Lời thoại dùng ngoặc kép chuẩn “...”, không dùng gạch ngang đầu câu (— ...).\n3. Ngôi 3 trần thuật (Tự sự tiên hiệp):\n   - Nhiếp Thế Vân (Công - POV chính): Luôn dùng 'hắn'.\n   - Địch Bạch Dung (Thụ): Luôn dùng 'y' để phân biệt rõ ràng với 'hắn'. Tuyệt đối KHÔNG dùng 'anh - cậu' trong bối cảnh tu chân cổ đại.\n4. Đối thoại Công - Thụ: Xưng hô 'ta - ngươi' hoặc gọi tên riêng / đạo hữu / sư huynh đệ. Tuyệt đối KHÔNG xưng 'mày - tao' hay 'anh - em' hiện đại.\n5. Đoạn văn 1:1: Bảo toàn tuyệt đối số đoạn đối chiếu với source.md.",
   "confidence_threshold": 0.8,
   "chunk_size": 20,
@@ -15,5 +27,6 @@
   "chapters_count": 213,
   "is_completed": false,
   "is_dropped": true,
-  "drop_reason": "Game dễ"
+  "drop_reason": "Game dễ",
+  "pov_tag": "Chủ công"
 }

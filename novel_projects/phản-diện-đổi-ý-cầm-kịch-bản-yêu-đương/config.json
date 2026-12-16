@@ -18,5 +18,9 @@
   "chapters_count": 118,
   "czbooks_pages_count": 245,
   "is_completed": true,
-  "is_dropped": false
+  "is_dropped": false,
+  "genre": [
+    "Chủ công"
+  ],
+  "pov_tag": "Chủ công"
 }

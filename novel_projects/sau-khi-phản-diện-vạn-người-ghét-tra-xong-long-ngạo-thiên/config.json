@@ -17,5 +17,9 @@
   "chapters_count": 50,
   "is_completed": false,
   "is_dropped": true,
-  "drop_reason": "Công quá thâm trầm"
+  "drop_reason": "Công quá thâm trầm",
+  "genre": [
+    "Chủ công"
+  ],
+  "pov_tag": "Chủ công"
 }

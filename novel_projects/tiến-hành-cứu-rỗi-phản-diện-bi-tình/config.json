@@ -18,5 +18,9 @@
   "is_completed": true,
   "is_dropped": false,
   "drop_reason": "",
-  "arc_1_crawled_chapters": 34
+  "arc_1_crawled_chapters": 34,
+  "genre": [
+    "Chủ công"
+  ],
+  "pov_tag": "Chủ công"
 }

@@ -29,5 +29,9 @@
     "gong": "Sisel (西瑟 — Naive, Hidden-Power Demon King Gong)",
     "shou": "Various Heroes Shou"
   },
-  "style_guide": "Western Fantasy Seme-MC R-18 English prose. Zero narrative em-dashes (—). 1:1 paragraph alignment with double newline (\\n\\n). Strictly follow glossary_en.json."
+  "style_guide": "Western Fantasy Seme-MC R-18 English prose. Zero narrative em-dashes (—). 1:1 paragraph alignment with double newline (\\n\\n). Strictly follow glossary_en.json.",
+  "genre": [
+    "Chủ công"
+  ],
+  "pov_tag": "Chủ công"
 }
