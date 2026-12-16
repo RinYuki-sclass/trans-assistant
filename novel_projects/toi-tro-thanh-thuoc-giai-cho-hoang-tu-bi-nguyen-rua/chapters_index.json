@@ -1,1 +1,1502 @@
-[]
+[
+  {
+    "id": 1,
+    "chapter_dir": "ch_001",
+    "title": "Chapter 1",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 100,
+    "word_count": 1704,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-1/"
+  },
+  {
+    "id": 2,
+    "chapter_dir": "ch_002",
+    "title": "Chapter 2",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 131,
+    "word_count": 1717,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-2/"
+  },
+  {
+    "id": 3,
+    "chapter_dir": "ch_003",
+    "title": "Chapter 3",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 100,
+    "word_count": 1692,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-3/"
+  },
+  {
+    "id": 4,
+    "chapter_dir": "ch_004",
+    "title": "Chapter 4",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 127,
+    "word_count": 1535,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-4/"
+  },
+  {
+    "id": 5,
+    "chapter_dir": "ch_005",
+    "title": "Chapter 5",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 141,
+    "word_count": 1652,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-5/"
+  },
+  {
+    "id": 6,
+    "chapter_dir": "ch_006",
+    "title": "Chapter 6",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 149,
+    "word_count": 1494,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-6/"
+  },
+  {
+    "id": 7,
+    "chapter_dir": "ch_007",
+    "title": "Chapter 7",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 94,
+    "word_count": 1704,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-7/"
+  },
+  {
+    "id": 8,
+    "chapter_dir": "ch_008",
+    "title": "Chapter 8",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 98,
+    "word_count": 1625,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-8/"
+  },
+  {
+    "id": 9,
+    "chapter_dir": "ch_009",
+    "title": "Chapter 9",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 91,
+    "word_count": 1676,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-9/"
+  },
+  {
+    "id": 10,
+    "chapter_dir": "ch_010",
+    "title": "Chapter 10",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 139,
+    "word_count": 1716,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-10/"
+  },
+  {
+    "id": 11,
+    "chapter_dir": "ch_011",
+    "title": "Chapter 11",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 144,
+    "word_count": 1676,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-11/"
+  },
+  {
+    "id": 12,
+    "chapter_dir": "ch_012",
+    "title": "Chapter 12",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 158,
+    "word_count": 1450,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-12/"
+  },
+  {
+    "id": 13,
+    "chapter_dir": "ch_013",
+    "title": "Chapter 13",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 71,
+    "word_count": 1521,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-13/"
+  },
+  {
+    "id": 14,
+    "chapter_dir": "ch_014",
+    "title": "Chapter 14",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 80,
+    "word_count": 1644,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-14/"
+  },
+  {
+    "id": 15,
+    "chapter_dir": "ch_015",
+    "title": "Chapter 15",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 89,
+    "word_count": 1554,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-15/"
+  },
+  {
+    "id": 16,
+    "chapter_dir": "ch_016",
+    "title": "Chapter 16",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 109,
+    "word_count": 1707,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-16/"
+  },
+  {
+    "id": 17,
+    "chapter_dir": "ch_017",
+    "title": "Chapter 17",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 100,
+    "word_count": 1601,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-17/"
+  },
+  {
+    "id": 18,
+    "chapter_dir": "ch_018",
+    "title": "Chapter 18",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 82,
+    "word_count": 1492,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-18/"
+  },
+  {
+    "id": 19,
+    "chapter_dir": "ch_019",
+    "title": "Chapter 19",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 100,
+    "word_count": 1627,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-19/"
+  },
+  {
+    "id": 20,
+    "chapter_dir": "ch_020",
+    "title": "Chapter 20",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 120,
+    "word_count": 1502,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-20/"
+  },
+  {
+    "id": 21,
+    "chapter_dir": "ch_021",
+    "title": "Chapter 21",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 138,
+    "word_count": 1760,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-21/"
+  },
+  {
+    "id": 22,
+    "chapter_dir": "ch_022",
+    "title": "Chapter 22",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 91,
+    "word_count": 1560,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-22/"
+  },
+  {
+    "id": 23,
+    "chapter_dir": "ch_023",
+    "title": "Chapter 23",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 99,
+    "word_count": 1647,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-23/"
+  },
+  {
+    "id": 24,
+    "chapter_dir": "ch_024",
+    "title": "Chapter 24",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 105,
+    "word_count": 1540,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-24/"
+  },
+  {
+    "id": 25,
+    "chapter_dir": "ch_025",
+    "title": "Chapter 25",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 127,
+    "word_count": 1492,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-25/"
+  },
+  {
+    "id": 26,
+    "chapter_dir": "ch_026",
+    "title": "Chapter 26",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 145,
+    "word_count": 1541,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-26/"
+  },
+  {
+    "id": 27,
+    "chapter_dir": "ch_027",
+    "title": "Chapter 27",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 150,
+    "word_count": 1582,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-27/"
+  },
+  {
+    "id": 28,
+    "chapter_dir": "ch_028",
+    "title": "Chapter 28",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 130,
+    "word_count": 1430,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-28/"
+  },
+  {
+    "id": 29,
+    "chapter_dir": "ch_029",
+    "title": "Chapter 29",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 136,
+    "word_count": 1597,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-29/"
+  },
+  {
+    "id": 30,
+    "chapter_dir": "ch_030",
+    "title": "Chapter 30",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 157,
+    "word_count": 1653,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-30/"
+  },
+  {
+    "id": 31,
+    "chapter_dir": "ch_031",
+    "title": "Chapter 31",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 141,
+    "word_count": 1551,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-31_1/"
+  },
+  {
+    "id": 32,
+    "chapter_dir": "ch_032",
+    "title": "Chapter 32",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 124,
+    "word_count": 1608,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-32/"
+  },
+  {
+    "id": 33,
+    "chapter_dir": "ch_033",
+    "title": "Chapter 33",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 98,
+    "word_count": 1590,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-33/"
+  },
+  {
+    "id": 34,
+    "chapter_dir": "ch_034",
+    "title": "Chapter 34",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 118,
+    "word_count": 1626,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-34/"
+  },
+  {
+    "id": 35,
+    "chapter_dir": "ch_035",
+    "title": "Chapter 35",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 87,
+    "word_count": 1599,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-35/"
+  },
+  {
+    "id": 36,
+    "chapter_dir": "ch_036",
+    "title": "Chapter 36",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 100,
+    "word_count": 1528,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-36/"
+  },
+  {
+    "id": 37,
+    "chapter_dir": "ch_037",
+    "title": "Chapter 37",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 112,
+    "word_count": 1501,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-37/"
+  },
+  {
+    "id": 38,
+    "chapter_dir": "ch_038",
+    "title": "Chapter 38",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 136,
+    "word_count": 1559,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-38/"
+  },
+  {
+    "id": 39,
+    "chapter_dir": "ch_039",
+    "title": "Chapter 39",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 144,
+    "word_count": 1606,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-39/"
+  },
+  {
+    "id": 40,
+    "chapter_dir": "ch_040",
+    "title": "Chapter 40",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 81,
+    "word_count": 1505,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-40/"
+  },
+  {
+    "id": 41,
+    "chapter_dir": "ch_041",
+    "title": "Chapter 41",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 105,
+    "word_count": 1603,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-41/"
+  },
+  {
+    "id": 42,
+    "chapter_dir": "ch_042",
+    "title": "Chapter 42",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 88,
+    "word_count": 1450,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-42/"
+  },
+  {
+    "id": 43,
+    "chapter_dir": "ch_043",
+    "title": "Chapter 43",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 102,
+    "word_count": 1469,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-43/"
+  },
+  {
+    "id": 44,
+    "chapter_dir": "ch_044",
+    "title": "Chapter 44",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 107,
+    "word_count": 1515,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-44/"
+  },
+  {
+    "id": 45,
+    "chapter_dir": "ch_045",
+    "title": "Chapter 45",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 133,
+    "word_count": 1717,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-45/"
+  },
+  {
+    "id": 46,
+    "chapter_dir": "ch_046",
+    "title": "Chapter 46",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 139,
+    "word_count": 1550,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-46/"
+  },
+  {
+    "id": 47,
+    "chapter_dir": "ch_047",
+    "title": "Chapter 47",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 137,
+    "word_count": 1453,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-47/"
+  },
+  {
+    "id": 48,
+    "chapter_dir": "ch_048",
+    "title": "Chapter 48",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 103,
+    "word_count": 1479,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-48/"
+  },
+  {
+    "id": 49,
+    "chapter_dir": "ch_049",
+    "title": "Chapter 49",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 84,
+    "word_count": 1505,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-49/"
+  },
+  {
+    "id": 50,
+    "chapter_dir": "ch_050",
+    "title": "Chapter 50",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 96,
+    "word_count": 1594,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-50/"
+  },
+  {
+    "id": 51,
+    "chapter_dir": "ch_051",
+    "title": "Chapter 51",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 68,
+    "word_count": 1533,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-51/"
+  },
+  {
+    "id": 52,
+    "chapter_dir": "ch_052",
+    "title": "Chapter 52",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 82,
+    "word_count": 1492,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-52/"
+  },
+  {
+    "id": 53,
+    "chapter_dir": "ch_053",
+    "title": "Chapter 53",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 82,
+    "word_count": 1524,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-53/"
+  },
+  {
+    "id": 54,
+    "chapter_dir": "ch_054",
+    "title": "Chapter 54",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 87,
+    "word_count": 1432,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-54/"
+  },
+  {
+    "id": 55,
+    "chapter_dir": "ch_055",
+    "title": "Chapter 55",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 74,
+    "word_count": 1491,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-55/"
+  },
+  {
+    "id": 56,
+    "chapter_dir": "ch_056",
+    "title": "Chapter 56",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 81,
+    "word_count": 1561,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-56/"
+  },
+  {
+    "id": 57,
+    "chapter_dir": "ch_057",
+    "title": "Chapter 57",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 79,
+    "word_count": 1653,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-57/"
+  },
+  {
+    "id": 58,
+    "chapter_dir": "ch_058",
+    "title": "Chapter 58",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 85,
+    "word_count": 1616,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-58/"
+  },
+  {
+    "id": 59,
+    "chapter_dir": "ch_059",
+    "title": "Chapter 59",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 75,
+    "word_count": 1718,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-59/"
+  },
+  {
+    "id": 60,
+    "chapter_dir": "ch_060",
+    "title": "Chapter 60",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 83,
+    "word_count": 1639,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-60/"
+  },
+  {
+    "id": 61,
+    "chapter_dir": "ch_061",
+    "title": "Chapter 61",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 70,
+    "word_count": 1608,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-61/"
+  },
+  {
+    "id": 62,
+    "chapter_dir": "ch_062",
+    "title": "Chapter 62",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 78,
+    "word_count": 1527,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-62/"
+  },
+  {
+    "id": 63,
+    "chapter_dir": "ch_063",
+    "title": "Chapter 63",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 92,
+    "word_count": 1614,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-63/"
+  },
+  {
+    "id": 64,
+    "chapter_dir": "ch_064",
+    "title": "Chapter 64",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 84,
+    "word_count": 1674,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-64/"
+  },
+  {
+    "id": 65,
+    "chapter_dir": "ch_065",
+    "title": "Chapter 65",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 98,
+    "word_count": 1713,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-65/"
+  },
+  {
+    "id": 66,
+    "chapter_dir": "ch_066",
+    "title": "Chapter 66",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 84,
+    "word_count": 1637,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-66/"
+  },
+  {
+    "id": 67,
+    "chapter_dir": "ch_067",
+    "title": "Chapter 67",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 82,
+    "word_count": 1581,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-67/"
+  },
+  {
+    "id": 68,
+    "chapter_dir": "ch_068",
+    "title": "Chapter 68",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 94,
+    "word_count": 1656,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-68/"
+  },
+  {
+    "id": 69,
+    "chapter_dir": "ch_069",
+    "title": "Chapter 69",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 84,
+    "word_count": 1514,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-69/"
+  },
+  {
+    "id": 70,
+    "chapter_dir": "ch_070",
+    "title": "Chapter 70",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 92,
+    "word_count": 1500,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-70/"
+  },
+  {
+    "id": 71,
+    "chapter_dir": "ch_071",
+    "title": "Chapter 71",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 76,
+    "word_count": 1647,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-71/"
+  },
+  {
+    "id": 72,
+    "chapter_dir": "ch_072",
+    "title": "Chapter 72",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 93,
+    "word_count": 1525,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-72/"
+  },
+  {
+    "id": 73,
+    "chapter_dir": "ch_073",
+    "title": "Chapter 73 (Slight R19)",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 89,
+    "word_count": 1616,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-73-slight-r19/"
+  },
+  {
+    "id": 74,
+    "chapter_dir": "ch_074",
+    "title": "Chapter 74",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 85,
+    "word_count": 1657,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-74/"
+  },
+  {
+    "id": 75,
+    "chapter_dir": "ch_075",
+    "title": "Chapter 75",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 89,
+    "word_count": 1683,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-75/"
+  },
+  {
+    "id": 76,
+    "chapter_dir": "ch_076",
+    "title": "Chapter 76",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 81,
+    "word_count": 1663,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-76/"
+  },
+  {
+    "id": 77,
+    "chapter_dir": "ch_077",
+    "title": "Chapter 77 (Slight R19)",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 98,
+    "word_count": 1555,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-77-slight-r19/"
+  },
+  {
+    "id": 78,
+    "chapter_dir": "ch_078",
+    "title": "Chapter 78 (Slight R19)",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 102,
+    "word_count": 1641,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-78-slight-r19/"
+  },
+  {
+    "id": 79,
+    "chapter_dir": "ch_079",
+    "title": "Chapter 79 (Slight R19)",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 97,
+    "word_count": 1547,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-79-slight-r19/"
+  },
+  {
+    "id": 80,
+    "chapter_dir": "ch_080",
+    "title": "Chapter 80 (R19)",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 120,
+    "word_count": 1532,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-80-r19/"
+  },
+  {
+    "id": 81,
+    "chapter_dir": "ch_081",
+    "title": "Chapter 81",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 99,
+    "word_count": 1507,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-81/"
+  },
+  {
+    "id": 82,
+    "chapter_dir": "ch_082",
+    "title": "Chapter 82",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 65,
+    "word_count": 1563,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-82/"
+  },
+  {
+    "id": 83,
+    "chapter_dir": "ch_083",
+    "title": "Chapter 83 (R19)",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 76,
+    "word_count": 1659,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-83-r19/"
+  },
+  {
+    "id": 84,
+    "chapter_dir": "ch_084",
+    "title": "Chapter 84",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 73,
+    "word_count": 1566,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-84/"
+  },
+  {
+    "id": 85,
+    "chapter_dir": "ch_085",
+    "title": "Chapter 85",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 84,
+    "word_count": 1595,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-85/"
+  },
+  {
+    "id": 86,
+    "chapter_dir": "ch_086",
+    "title": "Chapter 86",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 83,
+    "word_count": 1553,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-86/"
+  },
+  {
+    "id": 87,
+    "chapter_dir": "ch_087",
+    "title": "Chapter 87",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 92,
+    "word_count": 1678,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-87/"
+  },
+  {
+    "id": 88,
+    "chapter_dir": "ch_088",
+    "title": "Chapter 88",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 82,
+    "word_count": 1484,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-88/"
+  },
+  {
+    "id": 89,
+    "chapter_dir": "ch_089",
+    "title": "Chapter 89 (Slight R19)",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 102,
+    "word_count": 1683,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-89-slight-r19/"
+  },
+  {
+    "id": 90,
+    "chapter_dir": "ch_090",
+    "title": "Chapter 90",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 106,
+    "word_count": 1757,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-90/"
+  },
+  {
+    "id": 91,
+    "chapter_dir": "ch_091",
+    "title": "Chapter 91",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 76,
+    "word_count": 1605,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-91/"
+  },
+  {
+    "id": 92,
+    "chapter_dir": "ch_092",
+    "title": "Chapter 92",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 65,
+    "word_count": 1734,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-92/"
+  },
+  {
+    "id": 93,
+    "chapter_dir": "ch_093",
+    "title": "Chapter 93",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 92,
+    "word_count": 1614,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-93/"
+  },
+  {
+    "id": 94,
+    "chapter_dir": "ch_094",
+    "title": "Chapter 94",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 93,
+    "word_count": 1560,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-94/"
+  },
+  {
+    "id": 95,
+    "chapter_dir": "ch_095",
+    "title": "Chapter 95",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 117,
+    "word_count": 1545,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-95/"
+  },
+  {
+    "id": 96,
+    "chapter_dir": "ch_096",
+    "title": "Chapter 96",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 99,
+    "word_count": 1430,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-96/"
+  },
+  {
+    "id": 97,
+    "chapter_dir": "ch_097",
+    "title": "Chapter 97 (R19)",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 90,
+    "word_count": 1650,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-97-r19/"
+  },
+  {
+    "id": 98,
+    "chapter_dir": "ch_098",
+    "title": "Chapter 98 (R19)",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 71,
+    "word_count": 1729,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-98-r19/"
+  },
+  {
+    "id": 99,
+    "chapter_dir": "ch_099",
+    "title": "Chapter 99",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 80,
+    "word_count": 1580,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-99/"
+  },
+  {
+    "id": 100,
+    "chapter_dir": "ch_100",
+    "title": "Chapter 100",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 60,
+    "word_count": 1565,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-100/"
+  },
+  {
+    "id": 101,
+    "chapter_dir": "ch_101",
+    "title": "Chapter 101",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 66,
+    "word_count": 1588,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-101/"
+  },
+  {
+    "id": 102,
+    "chapter_dir": "ch_102",
+    "title": "Chapter 102",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 95,
+    "word_count": 1672,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-102/"
+  },
+  {
+    "id": 103,
+    "chapter_dir": "ch_103",
+    "title": "Chapter 103",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 93,
+    "word_count": 1650,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-103/"
+  },
+  {
+    "id": 104,
+    "chapter_dir": "ch_104",
+    "title": "Chapter 104",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 93,
+    "word_count": 1724,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-104/"
+  },
+  {
+    "id": 105,
+    "chapter_dir": "ch_105",
+    "title": "Chapter 105",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 83,
+    "word_count": 1577,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-105/"
+  },
+  {
+    "id": 106,
+    "chapter_dir": "ch_106",
+    "title": "Chapter 106 (R19)",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 88,
+    "word_count": 1597,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-106-r19/"
+  },
+  {
+    "id": 107,
+    "chapter_dir": "ch_107",
+    "title": "Chapter 107",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 74,
+    "word_count": 1561,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-107/"
+  },
+  {
+    "id": 108,
+    "chapter_dir": "ch_108",
+    "title": "Chapter 108",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 88,
+    "word_count": 1787,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-108/"
+  },
+  {
+    "id": 109,
+    "chapter_dir": "ch_109",
+    "title": "Chapter 109",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 84,
+    "word_count": 1616,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-109/"
+  },
+  {
+    "id": 110,
+    "chapter_dir": "ch_110",
+    "title": "Chapter 110",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 111,
+    "word_count": 1709,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-110/"
+  },
+  {
+    "id": 111,
+    "chapter_dir": "ch_111",
+    "title": "Chapter 111",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 96,
+    "word_count": 1465,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-111/"
+  },
+  {
+    "id": 112,
+    "chapter_dir": "ch_112",
+    "title": "Chapter 112",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 87,
+    "word_count": 1442,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-112/"
+  },
+  {
+    "id": 113,
+    "chapter_dir": "ch_113",
+    "title": "Chapter 113",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 92,
+    "word_count": 1575,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-113/"
+  },
+  {
+    "id": 114,
+    "chapter_dir": "ch_114",
+    "title": "Chapter 114 (Slight R19)",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 76,
+    "word_count": 1250,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-114-slight-r19/"
+  },
+  {
+    "id": 115,
+    "chapter_dir": "ch_115",
+    "title": "Chapter 115 (R19)",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 104,
+    "word_count": 1928,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-115-r19/"
+  },
+  {
+    "id": 116,
+    "chapter_dir": "ch_116",
+    "title": "Chapter 116 (R19)",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 131,
+    "word_count": 1777,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-116-r19/"
+  },
+  {
+    "id": 117,
+    "chapter_dir": "ch_117",
+    "title": "Chapter 117 (End of Main Story) - (R19)",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 84,
+    "word_count": 1845,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-117-end-of-main-story/"
+  },
+  {
+    "id": 118,
+    "chapter_dir": "ch_118",
+    "title": "Chapter 118 - Side Story: Episode 1",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 83,
+    "word_count": 1609,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-118/"
+  },
+  {
+    "id": 119,
+    "chapter_dir": "ch_119",
+    "title": "Chapter 119 - Side Story 2",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 91,
+    "word_count": 1629,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-119/"
+  },
+  {
+    "id": 120,
+    "chapter_dir": "ch_120",
+    "title": "Chapter 120 - Side Story 3",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 83,
+    "word_count": 1784,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-120/"
+  },
+  {
+    "id": 121,
+    "chapter_dir": "ch_121",
+    "title": "Chapter 121 - Side Story 4",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 94,
+    "word_count": 1707,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-121/"
+  },
+  {
+    "id": 122,
+    "chapter_dir": "ch_122",
+    "title": "Chapter 122 - Side Story 5",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 72,
+    "word_count": 1523,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-122/"
+  },
+  {
+    "id": 123,
+    "chapter_dir": "ch_123",
+    "title": "Chapter 123 - Side Story 6",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 101,
+    "word_count": 1847,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-123/"
+  },
+  {
+    "id": 124,
+    "chapter_dir": "ch_124",
+    "title": "Chapter 124 - Side Story 7 (Slight R19)",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 67,
+    "word_count": 1942,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-124/"
+  },
+  {
+    "id": 125,
+    "chapter_dir": "ch_125",
+    "title": "Chapter 125 - Side Story 8",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 94,
+    "word_count": 1794,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-125/"
+  },
+  {
+    "id": 126,
+    "chapter_dir": "ch_126",
+    "title": "Chapter 126 - Side Story 9 (Slight R19)",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 82,
+    "word_count": 2051,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-126/"
+  },
+  {
+    "id": 127,
+    "chapter_dir": "ch_127",
+    "title": "Chapter 127 - Side Story 10",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 89,
+    "word_count": 1630,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-127/"
+  },
+  {
+    "id": 128,
+    "chapter_dir": "ch_128",
+    "title": "Chapter 128 - Side Story 11",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 88,
+    "word_count": 1616,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-128/"
+  },
+  {
+    "id": 129,
+    "chapter_dir": "ch_129",
+    "title": "Chapter 129 - Side Story 12",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 80,
+    "word_count": 1347,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-129/"
+  },
+  {
+    "id": 130,
+    "chapter_dir": "ch_130",
+    "title": "Chapter 130 - Side Story 13",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 84,
+    "word_count": 1772,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-130/"
+  },
+  {
+    "id": 131,
+    "chapter_dir": "ch_131",
+    "title": "Chapter 131 - Side Story 14",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 88,
+    "word_count": 1795,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-131/"
+  },
+  {
+    "id": 132,
+    "chapter_dir": "ch_132",
+    "title": "Chapter 132 - Side Story 15",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 94,
+    "word_count": 1827,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-132/"
+  },
+  {
+    "id": 133,
+    "chapter_dir": "ch_133",
+    "title": "Chapter 133 - Side Story 16",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 97,
+    "word_count": 1959,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-133/"
+  },
+  {
+    "id": 134,
+    "chapter_dir": "ch_134",
+    "title": "Chapter 134 - Side Story 17",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 87,
+    "word_count": 1727,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-134/"
+  },
+  {
+    "id": 135,
+    "chapter_dir": "ch_135",
+    "title": "Chapter 135 - Side Story 18",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 79,
+    "word_count": 1715,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-135/"
+  },
+  {
+    "id": 136,
+    "chapter_dir": "ch_136",
+    "title": "Chapter 136 (R19) - Side Story 19",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 65,
+    "word_count": 1718,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-136-r19/"
+  },
+  {
+    "id": 137,
+    "chapter_dir": "ch_137",
+    "title": "Chapter 137 (R19) - Side Story 20",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 75,
+    "word_count": 1785,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-137-r19/"
+  },
+  {
+    "id": 138,
+    "chapter_dir": "ch_138",
+    "title": "Chapter 138 - Side Story 21",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 87,
+    "word_count": 1658,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-138/"
+  },
+  {
+    "id": 139,
+    "chapter_dir": "ch_139",
+    "title": "Chapter 139 - Side Story 22",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 90,
+    "word_count": 1821,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-139/"
+  },
+  {
+    "id": 140,
+    "chapter_dir": "ch_140",
+    "title": "Chapter 140 (R19) - Side Story 23",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 77,
+    "word_count": 1766,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-140-r19/"
+  },
+  {
+    "id": 141,
+    "chapter_dir": "ch_141",
+    "title": "Chapter 141 - Side Story 24",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 93,
+    "word_count": 1712,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-141/"
+  },
+  {
+    "id": 142,
+    "chapter_dir": "ch_142",
+    "title": "Chapter 142 - Side Story 25",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 92,
+    "word_count": 1714,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-142/"
+  },
+  {
+    "id": 143,
+    "chapter_dir": "ch_143",
+    "title": "Chapter 143 - Side Story 26",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 82,
+    "word_count": 1781,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-143/"
+  },
+  {
+    "id": 144,
+    "chapter_dir": "ch_144",
+    "title": "Chapter 144 - Side Story 27",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 70,
+    "word_count": 1626,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-144/"
+  },
+  {
+    "id": 145,
+    "chapter_dir": "ch_145",
+    "title": "Chapter 145 - Side Story 28",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 100,
+    "word_count": 1794,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-145/"
+  },
+  {
+    "id": 146,
+    "chapter_dir": "ch_146",
+    "title": "Chapter 146 - Side Story 29",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 109,
+    "word_count": 1636,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-146/"
+  },
+  {
+    "id": 147,
+    "chapter_dir": "ch_147",
+    "title": "Chapter 147 - Side Story 30",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 88,
+    "word_count": 1758,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-147/"
+  },
+  {
+    "id": 148,
+    "chapter_dir": "ch_148",
+    "title": "Chapter 148 - Side Story 31",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 80,
+    "word_count": 1675,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-148/"
+  },
+  {
+    "id": 149,
+    "chapter_dir": "ch_149",
+    "title": "Chapter 149 - Side Story 32",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 94,
+    "word_count": 1771,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-149/"
+  },
+  {
+    "id": 150,
+    "chapter_dir": "ch_150",
+    "title": "Chapter 150 (FINALE) - Side Story 33",
+    "status": "raw_ready",
+    "type": "raw_en",
+    "paragraph_count": 104,
+    "word_count": 1976,
+    "source_url": "https://lovelyblossoms.com/manga/i-became-the-cure-for-the-cursed-prince/chapter-150-finale/"
+  }
+]
