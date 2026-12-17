@@ -2285,41 +2285,161 @@ if tabs.is_active(4):
                 with col_info:
                     st.caption(f"Đang sửa dòng {start+1} → {end} / {max_lines}")
 
+def _mh_timer_path(sess_dir: str) -> str:
+    return os.path.join(sess_dir, "timer.json")
+
+def _mh_load_timer(sess_dir: str, chapter_name: str = "") -> dict:
+    """Load per-chapter translation timer metadata from timer.json."""
+    p = _mh_timer_path(sess_dir)
+    default = {
+        "chapter": chapter_name or os.path.basename(sess_dir),
+        "ai_scan_seconds": 0.0,
+        "manual_seconds": 0.0,
+        "is_completed": False,
+        "updated_at": "",
+    }
+    if os.path.exists(p):
+        try:
+            with open(p, "r", encoding="utf-8") as f:
+                data = json.load(f)
+            if isinstance(data, dict):
+                default.update(data)
+        except Exception:
+            pass
+    return default
+
+def _mh_save_timer(sess_dir: str, data: dict) -> None:
+    """Persist per-chapter translation timer metadata to timer.json."""
+    os.makedirs(sess_dir, exist_ok=True)
+    data["updated_at"] = now_gmt7().strftime("%Y-%m-%d %H:%M:%S")
+    with open(_mh_timer_path(sess_dir), "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+
+def _mh_fmt_duration(seconds: float) -> str:
+    """Format seconds as human-readable duration (e.g. 18m 42s or 1h 05m 12s)."""
+    sec = max(0, int(round(seconds)))
+    h, rem = divmod(sec, 3600)
+    m, s = divmod(rem, 60)
+    if h > 0:
+        return f"{h}h {m:02d}m {s:02d}s"
+    if m > 0:
+        return f"{m}m {s:02d}s"
+    return f"{s}s"
+
+def _mh_fmt_clock(seconds: float) -> str:
+    """Format seconds as HH:MM:SS clock string."""
+    sec = max(0, int(seconds))
+    h, rem = divmod(sec, 3600)
+    m, s = divmod(rem, 60)
+    return f"{h:02d}:{m:02d}:{s:02d}"
+
+def _mh_collect_all_timers(mh_hist_dir: str, sessions: list) -> list:
+    """Collect timer stats for all chapters that have recorded time."""
+    rows = []
+    for ch in sessions:
+        s_dir = os.path.join(mh_hist_dir, ch)
+        if not os.path.exists(_mh_timer_path(s_dir)):
+            continue
+        td = _mh_load_timer(s_dir, ch)
+        ai_s = float(td.get("ai_scan_seconds", 0.0) or 0.0)
+        man_s = float(td.get("manual_seconds", 0.0) or 0.0)
+        total_s = ai_s + man_s
+        if total_s > 0 or td.get("is_completed"):
+            rows.append({
+                "chapter": ch,
+                "ai_scan_seconds": ai_s,
+                "manual_seconds": man_s,
+                "total_seconds": total_s,
+                "is_completed": bool(td.get("is_completed", False)),
+                "updated_at": td.get("updated_at", ""),
+            })
+    return rows
+
     # =================== TAB 5: TRUYỆN TRANH ===================
 if tabs.is_active(5):
     with tabs[5]:
-        if not client:
-            st.warning("⚠️ Cấu hình API Key trước.")
-        else:
+        with st.container():
             mh_hist_dir = os.path.join(BASE_DIR, 'output', 'manhwa_history')
             os.makedirs(mh_hist_dir, exist_ok=True)
-        
             sessions = sorted([d for d in os.listdir(mh_hist_dir) if os.path.isdir(os.path.join(mh_hist_dir, d))], reverse=True)
 
             render_editorial_page_header(
                 "🎨 Dịch Truyện Tranh (Manhwa Studio)",
-                "Tải ảnh chapter hoặc chọn phiên bản đã lưu để OCR thoại Hàn, gắn tag nhân vật và biên tập bản dịch tiếng Việt.",
-                badge="● Manhwa OCR",
+                "Tải ảnh chapter hoặc chọn phiên bản đã lưu để OCR thoại Hàn, tự dịch thủ công và theo dõi thời gian hoàn thành.",
+                badge="● Manhwa Studio",
                 badge_tone="teal",
                 meta_text=f"{len(sessions)} Chapters",
             )
-            _cur_mh = st.session_state.get('current_mh_sess', '+ TẠO PHIÊN BẢN MỚI')
-            render_kpi_strip([
-                {"icon": "🗂️", "label": "Chapter Đã Lưu", "value": str(len(sessions)), "pill": "output/manhwa_history", "tone": "teal"},
-                {"icon": "📖", "label": "Phiên Bản Đang Mở", "value": _cur_mh[:22] if _cur_mh != "+ TẠO PHIÊN BẢN MỚI" else "Tạo mới", "pill": "Sẵn sàng biên tập", "tone": "amber"},
-                {"icon": "💬", "label": "Chuẩn Thoại", "value": "[Speaker]", "pill": "KR + VI Single Line", "tone": "green"},
-            ])
+            _kpi_placeholder = st.empty()
+            _stats_placeholder = st.empty()
+
             c_sess1, c_sess2 = st.columns([5, 3])
             with c_sess1:
                 opts = ["+ TẠO PHIÊN BẢN MỚI"] + sessions
-                # Retrieve default index from session_state if it exists
                 default_ix = 0
                 if 'current_mh_sess' in st.session_state and st.session_state['current_mh_sess'] in opts:
                     default_ix = opts.index(st.session_state['current_mh_sess'])
-                
+
                 sess_choice = st.selectbox("📂 Chọn Chapter / Phiên bản đã lưu:", opts, index=default_ix)
-                # Update state with current choice immediately so we remember it
+                # Auto-pause & flush previous chapter timer when switching chapters
+                _prev_mh = st.session_state.get('_mh_prev_sess')
+                if _prev_mh and _prev_mh != sess_choice and _prev_mh != "+ TẠO PHIÊN BẢN MỚI":
+                    _prev_t_key = f"_mh_timer_state_{_prev_mh}"
+                    _prev_t = st.session_state.get(_prev_t_key)
+                    if _prev_t and _prev_t.get("is_running"):
+                        _now_ts = time.time()
+                        _prev_elapsed = _prev_t["base_seconds"] + max(0.0, _now_ts - _prev_t["start_ts"])
+                        _prev_t["base_seconds"] = _prev_elapsed
+                        _prev_t["start_ts"] = _now_ts
+                        _prev_t["is_running"] = False
+                        _prev_dir = os.path.join(mh_hist_dir, _prev_mh)
+                        if os.path.isdir(_prev_dir):
+                            _prev_td = _mh_load_timer(_prev_dir, _prev_mh)
+                            _prev_td["manual_seconds"] = round(_prev_elapsed, 1)
+                            _mh_save_timer(_prev_dir, _prev_td)
+                st.session_state['_mh_prev_sess'] = sess_choice
                 st.session_state['current_mh_sess'] = sess_choice
+
+            # Render KPI strip & Stats AFTER sess_choice is resolved (no 1-rerun lag)
+            _mh_timed_rows = _mh_collect_all_timers(mh_hist_dir, sessions)
+            _mh_done_rows = [r for r in _mh_timed_rows if r["is_completed"]]
+            _mh_avg_sec = (
+                sum(r["total_seconds"] for r in _mh_done_rows) / len(_mh_done_rows)
+                if _mh_done_rows else 0.0
+            )
+            with _kpi_placeholder.container():
+                render_kpi_strip([
+                    {"icon": "🗂️", "label": "Chapter Đã Lưu", "value": str(len(sessions)), "pill": "output/manhwa_history", "tone": "teal"},
+                    {"icon": "📖", "label": "Phiên Bản Đang Mở", "value": sess_choice[:22] if sess_choice != "+ TẠO PHIÊN BẢN MỚI" else "Tạo mới", "pill": "Sẵn sàng biên tập", "tone": "amber"},
+                    {"icon": "💬", "label": "Chuẩn Thoại", "value": "[Speaker]", "pill": "KR + VI Single Line", "tone": "green"},
+                    {"icon": "⏱️", "label": "TB / Chap", "value": _mh_fmt_duration(_mh_avg_sec) if _mh_done_rows else "—", "pill": f"{len(_mh_done_rows)} chap đã chốt" if _mh_done_rows else "Chưa chốt chap nào", "tone": "neutral"},
+                ])
+
+            if _mh_timed_rows:
+                with _stats_placeholder.container():
+                    with st.expander(f"📊 Thống kê thời gian dịch các chap ({len(_mh_done_rows)} đã chốt / {len(_mh_timed_rows)} có dữ liệu)", expanded=False):
+                        _stat_pool = _mh_done_rows if _mh_done_rows else _mh_timed_rows
+                        _fastest = min(_stat_pool, key=lambda r: r["total_seconds"])
+                        _slowest = max(_stat_pool, key=lambda r: r["total_seconds"])
+                        _sc1, _sc2 = st.columns(2)
+                        _sc1.metric("Chap đã chốt / Tổng có dữ liệu", f"{len(_mh_done_rows)} / {len(_mh_timed_rows)} chap")
+                        _sc2.metric("Trung bình / chap (đã chốt)", _mh_fmt_duration(_mh_avg_sec) if _mh_done_rows else "—")
+                        _sc3, _sc4 = st.columns(2)
+                        _sc3.metric("Nhanh nhất", f"{_mh_fmt_duration(_fastest['total_seconds'])} ({_fastest['chapter']})")
+                        _sc4.metric("Lâu nhất", f"{_mh_fmt_duration(_slowest['total_seconds'])} ({_slowest['chapter']})")
+
+                        _table_rows = [
+                            {
+                                "Chapter": r["chapter"],
+                                "AI Quét": _mh_fmt_duration(r["ai_scan_seconds"]),
+                                "Tự Dịch": _mh_fmt_duration(r["manual_seconds"]),
+                                "Tổng": _mh_fmt_duration(r["total_seconds"]),
+                                "Trạng Thái": "✅ Đã chốt" if r["is_completed"] else "⏱️ Đang làm",
+                                "Cập Nhật": r["updated_at"] or "—",
+                            }
+                            for r in _mh_timed_rows
+                        ]
+                        st.dataframe(_table_rows, use_container_width=True, hide_index=True)
             
             with c_sess2:
                 st.write(" ")
@@ -2361,6 +2481,7 @@ if tabs.is_active(5):
                             else:
                                 try:
                                     os.rename(old_p, new_p)
+                                    st.session_state.pop(f"_mh_timer_state_{sess_choice}", None)
                                     st.session_state['current_mh_sess'] = new_n
                                     del st.session_state['mh_rename_mode']
                                     st.success(f"✅ Đã đổi tên thành `{new_n}`")
@@ -2445,22 +2566,28 @@ if tabs.is_active(5):
 
                 stitch_mh = st.checkbox("🧩 Tự động nối dải ảnh trước khi dịch", value=False, help="Nếu ảnh bị cắt ngắn, ghép chúng lại thành dải dài (Stitching) sẽ giúp AI đọc chuẩn xác không bị đứt câu.")
             
-                c1, c2 = st.columns([2, 1])
-                with c1:
-                    target_model = st.selectbox("🤖 AI Model (Truyện tranh):", 
-                                              [
-                                                  "gemini-3.8-flash",
-                                                  "gemini-3.6-flash",
-                                                  "gemini-3-flash-preview",
-                                                  "gemini-3.5-flash-lite",
-                                                  "gemini-3.1-flash-lite",
-                                              ], 
-                                              index=0, help="Ưu tiên các bản Flash đầy đủ (3.8 -> 3.6 -> 3-preview) để OCR/dịch chính xác; dùng Flash-Lite (3.5 -> 3.1) khi cần nhiều quota.")
-                with c2:
-                    process_btn = st.button("🚀 Bắt đầu Quét & Dịch", type="primary", use_container_width=True)
+                target_model = st.selectbox("🤖 AI Model (nếu dùng AI Quét & Dịch):", 
+                                          [
+                                              "gemini-3.8-flash",
+                                              "gemini-3.6-flash",
+                                              "gemini-3-flash-preview",
+                                              "gemini-3.5-flash-lite",
+                                              "gemini-3.1-flash-lite",
+                                          ], 
+                                          index=0, help="Ưu tiên các bản Flash đầy đủ (3.8 -> 3.6 -> 3-preview) để OCR/dịch chính xác; dùng Flash-Lite (3.5 -> 3.1) khi cần nhiều quota.")
+                c_act1, c_act2 = st.columns(2)
+                with c_act1:
+                    manual_create_btn = st.button("✍️ Tạo Chapter Tự Dịch (Không dùng AI)", use_container_width=True, help="Lưu ảnh vào chapter mới và mở trình biên tập để tự dịch & bấm giờ ngay")
+                with c_act2:
+                    process_btn = st.button("🚀 Bắt đầu AI Quét & Dịch", type="primary", use_container_width=True)
+
+                if (process_btn or manual_create_btn) and not uploaded_files and not drive_images_ready:
+                    st.warning("⚠️ Vui lòng tải lên ít nhất 1 ảnh (hoặc quét folder Drive) trước!")
+                elif process_btn and not client:
+                    st.warning("⚠️ Chưa cấu hình Gemini API Key! Bạn vẫn có thể dùng nút **✍️ Tạo Chapter Tự Dịch** bên cạnh.")
 
                 # --- TẢI ẢNH TỪ DRIVE NẾU CẦN ---
-                if process_btn and drive_images_ready and not uploaded_files:
+                if (process_btn or manual_create_btn) and drive_images_ready and not uploaded_files:
                     import PIL.Image as _PILImg
                     import io as _io
                     drive_img_list = st.session_state.get('mh_drive_images', [])
@@ -2482,7 +2609,7 @@ if tabs.is_active(5):
                         status_dl.update(label=f"✅ Đã tải xong!", state="complete")
                         st.session_state['_mh_drive_sourced'] = True
 
-                if process_btn and uploaded_files:
+                if (manual_create_btn or (process_btn and client)) and uploaded_files:
                     # target_model đã được lấy từ selectbox ở trên
                     log_action("Truyện Tranh", f"Ảnh: {len(uploaded_files)} | Session: {final_sess_name} | Model: {target_model}")
                     import PIL.Image
@@ -2569,6 +2696,18 @@ if tabs.is_active(5):
                             save_img = fo.img.convert('RGB') if fo.img.mode != 'RGB' else fo.img
                             save_img.save(save_path, format='JPEG', quality=90)
                 
+                    if manual_create_btn:
+                        _manual_script = "\n\n".join([f"📄 ẢNH: {fo.name}\n\n" for fo in files_to_process])
+                        save_file(os.path.join(sess_dir, "script.txt"), _manual_script)
+                        _td_manual = _mh_load_timer(sess_dir, final_sess_name)
+                        _td_manual["mode"] = "manual"
+                        _mh_save_timer(sess_dir, _td_manual)
+                        st.session_state['current_mh_sess'] = final_sess_name
+                        if 'mh_new_sess_def' in st.session_state:
+                            del st.session_state['mh_new_sess_def']
+                        st.toast(f"✅ Đã tạo chapter tự dịch `{final_sess_name}` ({len(files_to_process)} ảnh)!", icon="✍️")
+                        st.rerun()
+
                     glossary = load_file(PATHS['glossary'])
                     notes = load_file(PATHS['notes'])
                 
@@ -2669,8 +2808,12 @@ if tabs.is_active(5):
                                 save_file(os.path.join(sess_dir, "script.txt"), _build_script_text())
 
                     save_file(os.path.join(sess_dir, "script.txt"), _build_script_text())
+                    _ai_scan_elapsed = round(time.time() - t0, 1)
+                    _td_scan = _mh_load_timer(sess_dir, final_sess_name)
+                    _td_scan["ai_scan_seconds"] = round(float(_td_scan.get("ai_scan_seconds", 0.0) or 0.0) + _ai_scan_elapsed, 1)
+                    _mh_save_timer(sess_dir, _td_scan)
                     bar.progress(1.0, "✅ Hoàn tất tiến trình hiện tại!")
-                    status.update(label=f"✅ Kết thúc quá trình quét (Save Backup) trong {time.time()-t0:.0f}s", state="complete")
+                    status.update(label=f"✅ Kết thúc quá trình quét (Save Backup) trong {_ai_scan_elapsed:.0f}s", state="complete")
                 
                     st.balloons()
                     st.session_state['current_mh_sess'] = final_sess_name
@@ -2781,6 +2924,130 @@ if tabs.is_active(5):
                         st.session_state[f'_mh_refreshed_{sess_choice}'] = True
                         st.rerun()
 
+                # --- BỘ ĐẾM THỜI GIAN DỊCH CHAPTER (LIVE STOPWATCH) ---
+                _t_data = _mh_load_timer(sess_dir, sess_choice)
+                _t_key = f"_mh_timer_state_{sess_choice}"
+                if _t_key not in st.session_state:
+                    st.session_state[_t_key] = {
+                        "base_seconds": float(_t_data.get("manual_seconds", 0.0) or 0.0),
+                        "start_ts": time.time(),
+                        "is_running": False,  # Mặc định chờ người dùng bấm Bắt đầu dịch, không tự đếm khi mới mở xem
+                    }
+                _t_state = st.session_state[_t_key]
+                _ai_sec = float(_t_data.get("ai_scan_seconds", 0.0) or 0.0)
+                _is_done_ch = bool(_t_data.get("is_completed", False))
+                if _is_done_ch and _t_state["is_running"]:
+                    _t_state["is_running"] = False
+                _cur_manual_sec = _t_state["base_seconds"] + (
+                    max(0.0, time.time() - _t_state["start_ts"]) if _t_state["is_running"] else 0.0
+                )
+
+                def _flush_mh_timer(mark_completed=None, keep_running=None):
+                    _now_ts = time.time()
+                    _elapsed = _t_state["base_seconds"] + (
+                        max(0.0, _now_ts - _t_state["start_ts"]) if _t_state["is_running"] else 0.0
+                    )
+                    _t_state["base_seconds"] = _elapsed
+                    _t_state["start_ts"] = _now_ts
+                    if keep_running is not None:
+                        _t_state["is_running"] = keep_running
+                    _td = _mh_load_timer(sess_dir, sess_choice)
+                    _td["manual_seconds"] = round(_elapsed, 1)
+                    if mark_completed is not None:
+                        _td["is_completed"] = mark_completed
+                    _mh_save_timer(sess_dir, _td)
+                    return _elapsed, _td
+
+                with st.container(border=True):
+                    _status_text = "Đang đếm" if _t_state["is_running"] else ("Đã chốt chap" if _is_done_ch else ("Tạm dừng" if _cur_manual_sec > 0 else "Chờ bắt đầu"))
+                    _dot_color = "#10b981" if _t_state["is_running"] else ("#0d9488" if _is_done_ch else "#f59e0b")
+                    _ai_badge_txt = f"AI quét: {_mh_fmt_duration(_ai_sec)}" if _ai_sec > 0 else "AI quét: 0s"
+                    _timer_dom_id = f"mh_sw_{abs(hash(sess_choice))}"
+                    components.html(
+                        f"""
+                        <style>
+                            html, body {{ margin:0; padding:0; overflow:hidden; background:transparent; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; }}
+                            .sw-bar {{
+                                display:flex; align-items:center; justify-content:space-between; gap:16px;
+                                height:44px; padding:0 14px; border-radius:8px; box-sizing:border-box;
+                                border:1px solid #e2e8f0; background:#f8fafc; color:#1f2328; white-space:nowrap;
+                            }}
+                            .sw-left {{ display:flex; align-items:center; gap:8px; font-size:13px; font-weight:500; }}
+                            .sw-dot {{ width:9px; height:9px; border-radius:50%; background:{_dot_color}; display:inline-block; flex-shrink:0; }}
+                            .sw-time {{ font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace; font-size:18px; font-weight:700; color:#0f172a; letter-spacing:0.5px; }}
+                            .sw-meta {{ font-size:13px; color:#475569; white-space:nowrap; }}
+                        </style>
+                        <div class="sw-bar">
+                            <div class="sw-left">
+                                <span class="sw-dot"></span>
+                                <span>⏱️ Thời gian dịch ({_status_text}):</span>
+                                <span id="{_timer_dom_id}" class="sw-time">{_mh_fmt_clock(_cur_manual_sec)}</span>
+                            </div>
+                            <div class="sw-meta">{_ai_badge_txt} &nbsp;|&nbsp; Tổng chap: <strong id="{_timer_dom_id}_tot">{_mh_fmt_clock(_cur_manual_sec + _ai_sec)}</strong></div>
+                        </div>
+                        <script>
+                        (function() {{
+                            let sec = {int(_cur_manual_sec)};
+                            const aiSec = {int(_ai_sec)};
+                            const running = {"true" if _t_state["is_running"] else "false"};
+                            const el = document.getElementById("{_timer_dom_id}");
+                            const elTot = document.getElementById("{_timer_dom_id}_tot");
+                            function fmt(t) {{
+                                const h = Math.floor(t / 3600);
+                                const m = Math.floor((t % 3600) / 60);
+                                const s = t % 60;
+                                return String(h).padStart(2,'0') + ':' + String(m).padStart(2,'0') + ':' + String(s).padStart(2,'0');
+                            }}
+                            if (running) {{
+                                setInterval(() => {{
+                                    sec += 1;
+                                    if (el) el.textContent = fmt(sec);
+                                    if (elTot) elTot.textContent = fmt(sec + aiSec);
+                                }}, 1000);
+                            }}
+                        }})();
+                        </script>
+                        """,
+                        height=46,
+                    )
+                    if _is_done_ch:
+                        _tc_info, _tc_reopen = st.columns([2, 1])
+                        with _tc_info:
+                            st.caption("🔒 Chapter này đã chốt thời gian hoàn thành. Bấm **🔓 Mở lại** nếu muốn tiếp tục biên tập & tính giờ.")
+                        with _tc_reopen:
+                            if st.button("🔓 Mở lại", key=f"mh_sw_reopen_{sess_choice}", use_container_width=True, help="Mở khóa để tiếp tục tính giờ biên tập cho chap này"):
+                                _flush_mh_timer(mark_completed=False, keep_running=True)
+                                st.rerun()
+                    else:
+                        _tc_pause, _tc_done, _tc_reset = st.columns(3)
+                        with _tc_pause:
+                            if _t_state["is_running"]:
+                                if st.button("⏸️ Tạm dừng", key=f"mh_sw_pause_{sess_choice}", use_container_width=True):
+                                    _flush_mh_timer(keep_running=False)
+                                    st.rerun()
+                            else:
+                                _start_lbl = "▶️ Tiếp tục" if _cur_manual_sec > 0 else "▶️ Bắt đầu dịch"
+                                if st.button(_start_lbl, key=f"mh_sw_resume_{sess_choice}", type="primary", use_container_width=True):
+                                    _t_state["start_ts"] = time.time()
+                                    _t_state["is_running"] = True
+                                    st.rerun()
+                        with _tc_done:
+                            if st.button("✅ Chốt chap", key=f"mh_sw_done_{sess_choice}", use_container_width=True, help="Lưu thời gian và đánh dấu đã hoàn thành chap này để đưa vào thống kê TB/chap"):
+                                _el, _td_done = _flush_mh_timer(mark_completed=True, keep_running=False)
+                                _tot_s = _el + float(_td_done.get("ai_scan_seconds", 0.0) or 0.0)
+                                st.toast(f"🏁 Đã chốt chap `{sess_choice}` — Tổng thời gian: {_mh_fmt_duration(_tot_s)}", icon="✅")
+                                st.rerun()
+                        with _tc_reset:
+                            if st.button("🔄 Đặt lại", key=f"mh_sw_reset_{sess_choice}", use_container_width=True, help="Đặt lại bộ đếm biên tập về 0"):
+                                _t_state["base_seconds"] = 0.0
+                                _t_state["start_ts"] = time.time()
+                                _t_state["is_running"] = False
+                                _td_r = _mh_load_timer(sess_dir, sess_choice)
+                                _td_r["manual_seconds"] = 0.0
+                                _td_r["is_completed"] = False
+                                _mh_save_timer(sess_dir, _td_r)
+                                st.rerun()
+
                 # Danh sách ảnh: Ưu tiên đọc từ script.txt (bảo toàn trên Git), kết hợp với ảnh cục bộ trên đĩa
                 script_img_names = list(parsed_data.keys())
                 disk_imgs = sorted(os.listdir(sess_img_dir)) if os.path.exists(sess_img_dir) else []
@@ -2815,11 +3082,12 @@ if tabs.is_active(5):
                             st.success(f"✅ Đã lưu {len(uploaded_patch_imgs)} ảnh vào thư mục `{sess_choice}/images`!")
                             st.rerun()
 
-                # Tính năng: Dịch lại các ảnh lỗi
+                # Tính năng: Dịch lại các ảnh lỗi (không báo lỗi giả cho chap tự dịch thủ công khi ô dịch còn trống)
+                _is_manual_mode = _t_data.get("mode") == "manual"
                 failed_imgs = []
                 for img_name in saved_imgs:
                     text = parsed_data.get(img_name, "").strip()
-                    if "[LỖI" in text or text == "":
+                    if "[LỖI" in text or (not _is_manual_mode and text == ""):
                         failed_imgs.append(img_name)
                     
                 if failed_imgs and saved_imgs:
@@ -2827,6 +3095,9 @@ if tabs.is_active(5):
                     if available_failed:
                         st.warning(f"⚠️ Phát hiện {len(failed_imgs)} ảnh bị lỗi trong quá trình dịch ({len(available_failed)} ảnh có sẵn file gốc để quét lại).")
                         if st.button("🔄 Dịch lại các ảnh bị lỗi", type="primary", use_container_width=True):
+                            if not client:
+                                st.warning("⚠️ Cấu hình Gemini API Key trước khi dùng AI dịch lại ảnh lỗi.")
+                                st.stop()
                             import PIL.Image
                             glossary = load_file(PATHS['glossary'])
                             notes = load_file(PATHS['notes'])
@@ -2939,6 +3210,7 @@ if tabs.is_active(5):
 
                     if save_clicked:
                         save_file(sess_script_path, reconstructed_script)
+                        _flush_mh_timer()
                         st.session_state[f'_mh_saved_{sess_choice}'] = True
                         st.rerun()
 
@@ -3047,6 +3319,7 @@ if tabs.is_active(5):
                     with c_raw_save:
                         if st.button("💾 Lưu thay đổi", type="primary", key="mh_raw_save", use_container_width=True):
                             save_file(sess_script_path, mh_raw_edit)
+                            _flush_mh_timer()
                             st.success("✅ Đã lưu kịch bản!")
                             st.rerun()
                     with c_raw_copy:
@@ -5282,17 +5555,105 @@ if tabs.is_active(11):
             st.warning("⚠️ Cấu hình API Key trong `.env` trước.")
             st.stop()
 
-        st.markdown("""
-        <div style='margin-bottom:0.75rem;'>
-          <h2 style='margin:0;color:#2D2A26;font-family:"Merriweather",Georgia,serif;font-size:1.55rem;font-weight:700;'>Thư Viện & Studio Dịch Thuật</h2>
-          <p style='margin:0.2rem 0 0;color:#6E675F;font-size:0.88rem;'>
-            AI dịch tiểu thuyết — Ghi nhớ dài hạn · Human-in-the-loop · Nhất quán xuyên suốt
-          </p>
-        </div>
-        """, unsafe_allow_html=True)
+        NA_VIEWS = [
+            "📁 Projects",
+            "📖 Đọc Truyện",
+            "📥 Import Chapter",
+            "🔬 Analyze",
+            "❓ Clarifications",
+            "🌐 Translate",
+            "📝 Tóm Tắt Truyện",
+            "🧠 Memory",
+        ]
+        active_view = st.session_state.get("na_active_view", NA_VIEWS[0])
+        if active_view not in NA_VIEWS:
+            active_view = NA_VIEWS[0]
+            st.session_state["na_active_view"] = active_view
 
-        na_sub = st.tabs(["📁 Projects", "📥 Import Chapter", "🔬 Analyze",
-                          "❓ Clarifications", "🌐 Translate", "📝 Tóm Tắt Truyện", "🧠 Memory"])
+        is_focus_reader = bool(
+            active_view == "📖 Đọc Truyện"
+            and st.session_state.get("na_reader_focus_mode", False)
+        )
+
+        if st.session_state.pop("na_scroll_to_top", False):
+            import streamlit.components.v1 as _na_components
+            _na_scroll_ts = int(time.time() * 1000)
+            _na_components.html(
+                f"""<script>
+                (function() {{
+                    const _ts = {_na_scroll_ts};
+                    try {{
+                        const doc = window.parent.document;
+                        const targets = [
+                            window.parent,
+                            doc.documentElement,
+                            doc.body,
+                            doc.querySelector('[data-testid="stMain"]'),
+                            doc.querySelector('section.main'),
+                            doc.querySelector('.main'),
+                            doc.querySelector('[data-testid="stAppViewContainer"]')
+                        ];
+                        const doScroll = () => {{
+                            targets.forEach(el => {{
+                                if (!el) return;
+                                try {{
+                                    if (typeof el.scrollTo === 'function') el.scrollTo({{ top: 0, behavior: 'instant' }});
+                                    if ('scrollTop' in el) el.scrollTop = 0;
+                                }} catch(e) {{}}
+                            }});
+                        }};
+                        doScroll();
+                        setTimeout(doScroll, 60);
+                        setTimeout(doScroll, 180);
+                    }} catch(e) {{}}
+                }})();
+                </script>""",
+                height=0,
+            )
+
+        if is_focus_reader:
+            _f_proj = st.session_state.get("na_project", "")
+            _f_cfg = na_load_config(_f_proj) if _f_proj else {}
+            _f_title = html_lib.escape(_f_cfg.get("title", _f_proj or "Chưa chọn truyện"))
+            _fc1, _fc2, _fc3 = st.columns([1.25, 3.3, 1.45], vertical_alignment="center")
+            with _fc1:
+                if st.button("← Về Kệ Sách", key="na_focus_back_shelf", use_container_width=True):
+                    st.session_state["na_reader_focus_mode"] = False
+                    st.session_state["na_active_view"] = NA_VIEWS[0]
+                    st.session_state["na_scroll_to_top"] = True
+                    st.rerun()
+            with _fc2:
+                st.markdown(
+                    f"<div style='text-align:center;font-family:\"Merriweather\",Georgia,serif;font-weight:700;font-size:1.05rem;color:#2D2A26;'>"
+                    f"📖 {_f_title}</div>",
+                    unsafe_allow_html=True,
+                )
+            with _fc3:
+                if st.button("⚙️ Hiện Menu Tab", key="na_focus_show_tabs", use_container_width=True):
+                    st.session_state["na_reader_focus_mode"] = False
+                    st.rerun()
+        else:
+            st.markdown("""
+            <div style='margin-bottom:0.75rem;'>
+              <h2 style='margin:0;color:#2D2A26;font-family:"Merriweather",Georgia,serif;font-size:1.55rem;font-weight:700;'>Thư Viện & Studio Dịch Thuật</h2>
+              <p style='margin:0.2rem 0 0;color:#6E675F;font-size:0.88rem;'>
+                AI dịch tiểu thuyết — Ghi nhớ dài hạn · Human-in-the-loop · Nhất quán xuyên suốt
+              </p>
+            </div>
+            """, unsafe_allow_html=True)
+            _na_nav_cols = st.columns(len(NA_VIEWS))
+            for _idx_v, _v_name in enumerate(NA_VIEWS):
+                with _na_nav_cols[_idx_v]:
+                    _is_cur_v = (active_view == _v_name)
+                    if st.button(
+                        _v_name,
+                        key=f"na_top_nav_{_idx_v}",
+                        type="primary" if _is_cur_v else "secondary",
+                        use_container_width=True,
+                    ):
+                        st.session_state["na_active_view"] = _v_name
+                        st.session_state["na_reader_focus_mode"] = False
+                        st.rerun()
 
         # ── Helper: project selector (persistent) ──
         all_projects = na_list_projects()
@@ -5302,7 +5663,7 @@ if tabs.is_active(11):
             _na_proj_default = _na_proj_opts.index(st.session_state['na_project'])
 
         # ===================== SUB-TAB 0: PROJECTS (NOVEL LIBRARY HUB) =====================
-        with na_sub[0]:
+        if active_view == NA_VIEWS[0]:
             st.markdown("""
             <div style='display:flex;justify-content:space-between;align-items:center;margin-bottom:0.8rem;'>
               <div>
@@ -5362,6 +5723,36 @@ if tabs.is_active(11):
               </div>
             </div>
             """, unsafe_allow_html=True)
+
+            # --- CONTINUE READING QUICK BAR (1-CLICK INTO FOCUS READER) ---
+            _na_readable = [p for p in all_summaries if p['n_translated'] > 0]
+            if _na_readable:
+                _cont_p = next((p for p in _na_readable if p['slug'] == curr_act), _na_readable[0])
+                try:
+                    from novel_reader_helper import na_list_translated_chapters as _na_list_tr_ch
+                except ImportError:
+                    from scripts.novel_reader_helper import na_list_translated_chapters as _na_list_tr_ch
+                _cont_chs = _na_list_tr_ch(_cont_p['slug'])
+                _cont_ch = st.session_state.get(f"na_active_ch_{_cont_p['slug']}")
+                if _cont_ch not in _cont_chs and _cont_chs:
+                    _cont_ch = _cont_chs[0]
+                _cr1, _cr2 = st.columns([3.8, 1.2], vertical_alignment="center")
+                with _cr1:
+                    st.markdown(
+                        f"<div style='background:#FCFBF7;border:1px solid rgba(13,148,136,0.28);border-left:4px solid #0D9488;"
+                        f"border-radius:10px;padding:0.6rem 0.95rem;font-size:0.86rem;color:#2D2A26;margin-bottom:0.6rem;'>"
+                        f"📖 <strong>Đọc tiếp nhanh:</strong> {html_lib.escape(_cont_p['title'])} "
+                        f"<span style='color:#6E675F;'>· {html_lib.escape(_cont_ch or '')} ({_cont_p['n_translated']} chương đã dịch)</span>"
+                        f"</div>",
+                        unsafe_allow_html=True,
+                    )
+                with _cr2:
+                    if st.button("📖 Đọc tiếp →", key="na_btn_continue_read", type="primary", use_container_width=True):
+                        st.session_state["na_project"] = _cont_p["slug"]
+                        st.session_state["na_active_view"] = NA_VIEWS[1]
+                        st.session_state["na_reader_focus_mode"] = True
+                        st.session_state["na_scroll_to_top"] = True
+                        st.rerun()
 
             # --- EXPANDER TẠO PROJECT MỚI ---
             with st.expander("➕ Tạo Project Tiểu Thuyết Mới (Nhấn để mở form)", expanded=False):
@@ -5655,7 +6046,7 @@ if tabs.is_active(11):
                     st.dataframe(_pd.DataFrame(table_rows), use_container_width=True, hide_index=True)
                     
                     # Quick select / action
-                    col_ts1, col_ts_va, col_ts2, col_ts3 = st.columns([3, 1.2, 1.2, 1])
+                    col_ts1, col_ts_read, col_ts_va, col_ts2, col_ts3 = st.columns([2.6, 1.1, 1.1, 1.2, 1.0])
                     with col_ts1:
                         if cur_lib_tab == 'completed':
                             lbl_tb = "Chọn dự án để đọc lại / khôi phục:"
@@ -5667,6 +6058,15 @@ if tabs.is_active(11):
                         sel_tb_proj = st.selectbox(lbl_tb, [p['slug'] for p in filtered], 
                                                    format_func=lambda s: next((p['title'] for p in filtered if p['slug'] == s), s),
                                                    key="na_tb_quick_sel")
+                    with col_ts_read:
+                        sel_tb_obj = next((x for x in filtered if x['slug'] == sel_tb_proj), None)
+                        can_read_tb = bool(sel_tb_obj and sel_tb_obj.get('n_translated', 0) > 0)
+                        if st.button("📖 Đọc Ngay", key="na_btn_read_tb_proj", type="primary" if can_read_tb else "secondary", disabled=not can_read_tb, use_container_width=True):
+                            st.session_state['na_project'] = sel_tb_proj
+                            st.session_state['na_active_view'] = NA_VIEWS[1]
+                            st.session_state['na_reader_focus_mode'] = True
+                            st.session_state['na_scroll_to_top'] = True
+                            st.rerun()
                     with col_ts_va:
                         if st.button("📖 Đọc Văn Án", key="na_btn_view_va_tb_proj", help="Mở popup đọc toàn bộ văn án giới thiệu của truyện đang chọn", use_container_width=True):
                             sel_p_obj = next((x for x in filtered if x['slug'] == sel_tb_proj), None)
@@ -5860,11 +6260,21 @@ if tabs.is_active(11):
                                                 st.rerun()
 
                                     else:
-                                        # Active Projects: Row 1 (Mở, Văn Án) + Row 2 (Tác giả, Đọc Xong, Drop, Xóa) + Row 3 (EPUB full-width)
-                                        c_top1, c_top_va = st.columns([1, 1])
+                                        # Active Projects: Row 1 (Đọc, Mở, Văn Án) + Row 2 (Tác giả, Đọc Xong, Drop, Xóa) + Row 3 (EPUB full-width)
+                                        c_top_read, c_top1, c_top_va = st.columns([1, 1, 1])
+                                        with c_top_read:
+                                            if p['n_translated'] > 0:
+                                                if st.button("📖 Đọc", key=f"na_read_grid_{p['slug']}", type="primary", use_container_width=True):
+                                                    st.session_state['na_project'] = p['slug']
+                                                    st.session_state['na_active_view'] = NA_VIEWS[1]
+                                                    st.session_state['na_reader_focus_mode'] = True
+                                                    st.session_state['na_scroll_to_top'] = True
+                                                    st.rerun()
+                                            else:
+                                                st.button("📖 Đọc", key=f"na_read_dis_{p['slug']}", disabled=True, help="Chưa có chương đã dịch để đọc", use_container_width=True)
                                         with c_top1:
                                             if not is_active:
-                                                if st.button("✅ Mở", key=f"na_open_grid_{p['slug']}", type="primary", use_container_width=True):
+                                                if st.button("✅ Mở", key=f"na_open_grid_{p['slug']}", type="secondary", use_container_width=True):
                                                     st.session_state['na_project'] = p['slug']
                                                     st.rerun()
                                             else:
@@ -5992,6 +6402,34 @@ if tabs.is_active(11):
                             st.success("✅ Đã cập nhật thông tin và văn án thành công!")
                             st.rerun()
 
+        # ===================== SUB-TAB: ĐỌC TRUYỆN (FOCUS READER & 1:1 DIFF) =====================
+        if active_view == NA_VIEWS[1]:
+            _all_projs_inc = na_list_projects(include_dropped=True, include_completed=True)
+            _cur_r_proj = st.session_state.get("na_project")
+            if _cur_r_proj not in _all_projs_inc:
+                if _all_projs_inc:
+                    _sel_r = st.selectbox(
+                        "Chọn tiểu thuyết để đọc:",
+                        _all_projs_inc,
+                        format_func=lambda s: na_load_config(s).get("title", s),
+                        key="na_reader_pick_proj",
+                    )
+                    if st.button("📖 Mở Chế Độ Đọc", key="na_reader_open_picked", type="primary"):
+                        st.session_state["na_project"] = _sel_r
+                        st.session_state["na_reader_focus_mode"] = True
+                        st.session_state["na_scroll_to_top"] = True
+                        st.rerun()
+                else:
+                    st.warning("⚠️ Chưa có dự án tiểu thuyết nào. Hãy tạo hoặc chọn project ở tab **📁 Projects** trước.")
+            else:
+                try:
+                    from novel_reader_helper import render_novel_reader_view
+                except ImportError:
+                    from scripts.novel_reader_helper import render_novel_reader_view
+                _r_cfg = na_load_config(_cur_r_proj)
+                _r_mem = na_load_memory(_cur_r_proj)
+                render_novel_reader_view(_cur_r_proj, _r_cfg, _r_mem)
+
         # ── Guard: require project selected for other tabs ──
         def _na_require_project():
             p = st.session_state.get('na_project')
@@ -6001,7 +6439,7 @@ if tabs.is_active(11):
             return p
 
         # ===================== SUB-TAB 1: IMPORT CHAPTER =====================
-        with na_sub[1]:
+        if active_view == NA_VIEWS[2]:
             st.markdown("### 📥 Import Chapter (Nhập / Crawl Truyện)")
             na_proj = _na_require_project()
             if na_proj:
@@ -6220,7 +6658,7 @@ if tabs.is_active(11):
                         st.markdown(f"- **{ch}** — {meta.get('title', ch)} | {meta.get('n_paragraphs',0)} đoạn | {meta.get('n_chunks',0)} chunks{badges}")
 
         # ===================== SUB-TAB 2: ANALYZE =====================
-        with na_sub[2]:
+        if active_view == NA_VIEWS[3]:
             st.markdown("### 🔬 Context Analyzer")
             st.caption("AI đọc toàn bộ chương để phát hiện nhân vật mới, thuật ngữ, xưng hô, tham chiếu mơ hồ — TRƯỚC khi dịch.")
             na_proj = _na_require_project()
@@ -6478,7 +6916,7 @@ if tabs.is_active(11):
                                 st.success(f"✅ Tất cả {len(ambiguous)} thuật ngữ đã có trong Memory hoặc confidence ≥ {threshold_pct}% — không cần hỏi.")
 
         # ===================== SUB-TAB 3: CLARIFICATIONS =====================
-        with na_sub[3]:
+        if active_view == NA_VIEWS[4]:
             st.markdown("### ❓ Clarification Center")
             na_proj = _na_require_project()
             if na_proj:
@@ -6890,7 +7328,7 @@ if tabs.is_active(11):
                                         st.markdown(f"- `{q.get('original','')}` → **{chosen_disp}**{prop_tag}")
 
         # ===================== SUB-TAB 4: TRANSLATE =====================
-        with na_sub[4]:
+        if active_view == NA_VIEWS[5]:
             st.markdown("### 🌐 Translation Engine")
             na_proj = _na_require_project()
             if na_proj:
@@ -7638,7 +8076,7 @@ if tabs.is_active(11):
                             render_epub_download_box(nd_fname, nd_bytes, nd_info, key_prefix="na_direct_epub")
 
         # ===================== SUB-TAB 5: NOVEL SUMMARIES =====================
-        with na_sub[5]:
+        if active_view == NA_VIEWS[6]:
             st.markdown("### 📝 Tóm Tắt Truyện & Cốt Truyện (Novel Summarizer)")
             st.caption(
                 "Quản lý bản tóm tắt cốt truyện tổng thể và diễn biến từng chương. "
@@ -7862,7 +8300,7 @@ if tabs.is_active(11):
                                 st.error(f"Lỗi đóng gói: {_ex}")
 
         # ===================== SUB-TAB 6: MEMORY =====================
-        with na_sub[6]:
+        if active_view == NA_VIEWS[7]:
             st.markdown("### 🧠 Novel Memory")
             na_proj = _na_require_project()
             if na_proj:

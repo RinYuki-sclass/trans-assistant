@@ -1,0 +1,42 @@
+{
+  "度蕴": {
+    "vi_name": "Độ Uẩn",
+    "role": "Công chính (Chủ công)",
+    "narration_pronoun": "anh",
+    "ability": "Tơ hồng (菟丝子) — giả danh cấp E",
+    "traits": "Mở đầu mất trí nhớ tỉnh dậy ở núi Đoạn Linh, bề ngoài ôn hòa yếu đuối, thực chất hung tàn và rất thích ăn đồ ngọt.",
+    "first_appearance": 1
+  },
+  "应长珩": {
+    "vi_name": "Ứng Trường Hành",
+    "role": "Thụ chính",
+    "narration_pronoun": "y",
+    "ability": "Cây đào (桃树)",
+    "traits": "Cool ngầu, ôn nhu, cường giả cấp cao từ bên ngoài tới Căn cứ Vu Thành.",
+    "first_appearance": 14
+  },
+  "劳初五": {
+    "vi_name": "Lao Sơ Ngũ",
+    "role": "Nhân vật phụ",
+    "narration_pronoun": "gã",
+    "ability": "Tốc độ cấp D",
+    "traits": "Kẻ cướp bị Độ Uẩn thu phục làm chân tích trữ đồ ngọt.",
+    "first_appearance": 10
+  },
+  "林乌期": {
+    "vi_name": "Lâm Ô Kỳ",
+    "role": "Nhân vật phụ",
+    "narration_pronoun": "anh ta",
+    "ability": "Trực giác cấp D",
+    "traits": "Đội trưởng đội thanh trừng Căn cứ Vu Thành.",
+    "first_appearance": 10
+  },
+  "袁山": {
+    "vi_name": "Viên Sơn",
+    "role": "Nhân vật phụ",
+    "narration_pronoun": "ông ta",
+    "ability": "Cường hóa thể chất",
+    "traits": "Tổng phụ trách trung tâm hành chính Căn cứ Vu Thành.",
+    "first_appearance": 10
+  }
+}

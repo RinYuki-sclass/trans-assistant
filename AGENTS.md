@@ -115,3 +115,9 @@ Tài liệu này xác định các quy tắc cốt lõi áp dụng cho AI Code A
       - **Lời thoại trực tiếp (`“...”`):** Nhân vật đối thoại được phép dùng trợ từ cuối câu tự nhiên theo khẩu ngữ và cá tính (nhưng tránh lặp máy móc câu nào cũng đệm *“rồi”* / *“thôi”*).
       - **Động từ thực nghĩa `“mất”`:** Giữ nguyên khi `“mất”` mang nghĩa thực (thất lạc, qua đời, tiêu biến, tốn kém — ví dụ: *“biến mất”*, *“mất tích”*, *“đánh mất cơ hội”*, *“mất ý thức”*), phân biệt rõ với hư từ cảm thán cuối câu (*“quên mất.”*, *“vỡ tan mất.”*).
 
+14. **Quy trình Khởi tạo Dự án Tiểu thuyết Khi Có Lệnh `init <tên truyện>` (Novel Init Workflow):**
+    - Khi người dùng nhắn **`init <tên truyện>`** (hoặc `init + <tên truyện>`), Agent **BẮT BUỘC** thực hiện tuần tự đầy đủ 3 bước theo đúng [.agents/rules/novel_init_workflow.md](file:///d:/Nhung/RIDI/trans-assistant/.agents/rules/novel_init_workflow.md):
+      1. **Thêm truyện vào `novel_projects/<slug>/`:** Khởi tạo cấu trúc chuẩn (`config.json`, `AGENTS.md`, `TOC.md`, `chapters_index.json`, `chapters/`, `memory/`), chuẩn hóa tên thuần Việt (Mục 10), thu thập văn án (Mục 11), ảnh bìa & trạng thái mặc định `"is_completed": false`, `"is_dropped": false` (Mục 12).
+      2. **Lấy hết Raw:** Thu thập toàn bộ chương raw vào `chapters/ch_xxx/source.md` và đồng bộ `chapters_count`, `chapters_index.json`, `TOC.md`.
+      3. **Lập Plan và Rules:** Đọc văn án + các chương đầu để lập quy chuẩn nhân vật/xưng hô/glossary vào `novel_projects/<slug>/AGENTS.md`, `.agents/rules/<slug>.md`, `memory/` và lập kế hoạch dịch thuật tại `novel_projects/<slug>/PLAN.md`. Sau khi hoàn tất 3 bước thì báo cáo gọn để chờ lệnh dịch.
+

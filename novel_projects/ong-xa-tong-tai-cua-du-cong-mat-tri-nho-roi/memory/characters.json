@@ -1,0 +1,39 @@
+{
+  "宋矜郁": {
+    "vi_name": "Tống Căng Úc",
+    "role": "Công chính (Chủ công)",
+    "narration_pronoun": "anh",
+    "age": "~30 (lớn hơn Trình Lẫm Châu 9 tuổi)",
+    "traits": "Tóc dài màu nâu lạnh ngang ngực, da trắng, họa sĩ / giảng viên thỉnh giảng tại Học viện Mỹ thuật Giang Thành, bề ngoài ôn hòa điềm tĩnh nhưng thực chất câu hệ (dụ công), rất biết cách nắm thóp Trình Lẫm Châu.",
+    "first_appearance": 1
+  },
+  "程凛洲": {
+    "vi_name": "Trình Lẫm Châu",
+    "role": "Thụ chính",
+    "narration_pronoun": "hắn",
+    "age": "~21-22 (kết hôn năm vừa tròn 20)",
+    "traits": "Tổng tài Tập đoàn Trình thị, niên hạ bá đạo, IQ 150, sau tai nạn xe ở nước R bị mất trí nhớ, mở đầu đòi ly hôn nhưng rất nhanh ghen tuông và bước vào con đường tự vả truy công.",
+    "first_appearance": 1
+  },
+  "宋成章": {
+    "vi_name": "Tống Thành Chương",
+    "role": "Phụ thân công",
+    "narration_pronoun": "ông",
+    "traits": "Quản lý cấp cao tại Tập đoàn Trình thị, người năm xưa cùng cha Trình định hôn ước.",
+    "first_appearance": 2
+  },
+  "宋嘉皓": {
+    "vi_name": "Tống Gia Hạo",
+    "role": "Nhân vật phụ",
+    "narration_pronoun": "cậu ta",
+    "traits": "Người nhà họ Tống.",
+    "first_appearance": null
+  },
+  "Free": {
+    "vi_name": "Free",
+    "role": "Thú cưng",
+    "narration_pronoun": "nó",
+    "traits": "Chú chó Alaska lông đỏ to lớn như sói do Tống Căng Úc nuôi.",
+    "first_appearance": 1
+  }
+}
