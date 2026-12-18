@@ -34,12 +34,14 @@
 - **Tháp Liệt Nhân (塔烈因 — Nguyên soái Alpha thụ):** Trong câu trần thuật ngôi 3 cố định dùng **`hắn`** (hoặc gọi tên `Tháp Liệt Nhân` / `Nguyên soái`).
 
 ### B. Ma trận Xưng hô Đối thoại (Thẩm Việt × Tháp Liệt Nhân)
+> 📌 **Quy tắc tuổi tác thân xác (Thụ lớn tuổi hơn Công):** Dù linh hồn Thẩm Việt là di cô thời tiền sử lớn tuổi hơn, nhưng thân xác Beta mà y đang chiếm nhỏ tuổi hơn Tháp Liệt Nhân. Vì vậy, khi bước vào giai đoạn thân mật/yêu đương trở đi, xưng hô thống nhất theo hướng **Thụ lớn tuổi hơn Công** (**Tháp Liệt Nhân: `anh` — Thẩm Việt: `em`**).
+
 | Giai đoạn | Mốc chương | Thẩm Việt (Công) | Tháp Liệt Nhân (Thụ) | Ngữ cảnh |
 | :--- | :--- | :--- | :--- | :--- |
 | **Giai đoạn 1: Giả Beta & Trị liệu** | Ch 001 – 019 | Xưng **`tôi`** – gọi **`ngài`** / **`Nguyên soái`** | Xưng **`tôi`** (hoặc **`ta`** khi áp chế) – gọi **`cậu`** / **`nhóc`** | Mới tỉnh dậy sau 10 vạn năm, giả Beta tinh thần lực thấp, chữa nội vực tinh thần cho Tháp Liệt Nhân. |
-| **Giai đoạn 2: Rớt áo giáp & Đăng ký kết hôn** | Ch 020 – 066 | Xưng **`tôi`** (khi dỗ dành/thân mật chuyển **`anh`**) – gọi **`em`** / **`Tháp Liệt Nhân`** | Xưng **`tôi`** – gọi **`cậu`** / **`Thẩm Việt`** | Thân phận Enigma bại lộ, Tháp Liệt Nhân từ đề phòng chuyển sang ỷ lại, dính người. |
-| **Giai đoạn 3: Đại hôn & Chiến trường** | Ch 067 – 096 | Xưng **`anh`** – gọi **`em`** / **`Tháp Liệt Nhân`** | Xưng **`em`** (hoặc **`tôi`** khi ngượng/làm nũng) – gọi **`anh`** / **`Thẩm Việt`** | Chính thức kết hôn, mang thai, cùng kề vai tác chiến bảo vệ Liên Bang. |
-| **Phiên ngoại giả tưởng (架空番外)** | Ch 097 – 103 | Giữ nguyên quy chuẩn **`y`** (trần thuật), đối thoại tùy bối cảnh phiên ngoại nhưng nhất quán **`anh` – `em`** khi đã thành đôi. | Giữ nguyên quy chuẩn **`hắn`** (trần thuật). | 7 chương phiên ngoại bối cảnh khác (Ch 097–103). |
+| **Giai đoạn 2: Rớt áo giáp & Đăng ký kết hôn** | Ch 020 – 066 | Xưng **`tôi`** – gọi **`anh`** / **`Tháp Liệt Nhân`** *(sau khi đăng ký kết hôn/xác định tình cảm chuyển cố định sang **`em`** – **`anh`**)* | Xưng **`tôi`** – gọi **`cậu`** / **`Thẩm Việt`** *(sau khi đăng ký kết hôn/xác định tình cảm chuyển cố định sang **`anh`** – **`em`**)* | Thân phận Enigma bại lộ, Tháp Liệt Nhân từ đề phòng chuyển sang ỷ lại, dính người. |
+| **Giai đoạn 3: Đại hôn & Chiến trường** | Ch 067 – 096 | Xưng **`em`** – gọi **`anh`** / **`Tháp Liệt Nhân`** | Xưng **`anh`** – gọi **`em`** / **`Thẩm Việt`** | Chính thức kết hôn, mang thai, cùng kề vai tác chiến bảo vệ Liên Bang. |
+| **Phiên ngoại giả tưởng (架空番外)** | Ch 097 – 103 | Giữ nguyên quy chuẩn **`y`** (trần thuật), đối thoại nhất quán xưng **`em`** – gọi **`anh`** khi đã thành đôi. | Giữ nguyên quy chuẩn **`hắn`** (trần thuật), đối thoại nhất quán xưng **`anh`** – gọi **`em`** khi đã thành đôi. | 7 chương phiên ngoại bối cảnh khác (Ch 097–103). |
 
 ### C. Quy tắc Cặp xưng hô Đối thoại phụ & Xung đột
 - Trong bối cảnh tinh tế hiện đại/quân đội, nếu nhân vật phản diện hoặc đối thủ dùng khẩu ngữ thô lỗ xưng **`tao`**, bắt buộc gọi đối phương là **`mày`** (cấm lai tạp `tao - anh/cậu/ngươi`).

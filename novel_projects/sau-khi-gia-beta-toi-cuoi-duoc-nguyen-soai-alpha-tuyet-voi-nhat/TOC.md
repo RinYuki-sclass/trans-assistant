@@ -1,7 +1,7 @@
 # Mục Lục Tiểu Thuyết: Sau Khi Giả Beta, Tôi Cưới Được Nguyên Soái Alpha Tuyệt Vời Nhất
 
 > **Tác giả:** Lục Giác Tuyết (六角雪 — 《装Beta后我迎娶了顶A元帅》)
-> **Tiến độ dịch:** 20/103 Chương (19.4%)
+> **Tiến độ dịch:** 40/103 Chương (38.8%)
 
 ---
 
@@ -25,26 +25,26 @@
 - [Chương 18: Chương 18](chapters/ch_018/translation.md) - **Đã dịch**
 - [Chương 19: Chương 19](chapters/ch_019/translation.md) - **Đã dịch**
 - [Chương 20: Chương 20](chapters/ch_020/translation.md) - **Đã dịch**
-- [Chương 21: 第21章](chapters/ch_021/source.md) - **Chưa dịch**
-- [Chương 22: 第22章](chapters/ch_022/source.md) - **Chưa dịch**
-- [Chương 23: 第23章](chapters/ch_023/source.md) - **Chưa dịch**
-- [Chương 24: 第24章](chapters/ch_024/source.md) - **Chưa dịch**
-- [Chương 25: 第25章](chapters/ch_025/source.md) - **Chưa dịch**
-- [Chương 26: 第26章](chapters/ch_026/source.md) - **Chưa dịch**
-- [Chương 27: 第27章](chapters/ch_027/source.md) - **Chưa dịch**
-- [Chương 28: 第28章 （一更）](chapters/ch_028/source.md) - **Chưa dịch**
-- [Chương 29: 第29章](chapters/ch_029/source.md) - **Chưa dịch**
-- [Chương 30: 第30章 （二合一）](chapters/ch_030/source.md) - **Chưa dịch**
-- [Chương 31: 第31章](chapters/ch_031/source.md) - **Chưa dịch**
-- [Chương 32: 第32章](chapters/ch_032/source.md) - **Chưa dịch**
-- [Chương 33: 第33章 （剧情向）](chapters/ch_033/source.md) - **Chưa dịch**
-- [Chương 34: 第34章](chapters/ch_034/source.md) - **Chưa dịch**
-- [Chương 35: 第35章](chapters/ch_035/source.md) - **Chưa dịch**
-- [Chương 36: 第36章](chapters/ch_036/source.md) - **Chưa dịch**
-- [Chương 37: 第37章](chapters/ch_037/source.md) - **Chưa dịch**
-- [Chương 38: 第38章](chapters/ch_038/source.md) - **Chưa dịch**
-- [Chương 39: 第39章](chapters/ch_039/source.md) - **Chưa dịch**
-- [Chương 40: 第40章](chapters/ch_040/source.md) - **Chưa dịch**
+- [Chương 21: Chương 21](chapters/ch_021/translation.md) - **Đã dịch**
+- [Chương 22: Chương 22](chapters/ch_022/translation.md) - **Đã dịch**
+- [Chương 23: Chương 23](chapters/ch_023/translation.md) - **Đã dịch**
+- [Chương 24: Chương 24](chapters/ch_024/translation.md) - **Đã dịch**
+- [Chương 25: Chương 25](chapters/ch_025/translation.md) - **Đã dịch**
+- [Chương 26: Chương 26](chapters/ch_026/translation.md) - **Đã dịch**
+- [Chương 27: Chương 27](chapters/ch_027/translation.md) - **Đã dịch**
+- [Chương 28: Chương 28](chapters/ch_028/translation.md) - **Đã dịch**
+- [Chương 29: Chương 29](chapters/ch_029/translation.md) - **Đã dịch**
+- [Chương 30: Chương 30](chapters/ch_030/translation.md) - **Đã dịch**
+- [Chương 31: Chương 31](chapters/ch_031/translation.md) - **Đã dịch**
+- [Chương 32: Chương 32](chapters/ch_032/translation.md) - **Đã dịch**
+- [Chương 33: Chương 33](chapters/ch_033/translation.md) - **Đã dịch**
+- [Chương 34: Chương 34](chapters/ch_034/translation.md) - **Đã dịch**
+- [Chương 35: Chương 35](chapters/ch_035/translation.md) - **Đã dịch**
+- [Chương 36: Chương 36](chapters/ch_036/translation.md) - **Đã dịch**
+- [Chương 37: Chương 37](chapters/ch_037/translation.md) - **Đã dịch**
+- [Chương 38: Chương 38](chapters/ch_038/translation.md) - **Đã dịch**
+- [Chương 39: Chương 39](chapters/ch_039/translation.md) - **Đã dịch**
+- [Chương 40: Chương 40](chapters/ch_040/translation.md) - **Đã dịch**
 - [Chương 41: 第41章 （营养液过千加更）](chapters/ch_041/source.md) - **Chưa dịch**
 - [Chương 42: 第42章 （剧情向）](chapters/ch_042/source.md) - **Chưa dịch**
 - [Chương 43: 第43章](chapters/ch_043/source.md) - **Chưa dịch**
