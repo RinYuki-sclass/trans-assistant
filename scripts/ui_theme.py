@@ -834,9 +834,167 @@ def inject_editorial_theme():
             display: none !important;
         }
     }
+
+    /* Floating Jump-to-Top Button */
+    #wes-jump-to-top {
+        position: fixed;
+        right: 24px;
+        bottom: 24px;
+        z-index: 99999;
+        width: 42px;
+        height: 42px;
+        border-radius: 999px;
+        border: 1px solid rgba(13, 148, 136, 0.28);
+        background: rgba(252, 251, 247, 0.94);
+        color: var(--wes-teal, #0D9488);
+        box-shadow: 0 4px 14px rgba(45, 42, 38, 0.14), 0 1px 3px rgba(45, 42, 38, 0.08);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(10px);
+        transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease,
+                    background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease,
+                    box-shadow 0.18s ease;
+        padding: 0;
+        outline: none;
+    }
+    #wes-jump-to-top.is-visible {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+    #wes-jump-to-top:hover {
+        background: var(--wes-teal, #0D9488);
+        color: #FFFFFF;
+        border-color: var(--wes-teal, #0D9488);
+        box-shadow: 0 6px 18px rgba(13, 148, 136, 0.30);
+        transform: translateY(-2px);
+    }
+    #wes-jump-to-top:active {
+        transform: translateY(0) scale(0.96);
+    }
+    #wes-jump-to-top svg {
+        width: 19px;
+        height: 19px;
+        stroke: currentColor;
+        stroke-width: 2.2;
+        fill: none;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+    }
+    @media (max-width: 768px) {
+        #wes-jump-to-top {
+            right: 16px;
+            bottom: 18px;
+            width: 40px;
+            height: 40px;
+        }
+    }
 </style>
         """,
         unsafe_allow_html=True,
+    )
+    _inject_jump_to_top_button()
+
+
+def _inject_jump_to_top_button():
+    """Inject a floating bottom-right Jump-to-Top button into the parent Streamlit document."""
+    import streamlit.components.v1 as components
+
+    components.html(
+        """
+        <script>
+        (function() {
+            try {
+                // Hide the zero-height iframe wrapper so it causes no layout gap.
+                const frame = window.frameElement;
+                if (frame) {
+                    const container = frame.closest('[data-testid="stElementContainer"], .element-container');
+                    if (container) {
+                        container.style.display = 'none';
+                    }
+                }
+
+                const win = window.parent;
+                const doc = win.document;
+
+                const getScrollTargets = () => [
+                    win,
+                    doc.documentElement,
+                    doc.body,
+                    doc.querySelector('[data-testid="stMain"]'),
+                    doc.querySelector('section.main'),
+                    doc.querySelector('.main'),
+                    doc.querySelector('[data-testid="stAppViewContainer"]'),
+                ].filter(Boolean);
+
+                const getMaxScrollTop = () => {
+                    let maxTop = 0;
+                    getScrollTargets().forEach((el) => {
+                        const top = el === win ? (win.scrollY || win.pageYOffset || 0) : (el.scrollTop || 0);
+                        if (top > maxTop) maxTop = top;
+                    });
+                    return maxTop;
+                };
+
+                let btn = doc.getElementById('wes-jump-to-top');
+                if (!btn) {
+                    btn = doc.createElement('button');
+                    btn.id = 'wes-jump-to-top';
+                    btn.type = 'button';
+                    btn.title = 'Lên đầu trang';
+                    btn.setAttribute('aria-label', 'Lên đầu trang');
+                    btn.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>';
+                    btn.addEventListener('click', () => {
+                        getScrollTargets().forEach((el) => {
+                            try {
+                                if (typeof el.scrollTo === 'function') {
+                                    el.scrollTo({ top: 0, behavior: 'smooth' });
+                                }
+                            } catch (e) {}
+                        });
+                    });
+                    doc.body.appendChild(btn);
+                }
+
+                const toggleVisibility = () => {
+                    const targetBtn = doc.getElementById('wes-jump-to-top');
+                    if (!targetBtn) return;
+                    if (getMaxScrollTop() > 160) {
+                        targetBtn.classList.add('is-visible');
+                    } else {
+                        targetBtn.classList.remove('is-visible');
+                    }
+                };
+
+                // Use capture phase on document to catch scroll events from any Streamlit container,
+                // including dynamically mounted ones.
+                if (!win.__wesJumpTopCaptureBound) {
+                    win.__wesJumpTopCaptureBound = true;
+                    doc.addEventListener('scroll', toggleVisibility, { passive: true, capture: true });
+                    win.addEventListener('resize', toggleVisibility, { passive: true });
+                }
+
+                // Also keep direct listeners as backup on known scroll targets.
+                getScrollTargets().forEach((el) => {
+                    if (!el.__wesJumpTopListener) {
+                        el.__wesJumpTopListener = true;
+                        el.addEventListener('scroll', toggleVisibility, { passive: true });
+                    }
+                });
+
+                toggleVisibility();
+                setTimeout(toggleVisibility, 250);
+            } catch (e) {}
+        })();
+        </script>
+        """,
+        height=0,
     )
 
 
