@@ -70,5 +70,77 @@
     "status": "completed",
     "type": "translated_vi",
     "word_count": 108
+  },
+  {
+    "id": 9,
+    "chapter_dir": "ch_009",
+    "title": "Ngoại truyện 1: Trẻ con phải ngủ nhiều và ngủ sớm",
+    "kr_title": "외전 1. 어린이는 많이 자고 일찍 잔다",
+    "status": "completed",
+    "type": "translated_vi",
+    "word_count": 78
+  },
+  {
+    "id": 10,
+    "chapter_dir": "ch_010",
+    "title": "Ngoại truyện 2: Mối tương quan giữa mèo con và ma pháp sư",
+    "kr_title": "외전 2. 아기고양이와 마법사의 상관관계",
+    "status": "completed",
+    "type": "translated_vi",
+    "word_count": 81
+  },
+  {
+    "id": 11,
+    "chapter_dir": "ch_011",
+    "title": "Ngoại truyện 3: Đại chiến cuộn len tháng Tám",
+    "kr_title": "외전 3. 8월의 털실 대작전",
+    "status": "completed",
+    "type": "translated_vi",
+    "word_count": 278
+  },
+  {
+    "id": 12,
+    "chapter_dir": "ch_012",
+    "title": "Ngoại truyện 4: Khảo sát về tật xấu khi say rượu của tên bợm nhậu kia",
+    "kr_title": "외전 4. 그 주정뱅이의 주사에 관한 고찰",
+    "status": "completed",
+    "type": "translated_vi",
+    "word_count": 157
+  },
+  {
+    "id": 13,
+    "chapter_dir": "ch_013",
+    "title": "Ngoại truyện 5: Cách tận hưởng chuyến phiêu lưu tại khu nghỉ dưỡng",
+    "kr_title": "외전 5. 피서지에서 모험을 즐기는 법",
+    "status": "completed",
+    "type": "translated_vi",
+    "word_count": 544
+  },
+  {
+    "id": 14,
+    "chapter_dir": "ch_014",
+    "title": "Ngoại truyện 2 - Chương 1: Cách ngu xuẩn nhất để đối phó với một cuộc cãi vã của đôi vợ chồng",
+    "kr_title": "외전 1. 부부 싸움에 대처하는 가장 멍청한 방법",
+    "status": "completed",
+    "type": "translated_vi",
+    "word_count": 300
+  },
+  {
+    "id": 15,
+    "chapter_dir": "ch_015",
+    "title": "Ngoại truyện 2 - Chương 2: Kết luận hoàn hảo của một cuốn nhật ký quan sát",
+    "kr_title": "외전 2. 어느 관찰 일지의 완벽한 결론",
+    "status": "completed",
+    "type": "translated_vi",
+    "word_count": 237
+  },
+  {
+    "id": 16,
+    "chapter_dir": "ch_016",
+    "title": "Ngoại truyện 2 - Chương 3: Một ngày đặc biệt, một ký ức bình thường",
+    "kr_title": "외전 3. 특별한 하루, 보통의 추억",
+    "status": "completed",
+    "type": "translated_vi",
+    "word_count": 454
   }
 ]

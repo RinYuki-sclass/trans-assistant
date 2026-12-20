@@ -31,6 +31,7 @@ RIN_NAV_CLUSTERS = [
         "XUẤT BẢN & TIỆN ÍCH",
         [
             ("Audio Converter", "🎧 Audio Converter", "audio"),
+            ("Ridi Decryptor", "🔓 Ridi Decryptor", "ridi_decrypt"),
             ("Ghép Song Ngữ", "🔀 Ghép Xen Kẽ Song Ngữ", "merger"),
             ("Xóa Raw", "🧹 Xóa Raw", "clean_raw"),
         ],
@@ -72,6 +73,7 @@ _WES_SIDEBAR_SVGS = {
     "guide": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.85' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='12' r='10'/><path d='M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3'/><path d='M12 17h.01'/></svg>",
     "deadline": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.85' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='12' r='10'/><polyline points='12 6 12 12 16 14'/></svg>",
     "drive": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.85' stroke-linecap='round' stroke-linejoin='round'><path d='M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242'/><path d='M12 12v9'/><path d='m16 16-4-4-4 4'/></svg>",
+    "ridi_decrypt": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.85' stroke-linecap='round' stroke-linejoin='round'><rect width='18' height='11' x='3' y='11' rx='2' ry='2'/><path d='M7 11V7a5 5 0 0 1 9.9-1'/></svg>",
 }
 
 

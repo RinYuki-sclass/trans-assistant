@@ -1,7 +1,7 @@
 # Mục Lục Tiểu Thuyết: Sau Khi Giả Beta, Tôi Cưới Được Nguyên Soái Alpha Tuyệt Vời Nhất
 
 > **Tác giả:** Lục Giác Tuyết (六角雪 — 《装Beta后我迎娶了顶A元帅》)
-> **Tiến độ dịch:** 40/103 Chương (38.8%)
+> **Tiến độ dịch:** 100/103 Chương (97.1%)
 
 ---
 
@@ -45,66 +45,66 @@
 - [Chương 38: Chương 38](chapters/ch_038/translation.md) - **Đã dịch**
 - [Chương 39: Chương 39](chapters/ch_039/translation.md) - **Đã dịch**
 - [Chương 40: Chương 40](chapters/ch_040/translation.md) - **Đã dịch**
-- [Chương 41: 第41章 （营养液过千加更）](chapters/ch_041/source.md) - **Chưa dịch**
-- [Chương 42: 第42章 （剧情向）](chapters/ch_042/source.md) - **Chưa dịch**
-- [Chương 43: 第43章](chapters/ch_043/source.md) - **Chưa dịch**
-- [Chương 44: 第44章](chapters/ch_044/source.md) - **Chưa dịch**
-- [Chương 45: 第45章 （评论过千加更）](chapters/ch_045/source.md) - **Chưa dịch**
-- [Chương 46: 第46章](chapters/ch_046/source.md) - **Chưa dịch**
-- [Chương 47: 第47章](chapters/ch_047/source.md) - **Chưa dịch**
-- [Chương 48: 第48章](chapters/ch_048/source.md) - **Chưa dịch**
-- [Chương 49: 第49章](chapters/ch_049/source.md) - **Chưa dịch**
-- [Chương 50: 第50章](chapters/ch_050/source.md) - **Chưa dịch**
-- [Chương 51: 第51章](chapters/ch_051/source.md) - **Chưa dịch**
-- [Chương 52: 第52章](chapters/ch_052/source.md) - **Chưa dịch**
-- [Chương 53: 第53章](chapters/ch_053/source.md) - **Chưa dịch**
-- [Chương 54: 第54章](chapters/ch_054/source.md) - **Chưa dịch**
-- [Chương 55: 第55章](chapters/ch_055/source.md) - **Chưa dịch**
-- [Chương 56: 第56章](chapters/ch_056/source.md) - **Chưa dịch**
-- [Chương 57: 第57章](chapters/ch_057/source.md) - **Chưa dịch**
-- [Chương 58: 第58章](chapters/ch_058/source.md) - **Chưa dịch**
-- [Chương 59: 第59章](chapters/ch_059/source.md) - **Chưa dịch**
-- [Chương 60: 第60章](chapters/ch_060/source.md) - **Chưa dịch**
-- [Chương 61: 第61章](chapters/ch_061/source.md) - **Chưa dịch**
-- [Chương 62: 第62章](chapters/ch_062/source.md) - **Chưa dịch**
-- [Chương 63: 第63章](chapters/ch_063/source.md) - **Chưa dịch**
-- [Chương 64: 第64章](chapters/ch_064/source.md) - **Chưa dịch**
-- [Chương 65: 第65章](chapters/ch_065/source.md) - **Chưa dịch**
-- [Chương 66: 第66章](chapters/ch_066/source.md) - **Chưa dịch**
-- [Chương 67: 第67章](chapters/ch_067/source.md) - **Chưa dịch**
-- [Chương 68: 第68章](chapters/ch_068/source.md) - **Chưa dịch**
-- [Chương 69: 第69章](chapters/ch_069/source.md) - **Chưa dịch**
-- [Chương 70: 第70章](chapters/ch_070/source.md) - **Chưa dịch**
-- [Chương 71: 第71章](chapters/ch_071/source.md) - **Chưa dịch**
-- [Chương 72: 第72章](chapters/ch_072/source.md) - **Chưa dịch**
-- [Chương 73: 第73章](chapters/ch_073/source.md) - **Chưa dịch**
-- [Chương 74: 第74章](chapters/ch_074/source.md) - **Chưa dịch**
-- [Chương 75: 第75章](chapters/ch_075/source.md) - **Chưa dịch**
-- [Chương 76: 第76章](chapters/ch_076/source.md) - **Chưa dịch**
-- [Chương 77: 第77章](chapters/ch_077/source.md) - **Chưa dịch**
-- [Chương 78: 第78章](chapters/ch_078/source.md) - **Chưa dịch**
-- [Chương 79: 第79章](chapters/ch_079/source.md) - **Chưa dịch**
-- [Chương 80: 第80章](chapters/ch_080/source.md) - **Chưa dịch**
-- [Chương 81: 第81章](chapters/ch_081/source.md) - **Chưa dịch**
-- [Chương 82: 第82章](chapters/ch_082/source.md) - **Chưa dịch**
-- [Chương 83: 第83章](chapters/ch_083/source.md) - **Chưa dịch**
-- [Chương 84: 第84章](chapters/ch_084/source.md) - **Chưa dịch**
-- [Chương 85: 第85章](chapters/ch_085/source.md) - **Chưa dịch**
-- [Chương 86: 第86章](chapters/ch_086/source.md) - **Chưa dịch**
-- [Chương 87: 第87章](chapters/ch_087/source.md) - **Chưa dịch**
-- [Chương 88: 第88章 （二合一）](chapters/ch_088/source.md) - **Chưa dịch**
-- [Chương 89: 第89章](chapters/ch_089/source.md) - **Chưa dịch**
-- [Chương 90: 第90章](chapters/ch_090/source.md) - **Chưa dịch**
-- [Chương 91: 第91章 （二合一）](chapters/ch_091/source.md) - **Chưa dịch**
-- [Chương 92: 第92章](chapters/ch_092/source.md) - **Chưa dịch**
-- [Chương 93: 第93章](chapters/ch_093/source.md) - **Chưa dịch**
-- [Chương 94: 第94章](chapters/ch_094/source.md) - **Chưa dịch**
-- [Chương 95: 第95章](chapters/ch_095/source.md) - **Chưa dịch**
-- [Chương 96: 第96章 大结局](chapters/ch_096/source.md) - **Chưa dịch**
-- [Chương 97: 第97章 架空番外（作者个人喜好，慎买）](chapters/ch_097/source.md) - **Chưa dịch**
-- [Chương 98: 第98章](chapters/ch_098/source.md) - **Chưa dịch**
-- [Chương 99: 第99章 架空番外（三）](chapters/ch_099/source.md) - **Chưa dịch**
-- [Chương 100: 第100章 架空番外（四）](chapters/ch_100/source.md) - **Chưa dịch**
+- [Chương 41: Chương 41](chapters/ch_041/translation.md) - **Đã dịch**
+- [Chương 42: Chương 42](chapters/ch_042/translation.md) - **Đã dịch**
+- [Chương 43: Chương 43](chapters/ch_043/translation.md) - **Đã dịch**
+- [Chương 44: Chương 44](chapters/ch_044/translation.md) - **Đã dịch**
+- [Chương 45: Chương 45](chapters/ch_045/translation.md) - **Đã dịch**
+- [Chương 46: Chương 46](chapters/ch_046/translation.md) - **Đã dịch**
+- [Chương 47: Chương 47](chapters/ch_047/translation.md) - **Đã dịch**
+- [Chương 48: Chương 48](chapters/ch_048/translation.md) - **Đã dịch**
+- [Chương 49: Chương 49](chapters/ch_049/translation.md) - **Đã dịch**
+- [Chương 50: Chương 50](chapters/ch_050/translation.md) - **Đã dịch**
+- [Chương 51: Chương 51](chapters/ch_051/translation.md) - **Đã dịch**
+- [Chương 52: Chương 52](chapters/ch_052/translation.md) - **Đã dịch**
+- [Chương 53: Chương 53](chapters/ch_053/translation.md) - **Đã dịch**
+- [Chương 54: Chương 54](chapters/ch_054/translation.md) - **Đã dịch**
+- [Chương 55: Chương 55](chapters/ch_055/translation.md) - **Đã dịch**
+- [Chương 56: Chương 56](chapters/ch_056/translation.md) - **Đã dịch**
+- [Chương 57: Chương 57](chapters/ch_057/translation.md) - **Đã dịch**
+- [Chương 58: Chương 58](chapters/ch_058/translation.md) - **Đã dịch**
+- [Chương 59: Chương 59](chapters/ch_059/translation.md) - **Đã dịch**
+- [Chương 60: Chương 60](chapters/ch_060/translation.md) - **Đã dịch**
+- [Chương 61: Chương 61](chapters/ch_061/translation.md) - **Đã dịch**
+- [Chương 62: Chương 62](chapters/ch_062/translation.md) - **Đã dịch**
+- [Chương 63: Chương 63](chapters/ch_063/translation.md) - **Đã dịch**
+- [Chương 64: Chương 64](chapters/ch_064/translation.md) - **Đã dịch**
+- [Chương 65: Chương 65](chapters/ch_065/translation.md) - **Đã dịch**
+- [Chương 66: Chương 66](chapters/ch_066/translation.md) - **Đã dịch**
+- [Chương 67: Chương 67](chapters/ch_067/translation.md) - **Đã dịch**
+- [Chương 68: Chương 68](chapters/ch_068/translation.md) - **Đã dịch**
+- [Chương 69: Chương 69](chapters/ch_069/translation.md) - **Đã dịch**
+- [Chương 70: Chương 70](chapters/ch_070/translation.md) - **Đã dịch**
+- [Chương 71: Chương 71](chapters/ch_071/translation.md) - **Đã dịch**
+- [Chương 72: Chương 72](chapters/ch_072/translation.md) - **Đã dịch**
+- [Chương 73: Chương 73](chapters/ch_073/translation.md) - **Đã dịch**
+- [Chương 74: Chương 74](chapters/ch_074/translation.md) - **Đã dịch**
+- [Chương 75: Chương 75](chapters/ch_075/translation.md) - **Đã dịch**
+- [Chương 76: Chương 76](chapters/ch_076/translation.md) - **Đã dịch**
+- [Chương 77: Chương 77](chapters/ch_077/translation.md) - **Đã dịch**
+- [Chương 78: Chương 78](chapters/ch_078/translation.md) - **Đã dịch**
+- [Chương 79: Chương 79](chapters/ch_079/translation.md) - **Đã dịch**
+- [Chương 80: Chương 80](chapters/ch_080/translation.md) - **Đã dịch**
+- [Chương 81: Chương 81](chapters/ch_081/translation.md) - **Đã dịch**
+- [Chương 82: Chương 82](chapters/ch_082/translation.md) - **Đã dịch**
+- [Chương 83: Chương 83](chapters/ch_083/translation.md) - **Đã dịch**
+- [Chương 84: Chương 84](chapters/ch_084/translation.md) - **Đã dịch**
+- [Chương 85: Chương 85](chapters/ch_085/translation.md) - **Đã dịch**
+- [Chương 86: Chương 86](chapters/ch_086/translation.md) - **Đã dịch**
+- [Chương 87: Chương 87](chapters/ch_087/translation.md) - **Đã dịch**
+- [Chương 88: Chương 88](chapters/ch_088/translation.md) - **Đã dịch**
+- [Chương 89: Chương 89](chapters/ch_089/translation.md) - **Đã dịch**
+- [Chương 90: Chương 90](chapters/ch_090/translation.md) - **Đã dịch**
+- [Chương 91: Chương 91](chapters/ch_091/translation.md) - **Đã dịch**
+- [Chương 92: Chương 92](chapters/ch_092/translation.md) - **Đã dịch**
+- [Chương 93: Chương 93](chapters/ch_093/translation.md) - **Đã dịch**
+- [Chương 94: Chương 94](chapters/ch_094/translation.md) - **Đã dịch**
+- [Chương 95: Chương 95](chapters/ch_095/translation.md) - **Đã dịch**
+- [Chương 96: Chương 96](chapters/ch_096/translation.md) - **Đã dịch**
+- [Chương 97: Chương 97](chapters/ch_097/translation.md) - **Đã dịch**
+- [Chương 98: Chương 98](chapters/ch_098/translation.md) - **Đã dịch**
+- [Chương 99: Chương 99](chapters/ch_099/translation.md) - **Đã dịch**
+- [Chương 100: Chương 100](chapters/ch_100/translation.md) - **Đã dịch**
 - [Chương 101: 第101章 架空番外（五）](chapters/ch_101/source.md) - **Chưa dịch**
 - [Chương 102: 第102章 架空番外（六）](chapters/ch_102/source.md) - **Chưa dịch**
 - [Chương 103: 第103章 架空番外（完）](chapters/ch_103/source.md) - **Chưa dịch**

@@ -259,17 +259,18 @@ function main() {
                         } catch (eNorm) {}
                     }
 
-                    // Cập nhật màu văn bản cơ bản
+                    // Đảm bảo layer không bị kẹt blend mode lạ (vd: Hard Mix / Difference khi canh chữ)
+                    try {
+                        if (targetLyr.blendMode !== BlendMode.NORMAL) {
+                            targetLyr.blendMode = BlendMode.NORMAL;
+                        }
+                    } catch (eBlend) {}
+
+                    // Cập nhật màu văn bản cơ bản (ép cả layer lẫn character range để tránh override cũ)
                     if (targetLyr.kind === LayerKind.TEXT && styleInfo.fill) {
-                        try {
-                            var tColor = new SolidColor();
-                            var fillHex = (styleInfo.fill.is_gradient ? styleInfo.fill.top_hex : styleInfo.fill.solid_hex) || "#000000";
-                            var rgbVal = hexToRGB(fillHex);
-                            tColor.rgb.red = rgbVal.red;
-                            tColor.rgb.green = rgbVal.green;
-                            tColor.rgb.blue = rgbVal.blue;
-                            targetLyr.textItem.color = tColor;
-                        } catch (e) {}
+                        var fillHex = (styleInfo.fill.is_gradient ? styleInfo.fill.top_hex : styleInfo.fill.solid_hex) || "#000000";
+                        var rgbVal = hexToRGB(fillHex);
+                        setTextLayerColor(targetLyr, rgbVal);
                     }
 
                     // Áp dụng đầy đủ VFX Layer Style (Gradient, Stroke, Outer Glow, Drop Shadow)
@@ -327,7 +328,14 @@ function main() {
             try { doc.selection.deselect(); } catch (eDesel) {}
         } catch (ePrev) {}
 
-        alert("Tuyệt vời (F7)! Đã phân tích ComicText AI và áp style chính xác cho " + successCount + " Text Layer!\n(Đã tự động lưu ảnh preview vào debug_previews để kiểm tra kết quả trực tiếp).");
+        var blendWarning = "";
+        try {
+            if (group1 && group1.typename === "LayerSet" && group1.blendMode !== BlendMode.PASSTHROUGH && group1.blendMode !== BlendMode.NORMAL) {
+                blendWarning = "\n\n⚠️ LƯU Ý: Thư mục '" + group1.name + "' đang ở Blend Mode '" + group1.blendMode + "' (gây sai màu / ẩn chữ trên nền trắng). Hãy chuyển về 'Pass Through' hoặc 'Normal'!";
+            }
+        } catch (eWarn) {}
+
+        alert("Tuyệt vời (F7)! Đã phân tích ComicText AI và áp style chính xác cho " + successCount + " Text Layer!\n(Đã tự động lưu ảnh preview vào debug_previews để kiểm tra kết quả trực tiếp)." + blendWarning);
 
     } catch (e) {
         if (!visibilityRestored && (hiddenLayers.length > 0 || rawAncestors.length > 0)) {
@@ -630,15 +638,56 @@ function itemsToJSONString(items) {
     return '[' + parts.join(',') + ']';
 }
 
+function setTextLayerColor(layer, rgbVal) {
+    try {
+        var tColor = new SolidColor();
+        tColor.rgb.red = rgbVal.red;
+        tColor.rgb.green = rgbVal.green;
+        tColor.rgb.blue = rgbVal.blue;
+        layer.textItem.color = tColor;
+    } catch (e) {}
+
+    // Ép màu cho toàn bộ textStyleRange bằng Action Manager (xử lý triệt để layer có mixed character styles)
+    try {
+        var textLen = (layer.textItem && layer.textItem.contents) ? layer.textItem.contents.length : 0;
+        if (textLen > 0) {
+            var s2t = function (s) { return stringIDToTypeID(s); };
+            var desc = new ActionDescriptor();
+            var ref = new ActionReference();
+            ref.putProperty(s2t("property"), s2t("textStyle"));
+            ref.putEnumerated(s2t("textLayer"), s2t("ordinal"), s2t("targetEnum"));
+            desc.putReference(s2t("null"), ref);
+
+            var styleDesc = new ActionDescriptor();
+            var colorDesc = new ActionDescriptor();
+            colorDesc.putDouble(s2t("red"), rgbVal.red);
+            colorDesc.putDouble(s2t("green"), rgbVal.green);
+            colorDesc.putDouble(s2t("blue"), rgbVal.blue);
+            styleDesc.putObject(s2t("color"), s2t("RGBColor"), colorDesc);
+            desc.putObject(s2t("to"), s2t("textStyle"), styleDesc);
+            executeAction(s2t("set"), desc, DialogModes.NO);
+        }
+    } catch (eAM) {}
+}
+
 function clearLayerStyle() {
     var s2t = function (s) { return stringIDToTypeID(s); };
     try {
         var desc = new ActionDescriptor();
         var ref = new ActionReference();
+        ref.putProperty(s2t("property"), s2t("layerEffects"));
         ref.putEnumerated(s2t("layer"), s2t("ordinal"), s2t("targetEnum"));
         desc.putReference(s2t("null"), ref);
-        executeAction(s2t("disableLayerStyle"), desc, DialogModes.NO);
-    } catch (e) {}
+        executeAction(s2t("delete"), desc, DialogModes.NO);
+    } catch (e) {
+        try {
+            var desc2 = new ActionDescriptor();
+            var ref2 = new ActionReference();
+            ref2.putEnumerated(s2t("layer"), s2t("ordinal"), s2t("targetEnum"));
+            desc2.putReference(s2t("null"), ref2);
+            executeAction(s2t("disableLayerStyle"), desc2, DialogModes.NO);
+        } catch (e2) {}
+    }
 }
 
 function applyExactVFXStyle(data) {

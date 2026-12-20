@@ -1303,6 +1303,7 @@ if is_rin_mode:
         "🎨 Truyện Tranh",
         "✂️ Cắt Ảnh",
         "🎧 Audio Converter",
+        "🔓 Ridi Decryptor",
         "📋 Reformat Script",
         "🌐 Đăng WordPress",
         "🔀 Ghép Xen Kẽ Song Ngữ",
@@ -1329,7 +1330,8 @@ if is_rin_mode:
         16: "🔀 Ghép Xen Kẽ Song Ngữ",
         17: "📤 Nộp File Lên Drive",
         18: "🧹 Xóa Raw",
-        19: "💰 Monetize Novel"
+        19: "💰 Monetize Novel",
+        20: "🔓 Ridi Decryptor"
     }
 else:
     MENU_ITEMS = [
@@ -13200,6 +13202,15 @@ if tabs.is_active(19):
         except ImportError:
             from scripts.monetize_helper import render_monetize_novel_hub
         render_monetize_novel_hub()
+
+# =================== TAB 20: RIDI DECRYPTOR ===================
+if tabs.is_active(20):
+    with tabs[20]:
+        try:
+            from ridi_decrypt_helper import render_ridi_decryptor_hub
+        except ImportError:
+            from scripts.ridi_decrypt_helper import render_ridi_decryptor_hub
+        render_ridi_decryptor_hub()
 
 
 
