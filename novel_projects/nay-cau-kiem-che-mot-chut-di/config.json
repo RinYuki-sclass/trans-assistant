@@ -1,0 +1,34 @@
+{
+  "title": "Này! Cậu Kiềm Chế Một Chút Đi!",
+  "chinese_title": "喂！你克制一点啊！",
+  "author": "Lục Giác Tuyết (六角雪)",
+  "description": "Đam mỹ, Chủ công, EABO, Tinh tế, Cường cường, Cứu rỗi, Tình hữu độc chung, Niên hạ, Ngọt sủng, 1v1, HE.\n\nTừ bất nội hao Niên hạ Enigma Công (Thẩm Kế) × Biến thái Mỹ Cường Thảm Phản diện Thụ (Thánh Lộ).\n\nTừ khi sinh ra, con ác ma trong cơ thể Thẩm Kế liên tục bào mòn tinh lực và tuổi thọ của cậu. Để tránh chết yểu, năm mười tám tuổi Thẩm Kế xuyên ngược về thời đại Ca Nhã định giết chết đối phương để thay đổi vận mệnh.\n\nLần đầu xuyên qua, cậu chạm trán ngay sự kiện nhà thờ khét tiếng trong lịch sử. Dưới sự vây quanh của các sứ đồ, ác ma tai nhọn ngồi trên ngai vàng thuần kim của Giáo hoàng; sợi tơ tinh thần của Thẩm Kế xuyên qua tòa tháp cao, cắt nát mái tóc dài của Thánh Lộ. Khi mái tóc đứt lìa, đôi mắt Thánh Lộ bừng lên ánh đỏ, gương mặt lạnh lẽo lộ ra vẻ kinh ngạc xen lẫn đau thương, giọng khẽ run: “Thật sự muốn giết ta sao? Đừng mà, bảo bối……” rồi nở nụ cười biến thái chưa từng có.\n\nLần thứ hai, cánh tay Thánh Lộ bị đạn tinh thần lực của Thẩm Kế sượt qua, máu tươi đầm đìa. Thánh Lộ lại run rẩy đầy mê đắm: “A…… to quá…… Thẩm Kế……”\nThẩm Kế nhìn viên đạn tinh thần lực trong tay, rơi vào trầm mặc. Tên này rốt cuộc sướng kiểu gì vậy?",
+  "slug": "nay-cau-kiem-che-mot-chut-di",
+  "source_lang": "Chinese",
+  "target_lang": "Vietnamese",
+  "genre": [
+    "Đam mỹ",
+    "Chủ công",
+    "EABO",
+    "Tinh tế",
+    "Cường cường",
+    "Cứu rỗi",
+    "Niên hạ",
+    "Ngọt sủng",
+    "1v1",
+    "HE"
+  ],
+  "raw_links": {
+    "jjwxc": "https://www.jjwxc.net/onebook.php?novelid=8252846",
+    "52shuku": "https://www.52shuku.net/jiakong/01_b/bjZpf.html",
+    "xbanxia": "https://www.xbanxia.cc/books/379408.html"
+  },
+  "style_guide": "Chủ công, EABO tinh tế, niên hạ, cường cường cứu rỗi.\n1. Định dạng \\n\\n giữa các đoạn.\n2. Lời thoại “...”.\n3. Trần thuật: Công chính (Thẩm Kế) cố định dùng 'cậu', Phản diện Thụ (Thánh Lộ) cố định dùng 'hắn'.",
+  "confidence_threshold": 0.8,
+  "chunk_size": 10,
+  "created_at": "2026-12-21T12:00:00+07:00",
+  "chapters_count": 52,
+  "is_completed": false,
+  "is_dropped": false,
+  "pov_tag": "Chủ công"
+}

@@ -375,7 +375,7 @@ Ta vừa chạm trán với một thứ khá thú vị.
 
 [Sigma]
 KR: 고작 C급인데 저 노련함이라니. 무엇보다… 그 눈빛, 왜 실망한 거지? 내게 무엇을 기대했길래…
-Chỉ là cấp C mà lại có sự lão luyện đó. Hơn hết… ánh mắt đó, tại sao lại thất vọng chứ? Rốt cuộc hắn đã kỳ vọng điều gì ở ta…
+Chỉ là cấp C mà lại lão luyện đến thế. Hơn nữa… Ánh mắt đó, sao lại thất vọng? Hắn kỳ vọng điều gì ở ta…
 
 
 📄 ẢNH: 10.jpg
@@ -386,11 +386,11 @@ Hự
 
 [Han Yoojin - Độc thoại]
 KR: 다짜고짜 배를 걷어차냐, 성현제 이 망할 자식…!
-Tự nhiên lại đá vào bụng mình, cái tên Sung Hyunjae khốn kiếp này…!
+Tự nhiên đá vào bụng mình, tên Sung Hyunjae khốn kiếp…!
 
 [Han Yoojin - Độc thoại]
 KR: 내가 아는 성현제 놈은 아닌 것 같지만…
-Dù có vẻ không phải tên Sung Hyunjae mà mình biết…
+Dù hắn có vẻ không phải gã Sung Hyunjae mà mình biết…
 
 [Han Yoojin - Độc thoại]
 KR: 굳이 따지자면 성현제보다 좀 더 존재감이 옅고 훨씬 메마르고 지루하다 못해 무감정해 보이는…
@@ -398,7 +398,7 @@ Nếu phải so sánh thì hắn có sự hiện diện mờ nhạt hơn Sung Hy
 
 [Han Yoojin]
 KR: 대체 뭐가 어떻게 된 거야? 버그 난 거 아냐?
-Rốt cuộc chuyện gì đang xảy ra vậy? Không phải bị lỗi đấy chứ?
+Rốt cuộc chuyện gì đang xảy ra vậy? Không phải là bug đấy chứ?
 
 [Côn đồ 1]
 KR: 야, 이게 웬 횡재야?
@@ -414,15 +414,15 @@ Là thức tỉnh giả chưa đăng ký à? Nếu không muốn chết thì ngo
 
 [Côn đồ 2]
 KR: 대장!! 미, 미친…!
-Đại ca!! Đi, điên rồi…!
+Đại ca!! Đ-điên rồi…!
 
 [Han Yoojin]
 KR: 평소엔 안 이러는데, 내가 이 동네 초행이라.
-Bình thường tôi không làm thế này đâu, tại tôi mới đến khu này lần đầu.
+Bình thường ta không làm thế này đâu, vì ta mới đến khu này lần đầu.
 
 [Han Yoojin]
 KR: 죽기 싫으면 각인이 뭔지부터 친절하고 자세하게 설명 좀?
-Nếu không muốn chết thì giải thích tử tế và chi tiết cho tôi biết khắc ấn là cái gì đi?
+Không muốn chết thì giải thích tử tế và chi tiết cho ta biết khắc ấn là cái gì đi?
 
 [Han Yoojin - Độc thoại]
 KR: 먼저 이 세계에 대해 정보부터 모아야겠어.
