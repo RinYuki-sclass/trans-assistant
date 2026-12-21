@@ -3506,7 +3506,7 @@ if tabs.is_active(8):
     with tabs[8]:
         render_editorial_page_header(
             "✂️ Cắt Ảnh Dạng Strip",
-            "Tải ảnh manhwa dài lên và click trực tiếp vào ảnh để đánh dấu các đường cắt khung chuẩn xác.",
+            "Tải nhiều ảnh manhwa dài lên, chuyển trang mượt mà không nặng web và tự động giữ nguyên toàn bộ mốc cắt.",
             badge="● Web Cutter",
             badge_tone="teal",
         )
@@ -3523,159 +3523,286 @@ if tabs.is_active(8):
             st.caption(f"Chi tiết lỗi: `{_cutter_err}`")
         
         if _cutter_ok:
-            upl_img = st.file_uploader("🖼️ Chọn ảnh manhwa dài để cắt", type=["png", "jpg", "jpeg", "webp"], key="cutter_uploader")
-    
+            import hashlib
+            import io
+            import base64
+
+            # Khởi tạo các state bền vững (không bị reset khi chuyển trang hoặc đổi tab)
+            if 'cutter_files' not in st.session_state:
+                st.session_state['cutter_files'] = []
+            if 'cutter_points_map' not in st.session_state:
+                st.session_state['cutter_points_map'] = {}
+            if 'cutter_last_click_map' not in st.session_state:
+                st.session_state['cutter_last_click_map'] = {}
+            if 'cutter_widget_ver_map' not in st.session_state:
+                st.session_state['cutter_widget_ver_map'] = {}
+            if 'cutter_done_map' not in st.session_state:
+                st.session_state['cutter_done_map'] = {}
+            if 'cutter_page_idx' not in st.session_state:
+                st.session_state['cutter_page_idx'] = 0
+            if 'cutter_uploader_ver' not in st.session_state:
+                st.session_state['cutter_uploader_ver'] = 0
+
+            cutter_cache_dir = os.path.join(BASE_DIR, 'data', 'cache', 'cutter_uploads')
+            os.makedirs(cutter_cache_dir, exist_ok=True)
+
+            upl_imgs = st.file_uploader(
+                "🖼️ Chọn ảnh manhwa dài để cắt (hỗ trợ chọn nhiều ảnh cùng lúc)",
+                type=["png", "jpg", "jpeg", "webp"],
+                accept_multiple_files=True,
+                key=f"cutter_uploader_{st.session_state['cutter_uploader_ver']}"
+            )
+
+            # Lưu ảnh mới upload xuống disk cache & đăng ký vào cutter_files (tránh nặng RAM & mất state khi chuyển tab)
+            if upl_imgs:
+                existing_ids = {item['id'] for item in st.session_state['cutter_files']}
+                added_count = 0
+                for uf in upl_imgs:
+                    f_size = getattr(uf, 'size', 0)
+                    img_id = f"{uf.name}_{f_size}"
+                    safe_hash = hashlib.md5(img_id.encode('utf-8')).hexdigest()[:12]
+                    cache_path = os.path.join(cutter_cache_dir, f"{safe_hash}_{os.path.basename(uf.name)}")
+                    if not os.path.exists(cache_path):
+                        with open(cache_path, 'wb') as out_f:
+                            out_f.write(uf.getvalue())
+                    if img_id not in existing_ids:
+                        st.session_state['cutter_files'].append({
+                            'id': img_id,
+                            'name': uf.name,
+                            'size': f_size,
+                            'path': cache_path,
+                        })
+                        st.session_state['cutter_points_map'].setdefault(img_id, [])
+                        existing_ids.add(img_id)
+                        added_count += 1
+                if added_count > 0:
+                    st.toast(f"📥 Đã nạp thêm {added_count} ảnh vào danh sách cắt.")
+
+            def _cut_and_save_strip(file_item, cut_points):
+                """Cắt 1 ảnh từ đường dẫn disk gốc theo danh sách tọa độ Y và lưu ra output/."""
+                with PIL.Image.open(file_item['path']) as raw_img:
+                    original_img = raw_img.convert('RGB') if raw_img.mode != 'RGB' else raw_img.copy()
+                base_name, ext = os.path.splitext(file_item['name'])
+                out_dir = os.path.join(BASE_DIR, 'output', f"{base_name}_cut")
+                os.makedirs(out_dir, exist_ok=True)
+
+                w, h = original_img.size
+                pts = [0] + sorted(cut_points) + [h]
+                part_num = 1
+                for i in range(len(pts) - 1):
+                    y1, y2 = pts[i], pts[i + 1]
+                    if y2 <= y1:
+                        continue
+                    cropped = original_img.crop((0, y1, w, y2))
+                    out_path = os.path.join(out_dir, f"{base_name}_{part_num:03d}{ext}")
+                    if ext.lower() in ['.jpg', '.jpeg']:
+                        cropped.save(out_path, quality=100, subsampling=0)
+                    elif ext.lower() == '.webp':
+                        cropped.save(out_path, quality=100, lossless=True)
+                    else:
+                        cropped.save(out_path)
+                    part_num += 1
+                return part_num - 1, out_dir
+
         @st.fragment
-        def render_manhwa_cutter(uploaded_file):
-            if not uploaded_file:
+        def render_manhwa_cutter():
+            files_list = st.session_state.get('cutter_files', [])
+            if not files_list:
+                st.info("👆 Hãy tải lên một hoặc nhiều ảnh manhwa dài để bắt đầu đặt mốc cắt.")
                 return
-            
-            # State tracking points
-            img_id = f"{uploaded_file.name}_{getattr(uploaded_file, 'size', '')}"
-            if 'cut_points' not in st.session_state or st.session_state.get('last_upl_img_id') != img_id:
-                st.session_state['cut_points'] = []
-                st.session_state['last_upl_img_id'] = img_id
-                st.session_state['last_coord_click'] = None
-                st.session_state['cutter_widget_ver'] = st.session_state.get('cutter_widget_ver', 0) + 1
-            
-                # NÉN ẢNH VÀ RESIZE ĐỂ HIỂN THỊ (Giảm lag tối đa cho Web)
-                sys_img = PIL.Image.open(uploaded_file)
-                if sys_img.mode != 'RGB':
-                    sys_img = sys_img.convert('RGB')
-                
+
+            total_files = len(files_list)
+            try:
+                cur_idx = int(st.session_state.get('cutter_page_idx', 0))
+            except (TypeError, ValueError):
+                cur_idx = 0
+            cur_idx = max(0, min(cur_idx, total_files - 1))
+            st.session_state['cutter_page_idx'] = cur_idx
+
+            cur_item = files_list[cur_idx]
+            img_id = cur_item['id']
+
+            # --- THANH PAGINATION CHUYỂN ẢNH ---
+            p_prev, p_sel, p_next, p_del = st.columns([1.2, 4.5, 1.2, 1.3], gap="small")
+            with p_prev:
+                if st.button("⬅️ Ảnh trước", disabled=(cur_idx <= 0), use_container_width=True, key="cutter_prev_btn"):
+                    st.session_state['cutter_page_idx'] = cur_idx - 1
+                    st.rerun(scope="fragment")
+            with p_sel:
+                selected_idx = st.selectbox(
+                    "Chọn ảnh",
+                    options=list(range(total_files)),
+                    index=cur_idx,
+                    format_func=lambda i: f"[{i + 1}/{total_files}] {files_list[i]['name']}",
+                    label_visibility="collapsed",
+                    key=f"cutter_page_select_box_{cur_idx}",
+                )
+                if isinstance(selected_idx, int) and selected_idx != cur_idx:
+                    st.session_state['cutter_page_idx'] = selected_idx
+                    st.rerun(scope="fragment")
+            with p_next:
+                if st.button("Ảnh sau ➡️", disabled=(cur_idx >= total_files - 1), use_container_width=True, key="cutter_next_btn"):
+                    st.session_state['cutter_page_idx'] = cur_idx + 1
+                    st.rerun(scope="fragment")
+            with p_del:
+                if st.button("🗑️ Bỏ ảnh", use_container_width=True, key="cutter_remove_one_btn", help="Xóa ảnh đang xem khỏi danh sách"):
+                    removed = st.session_state['cutter_files'].pop(cur_idx)
+                    r_id = removed['id']
+                    st.session_state['cutter_points_map'].pop(r_id, None)
+                    st.session_state['cutter_last_click_map'].pop(r_id, None)
+                    st.session_state['cutter_widget_ver_map'].pop(r_id, None)
+                    st.session_state['cutter_done_map'].pop(r_id, None)
+                    if st.session_state.get('cutter_disp_cache_id') == r_id:
+                        st.session_state.pop('cutter_disp_cache_id', None)
+                        st.session_state.pop('cutter_disp_cache_img', None)
+                    try:
+                        if os.path.exists(removed['path']):
+                            os.remove(removed['path'])
+                    except OSError:
+                        pass
+                    new_idx = min(cur_idx, max(0, len(st.session_state['cutter_files']) - 1))
+                    st.session_state['cutter_page_idx'] = new_idx
+                    st.rerun(scope="fragment")
+
+            # Đảm bảo file trên disk vẫn tồn tại
+            if not os.path.exists(cur_item['path']):
+                st.error(f"⚠️ Không tìm thấy file tạm của `{cur_item['name']}`. Vui lòng tải lại ảnh.")
+                return
+
+            # LAZY LOAD: Chỉ nén & cache duy nhất ảnh của trang hiện tại (giữ RAM cực nhẹ)
+            if st.session_state.get('cutter_disp_cache_id') != img_id:
+                with PIL.Image.open(cur_item['path']) as raw_img:
+                    sys_img = raw_img.convert('RGB') if raw_img.mode != 'RGB' else raw_img.copy()
                 orig_w, orig_h = sys_img.size
-                st.session_state['orig_img_size'] = (orig_w, orig_h)
-            
                 max_display_width = 800
-                display_scale = 1.0
-                if orig_w > max_display_width:
-                    display_scale = max_display_width / orig_w
-            
-                # Lưu tỷ lệ để tính toán tọa độ cắt sau này
-                st.session_state['disp_scale'] = display_scale
-            
+                display_scale = max_display_width / orig_w if orig_w > max_display_width else 1.0
+
                 if display_scale < 1.0:
                     new_size = (int(orig_w * display_scale), int(orig_h * display_scale))
                     sys_img = sys_img.resize(new_size, PIL.Image.BILINEAR)
-                
-                import io
+
                 buf = io.BytesIO()
                 sys_img.save(buf, format="JPEG", quality=55, optimize=True)
                 buf.seek(0)
-                st.session_state['disp_img_cache'] = PIL.Image.open(buf)
-            
+                disp_loaded = PIL.Image.open(buf)
+                disp_loaded.load()
+
+                st.session_state['cutter_disp_cache_id'] = img_id
+                st.session_state['cutter_disp_cache_img'] = disp_loaded
+                st.session_state['cutter_disp_scale'] = display_scale
+                st.session_state['cutter_orig_size'] = (orig_w, orig_h)
+
+            cur_points = st.session_state['cutter_points_map'].setdefault(img_id, [])
+            cur_ver = st.session_state['cutter_widget_ver_map'].get(img_id, 0)
+
             c1, c2 = st.columns([2, 1])
-        
+
             with c2:
                 st.markdown('<div class="sticky-anchor"></div>', unsafe_allow_html=True)
                 st.markdown("### 🎛️ Bảng Điều Khiển")
-            
+                orig_w, orig_h = st.session_state.get('cutter_orig_size', (0, 0))
+                st.caption(f"📄 **{cur_item['name']}** ({orig_w}×{orig_h}px)")
+
                 cb1, cb2 = st.columns(2)
                 with cb1:
-                    if st.button("⏪ Hoàn tác", use_container_width=True):
-                        if st.session_state['cut_points']:
-                            st.session_state['cut_points'].pop()
-                            st.session_state['last_coord_click'] = None
-                            st.session_state['cutter_widget_ver'] = st.session_state.get('cutter_widget_ver', 0) + 1
+                    if st.button("⏪ Hoàn tác", use_container_width=True, key=f"cutter_undo_{img_id}"):
+                        if cur_points:
+                            cur_points.pop()
+                            st.session_state['cutter_last_click_map'][img_id] = None
+                            st.session_state['cutter_widget_ver_map'][img_id] = cur_ver + 1
                             st.rerun(scope="fragment")
                 with cb2:
-                    if st.button("🗑️ Xóa sạch", use_container_width=True):
-                        st.session_state['cut_points'] = []
-                        st.session_state['last_coord_click'] = None
-                        st.session_state['cutter_widget_ver'] = st.session_state.get('cutter_widget_ver', 0) + 1
+                    if st.button("🗑️ Xóa sạch", use_container_width=True, key=f"cutter_clear_{img_id}"):
+                        st.session_state['cutter_points_map'][img_id] = []
+                        st.session_state['cutter_last_click_map'][img_id] = None
+                        st.session_state['cutter_widget_ver_map'][img_id] = cur_ver + 1
                         st.rerun(scope="fragment")
-                    
-                st.write(f"📍 Đang có: **{len(st.session_state['cut_points'])} điểm cắt**")
-                # Hiển thị list vị trí cắt để User có cơ sở kiểm chứng
-                if st.session_state['cut_points']:
-                    st.code(", ".join([str(y) for y in st.session_state['cut_points']]))
-            
+
+                st.write(f"📍 Đang có: **{len(cur_points)} điểm cắt**")
+                if cur_points:
+                    st.code(", ".join([str(y) for y in cur_points]))
+
                 st.divider()
-                if st.button("✂️ XÁC NHẬN CẮT VÀ LƯU", type="primary", use_container_width=True):
-                    if not st.session_state['cut_points']:
-                        st.warning("⚠️ Bạn chưa click chọn điểm cắt nào trên ảnh!")
+                if st.button("✂️ CẮT & LƯU ẢNH NÀY", type="primary", use_container_width=True, key=f"cutter_exec_one_{img_id}"):
+                    if not cur_points:
+                        st.warning("⚠️ Bạn chưa click chọn điểm cắt nào trên ảnh này!")
                     else:
                         with st.spinner("⏳ Đang tải ảnh gốc và cắt các mảnh..."):
-                            # CHỈ LOAD ẢNH GỐC FULL ĐỘ PHÂN GIẢI KHI THỰC SỰ BẮT ĐẦU CẮT
-                            original_img = PIL.Image.open(uploaded_file)
-                            if original_img.mode != 'RGB':
-                                original_img = original_img.convert('RGB')
-                            
-                            base_name = os.path.splitext(uploaded_file.name)[0]
-                            ext = os.path.splitext(uploaded_file.name)[1]
-                        
-                            # Lưu trong output/<tên-ảnh>_cut
-                            out_dir = os.path.join(BASE_DIR, 'output', f"{base_name}_cut")
-                            os.makedirs(out_dir, exist_ok=True)
-                        
-                            w, h = original_img.size
-                            pts = [0] + sorted(st.session_state['cut_points']) + [h]
-                            part_num = 1
-                        
-                            for i in range(len(pts) - 1):
-                                y1, y2 = pts[i], pts[i+1]
-                                if y2 <= y1: continue
-                            
-                                box = (0, y1, w, y2)
-                                cropped = original_img.crop(box)
-                            
-                                out_path = os.path.join(out_dir, f"{base_name}_{part_num:03d}{ext}")
-                                if ext.lower() in ['.jpg', '.jpeg']:
-                                    cropped.save(out_path, quality=100, subsampling=0)
-                                elif ext.lower() in ['.webp']:
-                                    cropped.save(out_path, quality=100, lossless=True)
-                                else:
-                                    cropped.save(out_path)
-                                
-                                part_num += 1
-                            
-                            st.success(f"🎉 Thành công! Đã cắt thành **{part_num-1}** mảnh.")
-                            st.info(f"📂 Đã lưu tại thư mục nội bộ:\n`{out_dir}`")
+                            parts_cnt, out_dir = _cut_and_save_strip(cur_item, cur_points)
+                            st.session_state['cutter_done_map'][img_id] = {"parts": parts_cnt, "out_dir": out_dir}
+                            st.success(f"🎉 Thành công! Đã cắt thành **{parts_cnt}** mảnh.")
+                            st.info(f"📂 Đã lưu tại:\n`{out_dir}`")
+
+                ready_items = [
+                    it for it in files_list
+                    if len(st.session_state['cutter_points_map'].get(it['id'], [])) > 0
+                ]
+                if len(ready_items) > 1:
+                    if st.button(f"⚡ CẮT TẤT CẢ ({len(ready_items)} ảnh có mốc)", use_container_width=True, key="cutter_exec_all"):
+                        with st.spinner(f"⏳ Đang cắt hàng loạt {len(ready_items)} ảnh..."):
+                            total_parts = 0
+                            for it in ready_items:
+                                pts_it = st.session_state['cutter_points_map'].get(it['id'], [])
+                                parts_cnt, out_dir = _cut_and_save_strip(it, pts_it)
+                                st.session_state['cutter_done_map'][it['id']] = {"parts": parts_cnt, "out_dir": out_dir}
+                                total_parts += parts_cnt
+                            st.success(f"🎉 Hoàn tất! Đã cắt **{len(ready_items)}** ảnh thành tổng cộng **{total_parts}** mảnh.")
                             st.balloons()
-            
-                # Hiển thị list Preview các mảnh đã cắt nếu có
-                base_name_preview = os.path.splitext(uploaded_file.name)[0]
+
+                if st.button("🧹 Xóa toàn bộ danh sách ảnh", use_container_width=True, key="cutter_clear_all_files"):
+                    for it in st.session_state['cutter_files']:
+                        try:
+                            if os.path.exists(it['path']):
+                                os.remove(it['path'])
+                        except OSError:
+                            pass
+                    st.session_state['cutter_files'] = []
+                    st.session_state['cutter_points_map'] = {}
+                    st.session_state['cutter_last_click_map'] = {}
+                    st.session_state['cutter_widget_ver_map'] = {}
+                    st.session_state['cutter_done_map'] = {}
+                    st.session_state['cutter_page_idx'] = 0
+                    st.session_state.pop('cutter_disp_cache_id', None)
+                    st.session_state.pop('cutter_disp_cache_img', None)
+                    st.session_state['cutter_uploader_ver'] = st.session_state.get('cutter_uploader_ver', 0) + 1
+                    st.rerun()
+
+                # Hiển thị list Preview các mảnh đã cắt (lazy toggle để không làm nặng DOM)
+                base_name_preview = os.path.splitext(cur_item['name'])[0]
                 preview_dir = os.path.join(BASE_DIR, 'output', f"{base_name_preview}_cut")
                 if os.path.exists(preview_dir):
                     with st.expander("👁️ Xem trước các mảnh đã cắt"):
-                        files = sorted([f for f in os.listdir(preview_dir) if f.lower().endswith(('.png', '.jpg', '.jpeg', '.webp'))])
-                        for f in files:
-                            render_safe_image(os.path.join(preview_dir, f), caption=f)
-            
+                        if st.checkbox("Tải ảnh xem trước", value=False, key=f"cutter_prev_chk_{img_id}"):
+                            files = sorted([f for f in os.listdir(preview_dir) if f.lower().endswith(('.png', '.jpg', '.jpeg', '.webp'))])
+                            for f in files:
+                                render_safe_image(os.path.join(preview_dir, f), caption=f)
+
             with c1:
                 st.info("👈 Click trực tiếp lên ảnh để đặt mốc. Vạch mốc sẽ hiện ở thanh Thước bên trái.")
-            
-                disp_img = st.session_state['disp_img_cache']
-                scale = st.session_state.get('disp_scale', 1.0)
-            
-                # --- TỐI ƯU CỘT VỚI KÍCH THƯỚC CỐ ĐỊNH (FIXED PIXELS) ---
-                # Ép Ruler và Ảnh hiển thị đúng pixel gốc để không bao giờ bị lệch height
+
+                disp_img = st.session_state['cutter_disp_cache_img']
+                scale = st.session_state.get('cutter_disp_scale', 1.0)
+
                 ruler_w = 50
                 r_col, i_col = st.columns([ruler_w, disp_img.width], gap="small")
-            
+
                 with r_col:
-                    # Tạo ảnh Ruler
                     ruler_img = PIL.Image.new("RGB", (ruler_w, disp_img.height), "#1a1b26")
                     r_draw = ImageDraw.Draw(ruler_img)
-                    for y_pt in st.session_state['cut_points']:
+                    for y_pt in cur_points:
                         disp_y = int(y_pt * scale)
-                        r_draw.line([(5, disp_y), (ruler_w-5, disp_y)], fill="#3498db", width=12)
-                
-                    # CHUYỂN RULER SANG BASE64 ĐỂ SET HEIGHT CỐ ĐỊNH BẰNG HTML
-                    import base64
-                    from io import BytesIO
-                    buffered = BytesIO()
+                        r_draw.line([(5, disp_y), (ruler_w - 5, disp_y)], fill="#3498db", width=12)
+
+                    buffered = io.BytesIO()
                     ruler_img.save(buffered, format="PNG")
                     img_base64 = base64.b64encode(buffered.getvalue()).decode()
-                
-                    # Ép trình duyệt hiển thị đúng pixel height bằng CSS
+
                     st.markdown(
-                        f'<img src="data:image/png;base64,{img_base64}" style="width:{ruler_w}px; height:{disp_img.height}px; display:block; border-radius:4px; margin-top: 1rem;">', 
+                        f'<img src="data:image/png;base64,{img_base64}" style="width:{ruler_w}px; height:{disp_img.height}px; display:block; border-radius:4px; margin-top: 1rem;">',
                         unsafe_allow_html=True
                     )
-                
+
                 with i_col:
-                    # Ép ảnh chính cũng phải hiển thị đúng pixel đã tính toán
                     st.markdown(f"""
                         <style>
                             div[data-testid="stHorizontalBlock"] img {{
@@ -3684,23 +3811,23 @@ if tabs.is_active(8):
                             }}
                         </style>
                     """, unsafe_allow_html=True)
-                
-                    cutter_key = f"img_cutter_{st.session_state.get('last_upl_img_id', 'none')}_{st.session_state.get('cutter_widget_ver', 0)}"
+
+                    cutter_key = f"img_cutter_{img_id}_{cur_ver}"
                     value = streamlit_image_coordinates(
-                        disp_img, 
+                        disp_img,
                         key=cutter_key
                     )
-            
-                if value is not None and value != st.session_state.get('last_coord_click'):
-                    st.session_state['last_coord_click'] = value
+
+                if value is not None and value != st.session_state['cutter_last_click_map'].get(img_id):
+                    st.session_state['cutter_last_click_map'][img_id] = value
                     clicked_y = int(value['y'] / scale)
-                    if clicked_y not in st.session_state['cut_points']:
-                        st.session_state['cut_points'].append(clicked_y)
-                        st.session_state['cut_points'].sort()
+                    if clicked_y not in cur_points:
+                        cur_points.append(clicked_y)
+                        cur_points.sort()
                         st.rerun(scope="fragment")
 
-        if _cutter_ok and upl_img:
-            render_manhwa_cutter(upl_img)
+        if _cutter_ok:
+            render_manhwa_cutter()
 
     # =================== TAB 9: REFORMAT SCRIPT ===================
 if tabs.is_active(9):
