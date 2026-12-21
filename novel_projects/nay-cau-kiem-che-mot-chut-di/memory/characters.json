@@ -1,0 +1,44 @@
+{
+  "characters": [
+    {
+      "name": "沈继",
+      "hanviet_name": "Thẩm Kế",
+      "role": "Công chính",
+      "gender": "Nam (Enigma, niên hạ 18 tuổi)",
+      "third_person_pronoun": "cậu",
+      "notes": "Con trai của Thẩm Việt và Tháp Liệt Nhân. Học viên Trường Quân sự Bá Bảo, không tự dằn vặt, bình tĩnh sắc bén; từ nhỏ mang ý thức của Thánh Lộ trong cơ thể khiến tinh lực bị bào mòn nên xuyên về thời đại Ca Nhã để giải quyết."
+    },
+    {
+      "name": "圣路",
+      "hanviet_name": "Thánh Lộ",
+      "role": "Thụ chính",
+      "gender": "Nam (Omega dị biệt, tai nhọn, mắt dị đồng)",
+      "third_person_pronoun": "hắn",
+      "notes": "Thủ lĩnh tổ chức Sa Tinh thời đại Ca Nhã, bị gọi là ác ma thời tiền sử. Tính cách điên cuồng, biến thái, mỹ cường thảm nhưng cực kỳ mê đắm và dính Thẩm Kế."
+    },
+    {
+      "name": "雷伊",
+      "hanviet_name": "Lôi Y",
+      "role": "Phụ (bạn học)",
+      "gender": "Nam",
+      "third_person_pronoun": "cậu ta",
+      "notes": "Bạn học tóc xanh ở Trường Quân sự Bá Bảo, đồng hành xuyên không cùng Thẩm Kế."
+    },
+    {
+      "name": "劳埃斯",
+      "hanviet_name": "Lao Ai Tư",
+      "role": "Phụ (bạn học)",
+      "gender": "Nam",
+      "third_person_pronoun": "anh ta",
+      "notes": "Thành viên nhóm xuyên không Trường Quân sự Bá Bảo."
+    },
+    {
+      "name": "沙墨",
+      "hanviet_name": "Sa Mặc",
+      "role": "Phụ (bạn học)",
+      "gender": "Nam",
+      "third_person_pronoun": "cậu ta",
+      "notes": "Thành viên nhóm xuyên không Trường Quân sự Bá Bảo."
+    }
+  ]
+}

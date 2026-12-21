@@ -1,0 +1,24 @@
+{
+  "relationships": [
+    {
+      "pair": ["Thẩm Kế", "Thánh Lộ"],
+      "stages": [
+        {
+          "stage": "Giai đoạn 1 (Ch 001–015)",
+          "dynamic": "Mục tiêu ám sát – Kẻ ám sát; Thẩm Kế xuyên về Ca Nhã để giết Thánh Lộ nhưng đối phương lại tỏ ra biến thái và mê đắm cậu.",
+          "pronouns": "Thẩm Kế: tôi – anh/Thánh Lộ (hoặc ngươi khi giao chiến) | Thánh Lộ: ta/tôi – cậu/Thẩm Kế/bảo bối"
+        },
+        {
+          "stage": "Giai đoạn 2 (Ch 016–036)",
+          "dynamic": "Dây dưa thân mật, Thánh Lộ chủ động cầu đánh dấu và quấn quýt không rời.",
+          "pronouns": "Ban đầu: tôi – anh / tôi – cậu. Sau khi xác định quan hệ: Thẩm Kế: em – anh | Thánh Lộ: anh – em"
+        },
+        {
+          "stage": "Giai đoạn 3 (Ch 037–052)",
+          "dynamic": "Cặp đôi định mệnh vượt thời không (Enigma × Omega dị biệt), cùng đối mặt bí mật Ca Nhã và tận thế.",
+          "pronouns": "Thẩm Kế: em – anh | Thánh Lộ: anh – em"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "terms": [
+    {
+      "source": "歌雅时代 / 歌雅文明",
+      "vietnamese": "Thời đại Ca Nhã / Văn minh Ca Nhã",
+      "category": "Bối cảnh"
+    },
+    {
+      "source": "柏堡军校",
+      "vietnamese": "Trường Quân sự Bá Bảo",
+      "category": "Địa danh"
+    },
+    {
+      "source": "第一军校",
+      "vietnamese": "Trường Quân sự Đệ Nhất",
+      "category": "Địa danh"
+    },
+    {
+      "source": "沙星组织",
+      "vietnamese": "Tổ chức Sa Tinh",
+      "category": "Tổ chức"
+    },
+    {
+      "source": "巨神教 / 巨神教堂",
+      "vietnamese": "Giáo hội Cự Thần / Nhà thờ Cự Thần",
+      "category": "Tổ chức / Địa danh"
+    },
+    {
+      "source": "精神力 / 精神丝线",
+      "vietnamese": "Tinh thần lực / Tơ tinh thần",
+      "category": "Năng lực"
+    },
+    {
+      "source": "信息素",
+      "vietnamese": "Tin tức tố",
+      "category": "Sinh học EABO"
+    },
+    {
+      "source": "光脑",
+      "vietnamese": "Quang não",
+      "category": "Công nghệ"
+    },
+    {
+      "source": "多诺万",
+      "vietnamese": "Đa Nặc Vạn",
+      "category": "Nhân vật"
+    },
+    {
+      "source": "索兰",
+      "vietnamese": "Tác Lan",
+      "category": "Nhân vật"
+    }
+  ]
+}
