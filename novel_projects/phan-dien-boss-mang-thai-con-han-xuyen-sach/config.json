@@ -28,5 +28,6 @@
   "is_completed": true,
   "is_dropped": false,
   "drop_reason": "",
-  "pov_tag": "Chủ công"
+  "pov_tag": "Chủ công",
+  "published_date": "2020-05-17"
 }

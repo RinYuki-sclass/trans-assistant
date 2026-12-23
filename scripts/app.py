@@ -4986,6 +4986,8 @@ def na_get_project_summary_stats(slug: str) -> dict:
         'genre': genre_list,
         'pov_tag': pov_tag,
         'description': cfg.get('description') or '',
+        'published_date': cfg.get('published_date') or '',
+        'completed_date': cfg.get('completed_date') or '',
         'created_at': cfg.get('created_at') or '',
         'last_updated_ts': last_updated_ts,
         'last_updated': last_updated_disp,
@@ -5057,6 +5059,13 @@ def na_show_synopsis_dialog(p: dict):
     info_badges.append(f"✍️ <b>Tác giả:</b> <span style='color:#0D9488;font-weight:600;'>{_html.escape(author)}</span>")
     info_badges.append(f"🌐 <b>Ngôn ngữ:</b> {src_lang} → {tgt_lang}")
     info_badges.append(f"📊 <b>Tiến độ:</b> {n_trans}/{n_ch} chương ({prog_pct}%)")
+    pub_date = (p.get('published_date') or '').strip()
+    comp_date = (p.get('completed_date') or '').strip()
+    if pub_date:
+        date_str = f"📅 <b>Xuất bản:</b> {_html.escape(pub_date)}"
+        if comp_date:
+            date_str += f" → {_html.escape(comp_date)}"
+        info_badges.append(date_str)
 
     st.markdown(
         f"<div style='font-size:0.85rem;color:#475569;margin-bottom:14px;padding:6px 12px;background:#F1F5F9;border-radius:6px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;'>"
@@ -6312,6 +6321,8 @@ if tabs.is_active(11):
                                     else:
                                         cover_inner = fallback_cover
 
+                                    pub_date = (p.get('published_date') or '').strip()
+                                    pub_date_html = f"<div style='font-size:0.71rem;color:#6E675F;margin-top:1px;'>📅 {html_lib.escape(pub_date)}</div>" if pub_date else ""
                                     card_html = (
                                         f"<div class='wes-book-card' style='{card_border_style}'>"
                                         f"<div class='wes-book-cover-wrap'>{cover_inner}{badge_top}<span class='{lang_cls}'>{lang_code}</span>{pov_badge_html}</div>"
@@ -6319,6 +6330,7 @@ if tabs.is_active(11):
                                         f"<div class='wes-book-title' title='{safe_title}'>{safe_title}</div>"
                                         f"<div class='wes-book-meta'><span>Ch. <b>{p['n_translated']}</b> / {p['n_chapters']}</span><span style='font-weight:700;color:{prog_bar_color};'>{prog_pct}%</span></div>"
                                         f"<div style='font-size:0.73rem;color:#6E675F;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;'>✍️ {safe_author}</div>"
+                                        f"{pub_date_html}"
                                         f"{drop_reason_html}"
                                         f"</div>"
                                     )

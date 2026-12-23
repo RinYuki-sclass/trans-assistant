@@ -29,5 +29,6 @@
   "is_completed": false,
   "is_dropped": false,
   "drop_reason": "",
-  "pov_tag": "Chủ công"
+  "pov_tag": "Chủ công",
+  "published_date": "2023-11-20"
 }

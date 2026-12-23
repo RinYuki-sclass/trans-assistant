@@ -1,0 +1,17 @@
+{
+  "relationships": [
+    {
+      "pair": "Chu Đồng Phong - Thương Trạc Trần",
+      "stage": "Giai đoạn 1 (ch_001–ch_015): Nhặt về cứu chữa & đóng vai em trai ngoan",
+      "gong_to_shou": { "self": "em", "other": "anh" },
+      "shou_to_gong": { "self": "anh", "other": "cậu / Phong Phong" },
+      "notes": "Chu Đồng Phong thầm gọi Thương Trạc Trần là vợ trong độc thoại nội tâm; trước mặt giữ vỏ bọc ngoan ngoãn trà xanh."
+    },
+    {
+      "pair": "Chu Đồng Phong - Lão Tôn",
+      "stage": "Hàng xóm cũ hành tinh rác",
+      "gong_to_shou": { "self": "cháu", "other": "ông" },
+      "shou_to_gong": { "self": "tôi", "other": "cậu" }
+    }
+  ]
+}
