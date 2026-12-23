@@ -12,7 +12,10 @@
 |---|---|---|---|---|
 | **Chu Đồng Phong** | 周同风 | **Công (Chủ công)** | Trọng sinh sau 200 năm trong hố đen. Tóc đỏ, da trắng, dáng gầy nhỏ (cao 1m70 → 1m95). Thể chất E nhưng tinh thần lực SSS. Tinh thần thể: cáo chín đuôi. Ngoài mặt ngoan ngoãn trà xanh, bên trong tâm cơ và mê vợ nặng. | **`cậu`** (giai đoạn đầu thân hình nhỏ/nhập vai em trai nhỏ); đổi sang **`anh`** khi trưởng thành nếu có mốc riêng |
 | **Thương Trạc Trần** | 商濯尘 | **Thụ** | Lính gác cấp S, **Công tước Bạch Hổ**. Tóc ngắn trắng bạc, da mật ong, đồng tử xám lam, dáng chuẩn (cao 1m83). Tinh thần thể: hổ trắng. Ngoài lạnh trong nóng, cực kỳ bênh và tin tưởng Phong Phong. | **`hắn`** |
-| **Lão Tôn** | 老孙头 | Phụ | Chủ tiệm sửa đồ ở phố cũ hành tinh rác, quen biết Chu Đồng Phong từ lâu. | **`ông` / `lão`** |
+| **Lão Tôn** | 老孙头 | Phụ | Chủ tiệm sửa đồ ở phố cũ hành tinh rác, tinh thần thể gà trống, quen biết Chu Đồng Phong từ lâu. | **`ông` / `lão`** |
+| **Chu Mẫn Vũ** | 周敏宇 | Phản diện phụ | Anh trai cùng cha khác mẹ (con riêng của Mục di nương) của Chu Đồng Phong, âm hiểm ngạo mạn. | **`gã`** (tránh đụng `hắn` của Thương Trạc Trần) |
+| **Đại ca Sói** | 狼老大 | Phản diện phụ | Trùm băng Dã Lang ở hành tinh rác. | **`gã`** |
+| **Vương Đức Phát** | 王德发 | Phản diện phụ | Thường gọi **ông chủ Vương**, kẻ trọc đầu biến thái cấu kết với Chu Mẫn Vũ. | **`gã` / `lão`** |
 
 ---
 
@@ -47,6 +50,12 @@ Tuân thủ **Mục 6** (chốt cứng 1 đại từ tự xưng mỗi giai đo�
 - `休眠舱` → **khoang ngủ đông**
 - `狮子帮` → **băng Sư Tử**
 - `野狼帮` → **băng Dã Lang**
+- `王五` → **Vương Ngũ** (bí danh Thương Trạc Trần trên hành tinh rác; `王哥` → **anh Vương**)
+- `啾啾` → **Chiu Chiu** (tinh thần thể cáo chín đuôi của Chu Đồng Phong)
+- `咪咪` → **Mi Mi** (hình dạng mèo vằn hổ nhỏ cải trang của tinh thần thể Thương Trạc Trần)
+- `精神图景` → **tinh thần đồ cảnh**
+- `精神疏导` → **khơi thông tinh thần**
+- `白塔` → **Tháp Trắng**
 
 ---
 

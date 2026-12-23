@@ -3959,12 +3959,16 @@ def na_save_json(path: str, data):
         json.dump(data, f, ensure_ascii=False, indent=2)
 
 def na_get_project_last_updated_ts(slug: str) -> float:
-    """Return the latest modification timestamp (epoch seconds) across project files."""
+    """Return the latest content modification timestamp (epoch seconds) across project files.
+
+    Excludes config.json when content files exist so bulk metadata updates (e.g. pov_tag,
+    published_date) do not scramble the actual updated-time sort order.
+    """
     p_dir = na_project_dir(slug)
     last_mtime = 0.0
-    for fname in ('config.json', 'TOC.md', 'AGENTS.md'):
+    for fname in ('TOC.md', 'AGENTS.md', 'PLAN.md', 'chapters_index.json'):
         fpath = os.path.join(p_dir, fname)
-        if os.path.exists(fpath):
+        if os.path.isfile(fpath):
             try:
                 last_mtime = max(last_mtime, os.path.getmtime(fpath))
             except OSError:
@@ -3972,7 +3976,6 @@ def na_get_project_last_updated_ts(slug: str) -> float:
     mem_dir = os.path.join(p_dir, 'memory')
     if os.path.isdir(mem_dir):
         try:
-            last_mtime = max(last_mtime, os.path.getmtime(mem_dir))
             for entry in os.scandir(mem_dir):
                 if entry.is_file():
                     last_mtime = max(last_mtime, entry.stat().st_mtime)
@@ -3981,15 +3984,20 @@ def na_get_project_last_updated_ts(slug: str) -> float:
     ch_dir = os.path.join(p_dir, 'chapters')
     if os.path.isdir(ch_dir):
         try:
-            last_mtime = max(last_mtime, os.path.getmtime(ch_dir))
             for ch_entry in os.scandir(ch_dir):
                 if ch_entry.is_dir():
-                    last_mtime = max(last_mtime, ch_entry.stat().st_mtime)
                     for f_entry in os.scandir(ch_entry.path):
                         if f_entry.is_file():
                             last_mtime = max(last_mtime, f_entry.stat().st_mtime)
         except OSError:
             pass
+    if last_mtime == 0.0:
+        cfg_path = os.path.join(p_dir, 'config.json')
+        if os.path.isfile(cfg_path):
+            try:
+                last_mtime = os.path.getmtime(cfg_path)
+            except OSError:
+                pass
     return last_mtime
 
 def na_list_projects(include_dropped: bool = False, include_completed: bool = False) -> list:
@@ -6060,7 +6068,7 @@ if tabs.is_active(11):
                 sel_pov_code = 'all'
             st.session_state['na_filter_pov'] = sel_pov_code
 
-            col_flt1, col_flt2 = st.columns([3, 2])
+            col_flt1, col_flt2, col_flt3 = st.columns([2.4, 1.4, 1.8])
             
             # Author filter options
             author_options = ["Tất cả tác giả"] + [f"{a} ({cnt})" for a, cnt in unique_authors]
@@ -6078,6 +6086,16 @@ if tabs.is_active(11):
                 # Supplementary dropdown for specific language precision
                 detailed_lang_options = ["Tất cả ngôn ngữ", "Chinese", "Korean", "English", "Other"]
                 sel_lang_dropdown = st.selectbox("🌐 Chi tiết ngôn ngữ:", detailed_lang_options, key="na_filter_lang_detail")
+
+            with col_flt3:
+                sort_options = [
+                    "🕒 Mới cập nhật (Mới → Cũ)",
+                    "🕰️ Cập nhật cũ nhất (Cũ → Mới)",
+                    "📅 Ngày đăng (Mới → Cũ)",
+                    "📊 Tiến độ dịch (Cao → Thấp)",
+                    "🔤 Tên truyện (A → Z)",
+                ]
+                sel_sort_mode = st.selectbox("↕️ Sắp xếp:", sort_options, key="na_lib_sort_mode")
 
             # Reset filters button
             has_active_filters = (
@@ -6138,8 +6156,17 @@ if tabs.is_active(11):
             if sel_pov_code != 'all':
                 filtered = [p for p in filtered if p.get('pov_tag') == sel_pov_code]
 
-            # Default Sort: Mới cập nhật (từ mới nhất đến cũ nhất)
-            filtered.sort(key=lambda x: (x.get('last_updated_ts', 0.0), x.get('created_at', '')), reverse=True)
+            # Sort projects (mặc định theo Updated Time từ mới nhất đến cũ nhất)
+            if sel_sort_mode == "🕰️ Cập nhật cũ nhất (Cũ → Mới)":
+                filtered.sort(key=lambda x: (x.get('last_updated_ts', 0.0), x.get('created_at', '')))
+            elif sel_sort_mode == "📅 Ngày đăng (Mới → Cũ)":
+                filtered.sort(key=lambda x: (x.get('published_date', ''), x.get('last_updated_ts', 0.0)), reverse=True)
+            elif sel_sort_mode == "📊 Tiến độ dịch (Cao → Thấp)":
+                filtered.sort(key=lambda x: (x.get('progress_pct', 0), x.get('n_translated', 0), x.get('last_updated_ts', 0.0)), reverse=True)
+            elif sel_sort_mode == "🔤 Tên truyện (A → Z)":
+                filtered.sort(key=lambda x: x.get('title', '').lower())
+            else:
+                filtered.sort(key=lambda x: (x.get('last_updated_ts', 0.0), x.get('created_at', '')), reverse=True)
 
             # View switcher
             col_res_cnt, col_view_sw = st.columns([3, 1])
@@ -6329,7 +6356,17 @@ if tabs.is_active(11):
                                         cover_inner = fallback_cover
 
                                     pub_date = _na_fmt_date_vn(p.get('published_date') or '')
-                                    pub_date_html = f"<div style='font-size:0.71rem;color:#6E675F;margin-top:1px;'>📅 {html_lib.escape(pub_date)}</div>" if pub_date else ""
+                                    upd_disp = p.get('last_updated') or ''
+                                    date_parts = []
+                                    if upd_disp:
+                                        date_parts.append(f"🕒 {html_lib.escape(upd_disp)}")
+                                    if pub_date:
+                                        date_parts.append(f"📅 {html_lib.escape(pub_date)}")
+                                    pub_date_html = (
+                                        f"<div style='font-size:0.71rem;color:#6E675F;margin-top:2px;display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;'>"
+                                        + "".join(f"<span>{dp}</span>" for dp in date_parts)
+                                        + "</div>"
+                                    ) if date_parts else ""
                                     card_html = (
                                         f"<div class='wes-book-card' style='{card_border_style}'>"
                                         f"<div class='wes-book-cover-wrap'>{cover_inner}{badge_top}<span class='{lang_cls}'>{lang_code}</span>{pov_badge_html}</div>"

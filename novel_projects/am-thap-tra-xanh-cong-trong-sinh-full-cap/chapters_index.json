@@ -12,7 +12,8 @@
       "word_count": "3625",
       "is_vip": false,
       "has_source": true,
-      "has_translation": false
+      "has_translation": true,
+      "title_vi": "Nhịn đến phát điên, lẳng lặng chờ ép cưới"
     },
     {
       "id": "ch_002",
@@ -22,7 +23,8 @@
       "word_count": "4935",
       "is_vip": false,
       "has_source": true,
-      "has_translation": false
+      "has_translation": true,
+      "title_vi": "Cưỡng ép em hay để em xử tại chỗ"
     },
     {
       "id": "ch_003",
@@ -32,7 +34,8 @@
       "word_count": "3521",
       "is_vip": false,
       "has_source": true,
-      "has_translation": false
+      "has_translation": true,
+      "title_vi": "Vợ xuất hiện chớp nhoáng tựa sao băng"
     },
     {
       "id": "ch_004",
@@ -42,7 +45,8 @@
       "word_count": "3095",
       "is_vip": false,
       "has_source": true,
-      "has_translation": false
+      "has_translation": true,
+      "title_vi": "Thành công tha vợ về ổ nhỏ"
     },
     {
       "id": "ch_005",
@@ -52,7 +56,8 @@
       "word_count": "3521",
       "is_vip": false,
       "has_source": true,
-      "has_translation": false
+      "has_translation": true,
+      "title_vi": "Anh cứ gọi em là Phong Phong là được"
     },
     {
       "id": "ch_006",
@@ -62,7 +67,8 @@
       "word_count": "3761",
       "is_vip": false,
       "has_source": true,
-      "has_translation": false
+      "has_translation": true,
+      "title_vi": "Một tiểu thiên thần thuần khiết"
     },
     {
       "id": "ch_007",
@@ -72,7 +78,8 @@
       "word_count": "3660",
       "is_vip": false,
       "has_source": true,
-      "has_translation": false
+      "has_translation": true,
+      "title_vi": "Giấu người dưới gầm giường liệu có hơi sai trái không"
     },
     {
       "id": "ch_008",
@@ -82,7 +89,8 @@
       "word_count": "3900",
       "is_vip": false,
       "has_source": true,
-      "has_translation": false
+      "has_translation": true,
+      "title_vi": "Cáo nhỏ quấn quýt hổ con"
     },
     {
       "id": "ch_009",
@@ -92,7 +100,8 @@
       "word_count": "3825",
       "is_vip": false,
       "has_source": true,
-      "has_translation": false
+      "has_translation": true,
+      "title_vi": "Vợ ghen rồi hihi"
     },
     {
       "id": "ch_010",
@@ -102,7 +111,8 @@
       "word_count": "4442",
       "is_vip": false,
       "has_source": true,
-      "has_translation": false
+      "has_translation": true,
+      "title_vi": "Nhân cơ hội sờ mó vợ một chút"
     },
     {
       "id": "ch_011",
@@ -112,7 +122,8 @@
       "word_count": "4665",
       "is_vip": false,
       "has_source": true,
-      "has_translation": false
+      "has_translation": true,
+      "title_vi": "Có chút quá sức bức bối"
     },
     {
       "id": "ch_012",
@@ -122,7 +133,8 @@
       "word_count": "4155",
       "is_vip": false,
       "has_source": true,
-      "has_translation": false
+      "has_translation": true,
+      "title_vi": "Bé cáo không được liếm chỗ đó của bé hổ"
     },
     {
       "id": "ch_013",
@@ -132,7 +144,8 @@
       "word_count": "3777",
       "is_vip": false,
       "has_source": true,
-      "has_translation": false
+      "has_translation": true,
+      "title_vi": "Ba bé đáng yêu ngồi xếp hàng"
     },
     {
       "id": "ch_014",
@@ -142,7 +155,8 @@
       "word_count": "6935",
       "is_vip": false,
       "has_source": true,
-      "has_translation": false
+      "has_translation": true,
+      "title_vi": "Chỉ muốn làm một đóa tơ hồng~"
     },
     {
       "id": "ch_015",
@@ -152,7 +166,8 @@
       "word_count": "3765",
       "is_vip": false,
       "has_source": true,
-      "has_translation": false
+      "has_translation": true,
+      "title_vi": "Cậu ấy là Dẫn đường độc quyền của tôi"
     },
     {
       "id": "ch_016",
@@ -984,5 +999,6 @@
       "has_source": false,
       "has_translation": false
     }
-  ]
+  ],
+  "translated_count": 15
 }

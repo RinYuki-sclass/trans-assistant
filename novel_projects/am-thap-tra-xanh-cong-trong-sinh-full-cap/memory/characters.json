@@ -5,16 +5,24 @@
       "name_raw": "周同风",
       "role": "Công (Chủ công)",
       "narration_pronoun": "cậu",
-      "aliases": ["Phong Phong", "cáo lông đỏ"],
-      "traits": "Trọng sinh sau 200 năm bị nhốt trong hố đen. Tóc đỏ, da trắng, dáng gầy nhỏ (cao 1m70 -> 1m95). Thể chất E, tinh thần lực SSS, tinh thần thể cáo chín đuôi. Ngoài mặt trà xanh ngoan ngoãn, bên trong tâm cơ và mê vợ nặng."
+      "aliases": [
+        "Phong Phong",
+        "cáo lông đỏ"
+      ],
+      "traits": "Trọng sinh sau 200 năm bị nhốt trong hố đen. Tóc đỏ, da trắng, dáng gầy nhỏ (cao 1m70 -> 1m95). Thể chất E, tinh thần lực SSS, thiên phú Mê Hoặc, tinh thần thể cáo chín đuôi tên Chiu Chiu. Ngoài mặt trà xanh ngoan ngoãn, bên trong tâm cơ và mê vợ nặng."
     },
     {
       "name_vi": "Thương Trạc Trần",
       "name_raw": "商濯尘",
       "role": "Thụ",
       "narration_pronoun": "hắn",
-      "aliases": ["Công tước Bạch Hổ", "vợ (trong độc thoại nội tâm của công)"],
-      "traits": "Lính gác cấp S, chiến công lừng lẫy. Tóc ngắn trắng bạc, da mật ong, đồng tử xám lam, dáng cực phẩm (cao 1m83). Tinh thần thể hổ trắng. Băng sơn cool ngầu nhưng rất tin tưởng và che chở Chu Đồng Phong."
+      "aliases": [
+        "Công tước Bạch Hổ",
+        "Vương Ngũ",
+        "anh Vương",
+        "vợ (trong độc thoại nội tâm của công)"
+      ],
+      "traits": "Lính gác cấp S, chiến công lừng lẫy. Tóc ngắn trắng bạc, da mật ong, đồng tử xám lam, dáng cực phẩm (cao 1m83). Tinh thần thể hổ trắng (dùng dược tề cải trang thành mèo vằn hổ nhỏ tên Mi Mi). Băng sơn cool ngầu nhưng rất tin tưởng và che chở Chu Đồng Phong."
     },
     {
       "name_vi": "Lão Tôn",
@@ -22,7 +30,37 @@
       "role": "Nhân vật phụ",
       "narration_pronoun": "ông",
       "aliases": [],
-      "traits": "Chủ tiệm sửa đồ ở phố cũ hành tinh rác, hàng xóm quen biết Chu Đồng Phong."
+      "traits": "Chủ tiệm sửa đồ ở phố cũ hành tinh rác, tinh thần thể là gà trống, hàng xóm quen biết Chu Đồng Phong."
+    },
+    {
+      "name_vi": "Chu Mẫn Vũ",
+      "name_raw": "周敏宇",
+      "role": "Phản diện phụ",
+      "narration_pronoun": "gã",
+      "aliases": [
+        "đại thiếu gia nhà họ Chu"
+      ],
+      "traits": "Anh trai cùng cha khác mẹ (con riêng của Mục di nương) của Chu Đồng Phong. Ngạo mạn, âm hiểm, từng sửa hồ sơ Dẫn đường của Chu Đồng Phong và cấu kết với Vương Đức Phát cùng băng Dã Lang hòng sát hại cậu."
+    },
+    {
+      "name_vi": "Đại ca Sói",
+      "name_raw": "狼老大",
+      "role": "Phản diện phụ",
+      "narration_pronoun": "gã",
+      "aliases": [
+        "lão đại băng Dã Lang"
+      ],
+      "traits": "Trùm băng Dã Lang tại hành tinh rác, hung hãn đa nghi, bị Chu Đồng Phong và Thương Trạc Trần xoay như chong chóng."
+    },
+    {
+      "name_vi": "Vương Đức Phát",
+      "name_raw": "王德发",
+      "role": "Phản diện phụ",
+      "narration_pronoun": "gã / lão",
+      "aliases": [
+        "ông chủ Vương"
+      ],
+      "traits": "Tên nhà giàu trọc đầu, béo lùn dâm đãng ở hành tinh rác, từng nhắm vào Chu Đồng Phong và cấu kết với Chu Mẫn Vũ."
     }
   ]
 }
