@@ -5030,6 +5030,13 @@ def na_get_unique_authors(all_projects_summary: list) -> list[tuple[str, int]]:
             counts['Chưa rõ tác giả'] += 1
     return sorted(counts.items(), key=lambda x: (-x[1], x[0].lower()))
 
+def _na_fmt_date_vn(val: str) -> str:
+    """Format YYYY-MM-DD string as DD/MM/YYYY for UI display."""
+    s = (val or '').strip()
+    if len(s) >= 10 and s[4] == '-' and s[7] == '-':
+        return f"{s[8:10]}/{s[5:7]}/{s[0:4]}"
+    return s
+
 @st.dialog("📖 Văn Án & Giới Thiệu Tiểu Thuyết", width="large")
 def na_show_synopsis_dialog(p: dict):
     """Display full novel synopsis (văn án) in a fast, clean modal dialog."""
@@ -5059,8 +5066,8 @@ def na_show_synopsis_dialog(p: dict):
     info_badges.append(f"✍️ <b>Tác giả:</b> <span style='color:#0D9488;font-weight:600;'>{_html.escape(author)}</span>")
     info_badges.append(f"🌐 <b>Ngôn ngữ:</b> {src_lang} → {tgt_lang}")
     info_badges.append(f"📊 <b>Tiến độ:</b> {n_trans}/{n_ch} chương ({prog_pct}%)")
-    pub_date = (p.get('published_date') or '').strip()
-    comp_date = (p.get('completed_date') or '').strip()
+    pub_date = _na_fmt_date_vn(p.get('published_date') or '')
+    comp_date = _na_fmt_date_vn(p.get('completed_date') or '')
     if pub_date:
         date_str = f"📅 <b>Xuất bản:</b> {_html.escape(pub_date)}"
         if comp_date:
@@ -6321,7 +6328,7 @@ if tabs.is_active(11):
                                     else:
                                         cover_inner = fallback_cover
 
-                                    pub_date = (p.get('published_date') or '').strip()
+                                    pub_date = _na_fmt_date_vn(p.get('published_date') or '')
                                     pub_date_html = f"<div style='font-size:0.71rem;color:#6E675F;margin-top:1px;'>📅 {html_lib.escape(pub_date)}</div>" if pub_date else ""
                                     card_html = (
                                         f"<div class='wes-book-card' style='{card_border_style}'>"
