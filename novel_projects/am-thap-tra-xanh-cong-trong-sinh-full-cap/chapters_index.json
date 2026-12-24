@@ -1,8 +1,9 @@
 {
   "novel_id": "9074657",
-  "total_chapters": 98,
+  "total_chapters": 99,
   "free_downloaded": 15,
-  "vip_missing": 83,
+  "vip_downloaded": 68,
+  "vip_missing": 16,
   "chapters": [
     {
       "id": "ch_001",
@@ -176,8 +177,9 @@
       "summary_raw": "辈分高有意见吗？",
       "word_count": "9579",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Là chồng độc quyền của vợ!"
     },
     {
       "id": "ch_017",
@@ -186,8 +188,9 @@
       "summary_raw": "（悄咪咪）其实我不是他",
       "word_count": "10845",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Vợ đúng là biết chơi~"
     },
     {
       "id": "ch_018",
@@ -196,8 +199,9 @@
       "summary_raw": "被遗忘许久的素材本：嗨嗨嗨！",
       "word_count": "3796",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Nhiệt tình phối hợp màn diễn của vợ"
     },
     {
       "id": "ch_019",
@@ -206,8 +210,9 @@
       "summary_raw": "真空包装，开袋即食",
       "word_count": "4662",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Mông hổ tôi xoa tới bến"
     },
     {
       "id": "ch_020",
@@ -216,8 +221,9 @@
       "summary_raw": "可怜的商濯尘被玩弄于股掌之间",
       "word_count": "3635",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Vậy thì cố tình ghen tuông một chút đi"
     },
     {
       "id": "ch_021",
@@ -226,8 +232,9 @@
       "summary_raw": "侧芽优势抑制顶端生长",
       "word_count": "4216",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Kỳ quan vật khổng lồ"
     },
     {
       "id": "ch_022",
@@ -236,8 +243,9 @@
       "summary_raw": "感觉这里的人都不太正常",
       "word_count": "3273",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Chu Kỳ Quan là ai?"
     },
     {
       "id": "ch_023",
@@ -246,8 +254,9 @@
       "summary_raw": "以下为处决名单",
       "word_count": "3907",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Khả Hãn điểm binh"
     },
     {
       "id": "ch_024",
@@ -256,8 +265,9 @@
       "summary_raw": "虫族来了？太好了！",
       "word_count": "3603",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Diêm Vương điểm danh có chạy đằng trời"
     },
     {
       "id": "ch_025",
@@ -266,8 +276,9 @@
       "summary_raw": "真的是双皮奶啊！",
       "word_count": "3205",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Bí kíp cao lớn phổng phao"
     },
     {
       "id": "ch_026",
@@ -276,8 +287,9 @@
       "summary_raw": "成功的一小步",
       "word_count": "3706",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Tín vật định tình +1"
     },
     {
       "id": "ch_027",
@@ -286,8 +298,9 @@
       "summary_raw": "某路人：持续面瘫脸……",
       "word_count": "2752",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Cứ thế ngang nhiên tiêu chuẩn kép"
     },
     {
       "id": "ch_028",
@@ -296,8 +309,9 @@
       "summary_raw": "见鬼了，溜了溜了",
       "word_count": "3317",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Cục nợ nhỏ cho biết mắt bị tổn thương nặng"
     },
     {
       "id": "ch_029",
@@ -306,8 +320,9 @@
       "summary_raw": "半夜敲门",
       "word_count": "5731",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Cất cánh thất bại"
     },
     {
       "id": "ch_030",
@@ -316,8 +331,9 @@
       "summary_raw": "花花送给哥哥~",
       "word_count": "3360",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Quái thú kinh hoàng"
     },
     {
       "id": "ch_031",
@@ -326,8 +342,9 @@
       "summary_raw": "连夜扛起飞船跑了",
       "word_count": "3685",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Cô vợ nhỏ tháo chạy tán loạn"
     },
     {
       "id": "ch_032",
@@ -336,8 +353,9 @@
       "summary_raw": "望妻石制作中",
       "word_count": "3480",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Một ngày của kiều phu"
     },
     {
       "id": "ch_033",
@@ -346,8 +364,9 @@
       "summary_raw": "的那里",
       "word_count": "4367",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Con trai nhất định phải biết tự bảo vệ bản thân"
     },
     {
       "id": "ch_034",
@@ -356,8 +375,9 @@
       "summary_raw": "嘎嘣脆",
       "word_count": "3549",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Cô vợ hào phóng lại rộng rãi"
     },
     {
       "id": "ch_035",
@@ -366,8 +386,9 @@
       "summary_raw": "好歹也是个证",
       "word_count": "3620",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Lén lút mưu cầu phúc lợi cho bản thân"
     },
     {
       "id": "ch_036",
@@ -376,8 +397,9 @@
       "summary_raw": "努力蹿个中！",
       "word_count": "4722",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Cám dỗ của việc về nhà"
     },
     {
       "id": "ch_037",
@@ -386,8 +408,9 @@
       "summary_raw": "下套与反下套",
       "word_count": "3638",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Khát vọng được về nhà"
     },
     {
       "id": "ch_038",
@@ -396,8 +419,9 @@
       "summary_raw": "坦诚地蛐蛐各自家庭",
       "word_count": "4566",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Anh em mình dán sát vào nhau chút nào"
     },
     {
       "id": "ch_039",
@@ -406,8 +430,9 @@
       "summary_raw": "坑人与反被坑",
       "word_count": "7273",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Mỹ nam tinh tế đang giăng bẫy"
     },
     {
       "id": "ch_040",
@@ -416,8 +441,9 @@
       "summary_raw": "老不死的还没死",
       "word_count": "5801",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Xét về độ nham hiểm, quả thực đã vô địch thiên hạ"
     },
     {
       "id": "ch_041",
@@ -426,8 +452,9 @@
       "summary_raw": "偷偷回收素材本蓄力中",
       "word_count": "5258",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Trọng điểm của chuyến trở lại hành tinh rác"
     },
     {
       "id": "ch_042",
@@ -436,8 +463,9 @@
       "summary_raw": "少男祈祷中",
       "word_count": "3523",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Thu hồi sổ tay thành công!"
     },
     {
       "id": "ch_043",
@@ -446,8 +474,9 @@
       "summary_raw": "完全就是狐狸精",
       "word_count": "3201",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Đo thử số đo cơ thể của vợ"
     },
     {
       "id": "ch_044",
@@ -456,8 +485,9 @@
       "summary_raw": "离开老婆就要鼠掉了",
       "word_count": "4892",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Lo âu xa cách bùng phát dữ dội"
     },
     {
       "id": "ch_045",
@@ -466,8 +496,9 @@
       "summary_raw": "抱抱抱抱抱抱",
       "word_count": "3943",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Trị liệu một chút đi"
     },
     {
       "id": "ch_046",
@@ -476,8 +507,9 @@
       "summary_raw": "小三和正宫都是自己的爽感",
       "word_count": "3317",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Chuyên ngành là quyến rũ vợ"
     },
     {
       "id": "ch_047",
@@ -486,8 +518,9 @@
       "summary_raw": "dokidoki",
       "word_count": "3207",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Người vợ bịt tai trộm chuông"
     },
     {
       "id": "ch_048",
@@ -496,8 +529,9 @@
       "summary_raw": "不太体面的时候来电",
       "word_count": "3294",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Vợ chủ động tặng quần áo"
     },
     {
       "id": "ch_049",
@@ -506,8 +540,9 @@
       "summary_raw": "又让他爽到了",
       "word_count": "4725",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Có biết tụi này sướng thế nào không"
     },
     {
       "id": "ch_050",
@@ -516,8 +551,9 @@
       "summary_raw": "狐狐虎虎立大功",
       "word_count": "3747",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Ngủ chung thành công"
     },
     {
       "id": "ch_051",
@@ -526,8 +562,9 @@
       "summary_raw": "浅尝一口巧克力奶",
       "word_count": "3169",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Chàng lao công thuần khiết"
     },
     {
       "id": "ch_052",
@@ -536,8 +573,9 @@
       "summary_raw": "给商老师满分好评！",
       "word_count": "3961",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Dịch vụ cầm tay chỉ việc"
     },
     {
       "id": "ch_053",
@@ -546,8 +584,9 @@
       "summary_raw": "老婆也是甘拜下风顶礼膜拜了",
       "word_count": "4201",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Cuộc đọ sức trong mơ"
     },
     {
       "id": "ch_054",
@@ -556,8 +595,9 @@
       "summary_raw": "风风比哥哥高啦！",
       "word_count": "3784",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Lời thỉnh cầu đầy áp lực"
     },
     {
       "id": "ch_055",
@@ -566,8 +606,9 @@
       "summary_raw": "鱼上钩了",
       "word_count": "3592",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Vợ mê mẩn chẳng dứt"
     },
     {
       "id": "ch_056",
@@ -576,8 +617,9 @@
       "summary_raw": "【1000营养液加更二合一】",
       "word_count": "6317",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Vợ ghen tuông điên cuồng"
     },
     {
       "id": "ch_057",
@@ -586,8 +628,9 @@
       "summary_raw": "一片混乱中成功收网",
       "word_count": "5239",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Hóa thành tro cũng nhận ra"
     },
     {
       "id": "ch_058",
@@ -596,8 +639,9 @@
       "summary_raw": "这辈子直了",
       "word_count": "3932",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Chúc mừng vợ yêu rớt mặt nạ"
     },
     {
       "id": "ch_059",
@@ -606,8 +650,9 @@
       "summary_raw": "文案回收！",
       "word_count": "4284",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Hồ ly tinh trà xanh lão luyện"
     },
     {
       "id": "ch_060",
@@ -616,8 +661,9 @@
       "summary_raw": "想和老婆cos阴阳鱼",
       "word_count": "3298",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Chủ nhân huấn luyện nghiêm khắc nhất"
     },
     {
       "id": "ch_061",
@@ -626,8 +672,9 @@
       "summary_raw": "你怕我伤害到他（195）？！",
       "word_count": "3886",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Bạo quân và yêu phi"
     },
     {
       "id": "ch_062",
@@ -636,8 +683,9 @@
       "summary_raw": "虎虎奔向狐狐中",
       "word_count": "3332",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Nhận được thiết bị"
     },
     {
       "id": "ch_063",
@@ -646,8 +694,9 @@
       "summary_raw": "兽兽叠叠乐【2000营养液加更】",
       "word_count": "3859",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Khóa chặt bên trong"
     },
     {
       "id": "ch_064",
@@ -656,8 +705,9 @@
       "summary_raw": "意识流一把",
       "word_count": "2073",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Thịt áp chảo sốt cam"
     },
     {
       "id": "ch_065",
@@ -666,8 +716,9 @@
       "summary_raw": "好想再开一局",
       "word_count": "3354",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Cháu lớn bắt gặp gian tình"
     },
     {
       "id": "ch_066",
@@ -676,8 +727,9 @@
       "summary_raw": "匹配度百分百",
       "word_count": "3631",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Trời sinh một cặp"
     },
     {
       "id": "ch_067",
@@ -686,8 +738,9 @@
       "summary_raw": "颤抖吧凡人",
       "word_count": "3386",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Dẫn đường cấp SSS"
     },
     {
       "id": "ch_068",
@@ -696,8 +749,9 @@
       "summary_raw": "就这样当痴汉背后灵",
       "word_count": "3871",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Công ma nam tiến lên"
     },
     {
       "id": "ch_069",
@@ -706,8 +760,9 @@
       "summary_raw": "梦境体验卡凿了个爽",
       "word_count": "3313",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Nam quỷ đào hoa âm nhập mộng"
     },
     {
       "id": "ch_070",
@@ -716,8 +771,9 @@
       "summary_raw": "手把手教学",
       "word_count": "5643",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Đêm tân hôn"
     },
     {
       "id": "ch_071",
@@ -726,8 +782,9 @@
       "summary_raw": "两个世界融合",
       "word_count": "5260",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Chúng ta yêu nhau mãi mãi không đổi (Hoàn)"
     },
     {
       "id": "ch_072",
@@ -737,7 +794,8 @@
       "word_count": "3228",
       "is_vip": true,
       "has_source": false,
-      "has_translation": false
+      "has_translation": false,
+      "app_only": true
     },
     {
       "id": "ch_073",
@@ -747,7 +805,8 @@
       "word_count": "2003",
       "is_vip": true,
       "has_source": false,
-      "has_translation": false
+      "has_translation": false,
+      "app_only": true
     },
     {
       "id": "ch_074",
@@ -757,7 +816,8 @@
       "word_count": "2080",
       "is_vip": true,
       "has_source": false,
-      "has_translation": false
+      "has_translation": false,
+      "app_only": true
     },
     {
       "id": "ch_075",
@@ -767,7 +827,8 @@
       "word_count": "1310",
       "is_vip": true,
       "has_source": false,
-      "has_translation": false
+      "has_translation": false,
+      "app_only": true
     },
     {
       "id": "ch_076",
@@ -777,7 +838,8 @@
       "word_count": "1908",
       "is_vip": true,
       "has_source": false,
-      "has_translation": false
+      "has_translation": false,
+      "app_only": true
     },
     {
       "id": "ch_077",
@@ -787,7 +849,8 @@
       "word_count": "1538",
       "is_vip": true,
       "has_source": false,
-      "has_translation": false
+      "has_translation": false,
+      "app_only": true
     },
     {
       "id": "ch_078",
@@ -796,8 +859,9 @@
       "summary_raw": "毛茸茸锁死",
       "word_count": "1629",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Hóa thú chơi một chút"
     },
     {
       "id": "ch_079",
@@ -806,8 +870,9 @@
       "summary_raw": "花嫁老婆~爽吃！",
       "word_count": "2586",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Lễ cưới phát sóng trực tiếp toàn vũ trụ"
     },
     {
       "id": "ch_080",
@@ -816,8 +881,9 @@
       "summary_raw": "也是大为震撼",
       "word_count": "2257",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Áo len hở lưng"
     },
     {
       "id": "ch_081",
@@ -826,8 +892,9 @@
       "summary_raw": "制裁反被制裁",
       "word_count": "2914",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Cuốn sổ tư liệu bị phát hiện"
     },
     {
       "id": "ch_082",
@@ -836,8 +903,9 @@
       "summary_raw": "失望且兴奋的周老板",
       "word_count": "2524",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Bảo mẫu nhỏ từ quê lên"
     },
     {
       "id": "ch_083",
@@ -846,8 +914,9 @@
       "summary_raw": "周扒皮哄骗成功",
       "word_count": "2516",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Bảo mẫu nhỏ từ quê lên (Tiếp)"
     },
     {
       "id": "ch_084",
@@ -857,7 +926,8 @@
       "word_count": "2000",
       "is_vip": true,
       "has_source": false,
-      "has_translation": false
+      "has_translation": false,
+      "app_only": true
     },
     {
       "id": "ch_085",
@@ -867,7 +937,8 @@
       "word_count": "2068",
       "is_vip": true,
       "has_source": false,
-      "has_translation": false
+      "has_translation": false,
+      "app_only": true
     },
     {
       "id": "ch_086",
@@ -877,7 +948,8 @@
       "word_count": "1456",
       "is_vip": true,
       "has_source": false,
-      "has_translation": false
+      "has_translation": false,
+      "app_only": true
     },
     {
       "id": "ch_087",
@@ -887,7 +959,8 @@
       "word_count": "1595",
       "is_vip": true,
       "has_source": false,
-      "has_translation": false
+      "has_translation": false,
+      "app_only": true
     },
     {
       "id": "ch_088",
@@ -897,7 +970,8 @@
       "word_count": "2046",
       "is_vip": true,
       "has_source": false,
-      "has_translation": false
+      "has_translation": false,
+      "app_only": true
     },
     {
       "id": "ch_089",
@@ -907,7 +981,8 @@
       "word_count": "1753",
       "is_vip": true,
       "has_source": false,
-      "has_translation": false
+      "has_translation": false,
+      "app_only": true
     },
     {
       "id": "ch_090",
@@ -917,7 +992,8 @@
       "word_count": "1925",
       "is_vip": true,
       "has_source": false,
-      "has_translation": false
+      "has_translation": false,
+      "app_only": true
     },
     {
       "id": "ch_091",
@@ -927,7 +1003,8 @@
       "word_count": "1729",
       "is_vip": true,
       "has_source": false,
-      "has_translation": false
+      "has_translation": false,
+      "app_only": true
     },
     {
       "id": "ch_092",
@@ -937,7 +1014,8 @@
       "word_count": "1289",
       "is_vip": true,
       "has_source": false,
-      "has_translation": false
+      "has_translation": false,
+      "app_only": true
     },
     {
       "id": "ch_093",
@@ -947,7 +1025,8 @@
       "word_count": "1246",
       "is_vip": true,
       "has_source": false,
-      "has_translation": false
+      "has_translation": false,
+      "app_only": true
     },
     {
       "id": "ch_094",
@@ -956,8 +1035,9 @@
       "summary_raw": "夫人，您也不想您的丈夫知道吧？",
       "word_count": "4183",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Thợ sửa ống nước và người vợ nhỏ"
     },
     {
       "id": "ch_095",
@@ -966,8 +1046,9 @@
       "summary_raw": "找个借口罢了",
       "word_count": "1639",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Người chồng và người vợ"
     },
     {
       "id": "ch_096",
@@ -976,8 +1057,9 @@
       "summary_raw": "相公，你好狠的心！",
       "word_count": "2866",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Thổ phỉ cướp dâu"
     },
     {
       "id": "ch_097",
@@ -986,8 +1068,9 @@
       "summary_raw": "周同风：我无处不在",
       "word_count": "4754",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Dũng sĩ cứu công chúa (1)"
     },
     {
       "id": "ch_098",
@@ -996,9 +1079,21 @@
       "summary_raw": "勇者的新衣",
       "word_count": "2871",
       "is_vip": true,
-      "has_source": false,
-      "has_translation": false
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Dũng sĩ cứu công chúa (2)"
+    },
+    {
+      "id": "ch_099",
+      "num": 99,
+      "title_raw": "勇者救公主",
+      "summary_raw": "皇帝的新装",
+      "word_count": "5249",
+      "is_vip": true,
+      "has_source": true,
+      "has_translation": true,
+      "title_vi": "Dũng sĩ cứu công chúa (3)"
     }
   ],
-  "translated_count": 15
+  "translated_count": 83
 }

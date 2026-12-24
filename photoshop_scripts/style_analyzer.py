@@ -127,9 +127,10 @@ def _analyze_rings_for_glow(raw_np, mask_all, bg_med):
     if len(ring_des) < 4:
         return {"enabled": False, "color_hex": "#FFFFFF", "size_px": 5.0, "opacity_percent": 60}
 
-    peak_de = max(ring_des[:3])
+    # Bỏ qua ring_des[0] (1px anti-aliasing sát mép chữ/viền) để tránh gắn nhầm Outer Glow lên chữ trơn
+    peak_de = max(ring_des[1:4])
     tail_de = ring_des[-1]
-    if peak_de > 28.0 and (tail_de < peak_de * 0.85 or ring_des[0] > 42.0):
+    if peak_de > 38.0 and ring_des[2] > 24.0 and tail_de < peak_de * 0.80:
         sample_idx = 1 if len(ring_rgbs) > 1 else 0
         c_sample = ring_rgbs[sample_idx]
         alpha = 0.65
@@ -441,7 +442,7 @@ def analyze_with_local_cv(image_path):
         str_med = np.median(raw_np[stroke_near], axis=0) if stroke_near.any() else np.array([255, 255, 255])
         str_sat = float(np.max(str_med) - np.min(str_med))
 
-        if ratio_enc >= 0.28 and enc_lum < 175 and str_sat < 40 and (delta_e_simple(enc_med, bg_med) > 22 or enc_lum < 120):
+        if ratio_enc >= 0.28 and enc_lum < 175 and str_sat < 40 and delta_e_simple(enc_med, bg_med) > 22 and delta_e_simple(str_med, bg_med) > 22:
             enc_d1 = cv2.dilate(enclosed.astype(np.uint8), np.ones((3, 3), np.uint8)) > 0
             perim = (enc_d1 & ~enclosed).sum()
             thick = max(2.0, min(5.5, round(stroke_near.sum() / max(1, perim) * 1.2, 1)))
@@ -468,7 +469,7 @@ def analyze_with_local_cv(image_path):
         str_med_d = np.median(raw_np[dstroke_near], axis=0) if dstroke_near.any() else np.array([0, 0, 0])
         str_lum_d = float(0.299 * str_med_d[0] + 0.587 * str_med_d[1] + 0.114 * str_med_d[2])
 
-        if ratio_enc_d >= 0.45 and enc_lum_d > str_lum_d + 40 and delta_e_simple(enc_med_d, bg_med) > 25:
+        if ratio_enc_d >= 0.45 and enc_lum_d > str_lum_d + 40 and delta_e_simple(enc_med_d, bg_med) > 25 and delta_e_simple(str_med_d, bg_med) > 25:
             enc_d1 = cv2.dilate(enclosed_d.astype(np.uint8), np.ones((3, 3), np.uint8)) > 0
             perim = (enc_d1 & ~enclosed_d).sum()
             thick = max(1.5, min(5.0, round(dstroke_near.sum() / max(1, perim), 1)))

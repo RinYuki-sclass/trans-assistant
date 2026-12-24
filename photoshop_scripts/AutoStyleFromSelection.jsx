@@ -207,9 +207,12 @@ function applyExactVFXStyle(data) {
         var fillInfo = data.fill || {};
         var isGradient = (fillInfo.is_gradient === true);
         var strokeInfo = data.stroke || {};
-        var hasStroke = (strokeInfo.enabled === true);
+        var strokeSize = (strokeInfo.size_px !== undefined && strokeInfo.size_px !== null) ? Number(strokeInfo.size_px) : 2.5;
+        var hasStroke = (strokeInfo.enabled === true) && !isNaN(strokeSize) && (strokeSize > 0);
         var glowInfo = data.outer_glow || {};
-        var hasGlow = (glowInfo.enabled === true);
+        var glowSize = (glowInfo.size_px !== undefined && glowInfo.size_px !== null) ? Number(glowInfo.size_px) : 8.0;
+        var glowOpacity = (glowInfo.opacity_percent !== undefined && glowInfo.opacity_percent !== null) ? Number(glowInfo.opacity_percent) : 80;
+        var hasGlow = (glowInfo.enabled === true) && !isNaN(glowSize) && (glowSize > 0) && !isNaN(glowOpacity) && (glowOpacity > 0);
         var inGlowInfo = data.inner_glow || {};
         var hasInGlow = (inGlowInfo.enabled === true);
         var inShadowInfo = data.inner_shadow || {};
@@ -311,7 +314,7 @@ function applyExactVFXStyle(data) {
             strokeDesc.putEnumerated(s2t("paintType"), s2t("frameFill"), s2t("solidColor"));
             strokeDesc.putEnumerated(s2t("mode"), s2t("blendMode"), s2t("normal"));
             strokeDesc.putUnitDouble(s2t("opacity"), s2t("percentUnit"), 100);
-            strokeDesc.putUnitDouble(s2t("size"), s2t("pixelsUnit"), strokeInfo.size_px || 2.5);
+            strokeDesc.putUnitDouble(s2t("size"), s2t("pixelsUnit"), strokeSize);
 
             var sCol = hexToRGB(strokeInfo.color_hex || "#000000");
             var colStroke = new ActionDescriptor();

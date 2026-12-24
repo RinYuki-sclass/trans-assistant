@@ -223,10 +223,10 @@ Output ONLY valid JSON:
             ai_data["fill"] = cv_data["fill"]
             ai_data["stroke"]["enabled"] = False
             ai_data["outer_glow"]["enabled"] = False
-        elif cv_data["stroke"]["enabled"]:
+        elif cv_data["stroke"]["enabled"] and (cv_data["stroke"].get("size_px") or 0) > 0:
             ai_data["stroke"]["enabled"] = True
             ai_data["stroke"]["color_hex"] = cv_data["stroke"]["color_hex"]
-            if ai_data["stroke"].get("size_px"):
+            if not ai_data["stroke"].get("size_px") or ai_data["stroke"]["size_px"] <= 0:
                 ai_data["stroke"]["size_px"] = cv_data["stroke"]["size_px"]
             ai_data["inner_glow"]["enabled"] = False
             ai_data["inner_shadow"] = {"enabled": False}

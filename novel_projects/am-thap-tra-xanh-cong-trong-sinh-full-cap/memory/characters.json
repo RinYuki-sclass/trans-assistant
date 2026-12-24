@@ -61,6 +61,143 @@
         "ông chủ Vương"
       ],
       "traits": "Tên nhà giàu trọc đầu, béo lùn dâm đãng ở hành tinh rác, từng nhắm vào Chu Đồng Phong và cấu kết với Chu Mẫn Vũ."
+    },
+    {
+      "name_vi": "Tần Câu",
+      "name_raw": "秦驹",
+      "role": "Nhân vật phụ (đồng minh)",
+      "narration_pronoun": "cậu / gã",
+      "aliases": [
+        "Thiếu tá Tần",
+        "Tiểu Mã Cầu Vồng Dị Sắc"
+      ],
+      "traits": "Thiếu tá, cháu ruột kiêm tâm phúc của Thương Trạc Trần. Tính tình thẳng thắn hài hước, hay bị Chu Đồng Phong và Thương Trạc Trần phát cẩu lương cho choáng váng."
+    },
+    {
+      "name_vi": "Tần Nhị thúc",
+      "name_raw": "秦二叔",
+      "role": "Phản diện phụ",
+      "narration_pronoun": "ông ta / lão",
+      "aliases": [
+        "chú hai họ Tần"
+      ],
+      "traits": "Chú hai của Thương Trạc Trần tại bổn gia họ Tần, nhiều lần ngầm gài bẫy Chu Đồng Phong và cấu kết làm giả bệnh án."
+    },
+    {
+      "name_vi": "Tần Đài",
+      "name_raw": "秦台",
+      "role": "Phản diện phụ",
+      "narration_pronoun": "gã",
+      "aliases": [],
+      "traits": "Thiếu gia nhà họ Tần, tham gia gài bẫy Chu Đồng Phong trong mê cung hoa hồng và bị Thương Trạc Trần loại khỏi Quân bộ."
+    },
+    {
+      "name_vi": "Tần Ly",
+      "name_raw": "秦黎",
+      "role": "Phản diện phụ",
+      "narration_pronoun": "cô ta",
+      "aliases": [
+        "đàn chị Tần Ly"
+      ],
+      "traits": "Cháu gái nhà họ Tần, đàn chị ở trường, định chụp trộm bôi nhọ Chu Đồng Phong nhưng bị phản đòn."
+    },
+    {
+      "name_vi": "Lâm Quốc Vinh",
+      "name_raw": "林国荣",
+      "role": "Phản diện phụ",
+      "narration_pronoun": "lão",
+      "aliases": [
+        "ông ngoại họ Lâm"
+      ],
+      "traits": "Ông ngoại ruột của Chu Đồng Phong, tư lợi giả nhân giả nghĩa, thông đồng với Mục Lỵ ép hiến thận nhưng bị Bạch Mỹ Nhân sát hại."
+    },
+    {
+      "name_vi": "Bạch Mỹ Nhân",
+      "name_raw": "白美人",
+      "role": "Phản diện phụ",
+      "narration_pronoun": "bà ta",
+      "aliases": [
+        "bà ngoại họ Lâm"
+      ],
+      "traits": "Bà ngoại ruột của Chu Đồng Phong, phát hiện bí mật con riêng của Lâm Quốc Vinh và Mục Lỵ rồi tự tay sát hại cả hai."
+    },
+    {
+      "name_vi": "Mục Lỵ",
+      "name_raw": "穆莉",
+      "role": "Phản diện phụ",
+      "narration_pronoun": "bà ta",
+      "aliases": [
+        "Mục di nương"
+      ],
+      "traits": "Mẹ kế của Chu Đồng Phong, mẹ ruột Chu Mẫn Vũ, con riêng của Lâm Quốc Vinh."
+    },
+    {
+      "name_vi": "Chu Kiều Bân",
+      "name_raw": "周乔彬",
+      "role": "Phản diện phụ",
+      "narration_pronoun": "gã",
+      "aliases": [
+        "cha ruột Chu Đồng Phong"
+      ],
+      "traits": "Cha ruột vô tình của Chu Đồng Phong, bị bắt giữ và dùng để đổi lấy tro cốt mẹ Chu Đồng Phong."
+    },
+    {
+      "name_vi": "Chu Kiều Chất",
+      "name_raw": "周乔质",
+      "role": "Phản diện phụ",
+      "narration_pronoun": "gã",
+      "aliases": [],
+      "traits": "Người nhà họ Chu, dụ Chu Đồng Phong vào kho bỏ hoang phục kích bằng Trùng tộc nhưng bị bắt đi thẩm vấn."
+    },
+    {
+      "name_vi": "Công tước Thanh Long",
+      "name_raw": "青龙公爵",
+      "role": "Phản diện",
+      "narration_pronoun": "hắn / gã",
+      "aliases": [],
+      "traits": "Một trong Tứ đại Công tước, đứng sau giật dây vụ phục kích Trùng tộc nhắm vào Chu Đồng Phong."
+    },
+    {
+      "name_vi": "Công tước Chu Tước",
+      "name_raw": "朱雀公爵",
+      "role": "Phản diện",
+      "narration_pronoun": "hắn / gã",
+      "aliases": [],
+      "traits": "Một trong Tứ đại Công tước, cấu kết với nhà họ Tần dựng màn tố cáo Thương Trạc Trần giả mạo tại hoàng cung."
+    },
+    {
+      "name_vi": "Chúc Yến Tư",
+      "name_raw": "祝宴思",
+      "role": "Nhân vật phụ",
+      "narration_pronoun": "gã / cậu ta",
+      "aliases": [],
+      "traits": "Tiếp cận Chu Đồng Phong dò tin thế thân, bị Thương Trạc Trần ghen tuông để ý và rơi vào lưới của Chu Đồng Phong."
+    },
+    {
+      "name_vi": "Ô Lê",
+      "name_raw": "乌黎",
+      "role": "Nhân vật phụ",
+      "narration_pronoun": "cậu ta",
+      "aliases": [],
+      "traits": "Đồng hành cùng Chúc Yến Tư tiếp cận Chu Đồng Phong ở trường."
+    },
+    {
+      "name_vi": "Hoàng đế",
+      "name_raw": "皇帝",
+      "role": "Nhân vật phụ",
+      "narration_pronoun": "ông / ngài",
+      "aliases": [
+        "Bệ hạ"
+      ],
+      "traits": "Hoàng đế đế quốc, tin tưởng Thương Trạc Trần và cấp kinh phí cho dự án thiết bị hỗ trợ Dẫn đường."
+    },
+    {
+      "name_vi": "Công tước Huyền Vũ",
+      "name_raw": "玄武公爵",
+      "role": "Nhân vật phụ",
+      "narration_pronoun": "ông / ngài",
+      "aliases": [],
+      "traits": "Một trong Tứ đại Công tước, phụ trách nghiên cứu thiết bị giúp Dẫn đường tiến vào tinh thần đồ cảnh."
     }
   ]
 }
