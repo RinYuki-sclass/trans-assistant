@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Demo Google Maps · Vũng Tàu 3N2Đ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f4f7f8; --surface: #fff; --text: #102a36; --muted: #526a75;
+      --border: #d9e4e8; --primary: #0b6e8a; --primary-soft: #e6f3f6;
+      --ferry: #e46b4b; --bike: #15803d; --stay: #7c3aed; --opt: #b87414;
+      --radius: 14px; --shadow: 0 6px 20px rgba(16, 42, 54, 0.06);
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: 'Be Vietnam Pro', system-ui, sans-serif; background: var(--bg); color: var(--text); }
+    .wrap { max-width: 1280px; margin: 0 auto; padding: 18px 20px 32px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; box-shadow: var(--shadow); margin-bottom: 14px; }
+    .top { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+    h1 { margin: 0; font-size: 19px; }
+    .sub { margin: 3px 0 0; font-size: 13px; color: var(--muted); }
+    .key-bar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 12px; }
+    .key-bar input { flex: 1; min-width: 260px; padding: 9px 12px; border: 1px solid var(--border); border-radius: 9px; font: inherit; font-size: 13.5px; }
+    .btn { border: 1px solid var(--border); background: #fff; color: var(--text); font: inherit; font-size: 13px; font-weight: 600; padding: 8px 14px; border-radius: 9px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 5px; }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #fff; }
+    .btn-primary:hover { filter: brightness(1.06); }
+    .filters { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 12px; }
+    .check-group { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+    .chip { display: inline-flex; align-items: center; gap: 5px; padding: 5px 10px; border: 1px solid var(--border); border-radius: 999px; background: #f8fbfc; font-size: 12.5px; font-weight: 600; cursor: pointer; }
+    .chip input { accent-color: var(--primary); margin: 0; }
+    .map-layout { display: grid; grid-template-columns: 1fr 300px; gap: 14px; }
+    #gmap { height: 540px; width: 100%; border-radius: 12px; border: 1px solid var(--border); background: #eaf1f4; display: grid; place-items: center; color: var(--muted); text-align: center; padding: 20px; }
+    .sidebar { border: 1px solid var(--border); border-radius: 12px; padding: 10px; max-height: 540px; overflow-y: auto; background: #fbfdfe; }
+    .sb-head { font-size: 12px; font-weight: 700; color: var(--muted); margin-bottom: 8px; }
+    .item { padding: 8px 9px; border: 1px solid var(--border); border-radius: 9px; background: #fff; margin-bottom: 7px; cursor: pointer; }
+    .item:hover { border-color: var(--primary); background: #f2faf9; }
+    .item-title { font-size: 13px; font-weight: 700; display: flex; align-items: center; gap: 6px; }
+    .item-sub { font-size: 11.5px; color: var(--muted); margin-top: 2px; }
+    .dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
+    .dot.ferry { background: var(--ferry); }
+    .dot.bike { background: var(--bike); }
+    .dot.stay { background: var(--stay); }
+    .dot.main { background: var(--primary); }
+    .dot.opt { background: var(--opt); }
+    .status { font-size: 12.5px; color: var(--muted); margin-top: 8px; }
+    .status.err { color: #b91c1c; font-weight: 600; }
+    .status.ok { color: #15803d; font-weight: 600; }
+    .info h4 { margin: 0 0 4px; font-size: 13.5px; color: #102a36; }
+    .info p { margin: 3px 0; font-size: 12px; color: #46606d; }
+    .info a { color: var(--primary); font-weight: 700; text-decoration: none; }
+    @media (max-width: 920px) { .map-layout { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="top">
+        <div>
+          <h1>Demo Google Maps · Vũng Tàu 3N2Đ</h1>
+          <p class="sub">Dùng thử chính dữ liệu 15 địa điểm + 3 lưu trú + 2 bến tàu + X1 thuê xe trước khi thay vào <code>index.html</code>.</p>
+        </div>
+        <a class="btn" href="index.html">← Quay lại web chính</a>
+      </div>
+      <div class="key-bar">
+        <input id="apiKeyInput" type="password" placeholder="Dán Google Maps JavaScript API Key (AIza...) vào đây" />
+        <button class="btn btn-primary" onclick="loadWithKey()">Tải Google Maps</button>
+        <button class="btn" onclick="clearSavedKey()">Xóa key đã lưu</button>
+      </div>
+      <div id="statusMsg" class="status">Key chỉ lưu trong <code>localStorage</code> trình duyệt của bạn, không gửi đi đâu khác ngoài Google Maps.</div>
+    </div>
+
+    <div class="card">
+      <div class="filters">
+        <div class="check-group" id="filterGroup"></div>
+        <label class="chip">
+          <input type="checkbox" id="routeToggle" checked onchange="renderMarkers()" />
+          Hiện đường nối theo ngày
+        </label>
+      </div>
+      <div class="map-layout">
+        <div id="gmap">
+          <div>
+            <strong>Chưa tải Google Maps</strong><br />
+            <span style="font-size:13px">Dán <code>GOOGLE_MAPS_API_KEY</code> phía trên rồi bấm <strong>Tải Google Maps</strong>.</span>
+          </div>
+        </div>
+        <aside class="sidebar" id="sidebar"></aside>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const KEY_STORAGE = 'vt_demo_gmaps_api_key';
+
+    const FERRY_TERMINALS = [
+      { id:'ben-bach-dang', code:'BĐ', name:'Bến Bạch Đằng (TP.HCM)', address:'10B Tôn Đức Thắng, Quận 1, TP.HCM', coords:[10.7731,106.7069], schedule:'08:30 có mặt · 09:00 tàu chạy', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Ben+Bach+Dang+10B+Ton+Duc+Thang+Quan+1+TPHCM', note:'Di chuyển ra bến bằng Green SM' },
+      { id:'ben-ho-may', code:'HM', name:'Bến tàu cao tốc Hồ Mây', address:'1A Trần Phú, Phường 1, Vũng Tàu', coords:[10.3504,107.0672], schedule:'12:00 cập bến', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Ben+tau+cao+toc+Ho+May+1A+Tran+Phu+Vung+Tau', note:'Điểm cập bến tại Vũng Tàu' }
+    ];
+
+    const MOTORBIKE_RENTALS = [
+      { id:'bike-1', code:'X1', name:'Thuê xe máy Vũng Tàu - CS1', address:'207/2 Võ Thị Sáu, Vũng Tàu', phone:'082.661.8888', coords:[10.3422,107.0895], mapsUrl:'https://www.google.com/maps/search/?api=1&query=207%2F2+Vo+Thi+Sau+Vung+Tau', note:'Xe số 80k · Xe ga 100k · ship tận nơi, gửi vali' }
+    ];
+
+    const ACCOMMODATION_SUGGESTIONS = [
+      { id:'s1', code:'H1', name:'Summer Beach Hotel - Back Beach', address:'45/18 Thùy Vân, Phường 2, TP. Vũng Tàu', area:'Bãi Sau', coords:[10.3315,107.0864], mapsUrl:'https://www.google.com/maps/search/?api=1&query=Summer+Beach+Hotel+Back+Beach+45%2F18+Thuy+Van+Phuong+2+Vung+Tau', note:'ĐÃ CHỐT · 2 phòng 1 giường: 300k/phòng/đêm (1tr2/2 đêm)' },
+      { id:'s3', code:'H2', name:'Dory Hotel', address:'145A Thùy Vân, Phường Thắng Tam, TP. Vũng Tàu', area:'Bãi Sau', coords:[10.3403,107.0930], mapsUrl:'https://www.google.com/maps/search/?api=1&query=Dory+Hotel+145A+Thuy+Van+Vung+Tau', note:'Khu vực Bãi Sau' },
+      { id:'s4', code:'H3', name:'Costa Hotel (Dory Hotel chi nhánh 2)', address:'2/5 Phó Đức Chính, Phường Vũng Tàu, TP. HCM', area:'Bãi Sau', coords:[10.3373,107.0896], mapsUrl:'https://www.google.com/maps/search/?api=1&query=Costa+Hotel+2%2F5+Pho+Duc+Chinh+Vung+Tau', note:'ĐT: 0796533648 · 0979.374.339' }
+    ];
+
+    const VUNG_TAU_PLACES = [
+      { id:'p1', stt:1, name:'Chùa Hộ Pháp (Thích Ca Phật Đài)', address:'608 Trần Phú', dayKey:'day1', priority:'Đi chính', schedule:'8/1 (T6) - Chiều', coords:[10.3746,107.0705], mapsUrl:'https://www.google.com/maps/search/?api=1&query=Chua+Ho+Phap+Thich+Ca+Phat+Dai+608+Tran+Phu+Vung+Tau', note:'' },
+      { id:'p2', stt:2, name:'Đền Thánh Đức Mẹ Bãi Dâu', address:'140A Trần Phú', dayKey:'day1', priority:'Đi chính', schedule:'8/1 (T6) - Chiều', coords:[10.3715,107.0624], mapsUrl:'https://www.google.com/maps/search/?api=1&query=Den+Thanh+Duc+Me+Bai+Dau+140A+Tran+Phu+Vung+Tau', note:'View biển đẹp' },
+      { id:'p3', stt:3, name:'Moana', address:'Hẻm 60 Trần Phú, Bãi Dâu', dayKey:'day1', priority:'Đi chính', schedule:'8/1 (T6) - Chiều', coords:[10.3777,107.0557], mapsUrl:'https://www.google.com/maps/search/?api=1&query=Moana+Hem+60+Tran+Phu+Vung+Tau', note:'Ngắm hoàng hôn' },
+      { id:'p4', stt:4, name:'Dinh Cô (Long Hải)', address:'Đường Hai Bà Trưng, Long Hải', dayKey:'day2', priority:'Đi chính', schedule:'9/1 (T7) - Sáng', coords:[10.3863,107.2356], mapsUrl:'https://www.google.com/maps/search/?api=1&query=Dinh+Co+Long+Hai+Ba+Ria+Vung+Tau', note:'Cách trung tâm VT ~15–20 km' },
+      { id:'p5', stt:5, name:'Hồ Mây', address:'1A Trần Phú, P.1', dayKey:'day2', priority:'Đi chính', schedule:'9/1 (T7) - Chiều', coords:[10.3595,107.0677], mapsUrl:'https://www.google.com/maps/search/?api=1&query=Ho+May+Park+1A+Tran+Phu+Vung+Tau', note:'~500k' },
+      { id:'p6', stt:6, name:'Hồ Mây đêm', address:'1A Trần Phú, P.1', dayKey:'day2', priority:'Đi chính', schedule:'9/1 (T7) - Tối', coords:[10.3598,107.0682], mapsUrl:'https://www.google.com/maps/search/?api=1&query=Ho+May+Park+1A+Tran+Phu+Vung+Tau', note:'Check lịch show T7' },
+      { id:'p7', stt:7, name:'Mũi Nghinh Phong', address:'1 Hạ Long, P.2', dayKey:'day3', priority:'Đi chính', schedule:'10/1 (CN) - Sáng', coords:[10.3205,107.0837], mapsUrl:'https://www.google.com/maps/search/?api=1&query=Mui+Nghinh+Phong+1+Ha+Long+Vung+Tau', note:'Miễn phí' },
+      { id:'p8', stt:8, name:'Bạch Dinh', address:'4–6 Trần Phú, P.1', dayKey:'day3', priority:'Đi chính', schedule:'10/1 (CN) - Sáng', coords:[10.3507,107.0686], mapsUrl:'https://www.google.com/maps/search/?api=1&query=Bach+Dinh+4+Tran+Phu+Vung+Tau', note:'15k' },
+      { id:'p9', stt:9, name:'Vũng Tàu museum', address:'4 Trần Phú, P.1', dayKey:'day3', priority:'Đi chính', schedule:'10/1 (CN) - Sáng', coords:[10.3505,107.0697], mapsUrl:'https://maps.app.goo.gl/inLVXMVaqiTYWnsx5', note:'Sát Bạch Dinh' },
+      { id:'p10', stt:10, name:'Bảo tàng Vũ khí cổ Robert Taylor', address:'98 Trần Hưng Đạo', dayKey:'day3', priority:'Tùy chọn', schedule:'10/1 (CN) - Trưa', coords:[10.3511,107.0748], mapsUrl:'https://www.google.com/maps/search/?api=1&query=Bao+tang+Vu+khi+co+Robert+Taylor+98+Tran+Hung+Dao+Vung+Tau', note:'Tránh nắng tùy chọn' },
+      { id:'p11', stt:11, name:'Cà phê chó (Cat Coffee)', address:'603 Nguyễn An Ninh', dayKey:'day3', priority:'Tùy chọn', schedule:'10/1 (CN) - Trưa', coords:[10.3701,107.0802], mapsUrl:'https://www.google.com/maps/search/?api=1&query=Cat+Coffee+603+Nguyen+An+Ninh+Vung+Tau', note:'Tùy chọn' },
+      { id:'p12', stt:12, name:'Tháp Tam Thắng', address:'Thùy Vân & Lê Hồng Phong', dayKey:'day1', priority:'Đi chính', schedule:'8/1 (T6) - Tối', coords:[10.3454,107.0973], mapsUrl:'https://www.google.com/maps/search/?api=1&query=Thap+Tam+Thang+Thuy+Van+Vung+Tau', note:'Miễn phí' },
+      { id:'p13', stt:13, name:'Chợ đêm Vũng Tàu', address:'Hẻm 151 Thùy Vân', dayKey:'day1', priority:'Đi chính', schedule:'8/1 (T6) - Tối', coords:[10.3401,107.0909], mapsUrl:'https://www.google.com/maps/search/?api=1&query=Cho+dem+Vung+Tau+151+Thuy+Van', note:'Mở 15:00–01:00' },
+      { id:'p14', stt:14, name:'Công viên Vũng Tàu (Thùy Vân)', address:'Dọc đường Thùy Vân', dayKey:'day1', priority:'Đi chính', schedule:'8/1 (T6) - Tối', coords:[10.3398,107.0932], mapsUrl:'https://www.google.com/maps/search/?api=1&query=Cong+vien+Thuy+Van+Vung+Tau', note:'Miễn phí' },
+      { id:'p15', stt:15, name:'Moco Coffee (Long Hải)', address:'445 Nguyễn Tất Thành, Long Hải', dayKey:'day2', priority:'Đi chính', schedule:'9/1 (T7) - Sáng', coords:[10.3981,107.2348], mapsUrl:'https://www.google.com/maps/search/?api=1&query=The+Moco+Coffee+445+Nguyen+Tat+Thanh+Long+Hai', note:'Sát Dinh Cô ~1,3 km' }
+    ];
+
+    const ALL_FILTERS = ['ferry', 'bike', 'stay', 'day1', 'day2', 'day3', 'Đi chính', 'Tùy chọn'];
+    const FILTER_LABELS = [
+      ['ferry', `Bến tàu (${FERRY_TERMINALS.length})`],
+      ['bike', `Thuê xe (${MOTORBIKE_RENTALS.length})`],
+      ['stay', `Lưu trú (${ACCOMMODATION_SUGGESTIONS.length})`],
+      ['day1', 'Ngày 1 · T6'],
+      ['day2', 'Ngày 2 · T7'],
+      ['day3', 'Ngày 3 · CN'],
+      ['Đi chính', 'Đi chính'],
+      ['Tùy chọn', 'Tùy chọn']
+    ];
+    let activeFilters = new Set(ALL_FILTERS);
+    let gMap = null;
+    let infoWin = null;
+    let markers = [];
+    let polylines = [];
+    let markerById = {};
+
+    const esc = s => String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+
+    function renderFilterBar() {
+      const el = document.getElementById('filterGroup');
+      const allOn = ALL_FILTERS.every(k => activeFilters.has(k));
+      el.innerHTML = `<label class="chip" style="font-weight:700"><input type="checkbox" id="cbAll" ${allOn ? 'checked' : ''} onchange="toggleAll(this.checked)"> Tất cả</label>` +
+        FILTER_LABELS.map(([k, lbl]) => `<label class="chip"><input type="checkbox" name="fCb" value="${esc(k)}" ${activeFilters.has(k) ? 'checked' : ''} onchange="toggleOne('${esc(k)}', this.checked)"> ${esc(lbl)}</label>`).join('');
+    }
+    function toggleOne(k, checked) {
+      if (checked) activeFilters.add(k); else activeFilters.delete(k);
+      const cbAll = document.getElementById('cbAll');
+      if (cbAll) cbAll.checked = ALL_FILTERS.every(x => activeFilters.has(x));
+      renderMarkers();
+    }
+    function toggleAll(checked) {
+      activeFilters = checked ? new Set(ALL_FILTERS) : new Set();
+      document.querySelectorAll('input[name="fCb"]').forEach(el => { el.checked = checked; });
+      renderMarkers();
+    }
+
+    function setStatus(msg, cls = '') {
+      const el = document.getElementById('statusMsg');
+      el.className = 'status' + (cls ? ' ' + cls : '');
+      el.innerHTML = msg;
+    }
+
+    function loadWithKey() {
+      const key = document.getElementById('apiKeyInput').value.trim();
+      if (!key) { setStatus('Vui lòng dán API key trước khi tải.', 'err'); return; }
+      localStorage.setItem(KEY_STORAGE, key);
+      if (window.google && window.google.maps) { initGoogleMap(); return; }
+      setStatus('Đang tải Google Maps JavaScript API...');
+      const old = document.getElementById('gmapsScript');
+      if (old) old.remove();
+      const s = document.createElement('script');
+      s.id = 'gmapsScript';
+      s.async = true;
+      s.src = `https://maps.googleapis.com/maps/api/js?key=${encodeURIComponent(key)}&callback=initGoogleMap`;
+      s.onerror = () => setStatus('Không tải được Google Maps API. Kiểm tra lại kết nối mạng hoặc API key.', 'err');
+      document.head.appendChild(s);
+    }
+
+    function clearSavedKey() {
+      localStorage.removeItem(KEY_STORAGE);
+      document.getElementById('apiKeyInput').value = '';
+      setStatus('Đã xóa API key khỏi trình duyệt.', '');
+    }
+
+    window.gm_authFailure = () => {
+      setStatus('Google Maps báo lỗi xác thực key (kiểm tra Billing, đã bật Maps JavaScript API, hoặc HTTP referrer restriction).', 'err');
+    };
+
+    window.initGoogleMap = () => {
+      gMap = new google.maps.Map(document.getElementById('gmap'), {
+        center: { lat: 10.350, lng: 107.082 },
+        zoom: 13,
+        mapTypeControl: true,
+        streetViewControl: true
+      });
+      infoWin = new google.maps.InfoWindow();
+      setStatus('Đã tải Google Maps thành công!', 'ok');
+      renderMarkers();
+    };
+
+    function clearOverlays() {
+      markers.forEach(m => m.setMap(null));
+      polylines.forEach(p => p.setMap(null));
+      markers = []; polylines = []; markerById = {};
+    }
+
+    function addMarker(item, color, label, cls, html) {
+      const m = new google.maps.Marker({
+        position: { lat: item.coords[0], lng: item.coords[1] },
+        map: gMap,
+        title: item.name,
+        label: { text: String(label), color: '#fff', fontSize: '11px', fontWeight: '700' },
+        icon: {
+          path: google.maps.SymbolPath.CIRCLE,
+          fillColor: color,
+          fillOpacity: 1,
+          strokeColor: '#fff',
+          strokeWeight: 2,
+          scale: 13
+        }
+      });
+      m.addListener('click', () => {
+        infoWin.setContent(`<div class="info">${html}</div>`);
+        infoWin.open(gMap, m);
+      });
+      markers.push(m);
+      markerById[item.id] = { m, html };
+      return m;
+    }
+
+    function getVisibleData() {
+      const daySel = ['day1','day2','day3'].filter(d => activeFilters.has(d));
+      const priSel = ['Đi chính','Tùy chọn'].filter(p => activeFilters.has(p));
+      const places = (daySel.length || priSel.length) ? VUNG_TAU_PLACES.filter(p =>
+        (!daySel.length || daySel.includes(p.dayKey)) && (!priSel.length || priSel.includes(p.priority))
+      ) : [];
+      return {
+        ferry: activeFilters.has('ferry') ? FERRY_TERMINALS : [],
+        bike: activeFilters.has('bike') ? MOTORBIKE_RENTALS : [],
+        stay: activeFilters.has('stay') ? ACCOMMODATION_SUGGESTIONS : [],
+        places, daySel, priSel
+      };
+    }
+
+    function renderMarkers() {
+      const { ferry, bike, stay, places, daySel, priSel } = getVisibleData();
+      const sbItems = [];
+
+      ferry.forEach(f => sbItems.push({ id: f.id, cls: 'ferry', title: `${f.code} · ${f.name}`, sub: f.schedule }));
+      bike.forEach(b => sbItems.push({ id: b.id, cls: 'bike', title: `${b.code} · ${b.name}`, sub: `${b.phone} · ${b.note}` }));
+      stay.forEach(s => sbItems.push({ id: s.id, cls: 'stay', title: `${s.code}. ${s.name}`, sub: s.area }));
+      places.forEach(p => sbItems.push({ id: p.id, cls: p.priority === 'Đi chính' ? 'main' : 'opt', title: `${p.stt}. ${p.name}`, sub: `${p.priority} · ${p.schedule}` }));
+
+      document.getElementById('sidebar').innerHTML = `<div class="sb-head">Danh sách trên bản đồ (${sbItems.length})</div>` +
+        sbItems.map(it => `<div class="item" onclick="focusPin('${it.id}')"><div class="item-title"><span class="dot ${it.cls}"></span>${esc(it.title)}</div><div class="item-sub">${esc(it.sub)}</div></div>`).join('');
+
+      if (!gMap) return;
+      clearOverlays();
+      const bounds = new google.maps.LatLngBounds();
+
+      ferry.forEach(f => {
+        const m = addMarker(f, '#e46b4b', f.code, 'ferry', `<h4>⛴ ${esc(f.name)}</h4><p>${esc(f.address)}</p><p><strong>${esc(f.schedule)}</strong></p><p>${esc(f.note)}</p><a href="${esc(f.mapsUrl)}" target="_blank" rel="noopener">Mở Google Maps ↗</a>`);
+        bounds.extend(m.getPosition());
+      });
+      bike.forEach(b => {
+        const m = addMarker(b, '#15803d', b.code, 'bike', `<h4>🛵 ${esc(b.code)} · ${esc(b.name)}</h4><p>${esc(b.address)}</p><p><strong>SĐT:</strong> ${esc(b.phone)}</p><p>${esc(b.note)}</p><a href="${esc(b.mapsUrl)}" target="_blank" rel="noopener">Mở Google Maps ↗</a>`);
+        bounds.extend(m.getPosition());
+      });
+      stay.forEach(s => {
+        const m = addMarker(s, '#7c3aed', s.code, 'stay', `<h4>🏠 ${esc(s.code)}. ${esc(s.name)}</h4><p>${esc(s.address)}</p><p>${esc(s.note)}</p><a href="${esc(s.mapsUrl)}" target="_blank" rel="noopener">Mở Google Maps ↗</a>`);
+        bounds.extend(m.getPosition());
+      });
+      places.forEach(p => {
+        const color = p.priority === 'Đi chính' ? '#0b6e8a' : '#b87414';
+        const m = addMarker(p, color, p.stt, p.priority === 'Đi chính' ? 'main' : 'opt', `<h4>#${p.stt}. ${esc(p.name)}</h4><p>${esc(p.address)}</p><p><strong>${esc(p.priority)}</strong> · ${esc(p.schedule)}</p>${p.note ? `<p>${esc(p.note)}</p>` : ''}<a href="${esc(p.mapsUrl)}" target="_blank" rel="noopener">Mở Google Maps ↗</a>`);
+        bounds.extend(m.getPosition());
+      });
+
+      if (document.getElementById('routeToggle').checked && (daySel.length || priSel.includes('Đi chính'))) {
+        const colors = { day1: '#e46b4b', day2: '#0b6e8a', day3: '#1d8a67' };
+        ['day1','day2','day3'].forEach(dk => {
+          if (daySel.length && !daySel.includes(dk)) return;
+          const pts = places.filter(p => p.dayKey === dk && p.priority === 'Đi chính').map(p => ({ lat: p.coords[0], lng: p.coords[1] }));
+          if (pts.length >= 2) {
+            const line = new google.maps.Polyline({
+              path: pts, strokeColor: colors[dk], strokeOpacity: 0.75, strokeWeight: 3, map: gMap
+            });
+            polylines.push(line);
+          }
+        });
+      }
+
+      if (!bounds.isEmpty()) gMap.fitBounds(bounds, 40);
+    }
+
+    function focusPin(id) {
+      const entry = markerById[id];
+      if (!gMap || !entry) return;
+      gMap.panTo(entry.m.getPosition());
+      gMap.setZoom(16);
+      infoWin.setContent(`<div class="info">${entry.html}</div>`);
+      infoWin.open(gMap, entry.m);
+    }
+
+    renderFilterBar();
+    renderMarkers();
+    const saved = localStorage.getItem(KEY_STORAGE);
+    if (saved) {
+      document.getElementById('apiKeyInput').value = saved;
+      loadWithKey();
+    }
+  </script>
+</body>
+</html>
