@@ -24,7 +24,7 @@ Hương bạch đàn thanh u thoang thoảng bao bọc lấy hắn, hơi ấm tr
 
 Ân Vân Thương.
 
-Sao anh lại có mặt ở đây?
+Sao y lại có mặt ở đây?
 
 Dự cảm kinh hoàng quen thuộc đến tột cùng bất chợt dâng trào trong lòng hắn. Hiện thực quả thực phi lý hơn cả tưởng tượng; người giờ phút này đứng sau lưng hắn, thần sắc nhàn nhạt cao quý mà diễm lệ, chẳng phải Ân Vân Thương thì còn có thể là ai?
 
@@ -62,7 +62,7 @@ Cho nên cầu xin huynh, đừng chết trước mặt đệ thêm một lần 
 
 Ân Vân Thương nhìn hắn mỉm cười, động tác rất khẽ, song thái độ rút tay mình về lại chẳng mảy may do dự.
 
-Đôi mày mắt tựa ngọc của anh dưới ánh sáng lờ mờ được nhuộm lên nét thanh lãnh trong suốt, vừa bi mẫn lại vừa ôn hòa. Ân Vân Thương giống như tượng Quan Âm bằng sứ, dẫu dễ vỡ vẫn sắc bén, đủ sức che chở cho muôn dân thiên hạ đều được nở nụ cười.
+Đôi mày mắt tựa ngọc của y dưới ánh sáng lờ mờ được nhuộm lên nét thanh lãnh trong suốt, vừa bi mẫn lại vừa ôn hòa. Ân Vân Thương giống như tượng Quan Âm bằng sứ, dẫu dễ vỡ vẫn sắc bén, đủ sức che chở cho muôn dân thiên hạ đều được nở nụ cười.
 
 Bồ tát đất qua sông, Quan Âm sứ nuôi hổ.
 
@@ -72,7 +72,7 @@ Lâm Huyền Độ cảm thấy khoảng trống rỗng trong lòng mình hệt 
 
 “Tuy ngươi thật đáng ghét, nhưng để ngươi cứ thế chết không minh bạch như vậy, ta cũng không làm nổi.”
 
-Đầu ngón tay Ân Vân Thương lạnh buốt, khẽ ấn lên mi tâm Lâm Huyền Độ liền khiến hắn chẳng thể nhúc nhích; lúc này hắn mới phát hiện đối phương sớm đã hạ chú lên người mình, giam chặt hắn tại chỗ, chỉ có thể trơ mắt nhìn Ân Vân Thương bước về phía kết cục mà anh tự lựa chọn.
+Đầu ngón tay Ân Vân Thương lạnh buốt, khẽ ấn lên mi tâm Lâm Huyền Độ liền khiến hắn chẳng thể nhúc nhích; lúc này hắn mới phát hiện đối phương sớm đã hạ chú lên người mình, giam chặt hắn tại chỗ, chỉ có thể trơ mắt nhìn Ân Vân Thương bước về phía kết cục mà y tự lựa chọn.
 
 Tàn nhẫn biết bao.
 
@@ -80,7 +80,7 @@ Vậy mà nụ cười lại dịu dàng đến thế.
 
 Ân Vân Thương hẳn là có điều gì đó muốn nói, nhưng rốt cuộc vẫn nuốt trọn tất cả vào trong.
 
-Anh chỉ khẽ vuốt nhẹ nốt ruồi lệ nơi đuôi mắt Lâm Huyền Độ, thấp giọng buông một câu:
+Y chỉ khẽ vuốt nhẹ nốt ruồi lệ nơi đuôi mắt Lâm Huyền Độ, thấp giọng buông một câu:
 
 “Đừng sợ.”
 
@@ -110,9 +110,9 @@ Hai ta sẽ không bước chung vào dòng sông ấy nữa, chúng ta sẽ có
 
 ……
 
-Ân Vân Thương vừa tỉnh giấc, bức thư của gia chủ gửi tới liền phá hỏng tâm trạng tốt đẹp cả ngày của anh.
+Ân Vân Thương vừa tỉnh giấc, bức thư của gia chủ gửi tới liền phá hỏng tâm trạng tốt đẹp cả ngày của y.
 
-“Hôn ước… Từ đâu lại mọc ra một cái hôn ước với Lâm gia thế này?” Anh ngơ ngác nhìn vị tộc thúc tới truyền lời: “Mọi người nghiêm túc đấy à?”
+“Hôn ước… Từ đâu lại mọc ra một cái hôn ước với Lâm gia thế này?” Y ngơ ngác nhìn vị tộc thúc tới truyền lời: “Mọi người nghiêm túc đấy à?”
 
 Tộc thúc cũng chỉ biết gật đầu.
 
@@ -122,7 +122,7 @@ Huống hồ hai gia tộc nếu cường cường liên thủ, cũng chẳng m�
 
 Trong lòng Ân Vân Thương tuy có kháng cự nhưng cũng chẳng tiện phát tác, chỉ đành miễn cưỡng nhận lời chọn ngày gặp mặt, thầm nghĩ tới lúc đó kiếm cớ từ chối đối phương là xong.
 
-Song anh chẳng ngờ câu chọn ngày buột miệng nói qua loa ấy lại biến thành ngay ngày hôm sau.
+Song y chẳng ngờ câu chọn ngày buột miệng nói qua loa ấy lại biến thành ngay ngày hôm sau.
 
 Các bậc trưởng bối bận nghị sự nên rời đi cả, thế là chỉ còn lại hai kẻ xa lạ bị một tờ hôn ước trói buộc vào nhau một cách khó hiểu ở lại trong gian phòng phụ, bầu không khí tràn ngập vẻ tĩnh lặng xen lẫn ngượng ngùng.
 
@@ -132,25 +132,25 @@ Lâm Huyền Độ, tiên cốt bẩm sinh, thiếu chủ Lâm gia.
 
 Hôm nay gặp mặt, quả nhiên cũng xứng với danh tiếng.
 
-Kỳ thực trông cũng khá thuận mắt, chút bất mãn trong lòng anh vì thế mà vơi đi ít nhiều, nhưng vẫn chẳng tài nào chấp nhận nổi.
+Kỳ thực trông cũng khá thuận mắt, chút bất mãn trong lòng y vì thế mà vơi đi ít nhiều, nhưng vẫn chẳng tài nào chấp nhận nổi.
 
 Dẫu sao bỗng dưng nhảy ra một người, đột ngột đòi cùng mình nắm tay trọn đời, đổi lại là ai cũng sẽ thấy khó hiểu cả.
 
 Vì vậy vừa nãy nghe nói hai người phải ở riêng với nhau, Ân Vân Thương không hề từ chối.
 
-Trong lòng anh thầm nghĩ đối phương chắc chắn cũng không tình nguyện giống mình, vừa khéo có thể bàn bạc chuyện hủy hôn ước…
+Trong lòng y thầm nghĩ đối phương chắc chắn cũng không tình nguyện giống mình, vừa khéo có thể bàn bạc chuyện hủy hôn ước…
 
 Khoan đã.
 
 Ân Vân Thương nhìn bàn tay mình đột nhiên bị nắm lấy mà ngẩn người.
 
-Còn chưa kịp nói câu nào, khớp ngón tay đối phương đã luồn vào kẽ tay anh, mười ngón đan chặt lấy nhau.
+Còn chưa kịp nói câu nào, khớp ngón tay đối phương đã luồn vào kẽ tay y, mười ngón đan chặt lấy nhau.
 
-“Ngươi…” Ân Vân Thương hơi chẳng biết nên nói gì, anh cúi đầu nhìn đôi tay đang đan chặt, rồi lại ngẩng đầu nhìn thần sắc bình tĩnh của đối phương, trong đôi mắt vàng kim tràn đầy vẻ nghi hoặc: “Hai ta…”
+“Ngươi…” Ân Vân Thương hơi chẳng biết nên nói gì, y cúi đầu nhìn đôi tay đang đan chặt, rồi lại ngẩng đầu nhìn thần sắc bình tĩnh của đối phương, trong đôi mắt vàng kim tràn đầy vẻ nghi hoặc: “Hai ta…”
 
 Hai ta chẳng phải mới gặp nhau lần đầu sao?
 
-Lâm Huyền Độ khóa chặt tay anh; dù trong lòng có muôn vàn dục vọng chiếm hữu gần như cố chấp đang cuộn trào, nỗi khát khao tích tụ suốt hai vòng luân hồi khiến hắn hận không thể lập tức nuốt chửng sư huynh ngay tại đây, song trên mặt hắn vẫn giữ nguyên nụ cười ôn nhuận.
+Lâm Huyền Độ khóa chặt tay y; dù trong lòng có muôn vàn dục vọng chiếm hữu gần như cố chấp đang cuộn trào, nỗi khát khao tích tụ suốt hai vòng luân hồi khiến hắn hận không thể lập tức nuốt chửng sư huynh ngay tại đây, song trên mặt hắn vẫn giữ nguyên nụ cười ôn nhuận.
 
 “Đừng trách ta đường đột. Trong lòng ta đã mong gặp ngươi từ lâu, hôm nay trông thấy lại càng thích không chịu nổi, nên mới chẳng kìm lòng được.”
 
@@ -158,9 +158,9 @@ Lâm Huyền Độ khóa chặt tay anh; dù trong lòng có muôn vàn dục v�
 
 Ân Vân Thương dè dặt khẽ cựa quậy, sau khi nhận ra đối phương chẳng có lấy nửa phần ý định buông tay thì thực sự có chút mờ mịt.
 
-Khách đến nhà, anh không thể thực sự động thủ đánh nhau với người ta, huống hồ dao động linh lực trên người đối phương cũng rõ ràng chẳng hề yếu hơn anh, nhỡ làm ầm lên bên ngoài ắt sẽ phát giác.
+Khách đến nhà, y không thể thực sự động thủ đánh nhau với người ta, huống hồ dao động linh lực trên người đối phương cũng rõ ràng chẳng hề yếu hơn y, nhỡ làm ầm lên bên ngoài ắt sẽ phát giác.
 
-Anh không thể làm cục diện trở nên căng thẳng tới mức ấy.
+Y không thể làm cục diện trở nên căng thẳng tới mức ấy.
 
 Phiền phức.
 

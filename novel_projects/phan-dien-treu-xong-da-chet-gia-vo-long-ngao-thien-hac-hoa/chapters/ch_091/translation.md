@@ -8,7 +8,7 @@ Kiếm sư đứng nguyên tại chỗ, sắc mặt khó coi, hiển nhiên ch�
 
 Ân Vân Thương đứng dậy, chậm rãi bước tới cách vị kiếm sĩ kia vài bước chân mới dừng lại, đoạn hướng về phía Mạc Dung Tố chắp tay cho có lệ, coi như hành lễ.
 
-“Bệ hạ thứ lỗi. Vân mỗ thất lễ.” Anh nhìn vị kiếm sư giữa điện, cười như không cười, “Nhưng một mình múa kiếm chẳng khỏi quá tẻ nhạt. Chi bằng hai người đối chiêu, thế mới thú vị. Bệ hạ thấy sao?”
+“Bệ hạ thứ lỗi. Vân mỗ thất lễ.” Y nhìn vị kiếm sư giữa điện, cười như không cười, “Nhưng một mình múa kiếm chẳng khỏi quá tẻ nhạt. Chi bằng hai người đối chiêu, thế mới thú vị. Bệ hạ thấy sao?”
 
 Trong điện vang lên một tràng bàn tán khe khẽ.
 
@@ -20,7 +20,7 @@ Lúc nói lời này ngữ khí của y chậm rãi khoan thai, tựa hồ đang
 
 Ân Vân Thương xoay người lại, đối diện thẳng về phía Thẩm Hạc, nhướng mày: “Quốc sư nói phải, cung quy quả thật không thể khinh suất phế bỏ.”
 
-Anh ngừng một nhịp, lại bật cười, trong giọng điệu mang theo chút lười biếng và vẻ khinh miệt chẳng buồn che giấu: “Nhưng mà, đối phó với thứ công phu hạ tam lạm này, Vân mỗ vẫn chưa cần dùng tới kiếm.”
+Y ngừng một nhịp, lại bật cười, trong giọng điệu mang theo chút lười biếng và vẻ khinh miệt chẳng buồn che giấu: “Nhưng mà, đối phó với thứ công phu hạ tam lạm này, Vân mỗ vẫn chưa cần dùng tới kiếm.”
 
 Sự kiêu ngạo đương nhiên đến mức hiển nhiên.
 
@@ -70,11 +70,11 @@ Mạo phạm thiên nhan, là tội phải mất đầu.
 
 Ân Vân Thương đứng giữa điện, sống lưng thẳng tắp, chẳng có mảy may sợ hãi.
 
-Anh nhìn bộ dạng nắm chắc phần thắng của Mạc Dung Tố, chẳng hiểu sao bỗng thấy hơi buồn cười.
+Y nhìn bộ dạng nắm chắc phần thắng của Mạc Dung Tố, chẳng hiểu sao bỗng thấy hơi buồn cười.
 
 Sừng giao long.
 
-Anh đương nhiên nhớ thứ đó.
+Y đương nhiên nhớ thứ đó.
 
 Giao sinh một sừng, rồng có hai sừng. Vốn cùng chung cội nguồn.
 
@@ -98,15 +98,15 @@ Phải phong lưu, phải thanh cao, phải ngạo nghễ khinh đời, phải c
 
 Ân Vân Thương dưới nền giáo dục thất bại của Ân gia lại tự học thành tài, coi như vô tình chạm trúng kỳ vọng của thế gia.
 
-Năm xưa anh cứ thế tới Nam Quốc trừ giao.
+Năm xưa y cứ thế tới Nam Quốc trừ giao.
 
-Con thủy giao kia bị anh đánh cho tơi tả nát bươm. Khắp trên dưới toàn thân cũng chỉ còn sót lại một chiếc sừng rồng coi như nguyên vẹn.
+Con thủy giao kia bị y đánh cho tơi tả nát bươm. Khắp trên dưới toàn thân cũng chỉ còn sót lại một chiếc sừng rồng coi như nguyên vẹn.
 
-Anh tiện tay chém chết con giao, bẻ lấy sừng rồng ước lượng thử, cảm thấy mang theo vướng víu bèn tiện tay vứt lên bờ, sai quan lại niêm phong cất vào quốc khố.
+Y tiện tay chém chết con giao, bẻ lấy sừng rồng ước lượng thử, cảm thấy mang theo vướng víu bèn tiện tay vứt lên bờ, sai quan lại niêm phong cất vào quốc khố.
 
 Bởi vì chướng mắt chẳng thèm.
 
-Thuở ấy anh tu vi Kim Đan kỳ, Thiên giai kim linh căn, một thanh Vô Ngung trong tay, khắp thiên hạ nơi nào chẳng đi được. Chẳng qua chỉ là chiếc sừng giao long, anh căn bản chẳng đặt vào mắt.
+Thuở ấy y tu vi Kim Đan kỳ, Thiên giai kim linh căn, một thanh Vô Ngung trong tay, khắp thiên hạ nơi nào chẳng đi được. Chẳng qua chỉ là chiếc sừng giao long, y căn bản chẳng đặt vào mắt.
 
 Không ngờ năm năm sau, lại phải vì thứ đồ ấy mà rình rang đánh cược với người ta.
 
@@ -114,25 +114,25 @@ Vận mệnh quả thực là thứ thích trêu ngươi.
 
 Nhưng dù vậy thì đã sao?
 
-Anh và Mạc Vãn Nghiêu hiện giờ coi như đứng chung một chiến tuyến, vậy thứ đối phương muốn chính là thứ anh muốn.
+Y và Mạc Vãn Nghiêu hiện giờ coi như đứng chung một chiến tuyến, vậy thứ đối phương muốn chính là thứ y muốn.
 
-Đã là thứ Ân Vân Thương anh mở miệng đòi ở đây, thế thì dẫu có là Thiên Vương Lão Tử đi chăng nữa, cũng chẳng có lý do gì mà không đưa cho anh.
+Đã là thứ Ân Vân Thương y mở miệng đòi ở đây, thế thì dẫu có là Thiên Vương Lão Tử đi chăng nữa, cũng chẳng có lý do gì mà không đưa cho y.
 
 Ân Vân Thương cúi đầu bật cười khẽ, ý cười rất nhạt, rơi vào mắt người ngoài càng giống sự giễu cợt trước bầu không khí ngưng trệ khắp đại điện.
 
-Anh ngẩng đầu nhìn về phía chủ tọa, trong giọng nói chẳng có nửa phần do dự, thậm chí có thể xem là nhẹ nhàng:
+Y ngẩng đầu nhìn về phía chủ tọa, trong giọng nói chẳng có nửa phần do dự, thậm chí có thể xem là nhẹ nhàng:
 
 “Bệ hạ thịnh tình, thần không dám từ chối.”
 
-Anh nghiêng đầu, ánh mắt xuyên qua đám đông xiêm y lộng lẫy hương phấn nồng nàn, rơi lên người Mạc Vãn Nghiêu.
+Y nghiêng đầu, ánh mắt xuyên qua đám đông xiêm y lộng lẫy hương phấn nồng nàn, rơi lên người Mạc Vãn Nghiêu.
 
 Công chúa đang ngồi sau bàn tiệc, sắc mặt bình tĩnh, ánh mắt tựa mặt nước phẳng lặng, tám hướng gió thổi chẳng lay động. Trong thần sắc của nàng chẳng có mảy may hoảng hốt, dường như đã sớm liệu trước mọi sự.
 
 Người như Ân Vân Thương, áo ngọc trường kiếm xứng phong lưu, dẫu không có kiếm trong tay vẫn sắc bén đến mức thế không thể cản.
 
-“Công chúa,” anh mỉm cười nói, “chi bằng ban cho thần một món binh khí thuận tay?”
+“Công chúa,” y mỉm cười nói, “chi bằng ban cho thần một món binh khí thuận tay?”
 
-Mạc Vãn Nghiêu đặt chén trà xuống, ngước mắt nhìn anh.
+Mạc Vãn Nghiêu đặt chén trà xuống, ngước mắt nhìn y.
 
 Nàng ngồi giữa muôn vàn ánh nến và gấm vóc lụa là, rõ ràng dung mạo tú lệ, ấy vậy mà lại mang tới cho người ta cảm giác thâm sâu khó lường, nắm chắc phần thắng trong tay.
 
@@ -140,7 +140,7 @@ Nàng dường như suy nghĩ một lát, đoạn vươn tay đón lấy một n
 
 Ước chừng dài hơn hai thước, đầu cành còn điểm xuyết vài đóa hoa lê trắng hé nở, dưới ánh nến tỏa ra thứ ánh sáng ôn nhuận dịu dàng.
 
-Nàng cầm lấy nhành cây ấy, uyển chuyển bước tới trước mặt Ân Vân Thương, trao nó vào tay anh, ngữ khí mang theo ý cười gần như thân mật:
+Nàng cầm lấy nhành cây ấy, uyển chuyển bước tới trước mặt Ân Vân Thương, trao nó vào tay y, ngữ khí mang theo ý cười gần như thân mật:
 
 “Năm nay hoa lê trong cung nở rộ,” nàng nói, “chi bằng ban cho ngươi một nhành lê, Vân lang, ngươi hãy cẩn thận, thay bản cung giành lấy ân thưởng của hoàng huynh.”
 
@@ -150,9 +150,9 @@ Nàng trao nhành hoa lê kia vào tay Ân Vân Thương.
 
 Mấy đóa hoa lê trên đầu cành dưới ánh đèn trắng muốt như tuyết, nhụy hoa phớt chút sắc vàng nhạt, còn vương hơi ẩm của sương đêm.
 
-Khéo thay lại là dáng vẻ anh quen thuộc nhất.
+Khéo thay lại là dáng vẻ y quen thuộc nhất.
 
-Anh nắm lấy nhành lê kia, đầu ngón tay chầm chậm trượt dọc theo thân cành, cảm nhận từng thớ gỗ hơi thô ráp, đoạn ngước mắt nhìn vị kiếm sư sắc mặt xanh mét đối diện, khẽ cười.
+Y nắm lấy nhành lê kia, đầu ngón tay chầm chậm trượt dọc theo thân cành, cảm nhận từng thớ gỗ hơi thô ráp, đoạn ngước mắt nhìn vị kiếm sư sắc mặt xanh mét đối diện, khẽ cười.
 
 “Xin chỉ giáo.”
 

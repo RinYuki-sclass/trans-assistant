@@ -26,7 +26,7 @@ Vì thế hôm nay Liễu Thanh Âm cố ý ghé qua Thanh Hư Phong một chuy�
 
 “Ta tự vào là được.”
 
-Thế này càng hay, nếu bắt gặp quả tang anh đang bắt nạt người ta, nàng vừa khéo có thể đường đường chính chính bảo Ân Vân Thương thu liễm lại chút. Hoặc trực tiếp dẫn Lâm Huyền Độ đi cũng chẳng sao. Đỡ cho đệ ấy phải chịu khổ thêm.
+Thế này càng hay, nếu bắt gặp quả tang y đang bắt nạt người ta, nàng vừa khéo có thể đường đường chính chính bảo Ân Vân Thương thu liễm lại chút. Hoặc trực tiếp dẫn Lâm Huyền Độ đi cũng chẳng sao. Đỡ cho đệ ấy phải chịu khổ thêm.
 
 Nàng cứ tính toán như vậy rồi đẩy cửa bước vào.
 
@@ -34,7 +34,7 @@ Nàng cứ tính toán như vậy rồi đẩy cửa bước vào.
 
 Trong thiên sảnh đang đốt hương, là một mùi bạch đàn thanh nhã. Ánh nắng buổi trưa xuyên qua khung cửa sổ hắt vào, trải lên gạch lát nền từng ô sáng tối đan xen.
 
-Ân Vân Thương tựa nghiêng trên trường kỷ, chiếc áo gấm màu xanh chàm khoác hờ hững trên người, cổ áo hơi mở phanh, để lộ một mảng xương quai xanh trắng ngần. Tóc đen xõa trên đầu vai, tôn lên khuôn mặt càng thêm trắng mịn như ngọc. Anh khép hờ đôi mắt, dáng vẻ lười biếng tựa một con mèo vừa ăn no nê.
+Ân Vân Thương tựa nghiêng trên trường kỷ, chiếc áo gấm màu xanh chàm khoác hờ hững trên người, cổ áo hơi mở phanh, để lộ một mảng xương quai xanh trắng ngần. Tóc đen xõa trên đầu vai, tôn lên khuôn mặt càng thêm trắng mịn như ngọc. Y khép hờ đôi mắt, dáng vẻ lười biếng tựa một con mèo vừa ăn no nê.
 
 Còn Lâm Huyền Độ ngồi trên chiếc đôn thấp bên cạnh trường kỷ, tay cầm một quả vải, đang cúi đầu bóc vỏ.
 
@@ -54,7 +54,7 @@ Ngón tay Lâm Huyền Độ khẽ khựng lại, nhưng không rụt về. Hắ
 
 Nước quả dính bên khóe môi Ân Vân Thương, tựa lớp men bóng trên đồ sứ mịn.
 
-Anh thè đầu lưỡi liếm nhẹ một cái, đôi mắt đào hoa khẽ nheo lại, lộ ra vẻ hài lòng.
+Y thè đầu lưỡi liếm nhẹ một cái, đôi mắt đào hoa khẽ nheo lại, lộ ra vẻ hài lòng.
 
 “Tàm tạm. Bóc thêm quả nữa đi.”
 
@@ -66,7 +66,7 @@ Giọng Liễu Thanh Âm vang lên từ cửa, mang theo vẻ phức tạp khó 
 
 Ân Vân Thương nghiêng đầu liếc nàng một cái, sắc mặt chẳng mảy may mất tự nhiên, thậm chí còn lười đổi tư thế.
 
-“Ăn vải.” Anh nói, giọng điệu đương nhiên hết sức, “Ngươi không có mắt à?”
+“Ăn vải.” Y nói, giọng điệu đương nhiên hết sức, “Ngươi không có mắt à?”
 
 Liễu Thanh Âm: “……”
 
@@ -94,11 +94,11 @@ Mà là tam quan đang sụp đổ của nàng đây này!
 
 “Ta sợ ngươi làm khó đệ ấy.”
 
-Ân Vân Thương bật cười khẩy một tiếng, trên mặt viết rõ mồn một mấy chữ “Ngươi đang nói nhảm gì thế”. Anh nghiêng đầu liếc nhìn Lâm Huyền Độ, vừa khéo Lâm Huyền Độ bóc xong một quả vải, lại đưa sang.
+Ân Vân Thương bật cười khẩy một tiếng, trên mặt viết rõ mồn một mấy chữ “Ngươi đang nói nhảm gì thế”. Y nghiêng đầu liếc nhìn Lâm Huyền Độ, vừa khéo Lâm Huyền Độ bóc xong một quả vải, lại đưa sang.
 
 Ân Vân Thương cúi đầu cắn lấy, nhai hai cái rồi nuốt xuống.
 
-“Vậy ngươi nhìn cho kỹ vào.” Anh nói, “Muốn đòi công bằng cho hắn cũng vô ích, hắn làm nô lệ ở chỗ ta vui lắm đấy. Phải không?”
+“Vậy ngươi nhìn cho kỹ vào.” Y nói, “Muốn đòi công bằng cho hắn cũng vô ích, hắn làm nô lệ ở chỗ ta vui lắm đấy. Phải không?”
 
 Hàng mi Lâm Huyền Độ khẽ run. Hắn khẽ ừ một tiếng.
 
@@ -120,7 +120,7 @@ Tuy nhiên hắn không đi xa, chỉ đứng ngay dưới hành lang, lưng t�
 
 Ánh nắng rọi xuống người hắn, chiếu lên sườn mặt tuấn dật trở nên thật mịn màng.
 
-Thính giác của Ân Vân Thương nhạy hơn người thường quá nhiều, Lâm Huyền Độ biết mình đứng ở đây chắc chắn không giấu được anh. Nhưng đại sư huynh không đuổi hắn đi, tức là ngầm đồng ý.
+Thính giác của Ân Vân Thương nhạy hơn người thường quá nhiều, Lâm Huyền Độ biết mình đứng ở đây chắc chắn không giấu được y. Nhưng đại sư huynh không đuổi hắn đi, tức là ngầm đồng ý.
 
 Thế nên hắn yên tâm thoải mái tiếp tục nghe lén.
 
@@ -138,9 +138,9 @@ Nàng nhìn đĩa vải đã bóc sẵn trên bàn, im lặng một lát.
 
 Liễu Thanh Âm thở dài một hơi.
 
-Nàng biết tính khí vị hôn phu trên danh nghĩa này của mình, trông lạnh như băng nhưng thực ra chẳng phải người xấu, chỉ là cái miệng quá độc, nói năng không qua não, nghĩ chuyện lúc nào cũng đi đường thẳng ngắn nhất, mọi tật xấu chết người của kiếm tu anh có đủ cả.
+Nàng biết tính khí vị hôn phu trên danh nghĩa này của mình, trông lạnh như băng nhưng thực ra chẳng phải người xấu, chỉ là cái miệng quá độc, nói năng không qua não, nghĩ chuyện lúc nào cũng đi đường thẳng ngắn nhất, mọi tật xấu chết người của kiếm tu y có đủ cả.
 
-Nếu ngươi cứ vòng vo với anh, anh có thể vì nghe không hiểu mà rút kiếm ra đánh luôn.
+Nếu ngươi cứ vòng vo với y, y có thể vì nghe không hiểu mà rút kiếm ra đánh luôn.
 
 “Ta chỉ tới xem đệ ấy có bị ngươi bắt nạt không thôi.” Liễu Thanh Âm nói thật, “Hiện tại xem ra đệ ấy sống khá ổn.”
 
@@ -148,9 +148,9 @@ Nếu ngươi cứ vòng vo với anh, anh có thể vì nghe không hiểu mà 
 
 Nhưng đãi ngộ ở Thanh Hư Phong rốt cuộc vẫn là tốt nhất toàn Thái Diễn Tông.
 
-Liễu Thanh Âm liếc anh một cái.
+Liễu Thanh Âm liếc y một cái.
 
-Cái tính cứng miệng của Ân Vân Thương nàng từng nếm trải qua rồi. Người này không bao giờ thừa nhận mình đối xử tốt với người khác, nhưng nếu ngươi tin thật vào lời nhảm nhí của anh thì chính ngươi là đồ ngốc.
+Cái tính cứng miệng của Ân Vân Thương nàng từng nếm trải qua rồi. Người này không bao giờ thừa nhận mình đối xử tốt với người khác, nhưng nếu ngươi tin thật vào lời nhảm nhí của y thì chính ngươi là đồ ngốc.
 
 Nàng đứng dậy, bước tới bên cửa sổ nhìn ra ngoài một cái.
 
@@ -172,7 +172,7 @@ Hai má đầy đặn hơn chút ít, sắc mặt cũng khá hơn nhiều, khôn
 
 Liễu Thanh Âm bật cười.
 
-Nàng bước tới trước mặt Ân Vân Thương, vỗ nhẹ vai anh. Ân Vân Thương nhíu mày nhưng không tránh né.
+Nàng bước tới trước mặt Ân Vân Thương, vỗ nhẹ vai y. Ân Vân Thương nhíu mày nhưng không tránh né.
 
 “Ta tới tìm ngươi, kỳ thực còn có một chuyện khác.” Sắc mặt Liễu Thanh Âm nghiêm túc hơn đôi chút, “Nửa năm nữa, bí cảnh Kiếm Trủng ở Bắc Vực sắp mở ra. Ngươi biết chuyện này chứ?”
 
@@ -220,7 +220,7 @@ Nàng liếc nhìn về phía cửa, hạ thấp giọng: “Đứa nhỏ Lâm H
 
 Ân Vân Thương không tiếp lời.
 
-Liễu Thanh Âm hàn huyên thêm với anh vài câu, thấy thời gian cũng chẳng còn sớm bèn cáo từ Ân Vân Thương, bước ra phía cửa.
+Liễu Thanh Âm hàn huyên thêm với y vài câu, thấy thời gian cũng chẳng còn sớm bèn cáo từ Ân Vân Thương, bước ra phía cửa.
 
 Lúc đi ngang qua cửa sổ, nàng lại nhìn ra ngoài một lần nữa.
 

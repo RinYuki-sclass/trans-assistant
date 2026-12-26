@@ -2,9 +2,9 @@
 
 Trước khi Lâm Huyền Độ lên đường, Ân Vân Thương bảo muốn đón Niệm Niệm về ăn một bữa cơm.
 
-Anh không giải thích lý do, chỉ nói: “Con bé bái sư lâu như vậy, ít ra cũng phải về xem cha nó còn sống hay không chứ.”
+Y không giải thích lý do, chỉ nói: “Con bé bái sư lâu như vậy, ít ra cũng phải về xem cha nó còn sống hay không chứ.”
 
-Lâm Huyền Độ nghe vậy khẽ cong khóe môi, không vạch trần chút tâm tư ngượng ngùng “muốn gặp con gái nhưng lại ngại nói thẳng” của anh, chỉ đáp một tiếng được rồi truyền tin sang chỗ Tô Thu Bạch đón người.
+Lâm Huyền Độ nghe vậy khẽ cong khóe môi, không vạch trần chút tâm tư ngượng ngùng “muốn gặp con gái nhưng lại ngại nói thẳng” của y, chỉ đáp một tiếng được rồi truyền tin sang chỗ Tô Thu Bạch đón người.
 
 Lúc Niệm Niệm tới đã là chập tối, ánh hoàng hôn trải ngập khoảng sân, nhuộm cây lê mới trồng thành một sắc vàng ấm áp dịu dàng.
 
@@ -16,11 +16,11 @@ Con bé nhảy chân sáo lao vào cổng viện, trông giống hệt một vi�
 
 “Cha ơi!”
 
-Con bé bổ nhào vào lòng Ân Vân Thương, va mạnh khiến anh lùi lại nửa bước mới đứng vững, cúi đầu nhìn khuôn mặt nhỏ đang ngẩng lên của con bé, trên gương mặt tròn trịa ấy dính một vệt mực, hẳn là ban ngày vẽ trận văn lỡ quệt phải, trông như một chú mèo hoa nhỏ.
+Con bé bổ nhào vào lòng Ân Vân Thương, va mạnh khiến y lùi lại nửa bước mới đứng vững, cúi đầu nhìn khuôn mặt nhỏ đang ngẩng lên của con bé, trên gương mặt tròn trịa ấy dính một vệt mực, hẳn là ban ngày vẽ trận văn lỡ quệt phải, trông như một chú mèo hoa nhỏ.
 
 Ân Vân Thương đưa tay lau giúp con bé, mày mắt đều dịu lại: “Mặt mũi lem nhem hết cả rồi, sư phụ con không bảo con rửa mặt à?”
 
-Niệm Niệm cười hì hì, cọ mặt vào lòng bàn tay anh: “Sư phụ bảo vẽ xong rồi rửa, nhưng con vẽ xong là vội vàng chạy về gặp cha ngay!”
+Niệm Niệm cười hì hì, cọ mặt vào lòng bàn tay y: “Sư phụ bảo vẽ xong rồi rửa, nhưng con vẽ xong là vội vàng chạy về gặp cha ngay!”
 
 Lâm Huyền Độ từ trong bếp thò nửa người ra, ngang hông buộc tạp dề, tay vẫn còn cầm chiếc xẻng nấu ăn: “Niệm Niệm đến rồi à? Mau đi rửa tay đi, sắp ăn cơm rồi.”
 
@@ -68,7 +68,7 @@ Niệm Niệm cười vang nhào về phía Ân Vân Thương: “Cha ơi cứu 
 
 Ân Vân Thương bật cười bế bổng cô bé lên, đặt ngồi lên đùi mình, cúi đầu vuốt phẳng cổ áo bị cọ xô lệch cho con bé: “Ca ca của con chính là chó con hóa thành đấy, chẳng phải con biết rõ rồi sao.”
 
-Niệm Niệm nghe thấy càng cười khoái chí hơn, suýt nữa trượt khỏi đùi anh, Ân Vân Thương vội ôm chặt lấy cô bé, vỗ vỗ lưng giúp con bé bình tĩnh lại.
+Niệm Niệm nghe thấy càng cười khoái chí hơn, suýt nữa trượt khỏi đùi y, Ân Vân Thương vội ôm chặt lấy cô bé, vỗ vỗ lưng giúp con bé bình tĩnh lại.
 
 “Ca ấy vui đấy. Con tặng Lâm ca ca món quà lớn thế này, ca ấy chẳng phải nên cảm ơn con tử tế sao?”
 
@@ -90,14 +90,14 @@ Vào đêm, Niệm Niệm ngủ thiếp đi trong lòng Ân Vân Thương. Hôm 
 
 Ân Vân Thương bế cô bé vào phòng đặt ngay ngắn, đắp chăn tử tế, ngồi bên giường một lúc, cúi đầu ngắm dáng vẻ ngủ say đến hai má ửng hồng của con gái, trong lòng cảm thấy một sự bình yên vô cùng viên mãn.
 
-Anh ngắm một hồi lâu mới đứng dậy, khẽ khàng khép cửa phòng lại.
+Y ngắm một hồi lâu mới đứng dậy, khẽ khàng khép cửa phòng lại.
 
-Lâm Huyền Độ đợi ở gian ngoài, thấy anh bước ra liền đón tới: “Ngủ rồi à?”
+Lâm Huyền Độ đợi ở gian ngoài, thấy y bước ra liền đón tới: “Ngủ rồi à?”
 
 “Ừ. Ngủ say như heo con ấy.” Ân Vân Thương nói rồi nghiêng đầu liếc hắn một cái, “Ngươi chẳng phải cũng bận rộn cả ngày rồi sao, tắm rửa rồi nghỉ sớm đi.”
 
-Lâm Huyền Độ lại khẽ cười, đưa tay kéo nhẹ ống tay áo anh: “Sư huynh, đệ đưa huynh đi một nơi.”
+Lâm Huyền Độ lại khẽ cười, đưa tay kéo nhẹ ống tay áo y: “Sư huynh, đệ đưa huynh đi một nơi.”
 
 Ân Vân Thương nhướng mày nhìn hắn: “Nửa đêm nửa hôm rồi, đi đâu?”
 
-Lâm Huyền Độ không đáp lời, chỉ nắm lấy tay anh dắt bước ra ngoài.
+Lâm Huyền Độ không đáp lời, chỉ nắm lấy tay y dắt bước ra ngoài.

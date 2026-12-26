@@ -1,9 +1,8 @@
 {
-  "chapter_id": "ch_047",
-  "chapter_number": 47,
-  "title": "第43章 還是先吃我吧",
-  "n_paragraphs": 107,
-  "status": "RAW",
-  "source_url": "https://www.xbanxia.cc/books/240352/41342597.html",
-  "imported_at": "2026-12-01T22:24:58.788580+07:00"
+  "chapter": "ch_047",
+  "source_paras": 107,
+  "trans_paras": 107,
+  "diff": 0,
+  "modal_tails": 0,
+  "qc_approved": true
 }

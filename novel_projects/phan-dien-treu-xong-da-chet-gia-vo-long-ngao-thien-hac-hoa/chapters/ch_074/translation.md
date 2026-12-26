@@ -46,9 +46,9 @@ Mộ Ân chạy lên, bốn cái chân guồng cực nhanh, tựa như bị th�
 
 Ân Vân Thương nghe thấy động tĩnh bèn ngoái lại, còn chưa kịp nhìn rõ là thứ gì đã bị một khối lông đỏ rực khổng lồ nhào trọn vào lòng.
 
-Cả người anh ngửa bật ra sau, vội chống tay xuống đất mới chật vật giữ vững được thân hình.
+Cả người y ngửa bật ra sau, vội chống tay xuống đất mới chật vật giữ vững được thân hình.
 
-Mộ Ân khống chế lực đạo rất vừa vặn, chỉ dúi đầu vào ngực anh, cổ họng phát ra tiếng ư ử ấm ức, chiếc đuôi vẫy tít mù như một chú chó con chịu oan ức tày trời cuối cùng cũng tìm lại được chủ nhân thất lạc nhiều năm.
+Mộ Ân khống chế lực đạo rất vừa vặn, chỉ dúi đầu vào ngực y, cổ họng phát ra tiếng ư ử ấm ức, chiếc đuôi vẫy tít mù như một chú chó con chịu oan ức tày trời cuối cùng cũng tìm lại được chủ nhân thất lạc nhiều năm.
 
 Rõ ràng là hồ ly cơ mà.
 
@@ -56,7 +56,7 @@ Rõ ràng là hồ ly cơ mà.
 
 ……Kể ra cũng đáng yêu đấy.
 
-Anh khựng lại một nhịp, do dự giây lát vẫn không nỡ dùng sức đẩy ra, chỉ dở khóc dở cười nghiêng đầu nhìn hai người đang đứng ngoài cổng viện.
+Y khựng lại một nhịp, do dự giây lát vẫn không nỡ dùng sức đẩy ra, chỉ dở khóc dở cười nghiêng đầu nhìn hai người đang đứng ngoài cổng viện.
 
 Tô Tiểu Mãn đã chết lặng tại chỗ.
 
@@ -110,9 +110,9 @@ Tô Tiểu Mãn bị hắn xách cổ áo, hai chân đạp khẽ giữa không 
 
 Lâm Huyền Độ buông tay, nàng chạm chân xuống đất, vẫn không nhịn được liếc sang phía Ân Vân Thương một cái, đáy mắt sáng lấp lánh, khóe môi gần như không ép xuống nổi.
 
-Ân Vân Thương bị Mộ Ân đè bên cột hành lang, đưa tay xoa cái đầu xù lông của nó, cục lông đỏ dưới tay anh sướng tới mức nheo mắt, cổ họng phát ra tiếng gừ gừ liên hồi.
+Ân Vân Thương bị Mộ Ân đè bên cột hành lang, đưa tay xoa cái đầu xù lông của nó, cục lông đỏ dưới tay y sướng tới mức nheo mắt, cổ họng phát ra tiếng gừ gừ liên hồi.
 
-Anh ngẩng đầu nhìn Lâm Huyền Độ một cái, bỗng như sực nhớ ra điều gì, cất giọng tùy ý: “À phải rồi, ngươi nuôi nó lâu như vậy mà chưa đặt tên cho nó sao?”
+Y ngẩng đầu nhìn Lâm Huyền Độ một cái, bỗng như sực nhớ ra điều gì, cất giọng tùy ý: “À phải rồi, ngươi nuôi nó lâu như vậy mà chưa đặt tên cho nó sao?”
 
 Lâm Huyền Độ nghe xong câu này, trên mặt liền nổi lên một tầng ửng hồng cực nhạt, tựa như vừa bị hỏi trúng điều gì không tiện trả lời.
 
@@ -132,13 +132,13 @@ Nhưng vành tai hắn đã đỏ bừng.
 
 Mộ Ân.
 
-Ánh mắt anh rơi trên vành tai ửng đỏ của Lâm Huyền Độ, bỗng cảm thấy một góc nào đó trong tim bị thứ gì khẽ chạm mạnh một cái.
+Ánh mắt y rơi trên vành tai ửng đỏ của Lâm Huyền Độ, bỗng cảm thấy một góc nào đó trong tim bị thứ gì khẽ chạm mạnh một cái.
 
-Anh nhướng mày, hướng ánh nhìn sang phía Lâm Huyền Độ. Người kia đang đứng giữa sân, quay mặt đi không dám nhìn anh, nhưng vệt đỏ kia đã lan từ chóp tai xuống tận bên cổ, dưới ánh mặt trời lại càng nổi bật.
+Y nhướng mày, hướng ánh nhìn sang phía Lâm Huyền Độ. Người kia đang đứng giữa sân, quay mặt đi không dám nhìn y, nhưng vệt đỏ kia đã lan từ chóp tai xuống tận bên cổ, dưới ánh mặt trời lại càng nổi bật.
 
 Ân Vân Thương bật cười một tiếng, không nói gì thêm, chỉ cúi đầu tiếp tục xoa tai Mộ Ân.
 
-Mộ Ân dưới tay anh thoải mái tới mức lăn lộn một vòng, phơi cả cái bụng ra ngoài, chóp đuôi vẫy qua vẫy lại.
+Mộ Ân dưới tay y thoải mái tới mức lăn lộn một vòng, phơi cả cái bụng ra ngoài, chóp đuôi vẫy qua vẫy lại.
 
 Tô Tiểu Mãn vẫn đứng bên cạnh, hết nhìn Ân Vân Thương lại nhìn Lâm Huyền Độ, cười mãn nguyện hết sức, mày mặt rạng rỡ tươi vui.
 
@@ -150,11 +150,11 @@ Lâm Huyền Độ đứng giữa sân nhìn nàng đi xa, lúc này mới chậ
 
 Hắn xoay người lại, chạm phải ánh mắt của Ân Vân Thương.
 
-Ân Vân Thương vẫn tựa bên cột hành lang, Mộ Ân nằm rạp bên chân anh, chiếc đuôi lúc vẫy lúc ngừng quét nhẹ trên mặt đất. Ánh nắng xuyên qua kẽ lá cây lê rọi xuống đầu vai anh, nhuộm lên vạt áo một tầng sắc vàng ấm áp.
+Ân Vân Thương vẫn tựa bên cột hành lang, Mộ Ân nằm rạp bên chân y, chiếc đuôi lúc vẫy lúc ngừng quét nhẹ trên mặt đất. Ánh nắng xuyên qua kẽ lá cây lê rọi xuống đầu vai y, nhuộm lên vạt áo một tầng sắc vàng ấm áp.
 
-Anh chìa tay ra: “Ngươi cũng lại đây.”
+Y chìa tay ra: “Ngươi cũng lại đây.”
 
-Lâm Huyền Độ bèn bước tới ngồi xuống bên cạnh anh, trong đôi mắt phượng phản chiếu ánh nắng và bóng hình Ân Vân Thương, giọng nói hạ xuống thật thấp: “Sư huynh, sau khi đệ đi, Mộ Ân ở lại bầu bạn cùng huynh. Nó ngoan lắm.”
+Lâm Huyền Độ bèn bước tới ngồi xuống bên cạnh y, trong đôi mắt phượng phản chiếu ánh nắng và bóng hình Ân Vân Thương, giọng nói hạ xuống thật thấp: “Sư huynh, sau khi đệ đi, Mộ Ân ở lại bầu bạn cùng huynh. Nó ngoan lắm.”
 
 Ân Vân Thương cúi đầu nhìn hắn, đầu ngón tay khẽ gạt mấy sợi tóc mai lòa xòa trước trán hắn: “Thế còn ngươi?”
 
@@ -166,15 +166,15 @@ Lâm Huyền Độ nghĩ ngợi: “Một tháng. Nhiều nhất là hai tháng.
 
 Ân Vân Thương ừ một tiếng, không nói gì thêm.
 
-Anh chỉ đặt lòng bàn tay lên đỉnh đầu Lâm Huyền Độ, xoa xoa tóc hắn hai cái hệt như cách vừa xoa Mộ Ân, rồi nói: “Mang Mộ Ân theo đi. Bên ta có Niệm Niệm và Hứa Phục Linh chăm lo. Ngươi dẫn nó đi, dọc đường cũng có bạn đồng hành.”
+Y chỉ đặt lòng bàn tay lên đỉnh đầu Lâm Huyền Độ, xoa xoa tóc hắn hai cái hệt như cách vừa xoa Mộ Ân, rồi nói: “Mang Mộ Ân theo đi. Bên ta có Niệm Niệm và Hứa Phục Linh chăm lo. Ngươi dẫn nó đi, dọc đường cũng có bạn đồng hành.”
 
-Lâm Huyền Độ nhìn anh, khẽ cong khóe môi, đứng dậy.
+Lâm Huyền Độ nhìn y, khẽ cong khóe môi, đứng dậy.
 
 Hắn xoa đầu Mộ Ân, thấp giọng dặn dò câu gì đó. Mộ Ân nghe lời hắn, dựng tai lên lắng nghe giây lát rồi lưu luyến đứng dậy từ bên chân Ân Vân Thương, bước tới bên cạnh Lâm Huyền Độ.
 
 Ân Vân Thương tựa vào khung cửa, nhìn một người một thú sóng vai đi về phía cổng viện.
 
-Lâm Huyền Độ bước được mấy bước lại dừng chân, quay đầu nhìn anh một cái.
+Lâm Huyền Độ bước được mấy bước lại dừng chân, quay đầu nhìn y một cái.
 
 Ân Vân Thương vẫy tay với hắn: “Đi đi.”
 
@@ -184,13 +184,13 @@ Mộ Ân chạy theo bên chân hắn, chiếc đuôi lắc lư qua lại, đi �
 
 Gió thổi qua cành lá cây lê, phát ra tiếng xào xạc. Ân Vân Thương tựa vào khung cửa, dõi theo hai bóng dáng kia men theo con phố dài càng lúc càng xa, cuối cùng khuất hẳn khỏi tầm mắt.
 
-Anh đứng yên một lúc, bỗng bật cười thành tiếng.
+Y đứng yên một lúc, bỗng bật cười thành tiếng.
 
 Sao hai người bọn họ lại ăn ý với nhau ngay ở điểm này cơ chứ?
 
-Anh nhớ tới cái tên của Niệm Niệm.
+Y nhớ tới cái tên của Niệm Niệm.
 
-Hồi trước khi nhặt được cục bột nhỏ ấy bên đường, anh nghĩ nát óc cũng chẳng ra nên đặt cho con bé tên gì. Lật sách cả một đêm vẫn không quyết định được, cuối cùng lúc ngồi thẫn thờ trên bậu cửa, anh chợt nhớ tới Lâm Huyền Độ.
+Hồi trước khi nhặt được cục bột nhỏ ấy bên đường, y nghĩ nát óc cũng chẳng ra nên đặt cho con bé tên gì. Lật sách cả một đêm vẫn không quyết định được, cuối cùng lúc ngồi thẫn thờ trên bậu cửa, y chợt nhớ tới Lâm Huyền Độ.
 
 Thế nên sau cùng mới đặt cái tên này.
 

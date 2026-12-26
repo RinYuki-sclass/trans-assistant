@@ -4,19 +4,19 @@
 
 “Phong ấn còn, Ma Tộc không ra được. Nếu phong ấn vỡ……”
 
-Anh không nói hết, nhưng ý tứ đã quá rõ ràng.
+Y không nói hết, nhưng ý tứ đã quá rõ ràng.
 
 “Thế còn Ngũ Thánh thì sao?”
 
 Ân Vân Thương nhướng mày: “Ngươi cũng biết nắm trọng điểm đấy.”
 
-Anh tựa lưng ra thành sập: “Ngũ Đại Thánh Nhân, trên danh nghĩa là chiến lực tối cao của giới tu tiên, mỗi người trấn giữ một phương. Nhưng bọn họ chẳng dễ gì ra tay, dù sao đã tới cảnh giới đó, một khi ra tay là trời long đất lở.”
+Y tựa lưng ra thành sập: “Ngũ Đại Thánh Nhân, trên danh nghĩa là chiến lực tối cao của giới tu tiên, mỗi người trấn giữ một phương. Nhưng bọn họ chẳng dễ gì ra tay, dù sao đã tới cảnh giới đó, một khi ra tay là trời long đất lở.”
 
 “Thế còn Thập Nhị Thế Gia?”
 
 “Thượng Ngũ Tộc, Hạ Thất Tộc.” Ngón tay Ân Vân Thương gõ nhẹ lên đầu gối: “Thượng Ngũ Tộc mới thực sự có nội tình thâm hậu, truyền thừa trên ngàn năm, trong tộc từng xuất hiện không chỉ một vị Thánh Nhân. Nhà họ Ân là một trong Thượng Ngũ Tộc, còn nhà họ Lâm các ngươi……”
 
-Anh nói tới đây liền dừng lại một nhịp.
+Y nói tới đây liền dừng lại một nhịp.
 
 “Nhà họ Lâm cũng vậy.”
 
@@ -30,7 +30,7 @@ Lâm Huyền Độ im lặng một lát.
 
 Ân Vân Thương không trả lời ngay.
 
-Anh nhìn Lâm Huyền Độ, ánh trăng từ ngoài cửa lều lọt vào, rơi trên sườn mặt thanh tú ấy, soi rõ đôi mắt phượng hơi rũ đuôi mắt kia.
+Y nhìn Lâm Huyền Độ, ánh trăng từ ngoài cửa lều lọt vào, rơi trên sườn mặt thanh tú ấy, soi rõ đôi mắt phượng hơi rũ đuôi mắt kia.
 
 Thần sắc trông rất ngoan ngoãn.
 
@@ -40,13 +40,13 @@ Khi Lâm Huyền Độ hỏi vấn đề này, giọng điệu rất bình thả
 
 “Kiếm Trủng Bắc Vực trước đây luôn do nhà họ Lâm chưởng quản.” Ân Vân Thương thu lại những tâm tư khác, bắt đầu nghiêm túc giảng giải, giọng điệu bình đạm, đơn thuần chỉ đang thuật lại một sự thật khách quan: “Trong Kiếm Trủng có thứ gì, người ngoài chẳng hay biết. Sau khi nhà họ Lâm diệt vong, Kiếm Trủng liền biến thành vùng đất vô chủ, các phương thế lực tranh giành mấy năm trời mới bàn ra được một hiệp ước luân phiên mở cửa.”
 
-Nói tới đây, anh nhìn Lâm Huyền Độ một cái: “Ngươi thấy sau khi nhà họ Lâm diệt môn, ai là kẻ thu được lợi ích nhiều nhất?”
+Nói tới đây, y nhìn Lâm Huyền Độ một cái: “Ngươi thấy sau khi nhà họ Lâm diệt môn, ai là kẻ thu được lợi ích nhiều nhất?”
 
 Hơi thở của Lâm Huyền Độ khẽ khựng lại trong tích tắc, đoạn hắn cụp mắt xuống không nói lời nào, nhưng Ân Vân Thương trông thấy khóe miệng hắn mím thành một đường thẳng.
 
 “Hẳn trong lòng ngươi tự có đáp án.” Giọng Ân Vân Thương dịu lại đôi chút: “Ngươi hỏi nhiều như vậy, ta cũng chỉ có thể đem những gì mình biết nói cho ngươi hay. Còn về chân tướng là gì…… ngươi phải tự mình đi tìm.”
 
-Lâm Huyền Độ nghiêng đầu nhìn anh.
+Lâm Huyền Độ nghiêng đầu nhìn y.
 
 Ân Vân Thương nói lời này nghe như thuận miệng nhắc tới, nhưng Lâm Huyền Độ nghe ra được thứ ẩn giấu bên dưới lớp vỏ đạm mạc kia.
 
@@ -56,41 +56,41 @@ Lâm Huyền Độ nghiêng đầu nhìn anh.
 
 Ân Vân Thương ừ một tiếng, quay đầu nhìn lên nóc lều, vẻ mặt không lộ gì nhưng trong lòng lại có chút bứt rứt không yên.
 
-Anh vừa nãy nói với Lâm Huyền Độ nhiều đến thế, phân tích thế lực, ám chỉ kẻ thù, chỉ điểm phương hướng, quả thực là biết gì nói nấy dốc sạch ruột gan.
+Y vừa nãy nói với Lâm Huyền Độ nhiều đến thế, phân tích thế lực, ám chỉ kẻ thù, chỉ điểm phương hướng, quả thực là biết gì nói nấy dốc sạch ruột gan.
 
 Đây nào giống chuyện một tên phản diện nên làm?
 
-Hệ thống bắt anh cày điểm phản diện, anh thì hay lắm, ngồi đây làm quân sư chỉ đường đời cho nhân vật chính.
+Hệ thống bắt y cày điểm phản diện, y thì hay lắm, ngồi đây làm quân sư chỉ đường đời cho nhân vật chính.
 
 ……Không đúng.
 
-Anh là phản diện cơ mà.
+Y là phản diện cơ mà.
 
-Tại sao anh lại giúp hắn chứ?
+Tại sao y lại giúp hắn chứ?
 
 Ân Vân Thương nhíu mày, sợi dây thần kinh trong đầu cuối cùng cũng khẽ rung lên một cái.
 
-Anh nhớ tới giấc mơ kia, nhớ tới cảnh tượng bị Lâm Huyền Độ một kiếm đâm xuyên tim, trong lòng lại bắt đầu rối bời.
+Y nhớ tới giấc mơ kia, nhớ tới cảnh tượng bị Lâm Huyền Độ một kiếm đâm xuyên tim, trong lòng lại bắt đầu rối bời.
 
 Lâm Huyền Độ trước mắt vẫn là thiếu niên ôn hòa cung kính ấy, ngoan ngoãn đến chẳng còn gì để nói.
 
-Thế nhưng người này sau này sẽ giết anh.
+Thế nhưng người này sau này sẽ giết y.
 
 Nhanh gọn dứt khoát, chẳng mảy may nương tay.
 
 Ngón tay Ân Vân Thương trong tay áo khẽ co lại.
 
-“Lâm Huyền Độ.” Anh bỗng lên tiếng.
+“Lâm Huyền Độ.” Y bỗng lên tiếng.
 
 “Đệ tử có mặt.”
 
-Anh nhìn chằm chằm vào Lâm Huyền Độ vài hơi thở, lâu đến mức đối phương khó hiểu mà ném tới một ánh mắt dò hỏi.
+Y nhìn chằm chằm vào Lâm Huyền Độ vài hơi thở, lâu đến mức đối phương khó hiểu mà ném tới một ánh mắt dò hỏi.
 
 “Sau này ngươi……” Ân Vân Thương cân nhắc cách dùng từ: “Nếu có một ngày hai ta trở thành kẻ địch, ngươi có giết ta không?”
 
 Trong lều lặng ngắt trong khoảnh khắc.
 
-Đồng tử Lâm Huyền Độ hơi co rút lại, tựa như không ngờ anh lại hỏi vấn đề này.
+Đồng tử Lâm Huyền Độ hơi co rút lại, tựa như không ngờ y lại hỏi vấn đề này.
 
 Hắn nhìn Ân Vân Thương, đôi mắt đen láy kia dưới ánh trăng hiện lên vẻ sâu thẳm dị thường, hệt như dưới đáy đầm có thứ gì đang chầm chậm cuộn trào.
 
@@ -102,19 +102,19 @@ Hắn nhìn Ân Vân Thương, đôi mắt đen láy kia dưới ánh trăng hi�
 
 Lòng Ân Vân Thương thở phào nhẹ nhõm.
 
-Anh chẳng nói rõ được vì sao bản thân lại tin chắc như thế.
+Y chẳng nói rõ được vì sao bản thân lại tin chắc như thế.
 
-Rõ ràng biết lời của nhân vật chính không đáng tin, rõ ràng biết cốt truyện tương lai đã định sẵn, thế nhưng vào giây phút nghe thấy hai chữ kia, anh vẫn cảm thấy yên lòng.
+Rõ ràng biết lời của nhân vật chính không đáng tin, rõ ràng biết cốt truyện tương lai đã định sẵn, thế nhưng vào giây phút nghe thấy hai chữ kia, y vẫn cảm thấy yên lòng.
 
-“Tại sao?” Anh hỏi gặng: “Nhỡ ta thực sự làm ra chuyện gì có lỗi với ngươi thì sao?”
+“Tại sao?” Y hỏi gặng: “Nhỡ ta thực sự làm ra chuyện gì có lỗi với ngươi thì sao?”
 
-Lâm Huyền Độ nhìn anh, im lặng giây lát.
+Lâm Huyền Độ nhìn y, im lặng giây lát.
 
 “Vậy thì huynh cứ làm đi.” Hắn nói, giọng rất khẽ: “Đại sư huynh làm gì cũng được. Chỉ là nếu đệ tử hận huynh, đệ tử sẽ có cách khác. Tóm lại…… sẽ không giết huynh.”
 
 Ân Vân Thương há miệng, chẳng thốt nên lời.
 
-Anh quay mặt đi, nhìn chằm chằm lên nóc lều hồi lâu, một lúc lâu sau mới rầu rĩ buông một câu: “……Ngươi cũng khéo ăn nói đấy.”
+Y quay mặt đi, nhìn chằm chằm lên nóc lều hồi lâu, một lúc lâu sau mới rầu rĩ buông một câu: “……Ngươi cũng khéo ăn nói đấy.”
 
 [Đinh—— Độ hảo cảm nhân vật chính +5. Độ hảo cảm hiện tại: +45.]
 
@@ -122,7 +122,7 @@ Anh quay mặt đi, nhìn chằm chằm lên nóc lều hồi lâu, một lúc l
 
 Ân Vân Thương thiếu kiên nhẫn đáp lại trong lòng: “Biết.”
 
-“Nhìn nhận biện chứng? Tôi thấy chẳng có gì phải biện chứng cả. Tôi ghét nhất là Lâm Huyền Độ.”
+“Nhìn nhận biện chứng? Ta thấy chẳng có gì phải biện chứng cả. Ta ghét nhất là Lâm Huyền Độ.”
 
 [Hệ thống phát hiện mức độ hảo cảm của ký chủ đối với nhân vật chính đã tăng lên……]
 
@@ -144,7 +144,7 @@ Lâm Huyền Độ hơi sững người: “Đại sư huynh, chuyện này khô
 
 “Quy củ là thứ chết, ta là người sống.” Ân Vân Thương ngắt lời hắn, trong giọng điệu mang theo sự ngang ngược không cho phép nghi ngờ: “Ngươi có nằm không? Không nằm ta liền quẳng ngươi ra ngoài.”
 
-Lâm Huyền Độ nhìn dáng vẻ hùng hồn đầy lý lẽ kia của anh, chần chừ giây lát, tựa như hết lời để nói.
+Lâm Huyền Độ nhìn dáng vẻ hùng hồn đầy lý lẽ kia của y, chần chừ giây lát, tựa như hết lời để nói.
 
 “Đại sư huynh nói đúng.”
 
@@ -156,9 +156,9 @@ Mùi hương an thần thoang thoảng trong không khí hòa quyện cùng mùi
 
 Ân Vân Thương nhắm mắt lại.
 
-Qua một lát, anh lật người, quay mặt về phía Lâm Huyền Độ.
+Qua một lát, y lật người, quay mặt về phía Lâm Huyền Độ.
 
-Lại qua một lát nữa, anh vươn cánh tay, vòng qua eo Lâm Huyền Độ một cách cực kỳ tự nhiên, vùi thẳng mặt vào hõm cổ hắn.
+Lại qua một lát nữa, y vươn cánh tay, vòng qua eo Lâm Huyền Độ một cách cực kỳ tự nhiên, vùi thẳng mặt vào hõm cổ hắn.
 
 Động tác trôi chảy thuần thục, cứ như đã làm chuyện này trên giường mình hàng trăm hàng ngàn lần.
 
@@ -182,7 +182,7 @@ Hơi thở của Ân Vân Thương dần trở nên đều đặn dài lâu.
 
 Lâm Huyền Độ trằn trọc khó ngủ.
 
-Hắn mở mắt, nhìn chằm chằm lên nóc lều, cảm nhận hơi thở ấm nóng của người trong lòng phả lên bên cổ mình, cảm nhận cánh tay anh vòng ngang eo hắn thỉnh thoảng lại siết nhẹ một cái rồi thả lỏng, tựa như trong giấc mơ vẫn đang xác nhận xem hắn có chạy mất hay không.
+Hắn mở mắt, nhìn chằm chằm lên nóc lều, cảm nhận hơi thở ấm nóng của người trong lòng phả lên bên cổ mình, cảm nhận cánh tay y vòng ngang eo hắn thỉnh thoảng lại siết nhẹ một cái rồi thả lỏng, tựa như trong giấc mơ vẫn đang xác nhận xem hắn có chạy mất hay không.
 
 Hắn rũ mắt nhìn một lát, rồi khẽ cười một tiếng thật nhẹ.
 

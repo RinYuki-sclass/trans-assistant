@@ -14,13 +14,13 @@ Nàng vòng vo một hồi lâu, giấu giếm suốt bao nhiêu năm, lấy th�
 
 Cô nương này nguy hiểm hơn vẻ ngoài nàng tự phô bày nhiều.
 
-Thứ nàng mưu đồ chắc chắn cũng lớn hơn nhiều so với những gì anh từng nghĩ.
+Thứ nàng mưu đồ chắc chắn cũng lớn hơn nhiều so với những gì y từng nghĩ.
 
 Ân Vân Thương khẽ thở hắt ra một hơi, đoạn cất giọng: “Vậy ngươi muốn ta giúp ngươi làm gì?”
 
 Mạc Vãn Nghiêu không đáp ngay.
 
-Nàng lặng lẽ nhìn anh, rồi lùi lại nửa bước, làm một động tác nằm ngoài dự liệu của Ân Vân Thương——
+Nàng lặng lẽ nhìn y, rồi lùi lại nửa bước, làm một động tác nằm ngoài dự liệu của Ân Vân Thương——
 
 Hai tay đan trước ngực, khuỵu gối quỳ xuống, sau đó đưa tay sát mặt đất, cúi rạp người sát xuống.
 
@@ -34,7 +34,7 @@ Một, hai, ba.
 
 Lạy đủ ba lần.
 
-Ân Vân Thương vốn định bước lên đỡ người dậy, nhưng lời Mạc Vãn Nghiêu nói khiến anh dừng khựng tại chỗ.
+Ân Vân Thương vốn định bước lên đỡ người dậy, nhưng lời Mạc Vãn Nghiêu nói khiến y dừng khựng tại chỗ.
 
 “Xưa kia Chu Văn Vương bên bờ Vị Thủy nhường kiệu kéo xe cho Khương Thái Công, đi bộ tám trăm linh tám bước, nhờ vậy mà Thái Công phò tá Văn Vương phạt Trụ diệt Thương, giữ cho mạch nước nhà Chu trường tồn suốt tám trăm lẻ tám năm.”
 
@@ -44,13 +44,13 @@ Giọng nàng trong trẻo mà trầm ổn.
 
 Ân Vân Thương cúi đầu nhìn nàng.
 
-Cô nương mới mười bảy tuổi này đang quỳ trước mặt anh, học theo Chu Công nhả cơm tiếp hiền, lấy dã tâm làm đầu danh trạng để đổi lấy sự hiệu trung của anh.
+Cô nương mới mười bảy tuổi này đang quỳ trước mặt y, học theo Chu Công nhả cơm tiếp hiền, lấy dã tâm làm đầu danh trạng để đổi lấy sự hiệu trung của y.
 
 Quả thật lợi hại.
 
 “Nhưng ngươi cũng thấy bộ dạng hiện tại của ta.”
 
-Anh nói.
+Y nói.
 
 “Ta tu vi tan hết, linh căn khô kiệt, chẳng khác gì phàm nhân. Ngươi dựa vào đâu mà cho rằng ta có thể giúp ngươi?”
 
@@ -94,13 +94,13 @@ Hơn nữa, nếu đã có cơ hội tiếp xúc với tiên cốt, sao lại kh
 
 Lẽ nào trong chuyện này còn có bàn tay của kẻ khác nhúng vào?
 
-…… Mọi thứ quả thật còn rối rắm hơn anh tưởng.
+…… Mọi thứ quả thật còn rối rắm hơn y tưởng.
 
 Ân Vân Thương nén lại nghi hoặc trong lòng, không truy hỏi thêm, chỉ tiếp tục nhìn vị công chúa trước mắt.
 
-Nàng đang chờ câu trả lời của anh.
+Nàng đang chờ câu trả lời của y.
 
-“Được.” Anh đáp, “Ta có thể giúp ngươi. Nhưng ngươi phải nói rõ trước—— ngươi định làm gì?”
+“Được.” Y đáp, “Ta có thể giúp ngươi. Nhưng ngươi phải nói rõ trước—— ngươi định làm gì?”
 
 Mạc Vãn Nghiêu đứng dậy, phủi lớp bụi trên đầu gối, giọng điệu nghiêm nghị, hoàn toàn khác hẳn vẻ ngọt ngào ngây thơ trên đài cao ban nãy, toát ra một luồng sát khí không hề che giấu.
 
@@ -120,7 +120,7 @@ Chẳng cần hoài niệm thánh quân hiền minh thời thượng cổ nữa.
 
 Bởi người mở ra thời đại mới đã đến.
 
-Anh làm gì có lý do để từ chối?
+Y làm gì có lý do để từ chối?
 
 “Được.”
 
@@ -132,13 +132,13 @@ Mạc Vãn Nghiêu sững lại một thoáng, lập tức không kìm được 
 
 Tiếng cười ấy rất khẽ, mang theo chút nhẹ nhõm.
 
-“Vậy mời tiên trưởng dời bước, hội đèn bên ngoài vẫn chưa tan.” Nàng cười rạng rỡ, vẫy tay gọi anh, “Phò mã gia đã bắt được tú cầu thì dù sao cũng phải cùng công chúa ngắm xong một màn pháo hoa rồi mới đi.”
+“Vậy mời tiên trưởng dời bước, hội đèn bên ngoài vẫn chưa tan.” Nàng cười rạng rỡ, vẫy tay gọi y, “Phò mã gia đã bắt được tú cầu thì dù sao cũng phải cùng công chúa ngắm xong một màn pháo hoa rồi mới đi.”
 
 Ân Vân Thương nhướn mày, hiểu rõ nàng muốn diễn cho người của Trường Sinh Điện xem, bèn bước theo sau nàng đi lên cầu thang mật đạo.
 
-Chỉ có điều vừa đi anh vừa không khỏi thầm nghĩ, đến lúc đó phải giải thích chuyện này với Lâm Huyền Độ thế nào.
+Chỉ có điều vừa đi y vừa không khỏi thầm nghĩ, đến lúc đó phải giải thích chuyện này với Lâm Huyền Độ thế nào.
 
-Mong là hắn đừng vừa gặp mặt đã chẳng nói chẳng rằng đóng gói xách thẳng anh đi.
+Mong là hắn đừng vừa gặp mặt đã chẳng nói chẳng rằng đóng gói xách thẳng y đi.
 
 Dẫu sợi xích vàng kia của hắn chế tác khá tinh xảo, trói cổ tay cũng chẳng đau đớn gì, nhưng bị cưỡng chế lôi đi một phen như thế vẫn rất phiền. Huống chi Lâm Huyền Độ trong hoàn cảnh này lại là lúc khó dỗ và khó dây nhất.
 
@@ -150,7 +150,7 @@ Cuối cầu thang mật đạo lại bừng lên ánh sáng vàng ấm áp. Ngo
 
 Cánh cửa khẽ khép lại sau lưng họ.
 
-Mạc Vãn Nghiêu lấy lại dáng vẻ vị công chúa ngây thơ đáng yêu, mỉm cười khoác lấy cánh tay anh, bước ra mép đài cao.
+Mạc Vãn Nghiêu lấy lại dáng vẻ vị công chúa ngây thơ đáng yêu, mỉm cười khoác lấy cánh tay y, bước ra mép đài cao.
 
 Bách tính bên dưới đang hò reo vui sướng, khen ngợi hai người thật xứng đôi vừa lứa như trời sinh một cặp, mượn không khí lễ hội để bày tỏ niềm hân hoan.
 

@@ -2,17 +2,17 @@
 
 Ân Vân Thương đứng trong không gian trắng muốt ấy, bốn bề trống rỗng, ngay cả mặt đất dưới chân cũng tựa như một thực thể hư vô, giẫm lên không hề phát ra tiếng động.
 
-Trong đầu anh hỗn loạn lướt qua từng mảnh ký ức vừa mới xảy ra. Ký ức như thủy triều cuồn cuộn ùa về, dội thẳng từ trong ra ngoài khiến toàn thân anh tỉnh táo hẳn.
+Trong đầu y hỗn loạn lướt qua từng mảnh ký ức vừa mới xảy ra. Ký ức như thủy triều cuồn cuộn ùa về, dội thẳng từ trong ra ngoài khiến toàn thân y tỉnh táo hẳn.
 
-Cuối cùng anh cũng nhận ra những chuyện bản thân từng không hiểu rốt cuộc tượng trưng cho điều gì.
+Cuối cùng y cũng nhận ra những chuyện bản thân từng không hiểu rốt cuộc tượng trưng cho điều gì.
 
-Cánh đồng tuyết. Con rối gỗ. Tiểu tử bị anh xách lên từ tay đám Đồ Linh Vệ.
+Cánh đồng tuyết. Con rối gỗ. Tiểu tử bị y xách lên từ tay đám Đồ Linh Vệ.
 
 Còn có trước cổng Thái Diễn Tông, gương mặt nơm nớp lo sợ của tên quản sự ngoại môn kia nữa.
 
-Anh đều nhớ ra hết thảy.
+Y đều nhớ ra hết thảy.
 
-Và ngoài những ký ức của chính mình ra, anh còn hiểu rõ rốt cuộc vì sao toàn bộ chuyện trước mắt lại xảy ra——
+Và ngoài những ký ức của chính mình ra, y còn hiểu rõ rốt cuộc vì sao toàn bộ chuyện trước mắt lại xảy ra——
 
 Tất cả đều là thủ bút của tiên cốt.
 
@@ -22,13 +22,13 @@ Nó liên kết tất cả những người sở hữu tiên cốt, bắc một 
 
 Nói cách khác, dưới một điều kiện đặc thù nào đó, nó có thể giúp người sở hữu tiên cốt vượt qua thời gian, đi tới bên cạnh một người sở hữu tiên cốt khác.
 
-Vậy nên anh mới quay về quá khứ, cứu lấy Lâm Huyền Độ năm mười tuổi.
+Vậy nên y mới quay về quá khứ, cứu lấy Lâm Huyền Độ năm mười tuổi.
 
-Đứa trẻ bị đám Đồ Linh Vệ vây giết trên cánh đồng tuyết năm ấy, lại chính là do một tay anh bế lên.
+Đứa trẻ bị đám Đồ Linh Vệ vây giết trên cánh đồng tuyết năm ấy, lại chính là do một tay y bế lên.
 
 Ân Vân Thương đứng chôn chân tại chỗ, trong đầu rối như tơ vò.
 
-Thế nhưng anh còn chưa kịp tiêu hóa hết những thông tin này, đã nghe thấy giọng nói của Hệ thống vang lên.
+Thế nhưng y còn chưa kịp tiêu hóa hết những thông tin này, đã nghe thấy giọng nói của Hệ thống vang lên.
 
 [Lỗi—— Lỗi——]
 
@@ -50,9 +50,9 @@ Thanh lãnh, mang theo chút từ tính trầm thấp, âm cuối khẽ nhướn
 
 Giọng nói ấy Ân Vân Thương quá đỗi quen thuộc.
 
-Anh gần như theo bản năng quay đầu, nhìn về phía sau lưng.
+Y gần như theo bản năng quay đầu, nhìn về phía sau lưng.
 
-Quầng sáng mờ ảo ngay sau lưng anh cách ba bước chân bắt đầu ngưng tụ, thu gom từ trung tâm ra bốn phía.
+Quầng sáng mờ ảo ngay sau lưng y cách ba bước chân bắt đầu ngưng tụ, thu gom từ trung tâm ra bốn phía.
 
 Trước tiên là một đường viền, hình người hư ảo mông lung dần trở nên ngưng thực, vóc dáng cũng dần trở nên quen thuộc, cao ráo thanh tú.
 
@@ -68,15 +68,15 @@ Lâm Huyền Độ.
 
 Đồng tử của Ân Vân Thương co rút dữ dội.
 
-Một luồng khí lạnh từ lòng bàn chân xộc thẳng lên, men theo xương sống bò tới sau gáy, kích thích khiến da đầu anh tê rần.
+Một luồng khí lạnh từ lòng bàn chân xộc thẳng lên, men theo xương sống bò tới sau gáy, kích thích khiến da đầu y tê rần.
 
-Tay nhanh hơn não, anh gần như phản xạ có điều kiện lùi lại nửa bước.
+Tay nhanh hơn não, y gần như phản xạ có điều kiện lùi lại nửa bước.
 
 Khoảnh khắc Vô Ngung rời vỏ, mũi kiếm đã chỉ thẳng vào yết hầu kẻ kia, cách chưa đầy nửa tấc, thân kiếm trắng bạc tỏa ra ánh sáng lạnh lẽo giữa không gian thuần bạch.
 
 “Ngươi là ai?”
 
-Giọng anh đè xuống rất thấp, từng chữ tựa như nghiến ra từ kẽ răng.
+Giọng y đè xuống rất thấp, từng chữ tựa như nghiến ra từ kẽ răng.
 
 Người đối diện đứng yên tại chỗ không hề nhúc nhích.
 
@@ -98,7 +98,7 @@ Nó đứng tại đó, cách một mũi kiếm, bình tĩnh nhìn Ân Vân Thư
 
 “Huynh nghĩ ta là ai?”
 
-Ân Vân Thương nhìn chằm chằm vào nó, do dự mở lời, trong giọng nói mang theo một tia chần chừ mà ngay cả bản thân anh cũng không nhận ra.
+Ân Vân Thương nhìn chằm chằm vào nó, do dự mở lời, trong giọng nói mang theo một tia chần chừ mà ngay cả bản thân y cũng không nhận ra.
 
 “……Hệ thống?”
 
@@ -110,11 +110,11 @@ Nó giơ tay, dùng hai ngón tay nhẹ nhàng gạt mũi kiếm trước mặt 
 
 Toàn thân Ân Vân Thương cứng đờ trong giây lát.
 
-Anh cảm thấy có thứ gì đó cuộn trào trong dạ dày, khiến cổ họng anh không kìm được mà thắt lại, cảm giác buồn nôn từ sống lưng bò thẳng lên, chẳng rõ là phẫn nộ hay cảm xúc gì khác, nhưng thực sự khiến anh khó chịu từ trong ra ngoài.
+Y cảm thấy có thứ gì đó cuộn trào trong dạ dày, khiến cổ họng y không kìm được mà thắt lại, cảm giác buồn nôn từ sống lưng bò thẳng lên, chẳng rõ là phẫn nộ hay cảm xúc gì khác, nhưng thực sự khiến y khó chịu từ trong ra ngoài.
 
 “Đừng gọi ta như thế.”
 
-Anh lạnh mặt nói, giọng còn lạnh hơn lúc nãy: “Tại sao ngươi lại mang gương mặt này?”
+Y lạnh mặt nói, giọng còn lạnh hơn lúc nãy: “Tại sao ngươi lại mang gương mặt này?”
 
 Hệ thống khẽ nghiêng đầu, tựa như bị câu hỏi này chọc cười.
 
@@ -124,11 +124,11 @@ Nó đưa tay đẩy gọng kính đen trên sống mũi, động tác tùy ý m
 
 Ân Vân Thương không hiểu nó đang nói gì, chỉ cau mày trừng nó.
 
-Tiếc rằng bộ dạng này của anh rơi vào mắt người đối diện, đại khái chẳng có chút uy hiếp nào.
+Tiếc rằng bộ dạng này của y rơi vào mắt người đối diện, đại khái chẳng có chút uy hiếp nào.
 
 Gương mặt cao quý kia căng chặt lại, đồng tử vàng kim vì giận dữ mà càng thêm rực rỡ, đuôi mắt đào hoa hơi ửng đỏ, đôi môi mím thành một đường thẳng, rõ ràng lạnh như sương tuyết, thế mà chính vì khí thế ấy lại toát lên vài phần diễm lệ khó tả.
 
-Hệ thống nhìn anh, dùng ánh mắt rất kỳ lạ phác họa từng đường nét mày mắt anh, khẽ cảm thán một câu.
+Hệ thống nhìn y, dùng ánh mắt rất kỳ lạ phác họa từng đường nét mày mắt y, khẽ cảm thán một câu.
 
 “Quả nhiên, sư huynh lúc này là đẹp nhất.”
 
@@ -152,7 +152,7 @@ Nó gằn từng chữ một.
 
 Ân Vân Thương im lặng.
 
-Anh không biết nên đối diện với câu nói này thế nào, cũng không biết câu nói này là thật hay giả, nhưng anh cực kỳ chán ghét câu nói ấy.
+Y không biết nên đối diện với câu nói này thế nào, cũng không biết câu nói này là thật hay giả, nhưng y cực kỳ chán ghét câu nói ấy.
 
 Bất kỳ ai cũng không xứng đặt ngang hàng với Lâm Huyền Độ.
 
@@ -160,7 +160,7 @@ Cho dù mang gương mặt giống hệt, cho dù đối diện là Hệ thống
 
 Đều không được phép.
 
-Hệ thống nhìn vẻ mặt này của anh, dường như đã nhìn thấu toàn bộ suy nghĩ trong lòng anh. Đôi mắt phượng kia khẽ nheo lại, trong giọng nói đè nén một tầng lửa giận mơ hồ, gần như sắp bùng phát.
+Hệ thống nhìn vẻ mặt này của y, dường như đã nhìn thấu toàn bộ suy nghĩ trong lòng y. Đôi mắt phượng kia khẽ nheo lại, trong giọng nói đè nén một tầng lửa giận mơ hồ, gần như sắp bùng phát.
 
 “Huynh bênh vực hắn. Huynh nghĩ ta đang nói dối.”
 
@@ -172,7 +172,7 @@ Nó bước lên phía trước một bước.
 
 “Ngươi nghĩ bản thân lấy tư cách gì mà chỉ tay năm ngón với ta? Chúng ta lưỡng tình tương duyệt——”
 
-Lời chưa dứt, Hệ thống đã áp sát tới, một tay túm chặt lấy cổ áo anh.
+Lời chưa dứt, Hệ thống đã áp sát tới, một tay túm chặt lấy cổ áo y.
 
 Gương mặt tuấn dật kia ghé lại cực gần, trong đôi mắt phượng cuộn trào thứ cảm xúc gần như cuồng bạo, nghiến răng lặp lại một lần.
 
@@ -184,7 +184,7 @@ Giọng nó như rít ra từ kẽ răng.
 
 Lời còn chưa dứt, đã bị Ân Vân Thương vung tay ban cho một cái tát vang dội.
 
-Cái tát ấy không hề nương tay, âm thanh giòn giã vang vọng khắp không gian thuần bạch. Mặt Hệ thống bị tát lệch sang một bên, buông cổ áo anh ra, lùi lại một bước.
+Cái tát ấy không hề nương tay, âm thanh giòn giã vang vọng khắp không gian thuần bạch. Mặt Hệ thống bị tát lệch sang một bên, buông cổ áo y ra, lùi lại một bước.
 
 Ân Vân Thương thu tay về, giọng điệu nhàn nhạt, nhưng mang theo sự uy nghiêm không cho phép nghi ngờ.
 
@@ -204,7 +204,7 @@ Nó thong thả đưa tay, vuốt phẳng vạt áo vừa bị túm nhăn của 
 
 Ân Vân Thương cảm thấy gượng gạo vô cùng, muốn đẩy nó ra, nhưng nghĩ tới mình còn có chuyện cần hỏi nên không thể làm tuyệt tình như thế, đành cố gắng nhịn xuống.
 
-Hệ thống chỉnh lại cổ áo cho anh xong, lại vỗ vỗ lên vai anh, như đang dỗ dành một con mèo đang xù lông. Sau đó nó lùi lại nửa bước, rũ mắt nhìn anh, khẽ cười trầm một tiếng.
+Hệ thống chỉnh lại cổ áo cho y xong, lại vỗ vỗ lên vai y, như đang dỗ dành một con mèo đang xù lông. Sau đó nó lùi lại nửa bước, rũ mắt nhìn y, khẽ cười trầm một tiếng.
 
 “Chính là ý nghĩa trên mặt chữ đấy.”
 
@@ -212,9 +212,9 @@ Nó nói.
 
 “Ân Vân Thương, sao huynh lúc nào cũng vậy. Lần nào cũng tự ý dụ dỗ ta yêu huynh, rồi lại tự ý chết đi.”
 
-Chân mày Ân Vân Thương nhíu chặt, theo bản năng muốn phản bác—— anh căn bản chưa từng dụ dỗ Lâm Huyền Độ.
+Chân mày Ân Vân Thương nhíu chặt, theo bản năng muốn phản bác—— y căn bản chưa từng dụ dỗ Lâm Huyền Độ.
 
-Thế nhưng Hệ thống không cho anh cơ hội đó.
+Thế nhưng Hệ thống không cho y cơ hội đó.
 
 Nó giơ tay, đầu ngón tay nhẹ nhàng chạm lên mi tâm của Ân Vân Thương.
 
@@ -222,7 +222,7 @@ Nhiệt độ đầu ngón tay ấy rất thấp, áp lên làn da chẳng khác
 
 “Chẳng phải huynh muốn biết rốt cuộc đã xảy ra chuyện gì sao?”
 
-Giọng nói của Hệ thống ở rất gần, tựa như ghé sát vành tai anh mà thì thầm, mang theo một sự ôn hòa khó nói thành lời.
+Giọng nói của Hệ thống ở rất gần, tựa như ghé sát vành tai y mà thì thầm, mang theo một sự ôn hòa khó nói thành lời.
 
 “Ta nói cho huynh biết.”
 

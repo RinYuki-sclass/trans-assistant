@@ -42,7 +42,7 @@ Hắn khựng lại một chút, rồi tăng tốc gạt lớp đất xốp ph�
 
 Vô Ngung.
 
-Thanh kiếm của Ân Vân Thương. Thanh Vô Ngung đã bầu bạn cùng anh suốt mười năm, thanh Vô Ngung thà gãy chứ không chịu cong.
+Thanh kiếm của Ân Vân Thương. Thanh Vô Ngung đã bầu bạn cùng y suốt mười năm, thanh Vô Ngung thà gãy chứ không chịu cong.
 
 Đã gãy thành hai đoạn.
 
@@ -52,9 +52,9 @@ Hắn vốn tưởng mình thực sự rất hận Ân Vân Thương.
 
 Thế nhưng khi hắn ôm đoạn kiếm gãy quỳ giữa cơn mưa, hắn mới phát hiện thứ cuộn trào lên bên dưới nỗi hận kia toàn là một thứ cảm xúc khác. Hắn chẳng phân biệt nổi đó là gì, nóng rẫy hơn cả hận, sâu nặng hơn cả oán, đè nặng khiến lục phủ ngũ tạng hắn đều đau thắt, đau tới mức hắn buộc phải há miệng thở dốc từng ngụm lớn, mới không để bản thân bị những thứ ấy nuốt chửng.
 
-Hắn nghĩ, hắn đúng là rất hận anh, thế nhưng cũng rất nhớ anh.
+Hắn nghĩ, hắn đúng là rất hận y, thế nhưng cũng rất nhớ y.
 
-Nhớ anh. Vô cùng nhớ. Nhớ đến mức tận trong kẽ xương cũng âm ỉ nhức nhối.
+Nhớ y. Vô cùng nhớ. Nhớ đến mức tận trong kẽ xương cũng âm ỉ nhức nhối.
 
 Một người chết rồi, sao vẫn có thể khiến hắn khó lòng buông bỏ đến vậy.
 
@@ -124,7 +124,7 @@ Hoàn toàn chẳng còn chút thể diện nào mà một vị Quy Khư Tiên T
 
 Hắn chẳng biết mình đang khóc cho Ân Vân Thương, hay đang khóc cho chính bản thân mình.
 
-Cái gai cắm trong tim suốt bấy lâu nay, sau khi nhổ ra mới phát hiện dính liền cả xương lẫn thịt toàn bộ đều là người kia. Lâm Huyền Độ chẳng rõ rốt cuộc mình hận anh nhiều hơn, hay yêu anh nhiều hơn. Chỉ biết người này chết rồi, chết đi là chẳng còn gì hết.
+Cái gai cắm trong tim suốt bấy lâu nay, sau khi nhổ ra mới phát hiện dính liền cả xương lẫn thịt toàn bộ đều là người kia. Lâm Huyền Độ chẳng rõ rốt cuộc mình hận y nhiều hơn, hay yêu y nhiều hơn. Chỉ biết người này chết rồi, chết đi là chẳng còn gì hết.
 
 Hận cũng mặc, yêu cũng đành, hết thảy đều tan biến sạch sẽ. Giữa đất trời này không còn người kia nữa. Trong ngôi mộ ấy trống rỗng lạnh lẽo, chỉ có nửa đoạn kiếm gãy, cùng một nắm đất băng giá.
 
@@ -140,6 +140,6 @@ Sự ra đi của Ân Vân Thương đã mang theo toàn bộ quá khứ đi m�
 
 Bởi vì trời điếc đất câm, bởi vì yêu hận không hồi kết.
 
-Bởi vì quãng đời dài đằng đẵng còn lại khó lòng tương phùng cùng anh thêm lần nào nữa.
+Bởi vì quãng đời dài đằng đẵng còn lại khó lòng tương phùng cùng y thêm lần nào nữa.
 
 Khó tránh khỏi nghẹn ngào.

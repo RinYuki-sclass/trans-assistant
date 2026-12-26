@@ -6,23 +6,23 @@ Sáng sớm hôm sau, Ân Vân Thương bị tiếng nhắc nhở của hệ th�
 
 [Đinh—— Chúc mừng ký chủ, độ hảo cảm đã vượt mốc năm mươi, hệ thống đang kết toán phần thưởng liên quan…]
 
-Ân Vân Thương mơ màng đáp lại một câu trong đầu: “…Lại tăng? Tôi đã làm gì?”
+Ân Vân Thương mơ màng đáp lại một câu trong đầu: “…Lại tăng? Ta đã làm gì?”
 
 [Trong lúc ngủ, ký chủ đã thực hiện nhiều tiếp xúc cơ thể, bao gồm nhưng không giới hạn ở: vùi mặt vào hõm cổ nhân vật chính, ôm eo nhân vật chính, nhiều lần vuốt ve lồng ngực và vùng bụng nhân vật chính trong cơn mê ngủ. Những hành vi trên bị nhân vật chính phán đoán là “cử chỉ thân mật vô thức”, dẫn đến độ hảo cảm tăng vọt rõ rệt.]
 
 Ân Vân Thương lập tức tỉnh táo hẳn.
 
-Anh mở mắt ra, phát hiện bản thân đang bám dính trên người Lâm Huyền Độ bằng một tư thế có thể xem là cực kỳ phóng khoáng. Mặt anh vùi trong hõm cổ đối phương, cánh tay vòng qua eo người ta, cả người cứ như xem Lâm Huyền Độ thành gối ôm hình người.
+Y mở mắt ra, phát hiện bản thân đang bám dính trên người Lâm Huyền Độ bằng một tư thế có thể xem là cực kỳ phóng khoáng. Mặt y vùi trong hõm cổ đối phương, cánh tay vòng qua eo người ta, cả người cứ như xem Lâm Huyền Độ thành gối ôm hình người.
 
-Còn bàn tay đặt trên ngực Lâm Huyền Độ kia của anh vẫn đang vô thức xoa nắn… cơ ngực của người ta.
+Còn bàn tay đặt trên ngực Lâm Huyền Độ kia của y vẫn đang vô thức xoa nắn… cơ ngực của người ta.
 
 Ân Vân Thương: “…”
 
-Cả người anh cứng đờ.
+Cả người y cứng đờ.
 
-Anh chậm rãi ngẩng đầu, chạm phải ánh mắt của Lâm Huyền Độ.
+Y chậm rãi ngẩng đầu, chạm phải ánh mắt của Lâm Huyền Độ.
 
-Đôi mắt đen ấy đang nhìn anh, chẳng hề né tránh, tựa như một đầm nước sâu, nhưng nơi đáy đầm rõ ràng có thứ gì đang âm ỉ bùng cháy.
+Đôi mắt đen ấy đang nhìn y, chẳng hề né tránh, tựa như một đầm nước sâu, nhưng nơi đáy đầm rõ ràng có thứ gì đang âm ỉ bùng cháy.
 
 Tuy sắc mặt hắn bình tĩnh, nhưng đôi môi hơi mím lại, vành tai cũng đã đỏ ửng từ bao giờ.
 
@@ -30,13 +30,13 @@ Hiển nhiên Lâm Huyền Độ đã tỉnh từ lâu, song vẫn luôn nằm y
 
 Động tác bật dậy khỏi người hắn của Ân Vân Thương nhanh đến mức đáng kinh ngạc, lúc lùi lại suýt chút nữa lăn luôn xuống giường.
 
-Anh giữ vững thân hình, trên mặt nóng ran, trong lòng hoảng loạn khôn cùng, vậy mà vẫn gượng ép giữ ra vẻ mặt lạnh nhạt như muốn giấu đầu lòi đuôi.
+Y giữ vững thân hình, trên mặt nóng ran, trong lòng hoảng loạn khôn cùng, vậy mà vẫn gượng ép giữ ra vẻ mặt lạnh nhạt như muốn giấu đầu lòi đuôi.
 
 “Ngươi tỉnh từ bao giờ?”
 
-Anh hỏi một câu khô khốc.
+Y hỏi một câu khô khốc.
 
-Lâm Huyền Độ chậm rãi ngồi dậy, vuốt lại vạt áo bị anh vò đến nhăn nhúm, ráng đỏ càng lan từ mang tai xuống tận cổ.
+Lâm Huyền Độ chậm rãi ngồi dậy, vuốt lại vạt áo bị y vò đến nhăn nhúm, ráng đỏ càng lan từ mang tai xuống tận cổ.
 
 “Không lâu.” Hắn khẽ đáp, “Vừa mới tỉnh.”
 
@@ -48,9 +48,9 @@ Nhưng Ân Vân Thương chẳng thể nói thêm gì, cũng chẳng tiện mở
 
 “…Ta đi rửa mặt.”
 
-Anh bỏ lại câu đó, gần như lấy tay che mặt mà chạy trối chết.
+Y bỏ lại câu đó, gần như lấy tay che mặt mà chạy trối chết.
 
-Lâm Huyền Độ ngồi trên giường, dõi theo bóng lưng vội vã của anh biến mất ngoài cửa trướng, cúi đầu nhìn lớp vải bị vò nhàu bên hông mình, lại giơ tay chạm lên vùng da bên cổ vẫn còn vương hơi ấm.
+Lâm Huyền Độ ngồi trên giường, dõi theo bóng lưng vội vã của y biến mất ngoài cửa trướng, cúi đầu nhìn lớp vải bị vò nhàu bên hông mình, lại giơ tay chạm lên vùng da bên cổ vẫn còn vương hơi ấm.
 
 Sau đó hắn hơi ngượng ngùng cắn nhẹ đốt ngón tay mà khẽ cười, thanh âm rất nhẹ, mang theo chút vui sướng đến chính bản thân hắn cũng chưa từng nhận ra.
 
@@ -58,11 +58,11 @@ Sau đó hắn hơi ngượng ngùng cắn nhẹ đốt ngón tay mà khẽ cư�
 
 [Có mặt.]
 
-“Giúp tôi ghi lại xem hôm nay là ngày nào.”
+“Giúp ta ghi lại xem hôm nay là ngày nào.”
 
 [Đã ghi chép. Lịch Bắc Vực năm thứ ba nghìn bảy trăm hai mươi mốt, mùa thu, ngày mười lăm.]
 
-“Được.” Lâm Huyền Độ đứng dậy, đeo lại Quy Khư bên hông, vén rèm cửa bước ra ngoài, ánh mắt đuổi theo bóng áo trắng đang cúi người vốc nước rửa mặt bên bờ suối phía xa, “Về sau hằng năm đến đúng ngày này, hãy nhắc tôi.”
+“Được.” Lâm Huyền Độ đứng dậy, đeo lại Quy Khư bên hông, vén rèm cửa bước ra ngoài, ánh mắt đuổi theo bóng áo trắng đang cúi người vốc nước rửa mặt bên bờ suối phía xa, “Về sau hằng năm đến đúng ngày này, hãy nhắc ta.”
 
 [Vâng, ký chủ.]
 
@@ -74,21 +74,21 @@ Vô ích.
 
 Vành tai vẫn cứ nóng bừng.
 
-Anh ngẩng đầu nhìn bóng mình phản chiếu dưới dòng suối, y bào xộc xệch, trông chật vật đến cực điểm.
+Y ngẩng đầu nhìn bóng mình phản chiếu dưới dòng suối, y bào xộc xệch, trông chật vật đến cực điểm.
 
-“Hệ thống.” Anh cất tiếng trong lòng.
+“Hệ thống.” Y cất tiếng trong lòng.
 
 [Có mặt.]
 
-“Ngươi nói đúng.” Ân Vân Thương nhìn chằm chằm gương mặt trên mặt nước, vẻ mặt vô cảm, “Độ hảo cảm của tôi dành cho hắn quả thật hơi cao.”
+“Ngươi nói đúng.” Ân Vân Thương nhìn chằm chằm gương mặt trên mặt nước, vẻ mặt vô cảm, “Độ hảo cảm của ta dành cho hắn quả thật hơi cao.”
 
 [Hệ thống rất vui mừng vì ký chủ cuối cùng cũng——]
 
-“Nhưng thứ tôi thích không phải Lâm Huyền Độ.”
+“Nhưng thứ ta thích không phải Lâm Huyền Độ.”
 
 […Ký chủ, ngài chắc chắn chứ?]
 
-“Tôi chắc chắn.” Ân Vân Thương lại vốc nước lạnh tạt lên mặt lần nữa, “Tôi chỉ xem hắn như cái gối ôm, ôm hắn ngủ rất thoải mái.”
+“Ta chắc chắn.” Ân Vân Thương lại vốc nước lạnh tạt lên mặt lần nữa, “Ta chỉ xem hắn như cái gối ôm, ôm hắn ngủ rất thoải mái.”
 
 […Vâng, ký chủ. Hệ thống đã ghi nhận: Khẩu thị tâm phi +5.]
 
@@ -110,11 +110,11 @@ Trường Sinh Điện xưa nay chủ trương thanh tu nên không tới.
 
 Mười người của Thái Diễn Tông xếp ở vị trí giữa lệch về sau, Ân Vân Thương đứng ở đầu hàng ngũ Thái Diễn Tông, Vô Ngu trong vỏ khẽ vang tiếng ngân trầm thấp, tựa hồ cảm ứng được điều gì.
 
-Anh giơ tay ấn lên chuôi kiếm, nheo mắt nhìn sâu vào khe nứt kia, thần sắc như đang suy tư.
+Y giơ tay ấn lên chuôi kiếm, nheo mắt nhìn sâu vào khe nứt kia, thần sắc như đang suy tư.
 
-“Theo sát vào.” Anh nghiêng đầu nói với đám đệ tử phía sau, “Đừng để tụt lại. Bên trong không nhận tông môn, chỉ nhận thực lực. Chết bên trong thì ta chẳng rảnh mà thu xác giúp các ngươi đâu.”
+“Theo sát vào.” Y nghiêng đầu nói với đám đệ tử phía sau, “Đừng để tụt lại. Bên trong không nhận tông môn, chỉ nhận thực lực. Chết bên trong thì ta chẳng rảnh mà thu xác giúp các ngươi đâu.”
 
-Song ngay từ khoảnh khắc đặt chân qua cửa vào, thần thức của anh đã trải rộng ra ngoài. Thần thức của tu sĩ Kim Đan kỳ bao phủ phạm vi cực rộng, toàn bộ khu vực ngoại vi Kiếm Trủng đều nằm trong cảm nhận của anh.
+Song ngay từ khoảnh khắc đặt chân qua cửa vào, thần thức của y đã trải rộng ra ngoài. Thần thức của tu sĩ Kim Đan kỳ bao phủ phạm vi cực rộng, toàn bộ khu vực ngoại vi Kiếm Trủng đều nằm trong cảm nhận của y.
 
 Đặc biệt là Lâm Huyền Độ.
 
@@ -146,16 +146,16 @@ Lâm Huyền Độ túm chặt lấy Triệu sư huynh vừa trượt chân bên
 
 Lâm Huyền Độ không đáp lời, chỉ khẽ gật đầu, ánh mắt lại đang tìm kiếm điều gì trong bóng tối.
 
-Ân Vân Thương đứng trên chỗ cao nơi rìa hang đá, chân giẫm lên một bệ đá chưa vỡ vụn, từ trên cao nhìn xuống đám người đang hỗn chiến bên dưới. Ánh mắt anh chuẩn xác rơi lên bóng dáng đen tuyền kia, nhìn Lâm Huyền Độ rút kiếm, cứu người, né tránh, phá trận, từng cử động đều dứt khoát gọn ghẽ, chẳng hề dây dưa rề rà.
+Ân Vân Thương đứng trên chỗ cao nơi rìa hang đá, chân giẫm lên một bệ đá chưa vỡ vụn, từ trên cao nhìn xuống đám người đang hỗn chiến bên dưới. Ánh mắt y chuẩn xác rơi lên bóng dáng đen tuyền kia, nhìn Lâm Huyền Độ rút kiếm, cứu người, né tránh, phá trận, từng cử động đều dứt khoát gọn ghẽ, chẳng hề dây dưa rề rà.
 
 Xem ra cũng có chút bản lĩnh.
 
 Chẳng hổ danh nam chính Long Ngạo Thiên tương lai.
 
-Anh nhìn một lát, khóe môi khẽ nhếch lên một nét khó nhận ra, đoạn dời mắt đi, men theo vách đá tiếp tục tiến sâu vào bên trong.
+Y nhìn một lát, khóe môi khẽ nhếch lên một nét khó nhận ra, đoạn dời mắt đi, men theo vách đá tiếp tục tiến sâu vào bên trong.
 
-Anh không cần tham gia loại khảo nghiệm cơ quan cấp thấp này.
+Y không cần tham gia loại khảo nghiệm cơ quan cấp thấp này.
 
-Nhưng anh phải đảm bảo đám người dưới trướng mình còn sống mà bước ra ngoài, suy cho cùng dù thế nào cũng tính là nhân tài tương lai của tông môn.
+Nhưng y phải đảm bảo đám người dưới trướng mình còn sống mà bước ra ngoài, suy cho cùng dù thế nào cũng tính là nhân tài tương lai của tông môn.
 
 Cứ đi dò đường trước xem sao.

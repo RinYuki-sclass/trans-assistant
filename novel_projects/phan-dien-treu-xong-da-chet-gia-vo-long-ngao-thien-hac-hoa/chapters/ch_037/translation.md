@@ -4,7 +4,7 @@ Khi Lâm Huyền Độ trở về khách điếm, Ân Vân Thương vẫn ngồi
 
 “Đại sư huynh, đệ tử đã về.”
 
-Lâm Huyền Độ ngồi xuống đối diện anh, liếc nhìn qua một lượt, phát hiện đồ ăn trên bàn gần như chẳng vơi đi chút nào.
+Lâm Huyền Độ ngồi xuống đối diện y, liếc nhìn qua một lượt, phát hiện đồ ăn trên bàn gần như chẳng vơi đi chút nào.
 
 Con tiểu hồ ly trên vai hắn nhảy xuống, tiến lại gần bên tay Ân Vân Thương cọ cọ.
 
@@ -24,11 +24,11 @@ Lâm Huyền Độ khựng lại một chút: “Ai cơ ạ?”
 
 Là vì không yên tâm về hắn nên vẫn luôn dùng thần thức dò xét sao?
 
-Lâm Huyền Độ nhìn anh một lát, khóe môi khẽ cong lên, nhưng ngay sau đó liền thu liễm lại, giọng nói hạ nhẹ vài phần: “Đệ tử không để ý. Lúc ấy tình thế khá gấp. Nếu đại sư huynh muốn biết, lần sau gặp lại đệ tử sẽ nhìn cho kỹ.”
+Lâm Huyền Độ nhìn y một lát, khóe môi khẽ cong lên, nhưng ngay sau đó liền thu liễm lại, giọng nói hạ nhẹ vài phần: “Đệ tử không để ý. Lúc ấy tình thế khá gấp. Nếu đại sư huynh muốn biết, lần sau gặp lại đệ tử sẽ nhìn cho kỹ.”
 
 Ân Vân Thương hừ một tiếng, không tiếp lời nữa.
 
-Nhưng Lâm Huyền Độ chú ý thấy lực tay anh xoa đầu tiểu hồ ly rõ ràng đã dịu đi mấy phần.
+Nhưng Lâm Huyền Độ chú ý thấy lực tay y xoa đầu tiểu hồ ly rõ ràng đã dịu đi mấy phần.
 
 Chiều hôm đó, Tô Tiểu Mãn theo Lâm Huyền Độ cùng quay về khách điếm.
 
@@ -52,7 +52,7 @@ Trông thế nào cũng chẳng giống kiểu tính tình có thể chung sốn
 
 Chẳng lẽ Hệ thống tính nhầm?
 
-Lời nói của anh khiến Tô Tiểu Mãn bật cười càng vui vẻ hơn.
+Lời nói của y khiến Tô Tiểu Mãn bật cười càng vui vẻ hơn.
 
 Nàng tự nhiên như ở nhà mà ngồi xuống bên bàn, rút ra một xấp giấy da thú vẽ đầy phù văn trải lên mặt bàn, cũng chẳng hề e dè thái độ cự tuyệt người ngoài ngàn dặm của Ân Vân Thương, tuôn một tràng kể hết tình hình nội bộ Ngự Thú Tông:
 
@@ -116,7 +116,7 @@ Lá bùa vừa chạm đất liền bùng cháy, trong ngọn lửa thấp thoá
 
 Ân Vân Thương trong bóng tối nghe thấy tiếng bùa chú cháy rụi, cảm nhận được linh lực trong không khí chợt trở nên bỏng rát và bạo liệt.
 
-Anh vung một kiếm chém lùi con hung thú đang vồ về phía Tô Tiểu Mãn, trầm giọng lên tiếng: “Lâm Huyền Độ, chặn con hung thú kia lại, ta đi xử lý thứ đằng sau lá bùa.”
+Y vung một kiếm chém lùi con hung thú đang vồ về phía Tô Tiểu Mãn, trầm giọng lên tiếng: “Lâm Huyền Độ, chặn con hung thú kia lại, ta đi xử lý thứ đằng sau lá bùa.”
 
 “Đại sư huynh——”
 
@@ -124,9 +124,9 @@ Anh vung một kiếm chém lùi con hung thú đang vồ về phía Tô Tiểu 
 
 Giọng điệu của Ân Vân Thương rất bình tĩnh, lời vừa dứt thì người đã lướt vút lên trước.
 
-Khi anh đáp xuống trước hư ảnh kia, dải vải bịt mắt đã bị chính anh giật rơi. Cơn đau rát quanh mắt vẫn còn, nhưng qua hai ngày được linh lực ôn dưỡng, độc tố đã hóa giải quá nửa. Anh tuy chưa nhìn rõ từng chi tiết, song đường nét và dao động linh lực đều rành rọt mồn một.
+Khi y đáp xuống trước hư ảnh kia, dải vải bịt mắt đã bị chính y giật rơi. Cơn đau rát quanh mắt vẫn còn, nhưng qua hai ngày được linh lực ôn dưỡng, độc tố đã hóa giải quá nửa. Y tuy chưa nhìn rõ từng chi tiết, song đường nét và dao động linh lực đều rành rọt mồn một.
 
-Anh mở mắt, trong đồng tử tức thì kim quang bừng sáng, thần sắc lạnh nhạt nhưng mang theo khí thế sắc bén không thể cản phá.
+Y mở mắt, trong đồng tử tức thì kim quang bừng sáng, thần sắc lạnh nhạt nhưng mang theo khí thế sắc bén không thể cản phá.
 
 Vô Ngung tuốt khỏi vỏ, kiếm quang trắng bạc quét ngang qua, uy áp Kim Đan kỳ bùng phát triệt để, thế như chẻ tre, chém đứt ngang lưng hư ảnh kia, cắt đứt nghi thức triệu hồi.
 
@@ -142,7 +142,7 @@ Triệu sư thúc run rẩy đầu ngón tay, rốt cuộc cũng nhận ra ngư�
 
 “Kể ra cũng còn chút mắt nhìn.”
 
-Trong giọng điệu của Ân Vân Thương vẫn vương nét hờ hững tùy ý, anh giơ tay lên, mũi kiếm Vô Ngung chỉ thẳng về phía ông ta.
+Trong giọng điệu của Ân Vân Thương vẫn vương nét hờ hững tùy ý, y giơ tay lên, mũi kiếm Vô Ngung chỉ thẳng về phía ông ta.
 
 “Thái Diễn Tông, Ân Vân Thương.”
 
@@ -154,7 +154,7 @@ Sức tấn công hoàn toàn không cùng một đẳng cấp.
 
 Sắc mặt ông ta rốt cuộc đại biến, xoay người định chạy trốn, nhưng lại bị con bạch xà của Tô Tiểu Mãn đớp trúng bắp chân sau, tiêm nọc độc vào người khiến toàn thân cứng đờ, ngã nhào xuống đất.
 
-Bên kia Lâm Huyền Độ cũng thu kiếm vào vỏ, mấy con hung thú đều đã gục xuống, hơi thở thoi thóp. Hắn rảo bước đến bên cạnh Ân Vân Thương, ánh mắt rơi lên dải vải đang cởi dở của anh: “Đại sư huynh, mắt của đại sư huynh——”
+Bên kia Lâm Huyền Độ cũng thu kiếm vào vỏ, mấy con hung thú đều đã gục xuống, hơi thở thoi thóp. Hắn rảo bước đến bên cạnh Ân Vân Thương, ánh mắt rơi lên dải vải đang cởi dở của y: “Đại sư huynh, mắt của đại sư huynh——”
 
 “Khỏi gần hết rồi.” Ân Vân Thương đưa tay day nhẹ hốc mắt, “Vốn dĩ cũng chẳng phải chuyện to tát gì.”
 

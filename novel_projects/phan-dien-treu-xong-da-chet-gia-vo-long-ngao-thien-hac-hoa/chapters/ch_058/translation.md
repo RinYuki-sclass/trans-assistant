@@ -134,11 +134,11 @@ Gian phòng riêng trở lại vẻ yên tĩnh, chỉ còn ngọn nến thỉnh 
 
 Lâm Huyền Độ ngồi bên mép giường, cúi đầu nhìn Ân Vân Thương.
 
-Dược lực vẫn chưa tan hết, anh ngủ rất say. Gương mặt ấy trong ánh chiều tà trông đặc biệt thanh thản, mày mắt giãn ra, thần sắc dịu dàng, cứ như chưa từng có bất kỳ chuyện phiền muộn nào xảy ra vậy.
+Dược lực vẫn chưa tan hết, y ngủ rất say. Gương mặt ấy trong ánh chiều tà trông đặc biệt thanh thản, mày mắt giãn ra, thần sắc dịu dàng, cứ như chưa từng có bất kỳ chuyện phiền muộn nào xảy ra vậy.
 
 Hắn nhớ tới Thanh Hư Phong nhiều năm về trước, vào một đêm mưa bão, Ân Vân Thương uống say gối đầu lên đùi hắn rên rỉ kêu đau đầu, cũng mang dáng vẻ hoàn toàn không phòng bị như thế này.
 
-Nhưng lần đó là anh chủ động xích lại gần. Còn lần này là hắn bỏ thuốc vào trà, tận mắt nhìn Ân Vân Thương uống cạn.
+Nhưng lần đó là y chủ động xích lại gần. Còn lần này là hắn bỏ thuốc vào trà, tận mắt nhìn Ân Vân Thương uống cạn.
 
 Lâm Huyền Độ không biết mình làm như vậy là đúng hay sai. Hắn biết sau khi Ân Vân Thương tỉnh lại chắc chắn sẽ nổi giận.
 
@@ -158,8 +158,8 @@ Chút nhường nhịn gần như bản năng ấy khiến hốc mắt Lâm Huy�
 
 “Đệ thật sự, thật sự rất nhớ huynh.”
 
-Thân nhiệt của Ân Vân Thương xuyên qua lớp y phục truyền sang, mang theo mùi hương nhàn nhạt quen thuộc của anh, hương bạch đàn thoang thoảng lúc có lúc không.
+Thân nhiệt của Ân Vân Thương xuyên qua lớp y phục truyền sang, mang theo mùi hương nhàn nhạt quen thuộc của y, hương bạch đàn thoang thoảng lúc có lúc không.
 
-Lâm Huyền Độ vùi mặt vào trước ngực anh, cảm nhận được dây thần kinh căng thẳng suốt năm năm của mình cuối cùng cũng từng tấc từng tấc thả lỏng xuống.
+Lâm Huyền Độ vùi mặt vào trước ngực y, cảm nhận được dây thần kinh căng thẳng suốt năm năm của mình cuối cùng cũng từng tấc từng tấc thả lỏng xuống.
 
 Sau đó hắn nhắm mắt, chìm vào giấc mộng.

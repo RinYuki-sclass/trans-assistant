@@ -180,13 +180,13 @@ Hắn chậm rãi quay đầu lại.
 
 Khoác trên mình một bộ trường bào gấm màu xanh chàm, vạt áo dính chút bụi bặm, song chẳng hề lộ vẻ chật vật. Mái tóc đen tựa dòng nước hiếm khi được búi cao, chiếc mũ ngọc trắng tỏa ra ánh sáng lạnh lẽo trong bóng tối.
 
-Anh xách theo Vô Ngu, trên thân kiếm vẫn còn lưu lại luồng ánh sáng trắng bạc từ nhát chém vừa nãy chưa tắt hẳn.
+Y xách theo Vô Ngu, trên thân kiếm vẫn còn lưu lại luồng ánh sáng trắng bạc từ nhát chém vừa nãy chưa tắt hẳn.
 
 Ánh mắt Lâm Huyền Độ không sao kìm được mà hướng lên trên. Gương mặt ấy vẫn như xưa, tóc đen da trắng mắt đào hoa, tiên tư ngọc dung, cử thế vô song, đôi đồng tử vàng kim sáng rực kinh người dưới ánh tàn dư của kiếm quang.
 
 Ân Vân Thương đứng giữa tầng xám đen cuồn cuộn kia, tư thế thong dong hệt như tới dự một buổi hẹn, trong thần sắc chẳng mang nửa phần áp bức từ chốn Ma Uyên này.
 
-Tất cả mọi thứ trông đều quá đỗi quen thuộc. Cứ như thể anh vẫn là đệ nhất nhân của Thái Diễn Tông năm mười bảy tuổi bước lên Kim Đan lấy kiếm nhập đạo, vẫn là thiên tài kiếm đạo chỉ cần một thanh Vô Ngu trong tay, dẫu anh hùng thiên hạ nhiều như cá diếc sang sông thì đứng trước mặt anh cũng chỉ đành cam tâm bái phục.
+Tất cả mọi thứ trông đều quá đỗi quen thuộc. Cứ như thể y vẫn là đệ nhất nhân của Thái Diễn Tông năm mười bảy tuổi bước lên Kim Đan lấy kiếm nhập đạo, vẫn là thiên tài kiếm đạo chỉ cần một thanh Vô Ngu trong tay, dẫu anh hùng thiên hạ nhiều như cá diếc sang sông thì đứng trước mặt y cũng chỉ đành cam tâm bái phục.
 
 Lâm Huyền Độ đứng sững tại chỗ, chẳng thể nhúc nhích.
 
@@ -206,9 +206,9 @@ Sao huynh lại tới đây chứ.
 
 Ân Vân Thương nhìn dáng vẻ thất thần ngơ ngẩn này của Lâm Huyền Độ, không nhịn được cong cong khóe mắt.
 
-Nụ cười ấy rất nhạt, nhưng lại khiến cả người anh trông dịu dàng hơn hẳn, ngay cả thứ khí chất cao ngạo tôn quý thường ngày luôn treo trên mặt cũng phai nhạt đi ít nhiều.
+Nụ cười ấy rất nhạt, nhưng lại khiến cả người y trông dịu dàng hơn hẳn, ngay cả thứ khí chất cao ngạo tôn quý thường ngày luôn treo trên mặt cũng phai nhạt đi ít nhiều.
 
-Đoạn anh mở miệng nói.
+Đoạn y mở miệng nói.
 
 Giọng không lớn, nhưng giữa không gian tĩnh mịch bị ma khí bao trùm này, từng chữ truyền rõ ràng vào tai Lâm Huyền Độ.
 
@@ -228,6 +228,6 @@ Có lẽ tất cả đều có.
 
 “Lại đây.”
 
-Anh khựng lại một nhịp.
+Y khựng lại một nhịp.
 
 “Để sư huynh xem nào.”

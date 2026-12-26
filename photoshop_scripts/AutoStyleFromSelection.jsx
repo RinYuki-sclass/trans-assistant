@@ -330,7 +330,7 @@ function applyExactVFXStyle(data) {
         if (hasGlow) {
             var glowDesc = new ActionDescriptor();
             glowDesc.putBoolean(s2t("enabled"), true);
-            glowDesc.putEnumerated(s2t("mode"), s2t("blendMode"), s2t("normal"));
+            glowDesc.putEnumerated(s2t("mode"), s2t("blendMode"), s2t(glowInfo.blend_mode || "normal"));
             glowDesc.putUnitDouble(s2t("opacity"), s2t("percentUnit"), glowInfo.opacity_percent || 80);
 
             var gCol = hexToRGB(glowInfo.color_hex || "#FFFFFF");
@@ -341,8 +341,10 @@ function applyExactVFXStyle(data) {
             glowDesc.putObject(s2t("color"), s2t("RGBColor"), colGlow);
 
             glowDesc.putEnumerated(s2t("glowTechnique"), s2t("matteTechnique"), s2t("softMatte"));
-            glowDesc.putUnitDouble(s2t("chokeMatte"), s2t("percentUnit"), 10);
-            glowDesc.putUnitDouble(s2t("size"), s2t("pixelsUnit"), glowInfo.size_px || 8.0);
+            var glowChoke = (glowInfo.choke_percent !== undefined) ? glowInfo.choke_percent : 15;
+            glowDesc.putUnitDouble(s2t("chokeMatte"), s2t("percentUnit"), glowChoke);
+            var effectiveGlowSize = glowSize + (hasStroke ? strokeSize : 0);
+            glowDesc.putUnitDouble(s2t("blur"), s2t("pixelsUnit"), effectiveGlowSize);
             lfxDesc.putObject(s2t("outerGlow"), s2t("outerGlow"), glowDesc);
             effectCount++;
         }
@@ -364,7 +366,7 @@ function applyExactVFXStyle(data) {
             inGlowDesc.putEnumerated(s2t("glowTechnique"), s2t("matteTechnique"), s2t("softMatte"));
             inGlowDesc.putEnumerated(s2t("innerGlowSource"), s2t("innerGlowSource"), s2t("edgeGlow"));
             inGlowDesc.putUnitDouble(s2t("chokeMatte"), s2t("percentUnit"), 0);
-            inGlowDesc.putUnitDouble(s2t("size"), s2t("pixelsUnit"), inGlowInfo.size_px || 3.5);
+            inGlowDesc.putUnitDouble(s2t("blur"), s2t("pixelsUnit"), inGlowInfo.size_px || 3.5);
             inGlowDesc.putUnitDouble(s2t("noise"), s2t("percentUnit"), inGlowInfo.noise_percent || 0);
             lfxDesc.putObject(s2t("innerGlow"), s2t("innerGlow"), inGlowDesc);
             effectCount++;
@@ -388,7 +390,7 @@ function applyExactVFXStyle(data) {
             inShadowDesc.putBoolean(s2t("useGlobalAngle"), false);
             inShadowDesc.putUnitDouble(s2t("distance"), s2t("pixelsUnit"), inShadowInfo.distance_px || 0.0);
             inShadowDesc.putUnitDouble(s2t("chokeMatte"), s2t("percentUnit"), inShadowInfo.choke_percent || 10);
-            inShadowDesc.putUnitDouble(s2t("size"), s2t("pixelsUnit"), inShadowInfo.size_px || 4.0);
+            inShadowDesc.putUnitDouble(s2t("blur"), s2t("pixelsUnit"), inShadowInfo.size_px || 4.0);
             inShadowDesc.putUnitDouble(s2t("noise"), s2t("percentUnit"), inShadowInfo.noise_percent || 0);
             lfxDesc.putObject(s2t("innerShadow"), s2t("innerShadow"), inShadowDesc);
             effectCount++;
@@ -412,7 +414,7 @@ function applyExactVFXStyle(data) {
             shadowDesc.putBoolean(s2t("useGlobalAngle"), false);
             shadowDesc.putUnitDouble(s2t("distance"), s2t("pixelsUnit"), shadowInfo.distance_px || 4.0);
             shadowDesc.putUnitDouble(s2t("chokeMatte"), s2t("percentUnit"), 0);
-            shadowDesc.putUnitDouble(s2t("size"), s2t("pixelsUnit"), shadowInfo.blur_px || 4.0);
+            shadowDesc.putUnitDouble(s2t("blur"), s2t("pixelsUnit"), shadowInfo.blur_px || 4.0);
             lfxDesc.putObject(s2t("dropShadow"), s2t("dropShadow"), shadowDesc);
             effectCount++;
         }

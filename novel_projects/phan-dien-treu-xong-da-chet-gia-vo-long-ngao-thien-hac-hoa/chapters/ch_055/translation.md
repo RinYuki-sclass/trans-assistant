@@ -20,7 +20,7 @@ Miệng chén phản chiếu ánh trăng, tựa như một vầng trăng vỡ ta
 
 Gió đêm thổi xuyên qua khóm hoa dành dành, mang theo mấy sợi hương ngọt cuối cùng sắp tan mà chưa tan hết.
 
-Bàn tay bưng chén của Ân Vân Thương khựng lại một thoáng, sau đó anh cúi đầu nhìn chất rượu màu hổ phách trong chén, suy nghĩ giây lát rồi nói: “Nhưng nếu chưa từng gặp ngươi, vậy kiếp này có sống lâu thêm nữa cũng chỉ là uổng phí.”
+Bàn tay bưng chén của Ân Vân Thương khựng lại một thoáng, sau đó y cúi đầu nhìn chất rượu màu hổ phách trong chén, suy nghĩ giây lát rồi nói: “Nhưng nếu chưa từng gặp ngươi, vậy kiếp này có sống lâu thêm nữa cũng chỉ là uổng phí.”
 
 Lâm Huyền Độ im lặng một lát.
 
@@ -42,11 +42,11 @@ Hắn nói, giọng không lớn, mang theo chút bình thản sáng suốt gầ
 
 Ân Vân Thương đặt chén xuống, đứng dậy đi vòng qua bàn đá tới trước mặt hắn.
 
-Lâm Huyền Độ ngước mặt nhìn anh, ánh trăng rơi vào đôi mắt phượng kia, tròng mắt đen thẫm như bị hơi rượu ngâm mềm, ánh lên một tầng sáng mông lung.
+Lâm Huyền Độ ngước mặt nhìn y, ánh trăng rơi vào đôi mắt phượng kia, tròng mắt đen thẫm như bị hơi rượu ngâm mềm, ánh lên một tầng sáng mông lung.
 
 Ân Vân Thương cúi người xuống, vươn tay nâng lấy gương mặt hắn. Mặt Lâm Huyền Độ rất nóng, hơi thở phả ra ấm áp mà thanh cạn.
 
-Anh không nói gì, chỉ nhìn hắn một lúc, rồi cúi đầu hôn xuống.
+Y không nói gì, chỉ nhìn hắn một lúc, rồi cúi đầu hôn xuống.
 
 Môi chạm môi, rất khẽ, như sợ làm vỡ tan thứ gì. Tiếp đó là cái thứ hai, cái thứ ba, tỉ mỉ dày đặc, từ khóe môi tới đuôi mày, từ mí mắt tới góc trán. Lâm Huyền Độ nhắm mắt không động đậy, hơi thở dần trở nên kéo dài.
 
@@ -62,9 +62,9 @@ Giọng hắn ngày càng nhỏ, mấy chữ cuối cùng tan biến vào trong 
 
 Ân Vân Thương cúi đầu, vùi mặt vào hõm cổ hắn.
 
-Bờ vai anh khẽ run rẩy, nhưng chẳng có lấy một âm thanh nào thoát ra.
+Bờ vai y khẽ run rẩy, nhưng chẳng có lấy một âm thanh nào thoát ra.
 
-Đợi khi anh ngẩng đầu lên lần nữa, ánh trăng rọi xuống gương mặt anh, soi sáng tầng hơi nước mỏng manh đang đọng trong đôi mắt màu hổ phách kia, song giọt ẩm ấy lại không rơi xuống, tựa như mặt hồ vừa dứt cơn mưa.
+Đợi khi y ngẩng đầu lên lần nữa, ánh trăng rọi xuống gương mặt y, soi sáng tầng hơi nước mỏng manh đang đọng trong đôi mắt màu hổ phách kia, song giọt ẩm ấy lại không rơi xuống, tựa như mặt hồ vừa dứt cơn mưa.
 
 Lâm Huyền Độ đã ngủ say hoàn toàn. Hơi thở đều đặn, thần sắc buông lỏng.
 
@@ -72,13 +72,13 @@ Lâm Huyền Độ đã ngủ say hoàn toàn. Hơi thở đều đặn, thần 
 
 Đêm khuya gió lớn, lạnh lẽo.
 
-Sau đó anh rút từ trong tay áo ra một thanh đoản đao, cúi đầu nhìn ánh sáng lạnh lẽo phản chiếu trên lưỡi dao.
+Sau đó y rút từ trong tay áo ra một thanh đoản đao, cúi đầu nhìn ánh sáng lạnh lẽo phản chiếu trên lưỡi dao.
 
-Anh chẳng nghĩ gì cả, càng không hề do dự.
+Y chẳng nghĩ gì cả, càng không hề do dự.
 
 Chỉ chậm rãi giơ tay lên——
 
-Khi máu tươi bắn ra, nóng rực mà gấp gáp, chảy xuôi theo bên cổ anh xuống dưới, thấm ướt cổ áo cùng đầu vai, rồi men theo thân thể nhỏ giọt xuống, rơi lên người Lâm Huyền Độ.
+Khi máu tươi bắn ra, nóng rực mà gấp gáp, chảy xuôi theo bên cổ y xuống dưới, thấm ướt cổ áo cùng đầu vai, rồi men theo thân thể nhỏ giọt xuống, rơi lên người Lâm Huyền Độ.
 
 Từng mảng, lại từng mảng.
 
@@ -100,9 +100,9 @@ Sau đó những cảnh tượng kia bắt đầu nhòa đi, màu sắc nhạt d
 
 Ý thức Ân Vân Thương nổi lên từ chốn tối tăm sâu thẳm, tựa như được một luồng sức mạnh nào đó nâng đỡ từ đáy nước rất sâu, xuyên qua tầng tầng lớp lớp hỗn độn cùng khe nứt, cuối cùng rơi xuống một không gian trống trải, trắng xóa không một vật gì.
 
-Vết thương bên cổ anh không biến mất, nhưng cũng chẳng còn chảy máu, trên áo bào vẫn lưu lại mảng lớn vết máu.
+Vết thương bên cổ y không biến mất, nhưng cũng chẳng còn chảy máu, trên áo bào vẫn lưu lại mảng lớn vết máu.
 
-Đợi tới khi Ân Vân Thương ngẩng đầu lên, liền phát hiện Lâm Huyền Độ đang đứng cách đó vài bước, thần sắc trong đôi mắt phượng u tối khó lường, chăm chú nhìn anh.
+Đợi tới khi Ân Vân Thương ngẩng đầu lên, liền phát hiện Lâm Huyền Độ đang đứng cách đó vài bước, thần sắc trong đôi mắt phượng u tối khó lường, chăm chú nhìn y.
 
 Trên mặt hắn toàn là máu của Ân Vân Thương, một chút cũng chưa từng lau đi, trên chiếc áo khoác ngoài thuộc về Ân Vân Thương đang khoác trên người hắn, từ cổ áo tới tay áo từng mảng lớn vết máu bắn tung tóe rõ rệt, giữa ánh sáng trắng tinh trông càng thêm chói mắt.
 
@@ -170,24 +170,24 @@ Hư không vỡ vụn hoàn toàn, tựa như một chiếc gương đồng rơi
 
 Ân Vân Thương bỗng mở bừng mắt.
 
-Anh nằm ngửa trên mặt đất, trên đầu là bầu trời xám xịt, trong không khí tràn ngập mùi đất bùn và mùi khét sau khi bị thiêu đốt.
+Y nằm ngửa trên mặt đất, trên đầu là bầu trời xám xịt, trong không khí tràn ngập mùi đất bùn và mùi khét sau khi bị thiêu đốt.
 
-Anh giơ tay sờ thử, phần da thịt bên cổ hoàn hảo không sứt mẻ, ngay cả một vết sẹo cũng chẳng để lại.
+Y giơ tay sờ thử, phần da thịt bên cổ hoàn hảo không sứt mẻ, ngay cả một vết sẹo cũng chẳng để lại.
 
-Anh nghiêng đầu sang, nhìn thấy Lâm Huyền Độ đang nằm ngay bên cạnh mình, nhắm mắt, trên hàng mi vương chút bụi mịn vụn vặt.
+Y nghiêng đầu sang, nhìn thấy Lâm Huyền Độ đang nằm ngay bên cạnh mình, nhắm mắt, trên hàng mi vương chút bụi mịn vụn vặt.
 
 Ân Vân Thương nhìn một lát, vươn tay gạt đi chút bụi đó.
 
-Anh chống khuỷu tay ngồi dậy, cảm nhận dấu ấn của Thần Hồn Khế, cảm giác như có thứ gì đó quấn chặt từ nơi sâu thẳm, tựa như có một sợi tơ vô hình nối liền trái tim anh, đầu kia chui vào lồng ngực Lâm Huyền Độ.
+Y chống khuỷu tay ngồi dậy, cảm nhận dấu ấn của Thần Hồn Khế, cảm giác như có thứ gì đó quấn chặt từ nơi sâu thẳm, tựa như có một sợi tơ vô hình nối liền trái tim y, đầu kia chui vào lồng ngực Lâm Huyền Độ.
 
-Anh lại nhớ ra lời bình phẩm về Thần Hồn Khế mà mình từng đọc được trong cổ tịch——
+Y lại nhớ ra lời bình phẩm về Thần Hồn Khế mà mình từng đọc được trong cổ tịch——
 
 Núi mòn gờ, trời đất hợp, mới dám cùng người đoạn tuyệt.
 
-Anh giơ tay ấn nhẹ lên ngực mình, lại liếc nhìn Lâm Huyền Độ một cái, rốt cuộc vẫn không đánh thức hắn.
+Y giơ tay ấn nhẹ lên ngực mình, lại liếc nhìn Lâm Huyền Độ một cái, rốt cuộc vẫn không đánh thức hắn.
 
 Chỉ tựa lưng về lại bức tường đổ phía sau, nghiêng đầu ngắm đường chân trời xa xa đang dần sáng lên.
 
 Thế mà đã năm năm trôi qua.
 
-……Được rồi, Ân Vân Thương không thể không thừa nhận, thật ra suốt năm năm này, anh cũng rất nhớ Lâm Huyền Độ.
+……Được rồi, Ân Vân Thương không thể không thừa nhận, thật ra suốt năm năm này, y cũng rất nhớ Lâm Huyền Độ.

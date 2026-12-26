@@ -6,7 +6,7 @@ Kết quả lúc kéo cửa ra, thấy hai người đứng ngoài cửa, nàng 
 
 Ân Vân Thương bế đứa nhỏ, trên áo bào dính đầy tro bụi và vết máu khô, mặt nạ chẳng biết vứt đi đâu, gương mặt mỹ nhân có độ nhận diện cực cao kia cứ thế lộ rõ mồn một bên ngoài.
 
-Lâm Huyền Độ đứng ở vị trí sau lưng anh nửa bước, cũng lấm lem bụi bặm chẳng kém, giữa hai người cách nhau khoảng cách nửa bước, tựa như vô tình hay hữu ý duy trì một khoảng trống vi diệu nào đó.
+Lâm Huyền Độ đứng ở vị trí sau lưng y nửa bước, cũng lấm lem bụi bặm chẳng kém, giữa hai người cách nhau khoảng cách nửa bước, tựa như vô tình hay hữu ý duy trì một khoảng trống vi diệu nào đó.
 
 Ánh mắt Hứa Phục Linh đảo một vòng giữa hai người, rất nhanh thu về, nghiêng người nhường lối trước cửa: “Vào đi, đặt ở gian trong.”
 
@@ -52,25 +52,25 @@ Cùng với việc tà ma bị trừ khử, sự việc ồn ào náo nhiệt l�
 
 Ân Vân Thương cảm thấy có lẽ tiếp theo chính là lúc bị Lâm Huyền Độ lật lại nợ cũ, trong lòng đã chuẩn bị sẵn sàng.
 
-Anh vốn tưởng Lâm Huyền Độ sẽ tìm một chốn hẻo lánh xó xỉnh nào đó để nói chuyện, kết quả tên này vòng vèo bảy tám lượt, lại dẫn anh tới tửu lâu tốt nhất trong thành.
+Y vốn tưởng Lâm Huyền Độ sẽ tìm một chốn hẻo lánh xó xỉnh nào đó để nói chuyện, kết quả tên này vòng vèo bảy tám lượt, lại dẫn y tới tửu lâu tốt nhất trong thành.
 
 Tiểu nhị khom lưng cúi đầu, một tiếng “tiên trưởng” hai tiếng “tiên trưởng” gọi đầy ân cần, dẫn họ bước vào nhã gian trông ra mặt phố trên tầng ba.
 
 Đẩy cửa bước vào, bước chân Ân Vân Thương khựng lại một thoáng.
 
-Trên bàn đã dọn sẵn món ăn, bày kín cả một bàn đầy ắp, bát đĩa đủ cả sắc lẫn hương. Mấy món là món anh từng ăn quen ở Thanh Hư Phong thuở trước, mấy món khác trông lạ mắt, hẳn là phong vị vùng nam quốc này.
+Trên bàn đã dọn sẵn món ăn, bày kín cả một bàn đầy ắp, bát đĩa đủ cả sắc lẫn hương. Mấy món là món y từng ăn quen ở Thanh Hư Phong thuở trước, mấy món khác trông lạ mắt, hẳn là phong vị vùng nam quốc này.
 
-Lâm Huyền Độ kéo ghế ra cho anh, động tác tự nhiên như thể khoảng trống năm năm qua chưa từng tồn tại: “Ngồi đi.”
+Lâm Huyền Độ kéo ghế ra cho y, động tác tự nhiên như thể khoảng trống năm năm qua chưa từng tồn tại: “Ngồi đi.”
 
 Ân Vân Thương nhìn hắn một cái, tuy nhíu mày, nhưng rốt cuộc không nói gì, ngồi xuống.
 
-Lâm Huyền Độ ngồi xuống đối diện anh, cầm đũa công, trước tiên gắp một đũa cá Ngọc Linh hấp đặt vào bát anh.
+Lâm Huyền Độ ngồi xuống đối diện y, cầm đũa công, trước tiên gắp một đũa cá Ngọc Linh hấp đặt vào bát y.
 
 Thịt cá trắng nõn bóng mướt, ngâm trong nước dùng màu vàng nhạt, hương thơm ngào ngạt.
 
 “Cá Ngọc Linh của quán này được chuyển từ phương bắc tới, không giống ở Thái Diễn Tông lắm, huynh nếm thử xem.”
 
-Ân Vân Thương cúi đầu nhìn miếng thịt cá trong bát, rồi lại ngước mắt nhìn Lâm Huyền Độ. Kẻ kia đang múc canh cho anh, bộ dáng như đang chuyên tâm làm một việc trọng đại bậc nhất.
+Ân Vân Thương cúi đầu nhìn miếng thịt cá trong bát, rồi lại ngước mắt nhìn Lâm Huyền Độ. Kẻ kia đang múc canh cho y, bộ dáng như đang chuyên tâm làm một việc trọng đại bậc nhất.
 
 “Ngươi nhớ rõ thật đấy.”
 
@@ -80,27 +80,27 @@ Miễn cưỡng đạt chuẩn.
 
 Không bằng tay nghề của Lâm Huyền Độ.
 
-Lâm Huyền Độ đặt bát canh xuống bên tay anh, nghe vậy liền cong khóe môi một cái: “Chuyện của đại sư huynh, ta đâu dám lơ là.”
+Lâm Huyền Độ đặt bát canh xuống bên tay y, nghe vậy liền cong khóe môi một cái: “Chuyện của đại sư huynh, ta đâu dám lơ là.”
 
-Vẫn còn gọi anh là đại sư huynh.
+Vẫn còn gọi y là đại sư huynh.
 
 Lời này nói quá đỗi khéo léo, Ân Vân Thương hoàn toàn không thể phán đoán rốt cuộc Lâm Huyền Độ mang tâm tư gì, thế nên giả vờ cúi đầu uống canh, tỏ ý mình không rảnh tiếp lời.
 
-Lâm Huyền Độ coi sự lạnh nhạt của anh như không, tiếp tục mỉm cười nhạt hầu hạ anh. Múc canh, rót trà, đưa khăn, làm liền một mạch trôi chảy. Ăn xong một bữa cơm, bản thân hắn chẳng động đũa mấy, toàn bộ thời gian đều dùng để gắp thức ăn cho Ân Vân Thương.
+Lâm Huyền Độ coi sự lạnh nhạt của y như không, tiếp tục mỉm cười nhạt hầu hạ y. Múc canh, rót trà, đưa khăn, làm liền một mạch trôi chảy. Ăn xong một bữa cơm, bản thân hắn chẳng động đũa mấy, toàn bộ thời gian đều dùng để gắp thức ăn cho Ân Vân Thương.
 
 Ân Vân Thương tuy cảm thấy kiểu cơm bưng nước rót này cũng chẳng có gì không được, vô cùng thản nhiên đón nhận sự phục vụ của Lâm Huyền Độ. Nhưng chuyện này suy cho cùng vẫn rất kỳ lạ.
 
-Lâm Huyền Độ kẻ mà trước khi vào bí cảnh còn đang phát điên với anh, sao có thể chỉ sau một đêm liền biến thành ngoan ngoãn nghe lời như thế?
+Lâm Huyền Độ kẻ mà trước khi vào bí cảnh còn đang phát điên với y, sao có thể chỉ sau một đêm liền biến thành ngoan ngoãn nghe lời như thế?
 
-Chẳng lẽ thật sự bị anh thuyết phục chỉ bằng một giấc ngủ trong bí cảnh?
+Chẳng lẽ thật sự bị y thuyết phục chỉ bằng một giấc ngủ trong bí cảnh?
 
 Nếu cách này mà hữu dụng thật, năm năm trước trong ảo cảnh của Thừa Ảnh cũng đã như vậy từ lâu.
 
 Ân Vân Thương dứt khoát đặt đũa xuống, nhìn Lâm Huyền Độ: “Ngươi có gì muốn hỏi thì hỏi thẳng đi. Nhân lúc hiện giờ ta vẫn còn muốn nói.”
 
-Anh đã chuẩn bị sẵn đáp án, có câu là thật, có câu là bịa, dù sao cũng chất chứa trong lòng năm năm trời, có khó coi hơn nữa cũng chẳng moi ra được trò gì mới mẻ.
+Y đã chuẩn bị sẵn đáp án, có câu là thật, có câu là bịa, dù sao cũng chất chứa trong lòng năm năm trời, có khó coi hơn nữa cũng chẳng moi ra được trò gì mới mẻ.
 
-Lâm Huyền Độ đang cúi đầu bóc một con cua cho anh, động tác không hề dừng lại.
+Lâm Huyền Độ đang cúi đầu bóc một con cua cho y, động tác không hề dừng lại.
 
 Hắn tách trọn vẹn phần gạch cua đặt vào đĩa nhỏ, đẩy tới bên tay Ân Vân Thương. Sau đó mới ngước mắt lên, thần sắc bình tĩnh.
 
@@ -108,11 +108,11 @@ Hắn tách trọn vẹn phần gạch cua đặt vào đĩa nhỏ, đẩy tới
 
 Ân Vân Thương hơi sững người.
 
-Anh vốn tưởng đối phương sẽ hỏi những vấn đề sắc bén hơn.
+Y vốn tưởng đối phương sẽ hỏi những vấn đề sắc bén hơn.
 
 Kết quả Lâm Huyền Độ lại hỏi một câu chẳng ăn nhập đau ngứa gì thế này.
 
-“……Không có tên.” Anh hơi khó hiểu, nhưng vẫn trả lời: “Năm lượng bạc, mua bên đường.”
+“……Không có tên.” Y hơi khó hiểu, nhưng vẫn trả lời: “Năm lượng bạc, mua bên đường.”
 
 Lâm Huyền Độ bật cười.
 
@@ -126,17 +126,17 @@ Lúc này, Lâm Huyền Độ cười nói: “Sư huynh, huynh nhắm mắt l�
 
 “Huynh cứ nhắm lại là được.”
 
-Anh bán tín bán nghi nhìn Lâm Huyền Độ, kẻ kia chỉ lẳng lặng đứng đó, dung mạo dưới ánh đèn dịu dàng tựa như một khối ngọc cổ ôn nhuận, đang nhìn anh, chờ anh làm theo.
+Y bán tín bán nghi nhìn Lâm Huyền Độ, kẻ kia chỉ lẳng lặng đứng đó, dung mạo dưới ánh đèn dịu dàng tựa như một khối ngọc cổ ôn nhuận, đang nhìn y, chờ y làm theo.
 
 Ân Vân Thương chần chừ giây lát, vẫn khép mắt lại.
 
-Bên tai truyền tới tiếng vải vóc cọ xát rất khẽ cùng tiếng đặt vật xuống, sau đó là hơi thở của Lâm Huyền Độ ghé sát lại đôi chút, nhưng không hề chạm vào anh.
+Bên tai truyền tới tiếng vải vóc cọ xát rất khẽ cùng tiếng đặt vật xuống, sau đó là hơi thở của Lâm Huyền Độ ghé sát lại đôi chút, nhưng không hề chạm vào y.
 
 “Được rồi.”
 
 Ân Vân Thương nghe tiếng liền mở mắt ra.
 
-Trước mặt anh là chiếc hộp gỗ đã được mở nắp. Thứ bên trong lặng lẽ nằm trên lớp nhung đỏ sẫm.
+Trước mặt y là chiếc hộp gỗ đã được mở nắp. Thứ bên trong lặng lẽ nằm trên lớp nhung đỏ sẫm.
 
 Đó là một thanh kiếm.
 
@@ -144,13 +144,13 @@ Thân kiếm trắng bạc tựa sương tuyết, toàn thân thanh khiết, tr�
 
 Ân Vân Thương sững sờ.
 
-Khoảnh khắc anh vươn tay nắm lấy chuôi kiếm, lòng bàn tay truyền tới một trận rung ngân khe khẽ, tựa như tiếng nỉ non ngày tái ngộ sau bao năm xa cách.
+Khoảnh khắc y vươn tay nắm lấy chuôi kiếm, lòng bàn tay truyền tới một trận rung ngân khe khẽ, tựa như tiếng nỉ non ngày tái ngộ sau bao năm xa cách.
 
 Thật sự đã lâu không gặp.
 
 “Vô Ngung……” Ân Vân Thương khẽ niệm cái tên này, giọng nói có chút nghẹn: “Sao ngươi lại——”
 
-Lâm Huyền Độ đứng trước mặt anh, rũ mắt xuống, tựa như đang giải thích một chuyện hết sức bình thường: “Huynh cũng biết đấy, trước đây ta từng quay lại Thái Diễn Tông một chuyến.”
+Lâm Huyền Độ đứng trước mặt y, rũ mắt xuống, tựa như đang giải thích một chuyện hết sức bình thường: “Huynh cũng biết đấy, trước đây ta từng quay lại Thái Diễn Tông một chuyến.”
 
 Chuyện Lâm Huyền Độ quay về tông môn gần như là màn kịch báo thù được đám người kể chuyện đầu đường xó chợ thích kể nhất, Ân Vân Thương đương nhiên biết.
 

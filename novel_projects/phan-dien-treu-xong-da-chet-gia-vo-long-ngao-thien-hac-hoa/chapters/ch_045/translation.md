@@ -1,10 +1,10 @@
 # Chương 45: Người tính không bằng trời tính
 
-Nơi anh ở nằm sâu trong một con hẻm vắng vẻ ở phía tây thành, không lớn, thanh tĩnh, lại gần y quán do Hứa Phục Linh mở.
+Nơi y ở nằm sâu trong một con hẻm vắng vẻ ở phía tây thành, không lớn, thanh tĩnh, lại gần y quán do Hứa Phục Linh mở.
 
 Đẩy cửa bước vào, đặt con gái lên chiếc ghế đẩu nhỏ trong sân, Ân Vân Thương xắn tay áo đi vào gian bếp.
 
-Lúc nước trong nồi sôi lên, cô bé chạy lạch bạch vào trong, bám lấy khung cửa thò ra nửa khuôn mặt, cất giọng non nớt hỏi anh: “Cha ơi, hôm nay có bỏ trứng không ạ?”
+Lúc nước trong nồi sôi lên, cô bé chạy lạch bạch vào trong, bám lấy khung cửa thò ra nửa khuôn mặt, cất giọng non nớt hỏi y: “Cha ơi, hôm nay có bỏ trứng không ạ?”
 
 “Có.” Ân Vân Thương ném vỏ trứng vào tro bếp, “Hai quả.”
 
@@ -16,19 +16,19 @@ Hai năm nay bản lĩnh khác chẳng tiến bộ mấy, riêng khoản nấu m
 
 Cũng chẳng phải vì thích ăn, đơn thuần chỉ vì đơn giản.
 
-Ân Vân Thương bưng hai bát mì ra chiếc bàn thấp trong sân, Vân Niệm Niệm đã ngồi ngay ngắn sẵn, trong tay ôm một bó hoa dại, ngẩng đầu đưa cho anh: “Cha ơi cho cha này. Tỷ tỷ nhà bên tặng con, con chia cho cha một nửa.”
+Ân Vân Thương bưng hai bát mì ra chiếc bàn thấp trong sân, Vân Niệm Niệm đã ngồi ngay ngắn sẵn, trong tay ôm một bó hoa dại, ngẩng đầu đưa cho y: “Cha ơi cho cha này. Tỷ tỷ nhà bên tặng con, con chia cho cha một nửa.”
 
 Ân Vân Thương nhận lấy nhìn qua, là một bó cúc dại vàng tươi.
 
-Giống hệt loại anh từng cài lên tua kiếm bên đường ở trấn Thanh Thạch năm đó.
+Giống hệt loại y từng cài lên tua kiếm bên đường ở trấn Thanh Thạch năm đó.
 
-Động tác của anh khựng lại trong chớp mắt, đoạn đặt bó hoa sang góc bàn, gập ngón tay búng nhẹ lên trán con gái: “Ăn đi.”
+Động tác của y khựng lại trong chớp mắt, đoạn đặt bó hoa sang góc bàn, gập ngón tay búng nhẹ lên trán con gái: “Ăn đi.”
 
 Vân Niệm Niệm cười hì hì cầm đũa lên, gắp một đũa mì thổi thổi, húp xoàm xoạp vào miệng.
 
 Ân Vân Thương ngồi đối diện, ánh mắt dừng trên bó hoa dại kia một lát rồi lại dời đi.
 
-Chẳng bao lâu sau, Vân Niệm Niệm ăn no, đang nghịch thanh kiếm gỗ nhỏ mà Ân Vân Thương đẽo cho mình, chợt hỏi anh: “Cha ơi, Thái Diễn Tông là gì vậy ạ?”
+Chẳng bao lâu sau, Vân Niệm Niệm ăn no, đang nghịch thanh kiếm gỗ nhỏ mà Ân Vân Thương đẽo cho mình, chợt hỏi y: “Cha ơi, Thái Diễn Tông là gì vậy ạ?”
 
 “Một nơi rất xa.”
 
@@ -36,7 +36,7 @@ Giọng Ân Vân Thương nhạt nhẽo.
 
 “Vị Lâm tiên tôn kia thật sự lợi hại như vậy sao ạ?” Cô bé tính hiếu kỳ nặng, lại hỏi tiếp.
 
-Anh đang thu dọn bát đũa, nghe vậy liền ừ một tiếng: “Khá lợi hại.”
+Y đang thu dọn bát đũa, nghe vậy liền ừ một tiếng: “Khá lợi hại.”
 
 “Vậy có lợi hại hơn cha trước kia không ạ?”
 
@@ -104,26 +104,26 @@ Vân Niệm Niệm đang ôm chiếc gương tự ngắm nghía thích thú, ch�
 
 Cô bé bĩu môi, rồi lại tiếp tục cúi đầu ngắm kiểu tóc vừa buộc mà tự đắc.
 
-Ân Vân Thương đứng dậy bước vào gian trong, lục từ tận đáy tủ ra một chiếc mặt nạ màu trắng, là thứ anh từng dùng để che giấu thân phận hồi mới làm du hiệp, sau đó quên vứt đi nên cứ cất tới tận bây giờ.
+Ân Vân Thương đứng dậy bước vào gian trong, lục từ tận đáy tủ ra một chiếc mặt nạ màu trắng, là thứ y từng dùng để che giấu thân phận hồi mới làm du hiệp, sau đó quên vứt đi nên cứ cất tới tận bây giờ.
 
-Anh cầm mặt nạ ướm thử trước gương, vừa vặn che kín nửa khuôn mặt trên, chỉ để lộ phần quai hàm và đôi môi.
+Y cầm mặt nạ ướm thử trước gương, vừa vặn che kín nửa khuôn mặt trên, chỉ để lộ phần quai hàm và đôi môi.
 
-Anh nhíu mày, cảm thấy không thoải mái, nhưng vẫn đeo mặt nạ lên.
+Y nhíu mày, cảm thấy không thoải mái, nhưng vẫn đeo mặt nạ lên.
 
-Hôm sau khi ra ngoài giao thanh linh kiếm đã sửa xong cho khách, anh liền đeo chiếc mặt nạ đó.
+Hôm sau khi ra ngoài giao thanh linh kiếm đã sửa xong cho khách, y liền đeo chiếc mặt nạ đó.
 
-Hàng xóm thấy anh như vậy, không nhịn được hỏi: “Thầy Vân, sao hôm nay lại đeo mặt nạ thế?”
+Hàng xóm thấy y như vậy, không nhịn được hỏi: “Thầy Vân, sao hôm nay lại đeo mặt nạ thế?”
 
-“Mặt bị dị ứng.” Anh đáp không đổi sắc, “Không chịu được gió.”
+“Mặt bị dị ứng.” Y đáp không đổi sắc, “Không chịu được gió.”
 
 Người hàng xóm ồ một tiếng, cũng chẳng hỏi thêm.
 
 Ân Vân Thương bước đi trên phố, luôn cảm thấy chỗ nào cũng không được tự nhiên, tựa như trên đầu treo lơ lửng một thanh kiếm, chẳng biết khi nào sẽ rơi xuống.
 
-Năm năm nay anh sống ẩn dật ít ra ngoài, bỗng dưng lại bị kéo trở về bóng hình ngày cũ, thứ cuộn trào trong lòng chẳng rõ là căng thẳng hay cảm xúc gì khác.
+Năm năm nay y sống ẩn dật ít ra ngoài, bỗng dưng lại bị kéo trở về bóng hình ngày cũ, thứ cuộn trào trong lòng chẳng rõ là căng thẳng hay cảm xúc gì khác.
 
-Nhưng anh tự nhủ, kinh thành rộng lớn nhường này, người đông đúc nhường này, làm sao có thể trùng hợp chạm mặt được. Cho dù có chạm mặt, anh đeo mặt nạ, Lâm Huyền Độ cũng chưa chắc nhận ra anh.
+Nhưng y tự nhủ, kinh thành rộng lớn nhường này, người đông đúc nhường này, làm sao có thể trùng hợp chạm mặt được. Cho dù có chạm mặt, y đeo mặt nạ, Lâm Huyền Độ cũng chưa chắc nhận ra y.
 
-Nghĩ như vậy, trong lòng anh mới hơi an ổn hơn đôi chút.
+Nghĩ như vậy, trong lòng y mới hơi an ổn hơn đôi chút.
 
 Đáng tiếc người tính không bằng trời tính.

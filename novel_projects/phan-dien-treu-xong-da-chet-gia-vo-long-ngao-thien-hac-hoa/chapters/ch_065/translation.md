@@ -6,7 +6,7 @@ Thế nhưng vẻ mặt của nàng lúc này chẳng hề điềm tĩnh chút n
 
 Ánh mắt nàng vượt qua bờ vai Lâm Huyền Độ, rơi xuống hai người đang được hắn che chở phía sau.
 
-Niệm Niệm đang ghé trên vai Ân Vân Thương, khuôn mặt nhỏ nhắn giấu vào hõm cổ anh, nhìn từ góc độ kia giống như đang khóc.
+Niệm Niệm đang ghé trên vai Ân Vân Thương, khuôn mặt nhỏ nhắn giấu vào hõm cổ y, nhìn từ góc độ kia giống như đang khóc.
 
 Còn Ân Vân Thương đứng nghiêng người, nửa khuôn mặt bị bóng dáng Lâm Huyền Độ che khuất quá nửa, lại có bóng râm từ phi chu đổ xuống bao phủ, ngũ quan nhòe mờ chỉ còn lại một đường nét.
 
@@ -18,7 +18,7 @@ Trên Thanh Hư Phong của Thái Diễn Tông, nàng từng nhìn thấy vô s�
 
 Nhưng nàng lập tức tự phủ định trong lòng — không thể nào. Ân Vân Thương đã chết.
 
-Chính tay nàng đã đào sâu ba thước nơi cửa phong ấn, nhưng chỉ nhặt về chuôi kiếm Vô Ngung gãy nát; cũng chính nàng cẩn thận chọn địa điểm, trang nghiêm dựng mộ y quan; càng là chính tay nàng khoanh mực đen tên anh trong danh sách đệ tử, đập vỡ hồn đăng, tuyên bố với bên ngoài rằng đại sư huynh đã lấy thân tuẫn đạo, thần hồn câu diệt, thi cốt không còn.
+Chính tay nàng đã đào sâu ba thước nơi cửa phong ấn, nhưng chỉ nhặt về chuôi kiếm Vô Ngung gãy nát; cũng chính nàng cẩn thận chọn địa điểm, trang nghiêm dựng mộ y quan; càng là chính tay nàng khoanh mực đen tên y trong danh sách đệ tử, đập vỡ hồn đăng, tuyên bố với bên ngoài rằng đại sư huynh đã lấy thân tuẫn đạo, thần hồn câu diệt, thi cốt không còn.
 
 Ân Vân Thương đã chết, đó là chuyện mà toàn bộ Thái Diễn Tông đều biết rõ.
 
@@ -88,7 +88,7 @@ Nàng cho rằng hắn đang cưỡng ép sư huynh? Sư huynh không đời nà
 
 Nhận thức ấy như một cây kim đâm thẳng vào thần kinh hắn, đâm đến mức lý trí hắn đau nhói.
 
-Hắn nhớ tới mối hôn sự chưa thành giữa Liễu Thanh Âm và Ân Vân Thương, năm đó chính Ân Vân Thương từng nói với hắn “Người ta thích từ trước đến nay vẫn luôn là Liễu Thanh Âm”, huống hồ năm năm qua Liễu Thanh Âm còn thay anh trông giữ mộ y quan, lo liệu hậu sự……
+Hắn nhớ tới mối hôn sự chưa thành giữa Liễu Thanh Âm và Ân Vân Thương, năm đó chính Ân Vân Thương từng nói với hắn “Người ta thích từ trước đến nay vẫn luôn là Liễu Thanh Âm”, huống hồ năm năm qua Liễu Thanh Âm còn thay y trông giữ mộ y quan, lo liệu hậu sự……
 
 Hắn bỗng thấy cổ họng thắt chặt.
 
@@ -124,7 +124,7 @@ Thân hình hắn đứng sừng sững bất động, ngay cả vạt áo cũng
 
 Nhưng Ân Vân Thương đứng sau lưng Lâm Huyền Độ rốt cuộc không nhịn nổi nữa.
 
-Anh bế Niệm Niệm lùi lại mấy bước tránh làn khói bụi, nhíu mày nâng giọng quát một câu: “Hai người, đánh đủ chưa?”
+Y bế Niệm Niệm lùi lại mấy bước tránh làn khói bụi, nhíu mày nâng giọng quát một câu: “Hai người, đánh đủ chưa?”
 
 Đôi tay đang kết quyết của Liễu Thanh Âm khựng lại.
 

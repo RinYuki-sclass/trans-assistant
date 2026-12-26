@@ -82,7 +82,7 @@ Nếu thiên phú là cội nguồn của mọi tai họa, vậy thì loại b�
 
 “Lâm Huyền Độ, tại sao? Đừng làm thế…” Cơn đau đớn khó lòng chịu đựng tựa như có thể chảy tràn ra từ giọng nói run rẩy của Ân Vân Thương, khiến Lâm Huyền Độ cũng thống khổ khôn cùng: “Ta đau.”
 
-Nước mắt Lâm Huyền Độ cũng chẳng kìm nổi; rõ ràng đôi tay vẫn đang run rẩy, song vẫn chẳng hề dừng lại, bàn tay ấn lên đan điền Ân Vân Thương định rút linh căn của anh đã nhuốm đầy máu tươi.
+Nước mắt Lâm Huyền Độ cũng chẳng kìm nổi; rõ ràng đôi tay vẫn đang run rẩy, song vẫn chẳng hề dừng lại, bàn tay ấn lên đan điền Ân Vân Thương định rút linh căn của y đã nhuốm đầy máu tươi.
 
 “Xin lỗi, xin lỗi…”
 
@@ -122,7 +122,7 @@ Mối hận này triền miên chẳng dứt.
 
 Con người làm sao có thể gánh nổi nỗi bi thương tuyệt vọng đến thế?
 
-Hắn lại nhớ tới biết bao lần Ân Vân Thương mỉm cười thề nguyện cùng mình, anh nói cho tới khi cái chết chia lìa đôi ta.
+Hắn lại nhớ tới biết bao lần Ân Vân Thương mỉm cười thề nguyện cùng mình, y nói cho tới khi cái chết chia lìa đôi ta.
 
 Thế mà trớ trêu thay chính cái chết lại chia lìa đôi ta.
 

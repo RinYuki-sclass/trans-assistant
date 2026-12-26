@@ -8,21 +8,21 @@ Bí cảnh Kiếm Trủng, di tích kiếm tu cổ xưa nhất Bắc Vực, nghe
 
 Số người báo danh chưa đầy ba ngày đã vượt quá trăm người.
 
-Ân Vân Thương ngồi ở vị trí chủ tọa lật xem danh sách, phần lớn những cái tên kia anh đều quen mặt——cao đồ của thủ tọa các phong, con em thế gia, thiên tài được tông môn dốc sức bồi dưỡng.
+Ân Vân Thương ngồi ở vị trí chủ tọa lật xem danh sách, phần lớn những cái tên kia y đều quen mặt——cao đồ của thủ tọa các phong, con em thế gia, thiên tài được tông môn dốc sức bồi dưỡng.
 
-Ánh mắt anh dừng lại ở dòng cuối cùng, khẽ khựng một nhịp.
+Ánh mắt y dừng lại ở dòng cuối cùng, khẽ khựng một nhịp.
 
 Lâm Huyền Độ.
 
 Trúc Cơ trung kỳ.
 
-Anh nhíu mày, quay sang nhìn đệ tử chấp sự đứng bên cạnh: “Lâm Huyền Độ…… đạt tới Trúc Cơ trung kỳ từ bao giờ?”
+Y nhíu mày, quay sang nhìn đệ tử chấp sự đứng bên cạnh: “Lâm Huyền Độ…… đạt tới Trúc Cơ trung kỳ từ bao giờ?”
 
 Đệ tử chấp sự lật giở quyển sổ: “Bẩm đại sư huynh, Lâm sư đệ hôm kia đã đến Chính Sự Đường đăng ký đột phá. Bên Chính Sự Đường đã xác nhận, tu vi không sai sót.”
 
 Ân Vân Thương không hỏi thêm.
 
-Anh gập sổ lại, ngả người ra lưng ghế, rũ mắt xuống, chẳng rõ đang nghĩ gì.
+Y gập sổ lại, ngả người ra lưng ghế, rũ mắt xuống, chẳng rõ đang nghĩ gì.
 
 Ngày diễn ra tỷ thí tuyển chọn, trên Diễn Võ Trường của Thái Diễn Tông chật kín người.
 
@@ -80,15 +80,15 @@ Lâm Huyền Độ thu kiếm, buông thõng tay, vẻ mặt vẫn như thườn
 
 Ở một góc khuất, Ân Vân Thương khoanh tay trước ngực, tựa vào cột hành lang.
 
-Anh nhìn chằm chằm bóng người trên lôi đài kia, thần sắc khó lường.
+Y nhìn chằm chằm bóng người trên lôi đài kia, thần sắc khó lường.
 
-Lực đạo, góc độ và cách vận chuyển linh lực của nhát kiếm vừa rồi tuyệt đối không phải bất kỳ chiêu nào anh từng dạy cho Lâm Huyền Độ.
+Lực đạo, góc độ và cách vận chuyển linh lực của nhát kiếm vừa rồi tuyệt đối không phải bất kỳ chiêu nào y từng dạy cho Lâm Huyền Độ.
 
 Thậm chí, cũng chẳng phải Trấn Nhạc.
 
-Thứ kiếm thế sắc bén bá đạo nhường ấy…… là một lộ số mà anh chưa từng thấy bao giờ.
+Thứ kiếm thế sắc bén bá đạo nhường ấy…… là một lộ số mà y chưa từng thấy bao giờ.
 
-“Hệ thống.” Anh cất tiếng trong đầu.
+“Hệ thống.” Y cất tiếng trong đầu.
 
 [Có mặt.]
 
@@ -98,7 +98,7 @@ Thứ kiếm thế sắc bén bá đạo nhường ấy…… là một lộ s�
 
 Ân Vân Thương không hỏi tiếp.
 
-Anh nhìn chăm chú bóng lưng thanh mảnh mà thẳng tắp trên lôi đài, nhìn người kia lần nữa nghênh chiến đối thủ thứ hai, vẫn chỉ một kiếm phân thắng bại. Trận thứ ba cũng y như vậy.
+Y nhìn chăm chú bóng lưng thanh mảnh mà thẳng tắp trên lôi đài, nhìn người kia lần nữa nghênh chiến đối thủ thứ hai, vẫn chỉ một kiếm phân thắng bại. Trận thứ ba cũng y như vậy.
 
 Ba kiếm, ba người.
 
@@ -150,9 +150,9 @@ Năm xưa khi gia chủ Ân gia muốn nhận Ân Vân Thương làm con thừa 
 
 Kết quả đương nhiên là phản đối vô hiệu. Vì thế nhiều năm qua, Tống trưởng lão chẳng bao giờ cho Ân gia sắc mặt tốt.
 
-Sau khi Ân Vân Thương tới Thái Diễn Tông, hai người giao thiệp không nhiều, nhưng Tống trưởng lão đối với anh luôn giữ thái độ hòa nhã, riêng tư còn từng tặng anh mấy quyển kiếm phổ, bảo rằng “cho ngươi còn hơn cho Ân gia”.
+Sau khi Ân Vân Thương tới Thái Diễn Tông, hai người giao thiệp không nhiều, nhưng Tống trưởng lão đối với y luôn giữ thái độ hòa nhã, riêng tư còn từng tặng y mấy quyển kiếm phổ, bảo rằng “cho ngươi còn hơn cho Ân gia”.
 
-Anh biết Tống trưởng lão là một kẻ cuồng võ thuần túy, làm người ngay thẳng chính trực. Thế nên dẫu hằng ngày anh luôn bày ra bộ dạng “tất cả mọi người đều là rác rưởi mau quỳ xuống trước mặt ta”, nhưng đối với lão già này lại rất đỗi kính trọng.
+Y biết Tống trưởng lão là một kẻ cuồng võ thuần túy, làm người ngay thẳng chính trực. Thế nên dẫu hằng ngày y luôn bày ra bộ dạng “tất cả mọi người đều là rác rưởi mau quỳ xuống trước mặt ta”, nhưng đối với lão già này lại rất đỗi kính trọng.
 
 Ắt hẳn là cơ duyên của Lâm Huyền Độ đã tới.
 

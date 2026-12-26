@@ -8,11 +8,11 @@ Thế nên mới có cảnh tượng trước mắt này.
 
 Ân Vân Thương nghiêng người tựa vào cột hiên, lấy một cuốn sách che lên mặt ngủ.
 
-Anh hiếm khi mặc y phục màu đen huyền, càng tôn lên cổ tay lộ ra theo tay áo rủ xuống trắng mịn như ngọc dê. Chiếc còng vàng và chiếc vòng bạc Lâm Huyền Độ mua ở Tây Cương đều ngoan ngoãn cài trên cổ tay anh.
+Y hiếm khi mặc y phục màu đen huyền, càng tôn lên cổ tay lộ ra theo tay áo rủ xuống trắng mịn như ngọc dê. Chiếc còng vàng và chiếc vòng bạc Lâm Huyền Độ mua ở Tây Cương đều ngoan ngoãn cài trên cổ tay y.
 
 Lâm Huyền Độ mãn nguyện bước lại gần, cúi đầu nhìn kỹ, phát hiện tiêu đề cuốn sách kia rành rành là một vở tuồng dân gian viết dựa theo nguyên mẫu của hắn, liền không nhịn được bật cười.
 
-Hắn bất giác khom lưng, muốn nhặt cuốn sách đó đặt sang bên cạnh, nào ngờ Ân Vân Thương vẫn còn nắm lấy một mép thoại bản, cú kéo này của Lâm Huyền Độ liền làm động đến tay anh, hai chiếc vòng tay va vào nhau, phát ra tiếng kim loại va chạm lanh canh vụn vỡ.
+Hắn bất giác khom lưng, muốn nhặt cuốn sách đó đặt sang bên cạnh, nào ngờ Ân Vân Thương vẫn còn nắm lấy một mép thoại bản, cú kéo này của Lâm Huyền Độ liền làm động đến tay y, hai chiếc vòng tay va vào nhau, phát ra tiếng kim loại va chạm lanh canh vụn vỡ.
 
 Âm thanh thanh thúy êm tai.
 
@@ -36,13 +36,13 @@ Vốn dĩ hắn quả thực chỉ định ôm sư huynh ngủ thôi, nào ngờ
 
 Ánh mặt trời quá ấm áp, hong cho cả người sư huynh ấm sực lên, mùi hương u uẩn cũng lan tỏa dịu dàng mềm mại, khơi gợi khiến hắn lại nhịn không được từ từ trượt xuống, gần như vùi cả khuôn mặt vào trong lòng sư huynh.
 
-Hắn nhẹ nhàng đổi tư thế, để Ân Vân Thương nằm phẳng xuống, bản thân thì vùi nửa khuôn mặt nơi eo bụng đối phương, gần như cuộn tròn bên cạnh anh với tư thế quyến luyến ỷ lại vô cùng.
+Hắn nhẹ nhàng đổi tư thế, để Ân Vân Thương nằm phẳng xuống, bản thân thì vùi nửa khuôn mặt nơi eo bụng đối phương, gần như cuộn tròn bên cạnh y với tư thế quyến luyến ỷ lại vô cùng.
 
 Ánh nắng ấm áp, Lâm Huyền Độ nhắm mắt, cảm nhận mùi hương quen thuộc khiến người ta an tâm bao trùm lấy mình, rồi gần như tham luyến dùng gò má cọ cọ lên người Ân Vân Thương.
 
 Nếu có thể, thật muốn biến thành con của sư huynh.
 
-Chảy chung dòng máu với anh, nghĩ điều anh nghĩ, lo điều anh lo, chẳng cần phải có bất kỳ lo ngại nào sợ anh bỏ rơi mình, bởi huyết thống là sợi xiềng xích thân mật hơn cả mà Ân Vân Thương lại vừa khéo có trách nhiệm rất nặng.
+Chảy chung dòng máu với y, nghĩ điều y nghĩ, lo điều y lo, chẳng cần phải có bất kỳ lo ngại nào sợ y bỏ rơi mình, bởi huyết thống là sợi xiềng xích thân mật hơn cả mà Ân Vân Thương lại vừa khéo có trách nhiệm rất nặng.
 
 Như vậy họ sẽ là đồng minh tự nhiên nhất, sở hữu mối quan hệ bền chặt không gì phá vỡ nổi, mặc kệ yêu hận, cũng phải bên nhau trọn đời.
 
@@ -56,13 +56,13 @@ Xa hơn người thân, gần hơn bằng hữu. Chút tình nghĩa đồng môn
 
 Bản thân hắn vẫn còn đang mải mê chìm đắm trong suy tư, nào ngờ màn quấy phá vừa rồi đã đánh thức Ân Vân Thương dậy.
 
-Ban đầu Ân Vân Thương chỉ cảm thấy trên người bỗng nặng thêm vài phần, sức nặng mang theo hơi ấm đè lên, khiến giấc ngủ vốn đã chập chờn của anh lập tức đứt quãng.
+Ban đầu Ân Vân Thương chỉ cảm thấy trên người bỗng nặng thêm vài phần, sức nặng mang theo hơi ấm đè lên, khiến giấc ngủ vốn đã chập chờn của y lập tức đứt quãng.
 
-Kế hoạch ngủ trưa sưởi nắng tuyệt đẹp vỡ tan tành, anh nhắm mắt quờ tay gạt tên đầu sỏ gây tội, muốn đẩy người ra để ngủ tiếp thêm lát nữa.
+Kế hoạch ngủ trưa sưởi nắng tuyệt đẹp vỡ tan tành, y nhắm mắt quờ tay gạt tên đầu sỏ gây tội, muốn đẩy người ra để ngủ tiếp thêm lát nữa.
 
 Vô hiệu.
 
-Anh mới đành bất đắc dĩ mở mắt, giơ tay véo má Lâm Huyền Độ: “Ngươi làm gì thế?”
+Y mới đành bất đắc dĩ mở mắt, giơ tay véo má Lâm Huyền Độ: “Ngươi làm gì thế?”
 
 Vị trí tiểu viện này là do Ân Vân Thương tỉ mỉ chọn lựa, bốn mùa vốn đã dễ thương của Nam Quốc càng được cắt tỉa toát lên một vẻ nhã nhặn khác biệt.
 
@@ -76,7 +76,7 @@ Trạng thái mơ màng nửa tỉnh nửa mê là dễ chịu nhất. Mọi th�
 
 Ân Vân Thương vừa mới tỉnh giấc, vẫn còn đang ở trong trạng thái huyền diệu gần như hơi ngà ngà say, định tùy tiện nổi chút cáu gắt khi mới dậy, nhưng hiếm hoi lại chẳng có mấy hứng thú.
 
-Xét cho cùng giấc ngủ vừa rồi quả thực không tồi, anh ngủ đến mức xương cốt đều sắp mềm nhũn, chẳng buồn nhấc sức, cũng chẳng có xung động muốn bắt bẻ Lâm Huyền Độ, dẫu bị đánh thức cũng không giận, còn khá nhàn nhã tiện tay véo thêm cái nữa lên khuôn mặt tuấn tú của Lâm Huyền Độ, tay chống ra sau nhổm người dậy, lười biếng cúi đầu cười:
+Xét cho cùng giấc ngủ vừa rồi quả thực không tồi, y ngủ đến mức xương cốt đều sắp mềm nhũn, chẳng buồn nhấc sức, cũng chẳng có xung động muốn bắt bẻ Lâm Huyền Độ, dẫu bị đánh thức cũng không giận, còn khá nhàn nhã tiện tay véo thêm cái nữa lên khuôn mặt tuấn tú của Lâm Huyền Độ, tay chống ra sau nhổm người dậy, lười biếng cúi đầu cười:
 
 “Sư đệ ngoan, đừng quấy rầy ta nữa. Khó lắm ta mới ngủ bù được một giấc đấy.”
 
@@ -88,7 +88,7 @@ Mấy ngày nay hắn quả thực hơi quá đáng, có lúc Ân Vân Thương 
 
 “Đừng nói cứ như lâu lắm không gặp vậy. Ngươi mới đi ra ngoài một chuyến được bao lâu chứ?” Ân Vân Thương cười khẩy, “Rõ ràng cố tình hành hạ ta.”
 
-Tóc Ân Vân Thương chỉ búi hờ hững một chút, phần lớn đều xõa tung, theo động tác nghiêng đầu của anh, một lọn tóc dài trượt xuống từ đầu vai, vạch ra một đường cong trước mắt Lâm Huyền Độ.
+Tóc Ân Vân Thương chỉ búi hờ hững một chút, phần lớn đều xõa tung, theo động tác nghiêng đầu của y, một lọn tóc dài trượt xuống từ đầu vai, vạch ra một đường cong trước mắt Lâm Huyền Độ.
 
 Lâm Huyền Độ vô thức đưa tay ra khều, một lọn tóc đen nhánh như mực quấn khẽ khàng quanh đầu ngón tay hắn.
 
@@ -112,7 +112,7 @@ Lâm Huyền Độ dời tầm mắt khỏi tay đối phương, ngẩng đầu,
 
 Lâm Huyền Độ giữ chặt lấy tay Ân Vân Thương, rõ ràng trong mắt mang theo ý cười lấy làm đắc ý, nhưng trên mặt lại đổi sang giọng điệu đáng thương: “Vậy sư huynh thương đệ, nói cho đệ biết, bao giờ mới ban cho đệ một mối nhân duyên tốt đẹp đây?”
 
-Ân Vân Thương vốn chẳng định trả lời thẳng thắn, nhưng Lâm Huyền Độ nắm tay anh chặt quá mức, anh rút ra không nổi, đành giả vờ rất đỗi hờ hững buông một câu.
+Ân Vân Thương vốn chẳng định trả lời thẳng thắn, nhưng Lâm Huyền Độ nắm tay y chặt quá mức, y rút ra không nổi, đành giả vờ rất đỗi hờ hững buông một câu.
 
 “Tùy ngươi.”
 
@@ -122,9 +122,9 @@ Nào ngờ hôm nay Lâm Huyền Độ quyết tâm không buông tha, hoàn to�
 
 … Còn gì mà nghĩ kỹ với chẳng kỹ nữa chứ.
 
-Lâm Huyền Độ muốn nghe gì Ân Vân Thương biết rõ, nhưng anh cứ chẳng muốn nói ra.
+Lâm Huyền Độ muốn nghe gì Ân Vân Thương biết rõ, nhưng y cứ chẳng muốn nói ra.
 
-Chuyện bày tỏ lòng mình thế này anh đâu thể lần nào cũng tự làm. Bằng không trông chẳng hóa ra anh vội vàng lắm sao. Anh chẳng thèm.
+Chuyện bày tỏ lòng mình thế này y đâu thể lần nào cũng tự làm. Bằng không trông chẳng hóa ra y vội vàng lắm sao. Y chẳng thèm.
 
 “Lắm lời thật.” Ân Vân Thương hừ một tiếng, quay mặt đi không thèm nhìn hắn, chỉ khẽ nói: “… Ta nói sao thì chính là vậy.”
 

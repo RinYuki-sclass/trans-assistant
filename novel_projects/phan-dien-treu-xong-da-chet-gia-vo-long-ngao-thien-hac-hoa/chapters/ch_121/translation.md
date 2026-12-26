@@ -50,7 +50,7 @@ Có điều đẹp thì đẹp thật, Ân Vân Thương tức giận không h�
 
 Lâm Huyền Độ vốn định tiến lên hành lễ, bày tỏ chút áy náy, xem có thể kéo gần quan hệ với đối phương thêm một chút hay không.
 
-Nào ngờ khi thực sự đứng trước mặt Ân Vân Thương, hắn lại như ma xui quỷ khiến đưa tay ra, nhẹ nhàng vén lọn tóc cho anh ra sau tai.
+Nào ngờ khi thực sự đứng trước mặt Ân Vân Thương, hắn lại như ma xui quỷ khiến đưa tay ra, nhẹ nhàng vén lọn tóc cho y ra sau tai.
 
 Tựa như vén lên một tấm rèm cửa hay thứ gì khác tương tự, hàng mày ánh mắt xinh đẹp mà cao quý của Ân Vân Thương dần hiện rõ trước mắt hắn, cho dù đang mang vẻ giận dữ vẫn sống động linh hoạt, những sợi tóc mềm mại quấn quanh đầu ngón tay, Lâm Huyền Độ cảm thấy nơi lồng ngực có một góc nhỏ chẳng rõ tên đang nóng bừng lên, vừa định mở miệng nói gì đó, bàn tay đã bị Ân Vân Thương hất phắt xuống.
 
@@ -70,7 +70,7 @@ Kể từ chuyện đó, Lâm Huyền Độ bắt đầu dần ý thức đượ
 
 Nhưng hắn cũng chẳng mấy bận tâm loại chuyện này, vẫn luôn giữ thái độ bình thản, mãi cho tới qua tuổi mười sáu, tới Thái Diễn Tông tỷ thí giao lưu, lại một lần nữa trông thấy Ân Vân Thương.
 
-Bối cảnh lần này không còn căng thẳng đối đầu gay gắt như trước, hắn học theo bộ dạng các đệ tử khác để làm quen, cũng gọi anh một tiếng đại sư huynh.
+Bối cảnh lần này không còn căng thẳng đối đầu gay gắt như trước, hắn học theo bộ dạng các đệ tử khác để làm quen, cũng gọi y một tiếng đại sư huynh.
 
 Lần đầu tiên Ân Vân Thương nghe thấy hắn gọi như vậy liền lộ ra nụ cười lạnh, nhưng không dọa được Lâm Huyền Độ.
 

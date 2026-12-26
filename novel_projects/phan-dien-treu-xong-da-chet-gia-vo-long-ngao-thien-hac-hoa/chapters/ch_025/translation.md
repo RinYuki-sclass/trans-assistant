@@ -1,8 +1,8 @@
 # Chương 25: Ý Loạn Tình Mê
 
-Trong đôi đồng tử vàng kim kia chẳng hề có tiêu cự, chỉ đọng đầy men say mông lung. Anh nhìn chằm chằm vào Lâm Huyền Độ, tựa như đang cố phân biệt người trước mặt là ai.
+Trong đôi đồng tử vàng kim kia chẳng hề có tiêu cự, chỉ đọng đầy men say mông lung. Y nhìn chằm chằm vào Lâm Huyền Độ, tựa như đang cố phân biệt người trước mặt là ai.
 
-Sau đó anh khẽ nhíu mày, dường như rất bất mãn.
+Sau đó y khẽ nhíu mày, dường như rất bất mãn.
 
 “……Ngươi đang làm gì vậy?”
 
@@ -20,11 +20,11 @@ Hắn đang hôn đại sư huynh của mình.
 
 Đại sư huynh đang hôn hắn, đầy chủ động, dùng lực, mang theo một thứ dục vọng chiếm hữu ngang ngược không cho phép cự tuyệt.
 
-Hắn có thể cảm nhận được đôi môi Ân Vân Thương rất mềm, mang theo hơi nóng bỏng của rượu mạnh cùng một mùi hương bạch đàn thanh đạm nào đó. Đầu lưỡi anh luồn vào trong, chẳng hề thành thục nhưng lại cố chấp, công thành lược địa, mặc sức quấy nhiễu.
+Hắn có thể cảm nhận được đôi môi Ân Vân Thương rất mềm, mang theo hơi nóng bỏng của rượu mạnh cùng một mùi hương bạch đàn thanh đạm nào đó. Đầu lưỡi y luồn vào trong, chẳng hề thành thục nhưng lại cố chấp, công thành lược địa, mặc sức quấy nhiễu.
 
 Lâm Huyền Độ bất giác đáp lại.
 
-Hắn giữ lấy eo Ân Vân Thương, ép sát anh vào lòng mình, làm nụ hôn này càng thêm sâu. Hơi thở của hai người quấn quýt lấy nhau, chẳng phân rõ của ai.
+Hắn giữ lấy eo Ân Vân Thương, ép sát y vào lòng mình, làm nụ hôn này càng thêm sâu. Hơi thở của hai người quấn quýt lấy nhau, chẳng phân rõ của ai.
 
 Chẳng biết qua bao lâu, Ân Vân Thương mới chịu buông hắn ra.
 
@@ -42,7 +42,7 @@ Ngực Lâm Huyền Độ thắt lại.
 
 “Tống trưởng lão vừa mở lời, ngươi đã chạy đi tìm ông ta. Ta dạy ngươi nhiều như thế, ngươi đi mà đầu cũng chẳng ngoảnh lại.”
 
-Trong đôi mắt đào hoa của Ân Vân Thương đọng một tầng hơi nước mỏng, hoàn toàn chẳng còn dáng vẻ cao cao tại thượng ngày thường. Anh quay mặt đi, tựa như muốn giấu giếm điều gì, giọng nói nghèn nghẹt nơi cổ họng.
+Trong đôi mắt đào hoa của Ân Vân Thương đọng một tầng hơi nước mỏng, hoàn toàn chẳng còn dáng vẻ cao cao tại thượng ngày thường. Y quay mặt đi, tựa như muốn giấu giếm điều gì, giọng nói nghèn nghẹt nơi cổ họng.
 
 “Đồ vong ân bội nghĩa.”
 
@@ -62,13 +62,13 @@ Lâm Huyền Độ thu tay về, lùi lại một bước, cụp hàng mi xuốn
 
 Hóa ra trong lòng đại sư huynh nghĩ như vậy.
 
-Dẫu vừa nãy mới hôn hắn, người anh nhớ tới vẫn là kẻ khác.
+Dẫu vừa nãy mới hôn hắn, người y nhớ tới vẫn là kẻ khác.
 
 “……Phải. Đại sư huynh nói đúng lắm.” Giọng Lâm Huyền Độ khôi phục vẻ bình tĩnh, chẳng nghe ra chút cảm xúc nào: “Đệ tử quả thực chẳng phải thứ tốt đẹp gì.”
 
-Ân Vân Thương không nghe thấy câu này, bởi anh đã chìm vào giấc ngủ, hoàn toàn chẳng hay mình vừa nói những gì, làm những gì, cũng chẳng biết bản thân đã khiến người trước mặt dậy sóng kinh thiên trong lòng ra sao.
+Ân Vân Thương không nghe thấy câu này, bởi y đã chìm vào giấc ngủ, hoàn toàn chẳng hay mình vừa nói những gì, làm những gì, cũng chẳng biết bản thân đã khiến người trước mặt dậy sóng kinh thiên trong lòng ra sao.
 
-Lâm Huyền Độ đắp chăn tử tế cho Ân Vân Thương, đứng bên cạnh sập một lát, lặng lẽ ngắm sườn mặt đang say giấc của anh.
+Lâm Huyền Độ đắp chăn tử tế cho Ân Vân Thương, đứng bên cạnh sập một lát, lặng lẽ ngắm sườn mặt đang say giấc của y.
 
 “Đệ tử sẽ quay lại,” hắn khẽ nói, giọng thấp như đang lẩm bẩm với chính mình: “Đệ tử chỉ là…… cần mạnh hơn một chút nữa. Nhanh thôi, huynh đợi đệ tử có được không?”
 
@@ -78,9 +78,9 @@ Hắn khựng lại, không nói hết nửa câu sau. Chỉ vươn tay, khẽ k
 
 Sáng hôm sau khi Ân Vân Thương tỉnh dậy, đầu đau như búa bổ.
 
-Anh nằm trên sập, nhìn chằm chằm vào đỉnh màn ngẩn người thật lâu, cứ có cảm giác tối qua dường như đã xảy ra chuyện gì đó không ổn lắm. Nhưng thứ anh nhớ được chỉ có việc mình uống rượu, Liễu Thanh Âm tới, sau đó…… sau đó thì sao?
+Y nằm trên sập, nhìn chằm chằm vào đỉnh màn ngẩn người thật lâu, cứ có cảm giác tối qua dường như đã xảy ra chuyện gì đó không ổn lắm. Nhưng thứ y nhớ được chỉ có việc mình uống rượu, Liễu Thanh Âm tới, sau đó…… sau đó thì sao?
 
-“Hệ thống.” Anh khàn giọng hỏi.
+“Hệ thống.” Y khàn giọng hỏi.
 
 [Có.]
 
@@ -94,7 +94,7 @@ Anh nằm trên sập, nhìn chằm chằm vào đỉnh màn ngẩn người th�
 
 Ân Vân Thương im lặng một lát.
 
-“Vậy tôi…… không nói điều gì không nên nói chứ?”
+“Vậy ta…… không nói điều gì không nên nói chứ?”
 
 [Hệ thống phát hiện ký chủ trong trạng thái say rượu đã nói một ít lời liên quan đến cảm xúc cá nhân, nhưng nội dung cụ thể thuộc về quyền riêng tư, hệ thống không có quyền ghi chép.]
 
@@ -104,7 +104,7 @@ Anh nằm trên sập, nhìn chằm chằm vào đỉnh màn ngẩn người th�
 
 Ân Vân Thương cứ thấy chỗ nào đó sai sai.
 
-Anh cúi đầu sờ lên đôi môi hơi sưng của mình, nhíu mày hỏi hệ thống: “Sao miệng tôi hơi đau thế này?”
+Y cúi đầu sờ lên đôi môi hơi sưng của mình, nhíu mày hỏi hệ thống: “Sao miệng ta hơi đau thế này?”
 
 [……]
 
@@ -114,9 +114,9 @@ Anh cúi đầu sờ lên đôi môi hơi sưng của mình, nhíu mày hỏi h�
 
 Đôi mày của Ân Vân Thương nhíu càng chặt hơn.
 
-Anh cứ cảm thấy hệ thống đang giấu giếm điều gì đó, nhưng lúc này đầu đau muốn chết nên chẳng buồn truy xét.
+Y cứ cảm thấy hệ thống đang giấu giếm điều gì đó, nhưng lúc này đầu đau muốn chết nên chẳng buồn truy xét.
 
-Anh xoay người ngồi dậy, rửa mặt thay y phục, đẩy cửa bước ra.
+Y xoay người ngồi dậy, rửa mặt thay y phục, đẩy cửa bước ra.
 
 Ánh nắng ban mai thật đẹp. Từ phòng bếp vọng ra mùi thơm của cơm canh, là trù tu mới tới đang làm điểm tâm.
 
@@ -130,19 +130,19 @@ Ngoại trừ trên bàn có thêm một hộp thức ăn.
 
 Ký tên: Lâm Huyền Độ.
 
-Ân Vân Thương nhìn mảnh giấy kia, im lặng hồi lâu. Sau đó anh gấp gọn mảnh giấy nhét vào tay áo, bưng bát canh giải rượu lên uống một ngụm.
+Ân Vân Thương nhìn mảnh giấy kia, im lặng hồi lâu. Sau đó y gấp gọn mảnh giấy nhét vào tay áo, bưng bát canh giải rượu lên uống một ngụm.
 
-Nhiệt độ vừa vặn. Hương vị giống hệt thứ anh từng uống trước đây.
+Nhiệt độ vừa vặn. Hương vị giống hệt thứ y từng uống trước đây.
 
-Anh đặt bát xuống, mặt không biểu cảm nghĩ thầm: tên này sao mà âm hồn bất tán thế không biết.
+Y đặt bát xuống, mặt không biểu cảm nghĩ thầm: tên này sao mà âm hồn bất tán thế không biết.
 
-Thế nhưng khóe miệng khẽ nhếch lên một chút, lại bị anh nhanh chóng nén xuống phẳng lỳ.
+Thế nhưng khóe miệng khẽ nhếch lên một chút, lại bị y nhanh chóng nén xuống phẳng lỳ.
 
 Chiều hôm đó, Lâm Huyền Độ ghé qua Thanh Hư Phong một chuyến. Nói là tới lấy mấy cuốn sách cũ bỏ quên ở phòng tạp dịch trước đây.
 
 Ân Vân Thương ngồi dưới hành lang, bưng chén trà, ánh mắt lướt qua người hắn rồi lại ra vẻ bình thản dời đi.
 
-“Tới lấy sách à?” Anh hỏi, giọng điệu nhàn nhạt.
+“Tới lấy sách à?” Y hỏi, giọng điệu nhàn nhạt.
 
 “Vâng. Mấy cuốn tạp ký, chẳng đáng giá gì.” Lâm Huyền Độ đứng cách đó ba bước, rũ mắt xuống.
 
@@ -156,9 +156,9 @@ Trong đôi đồng tử đen láy ấy phản chiếu ánh nắng buổi chiề
 
 Ân Vân Thương để ý thấy điều đó.
 
-Bàn tay bưng chén trà của anh khẽ khựng lại. Trong một góc lòng nảy sinh một thứ trực giác kỳ lạ — ánh mắt Lâm Huyền Độ nhìn anh vừa rồi không giống trước kia.
+Bàn tay bưng chén trà của y khẽ khựng lại. Trong một góc lòng nảy sinh một thứ trực giác kỳ lạ — ánh mắt Lâm Huyền Độ nhìn y vừa rồi không giống trước kia.
 
-Cụ thể khác ở chỗ nào, anh không nói rõ được. Chỉ là…… sâu thẳm hơn.
+Cụ thể khác ở chỗ nào, y không nói rõ được. Chỉ là…… sâu thẳm hơn.
 
 Tựa như mặt đầm đóng một lớp băng mỏng, bên dưới lại có dòng chảy ngầm cuộn xiết.
 
@@ -166,7 +166,7 @@ Tựa như mặt đầm đóng một lớp băng mỏng, bên dưới lại có 
 
 Nhịp tim Ân Vân Thương hẫng mất một nhịp.
 
-Nhưng anh mặt không đổi sắc, chỉ thản nhiên đáp: “Tối qua có chuyện gì? Ta uống rượu, chẳng nhớ gì hết. Sao thế, có chuyện gì hệ trọng à?”
+Nhưng y mặt không đổi sắc, chỉ thản nhiên đáp: “Tối qua có chuyện gì? Ta uống rượu, chẳng nhớ gì hết. Sao thế, có chuyện gì hệ trọng à?”
 
 Lâm Huyền Độ không trả lời ngay.
 
@@ -180,7 +180,7 @@ Hắn cúi người ôm chồng sách cũ kia lên, hành một lễ, xoay ngư�
 
 Ân Vân Thương nhìn bóng lưng hắn, cứ cảm thấy mọi chuyện trở nên hết sức kỳ quái.
 
-“Hệ thống.” Anh hỏi trong lòng.
+“Hệ thống.” Y hỏi trong lòng.
 
 [Có.]
 
@@ -198,7 +198,7 @@ Hắn cúi người ôm chồng sách cũ kia lên, hành một lễ, xoay ngư�
 
 Ân Vân Thương giật nảy mình.
 
-Năm trăm? Anh lại làm cái quái gì thế? Anh chẳng phải chỉ nói một câu không nhớ sao, sao lại cộng tới năm trăm?
+Năm trăm? Y lại làm cái quái gì thế? Y chẳng phải chỉ nói một câu không nhớ sao, sao lại cộng tới năm trăm?
 
 Ngang ngửa luôn cả lần Lâm Huyền Độ trọng thương hấp hối kia!
 
@@ -206,18 +206,18 @@ Ngang ngửa luôn cả lần Lâm Huyền Độ trọng thương hấp hối ki
 
 [Việc tăng điểm phản diện dựa trên phản ứng chủ quan của Lâm Huyền Độ đối với hành vi của ký chủ. Hành vi tối qua của ký chủ đã khiến Lâm Huyền Độ nảy sinh dao động cảm xúc tiêu cực mãnh liệt, hệ thống đánh giá tổng hợp là năm trăm điểm phản diện.]
 
-“Tối qua rốt cuộc tôi đã làm gì?”
+“Tối qua rốt cuộc ta đã làm gì?”
 
 [Liên quan đến quyền riêng tư, không tiện tiết lộ.]
 
-“……Ngươi đợi đấy, đợi tôi tìm ra cách tắt ngươi vào chế độ ngủ đông, xem ngươi còn dám không nói thật với tôi nữa không.”
+“……Ngươi đợi đấy, đợi ta tìm ra cách tắt ngươi vào chế độ ngủ đông, xem ngươi còn dám không nói thật với ta nữa không.”
 
 [Rõ thưa ký chủ. Hệ thống mong chờ sự tiến bộ của ngài.]
 
 Ân Vân Thương tức đến mức đặt phịch chén trà lên bàn.
 
-Anh có một dự cảm, tối qua bản thân chắc chắn đã làm ra chuyện gì đó ghê gớm lắm.
+Y có một dự cảm, tối qua bản thân chắc chắn đã làm ra chuyện gì đó ghê gớm lắm.
 
 Thế nhưng anh tài nào nhớ ra được, hệ thống lại nhất quyết không chịu nói.
 
-Cảm giác bị che mắt bịt tai thế này khiến anh vô cùng khó chịu.
+Cảm giác bị che mắt bịt tai thế này khiến y vô cùng khó chịu.

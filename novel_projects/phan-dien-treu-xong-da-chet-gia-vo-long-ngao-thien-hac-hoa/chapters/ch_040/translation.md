@@ -4,9 +4,9 @@ Tin tức chưởng môn xuất quan tựa một viên đá ném xuống mặt h
 
 Sáng sớm ngày thứ ba sau khi Ân Vân Thương từ trấn Lâm Khê trở về, bùa truyền tin của Chính Sự Đường đã bay vào Thanh Hư Phong.
 
-Anh mở ra xem, bên trên chỉ có vẻn vẹn vài dòng chữ——Chưởng môn đã xuất quan, hôn kỳ sắp định.
+Y mở ra xem, bên trên chỉ có vẻn vẹn vài dòng chữ——Chưởng môn đã xuất quan, hôn kỳ sắp định.
 
-Anh cầm tờ giấy bùa ấy đứng bên cửa sổ một lát, rồi gấp gọn lại cất vào tay áo.
+Y cầm tờ giấy bùa ấy đứng bên cửa sổ một lát, rồi gấp gọn lại cất vào tay áo.
 
 “Biết rồi.”
 
@@ -14,7 +14,7 @@ Lâm Huyền Độ vẫn chưa về. Hắn bị Tống trưởng lão phái tớ
 
 Ân Vân Thương hiếm khi thấy có chút tiếc nuối.
 
-Sau này e rằng chẳng còn được thấy một Lâm Huyền Độ si tình sâu nặng với anh đến thế này nữa.
+Sau này e rằng chẳng còn được thấy một Lâm Huyền Độ si tình sâu nặng với y đến thế này nữa.
 
 Ngày chưởng môn xuất quan, Thái Diễn Tông tổ chức một bữa tiệc tẩy trần long trọng.
 
@@ -28,7 +28,7 @@ Chưởng môn ngồi trên ghế chủ vị, dung mạo gầy hơn hai năm tr�
 
 Ân Vân Thương đứng dậy, hành lễ: “Chưởng môn quá khen. Đệ tử cung nghênh chưởng môn xuất quan.”
 
-Chưởng môn phất tay ra hiệu cho anh ngồi xuống, lại quét mắt nhìn khắp đại điện, giọng không cao nhưng vang rõ tới từng ngóc ngách:
+Chưởng môn phất tay ra hiệu cho y ngồi xuống, lại quét mắt nhìn khắp đại điện, giọng không cao nhưng vang rõ tới từng ngóc ngách:
 
 “Hôm nay mời chư vị tới đây, ngoài việc tẩy trần, còn có một chuyện cần tuyên bố.”
 
@@ -44,7 +44,7 @@ Trưởng lão các phong lần lượt gật đầu, đại diện Ân gia cử
 
 Ân Vân Thương ngồi ngay ngắn trên vị trí thủ tịch, sắc mặt bình thản như thường, sống lưng thẳng tắp, các ngón tay trong tay áo khẽ siết lại rồi từ từ buông lỏng.
 
-Anh sớm đã biết sẽ có ngày này. Đây rõ ràng là con đường do chính anh lựa chọn.
+Y sớm đã biết sẽ có ngày này. Đây rõ ràng là con đường do chính y lựa chọn.
 
 Vậy thì việc gì phải cảm thấy khó chịu?
 
@@ -58,7 +58,7 @@ Những lời chúc mừng dào dạt ập tới như thủy triều.
 
 Ân Vân Thương lần lượt gật đầu đáp lễ, hệt như một vị tân lang tương lai chuẩn mực.
 
-Chẳng ai hay biết các ngón tay trong tay áo anh đang siết chặt đến mức nào, khớp xương trắng bệch, móng tay gần như bấm sâu vào lòng bàn tay.
+Chẳng ai hay biết các ngón tay trong tay áo y đang siết chặt đến mức nào, khớp xương trắng bệch, móng tay gần như bấm sâu vào lòng bàn tay.
 
 Tin tức tựa như mọc cánh bay đi khắp chốn.
 
@@ -138,13 +138,13 @@ Hắn ngự kiếm vượt qua sống núi của bảy mươi hai đỉnh phong,
 
 Ân Vân Thương cứ thế đứng trước vách núi cụt, mặt hướng về biển mù mênh mông, vạt áo bào khẽ tung bay trong gió đêm, dải thắt lưng thắt gọn tôn lên dáng người thanh tao thẳng tắp.
 
-Ánh trăng phủ lên vai anh, phác họa quanh toàn thân anh một viền sáng trắng bạc, đẹp đến mức gần như hư ảo.
+Ánh trăng phủ lên vai y, phác họa quanh toàn thân y một viền sáng trắng bạc, đẹp đến mức gần như hư ảo.
 
 Lâm Huyền Độ từ xa trông thấy cảnh tượng này, trong lòng liền tựa như bị thứ gì đó bóp nghẹt mạnh một cái.
 
 Hắn nhớ tới ngày đầu gặp gỡ, Ân Vân Thương cũng ăn vận y như thế.
 
-Trường bào gấm xanh chàm, hoa văn mây bạc, mão tóc bằng vàng. Anh ngồi trong thiên sảnh cúi đầu thổi bọt trà, hờ hững ngước mắt nhìn hắn, buông một câu “Ngươi ngược lại chẳng hề sợ ta”.
+Trường bào gấm xanh chàm, hoa văn mây bạc, mão tóc bằng vàng. Y ngồi trong thiên sảnh cúi đầu thổi bọt trà, hờ hững ngước mắt nhìn hắn, buông một câu “Ngươi ngược lại chẳng hề sợ ta”.
 
 Ngày hôm đó, Ân Vân Thương chẳng hề làm với hắn bất kỳ chuyện nào như hắn từng dự liệu.
 

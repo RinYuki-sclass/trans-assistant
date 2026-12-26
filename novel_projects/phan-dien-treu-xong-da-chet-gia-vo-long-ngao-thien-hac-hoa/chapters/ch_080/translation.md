@@ -2,7 +2,7 @@
 
 Đó đúng là khí tức tiên cốt của Lâm Huyền Độ không sai.
 
-Tuy rằng đã qua mấy lượt sang tay, bên trên bám đầy những dấu vết linh lực pha tạp loang lổ, song bản chất cốt lõi kia anh vừa chạm vào liền biết ngay, thuận theo kết nối của Thần Hồn Khế làm ấm lên kinh mạch của anh.
+Tuy rằng đã qua mấy lượt sang tay, bên trên bám đầy những dấu vết linh lực pha tạp loang lổ, song bản chất cốt lõi kia y vừa chạm vào liền biết ngay, thuận theo kết nối của Thần Hồn Khế làm ấm lên kinh mạch của y.
 
 Nhưng chuyện này vẫn chưa phải điều khó tin nhất.
 
@@ -12,7 +12,7 @@ Cực nhạt cực mỏng, gần như bị linh lực bản thân của tiên c�
 
 Ma khí.
 
-Năm xưa ở Trấn Ma Điện anh từng giao chiến với luồng ma khí kia biết bao lần, không thể nào nhận nhầm.
+Năm xưa ở Trấn Ma Điện y từng giao chiến với luồng ma khí kia biết bao lần, không thể nào nhận nhầm.
 
 Nhưng trên tiên cốt làm sao lại có ma khí được?
 
@@ -28,7 +28,7 @@ Chúng vốn cùng chung một nguồn cội.
 
 Đầu ngón tay Ân Vân Thương hơi lạnh đi.
 
-Anh thu tay lại, sắc mặt trầm xuống, xoay người đối diện với Mạc Vãn Nghiêu. Nàng ta đang tựa vào vách đá mật thất, khoanh hai tay trước ngực, tựa như thu trọn mọi phản ứng vào đáy mắt.
+Y thu tay lại, sắc mặt trầm xuống, xoay người đối diện với Mạc Vãn Nghiêu. Nàng ta đang tựa vào vách đá mật thất, khoanh hai tay trước ngực, tựa như thu trọn mọi phản ứng vào đáy mắt.
 
 “Cô rốt cuộc là ai?” Ân Vân Thương hỏi.
 
@@ -42,13 +42,13 @@ Nàng ta ngừng một chút, khẽ nghiêng đầu: “Nhưng những điều n
 
 Mạc Vãn Nghiêu buông tay xuống, tiến lên phía trước đến khoảng cách có thể dễ dàng đặt tay lên vai Ân Vân Thương.
 
-Nàng ta ngước mặt nhìn anh, gương mặt kiều diễm kia trong ánh sáng lờ mờ của mật thất đã rũ bỏ hết thảy lớp ngụy trang, lộ ra một vẻ trầm tĩnh gần như dò xét.
+Nàng ta ngước mặt nhìn y, gương mặt kiều diễm kia trong ánh sáng lờ mờ của mật thất đã rũ bỏ hết thảy lớp ngụy trang, lộ ra một vẻ trầm tĩnh gần như dò xét.
 
 “Vân lang, chàng thật sự muốn biết sao?”
 
 Nàng ta đặt tay lên cổ Ân Vân Thương, nhìn bề ngoài hệt như thiếu nữ xuân thì đang ôm lấy bờ vai tình lang, nhưng chỉ có Ân Vân Thương đang bị ôm mới rõ, sự lạnh lẽo nơi đầu ngón tay đối phương hiển nhiên là ám khí có thể trực tiếp đoạt mạng người.
 
-Song anh biết mà vẫn bất động, chỉ nhàn nhạt nhìn nàng ta.
+Song y biết mà vẫn bất động, chỉ nhàn nhạt nhìn nàng ta.
 
 Khoảnh khắc sau nàng ta cong khóe môi, buông tay ra, lùi khỏi phạm vi một sải tay của Ân Vân Thương, cười một cách thản nhiên: “Công tử quả là có gan lớn, xem ra ta tìm đúng người rồi.”
 
@@ -108,13 +108,13 @@ Trước kia khi còn ở Thái Diễn Tông, Ân Vân Thương vẫn luôn cho 
 
 Kết quả giờ xem ra việc người ta làm lại to gan hơn bọn họ nhiều.
 
-“Cô sớm biết ta đã quay về Nam Quốc?” Anh nhíu mày lại: “Màn ném tú cầu kén rể đêm nay……”
+“Cô sớm biết ta đã quay về Nam Quốc?” Y nhíu mày lại: “Màn ném tú cầu kén rể đêm nay……”
 
 “Phải. Chính là bày ra vì huynh đấy.” Mạc Vãn Nghiêu thừa nhận dứt khoát, gật đầu, “Ta rình huynh trong thành mấy ngày liền, vốn còn sợ huynh không ra ngoài, đang định sai người tới gõ cửa tiểu viện nhà huynh. Kết quả huynh tự mình dạo bước tới trước lầu của ta, phen này đúng là chẳng tốn chút công sức nào.”
 
 Nàng ta nói nghe nhẹ tênh, nhưng Ân Vân Thương nhìn vào mắt nàng ta, cảm thấy bên dưới lớp vỏ hời hợt kia đè nén thứ nặng nề hơn nhiều so với vẻ ngoài nàng ta thể hiện.
 
-Anh không truy hỏi chuyện này nữa, đổi sang hướng khác: “Bên cạnh cô là tai mắt của Trường Sinh Điện…… có nghĩa là triều cục Nam Quốc cũng bị giới tu tiên nhúng chàm rồi sao?”
+Y không truy hỏi chuyện này nữa, đổi sang hướng khác: “Bên cạnh cô là tai mắt của Trường Sinh Điện…… có nghĩa là triều cục Nam Quốc cũng bị giới tu tiên nhúng chàm rồi sao?”
 
 Ý cười của Mạc Vãn Nghiêu nhạt đi vài phần.
 

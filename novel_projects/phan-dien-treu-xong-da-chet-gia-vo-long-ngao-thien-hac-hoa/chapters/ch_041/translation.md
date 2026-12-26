@@ -6,7 +6,7 @@ Từ yến tiệc tẩy trần trở về, việc đầu tiên Ân Vân Thương
 
 Dao động dữ dội.
 
-Gần như ngay lập tức, trong đầu anh vang lên một tràng âm thanh thông báo dồn dập:
+Gần như ngay lập tức, trong đầu y vang lên một tràng âm thanh thông báo dồn dập:
 
 [Ting—— Điểm phản diện +2000. Điểm phản diện hiện tại: 4380.]
 
@@ -18,43 +18,43 @@ Năm nghìn ba.
 
 Chỉ mới nghe tin mà đã tăng thêm năm nghìn ba.
 
-Anh khẽ cười một tiếng.
+Y khẽ cười một tiếng.
 
-Anh đã sớm liệu trước chuyện này.
+Y đã sớm liệu trước chuyện này.
 
-Ngay từ khoảnh khắc chưởng môn xuất quan, ngay từ lúc thiệp hỷ được phát đi, anh đã biết Lâm Huyền Độ sẽ có phản ứng ra sao.
+Ngay từ khoảnh khắc chưởng môn xuất quan, ngay từ lúc thiệp hỷ được phát đi, y đã biết Lâm Huyền Độ sẽ có phản ứng ra sao.
 
-Tâm tư của người kia rõ ràng đến thế, giấu cũng chẳng giấu nổi; mỗi lần nhìn anh, trong đôi mắt đen láy ấy tựa hồ chất chứa cả bầu nhiệt huyết nóng bỏng.
+Tâm tư của người kia rõ ràng đến thế, giấu cũng chẳng giấu nổi; mỗi lần nhìn y, trong đôi mắt đen láy ấy tựa hồ chất chứa cả bầu nhiệt huyết nóng bỏng.
 
 Ân Vân Thương ngoảnh mặt đi, phóng tầm mắt về phía biển mây cuồn cuộn tận chân trời xa.
 
 “Đến lúc phải làm rồi.”
 
-Anh chậm rãi vuốt ve thân kiếm Vô Ngung.
+Y chậm rãi vuốt ve thân kiếm Vô Ngung.
 
-“Xin lỗi nhé, hiếm khi ngươi gặp được một người thích đến thế.” Anh khẽ nói, “Bắt ngươi làm loại chuyện này, là do ta bất tài.”
+“Xin lỗi nhé, hiếm khi ngươi gặp được một người thích đến thế.” Y khẽ nói, “Bắt ngươi làm loại chuyện này, là do ta bất tài.”
 
 Vô Ngung khẽ phát ra một tiếng ngân nhỏ.
 
 Mãi đến khi Lâm Huyền Độ gọi lần thứ hai, Ân Vân Thương mới thoát khỏi dòng hồi ức, xoay người lại.
 
-Ánh trăng rọi lên gương mặt anh, dung nhan vốn đã quá đỗi diễm lệ lúc này lại ánh lên vài phần hư ảo. Vài lọn tóc đen bị gió thổi rối áp lên gò má, đôi đồng tử vàng kim hơi rũ xuống, đuôi mắt khép hờ nhìn hắn, tựa cười mà như không.
+Ánh trăng rọi lên gương mặt y, dung nhan vốn đã quá đỗi diễm lệ lúc này lại ánh lên vài phần hư ảo. Vài lọn tóc đen bị gió thổi rối áp lên gò má, đôi đồng tử vàng kim hơi rũ xuống, đuôi mắt khép hờ nhìn hắn, tựa cười mà như không.
 
-Anh nhợt nhạt tựa một tôn thần tượng tạc bằng ngọc, lại diễm lệ như ma mị sinh ra giữa màn đêm. Vẻ đẹp âm u lạnh lẽo mà vẫn khiến người ta chẳng thể rời mắt.
+Y nhợt nhạt tựa một tôn thần tượng tạc bằng ngọc, lại diễm lệ như ma mị sinh ra giữa màn đêm. Vẻ đẹp âm u lạnh lẽo mà vẫn khiến người ta chẳng thể rời mắt.
 
 “Ngươi về rồi à.” Ân Vân Thương nói, chất giọng trong lạnh, âm cuối khẽ nhướng lên mang theo chút thờ ơ cố hữu, “Ta nghe nói ngươi nhận nhiệm vụ ở Tây Cương, đi cũng xa thật đấy.”
 
-Lâm Huyền Độ không đáp lời anh.
+Lâm Huyền Độ không đáp lời y.
 
 “Đại sư huynh.” Giọng hắn trầm xuống hơn vừa nãy, tựa như đang dốc sức đè nén điều gì, “Chuyện giữa huynh và Liễu Thanh Âm—— rốt cuộc là thế nào?”
 
 Ân Vân Thương khẽ nghiêng đầu, dường như thấy câu hỏi này của hắn thật nực cười.
 
-“Ngươi nghe thế nào, thì chính là thế ấy.” Giọng anh phẳng lặng không chút gợn sóng, “Còn ba ngày nữa là đại hôn, thiệp hỷ đã phát đi cả rồi. Nếu ngươi muốn uống rượu mừng, đến lúc đó ta chừa cho ngươi một chén.”
+“Ngươi nghe thế nào, thì chính là thế ấy.” Giọng y phẳng lặng không chút gợn sóng, “Còn ba ngày nữa là đại hôn, thiệp hỷ đã phát đi cả rồi. Nếu ngươi muốn uống rượu mừng, đến lúc đó ta chừa cho ngươi một chén.”
 
 Đồng tử của Lâm Huyền Độ đột ngột co rút.
 
-Hắn bước lên một bước, mũi giày gần như chạm sát mũi giày Ân Vân Thương, theo bản năng giơ tay định túm lấy vạt áo anh.
+Hắn bước lên một bước, mũi giày gần như chạm sát mũi giày Ân Vân Thương, theo bản năng giơ tay định túm lấy vạt áo y.
 
 Gió núi thổi tung mái tóc hắn, trong đôi mắt phượng cuộn trào đủ mọi cảm xúc, hơi thở cũng trở nên nặng nề.
 
@@ -62,13 +62,13 @@ Gió núi thổi tung mái tóc hắn, trong đôi mắt phượng cuộn trào 
 
 “Chứ sao nữa?” Ân Vân Thương nhìn hắn, khóe môi cong lên, tựa như thấy bộ dạng thất thố này của hắn rất thú vị, “Ngươi dựa vào đâu mà nghĩ ta sẽ vì ngươi——”
 
-“Huynh rõ ràng——” Lâm Huyền Độ ngắt lời anh, trong giọng nói mang theo sự dồn dập hiếm thấy trong đời, “Huynh rõ ràng đã đối xử với đệ tử tốt như thế. Huynh cho đệ tử tài nguyên, dạy đệ tử kiếm đạo. Huynh uống say trước mặt đệ tử rồi ôm chặt không chịu buông tay. Ở trong huyễn cảnh huynh thậm chí còn——”
+“Huynh rõ ràng——” Lâm Huyền Độ ngắt lời y, trong giọng nói mang theo sự dồn dập hiếm thấy trong đời, “Huynh rõ ràng đã đối xử với đệ tử tốt như thế. Huynh cho đệ tử tài nguyên, dạy đệ tử kiếm đạo. Huynh uống say trước mặt đệ tử rồi ôm chặt không chịu buông tay. Ở trong huyễn cảnh huynh thậm chí còn——”
 
 Hắn chẳng thể nói tiếp nổi nữa.
 
 Những lời ấy mắc nghẹn nơi cổ họng, bỏng rát, chẳng thể thốt thành câu.
 
-Hắn nhìn hàng mi của Ân Vân Thương hắt xuống một mảng bóng râm nhỏ dưới ánh trăng, đôi môi anh khẽ mím lại, hồng hào mà mỏng manh.
+Hắn nhìn hàng mi của Ân Vân Thương hắt xuống một mảng bóng râm nhỏ dưới ánh trăng, đôi môi y khẽ mím lại, hồng hào mà mỏng manh.
 
 Rồi hắn bi ai nhận ra, cho dù đến tận lúc này, từng cử chỉ hành động của đại sư huynh đối với hắn vẫn mang sức hút chí mạng.
 
@@ -76,7 +76,7 @@ Ngay lúc ấy, Ân Vân Thương bỗng giơ tay nâng lấy gương mặt hắ
 
 Động tác cực kỳ khẽ khàng, tựa như đang chạm vào thứ gì đó rất dễ vỡ.
 
-Đầu ngón tay anh lạnh buốt, áp lên làn da gò má đang nóng rực của Lâm Huyền Độ, ngón cái nhẹ nhàng vuốt ve đường quai hàm hắn. Đôi đồng tử vàng kim ấy ở ngay trong gang tấc, chăm chú nhìn hắn; trong ánh mắt thoáng qua một nét dịu dàng tựa ánh trăng chiếu lên mặt băng, phản chiếu thứ ánh sáng dịu êm.
+Đầu ngón tay y lạnh buốt, áp lên làn da gò má đang nóng rực của Lâm Huyền Độ, ngón cái nhẹ nhàng vuốt ve đường quai hàm hắn. Đôi đồng tử vàng kim ấy ở ngay trong gang tấc, chăm chú nhìn hắn; trong ánh mắt thoáng qua một nét dịu dàng tựa ánh trăng chiếu lên mặt băng, phản chiếu thứ ánh sáng dịu êm.
 
 “Lại gần một chút.” Ân Vân Thương khẽ nói.
 
@@ -84,7 +84,7 @@ Lâm Huyền Độ như bị chất giọng ấy mê hoặc, khẽ nghiêng ngư
 
 Ân Vân Thương nâng lấy gò má hắn, đặt lên một nụ hôn.
 
-Nụ hôn ấy bắt đầu từ cái chạm thật khẽ, cánh môi áp lên cánh môi, rồi Ân Vân Thương hơi nghiêng đầu làm nụ hôn thêm sâu; đầu lưỡi anh len vào, mang theo hương bạch đàn thanh lạnh quấn lấy hơi thở của Lâm Huyền Độ.
+Nụ hôn ấy bắt đầu từ cái chạm thật khẽ, cánh môi áp lên cánh môi, rồi Ân Vân Thương hơi nghiêng đầu làm nụ hôn thêm sâu; đầu lưỡi y len vào, mang theo hương bạch đàn thanh lạnh quấn lấy hơi thở của Lâm Huyền Độ.
 
 Ban đầu Lâm Huyền Độ cứng đờ cả người. Cơ thể hắn căng chặt, đầu óc ong ong, mọi lời muốn nói đều bị chặn đứng nơi cổ họng. Thế nhưng khi ngón tay Ân Vân Thương bắt đầu di chuyển, dịu dàng xoa nắn vùng da sau gáy hắn, cảm giác tê dại ấy như luồng điện chạy dọc sống lưng xuống dưới, lý trí của hắn liền bắt đầu tan rã.
 
@@ -142,11 +142,11 @@ Trong đôi đồng tử đen láy ấy là sự bàng hoàng, ngỡ ngàng, k�
 
 Ân Vân Thương nhìn hắn, thần thái ôn hòa đến lạ thường.
 
-Anh giơ tay, dùng đầu ngón tay khẽ lau đi vết máu nơi khóe miệng Lâm Huyền Độ, động tác nhẹ nhàng như thể kẻ vừa đâm kiếm vào thân thể hắn chẳng phải chính mình.
+Y giơ tay, dùng đầu ngón tay khẽ lau đi vết máu nơi khóe miệng Lâm Huyền Độ, động tác nhẹ nhàng như thể kẻ vừa đâm kiếm vào thân thể hắn chẳng phải chính mình.
 
-“Bởi vì người ta thích từ đầu đến cuối vẫn luôn là Liễu Thanh Âm.” Anh nói, giọng điệu bình thản như đang đọc một đoạn lời thoại đã thuộc nằm lòng từ lâu, “Mấy tâm tư đó của ngươi, ta sớm đã nhìn thấu rồi. Những chuyện xảy ra cùng ngươi, chẳng qua vì ta thấy thú vị mà thôi. Dáng vẻ ngươi lẽo đẽo chạy theo sau lưng ta như một con chó, quả thực rất vui.”
+“Bởi vì người ta thích từ đầu đến cuối vẫn luôn là Liễu Thanh Âm.” Y nói, giọng điệu bình thản như đang đọc một đoạn lời thoại đã thuộc nằm lòng từ lâu, “Mấy tâm tư đó của ngươi, ta sớm đã nhìn thấu rồi. Những chuyện xảy ra cùng ngươi, chẳng qua vì ta thấy thú vị mà thôi. Dáng vẻ ngươi lẽo đẽo chạy theo sau lưng ta như một con chó, quả thực rất vui.”
 
-Anh ngừng lại một chút rồi khẽ cười. Nụ cười rất nhạt, nhạt đến mức gần như chẳng thấy độ cong, nhưng ánh trăng rọi lên gương mặt ấy lại đẹp đẽ đến mức tàn nhẫn.
+Y ngừng lại một chút rồi khẽ cười. Nụ cười rất nhạt, nhạt đến mức gần như chẳng thấy độ cong, nhưng ánh trăng rọi lên gương mặt ấy lại đẹp đẽ đến mức tàn nhẫn.
 
 “Thật ra ta cực kỳ ghét ngươi. Ngươi biết không?”
 
@@ -166,7 +166,7 @@ Hắn mấp máy môi định nói điều gì đó, nhưng thứ trào lên to�
 
 “Hảo sư đệ của ta.”
 
-Anh đẩy hắn xuống vách núi.
+Y đẩy hắn xuống vách núi.
 
 Gió núi thổi căng ống tay áo, thân thể Lâm Huyền Độ vẽ nên một đường vòng cung dưới ánh trăng rồi rơi tự do xuống vực thẳm, vạt áo thấm máu phần phật tung bay trong gió.
 
@@ -184,7 +184,7 @@ Hắn nhớ lại từng câu từng chữ Ân Vân Thương đã nói.
 
 Ghê tởm.
 
-Hắn thích anh, thích đến mức trong huyễn cảnh có thể cam tâm tình nguyện bị anh đè lên bàn gương, thích đến mức bằng lòng buông bỏ tất cả để theo anh đi khắp chân trời góc bể.
+Hắn thích y, thích đến mức trong huyễn cảnh có thể cam tâm tình nguyện bị y đè lên bàn gương, thích đến mức bằng lòng buông bỏ tất cả để theo y đi khắp chân trời góc bể.
 
 Vậy mà người đó lại nói, ghê tởm.
 
@@ -198,7 +198,7 @@ Hắn hận thấu xương.
 
 Hận Ân Vân Thương rõ ràng biết rõ tâm ý của hắn mà vẫn đùa bỡn hắn như vậy, hận chính bản thân mình ngu muội đến mức thật sự tin rằng những tốt đẹp kia xuất phát từ chân tâm.
 
-Hận bản thân dẫu cho đến tận giây phút này, rơi từ trên vách núi xuống, ngũ tạng lục phủ sắp vỡ nát thành tro bụi, ý thức dần tan rã từng chút một…… thế nhưng nơi sâu thẳm nhất trong tim, vậy mà vẫn còn sót lại một tia lưu luyến dành cho anh.
+Hận bản thân dẫu cho đến tận giây phút này, rơi từ trên vách núi xuống, ngũ tạng lục phủ sắp vỡ nát thành tro bụi, ý thức dần tan rã từng chút một…… thế nhưng nơi sâu thẳm nhất trong tim, vậy mà vẫn còn sót lại một tia lưu luyến dành cho y.
 
 Lâm Huyền Độ nhắm mắt lại.
 

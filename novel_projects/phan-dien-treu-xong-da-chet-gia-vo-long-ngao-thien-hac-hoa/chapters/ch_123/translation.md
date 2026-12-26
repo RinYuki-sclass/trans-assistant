@@ -48,19 +48,19 @@ Hắn không chờ đợi thêm nữa, giơ tay chạm vào quầng sáng ấy, 
 
 Ân Vân Thương cực kỳ không thích tên đệ tử nội môn mới tới kia.
 
-Thiếu chủ Lâm gia mang trong mình tiên cốt, danh tiếng lớn biết nhường nào, vừa tới đã khiến đám trưởng lão Thái Diễn Tông nơm nớp lo sợ, khăng khăng nhét người ta vào Thanh Hư Phong của anh, nói điều kiện chỗ anh tốt nhất, sẽ không bạc đãi người ta.
+Thiếu chủ Lâm gia mang trong mình tiên cốt, danh tiếng lớn biết nhường nào, vừa tới đã khiến đám trưởng lão Thái Diễn Tông nơm nớp lo sợ, khăng khăng nhét người ta vào Thanh Hư Phong của y, nói điều kiện chỗ y tốt nhất, sẽ không bạc đãi người ta.
 
 Đúng là sẽ không để con cưng của trời nhà người ta phải chịu thiệt thòi.
 
 Ân Vân Thương tức đến bật cười.
 
-Chẳng qua chỉ là làm phiền tới anh.
+Chẳng qua chỉ là làm phiền tới y.
 
 “Các người thực sự coi chỗ ta là viện cứu tế mèo chó nào cũng có thể vào hay sao?”
 
-Ân Vân Thương chẳng chút khách khí vung tay ném mạnh, cuốn danh sách do Chu trưởng lão Chính Sự Đường bưng tới liền bị linh lực của anh chấn nát thành bột mịn.
+Ân Vân Thương chẳng chút khách khí vung tay ném mạnh, cuốn danh sách do Chu trưởng lão Chính Sự Đường bưng tới liền bị linh lực của y chấn nát thành bột mịn.
 
-Nhưng ngay cả như vậy vẫn chưa hả giận, trong đôi đồng tử vàng kim của anh toàn là ý lạnh, nhìn chằm chằm vào Chu trưởng lão, cất tiếng: “Hạng người nhàn rỗi không liên quan nào cũng dám nhét vào chỗ ta? Ai cho các người lá gan đó?”
+Nhưng ngay cả như vậy vẫn chưa hả giận, trong đôi đồng tử vàng kim của y toàn là ý lạnh, nhìn chằm chằm vào Chu trưởng lão, cất tiếng: “Hạng người nhàn rỗi không liên quan nào cũng dám nhét vào chỗ ta? Ai cho các người lá gan đó?”
 
 Chu trưởng lão dù sao cũng có chút đuối lý, chẳng tiện nói gì, chỉ ngượng ngùng cười phụ họa, trong lòng cũng không nhịn được thầm oán thán:
 
@@ -76,11 +76,11 @@ Thế nhưng bên Ân Vân Thương đây cũng chẳng phải nhân vật dễ 
 
 Ân Vân Thương nổi trận lôi đình xong, nỗi bực dọc trong lòng tiêu tan đi không ít, miễn cưỡng bình tĩnh lại.
 
-Anh vốn cũng chẳng phải tính cách thích làm khó người khác, thầm nghĩ, đám trưởng lão suy cho cùng không phải kẻ chủ mưu vụ này, chỉ mắng bọn họ cũng vô ích, bèn nhìn về phía Chu trưởng lão, hất cằm một cái, lên tiếng hỏi:
+Y vốn cũng chẳng phải tính cách thích làm khó người khác, thầm nghĩ, đám trưởng lão suy cho cùng không phải kẻ chủ mưu vụ này, chỉ mắng bọn họ cũng vô ích, bèn nhìn về phía Chu trưởng lão, hất cằm một cái, lên tiếng hỏi:
 
 “Cái tên mà ông nói……”
 
-Anh nói được nửa câu thì khựng lại, vừa nãy chỉ mải tức giận, chẳng nhớ nổi tên người Lâm gia kia là gì.
+Y nói được nửa câu thì khựng lại, vừa nãy chỉ mải tức giận, chẳng nhớ nổi tên người Lâm gia kia là gì.
 
 Chu trưởng lão rất biết điều tiếp lời một câu: “Bắc Vực Lâm Huyền Độ.”
 
@@ -90,15 +90,15 @@ Chu trưởng lão mừng rỡ như điên, hiểu đây đã là sự nhượng
 
 Chỉ để lại một mình Ân Vân Thương cau mày, trong lòng dư giận vẫn chưa tan hết.
 
-Lâm Huyền Độ…… anh phải xem thử kẻ nào mà oai phong lẫm liệt đến thế.
+Lâm Huyền Độ…… y phải xem thử kẻ nào mà oai phong lẫm liệt đến thế.
 
-Cho dù đối phương thực sự biết điều đến mức chưa đụng chạm tới anh, sớm muộn gì anh cũng phải tìm một cái cớ đuổi cổ đi!
+Cho dù đối phương thực sự biết điều đến mức chưa đụng chạm tới y, sớm muộn gì y cũng phải tìm một cái cớ đuổi cổ đi!
 
 ……
 
 Ngoài dự liệu, người tới không phải hạng công tử ăn chơi trác táng thế gia mà Ân Vân Thương ghét nhất, trông trái lại khá ra dáng chính nhân quân tử, mày mắt thanh tú tuấn dật lại mang theo chút phong lưu phóng khoáng, tác phong hành xử có sự điềm tĩnh không khớp với lứa tuổi, nhưng nét thiếu niên trên người lại chẳng hề suy giảm nửa phần.
 
-Tóm lại, không tệ hại như anh tưởng tượng.
+Tóm lại, không tệ hại như y tưởng tượng.
 
 Ân Vân Thương ôm Vô Ngung, tựa bên khung cửa từ trên cao nhìn xuống Lâm Huyền Độ, tuy nói tiên tư ngọc dung, nhưng thần sắc lạnh như băng sương, ý uy hiếp bên trong quá mức rõ ràng.
 
@@ -110,9 +110,9 @@ Thủ tịch?
 
 Ân Vân Thương nhướng mày.
 
-Anh tuy đúng là đệ tử thủ tịch Thái Diễn Tông, nhưng hình như quả thực chẳng có mấy ai gọi anh như vậy.
+Y tuy đúng là đệ tử thủ tịch Thái Diễn Tông, nhưng hình như quả thực chẳng có mấy ai gọi y như vậy.
 
-Anh thấy tên này cố tình muốn lấy lòng mình, không khỏi nhíu mày, không thích tác phong khinh suất này, bèn cố ý ngáng chân người ta, nói là phải ước pháp tam chương.
+Y thấy tên này cố tình muốn lấy lòng mình, không khỏi nhíu mày, không thích tác phong khinh suất này, bèn cố ý ngáng chân người ta, nói là phải ước pháp tam chương.
 
 “Ngươi ở chỗ ta, thì bắt buộc phải ngoan ngoãn nghe lời ta, để ta có nửa điểm không vừa ý, thì cứ đợi Lâm gia tới nhặt xác cho ngươi đi. Nghe hiểu chưa?”
 
@@ -126,7 +126,7 @@ Hắn đang hoài niệm cái gì?
 
 Rõ ràng là lần đầu tiên gặp mặt, hắn có gì mà phải hoài niệm? Khéo lại xúc cảnh sinh tình, nghĩ tới kẻ nào khác.
 
-Cũng thật đủ to gan. Lại dám đối diện với anh mà bày ra bộ mặt này.
+Cũng thật đủ to gan. Lại dám đối diện với y mà bày ra bộ mặt này.
 
 Ân Vân Thương trong lòng khó chịu, phất phất tay, bảo người cút đi.
 
@@ -140,49 +140,49 @@ Không đúng, vẫn có người, chính là Ân Vân Thương.
 
 Thực ra trải qua khoảng thời gian chung sống này, thành kiến của Ân Vân Thương đối với Lâm Huyền Độ cũng giảm đi không ít, nhưng hiện tại Ân Vân Thương vẫn chẳng ưa nổi hắn.
 
-Nguyên nhân cũng thực sự đơn giản, thái độ của Lâm Huyền Độ đối với anh quá tệ.
+Nguyên nhân cũng thực sự đơn giản, thái độ của Lâm Huyền Độ đối với y quá tệ.
 
-Anh không vui.
+Y không vui.
 
-Lâm Huyền Độ đối xử với người khác kín kẽ không kẽ hở thì thôi đi, sao đối với anh cũng bày ra bộ dáng quân tử không chút tì vết, giả tạo đến mức khiến người ta phát ghét.
+Lâm Huyền Độ đối xử với người khác kín kẽ không kẽ hở thì thôi đi, sao đối với y cũng bày ra bộ dáng quân tử không chút tì vết, giả tạo đến mức khiến người ta phát ghét.
 
-Ân Vân Thương đâu phải thực sự chưa từng nhìn thấy bộ dạng chân thành thẳng thắn của hắn khi đối diện với bọn Liễu Thanh Âm, kết quả tới lượt anh thì chỉ còn lại hư tình giả ý phải không?
+Ân Vân Thương đâu phải thực sự chưa từng nhìn thấy bộ dạng chân thành thẳng thắn của hắn khi đối diện với bọn Liễu Thanh Âm, kết quả tới lượt y thì chỉ còn lại hư tình giả ý phải không?
 
-Ngày nào cũng ôm ấp tâm tư chẳng rõ là gì lượn lờ trước mặt anh, kết quả đến cuối cùng ngay cả vài câu nói thật cũng chẳng thèm nói với anh.
+Ngày nào cũng ôm ấp tâm tư chẳng rõ là gì lượn lờ trước mặt y, kết quả đến cuối cùng ngay cả vài câu nói thật cũng chẳng thèm nói với y.
 
 Thật khiến người ta phiền lòng.
 
 Ân Vân Thương càng lúc càng ghét hắn.
 
-Anh thèm vào chút chân tâm kia của đối phương ấy.
+Y thèm vào chút chân tâm kia của đối phương ấy.
 
-Chút đồ vật này anh khinh không thèm ngó tới.
+Chút đồ vật này y khinh không thèm ngó tới.
 
 Nhưng khinh không có nghĩa là lý do để không đưa.
 
-Ngươi Lâm Huyền Độ thanh cao gớm nhỉ, một lạng thành ý định găm hàng đầu cơ bán giá bao nhiêu? Đến cả anh mà cũng keo kiệt.
+Ngươi Lâm Huyền Độ thanh cao gớm nhỉ, một lạng thành ý định găm hàng đầu cơ bán giá bao nhiêu? Đến cả y mà cũng keo kiệt.
 
-Anh Ân Vân Thương đây cho dù lấy ngọc trắng làm ngựa, lấy vàng làm sảnh tới mời cũng chưa từng liếc mắt thêm nửa phần, hô phong hoán vũ càng chẳng có chuyện không được, vậy nên làm sao anh có thể nhung nhớ chút đồ cỏn con này, anh tuyệt đối không thèm.
+Y Ân Vân Thương đây cho dù lấy ngọc trắng làm ngựa, lấy vàng làm sảnh tới mời cũng chưa từng liếc mắt thêm nửa phần, hô phong hoán vũ càng chẳng có chuyện không được, vậy nên làm sao y có thể nhung nhớ chút đồ cỏn con này, y tuyệt đối không thèm.
 
-Anh chỉ là không phục.
+Y chỉ là không phục.
 
-Dựa vào cái gì mà bản thân bị đối xử phân biệt, lại còn là hạng bét nữa chứ, anh tuy nói ghét Lâm Huyền Độ dọn vào, nhưng suy cho cùng cũng chẳng bới lông tìm vết hay làm khó dễ gì hắn, Lâm Huyền Độ dựa vào cái gì mà kính nhi viễn chi với anh, cứ như hơi lơi lỏng buông thả với anh một chút là trời sập đất lở đến nơi không bằng.
+Dựa vào cái gì mà bản thân bị đối xử phân biệt, lại còn là hạng bét nữa chứ, y tuy nói ghét Lâm Huyền Độ dọn vào, nhưng suy cho cùng cũng chẳng bới lông tìm vết hay làm khó dễ gì hắn, Lâm Huyền Độ dựa vào cái gì mà kính nhi viễn chi với y, cứ như hơi lơi lỏng buông thả với y một chút là trời sập đất lở đến nơi không bằng.
 
-Anh Ân Vân Thương lớn chừng này, vẫn là lần đầu tiên bị người ta coi thường như vậy……
+Y Ân Vân Thương lớn chừng này, vẫn là lần đầu tiên bị người ta coi thường như vậy……
 
 Cái này nhịn được, cái gì cũng không nhịn được.
 
-Anh thực ra căn bản chẳng quan tâm Lâm Huyền Độ đối xử với mình thế nào.
+Y thực ra căn bản chẳng quan tâm Lâm Huyền Độ đối xử với mình thế nào.
 
-……Nhưng có lẽ anh thực sự hơi muốn có được một số thứ mà mình không có.
+……Nhưng có lẽ y thực sự hơi muốn có được một số thứ mà mình không có.
 
 Một khi Ân Vân Thương đã nảy sinh suy nghĩ như vậy, thì sẽ biểu hiện ra vô cùng rõ ràng, trực tiếp bắt đầu từ ngày hôm đó, ngày nào cũng không mời mà tới sai bảo Lâm Huyền Độ.
 
-Phòng ốc phải có người quét dọn, tóc phải có người chải, ngay cả ăn quả nho cũng không chịu tự bóc, bắt phải rửa sạch đút tới tận miệng mới nể mặt ăn một quả, cuối cùng còn phải chê bai người ta tay chân vụng về, mà chẳng hề hay biết cũng chẳng có đạo lý nào bắt kẻ khác trời sinh phải hầu hạ anh.
+Phòng ốc phải có người quét dọn, tóc phải có người chải, ngay cả ăn quả nho cũng không chịu tự bóc, bắt phải rửa sạch đút tới tận miệng mới nể mặt ăn một quả, cuối cùng còn phải chê bai người ta tay chân vụng về, mà chẳng hề hay biết cũng chẳng có đạo lý nào bắt kẻ khác trời sinh phải hầu hạ y.
 
-Anh đúng là hùng hồn lý lẽ, rõ ràng coi thẳng người ta như hạ nhân của mình mà sai khiến.
+Y đúng là hùng hồn lý lẽ, rõ ràng coi thẳng người ta như hạ nhân của mình mà sai khiến.
 
-Kỳ lạ thay, Lâm Huyền Độ lại còn trăm nghe trăm thuận với anh, đòi sao không dám đưa trăng mà dỗ dành anh, chưa từng nói nửa câu từ chối với anh.
+Kỳ lạ thay, Lâm Huyền Độ lại còn trăm nghe trăm thuận với y, đòi sao không dám đưa trăng mà dỗ dành y, chưa từng nói nửa câu từ chối với y.
 
 Nhưng rốt cuộc chuyện nào việc nấy đều dừng lại đúng mực, chừng mực nắm giữ quá đỗi thỏa đáng, khiến Ân Vân Thương nản lòng vô cùng.
 
@@ -206,27 +206,27 @@ Tên đệ tử kia nhìn thần sắc kỳ lạ của Lâm Huyền Độ lúc n
 
 Ân Vân Thương không hề biết trên chặng đường này lại có nhiều trắc trở như vậy. Lại còn bị người ngoài hiểu lầm thành màn kịch máu chó như thế.
 
-Anh chỉ biết mình cứ thế gượng gạo dây dưa giằng co với Lâm Huyền Độ mấy tháng trời, nhưng phát hiện đối phương thực sự không có nửa điểm ý định thẳng thắn đối đãi hay giao tâm tương thác với anh.
+Y chỉ biết mình cứ thế gượng gạo dây dưa giằng co với Lâm Huyền Độ mấy tháng trời, nhưng phát hiện đối phương thực sự không có nửa điểm ý định thẳng thắn đối đãi hay giao tâm tương thác với y.
 
-Lần này anh thực sự nổi giận.
+Lần này y thực sự nổi giận.
 
 Đến cả một tiếng chào cũng chẳng thèm nói, liền tự mình chạy đi bế quan.
 
-Dù sao khuất mắt trông coi. Anh tạm thời không muốn đối mặt với đống rắc rối này.
+Dù sao khuất mắt trông coi. Y tạm thời không muốn đối mặt với đống rắc rối này.
 
 Bế quan nửa năm bình ổn lại tâm trạng, kết quả vừa mới xuất quan, đúng dịp đụng phải một bí cảnh rèn luyện nào đó mở ra gặp trục trặc, một đám đông đệ tử bị mắc kẹt bên trong, tình hình không rõ.
 
-Anh nhìn cái tên Lâm Huyền Độ trong danh sách mà cau mày, suy tư giây lát, vẫn tới Chính Sự Đường xin đi.
+Y nhìn cái tên Lâm Huyền Độ trong danh sách mà cau mày, suy tư giây lát, vẫn tới Chính Sự Đường xin đi.
 
 Phải đi vớt người.
 
-Dù thế nào cũng không thể để người chết ở chỗ anh được. Ân Vân Thương cứ nghĩ như vậy, xuất phát đi tới bí cảnh.
+Dù thế nào cũng không thể để người chết ở chỗ y được. Ân Vân Thương cứ nghĩ như vậy, xuất phát đi tới bí cảnh.
 
 Lâm Huyền Độ tuy đáng ghét, nhưng cứ mặc kệ hắn bặt vô âm tín thế này thì cũng quá đáng.
 
-Anh ở trong bí cảnh rèn luyện kia suốt ba ngày.
+Y ở trong bí cảnh rèn luyện kia suốt ba ngày.
 
-Trong khoảng thời gian này anh quả thực dùng thần thức rà soát từng tấc đất, hết đứa này tới đứa khác đi nhặt đám gà mờ kia về.
+Trong khoảng thời gian này y quả thực dùng thần thức rà soát từng tấc đất, hết đứa này tới đứa khác đi nhặt đám gà mờ kia về.
 
 May mà bọn chúng cơ bản không sao, Ân Vân Thương cũng lười quan tâm tới bọn chúng thêm, xác nhận còn sống xong liền trực tiếp đá hết ra khỏi bí cảnh, để bọn Liễu Thanh Âm đi mà lo liệu phần việc này.
 
@@ -234,6 +234,6 @@ Tìm tới cuối cùng, trên danh sách chỉ còn lại một mình Lâm Huy�
 
 Trong lòng Ân Vân Thương bực bội vô cớ.
 
-Tìm lại lần cuối cùng nữa. Anh thầm nghĩ. Không tìm thấy thì mặc xác Lâm Huyền Độ đi chết quách cho xong.
+Tìm lại lần cuối cùng nữa. Y thầm nghĩ. Không tìm thấy thì mặc xác Lâm Huyền Độ đi chết quách cho xong.
 
-Anh cũng coi như hết tình hết nghĩa.
+Y cũng coi như hết tình hết nghĩa.

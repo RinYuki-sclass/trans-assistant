@@ -6,7 +6,7 @@ Mạc Vãn Nghiêu chậm rãi bước vào điện, bộ cung trang màu trắn
 
 Ân Vân Thương sóng bước bên cạnh nàng.
 
-Giữa hàng lông mày và đôi mắt anh mang theo nét ung dung chẳng vội chẳng vàng, mũ bạch ngọc vấn chặt mái tóc đen, đôi mắt đào hoa hờ hững mà cao quý, khí độ toàn thân chẳng giống vương hầu chốn phàm trần, trái lại tựa vị trích tiên từ nơi nào giáng thế, thông tuệ khoáng đạt khó ai sánh kịp.
+Giữa hàng lông mày và đôi mắt y mang theo nét ung dung chẳng vội chẳng vàng, mũ bạch ngọc vấn chặt mái tóc đen, đôi mắt đào hoa hờ hững mà cao quý, khí độ toàn thân chẳng giống vương hầu chốn phàm trần, trái lại tựa vị trích tiên từ nơi nào giáng thế, thông tuệ khoáng đạt khó ai sánh kịp.
 
 Hai người họ khéo thay đều mang vẻ đẹp diễm lệ sắc sảo, tôn quý cao sang, dẫu bị bao bọc giữa cảnh xa hoa lộng lẫy chốn cung đình cũng chẳng hề lép vế, thậm chí còn khiến những thứ vàng son rực rỡ kia trở nên ảm đạm.
 
@@ -32,13 +32,13 @@ Sau vài lượt ca múa, giữa tiệc có người bưng chén rượu đứng
 
 “Nghe nói phò mã gia xuất thân bất phàm, vốn là con cháu danh môn. Hôm nay được gặp, quả nhiên khí độ phi phàm, khiến kẻ hạ thần vô cùng kính ngưỡng. Chẳng hay phò mã gia có cao kiến gì về buổi cung yến hôm nay? Bọn thần xin được rửa tai lắng nghe.”
 
-Lời lẽ nói ra vô cùng khách sáo, nhưng Ân Vân Thương nghe ra được sự thăm dò ẩn giấu bên dưới. Kẻ này hiển nhiên muốn dò xét sâu cạn của anh, xem rốt cuộc anh là kẻ bất tài vô dụng hay thật sự có vài phần kiến thức.
+Lời lẽ nói ra vô cùng khách sáo, nhưng Ân Vân Thương nghe ra được sự thăm dò ẩn giấu bên dưới. Kẻ này hiển nhiên muốn dò xét sâu cạn của y, xem rốt cuộc y là kẻ bất tài vô dụng hay thật sự có vài phần kiến thức.
 
 Ân Vân Thương nghiêng đầu nhìn vị văn thần kia, trong đáy mắt mang theo chút ý cười như có như không.
 
 Không ngờ có một ngày thứ trò chơi chữ nghĩa, đấu đá ngầm giữa đám văn nhân lại có thể giáng xuống đầu mình.
 
-“Cao kiến thì chẳng dám nhận,” anh cất tiếng, âm lượng không lớn nhưng truyền rõ ràng tới quá nửa bàn tiệc, “nhưng vừa rồi ngươi nhắc tới bốn chữ ‘con cháu danh môn’, ta lại muốn hỏi ngươi một câu — ngươi biết ta thuộc danh môn nhà nào không?”
+“Cao kiến thì chẳng dám nhận,” y cất tiếng, âm lượng không lớn nhưng truyền rõ ràng tới quá nửa bàn tiệc, “nhưng vừa rồi ngươi nhắc tới bốn chữ ‘con cháu danh môn’, ta lại muốn hỏi ngươi một câu — ngươi biết ta thuộc danh môn nhà nào không?”
 
 Vị văn thần kia nghẹn họng, nụ cười trên mặt cứng đờ, hiển nhiên không ngờ Ân Vân Thương lại đáp trả như thế.
 
@@ -56,7 +56,7 @@ Mùi thuốc súng của màn giết gà dọa khỉ nồng đậm đến cực 
 
 “Ta thấy với bản lĩnh giẫm kẻ dưới nâng kẻ trên, khéo léo luồn cúi của ngài, e là vế sau không chạy đâu thoát. Chỉ có điều không biết ngài từng nghe qua một câu này chưa.”
 
-Anh mỉm cười nói: “Chó nhà Kiệt quen sủa vua Nghiêu, phỏng có tổn hại gì đến Nghiêu.”
+Y mỉm cười nói: “Chó nhà Kiệt quen sủa vua Nghiêu, phỏng có tổn hại gì đến Nghiêu.”
 
 Giữa bàn tiệc lặng ngắt trong khoảnh khắc.
 
@@ -104,7 +104,7 @@ Người của Trường Sinh Điện.
 
 Công chúa thần sắc bất biến, đang cúi đầu dùng thìa bạc múc một bát canh hạt sen, dáng vẻ tao nhã ung dung, tựa hồ chẳng mảy may bận tâm tới vị kiếm sư sắp múa kiếm kia.
 
-Đây là bảo anh tự mình tùy cơ ứng biến.
+Đây là bảo y tự mình tùy cơ ứng biến.
 
 Vị kiếm sư kia bước vào giữa điện, trước tiên hướng về phía Mạc Dung Tố hành lễ, đoạn rút trường kiếm ra, xoay một đường kiếm hoa, thân kiếm dưới ánh đèn lóe lên hàn quang lạnh lẽo.
 
@@ -130,7 +130,7 @@ Một tràng tiếng tỳ bà dồn dập vang lên đầy kích động, thế 
 
 Khi mũi kiếm chỉ còn cách nàng vài thước, Ân Vân Thương đã ra tay.
 
-Anh lật cổ tay, phóng chiếc đũa ngà voi kia đi.
+Y lật cổ tay, phóng chiếc đũa ngà voi kia đi.
 
 Thanh ngà mảnh dài màu trắng ngọc vạch qua không trung một đường cong cực nhanh, chuẩn xác va trúng phần giữa thân kiếm.
 

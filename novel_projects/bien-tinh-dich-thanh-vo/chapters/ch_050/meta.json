@@ -1,9 +1,8 @@
 {
-  "chapter_id": "ch_050",
-  "chapter_number": 50,
-  "title": "第46章 塵埃落定",
-  "n_paragraphs": 139,
-  "status": "RAW",
-  "source_url": "https://www.xbanxia.cc/books/240352/41342643.html",
-  "imported_at": "2026-12-01T22:25:00.218163+07:00"
+  "chapter": "ch_050",
+  "source_paras": 139,
+  "trans_paras": 139,
+  "diff": 0,
+  "modal_tails": 1,
+  "qc_approved": true
 }

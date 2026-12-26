@@ -1,0 +1,77 @@
+[
+  {
+    "id": "scroll_orange_bg",
+    "image": "images_scroll/scroll_orange_bg.png",
+    "date_added": "2026-12-26",
+    "bug_note": "Thanh scroll trắng bán trong suốt (~45% alpha) trên nền cam nâu tối có mảng sáng phía trên.",
+    "expected": {
+      "should_detect": true,
+      "max_residual_diff": 8.0
+    }
+  },
+  {
+    "id": "scroll_diagonal_lines",
+    "image": "images_scroll/scroll_diagonal_lines.png",
+    "date_added": "2026-12-26",
+    "bug_note": "Thanh scroll trắng đè lên nền cam đào có nhiều tia sáng chéo trắng cắt ngang — phải giữ nguyên nét tia sáng chéo.",
+    "expected": {
+      "should_detect": true,
+      "max_residual_diff": 12.0
+    }
+  },
+  {
+    "id": "scroll_purple_fade",
+    "image": "images_scroll/scroll_purple_fade.png",
+    "date_added": "2026-12-26",
+    "bug_note": "Thanh scroll đang mờ dần (fade-out từ trên xuống dưới, alpha tăng từ ~0.08 lên ~0.36) trên nền tím.",
+    "expected": {
+      "should_detect": true,
+      "max_residual_diff": 6.0
+    }
+  },
+  {
+    "id": "neg_panel_gutter",
+    "image": "images_scroll/neg_panel_gutter.png",
+    "date_added": "2026-12-26",
+    "bug_note": "Ca âm tính: ảnh nền chuyển sắc có lề trắng bên phải (không có thanh scroll) — không được báo nhầm.",
+    "expected": {
+      "should_detect": false
+    }
+  },
+  {
+    "id": "multi_scroll_chunk_0",
+    "image": "images_scroll/multi_scroll_chunk_0.png",
+    "date_added": "2026-12-26",
+    "bug_note": "Chunk 2400px chứa 2 thanh scroll (y~1000 trên nền sáng và y~1960 trên nền tối); bản cũ chỉ lấy best_candidate nên bỏ sót thanh trên.",
+    "expected": {
+      "should_detect": true,
+      "min_detections": 2,
+      "max_detections": 2,
+      "max_residual_diff": 8.0
+    }
+  },
+  {
+    "id": "multi_scroll_chunk_1",
+    "image": "images_scroll/multi_scroll_chunk_1.png",
+    "date_added": "2026-12-26",
+    "bug_note": "Chunk 2400px chứa 2 thanh scroll (y~672 và y~1631); bản cũ chỉ lấy 1 thanh nên bỏ sót thanh thứ 2.",
+    "expected": {
+      "should_detect": true,
+      "min_detections": 2,
+      "max_detections": 2,
+      "max_residual_diff": 8.0
+    }
+  },
+  {
+    "id": "scroll_3_bar2_bright_diagonal",
+    "image": "images_scroll/scroll_3_bar2_bright_diagonal.png",
+    "date_added": "2026-12-26",
+    "bug_note": "Thanh scroll alpha đồng nhất (~0.50) có vệt sáng chéo ở nửa trên khiến linear fit tưởng nhầm là fade-out (0.74 -> 0.39) làm nửa trên bị tối nâu.",
+    "expected": {
+      "should_detect": true,
+      "min_detections": 1,
+      "max_detections": 1,
+      "max_residual_diff": 6.5
+    }
+  }
+]

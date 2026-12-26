@@ -2,7 +2,7 @@
 
 Ân Vân Thương đứng giữa sân, nhìn thanh Vô Ngung từ sau núi bay trở về. Trên thân kiếm dính đầy máu, không chỉ là máu yêu thú, mà còn có cả máu của Lâm Huyền Độ.
 
-Anh đưa tay nắm lấy chuôi kiếm, trầm mặc giây lát.
+Y đưa tay nắm lấy chuôi kiếm, trầm mặc giây lát.
 
 [Đinh—— Điểm phản diện +500. Điểm phản diện hiện tại: 1215.]
 
@@ -16,13 +16,13 @@ Anh đưa tay nắm lấy chuôi kiếm, trầm mặc giây lát.
 
 [Đinh—— Nhắc nhở hệ thống: Nhân vật chính đã đột phá Trúc Cơ, kiến nghị ký chủ đánh giá lại chênh lệch thực lực giữa hai bên.]
 
-Ân Vân Thương không nói gì. Anh tra Vô Ngung vào vỏ, đứng lặng trong sân hồi lâu.
+Ân Vân Thương không nói gì. Y tra Vô Ngung vào vỏ, đứng lặng trong sân hồi lâu.
 
-Rồi anh nghe thấy tiếng bước chân. Rất khẽ, rất chậm, nhưng vô cùng vững vàng. Là tiếng bước chân của Lâm Huyền Độ.
+Rồi y nghe thấy tiếng bước chân. Rất khẽ, rất chậm, nhưng vô cùng vững vàng. Là tiếng bước chân của Lâm Huyền Độ.
 
-Anh không quay đầu lại.
+Y không quay đầu lại.
 
-Tiếng bước chân dừng lại ở vị trí cách sau lưng anh ba bước.
+Tiếng bước chân dừng lại ở vị trí cách sau lưng y ba bước.
 
 “Đại sư huynh.” Giọng Lâm Huyền Độ hơi khàn, nhưng rất điềm tĩnh, “Đệ tử đã trở về.”
 
@@ -32,7 +32,7 @@ Lâm Huyền Độ đứng dưới ánh trăng, y bào rách nát, cả người
 
 Ân Vân Thương liếc nhìn hắn một cái, sắc mặt không đổi.
 
-“Sao lại thành ra bộ dạng này?” Giọng điệu anh nhàn nhạt, cứ như đang hỏi hôm nay thời tiết thế nào, “Chẳng phải bảo ngươi đi lấy linh trà sao? Trà đâu?”
+“Sao lại thành ra bộ dạng này?” Giọng điệu y nhàn nhạt, cứ như đang hỏi hôm nay thời tiết thế nào, “Chẳng phải bảo ngươi đi lấy linh trà sao? Trà đâu?”
 
 Lâm Huyền Độ khựng lại trong thoáng chốc, đoạn cúi đầu, khóe môi hơi cong lên.
 
@@ -40,7 +40,7 @@ Lâm Huyền Độ khựng lại trong thoáng chốc, đoạn cúi đầu, khó
 
 “Vậy ngày mai đi lấy lại.” Ân Vân Thương thấp giọng bảo, “Mau đi tắm rửa trước đi. Cả người toàn máu, nồng nặc chết đi được.”
 
-Đợi lúc Lâm Huyền Độ định bước về phòng mình, anh lại mở miệng.
+Đợi lúc Lâm Huyền Độ định bước về phòng mình, y lại mở miệng.
 
 “Lâm Huyền Độ.”
 
@@ -90,7 +90,7 @@ Lúc Vương Hoành bị người ta lôi ra khỏi giấc ngủ, gã còn tư�
 
 Dưới ánh trăng, người kia vận một bộ kình trang gọn gàng, hộ uyển bằng bạc, tóc đen búi cao, thần sắc lạnh lẽo tựa băng tuyết giữa tiết đại hàn.
 
-Anh tựa lưng vào khung cửa miếu đổ nát, khoanh tay trước ngực, tư thế biếng nhác như thể chỉ đang chờ nước sôi mà đâm ra nhàm chán.
+Y tựa lưng vào khung cửa miếu đổ nát, khoanh tay trước ngực, tư thế biếng nhác như thể chỉ đang chờ nước sôi mà đâm ra nhàm chán.
 
 Hai chân Vương Hoành nhũn ra.
 
@@ -100,7 +100,7 @@ Hai chân Vương Hoành nhũn ra.
 
 Vương Hoành quỳ sụp xuống đất, run rẩy như cầy sấy. Ba kẻ phía sau gã sớm đã sợ đến mức chẳng thốt nổi nên lời, co rúm lại trong góc tường như ba con chuột nhắt kinh hoàng.
 
-Ân Vân Thương đứng thẳng người rời khỏi khung cửa, đi tới trước mặt Vương Hoành, từ trên cao nhìn xuống gã. Anh chẳng mang theo bất kỳ binh khí nào, thậm chí cũng không phóng thích uy áp Kim Đan kỳ, chỉ đứng sừng sững tại đó. Vậy mà Vương Hoành đã thấy sống lưng lạnh toát.
+Ân Vân Thương đứng thẳng người rời khỏi khung cửa, đi tới trước mặt Vương Hoành, từ trên cao nhìn xuống gã. Y chẳng mang theo bất kỳ binh khí nào, thậm chí cũng không phóng thích uy áp Kim Đan kỳ, chỉ đứng sừng sững tại đó. Vậy mà Vương Hoành đã thấy sống lưng lạnh toát.
 
 “Chuyện ở sau núi,” giọng Ân Vân Thương chậm rãi ung dung, cứ như đang trò chuyện phiếm với người quen, “là do ngươi làm?”
 
@@ -112,9 +112,9 @@ Vương Hoành quỳ sụp xuống đất, run rẩy như cầy sấy. Ba kẻ p
 
 Ân Vân Thương rũ mắt nhìn gã, nhướng nhẹ chân mày.
 
-Sau đó anh ngồi xổm xuống, nhìn thẳng vào mắt Vương Hoành.
+Sau đó y ngồi xổm xuống, nhìn thẳng vào mắt Vương Hoành.
 
-“Ngươi không biết kẻ bên kia là ai,” giọng anh rất khẽ, “nhưng ngươi hẳn phải biết Lâm Huyền Độ là ai chứ? Biết rõ hắn thuộc về Thanh Hư Phong của ta mà vẫn dám ra tay với hắn……”
+“Ngươi không biết kẻ bên kia là ai,” giọng y rất khẽ, “nhưng ngươi hẳn phải biết Lâm Huyền Độ là ai chứ? Biết rõ hắn thuộc về Thanh Hư Phong của ta mà vẫn dám ra tay với hắn……”
 
 “Rốt cuộc là quá ngu xuẩn, hay căn bản không đặt ta vào mắt?”
 
@@ -124,29 +124,29 @@ Bởi vì Vô Ngung đã bay tới, một kiếm tát sưng phồng nửa bên m
 
 Ân Vân Thương đứng dậy với tư thế nhàn nhã, rút từ trong tay áo ra một chiếc khăn tay, chậm rãi lau sạch từng ngón tay cứ như vừa chạm phải thứ gì bẩn thỉu.
 
-Anh vừa lau tay vừa xoay người bước ra ngoài.
+Y vừa lau tay vừa xoay người bước ra ngoài.
 
-Tới cửa miếu, anh dừng bước, tựa hồ chợt nhớ ra điều gì bèn nói thêm vài câu.
+Tới cửa miếu, y dừng bước, tựa hồ chợt nhớ ra điều gì bèn nói thêm vài câu.
 
 “Ngươi đoán xem, một kẻ bị phế tu vi lại phế cả tay chân, nơi hoang sơn dã lĩnh này có thể sống nổi mấy ngày?”
 
-Giọng anh rất đỗi nhạt nhòa, nhưng hàm ý ẩn trong đó lại khiến người ta bất giác rùng mình ớn lạnh.
+Giọng y rất đỗi nhạt nhòa, nhưng hàm ý ẩn trong đó lại khiến người ta bất giác rùng mình ớn lạnh.
 
-Nói xong anh liền rời đi.
+Nói xong y liền rời đi.
 
-Phía sau, trong miếu Thổ Địa vọng ra vài tiếng kêu thảm thiết, tiếp đó là âm thanh vật nặng rơi bịch xuống mặt đất. Ân Vân Thương không ngoảnh đầu lại. Dưới ánh trăng, bóng anh đổ dài cô độc trên con đường núi mọc đầy cỏ hoang.
+Phía sau, trong miếu Thổ Địa vọng ra vài tiếng kêu thảm thiết, tiếp đó là âm thanh vật nặng rơi bịch xuống mặt đất. Ân Vân Thương không ngoảnh đầu lại. Dưới ánh trăng, bóng y đổ dài cô độc trên con đường núi mọc đầy cỏ hoang.
 
-Anh không giết người. Anh chỉ sai Vô Ngung cắt đứt gân tay gân chân của mấy kẻ này.
+Y không giết người. Y chỉ sai Vô Ngung cắt đứt gân tay gân chân của mấy kẻ này.
 
 Có điều, tu sĩ Luyện Khí kỳ bị phế cả tu vi lẫn tứ chi, giữa chốn rừng sâu núi thẳm thế này, khả năng sống sót bước ra ngoài lớn được bao nhiêu?
 
 Ân Vân Thương không biết.
 
-Anh cũng chẳng bận tâm.
+Y cũng chẳng bận tâm.
 
-Anh chỉ thấy chuyện này không thể cứ thế cho qua.
+Y chỉ thấy chuyện này không thể cứ thế cho qua.
 
-Anh biết Lâm Huyền Độ quả thực đủ sức tự lo liệu, đá đám người này khỏi tông môn chính là bút tích của hắn, hẳn về sau hắn vẫn còn hành động tiếp, nhưng Ân Vân Thương vốn là kẻ thích ăn miếng trả miếng, nhìn thấy ngứa mắt nên mới ra tay, sự tình đơn giản chỉ có vậy.
+Y biết Lâm Huyền Độ quả thực đủ sức tự lo liệu, đá đám người này khỏi tông môn chính là bút tích của hắn, hẳn về sau hắn vẫn còn hành động tiếp, nhưng Ân Vân Thương vốn là kẻ thích ăn miếng trả miếng, nhìn thấy ngứa mắt nên mới ra tay, sự tình đơn giản chỉ có vậy.
 
 Xét theo một khía cạnh nào đó, Ân Vân Thương thực sự là một con người thuần túy vô cùng.
 
@@ -158,21 +158,21 @@ Chỉ là hơi lộ liễu quá mức.
 
 [Đinh—— Nhắc nhở hệ thống: Hành vi tư hình lần này của ký chủ bị đánh giá là hành vi phản diện vượt mức, nhận thêm điểm thưởng 150.]
 
-Ân Vân Thương cất khăn tay vào tay áo, chậc lưỡi một tiếng: “Nếu có thể chọn, thật ra tôi cũng chẳng thiết tha lấy cái điểm phản diện này lắm đâu.”
+Ân Vân Thương cất khăn tay vào tay áo, chậc lưỡi một tiếng: “Nếu có thể chọn, thật ra ta cũng chẳng thiết tha lấy cái điểm phản diện này lắm đâu.”
 
 [Tại sao?]
 
-“Đều tại tên ngu xuẩn kia tự tìm đường chết, tối nay tôi lại phải lau lại Vô Ngung một lượt, nó cực kỳ ghét máu kẻ xấu, sẽ buồn bực lắm đấy.”
+“Đều tại tên ngu xuẩn kia tự tìm đường chết, tối nay ta lại phải lau lại Vô Ngung một lượt, nó cực kỳ ghét máu kẻ xấu, sẽ buồn bực lắm đấy.”
 
 [Nếu đã vậy, ngài hoàn toàn có thể không cần……]
 
-“Hắn làm ra mấy trò đó chẳng phải là tát thẳng vào mặt tôi sao? Tôi chỉ đang tự lấy lại thể diện cho mình.”
+“Hắn làm ra mấy trò đó chẳng phải là tát thẳng vào mặt ta sao? Ta chỉ đang tự lấy lại thể diện cho mình.”
 
 [Được rồi ký chủ. Hệ thống đã ghi nhận: Khẩu thị tâm phi +4.]
 
-“Sao ngươi lại ghi cái thứ rách nát này nữa? Chẳng phải tôi đã bảo ngươi đừng làm thế rồi sao? Toàn bộ đều sai bét cả, có gì đáng để ghi chép.”
+“Sao ngươi lại ghi cái thứ rách nát này nữa? Chẳng phải ta đã bảo ngươi đừng làm thế rồi sao? Toàn bộ đều sai bét cả, có gì đáng để ghi chép.”
 
-[Tôi thấy chưa chắc.]
+[Ta thấy chưa chắc.]
 
 “Ngươi thấy cái gì mà thấy, đi ngủ đông đi.”
 

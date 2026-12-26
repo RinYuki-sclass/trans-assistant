@@ -66,7 +66,7 @@ Lâm Huyền Độ đang chìm trong nỗi chán nản chẳng hề hay biết �
 
 Vị đại sư huynh phản diện kia lắng nghe âm thanh vang lên trong đầu, hiếm hoi lắm mới chẳng thấy vui vẻ chút nào.
 
-Lâm Huyền Độ ngồi xổm ở đó bao lâu, anh cũng đứng trong bóng râm suốt bấy lâu.
+Lâm Huyền Độ ngồi xổm ở đó bao lâu, y cũng đứng trong bóng râm suốt bấy lâu.
 
 [Ký chủ, ngài đang nhìn gì vậy?]
 
@@ -74,11 +74,11 @@ Lâm Huyền Độ ngồi xổm ở đó bao lâu, anh cũng đứng trong bóng
 
 “Ta đang nhìn…”
 
-Anh ngước đầu liếc nhìn bầu trời một cái.
+Y ngước đầu liếc nhìn bầu trời một cái.
 
 “Thôi, không nói cho ngươi đâu. Đằng nào ngươi cũng chẳng hiểu nổi.”
 
-Anh phẩy tay áo, quay về phòng.
+Y phẩy tay áo, quay về phòng.
 
 Đêm ấy, Lâm Huyền Độ trằn trọc không ngủ được.
 
@@ -128,7 +128,7 @@ Giọng nói truyền ra từ bóng râm dưới gốc cây, trong trẻo như t
 
 Lâm Huyền Độ cúi đầu.
 
-Ân Vân Thương đang đứng cạnh thân chính của cây lê. Đêm nay anh mặc một bộ tẩm y thanh nhã, tóc dài buông xõa, chỉ buộc hờ ở đuôi tóc bằng một dải lụa, cả người hòa tan trong ánh trăng, đích thực tựa bậc trích tiên hạ phàm.
+Ân Vân Thương đang đứng cạnh thân chính của cây lê. Đêm nay y mặc một bộ tẩm y thanh nhã, tóc dài buông xõa, chỉ buộc hờ ở đuôi tóc bằng một dải lụa, cả người hòa tan trong ánh trăng, đích thực tựa bậc trích tiên hạ phàm.
 
 Đôi mắt đào hoa kia đang cười như không cười nhìn hắn, giống hệt con mèo dõi theo con chuột lỡ chân lạc vào lãnh địa của mình.
 
@@ -144,7 +144,7 @@ Lâm Huyền Độ lập tức ngoan ngoãn nhận tội: “Đại sư huynh th
 
 Lâm Huyền Độ hơi ngẩn người.
 
-Ân Vân Thương đã xoay người bước ngược vào giữa sân, ánh trăng kéo dài bóng dáng anh. Anh đứng bên ngoài phạm vi kiếm quang bao phủ, tiện tay vẫy một cái, thanh phi kiếm kia liền ngoan ngoãn dừng bên cạnh anh, mũi kiếm chúc xuống dưới, lơ lửng giữa không trung.
+Ân Vân Thương đã xoay người bước ngược vào giữa sân, ánh trăng kéo dài bóng dáng y. Y đứng bên ngoài phạm vi kiếm quang bao phủ, tiện tay vẫy một cái, thanh phi kiếm kia liền ngoan ngoãn dừng bên cạnh y, mũi kiếm chúc xuống dưới, lơ lửng giữa không trung.
 
 “Muốn xem thì ngồi yên ở đó mà xem.” Ân Vân Thương nghiêng đầu nhìn hắn, thần sắc dưới ánh trăng vừa lạnh bạc lại vừa diễm lệ, “Không được lên tiếng. Lên tiếng thì cút ra ngoài.”
 
@@ -152,9 +152,9 @@ Lâm Huyền Độ hơi thẫn thờ: “…Vâng.”
 
 Sau đó Ân Vân Thương nắm lấy chuôi kiếm.
 
-Khí chất toàn thân anh thay đổi hoàn toàn ngay trong khoảnh khắc đó.
+Khí chất toàn thân y thay đổi hoàn toàn ngay trong khoảnh khắc đó.
 
-Nếu như Ân Vân Thương vừa nãy là một thanh bảo kiếm thu mình trong vỏ, cao quý và kiêu ngạo, thì anh của giây phút này chính là một thanh thần binh tuyệt thế đã tuốt khỏi vỏ, mũi nhọn lộ hết ra ngoài, sắc bén chẳng gì cản nổi.
+Nếu như Ân Vân Thương vừa nãy là một thanh bảo kiếm thu mình trong vỏ, cao quý và kiêu ngạo, thì y của giây phút này chính là một thanh thần binh tuyệt thế đã tuốt khỏi vỏ, mũi nhọn lộ hết ra ngoài, sắc bén chẳng gì cản nổi.
 
 Luồng khí thế lăng lệ kia ập thẳng tới, Lâm Huyền Độ gần như theo bản năng rụt người lại.
 
@@ -170,7 +170,7 @@ Kiếm của Ân Vân Thương càng lúc càng nhanh, nhanh đến mức mắt 
 
 Đạo vận.
 
-Mỗi một kiếm của Ân Vân Thương đều tựa hồ tự nhiên sinh thành từ giữa đất trời, không phải anh đang múa kiếm, mà là thanh kiếm đang mượn bàn tay anh để tự biểu đạt chính mình. Ranh giới giữa người và kiếm trở nên mờ nhòa, người ta chẳng phân biệt nổi là anh đang điều khiển kiếm, hay là kiếm đang dẫn dắt anh.
+Mỗi một kiếm của Ân Vân Thương đều tựa hồ tự nhiên sinh thành từ giữa đất trời, không phải y đang múa kiếm, mà là thanh kiếm đang mượn bàn tay y để tự biểu đạt chính mình. Ranh giới giữa người và kiếm trở nên mờ nhòa, người ta chẳng phân biệt nổi là y đang điều khiển kiếm, hay là kiếm đang dẫn dắt y.
 
 Đây chính là cảnh giới của Ân Vân Thương.
 
@@ -190,17 +190,17 @@ Quá mạnh.
 
 Cuối cùng hắn cũng hiểu vì sao cả Thái Diễn Tông đều gọi Ân Vân Thương là thiên tài.
 
-Không phải vì anh mười bảy tuổi đã đột phá Kim Đan, chẳng phải vì Thiên giai kim linh căn hay tiên đồ thuận buồm xuôi gió của anh, mà bởi trong kiếm của anh có Đạo.
+Không phải vì y mười bảy tuổi đã đột phá Kim Đan, chẳng phải vì Thiên giai kim linh căn hay tiên đồ thuận buồm xuôi gió của y, mà bởi trong kiếm của y có Đạo.
 
 Thứ này không phải cứ dựa vào cần cù chăm chỉ là luyện ra được.
 
 Đây là thiên phú. Là thứ thiên phú kiểu ông trời đuổi theo đút cơm tận miệng.
 
-Lâm Huyền Độ ngắm nhìn kiếm của anh, tâm ý chuyển động theo từng đường kiếm, bất giác bắt đầu tu luyện, linh khí thông suốt tràn vào cơ thể, lớp rào cản giam cầm hắn bấy lâu dường như cũng trở nên mỏng manh chỉ chọc nhẹ là vỡ, hắn cảm thấy mình cũng sắp bắt kịp nhịp điệu của sư huynh, bước vào trạng thái vật ngã lưỡng vong huyền diệu.
+Lâm Huyền Độ ngắm nhìn kiếm của y, tâm ý chuyển động theo từng đường kiếm, bất giác bắt đầu tu luyện, linh khí thông suốt tràn vào cơ thể, lớp rào cản giam cầm hắn bấy lâu dường như cũng trở nên mỏng manh chỉ chọc nhẹ là vỡ, hắn cảm thấy mình cũng sắp bắt kịp nhịp điệu của sư huynh, bước vào trạng thái vật ngã lưỡng vong huyền diệu.
 
 Đi hết một lượt, sau thoáng trầm ngâm, Ân Vân Thương lại bắt đầu luyện kiếm lượt thứ hai.
 
-Lần này, anh không còn theo đuổi sự trôi chảy nữa, mà bóc tách từng chiêu từng thức trong bộ kiếm pháp vừa rồi. Tốc độ chậm đi rất nhiều, tựa như đang phân giải, đang suy ngẫm, đang tự so kè với chính bản thân mình.
+Lần này, y không còn theo đuổi sự trôi chảy nữa, mà bóc tách từng chiêu từng thức trong bộ kiếm pháp vừa rồi. Tốc độ chậm đi rất nhiều, tựa như đang phân giải, đang suy ngẫm, đang tự so kè với chính bản thân mình.
 
 Đạo khả đạo, phi thường đạo. Danh khả danh, phi thường danh.
 

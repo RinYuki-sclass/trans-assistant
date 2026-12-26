@@ -1,6 +1,6 @@
 # Chương 62: Lại Trèo Cửa Sổ Lúc Nửa Đêm
 
-Niệm Niệm ôm kiếm gỗ chạy tới trước mặt Ân Vân Thương, như dâng bảo vật mà giơ chuôi kiếm lên cho anh xem.
+Niệm Niệm ôm kiếm gỗ chạy tới trước mặt Ân Vân Thương, như dâng bảo vật mà giơ chuôi kiếm lên cho y xem.
 
 Ân Vân Thương ngồi xổm xuống, đón lấy thanh kiếm kia, cúi đầu nhìn kỹ một lượt, rồi mỉm cười xoa đầu cô bé một cái: “Niệm Niệm giỏi lắm.”
 
@@ -20,7 +20,7 @@ Vào đêm, Niệm Niệm rất nhanh đã ngủ say.
 
 Hôm nay cô bé chơi suốt cả ngày, đặt đầu xuống gối liền ngủ khò khò, trong lòng vẫn ôm thanh kiếm gỗ nhỏ mới buộc dây đỏ. Ân Vân Thương nhét kỹ góc chăn cho con gái, buông màn xuống, rón rén bước ra ngoài về phòng mình.
 
-Chẳng bao lâu sau, ngọn đèn trong phòng anh cũng tắt.
+Chẳng bao lâu sau, ngọn đèn trong phòng y cũng tắt.
 
 Ánh trăng thanh lãnh rải khắp sân viện, tựa như phủ lên một lớp sương mỏng, tĩnh mịch vô cùng.
 
@@ -34,9 +34,9 @@ Giữa làn sương mờ ảo, ánh đèn quỷ hắt lên một vệt, để l�
 
 Ân Vân Thương tựa bên đầu giường, vẫn chưa ngủ.
 
-Anh tựa ở đầu giường, mái tóc đen xõa xuống như dòng nước, ánh trăng rơi trên gương mặt anh, tôn lên đôi mày mắt vốn đã kiêu quý tuấn tú ấy càng thêm diễm lệ so với ban ngày, đôi đồng tử màu hổ phách trong màn đêm đẹp đến mức nhiếp hồn đoạt phách.
+Y tựa ở đầu giường, mái tóc đen xõa xuống như dòng nước, ánh trăng rơi trên gương mặt y, tôn lên đôi mày mắt vốn đã kiêu quý tuấn tú ấy càng thêm diễm lệ so với ban ngày, đôi đồng tử màu hổ phách trong màn đêm đẹp đến mức nhiếp hồn đoạt phách.
 
-Anh mỉm cười, ngoắc ngoắc ngón tay về phía Lâm Huyền Độ.
+Y mỉm cười, ngoắc ngoắc ngón tay về phía Lâm Huyền Độ.
 
 Giống hệt những tinh quái hồ ly diễm lệ ma mị trong các câu chuyện xưa.
 
@@ -46,21 +46,21 @@ Hắn lần chần bước tới bên giường, nhưng không trèo lên ngay m
 
 “Sư huynh,” hắn hỏi với giọng mũi hơi làm bộ đáng thương, “huynh làm vậy là có ý gì thế ạ?”
 
-Ân Vân Thương cúi đầu nhìn dáng vẻ ngồi xổm bên mép giường ngước mặt nhìn lên kia của hắn —— trên gương mặt thanh tú tuấn dật ấy mang theo thần sắc vô tội, hàng mày dài khẽ nhíu, đôi môi hơi mím lại, trong mắt phượng đọng ánh nước, cứ như đang thực sự chờ anh cho một lời giải thích.
+Ân Vân Thương cúi đầu nhìn dáng vẻ ngồi xổm bên mép giường ngước mặt nhìn lên kia của hắn —— trên gương mặt thanh tú tuấn dật ấy mang theo thần sắc vô tội, hàng mày dài khẽ nhíu, đôi môi hơi mím lại, trong mắt phượng đọng ánh nước, cứ như đang thực sự chờ y cho một lời giải thích.
 
-Anh rướn người từ trên thành giường xuống, vươn tay nhéo nhéo gò má Lâm Huyền Độ: “Ý là, tuy ta đã làm cha người ta, nhưng nợ tình vẫn chưa trả sạch, cho nên nửa đêm trằn trọc không ngủ nổi.”
+Y rướn người từ trên thành giường xuống, vươn tay nhéo nhéo gò má Lâm Huyền Độ: “Ý là, tuy ta đã làm cha người ta, nhưng nợ tình vẫn chưa trả sạch, cho nên nửa đêm trằn trọc không ngủ nổi.”
 
-Vành tai Lâm Huyền Độ càng đỏ hơn, hắn khẽ nghiêng mặt đi, tựa như muốn né bàn tay đang nhéo má mình của Ân Vân Thương, nhưng sau cùng cũng chỉ cọ cọ vào lòng bàn tay anh.
+Vành tai Lâm Huyền Độ càng đỏ hơn, hắn khẽ nghiêng mặt đi, tựa như muốn né bàn tay đang nhéo má mình của Ân Vân Thương, nhưng sau cùng cũng chỉ cọ cọ vào lòng bàn tay y.
 
 Hắn mím môi, giọng ép xuống thật thấp, mang theo chút tủi thân sau khi bị bắt nạt: “Vậy sư huynh không định cho đệ danh phận sao? Đệ tới tìm huynh cũng chỉ có thể trèo cửa sổ.”
 
 Ân Vân Thương nghe vậy khẽ cười trầm một tiếng.
 
-Anh thu tay về, tựa vào đầu giường, từ trên cao nhìn xuống Lâm Huyền Độ, đôi mắt đào hoa hơi nheo lại, ánh trăng đọng bên khóe môi anh, phác họa một nụ cười cực nhạt.
+Y thu tay về, tựa vào đầu giường, từ trên cao nhìn xuống Lâm Huyền Độ, đôi mắt đào hoa hơi nheo lại, ánh trăng đọng bên khóe môi y, phác họa một nụ cười cực nhạt.
 
 “Thế thì phải xem ngươi chọn thế nào.”
 
-“Là muốn sau này bái đường cùng sư huynh,” giọng anh chậm rãi, âm cuối hơi vểnh lên, mang theo chút ý cười lười biếng, “hay là muốn sư huynh đưa ngươi lên thiên đường ngay bây giờ?”
+“Là muốn sau này bái đường cùng sư huynh,” giọng y chậm rãi, âm cuối hơi vểnh lên, mang theo chút ý cười lười biếng, “hay là muốn sư huynh đưa ngươi lên thiên đường ngay bây giờ?”
 
 Lâm Huyền Độ sững người giây lát.
 
@@ -76,13 +76,13 @@ Lâm Huyền Độ không hỏi thêm bất kỳ lời nào nữa. Hắn cúi ng
 
 Nụ hôn ấy ngay từ đầu đã chẳng tính là dịu dàng. Lâm Huyền Độ tựa như muốn dồn toàn bộ sự chờ đợi, nỗi nhớ nhung cùng những đêm trằn trọc khó ngủ suốt năm năm qua vào khoảnh khắc này, đầu lưỡi hắn len vào, gấp gáp quấn lấy môi lưỡi Ân Vân Thương, mang theo một thứ dục vọng chiếm hữu gần như đói khát.
 
-Ân Vân Thương bị hắn đè bên dưới, song không hề có nửa phân kháng cự. Anh giơ tay giữ lấy gáy Lâm Huyền Độ, ngón cái miết nhẹ vành tai đang nóng bừng của hắn, kéo nụ hôn này thêm sâu thêm quấn quýt.
+Ân Vân Thương bị hắn đè bên dưới, song không hề có nửa phân kháng cự. Y giơ tay giữ lấy gáy Lâm Huyền Độ, ngón cái miết nhẹ vành tai đang nóng bừng của hắn, kéo nụ hôn này thêm sâu thêm quấn quýt.
 
 Giữa lúc môi lưỡi dây dưa hơi thở hai người đều trở nên hỗn loạn, Ân Vân Thương nghiêng đầu, môi kề sát khóe miệng Lâm Huyền Độ, bật cười khẽ khàng mơ hồ.
 
 “Vội cái gì.”
 
-Lâm Huyền Độ không đáp, chỉ cúi đầu vùi mặt vào hõm cổ anh, môi áp sát làn da bên cổ, hơi thở nóng rực phả qua lớp da thịt mỏng manh, để lại một chuỗi dấu vết ẩm nóng.
+Lâm Huyền Độ không đáp, chỉ cúi đầu vùi mặt vào hõm cổ y, môi áp sát làn da bên cổ, hơi thở nóng rực phả qua lớp da thịt mỏng manh, để lại một chuỗi dấu vết ẩm nóng.
 
 Ân Vân Thương thấy nhột bèn rụt cổ lại, đưa tay móc lấy đai lưng của Lâm Huyền Độ.
 
@@ -96,9 +96,9 @@ Huống hồ tư thế này còn có thể thu trọn từng biểu cảm của 
 
 Ân Vân Thương thấy buồn cười.
 
-“Làm nũng cũng vô ích, ngày mai còn phải đưa Niệm Niệm đi tái khám.” Anh vuốt ve gò má Lâm Huyền Độ, dùng giọng điệu tựa như dỗ dành mà nói.
+“Làm nũng cũng vô ích, ngày mai còn phải đưa Niệm Niệm đi tái khám.” Y vuốt ve gò má Lâm Huyền Độ, dùng giọng điệu tựa như dỗ dành mà nói.
 
-Lâm Huyền Độ ư một tiếng, nhìn anh đầy vẻ tố cáo.
+Lâm Huyền Độ ư một tiếng, nhìn y đầy vẻ tố cáo.
 
 “Ngươi……” Ân Vân Thương hết cách thở dài một hơi, “Thôi được. Hôm nay chiều ngươi, lần sau ta tuyệt đối sẽ không đồng ý nữa đâu.”
 
@@ -108,7 +108,7 @@ Lâm Huyền Độ nghe xong càng thêm hớn hở, lại nâng mặt sư huynh
 
 Lâm Huyền Độ cười gọi một tiếng sư huynh, kế đó bị Ân Vân Thương ấn eo đổi vị trí, ngửa mặt ngã vào trong chăn đệm.
 
-Ân Vân Thương chống tay phía trên hắn, ánh trăng từ sau lưng anh chiếu tới, phác họa gương mặt anh sáng tối phân minh, ánh mắt rơi lên người Lâm Huyền Độ, mày mắt thanh tuyệt mà dịu dàng.
+Ân Vân Thương chống tay phía trên hắn, ánh trăng từ sau lưng y chiếu tới, phác họa gương mặt y sáng tối phân minh, ánh mắt rơi lên người Lâm Huyền Độ, mày mắt thanh tuyệt mà dịu dàng.
 
 Trong đôi mắt màu hổ phách chỉ phản chiếu mỗi mình hắn, toàn bộ đều là hắn.
 

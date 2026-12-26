@@ -6,13 +6,13 @@ Vị kiếm sư kia bị dồn vào thế bí, cười lạnh liên hồi, vừa
 
 Kiếm khí lạnh lẽo bức người, người thường nếu bị mũi kiếm này đâm trúng chính diện, dẫu không chết cũng phải phế bỏ nửa cái mạng.
 
-Ân Vân Thương lại chỉ nghiêng người nửa bước, không thừa không thiếu, mũi kiếm vừa khéo lướt sát qua vạt áo bên hông anh, ngay cả một sợi tơ cũng chẳng cắt đứt nổi.
+Ân Vân Thương lại chỉ nghiêng người nửa bước, không thừa không thiếu, mũi kiếm vừa khéo lướt sát qua vạt áo bên hông y, ngay cả một sợi tơ cũng chẳng cắt đứt nổi.
 
 Nhành hoa trong tay khẽ hất lên, thanh kiếm trông như thế chẻ tre kia lập tức chệch hướng, trở nên yếu ớt vô lực.
 
-Anh thậm chí chẳng buồn liếc mắt nhìn thanh kiếm, chỉ nghiêng đầu đầy hứng thú ngắm vẻ mặt dữ tợn vì dùng sức quá đà của vị kiếm sư.
+Y thậm chí chẳng buồn liếc mắt nhìn thanh kiếm, chỉ nghiêng đầu đầy hứng thú ngắm vẻ mặt dữ tợn vì dùng sức quá đà của vị kiếm sư.
 
-“Trọng tâm của ngươi dồn về trước quá nhiều,” anh nói, “xuất kiếm như vậy chỉ lo được phía trước mà bỏ hổng phía sau.”
+“Trọng tâm của ngươi dồn về trước quá nhiều,” y nói, “xuất kiếm như vậy chỉ lo được phía trước mà bỏ hổng phía sau.”
 
 Sắc mặt vị kiếm sư kia thoắt xanh thoắt trắng.
 
@@ -22,21 +22,21 @@ Thế là gã không còn lưu thủ nữa, chiêu thức càng lúc càng lăng
 
 “Giờ xem ra cũng có chút thú vị.”
 
-Ân Vân Thương nhướng mày cười khẽ, đứng trước những đường kiếm hung hãn ập tới mà chẳng có nửa phần lúng túng, mặc cho vị kiếm sư kia tấn công gấp gáp mãnh liệt đến thế nào, ngay cả vạt áo anh cũng chưa từng chạm được vào.
+Ân Vân Thương nhướng mày cười khẽ, đứng trước những đường kiếm hung hãn ập tới mà chẳng có nửa phần lúng túng, mặc cho vị kiếm sư kia tấn công gấp gáp mãnh liệt đến thế nào, ngay cả vạt áo y cũng chưa từng chạm được vào.
 
 Sao có thể như vậy... Vị kiếm sư liên tiếp thất thế, nội tâm đã nảy sinh dao động.
 
 Dao động ắt sinh do dự, do dự ắt dẫn tới hoảng loạn. Đối phương không thể không hiểu đạo lý này, nhưng lắm lúc sự thật chẳng đợi con người bình tĩnh suy ngẫm. Mồ hôi lấm tấm rịn ra, vị kiếm sư nghiến răng mặt mày vặn vẹo, đã lộ rõ vẻ suy sụp tự rối loạn trận tuyến.
 
-Ngay khoảnh khắc đối phương nhận ra toàn bộ tiết tấu trận đấu đều bị anh dắt mũi, định cưỡng ép thoát khỏi vòng chiến để điều hòa hơi thở, nhành lê trong tay Ân Vân Thương bỗng động.
+Ngay khoảnh khắc đối phương nhận ra toàn bộ tiết tấu trận đấu đều bị y dắt mũi, định cưỡng ép thoát khỏi vòng chiến để điều hòa hơi thở, nhành lê trong tay Ân Vân Thương bỗng động.
 
 Chỉ thấy một bóng trắng cực nhẹ cực nhạt lướt qua, tựa làn gió mưa nhuần nhuyễn trong đêm xuân, thế đi dịu dàng nhưng không chốn nào trốn tránh nổi.
 
 Đồng tử vị kiếm sư co rút dữ dội, theo bản năng lùi lại, thu thế kiếm về phòng thủ.
 
-Nhưng gã nhanh, Ân Vân Thương còn nhanh hơn. Nhành lê trong tay anh tựa như có linh tính, không đâm không chém, dù sao nhành hoa vốn dĩ cũng chẳng dùng để làm mấy chuyện ấy.
+Nhưng gã nhanh, Ân Vân Thương còn nhanh hơn. Nhành lê trong tay y tựa như có linh tính, không đâm không chém, dù sao nhành hoa vốn dĩ cũng chẳng dùng để làm mấy chuyện ấy.
 
-Anh chỉ dùng cách gõ thay cho đánh.
+Y chỉ dùng cách gõ thay cho đánh.
 
 Từng nhịp từng nhịp, rơi xuống khuỷu tay, bả vai, khoeo chân, mỗi một cú chạm đều nhẹ bẫng nhưng chuẩn xác điểm đúng vào khúc chuyển gân cốt trước lúc vị kiếm sư phát lực, khiến gã mất sạch sức lực.
 
@@ -66,13 +66,13 @@ Vị kiếm sư vừa nãy còn khí thế bức người giờ mặt xám như 
 
 Còn Ân Vân Thương ngay cả nhịp thở cũng chẳng loạn, vẫn giữ nguyên dung mạo thanh tú tựa ngọc, trong đôi mắt đào hoa thoáng lướt qua một tia sắc vàng kim rực rỡ, nhanh đến mức ngỡ như ảo giác.
 
-Bất kể là ai cũng không thể tưởng tượng nổi anh chỉ dựa vào một nhành hoa lê mà đánh bại võ sĩ cương mãnh.
+Bất kể là ai cũng không thể tưởng tượng nổi y chỉ dựa vào một nhành hoa lê mà đánh bại võ sĩ cương mãnh.
 
 Trì hoa vô thường, ỷ đao Quan Âm.
 
 Chẳng ngoài như thế.
 
-Vẻ mặt anh nhàn nhạt, không buồn không vui, chỉ ngẩng đầu nhìn về phía Thánh thượng, tựa như mọi chuyện vừa xảy ra đều quá đỗi tầm thường chẳng đáng nhắc tới: “Bệ hạ, Vân mỗ may mắn thắng được một ván.”
+Vẻ mặt y nhàn nhạt, không buồn không vui, chỉ ngẩng đầu nhìn về phía Thánh thượng, tựa như mọi chuyện vừa xảy ra đều quá đỗi tầm thường chẳng đáng nhắc tới: “Bệ hạ, Vân mỗ may mắn thắng được một ván.”
 
 Sắc mặt Mạc Dung Tố càng thêm âm trầm.
 

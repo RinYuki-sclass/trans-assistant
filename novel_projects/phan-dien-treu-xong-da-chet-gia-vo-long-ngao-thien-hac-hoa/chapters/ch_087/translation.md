@@ -70,11 +70,11 @@ Kể từ đêm hội hoa đăng đón lấy tú cầu hôm ấy, khắp các tr
 
 Nghe đâu chàng lang quân kia khí độ bất phàm, lúc đứng sóng vai cùng công chúa trên đài cao ngắm pháo hoa quả thực là một đôi trai tài gái sắc trời sinh một cặp.
 
-Lúc Ân Vân Thương nghe thấy bốn chữ “mặt đẹp tựa mỹ nhân”, anh đang ngồi xổm trước tủ thuốc của Hứa Phục Linh giúp nàng phân loại dược liệu.
+Lúc Ân Vân Thương nghe thấy bốn chữ “mặt đẹp tựa mỹ nhân”, y đang ngồi xổm trước tủ thuốc của Hứa Phục Linh giúp nàng phân loại dược liệu.
 
-Động tác trên tay anh không ngừng lại, chỉ hỏi một câu: “Ai bịa ra thế?”
+Động tác trên tay y không ngừng lại, chỉ hỏi một câu: “Ai bịa ra thế?”
 
-Anh nhất định phải bảo Vô Ngung qua dạy cho kẻ đó một bài học mới được.
+Y nhất định phải bảo Vô Ngung qua dạy cho kẻ đó một bài học mới được.
 
 “Nhiều người lắm, ngươi dạy dỗ cũng chẳng xuể đâu.”
 
@@ -86,17 +86,17 @@ Chuyện cỏn con thế này sao lại lan truyền rộng rãi đến mức �
 
 Ân Vân Thương chậc lưỡi một tiếng.
 
-Đến lúc Lâm Huyền Độ vừa trở về, khéo mặt mũi còn chưa kịp gặp đã trông thấy bức tiểu tượng này trước, trên đường đi tìm anh lại nghe thêm đôi ba lời đồn thổi về cảnh công chúa phò mã tình nồng ý đượm, thế thì anh chẳng tiêu đời luôn sao?
+Đến lúc Lâm Huyền Độ vừa trở về, khéo mặt mũi còn chưa kịp gặp đã trông thấy bức tiểu tượng này trước, trên đường đi tìm y lại nghe thêm đôi ba lời đồn thổi về cảnh công chúa phò mã tình nồng ý đượm, thế thì y chẳng tiêu đời luôn sao?
 
 Nếu chỉ là chuyện bắt gió đuổi bóng, bách tính nào có nhiều chuyện đến thế. Phía sau chắc chắn có kẻ đang ngầm thổi bùng ngọn gió.
 
-Anh liền rắc nắm hạt thảo quyết minh trong tay vào sọt thuốc, đứng dậy phủi lớp bụi vương trên áo bào: “Ta qua phủ công chúa một chuyến.”
+Y liền rắc nắm hạt thảo quyết minh trong tay vào sọt thuốc, đứng dậy phủi lớp bụi vương trên áo bào: “Ta qua phủ công chúa một chuyến.”
 
-Hứa Phục Linh rốt cuộc cũng ngẩng đầu liếc anh một cái, trong lòng hiểu rõ: “Đi đi đi đi, đừng lỡ bữa tối là được.”
+Hứa Phục Linh rốt cuộc cũng ngẩng đầu liếc y một cái, trong lòng hiểu rõ: “Đi đi đi đi, đừng lỡ bữa tối là được.”
 
 Ân Vân Thương rời khỏi Phục Linh Đường, băng qua hai con phố, tới trước cửa sau phủ công chúa.
 
-Anh gõ cửa ba tiếng, chẳng bao lâu sau bên trong truyền tới tiếng bước chân cực khẽ, cánh cửa gỗ hé mở một khe hở, để lộ nửa gương mặt của một thị nữ.
+Y gõ cửa ba tiếng, chẳng bao lâu sau bên trong truyền tới tiếng bước chân cực khẽ, cánh cửa gỗ hé mở một khe hở, để lộ nửa gương mặt của một thị nữ.
 
 Mặt lạ hoắc, chưa từng gặp bao giờ. Trong thần thái mang theo nét cảnh giác mà thị nữ bình thường không có, trông thấy đàn ông bên ngoài mà dám nhìn thẳng vào mắt đối phương, chẳng hề né tránh nửa phân.
 
@@ -110,7 +110,7 @@ Cô ta thấy là Ân Vân Thương liền nghiêng người nhường lối, th
 
 Đẩy cửa bước vào, Mạc Vãn Nghiêu đang ngồi sau thư án, trước mặt trải một cuộn dư đồ, tay cầm bút cúi đầu vẽ gì đó lên trên.
 
-Nghe thấy tiếng bước chân, nàng ta ngẩng đầu lên, cười với anh một tiếng: “Vân lang tới rồi à? Ngồi đi.”
+Nghe thấy tiếng bước chân, nàng ta ngẩng đầu lên, cười với y một tiếng: “Vân lang tới rồi à? Ngồi đi.”
 
 Ân Vân Thương ngồi xuống đối diện nàng ta, đi thẳng vào vấn đề: “Hôm nay khắp thành đều đồn chuyện ta và cô đính hôn. Tin do cô tung ra à?”
 
@@ -122,11 +122,11 @@ Mạc Vãn Nghiêu gác bút xuống, hai tay đan vào nhau đặt trên mặt 
 
 Ân Vân Thương nhướng mày một cái.
 
-Mạc Vãn Nghiêu không vội giải thích, chỉ lấy từ góc bàn một chiếc hộp gấm đẩy tới trước mặt anh.
+Mạc Vãn Nghiêu không vội giải thích, chỉ lấy từ góc bàn một chiếc hộp gấm đẩy tới trước mặt y.
 
 Ân Vân Thương mở ra, bên trong nằm gọn một cuộn thánh chỉ màu vàng rực, viền thêu hoa văn rồng vàng năm móng, chính là di chiếu thời tiên đế.
 
-Anh mở ra lướt qua một lượt, ánh mắt dừng lại trên mấy dòng chữ——
+Y mở ra lướt qua một lượt, ánh mắt dừng lại trên mấy dòng chữ——
 
 “Công chúa Cảnh Chiêu năm mười lăm tuổi, đánh cờ thắng sứ thần Cửu Châu trên cung yến, trẫm lấy làm hài lòng, đặc chuẩn cho phép chọn một lang quân hiền lương, ban phong địa vĩnh nghiệp, sau khi thành hôn dời đến sinh sống.”
 

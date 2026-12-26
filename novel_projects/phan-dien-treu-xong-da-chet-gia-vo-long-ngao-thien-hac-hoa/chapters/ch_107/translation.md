@@ -2,7 +2,7 @@
 
 “Ta đã bảo là không còn nữa mà…… ngươi đứng dậy mau!”
 
-Nỗi thẹn thùng bực tức của Ân Vân Thương qua một trận tiêu hao như đánh xa luân chiến đều trở nên thiếu hẳn uy lực, trái lại trông chẳng khác nào làm nũng nửa đẩy nửa đưa, bởi thế đương nhiên chẳng phát huy tác dụng gì, chỉ khiến anh bị Lâm Huyền Độ hết hôn lại hôn thêm mấy lượt.
+Nỗi thẹn thùng bực tức của Ân Vân Thương qua một trận tiêu hao như đánh xa luân chiến đều trở nên thiếu hẳn uy lực, trái lại trông chẳng khác nào làm nũng nửa đẩy nửa đưa, bởi thế đương nhiên chẳng phát huy tác dụng gì, chỉ khiến y bị Lâm Huyền Độ hết hôn lại hôn thêm mấy lượt.
 
 Đáng thương quá. Lâm Huyền Độ thầm nghĩ, sư huynh thật đáng thương.
 
@@ -20,7 +20,7 @@ Nhìn thấy kẻ ngày thường luôn ngông cuồng coi trời bằng vung l�
 
 Huống chi lại còn là tác phẩm do chính tay Lâm Huyền Độ tạo nên.
 
-Cảm giác thành tựu trong lòng hắn dâng lên cực kỳ mãnh liệt, nhân lúc Ân Vân Thương còn chưa hoàn hồn lại tiếp tục được nước lấn tới, ghé sát vào dính chặt cọ nhẹ lên gò má anh, trêu chọc nói: “Ta đã bảo là vẫn còn mà?”
+Cảm giác thành tựu trong lòng hắn dâng lên cực kỳ mãnh liệt, nhân lúc Ân Vân Thương còn chưa hoàn hồn lại tiếp tục được nước lấn tới, ghé sát vào dính chặt cọ nhẹ lên gò má y, trêu chọc nói: “Ta đã bảo là vẫn còn mà?”
 
 “Vẻ mặt sư huynh trông đáng thương quá.”
 
@@ -32,23 +32,23 @@ Lúc này Ân Vân Thương mới chậm chạp hoàn hồn.
 
 “Cút xuống, đi tắm đi.”
 
-Anh đưa tay đẩy Lâm Huyền Độ một cái, tuy rất buồn ngủ nhưng cảm giác dính dớp khó chịu thật sự chẳng thể chịu nổi, tâm trạng cũng chẳng khá khẩm gì.
+Y đưa tay đẩy Lâm Huyền Độ một cái, tuy rất buồn ngủ nhưng cảm giác dính dớp khó chịu thật sự chẳng thể chịu nổi, tâm trạng cũng chẳng khá khẩm gì.
 
-Dù sao vừa nãy bị hành thành ra bộ dạng kia thật sự quá mất mặt, đối với kẻ coi thể diện lớn hơn trời như anh mà nói, đó càng là một trận đại kiếp nạn.
+Dù sao vừa nãy bị hành thành ra bộ dạng kia thật sự quá mất mặt, đối với kẻ coi thể diện lớn hơn trời như y mà nói, đó càng là một trận đại kiếp nạn.
 
-Trong lòng nén sẵn cục tức, anh nói chuyện cũng chẳng giữ sắc mặt tốt.
+Trong lòng nén sẵn cục tức, y nói chuyện cũng chẳng giữ sắc mặt tốt.
 
 “Đừng có áp vào người ta, nóng chết đi được, hơn nữa mùi máu trên người ngươi sao vẫn chưa tan……”
 
 Lời nói mới tới một nửa liền khựng lại.
 
-Bởi anh phát hiện ra nguồn gốc mùi máu tanh kỳ thực nằm ở đầu vai Lâm Huyền Độ, nơi đó có một vết cào của yêu thú không quá nổi bật; vì áo trên của hắn che khuất phân nửa, lại còn mang màu tối, nên Ân Vân Thương căn bản chẳng hề nhận ra.
+Bởi y phát hiện ra nguồn gốc mùi máu tanh kỳ thực nằm ở đầu vai Lâm Huyền Độ, nơi đó có một vết cào của yêu thú không quá nổi bật; vì áo trên của hắn che khuất phân nửa, lại còn mang màu tối, nên Ân Vân Thương căn bản chẳng hề nhận ra.
 
-Vừa rồi anh thậm chí còn đẩy mạnh hai cái.
+Vừa rồi y thậm chí còn đẩy mạnh hai cái.
 
 Vết thương ban đầu ước chừng đã khép miệng, dù sao với tu vi của Lâm Huyền Độ mà đến giờ vẫn chưa lành mới là chuyện lạ, đoán chừng trên vết thương dính phải thứ độc tố nào đó của yêu thú nên linh lực chữa trị hơi chậm một chút.
 
-Dẫu có thể là vì màn vận động kịch liệt đêm nay quá mức thái quá, nhưng cũng không loại trừ khả năng do cú đẩy vừa rồi của anh khiến vết thương vừa lành chưa bao lâu lại toác miệng, rỉ ra một chút vết máu.
+Dẫu có thể là vì màn vận động kịch liệt đêm nay quá mức thái quá, nhưng cũng không loại trừ khả năng do cú đẩy vừa rồi của y khiến vết thương vừa lành chưa bao lâu lại toác miệng, rỉ ra một chút vết máu.
 
 Trông có phần thê thảm.
 
@@ -62,11 +62,11 @@ Hắn cười tủm tỉm: “Nếu đổi được sự quan tâm của sư huy
 
 Ân Vân Thương chẳng biết nên đáp lại thế nào.
 
-Anh luôn cảm thấy nội tâm vị sư đệ này của mình dường như đã hỏng bét hoàn toàn.
+Y luôn cảm thấy nội tâm vị sư đệ này của mình dường như đã hỏng bét hoàn toàn.
 
 “Ai thèm lo cho ngươi? Mau cút đi tắm đi.”
 
-Trầm ngâm giây lát, anh chỉ đành giục giã như vậy.
+Trầm ngâm giây lát, y chỉ đành giục giã như vậy.
 
 Tâm trạng càng tệ hơn.
 
@@ -74,19 +74,19 @@ Quậy phá suốt một đêm, Ân Vân Thương đã buồn ngủ rũ rượi,
 
 Lâm Huyền Độ trái lại tinh thần rất phấn chấn, nắm tay Ân Vân Thương dắt vị sư huynh đang gà gật trở về phòng.
 
-Song buồn ngủ thì buồn ngủ, nguyên tắc cốt lõi của Ân Vân Thương vẫn đang vận hành trơn tru; lúc đi ngủ anh vẫn chẳng quên quy tắc mình đang giận dỗi, gắng gượng chống lại cơn buồn ngủ bò dậy, lật người sang phía bên kia giường.
+Song buồn ngủ thì buồn ngủ, nguyên tắc cốt lõi của Ân Vân Thương vẫn đang vận hành trơn tru; lúc đi ngủ y vẫn chẳng quên quy tắc mình đang giận dỗi, gắng gượng chống lại cơn buồn ngủ bò dậy, lật người sang phía bên kia giường.
 
 Kết quả bị Lâm Huyền Độ túm eo lôi tuột trở về hệt như xách một con mèo.
 
 Ân Vân Thương vừa định giãy ra đã bị Lâm Huyền Độ hôn nhẹ dỗ dành, đối phương ôn tồn thủ thỉ khuyên nhủ: “Ngủ đi sư huynh, có ta ở đây.”
 
-Nhưng chẳng phải chính vì Lâm Huyền Độ nằm ngay bên cạnh nên anh mới bò dậy sao?
+Nhưng chẳng phải chính vì Lâm Huyền Độ nằm ngay bên cạnh nên y mới bò dậy sao?
 
-Anh nào có ý định ngủ chung với Lâm Huyền Độ đâu cơ chứ.
+Y nào có ý định ngủ chung với Lâm Huyền Độ đâu cơ chứ.
 
 Đầu óc trì trệ của Ân Vân Thương cũng đã mụ mị, chẳng còn sức nghĩ ngợi nhiều đến thế, cuối cùng vẫn thuận theo tiếng gọi của cơn buồn ngủ, không giãy giụa thêm nữa.
 
-Anh chỉ bất mãn hừ một tiếng, rồi mặc cho Lâm Huyền Độ ôm chặt lấy mình, vùi mặt vào hõm cổ anh, chìm sâu vào giấc mộng giữa hơi ấm quen thuộc.
+Y chỉ bất mãn hừ một tiếng, rồi mặc cho Lâm Huyền Độ ôm chặt lấy mình, vùi mặt vào hõm cổ y, chìm sâu vào giấc mộng giữa hơi ấm quen thuộc.
 
 ……
 
@@ -94,19 +94,19 @@ Lúc tỉnh dậy mặt trời đã lên quá ba sào, Ân Vân Thương ngồi 
 
 Vẫn là sợi còng tay ấy, nhưng đã lót thêm một tầng đệm bảo vệ chất liệu cực mềm, rõ ràng mang ý định đánh trận trường kỳ.
 
-Anh bất giác đau đầu, rốt cuộc nhận ra chuyện hôm qua từ đầu đến cuối đều ngu xuẩn kinh thiên động địa; rõ ràng chỉ là chuyện hỏi thêm một câu, vậy mà bị anh làm ầm ĩ đến mức mất chủ quyền nhục nhã nhường này, thật sự quá mất mặt.
+Y bất giác đau đầu, rốt cuộc nhận ra chuyện hôm qua từ đầu đến cuối đều ngu xuẩn kinh thiên động địa; rõ ràng chỉ là chuyện hỏi thêm một câu, vậy mà bị y làm ầm ĩ đến mức mất chủ quyền nhục nhã nhường này, thật sự quá mất mặt.
 
-Đúng lúc anh đang đau lòng nhức óc tự kiểm điểm, Lâm Huyền Độ vừa hay bưng một khay đồ ăn bước vào.
+Đúng lúc y đang đau lòng nhức óc tự kiểm điểm, Lâm Huyền Độ vừa hay bưng một khay đồ ăn bước vào.
 
 Cháo nấu tươi bốc khói nghi ngút, còn kèm theo năm sáu đĩa thức ăn nhỏ tinh xảo, thơm nức mũi đến mức tàn nhẫn.
 
 Ân Vân Thương vốn định giả vờ phớt lờ hắn, để ngầm bày tỏ sự bất mãn với việc hắn hơi tí lại còng mình lại.
 
-Nhưng cơm cháo quả thực hơi thơm, anh cảm thấy nếu tuyệt thực để phản kháng thì hơi lãng phí, thế nên vẫn chủ động mở miệng, giơ sợi xích trên tay lên lắc lắc, biết rõ còn cố hỏi: “Đây là cái gì?”
+Nhưng cơm cháo quả thực hơi thơm, y cảm thấy nếu tuyệt thực để phản kháng thì hơi lãng phí, thế nên vẫn chủ động mở miệng, giơ sợi xích trên tay lên lắc lắc, biết rõ còn cố hỏi: “Đây là cái gì?”
 
 “Sính lễ tam kim.”
 
-Lâm Huyền Độ công lực cũng thâm hậu không kém, mở mắt nói dối không chớp, đặt khay xuống nhìn anh: “Phía Nam Quốc này con gái xuất giá đều phải đeo vàng bạc châu báu, ta bèn chuẩn bị đủ cả cho sư huynh.”
+Lâm Huyền Độ công lực cũng thâm hậu không kém, mở mắt nói dối không chớp, đặt khay xuống nhìn y: “Phía Nam Quốc này con gái xuất giá đều phải đeo vàng bạc châu báu, ta bèn chuẩn bị đủ cả cho sư huynh.”
 
 Vừa nói, chẳng biết hắn lôi từ đâu ra thêm một chiếc vòng bạc, hoa văn tinh xảo cổ phác, bên trên còn khảm loại đá mắt mèo màu vàng kim.
 
@@ -116,13 +116,13 @@ Hai người hoàn toàn ông nói gà bà nói vịt.
 
 Ân Vân Thương thấy chiêu này của mình vô dụng, vừa cố rụt tay về vừa vội kêu dừng: “Ta đâu có nói chuyện đó với ngươi, ngươi đừng có giả ngốc, ngươi định xích ta tới bao giờ?”
 
-Trước nỗ lực của Ân Vân Thương, Lâm Huyền Độ làm ngơ tất thảy, vẫn cứ từ tốn đeo chiếc vòng vào cổ tay anh, giọng điệu ung dung:
+Trước nỗ lực của Ân Vân Thương, Lâm Huyền Độ làm ngơ tất thảy, vẫn cứ từ tốn đeo chiếc vòng vào cổ tay y, giọng điệu ung dung:
 
 “Ít nhất phải tới đại điển đạo lữ chứ, bỏ trốn khỏi hôn lễ chẳng phải ý hay đâu, sư huynh hiểu mà nhỉ.”
 
 Trong lòng Ân Vân Thương dâng lên một cảm giác bình thản kiểu quả nhiên là thế.
 
-“…… Vậy ngày cưới đâu?” Anh nhìn vẻ mặt nghiêm túc khi cụp mắt của Lâm Huyền Độ, thuận miệng hỏi, “Ngươi định xong chưa?”
+“…… Vậy ngày cưới đâu?” Y nhìn vẻ mặt nghiêm túc khi cụp mắt của Lâm Huyền Độ, thuận miệng hỏi, “Ngươi định xong chưa?”
 
 “Vẫn đang chọn, nhưng đều nằm trong một hai tháng tới.”
 

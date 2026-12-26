@@ -58,11 +58,11 @@ Hệ thống tồn tại với thân phận tâm ma của Lâm Huyền Độ kh�
 
 Ân Vân Thương cất tiếng như một lời thở dài.
 
-Lúc này những gợn sóng xót thương đọng nơi đôi mày mắt tuyệt đẹp của anh mềm mại mà đa tình. Khi anh dõi nhìn Lâm Huyền Độ, đôi đồng tử màu vàng ròng bao năm tháng qua vẫn y hệt thuở ban đầu; mấy phần si tâm mềm lòng nơi con người Ân Vân Thương đại khái quá sớm đã qua ánh mắt mà lóng lánh thành tia nắng rực rỡ, để rồi về sau, một lần gặp gỡ lỡ cả một đời.
+Lúc này những gợn sóng xót thương đọng nơi đôi mày mắt tuyệt đẹp của y mềm mại mà đa tình. Khi y dõi nhìn Lâm Huyền Độ, đôi đồng tử màu vàng ròng bao năm tháng qua vẫn y hệt thuở ban đầu; mấy phần si tâm mềm lòng nơi con người Ân Vân Thương đại khái quá sớm đã qua ánh mắt mà lóng lánh thành tia nắng rực rỡ, để rồi về sau, một lần gặp gỡ lỡ cả một đời.
 
 “Ta đã khiến ngươi đau khổ sao?”
 
-Anh vừa nói vừa đưa tay vuốt lên gò má Lâm Huyền Độ, khẽ càng thêm khẽ, nâng niu cẩn trọng hết mực.
+Y vừa nói vừa đưa tay vuốt lên gò má Lâm Huyền Độ, khẽ càng thêm khẽ, nâng niu cẩn trọng hết mực.
 
 Tình cảm dành cho Ân Vân Thương đột ngột dâng trào mãnh liệt. Nỗi đau đớn triền miên cùng niềm hạnh phúc ập tới rợp trời phủ đất khiến hắn chẳng nhịn được muốn mỉm cười, song nước mắt vẫn tựa mưa rào tầm tã xối ướt đẫm người hắn chẳng ngừng chẳng dứt.
 
@@ -80,26 +80,26 @@ Giữa một thế giới mà mọi thứ đều chẳng thể cứu vãn trôi 
 
 Bên tai chẳng có âm thanh điện tử quen thuộc vang lên.
 
-Hệ thống biến mất không dấu vết, trong thức hải trống hoác tới mức khiến người ta hoảng hốt; khi sự tồn tại vốn gắn bó lâu dài bỗng dưng tan biến, hiếm hoi lắm anh mới luống cuống tay chân.
+Hệ thống biến mất không dấu vết, trong thức hải trống hoác tới mức khiến người ta hoảng hốt; khi sự tồn tại vốn gắn bó lâu dài bỗng dưng tan biến, hiếm hoi lắm y mới luống cuống tay chân.
 
 “Ngươi cuối cùng cũng tỉnh rồi.”
 
-Thẩm Thấu túc trực bên cạnh thở phào nhẹ nhõm; Ân Vân Thương nhìn sang, phát hiện Mạc Vãn Nghiêu cũng ở đây, sắc mặt đối phương rõ ràng cũng như trút được gánh nặng, mang theo chút ý cười hỏi anh: “Huynh thấy trong người thế nào rồi?”
+Thẩm Thấu túc trực bên cạnh thở phào nhẹ nhõm; Ân Vân Thương nhìn sang, phát hiện Mạc Vãn Nghiêu cũng ở đây, sắc mặt đối phương rõ ràng cũng như trút được gánh nặng, mang theo chút ý cười hỏi y: “Huynh thấy trong người thế nào rồi?”
 
 Cảm giác…… kỳ thực chẳng ra sao cả.
 
 Suy nghĩ hỗn loạn tới nhường ấy, quá nhiều thông tin rối rắm nghẹn ứ nơi ngực, nhưng chẳng có thứ nào có thể nói ra.
 
-Ân Vân Thương mấp máy môi, muốn bảo không sao, lại muốn hỏi rốt cuộc bây giờ là lúc nào; điều anh muốn hỏi nhất nhất chính là Lâm Huyền Độ đâu, hắn lại ra sao.
+Ân Vân Thương mấp máy môi, muốn bảo không sao, lại muốn hỏi rốt cuộc bây giờ là lúc nào; điều y muốn hỏi nhất nhất chính là Lâm Huyền Độ đâu, hắn lại ra sao.
 
-Nhưng cho tới cuối cùng, anh một câu cũng chẳng thốt ra nổi.
+Nhưng cho tới cuối cùng, y một câu cũng chẳng thốt ra nổi.
 
-Tựa như có thứ gì đó vừa chua vừa chát lại vừa cứng rắn nghẹn cứng nơi cổ họng, anh không tài nào phát ra tiếng.
+Tựa như có thứ gì đó vừa chua vừa chát lại vừa cứng rắn nghẹn cứng nơi cổ họng, y không tài nào phát ra tiếng.
 
 Dưới ánh nhìn phức tạp của Thẩm Thấu và Mạc Vãn Nghiêu, Ân Vân Thương ngơ ngác cúi đầu.
 
 Trông thấy từng giọt nước mắt ấm nóng trong suốt của chính mình như chuỗi ngọc đứt dây, rơi xuống lòng bàn tay đang xòe ra.
 
-Bắn lên những bọt nước dạt dào nối liền trời đất, gợn lên từng vòng từng vòng sóng nước trong lòng anh.
+Bắn lên những bọt nước dạt dào nối liền trời đất, gợn lên từng vòng từng vòng sóng nước trong lòng y.
 
 Chẳng ngừng, chẳng dứt.

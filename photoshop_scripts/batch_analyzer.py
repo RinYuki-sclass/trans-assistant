@@ -253,6 +253,8 @@ Output ONLY valid JSON:
             ai_data["outer_glow"]["opacity_percent"] = cv_data["outer_glow"].get("opacity_percent", 75)
             if "choke_percent" in cv_data["outer_glow"]:
                 ai_data["outer_glow"]["choke_percent"] = cv_data["outer_glow"]["choke_percent"]
+            if "blend_mode" in cv_data["outer_glow"]:
+                ai_data["outer_glow"]["blend_mode"] = cv_data["outer_glow"]["blend_mode"]
         else:
             ai_data["outer_glow"]["enabled"] = False
 

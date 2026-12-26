@@ -10,11 +10,11 @@ Cô nhìn Ân Vân Thương, hành lễ một cái, khẽ nói: “Đa tạ ân 
 
 Ân Vân Thương ừ một tiếng, không hỏi han gì thêm, chỉ buông một câu: “Đi đi. Người nhà ngươi chắc đang mong ngóng.”
 
-Anh đợi một lát mà không nghe thấy tiếng đáp lại, cúi đầu nhìn xuống thì thấy Hứa Phục Linh rũ mắt, khóe môi mím chặt thành một đường thẳng, hồi lâu mới lên tiếng: “Họ sẽ không đợi đâu. Họ chỉ mong dân nữ chết quách cho xong.”
+Y đợi một lát mà không nghe thấy tiếng đáp lại, cúi đầu nhìn xuống thì thấy Hứa Phục Linh rũ mắt, khóe môi mím chặt thành một đường thẳng, hồi lâu mới lên tiếng: “Họ sẽ không đợi đâu. Họ chỉ mong dân nữ chết quách cho xong.”
 
 Câu nói ấy thốt ra bình thản, tựa như đã chấp nhận từ rất lâu.
 
-Lâm Huyền Độ đợi ở bến đò, thấy hai người bình an trở về liền rảo bước đón lên. Ánh mắt hắn dừng trên người Ân Vân Thương một thoáng, xác nhận anh không bị thương mới quay sang Hứa Phục Linh: “Cô nương có nơi nào để đi không?”
+Lâm Huyền Độ đợi ở bến đò, thấy hai người bình an trở về liền rảo bước đón lên. Ánh mắt hắn dừng trên người Ân Vân Thương một thoáng, xác nhận y không bị thương mới quay sang Hứa Phục Linh: “Cô nương có nơi nào để đi không?”
 
 Hứa Phục Linh lắc đầu.
 
@@ -40,9 +40,9 @@ Lâm Huyền Độ trong lòng không đành, đưa mắt nhìn về phía Ân V
 
 Bên trong là ít linh thạch vụn cùng mấy thỏi vàng nhỏ, không tính là nhiều nhưng đủ để một người bình thường sống yên ổn bên ngoài gần nửa năm.
 
-Anh nhét chiếc túi gấm vào lòng bàn tay cô, giọng điệu nhàn nhạt: “Cầm lấy, đi về phía nam. Dọc đường cẩn thận chút. Phía nam có thành lớn, muốn học y thì bái một vị sư phụ, không muốn học thì buôn bán nhỏ, dù sao cũng khá hơn ở lại đây.”
+Y nhét chiếc túi gấm vào lòng bàn tay cô, giọng điệu nhàn nhạt: “Cầm lấy, đi về phía nam. Dọc đường cẩn thận chút. Phía nam có thành lớn, muốn học y thì bái một vị sư phụ, không muốn học thì buôn bán nhỏ, dù sao cũng khá hơn ở lại đây.”
 
-Hứa Phục Linh siết chặt túi gấm, ngẩng đầu nhìn anh, nước mắt lặng lẽ tuôn rơi: “Tiên trưởng…… sao ngài, sao ngài biết dân nữ muốn học y?”
+Hứa Phục Linh siết chặt túi gấm, ngẩng đầu nhìn y, nước mắt lặng lẽ tuôn rơi: “Tiên trưởng…… sao ngài, sao ngài biết dân nữ muốn học y?”
 
 Ân Vân Thương không trả lời, chỉ ngoảnh đầu nhìn về phía màn sương đang dần tan và ánh sóng lấp lánh trên mặt sông, nhàn nhạt buông một câu: “Đi đi. Nhân lúc trời còn tối mà đi là tốt nhất.”
 
@@ -68,7 +68,7 @@ Tay cô nắm chặt mấy lá bùa công kích phòng thân do Lâm Huyền Đ�
 
 [Hệ thống phân tích: Độ hảo cảm hiện tại của Hứa Phục Linh đối với Lâm Huyền Độ là ‘trên mức người qua đường, chưa tới mức bằng hữu’, còn giá trị cảm kích đối với ký chủ là ‘vượt xa dự kiến’.]
 
-Ân Vân Thương không biết nên phản ứng thế nào trước chuyện này, anh chẳng nói gì, chỉ vừa ngoảnh lại đã bắt gặp ánh mắt sáng long lanh của Lâm Huyền Độ.
+Ân Vân Thương không biết nên phản ứng thế nào trước chuyện này, y chẳng nói gì, chỉ vừa ngoảnh lại đã bắt gặp ánh mắt sáng long lanh của Lâm Huyền Độ.
 
 Chỉ thiếu nước viết thẳng mấy chữ “sư huynh lợi hại quá” lên mặt.
 
@@ -80,9 +80,9 @@ Chỉ thiếu nước viết thẳng mấy chữ “sư huynh lợi hại quá�
 
 Mốc 80 đã vượt qua.
 
-Thế nhưng trong lòng anh chẳng có bao nhiêu niềm vui, trái lại cứ như bị thứ gì đó đè nặng, bí bách đến nghẹt thở.
+Thế nhưng trong lòng y chẳng có bao nhiêu niềm vui, trái lại cứ như bị thứ gì đó đè nặng, bí bách đến nghẹt thở.
 
-Sau khi trừ khử thủy yêu, người dân trên trấn vô cùng cảm kích ân đức của họ, nhường gian phòng khách tốt nhất cho anh và Lâm Huyền Độ ở, lại còn bày yến tiệc linh đình để khoản đãi hai vị tiên trưởng.
+Sau khi trừ khử thủy yêu, người dân trên trấn vô cùng cảm kích ân đức của họ, nhường gian phòng khách tốt nhất cho y và Lâm Huyền Độ ở, lại còn bày yến tiệc linh đình để khoản đãi hai vị tiên trưởng.
 
 Ân Vân Thương không từ chối được sự nhiệt tình của họ, đành nhận lời ở lại thêm vài ngày.
 
@@ -130,19 +130,19 @@ Nói thật uyển chuyển.
 
 Đầu ngón tay Ân Vân Thương trong tay áo khẽ co lại.
 
-Anh dĩ nhiên nghe hiểu. Anh đâu phải kẻ ngốc.
+Y dĩ nhiên nghe hiểu. Y đâu phải kẻ ngốc.
 
 Câu nói kia của Lâm Huyền Độ thốt ra nhẹ bẫng như mây khói, nhưng sức nặng ẩn chứa bên trong lại quá đỗi nặng nề.
 
-Thế nhưng anh không thể nhận lời.
+Thế nhưng y không thể nhận lời.
 
-Nếu không chẳng khác nào thừa nhận anh cũng đang nghĩ cùng một chuyện, sau này anh sẽ chẳng bao giờ còn có thể thản nhiên đâm thanh kiếm kia vào lồng ngực hắn.
+Nếu không chẳng khác nào thừa nhận y cũng đang nghĩ cùng một chuyện, sau này y sẽ chẳng bao giờ còn có thể thản nhiên đâm thanh kiếm kia vào lồng ngực hắn.
 
-Anh không làm nhiệm vụ này thì sẽ chết, nhưng nếu làm, Lâm Huyền Độ chẳng những không gặp chuyện mà trái lại còn thu được cơ duyên lớn hơn. Nếu có thể mặt dày thêm chút nữa, bịt tai trộm chuông, vậy còn có thể coi đây là một chuyện tốt đẹp.
+Y không làm nhiệm vụ này thì sẽ chết, nhưng nếu làm, Lâm Huyền Độ chẳng những không gặp chuyện mà trái lại còn thu được cơ duyên lớn hơn. Nếu có thể mặt dày thêm chút nữa, bịt tai trộm chuông, vậy còn có thể coi đây là một chuyện tốt đẹp.
 
 Rõ ràng chỉ cần nghĩ như vậy là xong.
 
-Thế nhưng trớ trêu thay, Lâm Huyền Độ lại nói với anh những lời như thế, khuấy đảo rối tung toàn bộ tâm tư anh.
+Thế nhưng trớ trêu thay, Lâm Huyền Độ lại nói với y những lời như thế, khuấy đảo rối tung toàn bộ tâm tư y.
 
 Ngươi chọn một mạng sống, hay chọn một tấm chân tình?
 
@@ -156,11 +156,11 @@ Mãi vẫn không hề có.
 
 Cho tới khi trên bầu trời nở bung vài đóa pháo hoa, Ân Vân Thương mới cất lời, giọng điệu phẳng lặng không chút gợn sóng: “Thả đèn xong thì về thôi. Ngày mai còn phải lên đường.”
 
-Nói xong anh xoay người bỏ đi, tựa như chưa từng nghe thấy gì.
+Nói xong y xoay người bỏ đi, tựa như chưa từng nghe thấy gì.
 
 Một lời từ chối khéo léo.
 
-Lâm Huyền Độ đứng tại chỗ, nhìn bóng lưng anh rời đi, đôi mắt đen nhánh trong ánh hoa đăng đầy sông chợt lóe lên rồi tối sầm lại một thoáng, chẳng rõ rốt cuộc đang mang tâm trạng gì.
+Lâm Huyền Độ đứng tại chỗ, nhìn bóng lưng y rời đi, đôi mắt đen nhánh trong ánh hoa đăng đầy sông chợt lóe lên rồi tối sầm lại một thoáng, chẳng rõ rốt cuộc đang mang tâm trạng gì.
 
 “……Vâng.” Hắn nhìn theo bóng lưng ấy, khẽ đáp, “Ngày mai lên đường.”
 
@@ -178,6 +178,6 @@ Lâm Huyền Độ khẽ cười.
 
 Ân Vân Thương nghe tiếng thông báo trong đầu, bước chân vẫn không dừng lại.
 
-Anh chỉ thầm nghĩ trong lòng, sau khi trở về, có lẽ phải mau chóng làm xong nhiệm vụ kia.
+Y chỉ thầm nghĩ trong lòng, sau khi trở về, có lẽ phải mau chóng làm xong nhiệm vụ kia.
 
-Còn chần chừ nữa, anh sợ bản thân thực sự sẽ mềm lòng.
+Còn chần chừ nữa, y sợ bản thân thực sự sẽ mềm lòng.

@@ -2,7 +2,7 @@
 
 “Nhìn đằng kia.” Ân Vân Thương đột nhiên lên tiếng, giơ tay chỉ về phương xa.
 
-Lâm Huyền Độ nhìn theo hướng tay anh chỉ——
+Lâm Huyền Độ nhìn theo hướng tay y chỉ——
 
 Đó là đường chân trời phía bắc, dãy núi dưới ánh trăng hiện lên sắc xanh sẫm đậm nhạt đan xen, tầng tầng lớp lớp trải dài về chốn xa xăm như một bức tranh sơn thủy vẩy mực. Ở nơi tận cùng, chỗ giao nhau giữa trời và núi thấp thoáng một vệt sáng bạc, là ánh phản chiếu từ núi tuyết.
 
@@ -40,25 +40,25 @@ Lâm Huyền Độ muốn đáp “nhìn rõ rồi”, nhưng cổ họng tựa 
 
 Ân Vân Thương đại khái đã hiểu, bèn không lên tiếng.
 
-Anh đưa người đáp xuống đỉnh vách đá của một ngọn núi trong số đó.
+Y đưa người đáp xuống đỉnh vách đá của một ngọn núi trong số đó.
 
 Gió núi rất lớn, thổi vạt áo hai người bay phần phật. Lâm Huyền Độ buông tay khỏi eo Ân Vân Thương, đầu gối vẫn còn hơi nhũn.
 
 Hắn đứng yên ở đó, ngắm nhìn biển mây cuồn cuộn dưới chân cùng dãy núi trùng điệp nơi xa, hồi lâu chẳng nói lời nào.
 
-Ân Vân Thương đứng bên cạnh hắn, phóng tầm mắt về phương xa. Ánh trăng hắt lên góc mặt nghiêng của anh sắc trắng lạnh lẽo, tóc đen tung bay trong gió, vạt bào phần phật.
+Ân Vân Thương đứng bên cạnh hắn, phóng tầm mắt về phương xa. Ánh trăng hắt lên góc mặt nghiêng của y sắc trắng lạnh lẽo, tóc đen tung bay trong gió, vạt bào phần phật.
 
 Hai người im lặng rất lâu.
 
 “Tu kiếm cốt ở khí.” Ân Vân Thương bỗng cất tiếng, giọng điệu nhàn nhạt như đang nói một chuyện hết sức bình thường, “Khí của ngươi tán loạn cả rồi, làm sao nhấc nổi kiếm?”
 
-Lâm Huyền Độ quay đầu nhìn anh.
+Lâm Huyền Độ quay đầu nhìn y.
 
 Ân Vân Thương vẫn nhìn về dãy núi xa xăm.
 
 “Kiếm pháp của ngươi bản thân vốn rất tốt. Nhưng khi ngươi luyện kiếm, tâm thế quá nặng nề. Kiếm không luyện theo kiểu đó.”
 
-Anh ngừng một nhịp, “Suy nghĩ vẩn vơ của ngươi đã chặt đứt luồng khí ấy. Kiếm tu không thể nhìn trước ngó sau, bởi khí không thông thì kiếm sẽ ngưng trệ, không cách nào nhanh được. Vung không nổi thanh kiếm trong tay, chiêu thức hay đến mấy cũng chỉ là chiêu chết.”
+Y ngừng một nhịp, “Suy nghĩ vẩn vơ của ngươi đã chặt đứt luồng khí ấy. Kiếm tu không thể nhìn trước ngó sau, bởi khí không thông thì kiếm sẽ ngưng trệ, không cách nào nhanh được. Vung không nổi thanh kiếm trong tay, chiêu thức hay đến mấy cũng chỉ là chiêu chết.”
 
 “Hận thù chẳng có ích gì.”
 
@@ -70,7 +70,7 @@ Hàng mi Lâm Huyền Độ khẽ run.
 
 Hắn cúi đầu, nhìn thanh kiếm trong tay mình. Mặt kiếm phản chiếu ánh trăng, cũng phản chiếu gương mặt hắn—— trên gương mặt ấy hiện lên nét hoang mang khi bị vạch trần tâm sự, nỗi bất an khi bị nhìn thấu, cùng một tia chua xót mà chính bản thân hắn cũng chưa từng nhận ra.
 
-Thù hận. Anh nói chính là thù hận.
+Thù hận. Y nói chính là thù hận.
 
 Không phải tâm sự, không phải chấp niệm, mà là thù hận.
 
@@ -78,7 +78,7 @@ Không phải tâm sự, không phải chấp niệm, mà là thù hận.
 
 “Kiếm cũng giống như chim trời vậy.” Ân Vân Thương vươn tay ra, lòng bàn tay ngửa lên, “Ngươi không thể nhốt nó lại. Ngươi phải thả cho nó tự do.”
 
-Gió lùa qua từng kẽ ngón tay anh.
+Gió lùa qua từng kẽ ngón tay y.
 
 Vạn vật đều có thanh âm, duy chỉ mảnh trời đất này lặng lẽ tĩnh mịch.
 
@@ -86,21 +86,21 @@ Lâm Huyền Độ nhìn bàn tay ấy, trầm mặc giây lát rồi khẽ hỏ
 
 Ân Vân Thương nghiêng đầu, ánh mắt rốt cuộc cũng dừng trên gương mặt hắn.
 
-Sau đó anh khẽ cười.
+Sau đó y khẽ cười.
 
 Không giống điệu cười mang theo vẻ giễu cợt thường ngày, mà là một nụ cười rất khẽ rất nhạt. Trông thậm chí còn có chút dịu dàng.
 
-“Ngươi đúng thật là ngu độn hết thuốc chữa.” Anh nói, trong giọng mang theo một tia bất đắc dĩ cùng sự nuông chiều mà ngay cả chính anh cũng không nhận ra, “Chim lồng nhớ rừng cũ, bay mỏi ắt biết lối về. Chúng làm sao quên được hướng nhà.”
+“Ngươi đúng thật là ngu độn hết thuốc chữa.” Y nói, trong giọng mang theo một tia bất đắc dĩ cùng sự nuông chiều mà ngay cả chính y cũng không nhận ra, “Chim lồng nhớ rừng cũ, bay mỏi ắt biết lối về. Chúng làm sao quên được hướng nhà.”
 
-Anh thu tay lại, xoay người đứng đối diện Lâm Huyền Độ.
+Y thu tay lại, xoay người đứng đối diện Lâm Huyền Độ.
 
-Ánh trăng rơi trên bờ vai anh, rọi gương mặt đẹp đẽ quá mức ấy trở nên trong suốt. Sắc mặt Ân Vân Thương hiếm khi nghiêm túc đến thế.
+Ánh trăng rơi trên bờ vai y, rọi gương mặt đẹp đẽ quá mức ấy trở nên trong suốt. Sắc mặt Ân Vân Thương hiếm khi nghiêm túc đến thế.
 
 “Nếu ngươi có một trái tim kiên định, khi ấy kiếm chuyển theo ý, khí thông công thành, ngay cả trời đất cũng hóa nhỏ hẹp.”
 
 “Ta hỏi ngươi—— đạo ở đâu?”
 
-Lâm Huyền Độ ngẩn người nhìn anh.
+Lâm Huyền Độ ngẩn người nhìn y.
 
 “Ở tiên môn? Ở tông sư? Ở thương khung? Ta nói cho ngươi biết, đều không phải. Đại đạo thực sự đáng truy cầu không nằm ở đó. Ấy chỉ là những thứ phụ thuộc do phàm phu tục tử không nhìn thấu thiên cơ mà tự đặt ra, cố chấp vào chúng chẳng có ý nghĩa gì.”
 
@@ -138,7 +138,7 @@ Lâm Huyền Độ không nói gì.
 
 Cho tới khi một lần nữa bị kéo lên kiếm bay về, hắn vẫn giữ im lặng.
 
-Hắn vòng tay ôm eo Ân Vân Thương, vùi mặt vào lòng anh, ngửi mùi bạch đàn hương thoang thoảng ấy, lắng nghe tiếng tim mình đập dữ dội.
+Hắn vòng tay ôm eo Ân Vân Thương, vùi mặt vào lòng y, ngửi mùi bạch đàn hương thoang thoảng ấy, lắng nghe tiếng tim mình đập dữ dội.
 
 Hắn nhắm mắt lại, nuốt ngược toàn bộ xúc động muốn rơi lệ vào trong.
 
@@ -152,7 +152,7 @@ Hắn ôm chặt đại sư huynh, bay qua ngàn núi vạn sông.
 
 Lúc trở về Thanh Hư Phong, vầng trăng đã ngả về tây.
 
-Ân Vân Thương thu kiếm, đáp xuống vững vàng. Lâm Huyền Độ nhảy xuống từ phía sau anh, khoảnh khắc bàn chân chạm đất liền loạng choạng suýt khuỵu gối.
+Ân Vân Thương thu kiếm, đáp xuống vững vàng. Lâm Huyền Độ nhảy xuống từ phía sau y, khoảnh khắc bàn chân chạm đất liền loạng choạng suýt khuỵu gối.
 
 “Tiền đồ gớm.” Ân Vân Thương liếc nhìn hắn một cái, trong đôi mắt vàng kim mang theo vẻ ghét bỏ, “Ngự kiếm còn đứng không vững mà đòi học kiếm?”
 
@@ -160,11 +160,11 @@ Lâm Huyền Độ vịn vào gốc tùng bên cạnh, từ từ đứng thẳng
 
 Ân Vân Thương nhìn hắn một cái, hừ nhẹ, xoay người bước vào trong sân.
 
-Đi được vài bước, anh bỗng dừng lại.
+Đi được vài bước, y bỗng dừng lại.
 
 “Nhớ kỹ đấy, ngày mai tiếp tục, phải đến đúng giờ, không được để ta phải đợi.”
 
-Dứt lời, bóng lưng anh khuất sau cánh cổng sân.
+Dứt lời, bóng lưng y khuất sau cánh cổng sân.
 
 Lâm Huyền Độ đứng yên tại chỗ, ánh trăng phủ đầy hai vai.
 
@@ -194,7 +194,7 @@ Sắc mặt Ân Vân Thương nghiêm trọng hẳn lên.
 
 [Hệ thống kiểm tra thấy dao động cảm xúc của Lâm Huyền Độ là trạng thái đan xen giữa cảm động và nhẹ nhõm. Rơi lệ là phản ứng giải tỏa cảm xúc bình thường.]
 
-“Tôi biết.” Ân Vân Thương đáp, “Tôi chỉ nói cho ngươi một tiếng thế thôi. Đâu có bảo ngươi phân tích.”
+“Ta biết.” Ân Vân Thương đáp, “Ta chỉ nói cho ngươi một tiếng thế thôi. Đâu có bảo ngươi phân tích.”
 
 […… Rõ thưa ký chủ.]
 
@@ -202,7 +202,7 @@ Sắc mặt Ân Vân Thương nghiêm trọng hẳn lên.
 
 [Có.]
 
-“Ngày mai nhắc tôi bảo hắn mặc thêm áo vào. Tối nay tay hắn lạnh cứ như cục băng.”
+“Ngày mai nhắc ta bảo hắn mặc thêm áo vào. Tối nay tay hắn lạnh cứ như cục băng.”
 
 […… Ký chủ, tay Lâm Huyền Độ lạnh là do căng thẳng và sợ hãi, không phải do mặc ít áo.]
 
@@ -212,13 +212,13 @@ Sắc mặt Ân Vân Thương nghiêm trọng hẳn lên.
 
 Ân Vân Thương nằm trở lại giường, kéo chăn trùm qua đỉnh đầu, nhắm mắt lại trong bóng tối.
 
-Thế nhưng trong đầu vẫn không ngừng tua lại khung cảnh vừa nãy—— Lâm Huyền Độ ôm eo anh, trán tựa lên vai anh, nhịp tim đập nhanh tựa đánh trống trận.
+Thế nhưng trong đầu vẫn không ngừng tua lại khung cảnh vừa nãy—— Lâm Huyền Độ ôm eo y, trán tựa lên vai y, nhịp tim đập nhanh tựa đánh trống trận.
 
-Anh đã nghe thấy hết.
+Y đã nghe thấy hết.
 
 Tu sĩ Kim Đan kỳ, làm sao có thể không nghe thấy.
 
-Khóe môi anh trong bóng tối khẽ cong lên một thoáng, rồi lập tức mím thẳng lại.
+Khóe môi y trong bóng tối khẽ cong lên một thoáng, rồi lập tức mím thẳng lại.
 
 “…… Ồn chết đi được.”
 
@@ -228,7 +228,7 @@ Khóe môi anh trong bóng tối khẽ cong lên một thoáng, rồi lập tứ
 
 Ân Vân Thương vùi sâu mặt vào trong chăn.
 
-Qua một lát, anh bỗng nói thêm một câu rất khẽ.
+Qua một lát, y bỗng nói thêm một câu rất khẽ.
 
 “Thôi được, thấy hôm nay hắn đáng thương như vậy, cộng cho một điểm đi.”
 

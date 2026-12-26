@@ -2,9 +2,9 @@
 
 Có lẽ vì tối qua mải nghĩ kế hoạch thực hiện nhiệm vụ phản diện nên ngủ không ngon giấc, hôm nay tâm trạng Ân Vân Thương chẳng lấy gì làm vui.
 
-Chiều tà, anh ăn bánh đậu xanh do Lâm Huyền Độ làm, độ ngọt vừa phải, vị mịn màng tinh tế, lẽ ra phải thấy hài lòng mới đúng.
+Chiều tà, y ăn bánh đậu xanh do Lâm Huyền Độ làm, độ ngọt vừa phải, vị mịn màng tinh tế, lẽ ra phải thấy hài lòng mới đúng.
 
-Thế nhưng anh vẫn thấy bực bội trong người.
+Thế nhưng y vẫn thấy bực bội trong người.
 
 Mây nơi chân trời sà xuống rất thấp, nặng trĩu, tựa như một tảng bông xám ngấm sũng nước, ngột ngạt đến mức khiến người ta thở không thông.
 
@@ -18,25 +18,25 @@ Mây nơi chân trời sà xuống rất thấp, nặng trĩu, tựa như một 
 
 Ân Vân Thương không nói thêm gì nữa.
 
-Anh tựa bên khung cửa sổ, đôi đồng tử vàng kim dõi nhìn màn trời đằng xa đang dần tối sầm lại, ngón tay vô thức gõ nhẹ lên bậu cửa.
+Y tựa bên khung cửa sổ, đôi đồng tử vàng kim dõi nhìn màn trời đằng xa đang dần tối sầm lại, ngón tay vô thức gõ nhẹ lên bậu cửa.
 
 Cốc, cốc, cốc.
 
 Lại nữa rồi.
 
-Cứ hễ đến ngày mưa bão, anh lại thấy phiền muộn bứt rứt. Cũng chẳng phải khó chịu ở chỗ nào cụ thể, chỉ là toàn thân không yên ổn. Cảm giác cứ như có thứ gì đang bò lổm ngổm dưới lớp da, khiến người ta nổi hết cả da gà, vô cùng khó tả.
+Cứ hễ đến ngày mưa bão, y lại thấy phiền muộn bứt rứt. Cũng chẳng phải khó chịu ở chỗ nào cụ thể, chỉ là toàn thân không yên ổn. Cảm giác cứ như có thứ gì đang bò lổm ngổm dưới lớp da, khiến người ta nổi hết cả da gà, vô cùng khó tả.
 
-Thực ra Ân Vân Thương biết từ lâu, thiên phú của anh một phần bắt nguồn từ ngũ giác nhạy bén vượt xa người thường. Thứ này tuy giúp anh lĩnh ngộ quy luật tự nhiên của thế gian tốt hơn, nhưng đồng thời cũng khiến những tạp âm chốn phàm trần gây ảnh hưởng cực lớn lên anh.
+Thực ra Ân Vân Thương biết từ lâu, thiên phú của y một phần bắt nguồn từ ngũ giác nhạy bén vượt xa người thường. Thứ này tuy giúp y lĩnh ngộ quy luật tự nhiên của thế gian tốt hơn, nhưng đồng thời cũng khiến những tạp âm chốn phàm trần gây ảnh hưởng cực lớn lên y.
 
-Trước đây anh từng chê đám tạp dịch ồn ào, kỳ thực chưa chắc họ đã nói lớn tiếng thật. Chỉ là thính giác của Ân Vân Thương quá mức nhạy bén.
+Trước đây y từng chê đám tạp dịch ồn ào, kỳ thực chưa chắc họ đã nói lớn tiếng thật. Chỉ là thính giác của Ân Vân Thương quá mức nhạy bén.
 
-Lớn lên còn đỡ hơn một chút, hồi nhỏ anh gần như chỉ có thể ôm lấy thanh kiếm, dồn toàn bộ giác quan vào kiếm thì mới chợp mắt được, song điều đó cũng giúp anh lấy kiếm nhập đạo nhanh hơn người thường.
+Lớn lên còn đỡ hơn một chút, hồi nhỏ y gần như chỉ có thể ôm lấy thanh kiếm, dồn toàn bộ giác quan vào kiếm thì mới chợp mắt được, song điều đó cũng giúp y lấy kiếm nhập đạo nhanh hơn người thường.
 
-Nhưng anh vẫn đành bó tay mỗi khi trời đổ mưa, nước mưa vừa kích thích, đủ loại tin tức theo hơi nước ập tới ngập trời ngập đất, anh chẳng có cách nào xoa dịu nổi.
+Nhưng y vẫn đành bó tay mỗi khi trời đổ mưa, nước mưa vừa kích thích, đủ loại tin tức theo hơi nước ập tới ngập trời ngập đất, y chẳng có cách nào xoa dịu nổi.
 
 Ân Vân Thương từng thử uống thuốc, ngồi thiền, vận công, tất thảy đều vô dụng.
 
-Cuối cùng anh phát hiện, uống rượu là hữu hiệu nhất.
+Cuối cùng y phát hiện, uống rượu là hữu hiệu nhất.
 
 Linh tửu không ăn thua, phải rượu của phàm nhân mới có tác dụng. Đặc biệt là loại rượu nặng. Uống tới khi ngà ngà say, ý thức mơ hồ đi, những cảm giác phiền nhiễu kia cũng theo đó mà nhạt nhòa.
 
@@ -58,7 +58,7 @@ Cánh cửa bị đẩy ra, Lâm Huyền Độ bưng lư hương bước vào.
 
 Ân Vân Thương tựa lưng vào ghế, đôi mắt đào hoa khẽ nheo lại, liếc nhìn hắn một cái.
 
-“…Để đó đi.” Anh nói, giọng trầm hơn ngày thường đôi chút, âm cuối hơi mơ hồ.
+“…Để đó đi.” Y nói, giọng trầm hơn ngày thường đôi chút, âm cuối hơi mơ hồ.
 
 Lâm Huyền Độ bước tới trước lư hương, ngồi xổm xuống, động tác thuần thục mở nắp lư, dọn sạch tàn tro cũ, rồi lấy viên hương mới từ trong tay áo đặt vào.
 
@@ -78,7 +78,7 @@ Gương mặt tuấn tú cao quý kia dưới ánh đèn vàng vọt lộ vẻ h
 
 Lâm Huyền Độ chưa từng thấy Ân Vân Thương lộ ra bộ dạng này bao giờ.
 
-Đại sư huynh trước mặt hắn, vĩnh viễn giữ dáng vẻ cao cao tại thượng, hờ hững chẳng để tâm, lời thốt ra lúc nào cũng mang theo ba phần cay nghiệt, ba phần chê bai, bốn phần thái độ chủ nợ như thể cả thiên hạ đều thiếu tiền anh.
+Đại sư huynh trước mặt hắn, vĩnh viễn giữ dáng vẻ cao cao tại thượng, hờ hững chẳng để tâm, lời thốt ra lúc nào cũng mang theo ba phần cay nghiệt, ba phần chê bai, bốn phần thái độ chủ nợ như thể cả thiên hạ đều thiếu tiền y.
 
 Cho dù có phạt hắn, tư thái ấy cũng thong dong, tao nhã, tựa như đang ban ơn chứ chẳng phải trừng phạt.
 
@@ -116,17 +116,17 @@ Lâm Huyền Độ dừng bước.
 
 [Chưa. Lâm Huyền Độ vẫn đang đứng nguyên tại chỗ.]
 
-Ân Vân Thương im lặng giây lát. Đầu anh đau như búa bổ, hai bên thái dương giật thình thịch, cứ như có kẻ cầm vồ nện vào.
+Ân Vân Thương im lặng giây lát. Đầu y đau như búa bổ, hai bên thái dương giật thình thịch, cứ như có kẻ cầm vồ nện vào.
 
 Bên ngoài gió đã bắt đầu thổi, mưa vẫn chưa rơi, nhưng áp suất thấp đến mức khiến người ta nghẹt thở.
 
-Anh biết lúc này mình trông rất chật vật.
+Y biết lúc này mình trông rất chật vật.
 
-Nhưng anh không muốn để Lâm Huyền Độ đi.
+Nhưng y không muốn để Lâm Huyền Độ đi.
 
-Ý nghĩ này nói ra thật kỳ lạ. Nhưng hiện giờ ý thức của Ân Vân Thương có phần mơ hồ, anh cũng lười nghĩ ngợi xem tại sao lại thế.
+Ý nghĩ này nói ra thật kỳ lạ. Nhưng hiện giờ ý thức của Ân Vân Thương có phần mơ hồ, y cũng lười nghĩ ngợi xem tại sao lại thế.
 
-“Lâm Huyền Độ.” Anh cất tiếng, giọng khàn đặc chẳng giống giọng mình chút nào.
+“Lâm Huyền Độ.” Y cất tiếng, giọng khàn đặc chẳng giống giọng mình chút nào.
 
 “Có đệ tử.”
 
@@ -150,9 +150,9 @@ Lâm Huyền Độ ngây người.
 
 Ân Vân Thương ngắt lời hắn, trong giọng mang theo chút mất kiên nhẫn, nhưng nhiều hơn là một thứ cảm xúc mà Lâm Huyền Độ chưa từng nghe thấy bao giờ, “Ngươi…”
 
-Ân Vân Thương còn chưa kịp nói hết câu, một cơn đau đầu dữ dội hơn ập tới, cả người anh bất giác nghiêng hẳn về phía trước.
+Ân Vân Thương còn chưa kịp nói hết câu, một cơn đau đầu dữ dội hơn ập tới, cả người y bất giác nghiêng hẳn về phía trước.
 
-Lâm Huyền Độ theo phản xạ đưa tay đỡ lấy vai anh.
+Lâm Huyền Độ theo phản xạ đưa tay đỡ lấy vai y.
 
 Hai người đồng thời cứng đờ.
 
@@ -184,7 +184,7 @@ Lâm Huyền Độ: “…Đại sư huynh, như vậy không hợp quy củ.”
 
 “Trong viện của ta, ta chính là quy củ.” Giọng Ân Vân Thương đã hơi lè nhè, nhưng cái vẻ hùng hồn lý lẽ chẳng hề sụt giảm chút nào, “Ngồi xuống. Ta nói sao thì là vậy.”
 
-Cái giọng điệu đó, làm như Lâm Huyền Độ là gối ôm của anh không bằng.
+Cái giọng điệu đó, làm như Lâm Huyền Độ là gối ôm của y không bằng.
 
 Lâm Huyền Độ im lặng giây lát, rồi ngồi xuống.
 
@@ -220,7 +220,7 @@ Hắn giơ tay, đầu ngón tay đặt lên thái dương Ân Vân Thương, nh
 
 Da của Ân Vân Thương rất mát, cảm giác mịn màng đến mức khó tin. Đầu ngón tay Lâm Huyền Độ có thể cảm nhận được mạch máu bên dưới lớp da mỏng ấy đang giật lên từng nhịp thình thịch.
 
-Anh đang đau thật.
+Y đang đau thật.
 
 Động tác của Lâm Huyền Độ bất giác trở nên nhẹ nhàng và chậm rãi hơn.
 
@@ -232,7 +232,7 @@ Tay Lâm Huyền Độ khựng lại một nhịp.
 
 Đây là Ân Vân Thương.
 
-Cái kẻ tự xưng thiên thượng địa hạ duy ngã độc tôn, nhìn ai cũng chẳng thèm liếc mắt lấy một cái như thể cả thiên hạ đều mắc nợ anh ta, giờ đây đang gối đầu trên đùi hắn, nhắm mắt, nhíu mày, ư ử kêu đau.
+Cái kẻ tự xưng thiên thượng địa hạ duy ngã độc tôn, nhìn ai cũng chẳng thèm liếc mắt lấy một cái như thể cả thiên hạ đều mắc nợ y, giờ đây đang gối đầu trên đùi hắn, nhắm mắt, nhíu mày, ư ử kêu đau.
 
 Lâm Huyền Độ cảm thấy có lẽ mình đang nằm mơ.
 
@@ -244,7 +244,7 @@ Ngoài cửa sổ, mưa rốt cuộc cũng trút xuống. Ào ào xối xả, n�
 
 Ân Vân Thương theo bản năng rúc sâu hơn về phía lòng Lâm Huyền Độ.
 
-Mái tóc đen của anh trải rộng, chạm vào mát lạnh suôn mượt. Ngón tay Lâm Huyền Độ thỉnh thoảng lại chạm phải những sợi tóc ấy, xúc cảm đó khiến tim hắn khẽ rung lên một cái.
+Mái tóc đen của y trải rộng, chạm vào mát lạnh suôn mượt. Ngón tay Lâm Huyền Độ thỉnh thoảng lại chạm phải những sợi tóc ấy, xúc cảm đó khiến tim hắn khẽ rung lên một cái.
 
 Lâm Huyền Độ chẳng biết mình đang nghĩ gì nữa.
 
@@ -268,7 +268,7 @@ Hắn thầm mắng mình một câu không có tiền đồ.
 
 Ân Vân Thương trong khoảng lặng giữa cơn đau đầu bắt được tiếng thông báo này, mơ màng thầm “hửm?” một tiếng trong bụng.
 
-Tăng à? Anh đã làm gì đâu mà tăng? Anh chỉ đang đau đầu thôi mà.
+Tăng à? Y đã làm gì đâu mà tăng? Y chỉ đang đau đầu thôi mà.
 
 [Theo phân tích của hệ thống, Lâm Huyền Độ đã nảy sinh dao động tình cảm tích cực trước khía cạnh chân thật mà ký chủ bộc lộ trong trạng thái yếu ớt.]
 

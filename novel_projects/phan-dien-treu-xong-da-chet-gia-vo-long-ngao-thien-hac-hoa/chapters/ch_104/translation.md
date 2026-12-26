@@ -102,7 +102,7 @@ Mạc Vãn Nghiêu đứng bên ngoài cửa, trong lòng ôm một chồng thư
 
 Ân Vân Thương lật xem qua loa một lượt; trên bìa đám thủ tráp kia có ấn ký hoa văn chìm của Trường Sinh Điện, bên trong viết chi chít những ghi chép vận chuyển linh lực cùng số liệu giám sát long mạch. Tổng cộng có tới mười mấy quyển.
 
-“Đa tạ.” Anh cất gọn đồ đạc: “Hiếm khi mới ghé qua một chuyến, hay là ở lại dùng bữa cơm?”
+“Đa tạ.” Y cất gọn đồ đạc: “Hiếm khi mới ghé qua một chuyến, hay là ở lại dùng bữa cơm?”
 
 Mạc Vãn Nghiêu nghiêng đầu nhìn thoáng qua ánh đèn vàng ấm hắt ra từ bên trong cổng sân, xua xua tay, chẳng có ý nán lại lâu:
 
@@ -112,45 +112,45 @@ Nói xong mấy lời ấy, nàng liền rời đi.
 
 Đưa mắt tiễn công chúa đi khuất, Ân Vân Thương đóng kỹ cổng lớn, cúi đầu nhìn chồng sách nặng trĩu trong lòng một cái rồi bước vào trong nhà.
 
-Anh dùng đầu gối đẩy cánh cửa ra, bước qua bậu cửa——
+Y dùng đầu gối đẩy cánh cửa ra, bước qua bậu cửa——
 
 Trong phòng tối om.
 
-Anh nhớ rõ vừa nãy lúc bước ra cửa vẫn còn thắp đèn.
+Y nhớ rõ vừa nãy lúc bước ra cửa vẫn còn thắp đèn.
 
 Thế nhưng hiện tại cả gian phòng lại chìm trong một mảng tối tĩnh mịch, chỉ có ánh trăng lọt qua bức tường sân trải lên nền gạch một khoảnh sáng bạc nhạt.
 
 Bước chân Ân Vân Thương khựng lại một nhịp, các đốt ngón tay ôm chồng sách trước ngực khẽ siết chặt hơn đôi chút.
 
-Anh ngửi thấy một làn mùi thoang thoảng lúc có lúc không, tựa như mùi gỉ sắt hòa quyện với thứ gì đó lạnh lẽo hơn; dẫu rất nhạt, song đối với kẻ có ngũ quan nhạy bén như anh lại rõ ràng đến lạ thường.
+Y ngửi thấy một làn mùi thoang thoảng lúc có lúc không, tựa như mùi gỉ sắt hòa quyện với thứ gì đó lạnh lẽo hơn; dẫu rất nhạt, song đối với kẻ có ngũ quan nhạy bén như y lại rõ ràng đến lạ thường.
 
 Mùi máu tanh.
 
-Ngay giây tiếp theo, một bàn tay lạnh băng từ trong bóng tối vươn ra, áp sát lên eo bụng anh.
+Ngay giây tiếp theo, một bàn tay lạnh băng từ trong bóng tối vươn ra, áp sát lên eo bụng y.
 
-Bàn tay ấy giữ chặt lấy eo anh, đầu ngón tay lành lạnh, mang theo cảm giác khống chế chẳng cho phép vùng vẫy, kéo anh lùi về sau; thế là Ân Vân Thương liền rơi gọn vào một vòng ôm vương mùi máu tanh.
+Bàn tay ấy giữ chặt lấy eo y, đầu ngón tay lành lạnh, mang theo cảm giác khống chế chẳng cho phép vùng vẫy, kéo y lùi về sau; thế là Ân Vân Thương liền rơi gọn vào một vòng ôm vương mùi máu tanh.
 
-Rồi giọng nói quen thuộc sát bên vành tai anh u ám vang lên, hơi thở phả dọc bên cổ, mang theo một tia lạnh lẽo ẩm ướt.
+Rồi giọng nói quen thuộc sát bên vành tai y u ám vang lên, hơi thở phả dọc bên cổ, mang theo một tia lạnh lẽo ẩm ướt.
 
 “Sư huynh thật đúng là lẳng lơ trăng hoa.”
 
-Lâm Huyền Độ vùi mặt vào hõm cổ anh, giọng nói rầu rĩ trầm đục, mang theo ngữ điệu kìm nén cơn giận: “Mới mấy ngày không gặp, đã không chịu nổi cô đơn mà vội đi tìm mối mới rồi sao?”
+Lâm Huyền Độ vùi mặt vào hõm cổ y, giọng nói rầu rĩ trầm đục, mang theo ngữ điệu kìm nén cơn giận: “Mới mấy ngày không gặp, đã không chịu nổi cô đơn mà vội đi tìm mối mới rồi sao?”
 
 Ân Vân Thương không lên tiếng ngay.
 
-Anh rũ mắt nhìn bàn tay của Lâm Huyền Độ, trong lòng thoáng qua một thoáng ngơ ngác.
+Y rũ mắt nhìn bàn tay của Lâm Huyền Độ, trong lòng thoáng qua một thoáng ngơ ngác.
 
-Anh rõ ràng đã giải thích chuyện này trong tin truyền, từng câu từng chữ viết rành mạch rõ ràng, ngay cả thân phận của Mạc Vãn Nghiêu lẫn chuyện trong cung yến đều kể hết cả ra.
+Y rõ ràng đã giải thích chuyện này trong tin truyền, từng câu từng chữ viết rành mạch rõ ràng, ngay cả thân phận của Mạc Vãn Nghiêu lẫn chuyện trong cung yến đều kể hết cả ra.
 
 Vậy tại sao bây giờ hắn vẫn bày ra bộ dạng không buông tha này; chuyện vốn dĩ trong sạch này rốt cuộc có gì đáng để bận tâm chứ?
 
 Lâm Huyền Độ làm vậy là có ý gì.
 
-Song anh còn chưa kịp nghĩ sâu thêm, đầu ngón tay Lâm Huyền Độ đã men thẳng lên phía trên.
+Song y còn chưa kịp nghĩ sâu thêm, đầu ngón tay Lâm Huyền Độ đã men thẳng lên phía trên.
 
-Lòng bàn tay lạnh buốt áp lên vị trí tim anh, cách một lớp vải ấn chặt ngay chỗ trái tim đang đập, tựa hồ muốn xuyên qua lớp da thịt cùng xương sườn để chạm tới thứ gì đó sâu thẳm hơn.
+Lòng bàn tay lạnh buốt áp lên vị trí tim y, cách một lớp vải ấn chặt ngay chỗ trái tim đang đập, tựa hồ muốn xuyên qua lớp da thịt cùng xương sườn để chạm tới thứ gì đó sâu thẳm hơn.
 
-Chóp mũi hắn cọ nhẹ qua làn da ấm nóng bên cổ anh, hơi thở dồn dập mà nóng rực, dường như đã kìm nén tới cực hạn, chẳng rõ là tiếng thở dài hay tiếng nức nở mà khẽ ưm lên một tiếng.
+Chóp mũi hắn cọ nhẹ qua làn da ấm nóng bên cổ y, hơi thở dồn dập mà nóng rực, dường như đã kìm nén tới cực hạn, chẳng rõ là tiếng thở dài hay tiếng nức nở mà khẽ ưm lên một tiếng.
 
 “Trên đường đệ tới đây, đầu đường cuối ngõ đều đang chúc công chúa và phò mã bách niên giai lão.”
 
@@ -164,17 +164,17 @@ Chẳng lẽ trong mắt hắn, mình chính là loại người thấy mới n�
 
 Huống chi bản thân mình còn từng truyền tin cho đối phương, bảo hắn chớ nghĩ ngợi lung tung. Nhận được mà không hồi âm thì thôi đi, giờ bày ra phản ứng này lại là có ý gì.
 
-Lẽ nào thực sự chẳng tin anh tới mức ấy.
+Lẽ nào thực sự chẳng tin y tới mức ấy.
 
 Ân Vân Thương không kìm được nảy ra chút phỏng đoán ấy, ngay sau đó bất giác nhíu mày lại, trong lòng mơ hồ dâng lên chút cảm giác bất bình khó chịu.
 
-……Bao nhiêu ngày chẳng gặp, chạy xa tít tắp như vậy mới quay về. Vừa chạm mặt đã bày ra bộ dáng như thể muốn tra khảo thẩm vấn anh. Nửa câu âu yếm dịu dàng cũng chẳng thèm nói.
+……Bao nhiêu ngày chẳng gặp, chạy xa tít tắp như vậy mới quay về. Vừa chạm mặt đã bày ra bộ dáng như thể muốn tra khảo thẩm vấn y. Nửa câu âu yếm dịu dàng cũng chẳng thèm nói.
 
 Thế này tính là cái gì chứ.
 
 Ân Vân Thương sa sầm nét mặt, chẳng nhúc nhích cũng chẳng mở lời, cứ mặc kệ cho Lâm Huyền Độ hành động, tính xem tên này tiếp theo rốt cuộc còn có thể thốt ra những lời khốn nạn thế nào nữa.
 
-Kể ra cũng thật khéo, đây thực chất là một màn hiểu lầm mười phân vẹn mười; trạm truyền tin bên phía Tây Cương kia sớm đã đổ sập trước khi tin truyền của anh kịp tới tay Lâm Huyền Độ, mà Lâm Huyền Độ lại rời đi sớm, chẳng kịp đợi toàn bộ thư từ được dọn dẹp thu hồi ra ngoài.
+Kể ra cũng thật khéo, đây thực chất là một màn hiểu lầm mười phân vẹn mười; trạm truyền tin bên phía Tây Cương kia sớm đã đổ sập trước khi tin truyền của y kịp tới tay Lâm Huyền Độ, mà Lâm Huyền Độ lại rời đi sớm, chẳng kịp đợi toàn bộ thư từ được dọn dẹp thu hồi ra ngoài.
 
 Lâm Huyền Độ không hề hay biết sự tồn tại của những bức tin truyền ấy, còn Ân Vân Thương cũng chẳng rõ thư của mình căn bản chưa từng được gửi tới nơi.
 

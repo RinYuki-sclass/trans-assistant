@@ -20,17 +20,17 @@ Bóng dáng trắng muốt như ánh trăng kia đã không còn ở đó.
 
 Lâm Huyền Độ cụp mắt, độ cong nơi khóe môi nhạt đi đôi chút, nhưng rất nhanh lại bị tiếng ồn ào xung quanh nhấn chìm.
 
-Ân Vân Thương một mình bước đi trong đường hầm ngoại vi Kiếm Trủng, tiếng bước chân vang vọng trên vách đá trống trải. Anh đi không nhanh, tựa như đang suy nghĩ tâm sự gì đó.
+Ân Vân Thương một mình bước đi trong đường hầm ngoại vi Kiếm Trủng, tiếng bước chân vang vọng trên vách đá trống trải. Y đi không nhanh, tựa như đang suy nghĩ tâm sự gì đó.
 
 “Hệ thống.”
 
-Anh lên tiếng.
+Y lên tiếng.
 
 [Có mặt.]
 
-“Cái huyễn cảnh kia rốt cuộc là sao?” Giọng anh trầm hơn bình thường một chút, nghe hơi chột dạ: “Theo lời ngươi nói, nó được tạo nên từ chấp niệm của Lâm Huyền Độ. Vậy tại sao lại dùng cách đó……”
+“Cái huyễn cảnh kia rốt cuộc là sao?” Giọng y trầm hơn bình thường một chút, nghe hơi chột dạ: “Theo lời ngươi nói, nó được tạo nên từ chấp niệm của Lâm Huyền Độ. Vậy tại sao lại dùng cách đó……”
 
-Nói đến đây, anh có phần khó mở miệng mà đưa tay che mặt: “Kéo tôi vào trong?”
+Nói đến đây, y có phần khó mở miệng mà đưa tay che mặt: “Kéo ta vào trong?”
 
 [Trong thiết lập nguyên tác, phía sau cánh cửa đá Vạn Kiếm Quy Tông ở sâu trong Kiếm Trủng Bắc Vực ẩn giấu một tòa huyễn trận thượng cổ, chuyên dùng để khảo nghiệm tâm tính của người cầm kiếm.]
 
@@ -50,31 +50,31 @@ Hệ thống khựng lại một nhịp.
 
 Ân Vân Thương: “……”
 
-Anh vùi sâu mặt vào lòng bàn tay, giọng rầu rĩ: “Vậy ý ngươi là tôi đã làm chuyện thừa thãi?”
+Y vùi sâu mặt vào lòng bàn tay, giọng rầu rĩ: “Vậy ý ngươi là ta đã làm chuyện thừa thãi?”
 
 [Hoàn toàn ngược lại. Hành động của ký chủ khiến Lâm Huyền Độ thoát khỏi huyễn cảnh sớm hơn vài ngày, đồng thời mức tăng tu vi không hề bị tổn hại do huyễn cảnh phản phệ. Xét từ góc độ nhiệm vụ, đây là kết quả tối ưu nhất.]
 
 Ân Vân Thương ngẩng mặt khỏi lòng bàn tay, vẻ mặt phức tạp.
 
-Anh im lặng hồi lâu, dường như chợt nhớ ra chuyện gì, giọng điệu trở nên hơi do dự: “Hệ thống.”
+Y im lặng hồi lâu, dường như chợt nhớ ra chuyện gì, giọng điệu trở nên hơi do dự: “Hệ thống.”
 
 [Có mặt.]
 
-“Nhiệm vụ phản diện cuối cùng kia…… bao giờ tôi phải thực hiện?”
+“Nhiệm vụ phản diện cuối cùng kia…… bao giờ ta phải thực hiện?”
 
 [Trong dòng thời gian nguyên tác, chưởng môn dự kiến sẽ xuất quan sau ba tháng nữa. Khi ấy hôn ước giữa ký chủ và Liễu Thanh Âm sẽ chính thức có hiệu lực, thân phận vị hôn thê này sẽ không còn hiệu lực nữa.]
 
 [Do đó, ký chủ bắt buộc phải hoàn thành tình tiết phản diện cốt lõi trong nguyên tác trước khi thành thân với Liễu Thanh Âm——đâm thương Lâm Huyền Độ rồi đẩy hắn xuống vách núi, nhằm kích hoạt nút thắt cốt truyện hắn nhận được truyền thừa thượng cổ.]
 
-Ân Vân Thương tựa lưng vào vách đá nơi cửa vào Kiếm Trủng, rũ mắt xuống, ánh sáng và bóng tối đan xen chập chờn trên gương mặt anh, khiến người ta không nhìn rõ biểu cảm.
+Ân Vân Thương tựa lưng vào vách đá nơi cửa vào Kiếm Trủng, rũ mắt xuống, ánh sáng và bóng tối đan xen chập chờn trên gương mặt y, khiến người ta không nhìn rõ biểu cảm.
 
-“Biết rồi.” Anh nói.
+“Biết rồi.” Y nói.
 
-Anh không nói thêm, nhấc bước đi ra khỏi Kiếm Trủng.
+Y không nói thêm, nhấc bước đi ra khỏi Kiếm Trủng.
 
-Bên ngoài trời đã sáng rõ, cơn gió Bắc Vực thổi tạt vào mặt, vén một lọn tóc mai lòa xòa của anh ra sau tai.
+Bên ngoài trời đã sáng rõ, cơn gió Bắc Vực thổi tạt vào mặt, vén một lọn tóc mai lòa xòa của y ra sau tai.
 
-Anh nheo mắt nhìn đường chân trời phía xa, đoạn sải bước hướng về phía doanh trại.
+Y nheo mắt nhìn đường chân trời phía xa, đoạn sải bước hướng về phía doanh trại.
 
 Những chuyện tiếp theo hệt như một sân khấu được đo ni đóng giày riêng cho Lâm Huyền Độ.
 
@@ -124,11 +124,11 @@ Trần Tam xách thanh kiếm sứt của mình chém ngã một con, thở hổ
 
 Lâm Huyền Độ không để tâm tới những lời kinh thán của bọn họ.
 
-Ánh mắt hắn xuyên qua màn lông vũ đẫm máu và những đôi cánh đứt lìa bay rợp trời, dừng lại trên bóng dáng trắng muốt như ánh trăng kia. Ân Vân Thương căn bản không hề ra tay. Anh ôm Vô Ngung đứng cạnh một gốc cây khô, tư thế lười nhác, tựa như đang xem kịch giữa trận hỗn chiến này.
+Ánh mắt hắn xuyên qua màn lông vũ đẫm máu và những đôi cánh đứt lìa bay rợp trời, dừng lại trên bóng dáng trắng muốt như ánh trăng kia. Ân Vân Thương căn bản không hề ra tay. Y ôm Vô Ngung đứng cạnh một gốc cây khô, tư thế lười nhác, tựa như đang xem kịch giữa trận hỗn chiến này.
 
-Rõ ràng anh chỉ cần hơi động tay một chút là có thể quét sạch cả đàn yêu cầm này.
+Rõ ràng y chỉ cần hơi động tay một chút là có thể quét sạch cả đàn yêu cầm này.
 
-Nhưng anh lại không làm.
+Nhưng y lại không làm.
 
 Tâm niệm Lâm Huyền Độ xoay chuyển nhanh như chớp, động tác trên tay vẫn không dừng lại. Hắn chém rụng thêm hai con yêu cầm nữa, thân hình chợt xoay chuyển, đáp xuống trước mặt hai đệ tử tán tu đang bị vây công, hắc kiếm chắn ngang, chém đứt tận gốc chiếc vuốt nhọn đang vồ tới tên tán tu. Đệ tử tán tu kia còn chưa hết bàng hoàng nhìn hắn một cái, vừa định mở lời cảm tạ thì Lâm Huyền Độ đã xoay người rời đi.
 
@@ -140,7 +140,7 @@ Hắn xoay người, ánh mắt xuyên qua đám đông, rơi thẳng lên gươ
 
 Ân Vân Thương tựa vào gốc cây khô, chạm phải ánh nhìn của hắn liền nhướng mày.
 
-Sau đó anh khẽ cong khóe miệng, buông một câu: “Cũng tạm.”
+Sau đó y khẽ cong khóe miệng, buông một câu: “Cũng tạm.”
 
 Chỉ vỏn vẹn hai chữ.
 
@@ -178,25 +178,25 @@ Hắn ngẩng đầu lên, động tác trên tay cũng dừng hẳn.
 
 Lâm Huyền Độ đứng dậy vừa định hành lễ, Ân Vân Thương đã xua tay, giọng điệu tùy ý như thể chỉ tiện miệng nhắc tới: “Miễn lễ.”
 
-Anh đưa phong thư trong tay cho Lâm Huyền Độ, cằm hơi hất lên: “Tông môn vừa giao xuống một nhiệm vụ. Một thị trấn ở phía bắc bị yêu thú quấy nhiễu, mấy đệ tử đi hai tháng trước tới giờ vẫn chưa thấy về, các trưởng lão nghi ngờ đã xảy ra chuyện. Cần người đi điều tra.”
+Y đưa phong thư trong tay cho Lâm Huyền Độ, cằm hơi hất lên: “Tông môn vừa giao xuống một nhiệm vụ. Một thị trấn ở phía bắc bị yêu thú quấy nhiễu, mấy đệ tử đi hai tháng trước tới giờ vẫn chưa thấy về, các trưởng lão nghi ngờ đã xảy ra chuyện. Cần người đi điều tra.”
 
-Lâm Huyền Độ nhận lấy phong thư liếc qua một lượt, lại ngước mắt nhìn anh.
+Lâm Huyền Độ nhận lấy phong thư liếc qua một lượt, lại ngước mắt nhìn y.
 
 Ân Vân Thương đứng trước mặt hắn, rũ mắt xuống, ngón tay khẽ gõ lên vỏ kiếm bên hông, làm ra vẻ tùy ý hỏi hắn.
 
 “Ngươi có đi không?”
 
-Lâm Huyền Độ thấy anh rũ mắt không nhìn về phía mình bèn cúi đầu xuống, giấu đi nụ cười không kìm nén nổi.
+Lâm Huyền Độ thấy y rũ mắt không nhìn về phía mình bèn cúi đầu xuống, giấu đi nụ cười không kìm nén nổi.
 
 “Đi.” Hắn đáp: “Đại sư huynh đi đâu, đệ tử theo đó.”
 
 Ân Vân Thương quay mặt đi, ừ một tiếng rồi xoay người bỏ đi.
 
-Đi được hai bước anh chợt dừng lại, không quay đầu, giọng nói mơ hồ bay tới: “Sáng mai giờ Mão, cổng lớn tông môn.”
+Đi được hai bước y chợt dừng lại, không quay đầu, giọng nói mơ hồ bay tới: “Sáng mai giờ Mão, cổng lớn tông môn.”
 
-Nói đoạn anh sải bước đi nhanh, bóng lưng trong ánh chiều tà trông có phần vội vã.
+Nói đoạn y sải bước đi nhanh, bóng lưng trong ánh chiều tà trông có phần vội vã.
 
-Lâm Huyền Độ đứng yên tại chỗ, đưa mắt tiễn bóng dáng anh khuất dần nơi cuối con đường nhỏ trên Linh Ẩn Phong.
+Lâm Huyền Độ đứng yên tại chỗ, đưa mắt tiễn bóng dáng y khuất dần nơi cuối con đường nhỏ trên Linh Ẩn Phong.
 
 Sau đó hắn cúi đầu nhìn cuộn thư trong tay, nơi khóe mắt phượng thoáng hiện một tia ý cười rất nhạt.
 

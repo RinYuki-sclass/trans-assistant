@@ -142,7 +142,7 @@ Phản ứng đầu tiên của Lâm Huyền Độ khi ấy là: hỏng bét.
 
 Trong tình báo hắn thu thập được, Ân Vân Thương là kiểu đại sư huynh cao cao tại thượng, mắt mọc trên đỉnh đầu, chẳng thèm liếc mắt nhìn đệ tử tạp dịch lấy một cái.
 
-Một người kiêu ngạo như thế, làm sao có thể coi một tên tạp dịch là đối thủ cạnh tranh của mình? Làm sao có thể cảm thấy một con kiến nhỏ bé như hắn đủ sức uy hiếp anh?
+Một người kiêu ngạo như thế, làm sao có thể coi một tên tạp dịch là đối thủ cạnh tranh của mình? Làm sao có thể cảm thấy một con kiến nhỏ bé như hắn đủ sức uy hiếp y?
 
 Ân Vân Thương không đời nào làm chuyện tự hạ thấp thân phận như vậy.
 
@@ -206,7 +206,7 @@ Sỉ nhục hắn? Nhưng Ân Vân Thương chưa từng mắng hắn một câu
 
 Hoặc giả đối phương đã cố nghĩ cách nói cho khó nghe, nhưng lọt vào tai hắn lại thật sự chẳng đau chẳng ngứa.
 
-Cái kiểu đó của anh nhiều lắm cũng chỉ tính là hay nói móc, so với đám quản sự bên ngoài động tí là đánh mắng đệ tử, quả thực ôn hòa chẳng khác nào bị một con vật nhỏ dùng răng sữa gặm nhẹ một cái.
+Cái kiểu đó của y nhiều lắm cũng chỉ tính là hay nói móc, so với đám quản sự bên ngoài động tí là đánh mắng đệ tử, quả thực ôn hòa chẳng khác nào bị một con vật nhỏ dùng răng sữa gặm nhẹ một cái.
 
 Hành hạ hắn? Nhưng đãi ngộ tạp dịch ở Thanh Hư Phong lại là tốt nhất toàn Thái Diễn Tông. Ăn uống, chỗ ở, tiền tháng, thứ nào cũng hơn ngoại môn không biết bao nhiêu lần.
 
@@ -220,13 +220,13 @@ Lâm Huyền Độ nghĩ mãi không thông.
 
 Đơn giản đến mức chẳng giống một đại sư huynh, chẳng giống một đệ tử thế gia, cũng chẳng giống một người tương lai sẽ kế thừa đại nghiệp.
 
-Anh cứ như một đứa trẻ chỉ quan tâm đến kiếm.
+Y cứ như một đứa trẻ chỉ quan tâm đến kiếm.
 
 À, còn quan tâm y phục của mình mặc có đẹp không, nước trà có nóng không, cơm nấu có hợp khẩu vị không.
 
 Điều này rất tốt.
 
-Thuận tiện cho Lâm Huyền Độ tiếp tục lợi dụng anh.
+Thuận tiện cho Lâm Huyền Độ tiếp tục lợi dụng y.
 
 Nhưng ngoài sự lợi dụng ra, dường như còn nảy sinh thêm một chút gì đó khác.
 

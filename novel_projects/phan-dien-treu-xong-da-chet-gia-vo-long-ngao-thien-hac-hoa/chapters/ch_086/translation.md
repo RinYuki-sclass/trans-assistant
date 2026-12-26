@@ -16,7 +16,7 @@ Tần Diệp nhớ không rõ lắm, chỉ biết thân thủ của gã khá c�
 
 Bát trà trong tay Tần Diệp suýt chút nữa bưng không vững: “……Cái gì cơ?”
 
-“Em gái nhà tôi năm nay mười tám, mặt mũi xinh xắn lắm, giọng hát cũng hay. Biết vắt sữa biết dệt nỉ, cưỡi ngựa còn nhanh hơn cả tôi. Giờ nó cũng đang ở bên này, khi nào ngài rảnh, có bằng lòng sang gặp mặt một chuyến không?”
+“Em gái nhà ta năm nay mười tám, mặt mũi xinh xắn lắm, giọng hát cũng hay. Biết vắt sữa biết dệt nỉ, cưỡi ngựa còn nhanh hơn cả ta. Giờ nó cũng đang ở bên này, khi nào ngài rảnh, có bằng lòng sang gặp mặt một chuyến không?”
 
 Tần Diệp hơi lúng búng: “A Mộc Nhĩ huynh đệ, chúng ta mới quen nhau thôi mà……”
 
@@ -24,7 +24,7 @@ Mới gặp mặt đã định bắt mình đi xem mắt em gái gã sao?
 
 Kỳ quặc quá thể đấy chứ?
 
-“Thế thì làm sao?” A Mộc Nhĩ ra vẻ hiển nhiên, “Cha tôi với mẹ tôi gặp mặt lần đầu tiên đã định luôn chuyện hôn sự rồi. Người Hán các ngài đúng là quá lề mề.”
+“Thế thì làm sao?” A Mộc Nhĩ ra vẻ hiển nhiên, “Cha ta với mẹ ta gặp mặt lần đầu tiên đã định luôn chuyện hôn sự rồi. Người Hán các ngài đúng là quá lề mề.”
 
 Tần Diệp cảm thấy bản thân thực sự tồn tại một bức tường văn hóa dày cộm với đám người chẳng rõ lai lịch này, đành thẳng thừng từ chối khô khốc:
 

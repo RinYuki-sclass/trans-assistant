@@ -6,9 +6,9 @@
 
 Quản gia đưa sợi dây tới trước mặt Ân Vân Thương.
 
-Anh cúi đầu nhìn Đằng Hoàng, Đằng Hoàng đang hớn hở thè lưỡi, đuôi vẫy tít mù, vẫn chưa hay biết chuyện gì sắp xảy ra.
+Y cúi đầu nhìn Đằng Hoàng, Đằng Hoàng đang hớn hở thè lưỡi, đuôi vẫy tít mù, vẫn chưa hay biết chuyện gì sắp xảy ra.
 
-Anh rụt tay lại như bị điện giật, kiên quyết không chịu nhận dây.
+Y rụt tay lại như bị điện giật, kiên quyết không chịu nhận dây.
 
 Gia chủ thấy vậy bèn nhíu mày, đoạn đứng dậy bước tới trước mặt Đằng Hoàng, ngồi xổm xuống, đưa tay ra.
 
@@ -22,13 +22,13 @@ Sau đó gia chủ bóp chặt lấy cổ nó.
 
 Ân Vân Thương đứng chôn chân tại chỗ, trơ mắt nhìn Đằng Hoàng vùng vẫy trong tay gia chủ, nhìn đôi mắt nó từ sáng ngời chuyển sang tối sầm, nhìn chiếc đuôi nó từ vẫy mạnh trở nên bất động.
 
-Anh chỉ cảm thấy trời đất quay cuồng, dạ dày cuộn trào từng đợt.
+Y chỉ cảm thấy trời đất quay cuồng, dạ dày cuộn trào từng đợt.
 
-Anh muốn xông lên, muốn đẩy ông ta ra, muốn ôm Đằng Hoàng chạy trốn thật xa, trốn đến một nơi trên thế gian này mà không một ai có thể làm tổn thương bọn họ nữa——
+Y muốn xông lên, muốn đẩy ông ta ra, muốn ôm Đằng Hoàng chạy trốn thật xa, trốn đến một nơi trên thế gian này mà không một ai có thể làm tổn thương bọn họ nữa——
 
-Thế nhưng hai chân anh cứ như bị đóng đinh xuống sàn, nửa bước cũng không nhúc nhích nổi.
+Thế nhưng hai chân y cứ như bị đóng đinh xuống sàn, nửa bước cũng không nhúc nhích nổi.
 
-Ở Ân gia, điều duy nhất anh có thể làm chính là phục tùng.
+Ở Ân gia, điều duy nhất y có thể làm chính là phục tùng.
 
 Đằng Hoàng dần dần không còn cử động.
 
@@ -40,11 +40,11 @@ Sau đó ông ta nhìn về phía Ân Vân Thương, ánh mắt hiền hòa tự
 
 Ân Vân Thương không nói lời nào.
 
-Anh cúi đầu, nhìn thi thể của Đằng Hoàng. Nó nằm sõng soài trên mặt đất, bất động, chậm rãi mất đi hơi ấm.
+Y cúi đầu, nhìn thi thể của Đằng Hoàng. Nó nằm sõng soài trên mặt đất, bất động, chậm rãi mất đi hơi ấm.
 
-Anh chợt nhớ tới ngày đầu tiên gặp Đằng Hoàng. Khi ấy anh đang kiễng chân, hy vọng nhìn thêm được vài lần bóng dáng chiếc phi thuyền của mẹ khuất xa. Đằng Hoàng không biết từ đâu chạy ra, mới hai tháng tuổi, tròn vo mũm mĩm, đứng còn chưa vững đã lảo đảo chạy tới bên chân anh, cất tiếng kêu khe khẽ.
+Y chợt nhớ tới ngày đầu tiên gặp Đằng Hoàng. Khi ấy y đang kiễng chân, hy vọng nhìn thêm được vài lần bóng dáng chiếc phi thuyền của mẹ khuất xa. Đằng Hoàng không biết từ đâu chạy ra, mới hai tháng tuổi, tròn vo mũm mĩm, đứng còn chưa vững đã lảo đảo chạy tới bên chân y, cất tiếng kêu khe khẽ.
 
-Anh ngồi xổm xuống, xoa đầu nó, nó liền lăn ra nằm ngửa trên đất, phơi cái bụng tròn, vẫy đuôi rối rít.
+Y ngồi xổm xuống, xoa đầu nó, nó liền lăn ra nằm ngửa trên đất, phơi cái bụng tròn, vẫy đuôi rối rít.
 
 Chó ngốc.
 
@@ -52,49 +52,49 @@ Có đau lắm không?
 
 Ân Vân Thương ngồi xuống, vươn tay khẽ vuốt đầu nó, chỉ là lần này chẳng còn nhận lại tiếng đáp nào nữa.
 
-Anh cẩn thận bế Đằng Hoàng đã tắt thở lên, chú chó nhỏ chỉ bằng một nắm con nằm gọn trong lòng, rõ ràng ôm lên đầy đặn là thế mà lại khiến lồng ngực anh trống hoác một mảng lớn.
+Y cẩn thận bế Đằng Hoàng đã tắt thở lên, chú chó nhỏ chỉ bằng một nắm con nằm gọn trong lòng, rõ ràng ôm lên đầy đặn là thế mà lại khiến lồng ngực y trống hoác một mảng lớn.
 
 Xin lỗi.
 
-Anh thầm nghĩ.
+Y thầm nghĩ.
 
-Kỳ thực anh rất hèn nhát. Giá như anh có thể dũng cảm thêm một chút, giá như anh có thể mạnh mẽ thêm một chút. Giá như……
+Kỳ thực y rất hèn nhát. Giá như y có thể dũng cảm thêm một chút, giá như y có thể mạnh mẽ thêm một chút. Giá như……
 
 Nhưng một vạn chữ “giá như” cũng chẳng đổi lại được một mạng sống.
 
-Ngày hôm đó, anh ôm Đằng Hoàng trở về chỗ ở của mình, bắt đầu bế quan.
+Ngày hôm đó, y ôm Đằng Hoàng trở về chỗ ở của mình, bắt đầu bế quan.
 
 Một năm sau, Ân Vân Thương xuất quan.
 
-Từ đó trở đi, cái tên chín tuổi lấy kiếm nhập đạo của anh vang danh khắp thiên hạ.
+Từ đó trở đi, cái tên chín tuổi lấy kiếm nhập đạo của y vang danh khắp thiên hạ.
 
-Mười tuổi, anh đánh bại toàn bộ người đồng trang lứa trong Ân gia. Không còn ai là đối thủ của anh. Anh bắt đầu khiêu chiến những kẻ lớn tuổi hơn. Vẫn bất bại không một trận thua.
+Mười tuổi, y đánh bại toàn bộ người đồng trang lứa trong Ân gia. Không còn ai là đối thủ của y. Y bắt đầu khiêu chiến những kẻ lớn tuổi hơn. Vẫn bất bại không một trận thua.
 
-Mười ba tuổi, anh đứng giữa diễn võ trường Ân gia, nắm chặt thanh kiếm, lạnh lùng quét mắt qua tất cả mọi người có mặt.
+Mười ba tuổi, y đứng giữa diễn võ trường Ân gia, nắm chặt thanh kiếm, lạnh lùng quét mắt qua tất cả mọi người có mặt.
 
 Không một ai dám bước lên đài.
 
-Nhưng anh vẫn chưa dừng lại.
+Nhưng y vẫn chưa dừng lại.
 
-Năm mười bốn tuổi, anh khiêu chiến gia chủ Ân gia.
+Năm mười bốn tuổi, y khiêu chiến gia chủ Ân gia.
 
-Dù nói thế nào thì đó thực sự cũng chỉ là một buổi sáng hết sức bình thường, anh bước vào thư phòng gia chủ, đoạn rút kiếm ra, nói: “Ta muốn đấu với ông.”
+Dù nói thế nào thì đó thực sự cũng chỉ là một buổi sáng hết sức bình thường, y bước vào thư phòng gia chủ, đoạn rút kiếm ra, nói: “Ta muốn đấu với ông.”
 
-Gia chủ nhìn anh, trầm mặc giây lát rồi bật cười.
+Gia chủ nhìn y, trầm mặc giây lát rồi bật cười.
 
 “Được.”
 
 Trận chiến ấy đánh đến kinh thiên động địa.
 
-Gia chủ không hề nhường nhịn anh, chỉ là Ân Vân Thương thực sự liều cả mạng sống, nên mới giành phần thắng.
+Gia chủ không hề nhường nhịn y, chỉ là Ân Vân Thương thực sự liều cả mạng sống, nên mới giành phần thắng.
 
-Anh bị thương rất nặng, tay trái gãy xương, gãy ba chiếc xương sườn, chân phải bị kiếm ý rạch một vết sâu thấy tận xương. Nhưng anh không ngã xuống. Mỗi lần bị đánh gục, anh lại bò dậy. Mỗi lần bò dậy, kiếm của anh lại nhanh hơn, tàn nhẫn hơn và liều mạng hơn lần trước.
+Y bị thương rất nặng, tay trái gãy xương, gãy ba chiếc xương sườn, chân phải bị kiếm ý rạch một vết sâu thấy tận xương. Nhưng y không ngã xuống. Mỗi lần bị đánh gục, y lại bò dậy. Mỗi lần bò dậy, kiếm của y lại nhanh hơn, tàn nhẫn hơn và liều mạng hơn lần trước.
 
 Thứ mà kiếm cần chính là khí thế tiến lên không lùi bước như thế.
 
-Vậy nên cuối cùng, mũi kiếm của anh dừng lại cách cổ họng gia chủ ba tấc.
+Vậy nên cuối cùng, mũi kiếm của y dừng lại cách cổ họng gia chủ ba tấc.
 
-Gia chủ nhìn anh, trong ánh mắt có kinh ngạc, có tán thưởng, và còn có một tia…… sợ hãi.
+Gia chủ nhìn y, trong ánh mắt có kinh ngạc, có tán thưởng, và còn có một tia…… sợ hãi.
 
 “Con thắng rồi.” Gia chủ nói.
 
@@ -108,41 +108,41 @@ Giọng điệu Ân Vân Thương bình tĩnh.
 
 Ân Vân Thương thu kiếm về, không thèm nhìn biểu cảm của gia chủ, rời khỏi thư phòng.
 
-Hôm đó anh thu dọn hành lý của mình, phát hiện suốt mấy năm qua thứ bản thân sở hữu chẳng qua chỉ có vài bộ y phục thay đổi cùng thanh Vô Ngung. Anh không từ biệt bất kỳ ai, bởi vì anh biết nơi này chẳng có lấy một người đáng để anh thật lòng kết giao.
+Hôm đó y thu dọn hành lý của mình, phát hiện suốt mấy năm qua thứ bản thân sở hữu chẳng qua chỉ có vài bộ y phục thay đổi cùng thanh Vô Ngung. Y không từ biệt bất kỳ ai, bởi vì y biết nơi này chẳng có lấy một người đáng để y thật lòng kết giao.
 
-Anh một mình bước ra khỏi cổng lớn Ân gia, không hề ngoái đầu.
+Y một mình bước ra khỏi cổng lớn Ân gia, không hề ngoái đầu.
 
-Tới cửa lớn, anh khựng bước một chút. Gió thổi qua, mang theo hương hoa từ sau núi. Anh chợt nhớ dáng vẻ Đằng Hoàng lăn lộn trong bụi hoa, bộ lông vàng rực dính đầy cánh hoa, chạy tới cọ cọ vào đầu gối anh.
+Tới cửa lớn, y khựng bước một chút. Gió thổi qua, mang theo hương hoa từ sau núi. Y chợt nhớ dáng vẻ Đằng Hoàng lăn lộn trong bụi hoa, bộ lông vàng rực dính đầy cánh hoa, chạy tới cọ cọ vào đầu gối y.
 
 Ân Vân Thương thoáng ngẩn người trong chốc lát.
 
-Sau đó anh siết chặt thanh Vô Ngung treo bên hông, tiếp tục sải bước về phía trước.
+Sau đó y siết chặt thanh Vô Ngung treo bên hông, tiếp tục sải bước về phía trước.
 
-Anh tìm tới Thái Diễn Tông.
+Y tìm tới Thái Diễn Tông.
 
 Từ ấy về sau không bao giờ quay về Ân gia thêm một lần nào nữa.
 
 Thoát khỏi dòng hồi ức, Ân Vân Thương phát hiện đã qua ngần ấy năm, bản thân vậy mà vẫn khó lòng buông bỏ.
 
-Anh bảo với Lâm Huyền Độ rằng hận thù chẳng ích gì, kiếm chỉ nhận đạo. Ít nhiều cũng là lời đúc kết từ chính trải nghiệm thực tế của anh.
+Y bảo với Lâm Huyền Độ rằng hận thù chẳng ích gì, kiếm chỉ nhận đạo. Ít nhiều cũng là lời đúc kết từ chính trải nghiệm thực tế của y.
 
-Vậy nên anh làm sao có thể thích Lâm Huyền Độ.
+Vậy nên y làm sao có thể thích Lâm Huyền Độ.
 
 Sao có thể chứ.
 
 Đối phương là vị tiên quân tương lai tất sẽ quân lâm thiên hạ, là nam chính một khi gặp gió mưa ắt hóa thành rồng, là Long Ngạo Thiên thiên tư trác tuyệt, tung hoành vô địch.
 
-Vẫn là kẻ sắp giết chết anh nữa.
+Vẫn là kẻ sắp giết chết y nữa.
 
 Ân Vân Thương làm sao có thể nảy sinh thứ tình cảm khác với Lâm Huyền Độ.
 
 Cùng lắm chẳng qua chỉ là nhìn thấy bóng dáng bản thân năm xưa thông qua hắn.
 
-Anh chỉ nhìn thấy Lâm Huyền Độ mà bất giác nhớ tới sự cô độc bất lực của chính mình thuở trước. Anh cảm thấy con đường gian khổ như thế không thể để ai phải bước lại thêm một lần. Anh không chịu nổi cảnh một người ngay trước mắt mình lại dẫm lên vết xe đổ nỗi đau của chính anh.
+Y chỉ nhìn thấy Lâm Huyền Độ mà bất giác nhớ tới sự cô độc bất lực của chính mình thuở trước. Y cảm thấy con đường gian khổ như thế không thể để ai phải bước lại thêm một lần. Y không chịu nổi cảnh một người ngay trước mắt mình lại dẫm lên vết xe đổ nỗi đau của chính y.
 
-Ân Vân Thương vẫn luôn đinh ninh rằng, Lâm Huyền Độ chẳng qua chỉ là đối tượng bù đắp cho tuổi thơ của anh. Việc anh bồi dưỡng hắn, dạy dỗ hắn chỉ là đang vá víu cho chính mình năm xưa.
+Ân Vân Thương vẫn luôn đinh ninh rằng, Lâm Huyền Độ chẳng qua chỉ là đối tượng bù đắp cho tuổi thơ của y. Việc y bồi dưỡng hắn, dạy dỗ hắn chỉ là đang vá víu cho chính mình năm xưa.
 
-Anh tin sái cổ vào lý lẽ đó của bản thân.
+Y tin sái cổ vào lý lẽ đó của bản thân.
 
 Chút lòng thương hại nảy sinh khi trông thấy chú chó nhỏ ven đường, làm sao có thể là thích được chứ.
 
@@ -152,7 +152,7 @@ Chút lòng thương hại nảy sinh khi trông thấy chú chó nhỏ ven đư
 
 “Nhưng ta hoàn toàn không thích hắn.”
 
-Trong thần sắc anh mang theo một sự kiên định và nghiêm túc gần như cố ý, cứ thế nhìn Liễu Thanh Âm, song lại cố tình né tránh ánh nhìn giao nhau sâu hơn.
+Trong thần sắc y mang theo một sự kiên định và nghiêm túc gần như cố ý, cứ thế nhìn Liễu Thanh Âm, song lại cố tình né tránh ánh nhìn giao nhau sâu hơn.
 
 “Thậm chí so với hắn, ta còn thích ngươi hơn một chút.”
 
@@ -168,7 +168,7 @@ Biểu cảm của Liễu Thanh Âm trở nên vô cùng đặc sắc.
 
 Ân Vân Thương không hề nghe hiểu.
 
-Nhưng điều đó chẳng hề cản trở anh hạ lệnh tiễn khách, tống cổ Liễu Thanh Âm đi.
+Nhưng điều đó chẳng hề cản trở y hạ lệnh tiễn khách, tống cổ Liễu Thanh Âm đi.
 
 Ngay khoảnh khắc cánh cửa mở ra, Ân Vân Thương nhìn thấy bóng dáng Lâm Huyền Độ đang đứng đằng xa ngoài hành lang.
 
@@ -180,8 +180,8 @@ Chừng mực hắn nắm bắt cực kỳ chuẩn xác, chẳng bới ra đư�
 
 …… Nhưng thế thì đã sao?
 
-Những lời anh nói đều là suy nghĩ thật lòng của anh chứ bộ, phải không?
+Những lời y nói đều là suy nghĩ thật lòng của y chứ bộ, phải không?
 
-Anh tuyệt đối không thích Lâm Huyền Độ.
+Y tuyệt đối không thích Lâm Huyền Độ.
 
 Cũng tuyệt đối không thể nào thích.

@@ -10,11 +10,11 @@ Thiên Đạo rốt cuộc vẫn là Thiên Đạo, đâu dễ bị giết chế
 
 Dẫu bên phía An Già đã định vị được Thiên Đạo cho bọn họ, muốn thí thiên vẫn là chuyện phải dốc toàn lực mới mong thành công.
 
-Ân Vân Thương bị phản phệ chấn đến mức ho ra một ngụm máu, trong lòng đang tính toán hiệu lực tế kiếm còn cầm cự được bao lâu. Anh vừa định dồn thêm sức thì một bàn tay lạnh lẽo bỗng nắm chặt lấy cổ tay mình.
+Ân Vân Thương bị phản phệ chấn đến mức ho ra một ngụm máu, trong lòng đang tính toán hiệu lực tế kiếm còn cầm cự được bao lâu. Y vừa định dồn thêm sức thì một bàn tay lạnh lẽo bỗng nắm chặt lấy cổ tay mình.
 
 Là Lâm Huyền Độ đã thoát khỏi trói buộc.
 
-Đối phương chăm chú nhìn đường nét nơi chân mày khóe mắt anh, trong ánh mắt mang theo vẻ phức tạp như thể xa cách đã lâu mới được trùng phùng.
+Đối phương chăm chú nhìn đường nét nơi chân mày khóe mắt y, trong ánh mắt mang theo vẻ phức tạp như thể xa cách đã lâu mới được trùng phùng.
 
 Tâm thần Ân Vân Thương chấn động mạnh.
 
@@ -26,7 +26,7 @@ Lâm Huyền Độ e là đã nhớ lại những ký ức liên quan đến cá
 
 “Ngoan nào, buông tay đi.”
 
-Trong mắt anh ánh lên vẻ dịu dàng khó tả.
+Trong mắt y ánh lên vẻ dịu dàng khó tả.
 
 “Sư huynh sẽ giải quyết hết mọi chuyện.”
 
@@ -36,9 +36,9 @@ Lâm Huyền Độ chẳng những không buông, ngược lại còn siết ch�
 
 Ân Vân Thương rủ mắt nhìn bàn tay của Lâm Huyền Độ, thoáng chốc chẳng biết phải đáp lại thế nào.
 
-Dường như anh vẫn luôn đẩy hắn ra rất nhiều lần.
+Dường như y vẫn luôn đẩy hắn ra rất nhiều lần.
 
-Nên lần này… anh cũng không nỡ nữa.
+Nên lần này… y cũng không nỡ nữa.
 
 Sự giáng lâm thực sự của ý chí Ngũ Thánh khiến bầu không khí xung quanh biến đổi dữ dội. Đó rõ ràng là cơn cuồng nộ trước lúc lâm chung, cảm giác áp bức rợn người từ trên trời đổ ập xuống.
 
@@ -68,9 +68,9 @@ Sư huynh không bị thương nặng, nhưng không biết từ lúc nào bị 
 
 Ân Vân Thương giơ tay quẹt đại một cái, nhưng lại cảm nhận được một luồng nóng rát truyền lên từ lòng bàn tay.
 
-Anh cúi đầu nhìn xuống, đó là trận pháp mà Niệm Niệm để lại trong lòng bàn tay anh khi anh tìm gặp cô bé trước lúc tới Ma Uyên.
+Y cúi đầu nhìn xuống, đó là trận pháp mà Niệm Niệm để lại trong lòng bàn tay y khi y tìm gặp cô bé trước lúc tới Ma Uyên.
 
-Lúc này vì dính máu của anh, nét mực trong lòng bàn tay lại hiện rõ, mơ hồ tỏa ra một thứ khí thế cổ xưa.
+Lúc này vì dính máu của y, nét mực trong lòng bàn tay lại hiện rõ, mơ hồ tỏa ra một thứ khí thế cổ xưa.
 
 Lâm Huyền Độ cũng có cùng cảm giác. Hắn cúi đầu nhìn xuống mu bàn tay mình, trận pháp từng cứu hắn một mạng giờ đây cũng đang nổi lên.
 
@@ -78,7 +78,7 @@ Hai người nhìn nhau, đều nhận ra có lẽ trận pháp này mới là c
 
 Hệ thống trong đầu Lâm Huyền Độ bỗng vang lên một tiếng lớn.
 
-Có lẽ vì trước khi tan biến, tâm ma đã dồn toàn bộ sức mạnh vào cơ thể Ân Vân Thương, nên lúc này anh cũng nghe thấy nó — hệ thống được nặn ra từ ký ức nhiều đời luân hồi của Lâm Huyền Độ — đang phát thông báo bằng giọng điện tử.
+Có lẽ vì trước khi tan biến, tâm ma đã dồn toàn bộ sức mạnh vào cơ thể Ân Vân Thương, nên lúc này y cũng nghe thấy nó — hệ thống được nặn ra từ ký ức nhiều đời luân hồi của Lâm Huyền Độ — đang phát thông báo bằng giọng điện tử.
 
 [Ting — Phát hiện tiến độ nhiệm vụ chính tuyến “Sống sót” cập nhật.]
 
@@ -134,7 +134,7 @@ Lâm Huyền Độ khàn giọng nói.
 
 “Nếu chúng ta khiến chúng đạt được một sự cân bằng tương sinh tương khắc, chẳng phải vẫn còn cơ hội hay sao?”
 
-Ân Vân Thương lặng lẽ nhìn hắn, tựa như chỉ cần hắn nói ra bất cứ điều gì, anh cũng sẽ làm theo. Tin tưởng hắn đến thế. Nắm chặt tay hắn không chút dao động đến thế.
+Ân Vân Thương lặng lẽ nhìn hắn, tựa như chỉ cần hắn nói ra bất cứ điều gì, y cũng sẽ làm theo. Tin tưởng hắn đến thế. Nắm chặt tay hắn không chút dao động đến thế.
 
 “Huynh hiến tế. Sau khi đệ giết xong Thiên Đạo, đệ sẽ lấy lõi Thiên Đạo để hiến tế, áp dụng Càn Khôn Đại Trận lên Túc Mệnh Kính…” Giọng hắn ngập tràn sự điên cuồng vô tận, “Tạo ra một dòng thời gian mà huynh có thể sống.”
 
@@ -148,6 +148,6 @@ Lâm Huyền Độ khàn giọng nói.
 
 Câu trả lời của Lâm Huyền Độ không hề có lấy nửa phần do dự: “Đệ sẽ chết cùng huynh. Sư huynh, huynh đi đâu đệ theo đó. Xa huynh, đệ không sống nổi đâu, thật đấy.”
 
-Ân Vân Thương mỉm cười, anh nâng gương mặt Lâm Huyền Độ lên, dịu dàng hôn lên nốt ruồi lệ nơi đuôi mắt hắn.
+Ân Vân Thương mỉm cười, y nâng gương mặt Lâm Huyền Độ lên, dịu dàng hôn lên nốt ruồi lệ nơi đuôi mắt hắn.
 
 “Được.”

@@ -1,6 +1,6 @@
 # Chương 61: Câu Dẫn Chồng Người……
 
-Tuy Lâm Huyền Độ đã mở khóa xích, nhưng vẫn bám sát phía sau anh nửa bước chân, không rời nửa tấc.
+Tuy Lâm Huyền Độ đã mở khóa xích, nhưng vẫn bám sát phía sau y nửa bước chân, không rời nửa tấc.
 
 Từ khách điếm tới y quán của Hứa Phục Linh, dọc đường ngay cả gã bán kẹo hồ lô ven phố nhìn Ân Vân Thương thêm một cái, hắn cũng phải lặng lẽ nghiêng người che chắn.
 
@@ -8,7 +8,7 @@ Từ khách điếm tới y quán của Hứa Phục Linh, dọc đường ngay 
 
 Lúc đẩy cánh cửa gỗ dẫn vào hậu viện y quán, Vân Niệm Niệm đang ngồi trên chiếc ghế đẩu nhỏ dưới mái hiên, tay ôm một chiếc bát sứ xanh, Hứa Phục Linh ngồi xổm bên cạnh cầm thìa nhỏ đút từng muỗng thuốc cho cô bé uống.
 
-Niệm Niệm trông thấy Ân Vân Thương, đến bát thuốc cũng chẳng thèm, nhét thẳng vào lòng Hứa Phục Linh rồi lon ton chạy ù tới, nhào vào lòng anh.
+Niệm Niệm trông thấy Ân Vân Thương, đến bát thuốc cũng chẳng thèm, nhét thẳng vào lòng Hứa Phục Linh rồi lon ton chạy ù tới, nhào vào lòng y.
 
 Cô bé ngẩng khuôn mặt nhỏ nhắn lên, đôi mắt đen láy ầng ậng nước: “Cha! Cha đi đâu vậy! Niệm Niệm nhớ cha lắm!”
 
@@ -16,11 +16,11 @@ Cô bé ngẩng khuôn mặt nhỏ nhắn lên, đôi mắt đen láy ầng ận
 
 Niệm Niệm bĩu môi: “Vẫn còn nửa bát ạ.”
 
-Hứa Phục Linh bước tới, tay bưng chiếc bát sứ xanh kia, khẽ cười với anh một tiếng, ánh mắt vượt qua đầu vai anh rơi lên người Lâm Huyền Độ, mang theo vẻ thấu hiểu kiểu “ta biết ngay sẽ thế này mà”.
+Hứa Phục Linh bước tới, tay bưng chiếc bát sứ xanh kia, khẽ cười với y một tiếng, ánh mắt vượt qua đầu vai y rơi lên người Lâm Huyền Độ, mang theo vẻ thấu hiểu kiểu “ta biết ngay sẽ thế này mà”.
 
 Ân Vân Thương đón lấy bát thuốc, trao đổi ánh mắt với nàng, quả nhiên nhìn thấy ý trêu chọc nhàn nhạt nơi đáy mắt nàng.
 
-Cô nương này đúng là thích xem náo nhiệt của anh.
+Cô nương này đúng là thích xem náo nhiệt của y.
 
 Ân Vân Thương nhún vai.
 
@@ -28,19 +28,19 @@ Hứa Phục Linh đánh giá hai người một lượt nhưng không nói gì,
 
 Niệm Niệm có lẽ thực sự bị lần chia cách này dọa sợ, cứ lẽo đẽo bám theo sau lưng Ân Vân Thương như một cái đuôi nhỏ.
 
-Anh dứt khoát khom lưng bế bổng cô bé lên đặt trong vòng tay, ước lượng thử một chút, cảm thấy nhẹ đi đôi phần, trong lòng bất giác thấy hơi xót xa.
+Y dứt khoát khom lưng bế bổng cô bé lên đặt trong vòng tay, ước lượng thử một chút, cảm thấy nhẹ đi đôi phần, trong lòng bất giác thấy hơi xót xa.
 
-Anh nhìn con gái, giọng điệu dịu xuống hẳn: “Niệm Niệm có ngoan không?”
+Y nhìn con gái, giọng điệu dịu xuống hẳn: “Niệm Niệm có ngoan không?”
 
-“Ngoan ạ!” Niệm Niệm gật đầu lia lịa, đôi tay nhỏ vòng qua cổ Ân Vân Thương, vùi mặt vào hõm vai anh cọ cọ, sau đó chợt nghiêng đầu, trông thấy Lâm Huyền Độ đang đứng cách đó mấy bước.
+“Ngoan ạ!” Niệm Niệm gật đầu lia lịa, đôi tay nhỏ vòng qua cổ Ân Vân Thương, vùi mặt vào hõm vai y cọ cọ, sau đó chợt nghiêng đầu, trông thấy Lâm Huyền Độ đang đứng cách đó mấy bước.
 
 Cô bé chớp chớp mắt, nghiêng đầu quan sát hắn vài giây, rồi nhíu mày, ghé sát bên tai Ân Vân Thương hạ thấp giọng hỏi: “Cha ơi, lại là ca ca hung dữ kia ạ.”
 
 Ân Vân Thương nhướn mày.
 
-Anh suýt chút nữa quên mất chuyện này.
+Y suýt chút nữa quên mất chuyện này.
 
-Anh nghiêng đầu liếc Lâm Huyền Độ một cái, đối phương đang cúi đầu ngắm khóm cúc dại nở rộ nơi góc sân, chẳng biết đang nghĩ ngợi gì.
+Y nghiêng đầu liếc Lâm Huyền Độ một cái, đối phương đang cúi đầu ngắm khóm cúc dại nở rộ nơi góc sân, chẳng biết đang nghĩ ngợi gì.
 
 Giọng Niệm Niệm tuy đã hạ thấp, nhưng đối với một vị kiếm tu Hóa Thần kỳ mà nói, chẳng khác nào hét thẳng ra giữa thanh thiên bạch nhật.
 
@@ -48,7 +48,7 @@ Lâm Huyền Độ hiển nhiên đã nghe thấy, song hắn không nhìn sang,
 
 Ân Vân Thương bế con gái đi về nhà, lúc ngang qua bên cạnh Lâm Huyền Độ bèn tiện miệng buông một câu: “Theo ta về, bên ngoài lạnh.”
 
-Lâm Huyền Độ lúc này mới dời sự chú ý, ngoan ngoãn đi theo sau lưng anh về nhà.
+Lâm Huyền Độ lúc này mới dời sự chú ý, ngoan ngoãn đi theo sau lưng y về nhà.
 
 Bước vào tiểu viện, lập tức có một cảm giác tĩnh lặng như cách một thế hệ.
 
@@ -74,9 +74,9 @@ Một lát sau, Lâm Huyền Độ đặt chén trà xuống, như thể đã h�
 
 “Sư huynh,” hắn mở lời, giọng trầm xuống vài phần so với ban nãy, “huynh và Niệm Niệm…… không phải như lời huynh nói với đệ chứ?”
 
-Ân Vân Thương đang cúi đầu lau vụn bánh bên khóe miệng cho Niệm Niệm, nghe vậy động tác trên tay khựng lại. Anh đưa tay bịt tai Niệm Niệm trước, rồi mới nghiêng đầu nhìn Lâm Huyền Độ.
+Ân Vân Thương đang cúi đầu lau vụn bánh bên khóe miệng cho Niệm Niệm, nghe vậy động tác trên tay khựng lại. Y đưa tay bịt tai Niệm Niệm trước, rồi mới nghiêng đầu nhìn Lâm Huyền Độ.
 
-Trong ánh mắt anh mang theo một tia bất ngờ, nhưng không né tránh.
+Trong ánh mắt y mang theo một tia bất ngờ, nhưng không né tránh.
 
 “Vào trong phòng nói, đừng để trẻ con nghe thấy.”
 
@@ -96,9 +96,9 @@ Hắn ngẩng đầu lên, trong đôi mắt phượng kia mang theo chút dò x
 
 Ân Vân Thương bật cười.
 
-“Con bé là ta nhặt về.” Anh thẳng thắn thừa nhận, “Ba năm trước nhặt được bên vệ đường núi ở biên giới Nam Quốc. Lúc ấy con bé bị người ta vứt trong bụi cỏ, toàn thân tím tái vì rét, ta trông thấy không đành lòng nên mang về.”
+“Con bé là ta nhặt về.” Y thẳng thắn thừa nhận, “Ba năm trước nhặt được bên vệ đường núi ở biên giới Nam Quốc. Lúc ấy con bé bị người ta vứt trong bụi cỏ, toàn thân tím tái vì rét, ta trông thấy không đành lòng nên mang về.”
 
-Anh liếc nhìn Niệm Niệm ở bên ngoài, cô bé vẫn đang ngồi trên ghế đẩu nhỏ gặm kẹo râu rồng, khuôn mặt tròn xoe dính đầy bụi đường, trong đôi mắt đen sáng ngập tràn nét ngây thơ vô tội và non nớt.
+Y liếc nhìn Niệm Niệm ở bên ngoài, cô bé vẫn đang ngồi trên ghế đẩu nhỏ gặm kẹo râu rồng, khuôn mặt tròn xoe dính đầy bụi đường, trong đôi mắt đen sáng ngập tràn nét ngây thơ vô tội và non nớt.
 
 Đáng yêu biết bao.
 
@@ -122,7 +122,7 @@ Thế nhưng thần thái lúc hắn hỏi câu này lại giống hệt thiếu
 
 Ý niệm trêu chọc trong lòng Ân Vân Thương bỗng dưng trỗi dậy.
 
-Anh quay đầu nhìn Lâm Huyền Độ, khóe môi mang theo độ cong như cười như không, chậm rãi mở miệng.
+Y quay đầu nhìn Lâm Huyền Độ, khóe môi mang theo độ cong như cười như không, chậm rãi mở miệng.
 
 “Nếu là thật thì sao?”
 
@@ -138,25 +138,25 @@ Trong đôi mắt phượng ấy cuộn trào một thứ gì đó tối tăm, t
 
 Ân Vân Thương khẽ nhướng mày.
 
-Lâm Huyền Độ bước lên một bước, dừng lại ở khoảng cách chưa đầy một thước, giơ tay chống lên mép bàn bên cạnh anh, nửa vây anh vào giữa bản thân và chiếc bàn.
+Lâm Huyền Độ bước lên một bước, dừng lại ở khoảng cách chưa đầy một thước, giơ tay chống lên mép bàn bên cạnh y, nửa vây y vào giữa bản thân và chiếc bàn.
 
 Hắn cụp mắt, giọng càng ép thấp hơn, gần như kề sát vành tai Ân Vân Thương mà nói.
 
 “Dù sao đời này của huynh, cũng chẳng thể nào ở bên ai khác nữa.”
 
-Hơi thở ấm nóng phả qua vành tai, anh nghiêng đầu, nhìn gương mặt nghiêng ngay sát gang tấc của Lâm Huyền Độ, kẻ kia rũ hàng mi khẽ run, rõ ràng vừa nói ra lời bá đạo như vậy, vành tai lại đỏ bừng như sắp nhỏ máu.
+Hơi thở ấm nóng phả qua vành tai, y nghiêng đầu, nhìn gương mặt nghiêng ngay sát gang tấc của Lâm Huyền Độ, kẻ kia rũ hàng mi khẽ run, rõ ràng vừa nói ra lời bá đạo như vậy, vành tai lại đỏ bừng như sắp nhỏ máu.
 
 Ân Vân Thương không nhịn được, bật cười một tiếng.
 
-Tiếng cười rất nhẹ, mang theo chút nuông chiều bất đắc dĩ. Anh giơ tay bóp lấy cằm Lâm Huyền Độ, xoay thẳng mặt hắn lại, bắt hắn nhìn thẳng vào mình.
+Tiếng cười rất nhẹ, mang theo chút nuông chiều bất đắc dĩ. Y giơ tay bóp lấy cằm Lâm Huyền Độ, xoay thẳng mặt hắn lại, bắt hắn nhìn thẳng vào mình.
 
 “Mấy chiêu này ngươi học từ đâu ra đấy?” Ân Vân Thương thấy buồn cười, nhìn hắn, “Bình thường đọc bao nhiêu thoại bản thế?”
 
-Lâm Huyền Độ bị anh bóp cằm cũng chẳng giãy giụa, cứ thế ngoan ngoãn ngẩng mặt nhìn anh: “Đệ đọc bao nhiêu thoại bản không quan trọng. Sư huynh vẫn chưa trả lời đệ, thê tử rốt cuộc có phải thật không.”
+Lâm Huyền Độ bị y bóp cằm cũng chẳng giãy giụa, cứ thế ngoan ngoãn ngẩng mặt nhìn y: “Đệ đọc bao nhiêu thoại bản không quan trọng. Sư huynh vẫn chưa trả lời đệ, thê tử rốt cuộc có phải thật không.”
 
 Ân Vân Thương nhìn bộ dạng đáng thương hề hề này của hắn, chút tâm tư trêu chọc trong lòng cuối cùng cũng tan đi quá nửa.
 
-Anh buông tay, thở dài một tiếng.
+Y buông tay, thở dài một tiếng.
 
 “Giả.”
 
@@ -168,7 +168,7 @@ Trong giọng Lâm Huyền Độ mang theo niềm vui sướng không giấu n�
 
 “Vậy nên ta không thích người khác.” Ân Vân Thương ngắt lời hắn, giọng điệu hơi cứng nhắc, tựa như đang nhổ thứ gì nóng bỏng tay ra khỏi miệng, “Ngươi bớt hỏi mấy chuyện vớ vẩn này đi.”
 
-Lâm Huyền Độ xích lại gần một bước, gần như kề sát bả vai anh, trong giọng nói mang theo chút thăm dò cẩn trọng: “Vậy sư huynh, huynh có thích đệ không?”
+Lâm Huyền Độ xích lại gần một bước, gần như kề sát bả vai y, trong giọng nói mang theo chút thăm dò cẩn trọng: “Vậy sư huynh, huynh có thích đệ không?”
 
 Ân Vân Thương quay đầu nhìn hắn một cái.
 
@@ -192,7 +192,7 @@ Một tràng tiếng bước chân lộp bộp từ bên ngoài vọng vào, Ni�
 
 Động tác ấy gọn gàng dứt khoát, mang theo phản ứng bản năng sau khi làm chuyện mờ ám bị bắt quả tang.
 
-Lâm Huyền Độ không kịp đề phòng, bị anh đẩy lùi liền hai bước về sau, lưng đập trúng khung cửa phía sau phát ra một tiếng trầm đục.
+Lâm Huyền Độ không kịp đề phòng, bị y đẩy lùi liền hai bước về sau, lưng đập trúng khung cửa phía sau phát ra một tiếng trầm đục.
 
 Hắn đứng ngây ngốc tại chỗ, đôi mắt phượng trợn tròn hơn đôi chút, nhìn cảnh cha con tình thâm trước mặt, cảm thấy bản thân thực sự giống hệt tên đạo tặc hái hoa chuyên đi câu dẫn chồng người đàng hoàng.
 

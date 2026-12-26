@@ -46,11 +46,11 @@ Lâm Huyền Độ im lặng một thoáng.
 
 “Lỗi cái gì mà lỗi.” Ân Vân Thương khẽ hừ một tiếng, “Ta có bảo không cho ngươi nghe đâu.”
 
-Lâm Huyền Độ nghiêng đầu liếc nhìn anh.
+Lâm Huyền Độ nghiêng đầu liếc nhìn y.
 
-Ân Vân Thương lúc nào cũng ăn mặc tùy ý, sắp ra ngoài cũng chẳng thèm chỉnh lại, cổ áo vẫn giữ nguyên dáng vẻ hơi phanh ra như thế, để lộ một mảng xương quai xanh mịn màng trắng ngần. Gió thổi tới, hất bay mấy lọn tóc đen xõa trên vai anh.
+Ân Vân Thương lúc nào cũng ăn mặc tùy ý, sắp ra ngoài cũng chẳng thèm chỉnh lại, cổ áo vẫn giữ nguyên dáng vẻ hơi phanh ra như thế, để lộ một mảng xương quai xanh mịn màng trắng ngần. Gió thổi tới, hất bay mấy lọn tóc đen xõa trên vai y.
 
-Anh đang nhìn về nơi xa, đồng tử vàng kim phản chiếu ánh trời, chẳng nhìn ra cảm xúc gì.
+Y đang nhìn về nơi xa, đồng tử vàng kim phản chiếu ánh trời, chẳng nhìn ra cảm xúc gì.
 
 Lâm Huyền Độ thu hồi ánh mắt, tiếp tục nhìn trời.
 
@@ -96,17 +96,17 @@ Giọng nói không lớn, nhưng rất vững vàng.
 
 Ân Vân Thương nhìn hắn một lát, đáy đồng tử vàng kim thoáng qua một tia hài lòng.
 
-Sau đó anh xoay người, bước về phía trước hai bước rồi lại dừng chân.
+Sau đó y xoay người, bước về phía trước hai bước rồi lại dừng chân.
 
-“Nếu ngươi đã muốn đi,” anh ngoái đầu lại, khóe môi khẽ nhếch lên rất nhạt, giọng điệu vẫn mang cái ngữ điệu bất cần đời ấy nhưng âm cuối khẽ vút lên, “vậy ta dạy ngươi.”
+“Nếu ngươi đã muốn đi,” y ngoái đầu lại, khóe môi khẽ nhếch lên rất nhạt, giọng điệu vẫn mang cái ngữ điệu bất cần đời ấy nhưng âm cuối khẽ vút lên, “vậy ta dạy ngươi.”
 
 Gió thổi tới, cuốn theo vài cánh hoa trên cây lê rơi xuống khoảng không giữa hai người.
 
 Lâm Huyền Độ nhìn Ân Vân Thương, đồng tử không kìm được mà co rút lại.
 
-Đại sư huynh đứng dưới tán cây lê, ánh nắng xuyên qua cành lá rọi lên đầu vai anh, lúc sáng lúc tối.
+Đại sư huynh đứng dưới tán cây lê, ánh nắng xuyên qua cành lá rọi lên đầu vai y, lúc sáng lúc tối.
 
-Chiếc áo gấm màu xanh lam của anh khẽ bay trong gió, đai ngọc ngang hông thắt nên một vòng eo thanh mảnh mà thẳng tắp.
+Chiếc áo gấm màu xanh lam của y khẽ bay trong gió, đai ngọc ngang hông thắt nên một vòng eo thanh mảnh mà thẳng tắp.
 
 Tiên tư ngọc dung, ngoảnh nhìn rực rỡ, giữa hàng mày khóe mắt diễm lệ ngậm một nụ cười nhàn nhạt, cứ thế ngắm nhìn hắn.
 
@@ -124,7 +124,7 @@ Hắn rũ mắt xuống, đè nén thứ cảm xúc không nên có kia vào nơ
 
 Ân Vân Thương đủng đỉnh bước vào trong nhà.
 
-Sắp đi tới cửa, anh bỗng không quay đầu lại mà ném xuống một câu dành cho Lâm Huyền Độ:
+Sắp đi tới cửa, y bỗng không quay đầu lại mà ném xuống một câu dành cho Lâm Huyền Độ:
 
 “Nửa đêm ngày mai, bãi luyện kiếm hậu viện. Đừng đến muộn.”
 
@@ -138,7 +138,7 @@ Rồi hắn cúi đầu nhìn bàn tay mình.
 
 Trên ngón tay vẫn còn lưu lại mùi hương thanh ngọt của nước vải.
 
-Hắn nhớ tới lúc nãy khi Ân Vân Thương cúi đầu cắn lấy quả vải, hơi ấm khi bờ môi anh chạm vào đầu ngón tay hắn. Hơi ấm ấy rất khẽ, khẽ tựa cánh hoa rơi xuống mặt nước, nhưng chẳng hiểu sao đến bây giờ hắn vẫn còn cảm nhận được.
+Hắn nhớ tới lúc nãy khi Ân Vân Thương cúi đầu cắn lấy quả vải, hơi ấm khi bờ môi y chạm vào đầu ngón tay hắn. Hơi ấm ấy rất khẽ, khẽ tựa cánh hoa rơi xuống mặt nước, nhưng chẳng hiểu sao đến bây giờ hắn vẫn còn cảm nhận được.
 
 Lâm Huyền Độ thu tay vào tay áo, rũ hàng mi xuống.
 
@@ -170,7 +170,7 @@ Ngày mai còn phải học kiếm.
 
 [Có mặt.]
 
-“Ánh mắt hắn nhìn tôi vừa nãy,” giọng Ân Vân Thương rất thấp, thấp đến mức gần như không nghe rõ, “không được bình thường cho lắm.”
+“Ánh mắt hắn nhìn ta vừa nãy,” giọng Ân Vân Thương rất thấp, thấp đến mức gần như không nghe rõ, “không được bình thường cho lắm.”
 
 […… Ký chủ muốn nói là không bình thường theo kiểu nào?]
 
@@ -202,7 +202,7 @@ Ngày mai còn phải học kiếm.
 
 Ân Vân Thương nghĩ ngợi một chút.
 
-“Không. Độ hảo cảm của tôi dành cho hắn là số không tròn trĩnh.”
+“Không. Độ hảo cảm của ta dành cho hắn là số không tròn trĩnh.”
 
 […… Vâng. Hệ thống đã ghi nhận.]
 
@@ -216,11 +216,11 @@ Ngày mai còn phải học kiếm.
 
 Trong sân trống trải vắng vẻ, hoa lê đang độ nở rộ.
 
-Anh trông thấy bóng lưng Lâm Huyền Độ ở đằng xa, vạt áo đen khẽ bay trong gió, bước đi rất nhanh, cứ như đang vội vã đi làm việc gì đó.
+Y trông thấy bóng lưng Lâm Huyền Độ ở đằng xa, vạt áo đen khẽ bay trong gió, bước đi rất nhanh, cứ như đang vội vã đi làm việc gì đó.
 
 Ân Vân Thương dõi theo hắn đi xa, cho đến khi bóng dáng màu đen ấy khuất hẳn ở chỗ rẽ.
 
-Anh thu hồi tầm mắt, nhưng lại nhìn thấy đĩa vải trên bàn.
+Y thu hồi tầm mắt, nhưng lại nhìn thấy đĩa vải trên bàn.
 
 Trong đĩa sứ xanh, hơn chục quả vải nằm san sát vào nhau, tựa những hạt mã não vừa hái từ cành cây phương Nam, sắc màu tươi tắn khiến người ta thèm thuồng.
 
@@ -232,7 +232,7 @@ Mấy quả đã bóc sẵn đặt bên cạnh, tựa những viên ngọc trai 
 
 [Có mặt.]
 
-“Nửa đêm ngày mai,” anh nói, “nhớ gọi tôi dậy.”
+“Nửa đêm ngày mai,” y nói, “nhớ gọi ta dậy.”
 
 [Ký chủ không cần hệ thống gọi cũng sẽ tự tỉnh.]
 
@@ -242,7 +242,7 @@ Mấy quả đã bóc sẵn đặt bên cạnh, tựa những viên ngọc trai 
 
 Ân Vân Thương hài lòng gật đầu, xoay người đi về phía nội thất.
 
-Đi được nửa chừng, anh bỗng dừng bước.
+Đi được nửa chừng, y bỗng dừng bước.
 
 “À đúng rồi.”
 
@@ -252,7 +252,7 @@ Mấy quả đã bóc sẵn đặt bên cạnh, tựa những viên ngọc trai 
 
 […… Ký chủ, Lâm Huyền Độ tới để học kiếm, chứ không phải tới học bóc vải. Ngài còn nhớ mục đích của mình không đấy?]
 
-“Đã nói với ngươi bao nhiêu lần rồi, ở chỗ tôi thì tôi là người quyết định. Ngươi không được phép cãi lại.”
+“Đã nói với ngươi bao nhiêu lần rồi, ở chỗ ta thì ta là người quyết định. Ngươi không được phép cãi lại.”
 
 […… Tuân lệnh.]
 

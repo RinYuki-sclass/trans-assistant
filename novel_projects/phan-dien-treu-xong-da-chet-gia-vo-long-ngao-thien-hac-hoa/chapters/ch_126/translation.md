@@ -4,29 +4,29 @@ Lâm Huyền Độ bắt đầu ngày ngày bám theo Ân Vân Thương.
 
 Nói thật lòng, hắn cũng chẳng hề bày ra bộ dạng mặt dày bám riết, song lại lấy tư thế không kẽ hở nào lọt qua mà xâm chiếm mọi ngóc ngách trong cuộc sống của Ân Vân Thương.
 
-Dọn vào Thanh Hư Phong, nhận cùng một nhiệm vụ, cười tủm tỉm gọi một tiếng sư huynh, từ ăn uống nghỉ ngơi cho tới cởi áo tháo đai đều chu toàn mọi bề, tựa như thấu hiểu anh là một loại bản năng.
+Dọn vào Thanh Hư Phong, nhận cùng một nhiệm vụ, cười tủm tỉm gọi một tiếng sư huynh, từ ăn uống nghỉ ngơi cho tới cởi áo tháo đai đều chu toàn mọi bề, tựa như thấu hiểu y là một loại bản năng.
 
-Lâm Huyền Độ nắm bắt cái tính khí có chút gàn dở ngang bướng kia của Ân Vân Thương quá đỗi thấu triệt, quả thực hệt như nấu ếch bằng nước ấm, thiên y vô phùng biến bản thân thành một phần không thể thiếu trong sinh hoạt thường ngày của anh.
+Lâm Huyền Độ nắm bắt cái tính khí có chút gàn dở ngang bướng kia của Ân Vân Thương quá đỗi thấu triệt, quả thực hệt như nấu ếch bằng nước ấm, thiên y vô phùng biến bản thân thành một phần không thể thiếu trong sinh hoạt thường ngày của y.
 
 Đợi tới khi chính Ân Vân Thương chậm chạp nhận ra chuyện này, Lâm Huyền Độ sớm đã đường hoàng bước vào tận thềm nhà.
 
 ……Thực sự là lòng dạ khó lường!
 
-Thấy anh đột ngột mặt mày nghiêm túc ngồi bật dậy từ trên giường, Lâm Huyền Độ vẫn còn có thể một tay chống bên má, rất có nhã hứng khẽ ngoắc đầu ngón út của Ân Vân Thương, cười hỏi: “Sư huynh sao thế?”
+Thấy y đột ngột mặt mày nghiêm túc ngồi bật dậy từ trên giường, Lâm Huyền Độ vẫn còn có thể một tay chống bên má, rất có nhã hứng khẽ ngoắc đầu ngón út của Ân Vân Thương, cười hỏi: “Sư huynh sao thế?”
 
 Ân Vân Thương không nói lời nào, chỉ lẳng lặng nắm bàn tay mình thành quyền, không cho đối phương sờ soạng thêm.
 
-Rõ ràng chỉ là hai hôm trước Lâm Huyền Độ bảo nóc nhà gian phòng của hắn bị dột mưa không ở được, sang chỗ anh chen chúc tạm bợ hai đêm.
+Rõ ràng chỉ là hai hôm trước Lâm Huyền Độ bảo nóc nhà gian phòng của hắn bị dột mưa không ở được, sang chỗ y chen chúc tạm bợ hai đêm.
 
-Sao anh lại bị mấy lời đường mật quỷ quái của tên này dỗ dành tới mức hồ đồ ngủ chung lên cùng một chiếc giường thế này chứ?
+Sao y lại bị mấy lời đường mật quỷ quái của tên này dỗ dành tới mức hồ đồ ngủ chung lên cùng một chiếc giường thế này chứ?
 
 Cho dù, cho dù thực sự có hôn ước đi nữa.
 
-Thái độ chẳng biết từ chối lấy nửa phần thế này của anh cũng thực sự khiến anh tỏ ra lép vế trước Lâm Huyền Độ, hệt như từ đầu tới cuối đều bị người ta dắt mũi đi.
+Thái độ chẳng biết từ chối lấy nửa phần thế này của y cũng thực sự khiến y tỏ ra lép vế trước Lâm Huyền Độ, hệt như từ đầu tới cuối đều bị người ta dắt mũi đi.
 
 Ân Vân Thương thấy nguyên tắc giới hạn của bản thân sao có thể mong manh tới mức ấy, thật quá mất mặt.
 
-Đúng lúc anh đang đau lòng tự kiểm điểm, Lâm Huyền Độ bên cạnh đã bắt đầu sáp lại, cằm tựa lên vai anh, còn ngón tay đã đặt lên bên eo anh khẽ khàng xoay tròn.
+Đúng lúc y đang đau lòng tự kiểm điểm, Lâm Huyền Độ bên cạnh đã bắt đầu sáp lại, cằm tựa lên vai y, còn ngón tay đã đặt lên bên eo y khẽ khàng xoay tròn.
 
 Rất nhột.
 
@@ -44,11 +44,11 @@ Quả thực là nồng tình mật ý, hệt như tân hôn yến nhĩ.
 
 Nếu hiện tại đã tiến tới mức này, đến lúc thực sự thành thân thì biết làm sao?
 
-Chẳng lẽ Ân Vân Thương anh còn phải chủ động câu dẫn Lâm Huyền Độ sao?
+Chẳng lẽ Ân Vân Thương y còn phải chủ động câu dẫn Lâm Huyền Độ sao?
 
-Đây nào phải tác phong của anh.
+Đây nào phải tác phong của y.
 
-……Anh chẳng thèm đâu.
+……Y chẳng thèm đâu.
 
 Lâm Huyền Độ liếc mắt một cái liền biết tỏng Ân Vân Thương rốt cuộc đang nghĩ gì.
 
@@ -62,17 +62,17 @@ Bàn tay thon dài trắng trẻo của Ân Vân Thương gần như che khuất
 
 Ân Vân Thương bất giác nới lỏng chút lực tay.
 
-Rõ ràng trong đôi đồng tử vàng kim của anh toàn là vẻ chẳng phục cùng khiêu khích khó tả.
+Rõ ràng trong đôi đồng tử vàng kim của y toàn là vẻ chẳng phục cùng khiêu khích khó tả.
 
 Song ánh mắt vô thức của Ân Vân Thương dừng trên hàng mày đôi mắt Lâm Huyền Độ lại chẳng nói thế.
 
-Cánh môi hồng mỏng manh vì do dự mà bị đầu răng anh cắn ra chút dấu vết nhàn nhạt, đôi mày thanh tú khẽ chau lại, trên gương mặt tuyệt đẹp mang theo vẻ nôn nóng như có như không, lại tựa như chẳng hay biết bản thân đang chờ đợi điều gì mà ngây thơ vô tội.
+Cánh môi hồng mỏng manh vì do dự mà bị đầu răng y cắn ra chút dấu vết nhàn nhạt, đôi mày thanh tú khẽ chau lại, trên gương mặt tuyệt đẹp mang theo vẻ nôn nóng như có như không, lại tựa như chẳng hay biết bản thân đang chờ đợi điều gì mà ngây thơ vô tội.
 
-Bất cứ ai trông thấy cũng chỉ có thể thốt lên rằng trong vẻ mặt mơ màng này của anh bỗng dưng lộ ra vài phần xuân tình dào dạt, tựa như đang vô thức khát cầu thêm nhiều hơi ấm quen thuộc.
+Bất cứ ai trông thấy cũng chỉ có thể thốt lên rằng trong vẻ mặt mơ màng này của y bỗng dưng lộ ra vài phần xuân tình dào dạt, tựa như đang vô thức khát cầu thêm nhiều hơi ấm quen thuộc.
 
 Chẳng hạn như cái ôm. Chẳng hạn như nụ hôn.
 
-Chẳng hạn như thừa nhận bản thân quả thực ôm giữ nỗi mê luyến dành cho Lâm Huyền Độ sâu đậm hơn nhiều so với những gì anh từng tưởng tượng.
+Chẳng hạn như thừa nhận bản thân quả thực ôm giữ nỗi mê luyến dành cho Lâm Huyền Độ sâu đậm hơn nhiều so với những gì y từng tưởng tượng.
 
 Đương nhiên là mê luyến. Lâm Huyền Độ dám lấy ký ức của ba lần luân hồi ra đánh cược, Ân Vân Thương rõ ràng vừa nhìn thấy hắn thực chất đã thất thủ tâm thần.
 
@@ -114,7 +114,7 @@ Rồi sau đó, là nụ hôn thuận lý thành chương.
 
 Ân Vân Thương bị hắn hôn tới mức hơi thở có chút rối loạn, song vẫn không nhịn được nheo mắt lại, đôi đồng tử vàng kim lộ ra đôi phần thỏa mãn.
 
-Lâm Huyền Độ buông ra một chút, trán tựa vào trán anh, hơi thở phả qua khóe môi ướt át của anh.
+Lâm Huyền Độ buông ra một chút, trán tựa vào trán y, hơi thở phả qua khóe môi ướt át của y.
 
 “Sư huynh ngoan,” giọng hắn khàn đặc nặng nề, song vẫn mang theo ý cười, ngay khoảnh khắc này mới thực sự bộc lộ ra nét phong lưu ăn chơi mà hắn học được từ đám công tử thế gia kia: “Há miệng ra, để đệ hôn huynh.”
 
@@ -124,13 +124,13 @@ Rõ ràng là mấy câu chữ bình thường chẳng thể bình thường hơ
 
 Làm gì có ai đối xử với sư huynh đại nghịch bất đạo như thế.
 
-Anh vẫn có chút chẳng cam chịu yếu thế, thầm nghĩ không thể để tên này mãi chiếm thế thượng phong.
+Y vẫn có chút chẳng cam chịu yếu thế, thầm nghĩ không thể để tên này mãi chiếm thế thượng phong.
 
-Thế là ngay giây tiếp theo, anh giữ chặt lấy gáy Lâm Huyền Độ, kéo người lại rồi hung hăng đụng môi lên.
+Thế là ngay giây tiếp theo, y giữ chặt lấy gáy Lâm Huyền Độ, kéo người lại rồi hung hăng đụng môi lên.
 
-Lần này tới lượt anh làm chủ. Hôn rất dữ dội, mang theo cả ý cắn xé, đầu răng nghiến qua môi dưới Lâm Huyền Độ, nếm được chút mùi rỉ sắt.
+Lần này tới lượt y làm chủ. Hôn rất dữ dội, mang theo cả ý cắn xé, đầu răng nghiến qua môi dưới Lâm Huyền Độ, nếm được chút mùi rỉ sắt.
 
-Lâm Huyền Độ khẽ ưm một tiếng, song vẫn chẳng nỡ buông ra, trái lại tiếp tục ấn anh sâu vào lòng mình.
+Lâm Huyền Độ khẽ ưm một tiếng, song vẫn chẳng nỡ buông ra, trái lại tiếp tục ấn y sâu vào lòng mình.
 
 Chẳng sao cả, xét cho cùng đây là Ân Vân Thương.
 
@@ -156,7 +156,7 @@ Lâm Huyền Độ nghĩ tới nghĩ lui, sau cùng tính toán nhốt sư huynh
 
 Cho nên hẳn sẽ chẳng quá bận tâm tới việc hắn bặt vô âm tín liền mấy ngày.
 
-Và nút thắt tử kiếp trong cốt truyện cũng sẽ không giáng xuống đầu anh.
+Và nút thắt tử kiếp trong cốt truyện cũng sẽ không giáng xuống đầu y.
 
 Lâm Huyền Độ tính toán tuy rất mỹ mãn, nhưng hiện thực chẳng hề dễ dàng như thế.
 
@@ -164,7 +164,7 @@ Lâm Huyền Độ tính toán tuy rất mỹ mãn, nhưng hiện thực chẳng
 
 Là kiểu mạnh mẽ không thể nào xem nhẹ.
 
-Hắn thực sự muốn khóa chặt Ân Vân Thương thì buộc phải ra tay dùng chút thủ đoạn thật sự, nhưng hắn chắc chắn chẳng nỡ hạ thủ, thành thử cuối cùng vẫn không giữ chân nổi anh.
+Hắn thực sự muốn khóa chặt Ân Vân Thương thì buộc phải ra tay dùng chút thủ đoạn thật sự, nhưng hắn chắc chắn chẳng nỡ hạ thủ, thành thử cuối cùng vẫn không giữ chân nổi y.
 
 Lâm Huyền Độ lần này thực sự chật vật, tóc mai rối bời, máu tươi men theo góc trán cùng đường nét xương mày chảy ngoằn ngoèo xuống dưới, theo khung xương nhuộm đỏ cả một mảng tầm nhìn của hắn.
 

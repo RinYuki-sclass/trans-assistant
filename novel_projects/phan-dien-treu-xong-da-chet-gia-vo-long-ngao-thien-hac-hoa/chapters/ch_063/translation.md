@@ -26,7 +26,7 @@ Cô bé ôm chầm lấy chân Ân Vân Thương, ngẩng mặt nói: “Cha ơi
 
 Ân Vân Thương cúi đầu nhìn con gái, vươn tay xoa đầu cô bé một cái: “Chẳng phải vừa mới ăn xong sao?”
 
-Niệm Niệm mặc kệ anh, chỉ vùi mặt lên đầu gối anh, dốc hết toàn lực biểu đạt sự bất mãn của mình.
+Niệm Niệm mặc kệ y, chỉ vùi mặt lên đầu gối y, dốc hết toàn lực biểu đạt sự bất mãn của mình.
 
 Lâm Huyền Độ nhìn cái đầu nhỏ tròn vo của cô bé đang rúc trên đầu gối Ân Vân Thương, đặt thanh kiếm trong tay xuống, khẽ cười.
 
@@ -90,9 +90,9 @@ Cô bé nín thở, nhìn chú chim nhỏ lấp lánh ánh vàng nhảy hai bư�
 
 Cô bé ngây ra một thoáng, rồi thốt lên một tiếng “Oa”, vươn tay ra định với lấy những đốm sáng ấy.
 
-Cả hai người đều không nhận ra anh đã đi ra ngoài.
+Cả hai người đều không nhận ra y đã đi ra ngoài.
 
-Anh tựa vào khung cửa nhìn một lát, không lên tiếng, khóe môi lại khẽ cong lên.
+Y tựa vào khung cửa nhìn một lát, không lên tiếng, khóe môi lại khẽ cong lên.
 
 “Niệm Niệm.” Lâm Huyền Độ chợt mở lời, giọng hạ nhẹ hơn lúc nãy đôi chút, “Em có biết tên ca ca là gì không?”
 

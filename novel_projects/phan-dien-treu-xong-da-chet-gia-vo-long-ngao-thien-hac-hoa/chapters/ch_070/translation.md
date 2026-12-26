@@ -12,7 +12,7 @@ Hắn buông cổ tay Ân Vân Thương, liên tiếp lùi về sau hai bước,
 
 Mặt hắn đỏ từ mang tai xuống tận cổ, lan rộng ra cả vùng da cổ áo không che hết, cả người lúng túng tay chân đứng chôn chân tại chỗ.
 
-Trong tình huống khó xử cỡ này vẫn phải trông cậy vào Ân Vân Thương, anh hít sâu một hơi, giả bộ phong khinh vân đạm khép lại vạt áo của mình, sau đó đứng dậy chắp tay thi lễ về phía Tống trưởng lão:
+Trong tình huống khó xử cỡ này vẫn phải trông cậy vào Ân Vân Thương, y hít sâu một hơi, giả bộ phong khinh vân đạm khép lại vạt áo của mình, sau đó đứng dậy chắp tay thi lễ về phía Tống trưởng lão:
 
 “Tiền bối đường xa mà đến, mời dời bước sang chính sảnh uống chén trà, rồi hãy thong thả trò chuyện, thế nào?”
 
@@ -22,7 +22,7 @@ Trong chính sảnh yên tĩnh đến mức kim rơi cũng nghe thấy.
 
 Ân Vân Thương đứng bên bàn, tay bưng một chén trà vừa pha xong, cúi đầu cung kính đặt ngay cạnh tay Tống trưởng lão.
 
-Anh cụp mắt, lễ số chu toàn, ra vẻ một bộ dáng “đệ tử biết lỗi nhưng người đừng mắng con”.
+Y cụp mắt, lễ số chu toàn, ra vẻ một bộ dáng “đệ tử biết lỗi nhưng người đừng mắng con”.
 
 Lâm Huyền Độ ngồi trên chiếc ghế bên cạnh, hai tay ngoan ngoãn đặt trên đầu gối, cúi đầu, mắt dán chặt xuống hướng mũi giày của mình, chẳng dám nhúc nhích lấy một phân.
 
@@ -134,13 +134,13 @@ Nói rằng ông đã nhìn thấu điểm cuối của một loại số mệnh
 
 “Cách nói này……” Ân Vân Thương nhìn đoạn tàn văn kia, trầm ngâm suy nghĩ, “Luôn cảm thấy có một sự quen thuộc khó tả.”
 
-Lâm Huyền Độ nghiêng đầu nhìn anh, trong mắt mang theo một tia dò xét.
+Lâm Huyền Độ nghiêng đầu nhìn y, trong mắt mang theo một tia dò xét.
 
 Ân Vân Thương cũng chưa nghĩ ra rõ ràng, bèn không nói tỉ mỉ thêm.
 
-Anh chỉ khép nhẹ cuộn thủ trát lại, đặt về chỗ cũ, giọng điệu bình thản: “Đi thôi, ở đây tìm được cũng chỉ có bấy nhiêu. Chuyện Thiên Tủy Kim, lần theo hướng Tây Cương mà điều tra hẳn là đúng đường.”
+Y chỉ khép nhẹ cuộn thủ trát lại, đặt về chỗ cũ, giọng điệu bình thản: “Đi thôi, ở đây tìm được cũng chỉ có bấy nhiêu. Chuyện Thiên Tủy Kim, lần theo hướng Tây Cương mà điều tra hẳn là đúng đường.”
 
-Lâm Huyền Độ liếc nhìn anh một cái, không truy hỏi. Nhưng lúc bước ra khỏi cửa, hắn ngoái đầu nhìn lại phía cuộn thủ trát kia, như đang ghi nhớ điều gì.
+Lâm Huyền Độ liếc nhìn y một cái, không truy hỏi. Nhưng lúc bước ra khỏi cửa, hắn ngoái đầu nhìn lại phía cuộn thủ trát kia, như đang ghi nhớ điều gì.
 
 Sau khi hai người rời khỏi Tàng Kinh Các, Lâm Huyền Độ liệt kê những dược liệu đã thu thập được thành một danh sách đưa cho Ân Vân Thương xem.
 

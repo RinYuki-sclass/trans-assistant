@@ -4,9 +4,9 @@
 
 “Đã có thứ này trong tay, hà tất cô cứ phải tìm ta ra mặt làm gì?”
 
-Giọng điệu anh mang theo vẻ dò xét lười biếng: “Nói thật lòng, vai trò của ta chẳng hề quan trọng đến thế.”
+Giọng điệu y mang theo vẻ dò xét lười biếng: “Nói thật lòng, vai trò của ta chẳng hề quan trọng đến thế.”
 
-Mạc Vãn Nghiêu đẩy chiếc tráp gỗ về lại ngăn bí mật, phủi phủi lớp bụi vốn chẳng tồn tại trên tay, xoay người đối diện với anh, ý cười rạng rỡ.
+Mạc Vãn Nghiêu đẩy chiếc tráp gỗ về lại ngăn bí mật, phủi phủi lớp bụi vốn chẳng tồn tại trên tay, xoay người đối diện với y, ý cười rạng rỡ.
 
 “Vân lang cũng quá xem nhẹ bản thân rồi.”
 
@@ -24,17 +24,17 @@ Nàng ta ngừng lại một nhịp, ánh mắt dừng trên người Ân Vân T
 
 Cô nương này ăn nói nghe cũng lọt tai đấy.
 
-Anh nghĩ thầm.
+Y nghĩ thầm.
 
-“Được thôi.” Trong giọng anh thoáng nét cười, “Đã là công chúa thịnh tình khó chối, tại hạ đành cung kính không bằng tuân mệnh vậy.”
+“Được thôi.” Trong giọng y thoáng nét cười, “Đã là công chúa thịnh tình khó chối, tại hạ đành cung kính không bằng tuân mệnh vậy.”
 
-Mạc Vãn Nghiêu thấy anh nhận lời liền cong khóe mắt, lại lấy ra một chiếc túi gấm cỡ bàn tay đưa tới tay anh.
+Mạc Vãn Nghiêu thấy y nhận lời liền cong khóe mắt, lại lấy ra một chiếc túi gấm cỡ bàn tay đưa tới tay y.
 
 “Đây là lệnh bài tiến cung. Sáng sớm mai ta cho người mang y phục tới viện của chàng, chiều tối ngày kia ta đến đón chàng.” Nàng ta nói, giọng điệu trở nên nhẹ nhõm, “Trời cũng muộn rồi, chàng về đi.”
 
 Ân Vân Thương đón lấy túi gấm ước lượng một chút rồi đứng dậy cáo từ.
 
-Khi bước ra khỏi cửa sau phủ công chúa, ánh hoàng hôn đang trải kín khắp con phố, anh men theo ngõ nhỏ đi về, trong lòng tính toán chuyện cung yến ngày kia.
+Khi bước ra khỏi cửa sau phủ công chúa, ánh hoàng hôn đang trải kín khắp con phố, y men theo ngõ nhỏ đi về, trong lòng tính toán chuyện cung yến ngày kia.
 
 Chẳng biết bên phía Lâm Huyền Độ tiến triển ra sao.
 
@@ -52,11 +52,11 @@ Lâm Huyền Độ hiện tại thân là một trong những người phát ng�
 
 Mang theo những suy nghĩ miên man như thế, khoảng thời gian hai ngày trôi qua nhanh hơn dự tính.
 
-Y phục công chúa sai người mang tới rất vừa vặn, là một bộ cẩm bào màu xanh lam, đường kim mũi chỉ tinh xảo, chất vải cũng thượng hạng, khi bước đi hoa văn chìm trên mặt vải trôi chảy theo ánh sáng, họa tiết dây leo quấn quýt dệt bằng chỉ vàng dưới ánh đèn lúc ẩn lúc hiện, tựa như trên người anh khoác một dải xuân quang nước chảy.
+Y phục công chúa sai người mang tới rất vừa vặn, là một bộ cẩm bào màu xanh lam, đường kim mũi chỉ tinh xảo, chất vải cũng thượng hạng, khi bước đi hoa văn chìm trên mặt vải trôi chảy theo ánh sáng, họa tiết dây leo quấn quýt dệt bằng chỉ vàng dưới ánh đèn lúc ẩn lúc hiện, tựa như trên người y khoác một dải xuân quang nước chảy.
 
-Anh soi mình trước gương đồng, thấy sắc xanh này quen mắt, chợt nhớ trước kia trên Thanh Hư Phong cũng có một bộ na ná thế này.
+Y soi mình trước gương đồng, thấy sắc xanh này quen mắt, chợt nhớ trước kia trên Thanh Hư Phong cũng có một bộ na ná thế này.
 
-Thuở ấy Lâm Huyền Độ rất thích sáp lại giúp đỡ mỗi khi anh thắt đai lưng, đầu ngón tay như có như không khẽ lướt qua mạn sườn anh, đoạn thản nhiên lùi ra nửa bước, vành tai ửng lên sắc đỏ nhạt.
+Thuở ấy Lâm Huyền Độ rất thích sáp lại giúp đỡ mỗi khi y thắt đai lưng, đầu ngón tay như có như không khẽ lướt qua mạn sườn y, đoạn thản nhiên lùi ra nửa bước, vành tai ửng lên sắc đỏ nhạt.
 
 ……Sao lại nghĩ tới Lâm Huyền Độ nữa thế này.
 
@@ -66,19 +66,19 @@ Rõ ràng vẫn còn việc chính phải làm.
 
 Trời sẩm tối, đầu ngõ truyền tới tiếng bánh xe ngựa nghiến qua phiến đá xanh.
 
-Hứa Phục Linh nghe thấy động tĩnh bên chỗ anh, lúc đi ngang qua liền đánh giá anh một lượt, thật lòng khen: “Đúng là người đẹp vì lụa. Khoác bộ này lên trông cũng ra dáng đàng hoàng phết đấy.”
+Hứa Phục Linh nghe thấy động tĩnh bên chỗ y, lúc đi ngang qua liền đánh giá y một lượt, thật lòng khen: “Đúng là người đẹp vì lụa. Khoác bộ này lên trông cũng ra dáng đàng hoàng phết đấy.”
 
 Ân Vân Thương mặt không biểu cảm liếc nàng một cái, lại đưa tay thắt chặt cổ áo thêm chút: “Nói vài câu dễ nghe đi.”
 
 “Được, vậy chúc hai người tối nay mọi chuyện thuận lợi.”
 
-Nàng khẽ cười, vẫy tay từ biệt anh.
+Nàng khẽ cười, vẫy tay từ biệt y.
 
-Anh khẽ gật đầu nhận tấm lòng ấy, sải bước rời khỏi Phục Linh Đường, xe ngựa của Mạc Vãn Nghiêu đang đỗ ngay bên kia đường.
+Y khẽ gật đầu nhận tấm lòng ấy, sải bước rời khỏi Phục Linh Đường, xe ngựa của Mạc Vãn Nghiêu đang đỗ ngay bên kia đường.
 
 Rèm xe vén lên một góc, để lộ nửa gương mặt của công chúa, hôm nay nàng ta trang điểm lộng lẫy, mặc cung trang đan xen hai sắc trắng trăng và vàng ngỗng, trên búi tóc cài một chiếc trâm bộ diêu phượng vàng ngậm châu, dái tai đeo một đôi hoa tai minh nguyệt nhỏ nhắn, cả người trông tựa như bước ra từ bức họa mỹ nhân.
 
-Nàng ta trông thấy Ân Vân Thương, ánh mắt dừng lại trên người anh một thoáng, ngay sau đó liền cong khóe môi:
+Nàng ta trông thấy Ân Vân Thương, ánh mắt dừng lại trên người y một thoáng, ngay sau đó liền cong khóe môi:
 
 “Vân lang hôm nay quả thực diễm áp quần phương. Đến cả ta cũng có chút tự ti mặc cảm rồi.”
 
@@ -118,7 +118,7 @@ Tay ngọc trắng ngần, tay áo dài tỏa sáng, cô gái lĩnh vũ ánh m�
 
 Nhưng ánh mắt Ân Vân Thương không dừng lại trên người đám vũ cơ quá lâu.
 
-Tầm mắt anh lặng lẽ quét qua đám đông trong điện, sau cùng dừng lại trên hai bóng dáng nơi chủ vị.
+Tầm mắt y lặng lẽ quét qua đám đông trong điện, sau cùng dừng lại trên hai bóng dáng nơi chủ vị.
 
 Đương kim thiên tử Nam Quốc Mạc Dung Tố, tuổi chừng đôi mươi, ngũ quan thực ra đoan chính, song tia sáng ánh lên trong đôi mắt kia lại ảm đạm vô cùng, tựa như bị thứ gì đó rút cạn tinh khí thần, sắc mặt xám trắng, dưới mắt có một quầng thâm nhạt, đôi môi cũng hơi nứt nẻ nhợt nhạt.
 
@@ -136,7 +136,7 @@ Người thật sâu hiểm hơn hẳn mấy nét phác họa trên giấy kia, 
 
 Hai bên trong điện văn võ bá quan ngồi ngay ngắn chỉnh tề, y quan nghiêm trang, quả thực là một khung cảnh “cửu thiên xương hạp khai cung điện, vạn quốc y quan bái miện lưu”.
 
-Ân Vân Thương đang bất động thanh sắc quan sát, Mạc Vãn Nghiêu đã khẽ khoác lên tay anh, bước vào cửa điện.
+Ân Vân Thương đang bất động thanh sắc quan sát, Mạc Vãn Nghiêu đã khẽ khoác lên tay y, bước vào cửa điện.
 
 “Công chúa Cảnh Chiêu giá lâm——”
 

@@ -6,9 +6,9 @@ Trên dưới toàn tông môn ai nấy đều nhìn ra. Đại sư huynh tuy ng
 
 Người ta thường bảo kiếm tu coi kiếm như thê tử, tâm trạng Ân Vân Thương hai ngày nay trông chẳng khác gì vừa đánh mất vợ.
 
-Các đệ tử bắt gặp anh đều nơm nớp lo sợ, đi đứng cũng chẳng dám phát ra tiếng động lớn.
+Các đệ tử bắt gặp y đều nơm nớp lo sợ, đi đứng cũng chẳng dám phát ra tiếng động lớn.
 
-Bản thân Ân Vân Thương lại chẳng thấy mình có chỗ nào bất ổn. Anh chỉ thấy trong lòng hơi khó chịu.
+Bản thân Ân Vân Thương lại chẳng thấy mình có chỗ nào bất ổn. Y chỉ thấy trong lòng hơi khó chịu.
 
 Chẳng vì lý do gì cả, cứ bứt rứt không yên. Lúc luyện kiếm, ngay cả Vô Ngung cũng ỉu xìu theo, tiếng kiếm ngân khàn đục đi trông thấy.
 
@@ -18,7 +18,7 @@ Vô Ngung phát ra một tiếng ong ong ấm ức, như muốn nói: Ngươi c�
 
 Ân Vân Thương hừ một tiếng, đặt kiếm lên bàn rồi bước ra bên cửa sổ.
 
-Gió trên Thanh Hư Phong vẫn vậy, hương hoa lê vẫn vậy, ngay cả mây trắng nơi chân trời xa cũng chẳng đổi thay. Thế nhưng anh cứ thấy chỗ nào cũng không thuận mắt.
+Gió trên Thanh Hư Phong vẫn vậy, hương hoa lê vẫn vậy, ngay cả mây trắng nơi chân trời xa cũng chẳng đổi thay. Thế nhưng y cứ thấy chỗ nào cũng không thuận mắt.
 
 Trước kia chẳng phải vẫn sống như thế sao? Sao mới vài tháng mà đã quen với việc có thêm một người bên cạnh?
 
@@ -28,9 +28,9 @@ Chỉ là thói quen.
 
 Nuôi một con chó mấy tháng cũng sẽ quen thôi.
 
-——Nghĩ đến chó, biểu cảm trên mặt anh cứng đờ trong giây lát, rồi càng thêm lạnh băng.
+——Nghĩ đến chó, biểu cảm trên mặt y cứng đờ trong giây lát, rồi càng thêm lạnh băng.
 
-“Hệ thống.” Anh cất tiếng.
+“Hệ thống.” Y cất tiếng.
 
 [Có mặt.]
 
@@ -54,9 +54,9 @@ Hắn bỏ đi, sang Linh Ẩn Phong, bái Tống trưởng lão làm sư phụ,
 
 “Kệ đi.” Ân Vân Thương xoay người lại, “Lười quản hắn.”
 
-Tối hôm đó, anh dùng bữa ở thiên sảnh. Trên bàn bày ba món mặn một món canh, do đầu bếp mới tới nấu, tay nghề kể ra cũng chẳng tệ. Nhưng anh mới ăn được hai miếng đã đặt đũa xuống.
+Tối hôm đó, y dùng bữa ở thiên sảnh. Trên bàn bày ba món mặn một món canh, do đầu bếp mới tới nấu, tay nghề kể ra cũng chẳng tệ. Nhưng y mới ăn được hai miếng đã đặt đũa xuống.
 
-“Mùi vị không đúng.” Anh nói.
+“Mùi vị không đúng.” Y nói.
 
 Tên trù tu run rẩy quỳ rạp xuống đất: “Đệ tử…… đệ tử đi làm lại một phần khác nhé?”
 
@@ -64,13 +64,13 @@ Tên trù tu run rẩy quỳ rạp xuống đất: “Đệ tử…… đệ t�
 
 Tên trù tu như được đại xá, bưng mâm đĩa vội vã lui ra ngoài. Ân Vân Thương tựa lưng vào ghế, nhìn mâm cơm trên bàn, bỗng thấy chẳng còn chút khẩu vị nào.
 
-Theo lý mà nói, tính anh xưa nay chẳng ưa giữ chuyện trong lòng, ai chọc giận anh, anh liền trả đủ gấp bội ngay tại chỗ.
+Theo lý mà nói, tính y xưa nay chẳng ưa giữ chuyện trong lòng, ai chọc giận y, y liền trả đủ gấp bội ngay tại chỗ.
 
-Nhưng riêng chuyện của Lâm Huyền Độ lại khiến anh cứ nghẹn ứ nơi cổ họng.
+Nhưng riêng chuyện của Lâm Huyền Độ lại khiến y cứ nghẹn ứ nơi cổ họng.
 
-Tu vi của Tống trưởng lão thâm hậu hơn anh, điều đó không sai. Nhưng Ân Vân Thương anh từng bạc đãi thằng nhóc này lúc nào chưa?
+Tu vi của Tống trưởng lão thâm hậu hơn y, điều đó không sai. Nhưng Ân Vân Thương y từng bạc đãi thằng nhóc này lúc nào chưa?
 
-Thứ gì tốt, tài nguyên gì quý chẳng phải đều tiện tay ném thẳng cho hắn hay sao? Lúc thanh Vô Ngung thay anh chắn yêu thú, tên Lâm Huyền Độ kia chẳng phải cũng biết nhìn hàng lắm à?
+Thứ gì tốt, tài nguyên gì quý chẳng phải đều tiện tay ném thẳng cho hắn hay sao? Lúc thanh Vô Ngung thay y chắn yêu thú, tên Lâm Huyền Độ kia chẳng phải cũng biết nhìn hàng lắm à?
 
 Sao đến cuối cùng trở mặt còn nhanh hơn lật sách.
 
@@ -82,35 +82,35 @@ Dẫu nói nước chảy chỗ trũng, người đi chỗ cao. Nhưng mức đ�
 
 [Có mặt.]
 
-“Nói cho tôi biết, rượu ngon tông môn mà Tống trưởng lão giấu nằm ở chỗ nào?”
+“Nói cho ta biết, rượu ngon tông môn mà Tống trưởng lão giấu nằm ở chỗ nào?”
 
 [Ký chủ, lần trước ngài say rượu thất thố——]
 
-“Tôi bảo, nói cho tôi biết.”
+“Ta bảo, nói cho ta biết.”
 
 [……Tuân lệnh.]
 
-Chuyện Tống trưởng lão nghiện rượu như mạng trong tông môn chẳng ai không hay. Dù sao lão già này cũng cướp người của anh, anh uống ké vài vò rượu của lão kể như có qua có lại.
+Chuyện Tống trưởng lão nghiện rượu như mạng trong tông môn chẳng ai không hay. Dù sao lão già này cũng cướp người của y, y uống ké vài vò rượu của lão kể như có qua có lại.
 
-Liễu Thanh Âm được anh gọi tới bằng truyền âm phù. Lúc nàng đến nơi, Ân Vân Thương đã uống hết non nửa vò.
+Liễu Thanh Âm được y gọi tới bằng truyền âm phù. Lúc nàng đến nơi, Ân Vân Thương đã uống hết non nửa vò.
 
 Nàng đẩy cửa bước vào, liền trông thấy vị đại sư huynh ngày thường ngạo mạn bất kham kia đang nằm nghiêng trên sập, cổ áo mở rộng, mái tóc đen xõa rối bời, đôi mắt đào hoa sóng sánh hơi nước, đuôi mắt ửng hồng nhàn nhạt.
 
 “……Ngươi làm sao thế này?”
 
-Liễu Thanh Âm cạn lời đến cực điểm, bước tới trước mặt anh.
+Liễu Thanh Âm cạn lời đến cực điểm, bước tới trước mặt y.
 
 Ân Vân Thương ngước mắt nhìn nàng, ánh mắt tan rã khó nhọc lắm mới tụ lại tiêu cự.
 
-“Ngươi tới rồi.” Anh nói, giọng lè nhè mang theo chút âm mũi.
+“Ngươi tới rồi.” Y nói, giọng lè nhè mang theo chút âm mũi.
 
-“Ngươi uống bao nhiêu rồi?” Liễu Thanh Âm đưa tay định giật lấy vò rượu trong tay anh, nhưng bị anh né tránh.
+“Ngươi uống bao nhiêu rồi?” Liễu Thanh Âm đưa tay định giật lấy vò rượu trong tay y, nhưng bị y né tránh.
 
 “Không nhiều đâu.” Ân Vân Thương ôm khư khư vò rượu vào lòng như mèo giữ đồ ăn, “Ngươi đừng giành.”
 
-Liễu Thanh Âm thở dài một hơi, ngồi xuống bên cạnh anh: “Ngươi gọi ta tới chỉ để nhìn ngươi uống rượu thôi sao?”
+Liễu Thanh Âm thở dài một hơi, ngồi xuống bên cạnh y: “Ngươi gọi ta tới chỉ để nhìn ngươi uống rượu thôi sao?”
 
-Ân Vân Thương không đáp lời. Anh nghiêng đầu nhìn nàng một lúc, rồi bất chợt cất tiếng, giọng điệu mang theo vẻ ấm ức hiếm thấy chẳng thèm che giấu:
+Ân Vân Thương không đáp lời. Y nghiêng đầu nhìn nàng một lúc, rồi bất chợt cất tiếng, giọng điệu mang theo vẻ ấm ức hiếm thấy chẳng thèm che giấu:
 
 “Liễu Thanh Âm.”
 
@@ -124,7 +124,7 @@ Ngay sau đó nàng lại thấy câu hỏi của mình quá thừa thãi. Còn 
 
 Ân Vân Thương im bặt.
 
-Anh vùi mặt vào đầu gối, giọng rầu rĩ: “Ta đối xử với hắn chưa đủ tốt sao? Ân Vân Thương ta cả đời này từng để tâm tới ai đến thế chưa?”
+Y vùi mặt vào đầu gối, giọng rầu rĩ: “Ta đối xử với hắn chưa đủ tốt sao? Ân Vân Thương ta cả đời này từng để tâm tới ai đến thế chưa?”
 
 Liễu Thanh Âm không biết nên đáp lời thế nào.
 
@@ -138,11 +138,11 @@ Bản thân Ân Vân Thương trái lại như vừa chạm trúng công tắc n
 
 Câu cuối cùng âm lượng rất nhỏ, nhỏ đến mức gần như tan vào không khí.
 
-Liễu Thanh Âm quay đầu lại, thấy hàng mi anh khẽ run dưới ánh đèn, tựa như vương chút hơi nước.
+Liễu Thanh Âm quay đầu lại, thấy hàng mi y khẽ run dưới ánh đèn, tựa như vương chút hơi nước.
 
 Nàng mấp máy môi định nói gì đó, nhưng Ân Vân Thương bỗng vươn tay nắm lấy tay áo nàng, lực không mạnh, song lại siết rất chặt.
 
-“Liễu Thanh Âm.” Anh ngẩng đầu nhìn nàng, đồng tử vàng kim bị men rượu ngâm đến ướt át, “Vẫn là ngươi tốt hơn. Ngươi sẽ không bỏ đi. Ngươi sẽ không phản bội ta.”
+“Liễu Thanh Âm.” Y ngẩng đầu nhìn nàng, đồng tử vàng kim bị men rượu ngâm đến ướt át, “Vẫn là ngươi tốt hơn. Ngươi sẽ không bỏ đi. Ngươi sẽ không phản bội ta.”
 
 Liễu Thanh Âm tê rần cả da đầu.
 
@@ -174,13 +174,13 @@ Nàng gỡ bàn tay đang níu chặt tay áo mình ra, đứng dậy sải ba b
 
 “Ngươi tới đúng lúc lắm,” nàng hạ giọng nói, “giúp ta một tay.”
 
-Lâm Huyền Độ còn chưa kịp phản ứng, Liễu Thanh Âm đã vòng sang bên cạnh Ân Vân Thương, xốc anh dậy khỏi sập. Ân Vân Thương mơ màng ưm một tiếng như định giãy ra, ngặt nỗi say quá mức nên toàn thân mềm nhũn.
+Lâm Huyền Độ còn chưa kịp phản ứng, Liễu Thanh Âm đã vòng sang bên cạnh Ân Vân Thương, xốc y dậy khỏi sập. Ân Vân Thương mơ màng ưm một tiếng như định giãy ra, ngặt nỗi say quá mức nên toàn thân mềm nhũn.
 
 Liễu Thanh Âm túm lấy cổ áo người, đẩy thẳng vào lồng ngực Lâm Huyền Độ.
 
 “Đỡ lấy.”
 
-Lâm Huyền Độ theo phản xạ đưa tay ra, Ân Vân Thương liền mềm oặt đổ ập vào lòng hắn, như cảm nhận được điểm tựa nên vô thức vòng tay ôm lấy Lâm Huyền Độ, dụi dụi vào hõm cổ hắn. Anh khẽ hừ một tiếng đầy nghi hoặc, tựa như đang lấy làm lạ sao tự dưng lại đổi chỗ.
+Lâm Huyền Độ theo phản xạ đưa tay ra, Ân Vân Thương liền mềm oặt đổ ập vào lòng hắn, như cảm nhận được điểm tựa nên vô thức vòng tay ôm lấy Lâm Huyền Độ, dụi dụi vào hõm cổ hắn. Y khẽ hừ một tiếng đầy nghi hoặc, tựa như đang lấy làm lạ sao tự dưng lại đổi chỗ.
 
 Sức nặng ấm áp mà chân thực.
 
@@ -198,7 +198,7 @@ Sau giây lát chần chừ, Lâm Huyền Độ cúi đầu khẽ gọi.
 
 Ân Vân Thương cựa quậy, ngước mắt lên, đôi đồng tử lưu kim tan rã, hiển nhiên chẳng còn nhận ra người trước mặt là ai.
 
-“Liễu Thanh Âm đâu?” Anh lè nhè hỏi.
+“Liễu Thanh Âm đâu?” Y lè nhè hỏi.
 
 Các ngón tay Lâm Huyền Độ khẽ siết lại.
 
@@ -208,13 +208,13 @@ Ngay cả khi đang tựa trong lòng hắn, Ân Vân Thương vẫn gọi tên 
 
 Không nhận được câu trả lời, Ân Vân Thương lại nhắm mắt tựa như ngủ thiếp đi, dựa vào lòng hắn thở đều đều, hơi thở nóng hổi mang theo mùi rượu phả bên cổ Lâm Huyền Độ.
 
-Hai gò má anh vì men rượu mà ửng hồng nhàn nhạt, hàng mi khép hờ hắt xuống một mảng bóng râm nhỏ dưới mắt, đôi môi hơi hé mở, ẩm ướt đỏ mọng.
+Hai gò má y vì men rượu mà ửng hồng nhàn nhạt, hàng mi khép hờ hắt xuống một mảng bóng râm nhỏ dưới mắt, đôi môi hơi hé mở, ẩm ướt đỏ mọng.
 
 Nhìn gương mặt đẹp đến quá đáng trong lòng, Lâm Huyền Độ chợt nảy ra một ý nghĩ hoang đường.
 
 Chỉ một cái thôi.
 
-Dù sao anh cũng chẳng biết đâu.
+Dù sao y cũng chẳng biết đâu.
 
 Hắn cúi xuống, đôi môi cực khẽ chạm nhẹ lên khóe môi Ân Vân Thương.
 

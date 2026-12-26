@@ -1,9 +1,8 @@
 {
-  "chapter_id": "ch_062",
-  "chapter_number": 62,
-  "title": "第58章 當我是死的！",
-  "n_paragraphs": 93,
-  "status": "RAW",
-  "source_url": "https://www.xbanxia.cc/books/240352/41342738.html",
-  "imported_at": "2026-12-01T22:25:02.770315+07:00"
+  "chapter": "ch_062",
+  "source_paras": 93,
+  "trans_paras": 93,
+  "diff": 0,
+  "modal_tails": 0,
+  "qc_approved": true
 }

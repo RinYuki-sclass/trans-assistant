@@ -2,7 +2,7 @@
 
 “Ừ, là ta.”
 
-“Liễu Thanh Âm,” anh cười nói, “Sao vừa tới đã hò đánh hò giết thế? Năm năm không gặp, tính khí sư muội tăng tiến không ít nhỉ.”
+“Liễu Thanh Âm,” y cười nói, “Sao vừa tới đã hò đánh hò giết thế? Năm năm không gặp, tính khí sư muội tăng tiến không ít nhỉ.”
 
 Giọng điệu thân quen đến vậy, cứ như bọn họ chưa từng xa cách bao giờ.
 
@@ -16,7 +16,7 @@ Một lúc lâu sau, Liễu Thanh Âm mới nghiến răng bật ra một câu t
 
 “Ừ.” Ân Vân Thương khẽ cười, “Mạng lớn.”
 
-Liễu Thanh Âm nhìn anh, lại nhìn Lâm Huyền Độ, lại nhìn bé gái đang ngủ ngon lành trong lòng anh, rồi quay lại nhìn anh.
+Liễu Thanh Âm nhìn y, lại nhìn Lâm Huyền Độ, lại nhìn bé gái đang ngủ ngon lành trong lòng y, rồi quay lại nhìn y.
 
 Biểu cảm của nàng chuyển từ kinh ngạc sang ngơ ngác, từ ngơ ngác chuyển sang tức giận muộn màng, cuối cùng biến thành một thứ cảm xúc mà chính nàng cũng chẳng phân định nổi.
 
@@ -38,7 +38,7 @@ Nhất thời nàng vậy mà không tài nào hiểu nổi câu này rốt cu�
 
 Ân Vân Thương bế Niệm Niệm bước vào trong phi chu hai bước, lại ngoái đầu nhìn Liễu Thanh Âm một cái: “Vào trong trước đi, bên ngoài gió lớn. Hai người nếu còn muốn đánh, đợi về Cửu Châu rồi tính.”
 
-Liễu Thanh Âm đứng trên boong, nhìn bóng lưng quen thuộc của anh khuất sau cánh cửa khoang, im lặng rất lâu.
+Liễu Thanh Âm đứng trên boong, nhìn bóng lưng quen thuộc của y khuất sau cánh cửa khoang, im lặng rất lâu.
 
 Sau đó nàng quay đầu nhìn về phía Lâm Huyền Độ.
 

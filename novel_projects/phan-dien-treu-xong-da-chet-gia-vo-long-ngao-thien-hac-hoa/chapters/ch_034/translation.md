@@ -8,17 +8,17 @@ Khi Ân Vân Thương và Lâm Huyền Độ tới nơi, vừa khéo gặp đún
 
 Ân Vân Thương đứng nơi đầu phố, trên chiếc cẩm bào chẳng có lấy một nếp nhăn thừa, trông hệt như người bước ra từ trong tranh, lạc lõng hoàn toàn với khu chợ bụi bặm này.
 
-Anh nhướng mày, đoạn chẳng hề tỏ ra chán ghét gì nhiều, chỉ hơi ngạc nhiên đánh giá xung quanh một lượt.
+Y nhướng mày, đoạn chẳng hề tỏ ra chán ghét gì nhiều, chỉ hơi ngạc nhiên đánh giá xung quanh một lượt.
 
-Trước đây những nhiệm vụ cần anh ra tay phần lớn đều nằm ở kinh đô, nơi có long mạch hoàng khí. Kiểu thị trấn thôn quê hẻo lánh thế này, nếu không phải vì Lâm Huyền Độ, e rằng cả đời anh cũng chẳng tới lấy mấy lần.
+Trước đây những nhiệm vụ cần y ra tay phần lớn đều nằm ở kinh đô, nơi có long mạch hoàng khí. Kiểu thị trấn thôn quê hẻo lánh thế này, nếu không phải vì Lâm Huyền Độ, e rằng cả đời y cũng chẳng tới lấy mấy lần.
 
-“Ngươi chắc chắn là chỗ này?” Anh nghiêng đầu hỏi Lâm Huyền Độ.
+“Ngươi chắc chắn là chỗ này?” Y nghiêng đầu hỏi Lâm Huyền Độ.
 
 Lâm Huyền Độ đang cúi đầu xem phong thư trong tay, nghe vậy liền ừ một tiếng: “Nhà họ Vương ở đầu đông thị trấn. Tín hiệu truyền tin cuối cùng của mấy đệ tử mất tích hai tháng trước chính là phát ra từ đây.”
 
 Ân Vân Thương nhìn theo ánh mắt hắn về phía đầu phố bên kia, khẽ gật đầu hờ hững rồi nhấc bước đi về phía trước.
 
-Đi được hai bước anh lại dừng chân, quay đầu nhìn Lâm Huyền Độ vẫn đang đứng nguyên tại chỗ: “Ngây ra đó làm gì? Muốn ta thuê cho ngươi một chiếc kiệu à?”
+Đi được hai bước y lại dừng chân, quay đầu nhìn Lâm Huyền Độ vẫn đang đứng nguyên tại chỗ: “Ngây ra đó làm gì? Muốn ta thuê cho ngươi một chiếc kiệu à?”
 
 Lâm Huyền Độ cất phong thư vào tay áo, rảo bước theo sau, độ cong nơi khóe miệng được giấu rất kỹ.
 
@@ -44,13 +44,13 @@ Bàn tay bưng chén trà của Ân Vân Thương khẽ khựng lại, trong đ�
 
 Chui ra từ trong bóng tối, ánh sáng đỏ…… nghe chẳng giống yêu thú bình thường chút nào.
 
-Anh hỏi thêm vài câu nữa, nhưng những gì lão quản gia biết cũng chỉ tới đây, chẳng moi thêm được thông tin nào hữu ích. Lâm Huyền Độ đứng bên cạnh yên lặng lắng nghe, thỉnh thoảng hỏi thêm một hai chi tiết, phong thái ôn hòa như đang trò chuyện chuyện nhà với trưởng bối.
+Y hỏi thêm vài câu nữa, nhưng những gì lão quản gia biết cũng chỉ tới đây, chẳng moi thêm được thông tin nào hữu ích. Lâm Huyền Độ đứng bên cạnh yên lặng lắng nghe, thỉnh thoảng hỏi thêm một hai chi tiết, phong thái ôn hòa như đang trò chuyện chuyện nhà với trưởng bối.
 
 Khi rời khỏi nhà họ Vương, trời đã quá ngọ.
 
 Ân Vân Thương đi phía trước, bước chân thong thả, bộ dạng như đang suy nghĩ điều gì.
 
-Lâm Huyền Độ theo sau anh chừng nửa bước, ánh mắt dừng trên hàng mày hơi nhíu lại của anh, chợt lên tiếng: “Đại sư huynh, huynh có đói không?”
+Lâm Huyền Độ theo sau y chừng nửa bước, ánh mắt dừng trên hàng mày hơi nhíu lại của y, chợt lên tiếng: “Đại sư huynh, huynh có đói không?”
 
 Ân Vân Thương nghiêng đầu nhìn hắn.
 
@@ -64,7 +64,7 @@ Kể cả muốn lấy lòng người ta thì thế này cũng quá sơ sài.
 
 Chủ quán là một bà lão tóc hoa râm, đang nhanh tay lẹ chân thả mì vào nồi, hơi nóng bốc lên nghi ngút. Mùi thơm của nước dùng bay tới, quả nhiên rất hấp dẫn.
 
-Anh không nói được, cũng chẳng nói không.
+Y không nói được, cũng chẳng nói không.
 
 Chỉ chuyển hướng bước chân, đi tới chiếc bàn dài đặt bên vệ đường, ngồi xuống ghế băng rồi hất cằm ra hiệu cho Lâm Huyền Độ.
 
@@ -88,7 +88,7 @@ Một bó nhỏ được buộc bằng cọng cỏ, tràn đầy sức sống, t
 
 Ánh mắt Ân Vân Thương rời khỏi bó hoa, liền bắt gặp nụ cười của Lâm Huyền Độ.
 
-Một nụ cười ấm áp biết bao. Rạng rỡ mà gần gũi trong tầm tay hơn cả vầng thái dương treo trên trời cao. Trong đôi mắt đen láy ấy dường như chỉ chứa đựng duy nhất một mình anh. Đẹp đến nhường này.
+Một nụ cười ấm áp biết bao. Rạng rỡ mà gần gũi trong tầm tay hơn cả vầng thái dương treo trên trời cao. Trong đôi mắt đen láy ấy dường như chỉ chứa đựng duy nhất một mình y. Đẹp đến nhường này.
 
 Cứ như cún con vậy, hễ thấy người mình thích là chỉ biết quấn lấy dâng hết mọi thứ cho đối phương.
 
@@ -108,13 +108,13 @@ Vùng đồi hoang xung quanh trấn Thanh Thạch địa hình phức tạp, b�
 
 Ân Vân Thương đi phía trước, Vô Ngung ra khỏi vỏ nửa tấc, ánh sáng nhạt lưu chuyển trên thân kiếm, đẩy lùi sương mù ra một vòng.
 
-Lâm Huyền Độ đi sau anh, Thừa Ảnh nằm yên ắng trong vỏ, song thần sắc hắn cũng vô cùng cảnh giác.
+Lâm Huyền Độ đi sau y, Thừa Ảnh nằm yên ắng trong vỏ, song thần sắc hắn cũng vô cùng cảnh giác.
 
 Đi được chừng một tuần hương, Lâm Huyền Độ chợt dừng bước: “Có động tĩnh.”
 
 Ân Vân Thương cũng dừng lại theo.
 
-Khí vận của Long Ngạo Thiên khiến Lâm Huyền Độ sở hữu trực giác cực kỳ nhạy bén đối với nguy hiểm, anh đương nhiên tin tưởng. Huống chi trực giác của tu sĩ Kim Đan kỳ cũng mách bảo anh rằng xung quanh đây có thứ gì đó không ổn.
+Khí vận của Long Ngạo Thiên khiến Lâm Huyền Độ sở hữu trực giác cực kỳ nhạy bén đối với nguy hiểm, y đương nhiên tin tưởng. Huống chi trực giác của tu sĩ Kim Đan kỳ cũng mách bảo y rằng xung quanh đây có thứ gì đó không ổn.
 
 Lúc này họ phát hiện cách đó không xa có một ngôi miếu Thổ Địa bỏ hoang.
 
@@ -122,9 +122,9 @@ Ngôi miếu không lớn, hương hỏa đã dứt từ lâu, tấm hoành phi 
 
 Ân Vân Thương đứng ngoài bậc cửa, khẽ nheo mắt quét nhìn một vòng vào bên trong.
 
-“Có tàn dư linh lực của đệ tử Thái Diễn Tông.” Anh nói: “Nhưng rất nhạt.”
+“Có tàn dư linh lực của đệ tử Thái Diễn Tông.” Y nói: “Nhưng rất nhạt.”
 
-Anh dò xét kỹ càng trong miếu một hồi, bỗng dừng bước dưới một chân tường, ngồi xổm xuống dùng đầu ngón tay vê một nhúm đất lên.
+Y dò xét kỹ càng trong miếu một hồi, bỗng dừng bước dưới một chân tường, ngồi xổm xuống dùng đầu ngón tay vê một nhúm đất lên.
 
 Đất ẩm ướt, phảng phất mùi khét lẹt thoang thoảng. Còn ở kẽ gạch bị bụi bặm che phủ nơi góc tường mơ hồ hằn mấy vết cào không đều nhau. Vết cào rất sâu, mép lởm chởm, tựa như bị thứ gì đó dùng sức mạnh thô bạo cào rách.
 

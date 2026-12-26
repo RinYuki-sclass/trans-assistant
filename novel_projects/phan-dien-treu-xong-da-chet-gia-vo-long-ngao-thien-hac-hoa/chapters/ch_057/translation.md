@@ -10,15 +10,15 @@ Hắn cụp mắt, giọng nói khe khẽ: “Vẫn là thanh kiếm đã gãy l
 
 Chuyện này từ đầu đến cuối đều toát lên vẻ quỷ dị.
 
-Sau khi anh đẩy Lâm Huyền Độ xuống vách núi, đối phương tai qua nạn khỏi, may mắn thoát chết, trong lòng đối với anh hẳn chỉ còn lại hận ý, muốn tìm thấy thi thể anh để băm vằm thành tro cũng là điều dễ hiểu.
+Sau khi y đẩy Lâm Huyền Độ xuống vách núi, đối phương tai qua nạn khỏi, may mắn thoát chết, trong lòng đối với y hẳn chỉ còn lại hận ý, muốn tìm thấy thi thể y để băm vằm thành tro cũng là điều dễ hiểu.
 
 Thế nhưng Vô Ngung rõ ràng là hung khí làm hắn bị thương.
 
 Mang Vô Ngung đi, thậm chí còn sửa lại cho lành lặn, rốt cuộc là vì sao?
 
-Ân Vân Thương cảm thấy anh ngày càng không nhìn thấu nổi Lâm Huyền Độ.
+Ân Vân Thương cảm thấy y ngày càng không nhìn thấu nổi Lâm Huyền Độ.
 
-“Vô Ngung bị tổn hại quá nặng, đệ đã tìm rất nhiều người mới sửa xong.” Lâm Huyền Độ tiếp tục nói, như thể chẳng hề trông thấy vẻ mặt của anh, giọng điệu bình tĩnh đến mức gần như vô tội, “Luyện Khí Tông, Huyền Minh Các, cả tán tu nữa, trước sau tìm hơn mười vị thợ rèn, sửa suốt hơn hai năm trời mới miễn cưỡng nối lại được.”
+“Vô Ngung bị tổn hại quá nặng, đệ đã tìm rất nhiều người mới sửa xong.” Lâm Huyền Độ tiếp tục nói, như thể chẳng hề trông thấy vẻ mặt của y, giọng điệu bình tĩnh đến mức gần như vô tội, “Luyện Khí Tông, Huyền Minh Các, cả tán tu nữa, trước sau tìm hơn mười vị thợ rèn, sửa suốt hơn hai năm trời mới miễn cưỡng nối lại được.”
 
 “Kiếm hồn từng chịu tổn thương, linh tính kém xa trước kia, nhưng nền tảng vẫn còn, đây vẫn là thanh Vô Ngung của huynh.”
 
@@ -42,23 +42,23 @@ Gương mặt tuấn tú như ngọc mang theo ráng hồng, hắn cắn môi, �
 
 ......Chuyện này có ý gì?
 
-Như thể nhận ra ánh mắt của Ân Vân Thương, Lâm Huyền Độ đặt chén trà xuống, nghiêng đầu nhìn anh, lộ ra một nụ cười dịu dàng gần như e thẹn, nhưng lại chẳng nói một lời.
+Như thể nhận ra ánh mắt của Ân Vân Thương, Lâm Huyền Độ đặt chén trà xuống, nghiêng đầu nhìn y, lộ ra một nụ cười dịu dàng gần như e thẹn, nhưng lại chẳng nói một lời.
 
 Ân Vân Thương phải dùng sức lực rất lớn để kiềm chế bản thân, mới không bật dậy ngay tại chỗ.
 
-Chắc chắn chỉ là muốn băm vằm anh thành tro...... chỉ có thể là như vậy, không thể có khả năng nào khác.
+Chắc chắn chỉ là muốn băm vằm y thành tro...... chỉ có thể là như vậy, không thể có khả năng nào khác.
 
-Đừng nghĩ Lâm Huyền Độ đồi bại quá mức, đây là Long Ngạo Thiên, là sư đệ của anh, tuyệt đối không đời nào làm ra chuyện kinh thế hãi tục như thế......
+Đừng nghĩ Lâm Huyền Độ đồi bại quá mức, đây là Long Ngạo Thiên, là sư đệ của y, tuyệt đối không đời nào làm ra chuyện kinh thế hãi tục như thế......
 
 “Được rồi.” Ân Vân Thương vội vàng gọi dừng, “Không nhắc chuyện này nữa.”
 
-Anh đặt Vô Ngung lên đầu gối, nhịn không được mà vuốt ve hết lần này đến lần khác, thực sự yêu thích đến mức không nỡ rời tay.
+Y đặt Vô Ngung lên đầu gối, nhịn không được mà vuốt ve hết lần này đến lần khác, thực sự yêu thích đến mức không nỡ rời tay.
 
 Mặc kệ đi, dù sao Vô Ngung trở về là tốt.
 
-Rất nhanh anh lại nhớ tới một chuyện khác: “Liễu Thanh Âm đã xử lý hết đồ đạc của ta cả à?”
+Rất nhanh y lại nhớ tới một chuyện khác: “Liễu Thanh Âm đã xử lý hết đồ đạc của ta cả à?”
 
-Lúc anh chạy đi quá vội vàng, chẳng mang theo thứ gì, thực ra có rất nhiều đồ anh đã dùng từ lâu, trong lòng vẫn thấy tiếc nuối.
+Lúc y chạy đi quá vội vàng, chẳng mang theo thứ gì, thực ra có rất nhiều đồ y đã dùng từ lâu, trong lòng vẫn thấy tiếc nuối.
 
 “Không có.” Lâm Huyền Độ lắc đầu, “Đều ở chỗ đệ.”
 
@@ -68,9 +68,9 @@ Lúc anh chạy đi quá vội vàng, chẳng mang theo thứ gì, thực ra có
 
 Lâm Huyền Độ ngoan ngoãn gật đầu.
 
-Anh chậm rãi ngẩng đầu lên, nhìn Lâm Huyền Độ, cảm thấy chuyện này bắt đầu trở nên vô cùng nan giải: “Linh khí thì thôi đi...... ngươi lấy y phục của ta làm gì?”
+Y chậm rãi ngẩng đầu lên, nhìn Lâm Huyền Độ, cảm thấy chuyện này bắt đầu trở nên vô cùng nan giải: “Linh khí thì thôi đi...... ngươi lấy y phục của ta làm gì?”
 
-Lâm Huyền Độ không dám nhìn anh, cụp mắt rũ mi, giọng nói rất nhẹ: “Dùng để ngủ.”
+Lâm Huyền Độ không dám nhìn y, cụp mắt rũ mi, giọng nói rất nhẹ: “Dùng để ngủ.”
 
 “......Cái gì?”
 
@@ -78,49 +78,49 @@ Lâm Huyền Độ không dám nhìn anh, cụp mắt rũ mi, giọng nói rất
 
 Không kìm lại được...... tốt nhất là ngươi chỉ dùng để dễ ngủ thật.
 
-Anh không hy vọng thứ đồ này xuất hiện vào những lúc cần trợ hứng.
+Y không hy vọng thứ đồ này xuất hiện vào những lúc cần trợ hứng.
 
 Ân Vân Thương chẳng biết nên dùng biểu cảm gì để đối diện với câu nói này.
 
-Anh day day mi tâm, trong lòng đột nhiên dâng lên một nỗi áy náy vô cùng sâu sắc.
+Y day day mi tâm, trong lòng đột nhiên dâng lên một nỗi áy náy vô cùng sâu sắc.
 
-Anh lại nhớ tới những lời Lâm Huyền Độ nói lúc bóp cổ anh.
+Y lại nhớ tới những lời Lâm Huyền Độ nói lúc bóp cổ y.
 
 Lâm Huyền Độ bảo, chính Ân Vân Thương đã biến hắn thành ra bộ dạng này.
 
-Đương nhiên rồi, đây là tội lỗi căn bản không thể nào chối cãi. Ân Vân Thương đâu phải không biết sự thật, đâu phải không biết Lâm Huyền Độ lúc bấy giờ thích anh đến nhường nào. Thế nhưng anh vẫn kiên quyết hoàn thành nhiệm vụ phản diện kia.
+Đương nhiên rồi, đây là tội lỗi căn bản không thể nào chối cãi. Ân Vân Thương đâu phải không biết sự thật, đâu phải không biết Lâm Huyền Độ lúc bấy giờ thích y đến nhường nào. Thế nhưng y vẫn kiên quyết hoàn thành nhiệm vụ phản diện kia.
 
-Bởi vậy, Ân Vân Thương không có tư cách để nổi giận vì mấy chuyện này. Huống hồ sau khi thực sự nghe thấy những lời ấy, anh cũng chẳng cảm thấy tức giận bao nhiêu.
+Bởi vậy, Ân Vân Thương không có tư cách để nổi giận vì mấy chuyện này. Huống hồ sau khi thực sự nghe thấy những lời ấy, y cũng chẳng cảm thấy tức giận bao nhiêu.
 
-Anh chỉ kinh ngạc, và sau đó là áy náy.
+Y chỉ kinh ngạc, và sau đó là áy náy.
 
-Ân Vân Thương bỗng thấy cổ họng hơi khô, né tránh không muốn tiếp tục đề tài này nữa, anh cất Vô Ngung trở lại hộp kiếm, đưa tay định lấy chén trà.
+Ân Vân Thương bỗng thấy cổ họng hơi khô, né tránh không muốn tiếp tục đề tài này nữa, y cất Vô Ngung trở lại hộp kiếm, đưa tay định lấy chén trà.
 
 Đừng nói nữa, uống trà đi thôi.
 
-Lâm Huyền Độ rốt cuộc cũng quay mặt lại nhìn anh, ánh mắt dừng trên gương mặt anh một thoáng, chợt đưa tay nhấc chén trà trước mặt Ân Vân Thương lên, đổ phần trà đã nguội bớt vào chiếc khay đựng bã trên bàn, rồi rót đầy một chén ấm nóng khác, đẩy về bên tay anh.
+Lâm Huyền Độ rốt cuộc cũng quay mặt lại nhìn y, ánh mắt dừng trên gương mặt y một thoáng, chợt đưa tay nhấc chén trà trước mặt Ân Vân Thương lên, đổ phần trà đã nguội bớt vào chiếc khay đựng bã trên bàn, rồi rót đầy một chén ấm nóng khác, đẩy về bên tay y.
 
 Ân Vân Thương gật đầu cảm tạ, không cảm thấy có gì bất thường, bưng lên uống cạn.
 
-Chén trà này so với chén vừa nãy dường như có thêm một tầng hương hoa cực nhạt, giống như đã pha thêm thứ gì đó mà anh không nếm ra nổi.
+Chén trà này so với chén vừa nãy dường như có thêm một tầng hương hoa cực nhạt, giống như đã pha thêm thứ gì đó mà y không nếm ra nổi.
 
-Anh cúi đầu nhìn nước trà, trong vắt sáng ngời, không nhìn ra chút dị thường nào.
+Y cúi đầu nhìn nước trà, trong vắt sáng ngời, không nhìn ra chút dị thường nào.
 
 Chắc là ảo giác.
 
-Anh uống cạn chén trà ấy, đặt chén xuống, cân nhắc câu từ, đang định mở miệng nói chuyện, kết quả lời còn chưa ra khỏi miệng, tầm nhìn liền bỗng nhiên chao đảo một cái.
+Y uống cạn chén trà ấy, đặt chén xuống, cân nhắc câu từ, đang định mở miệng nói chuyện, kết quả lời còn chưa ra khỏi miệng, tầm nhìn liền bỗng nhiên chao đảo một cái.
 
 Cơn choáng váng ấy rất khẽ, tựa như mặt nước bị gió thổi gợn sóng trong chớp mắt, sau đó lại khôi phục vẻ yên ả.
 
-Thế nhưng Ân Vân Thương cảm nhận được tứ chi mình đang dần dần mềm nhũn, như thể có thứ gì đó từ sâu trong đan điền dâng lên, lan dọc theo kinh mạch ra khắp toàn thân, rút cạn từng tia sức lực từ trong xương cốt anh.
+Thế nhưng Ân Vân Thương cảm nhận được tứ chi mình đang dần dần mềm nhũn, như thể có thứ gì đó từ sâu trong đan điền dâng lên, lan dọc theo kinh mạch ra khắp toàn thân, rút cạn từng tia sức lực từ trong xương cốt y.
 
-Anh đột ngột ngẩng đầu nhìn thẳng vào Lâm Huyền Độ.
+Y đột ngột ngẩng đầu nhìn thẳng vào Lâm Huyền Độ.
 
-Lâm Huyền Độ ngồi đối diện anh, dáng ngồi đoan chính, hai tay đan vào nhau đặt trên mặt bàn, đang lặng lẽ nhìn anh.
+Lâm Huyền Độ ngồi đối diện y, dáng ngồi đoan chính, hai tay đan vào nhau đặt trên mặt bàn, đang lặng lẽ nhìn y.
 
 Thấy Ân Vân Thương nhìn sang, khóe môi hắn cong lên một độ cong cực nhạt, giữa chân mày mang theo thứ thần sắc đơn thuần giống như thiếu niên, lại gần như quyến luyến.
 
-Ân Vân Thương một tay chống mép bàn, định đứng dậy, nhưng đầu gối mềm nhũn, cả người đổ ập về phía trước. Lâm Huyền Độ đứng lên, vững vàng đỡ lấy anh.
+Ân Vân Thương một tay chống mép bàn, định đứng dậy, nhưng đầu gối mềm nhũn, cả người đổ ập về phía trước. Lâm Huyền Độ đứng lên, vững vàng đỡ lấy y.
 
 Đúng vậy.
 
@@ -130,11 +130,11 @@ Vừa mới dùng chiêu này với hắn ở trong bí cảnh xong, kết quả
 
 Ân Vân Thương cười lạnh một tiếng, khẽ nói một câu: “Lâm tiên tôn, thật là thủ đoạn cao tay.”
 
-Anh đâu phải không phối hợp, Lâm Huyền Độ việc gì cứ nhất định phải làm thế này?
+Y đâu phải không phối hợp, Lâm Huyền Độ việc gì cứ nhất định phải làm thế này?
 
-Thực ra, Ân Vân Thương không hề nhận ra rằng, anh ở chỗ Lâm Huyền Độ vốn chẳng còn chút chữ tín nào để nói nữa. Lâm Huyền Độ của hiện tại đối với từng cử động của anh đều kinh sợ như chim sợ cành cong, lúc nào cũng mang tâm thế thấp thỏm bất an. Vậy nên mới đưa ra lựa chọn như thế.
+Thực ra, Ân Vân Thương không hề nhận ra rằng, y ở chỗ Lâm Huyền Độ vốn chẳng còn chút chữ tín nào để nói nữa. Lâm Huyền Độ của hiện tại đối với từng cử động của y đều kinh sợ như chim sợ cành cong, lúc nào cũng mang tâm thế thấp thỏm bất an. Vậy nên mới đưa ra lựa chọn như thế.
 
-Lâm Huyền Độ một tay đỡ sau lưng Ân Vân Thương, một tay vòng qua eo anh, dùng gò má cọ cọ vào người anh.
+Lâm Huyền Độ một tay đỡ sau lưng Ân Vân Thương, một tay vòng qua eo y, dùng gò má cọ cọ vào người y.
 
 Giống hệt một con chó hoang cuối cùng cũng tìm lại được chủ nhân.
 
@@ -144,9 +144,9 @@ Giờ mới giả vờ đáng thương e là cũng quá muộn.
 
 Ân Vân Thương tặc lưỡi một tiếng, cảm thấy trời đất quay cuồng, muốn đẩy người ra cũng chẳng còn sức lực.
 
-Ý thức của anh đang mờ dần đi nhanh chóng, cứ như bị bọc trong một lớp bông gòn, mọi giác quan đều trở nên xa xăm, chỉ còn lại cánh tay đang vòng ngang eo của Lâm Huyền Độ, cách một lớp y phục truyền tới hơi ấm nóng hổi.
+Ý thức của y đang mờ dần đi nhanh chóng, cứ như bị bọc trong một lớp bông gòn, mọi giác quan đều trở nên xa xăm, chỉ còn lại cánh tay đang vòng ngang eo của Lâm Huyền Độ, cách một lớp y phục truyền tới hơi ấm nóng hổi.
 
-Anh nghe thấy giọng nói của Lâm Huyền Độ vang lên bên tai, mang theo ý cười, tựa như đang dỗ dành một đứa trẻ ồn ào đi ngủ, lại tựa như sau khi rốt cuộc cũng chờ được khoảnh khắc này, bất giác thở phào nhẹ nhõm.
+Y nghe thấy giọng nói của Lâm Huyền Độ vang lên bên tai, mang theo ý cười, tựa như đang dỗ dành một đứa trẻ ồn ào đi ngủ, lại tựa như sau khi rốt cuộc cũng chờ được khoảnh khắc này, bất giác thở phào nhẹ nhõm.
 
 “Sư huynh, huynh ngủ một giấc trước đi.”
 

@@ -118,7 +118,7 @@ Phải chăng có thể quay về đêm trước khi bị diệt môn, giữ l�
 
 Để bản thân không phải trải qua một cuộc đời chìm nổi gập ghềnh đến vậy nữa.
 
-Hay là quay về trước lúc Ân Vân Thương đẩy hắn xuống vách núi, hỏi anh rốt cuộc là vì sao?
+Hay là quay về trước lúc Ân Vân Thương đẩy hắn xuống vách núi, hỏi y rốt cuộc là vì sao?
 
 Liệu hắn có thể dựa vào chút ký ức này để nhìn thấu bộ mặt thật ẩn dưới những lời lẽ của sư huynh——bộ mặt bị bọc kín bởi tầng tầng lớp lớp dối trá kia hay không?
 

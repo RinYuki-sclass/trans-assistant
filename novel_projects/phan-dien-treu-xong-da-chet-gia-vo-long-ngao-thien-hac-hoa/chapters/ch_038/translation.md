@@ -1,8 +1,8 @@
 # Chương 38: Trừ thủy yêu
 
-Ân Vân Thương đang ngồi dưới gốc cây lê trong sân sưởi nắng, trên mắt đã thay một dải vải mới sạch sẽ; tuy đã khỏi quá nửa nhưng anh chê ánh sáng chói mắt nên lười tháo ra.
+Ân Vân Thương đang ngồi dưới gốc cây lê trong sân sưởi nắng, trên mắt đã thay một dải vải mới sạch sẽ; tuy đã khỏi quá nửa nhưng y chê ánh sáng chói mắt nên lười tháo ra.
 
-Lâm Huyền Độ ngồi xuống chiếc ghế đá bên cạnh anh, đưa qua một gói giấy dầu.
+Lâm Huyền Độ ngồi xuống chiếc ghế đá bên cạnh y, đưa qua một gói giấy dầu.
 
 “Bánh đậu xanh?” Ân Vân Thương sờ thử một cái, đưa qua đưa lại dưới chóp mũi, ngửi thấy mùi hương ngọt ngào quen thuộc.
 
@@ -10,7 +10,7 @@ Lâm Huyền Độ ngồi xuống chiếc ghế đá bên cạnh anh, đưa qua 
 
 Ân Vân Thương mở gói giấy dầu ra cắn một miếng, nhai nhai, chẳng bình luận câu nào, nhưng lại ăn sạch cả chiếc bánh.
 
-Lâm Huyền Độ nhìn dáng vẻ hai bên má anh khẽ phồng lên rồi nuốt xuống, niềm vui sướng chẳng rõ nguyên do trong lòng lại dâng trào.
+Lâm Huyền Độ nhìn dáng vẻ hai bên má y khẽ phồng lên rồi nuốt xuống, niềm vui sướng chẳng rõ nguyên do trong lòng lại dâng trào.
 
 “Đại sư huynh.” Hắn lên tiếng, “Sắp tới đại sư huynh còn nhận nhiệm vụ nữa không?”
 
@@ -22,7 +22,7 @@ Lâm Huyền Độ nhìn dáng vẻ hai bên má anh khẽ phồng lên rồi nu
 
 Con tiểu hồ ly chui ra từ tay áo Lâm Huyền Độ, nhảy tót lên đầu gối Ân Vân Thương cuộn tròn thành một cục. Ân Vân Thương đưa tay gẩy gẩy đôi tai nó, thấy khá thú vị.
 
-Lâm Huyền Độ ngồi bên cạnh anh, nhìn bàn tay anh nhẹ nhàng xoa nắn chỏm lông đỏ ấy, chợt nhớ tới cuộn giấy Tô Tiểu Mãn nhét cho mình trước lúc lên đường.
+Lâm Huyền Độ ngồi bên cạnh y, nhìn bàn tay y nhẹ nhàng xoa nắn chỏm lông đỏ ấy, chợt nhớ tới cuộn giấy Tô Tiểu Mãn nhét cho mình trước lúc lên đường.
 
 “Lâm đạo hữu, đây là bí kíp trân quý của muội! Huynh mang về xem kỹ đi, bảo đảm hữu dụng!”
 
@@ -42,7 +42,7 @@ Hắn vội vàng nhét thứ đó trở lại vào trong, vành tai nóng rực
 
 Lâm Huyền Độ đón lấy tiểu hồ ly, đứng dậy đi theo sau Ân Vân Thương. Ánh nắng xuyên qua kẽ lá cây lê rọi xuống tấm lưng cao ráo thanh tú ấy.
 
-Lâm Huyền Độ nhìn anh, bước nhanh hơn để theo kịp.
+Lâm Huyền Độ nhìn y, bước nhanh hơn để theo kịp.
 
 [Ting——Độ hảo cảm của nhân vật chính +5. Độ hảo cảm hiện tại: 73.]
 
@@ -52,7 +52,7 @@ Lâm Huyền Độ nhìn anh, bước nhanh hơn để theo kịp.
 
 Ân Vân Thương đi phía trước, nghe thấy tiếng nhắc nhở trong đầu, bước chân khựng lại một nhịp rồi tiếp tục tiến bước.
 
-“……Tôi hiểu.”
+“……Ta hiểu.”
 
 Thị trấn phía nam tên là Lâm Khê, quả thật đang gặp họa thủy yêu.
 
@@ -66,33 +66,33 @@ Rõ ràng đang giữa dịp đầu xuân năm mới, trên trấn lại chẳng
 
 Ân Vân Thương đứng ở đầu trấn, nhìn thấy bên bờ suối đằng xa dựng một tòa tế đàn đơn sơ, bên trên bày hoa quả gia súc, còn buộc dải lụa đỏ, trông hệt như đang lo việc hỉ.
 
-Anh nhíu mày, quay sang nhìn Lâm Huyền Độ: “Thủy yêu nào mà bày vẽ phô trương thế?”
+Y nhíu mày, quay sang nhìn Lâm Huyền Độ: “Thủy yêu nào mà bày vẽ phô trương thế?”
 
 Lâm Huyền Độ lật xem hồ sơ do người quản sự địa phương đưa tới, chân mày cũng khẽ nhíu lại: “Nghe nói là một con cá chép tinh, tu hành mấy trăm năm, khai mở linh trí, hóa thành hình người mê hoặc dân làng. Ban đầu chỉ thỉnh thoảng hiển linh, sau bắt đầu đòi đồ cúng tế, về sau thì…… đòi người.”
 
 Ân Vân Thương nghe xong cười khẩy một tiếng: “Chỉ một con cá chép tinh mà cũng dám ngông cuồng đến thế?”
 
-Dải vải trên mắt anh đã tháo bỏ hoàn toàn, đôi đồng tử màu vàng kim dưới ánh nắng khôi phục vẻ sắc bén thường ngày, chỉ thi thoảng bị tia sáng mạnh chiếu vào mới khẽ nheo lại một chút.
+Dải vải trên mắt y đã tháo bỏ hoàn toàn, đôi đồng tử màu vàng kim dưới ánh nắng khôi phục vẻ sắc bén thường ngày, chỉ thi thoảng bị tia sáng mạnh chiếu vào mới khẽ nheo lại một chút.
 
-Anh vẫy tay gọi Lâm Huyền Độ, đi thẳng về phía nha môn trong trấn.
+Y vẫy tay gọi Lâm Huyền Độ, đi thẳng về phía nha môn trong trấn.
 
 Lâm Huyền Độ ôm con tiểu hồ ly lông đỏ theo sát phía sau, tiểu hồ ly thò đầu từ vai hắn ra hít hít không khí, ngáp một cái rõ to.
 
 Ân Vân Thương bước đi tùy ý, nhưng trong lòng vẫn vướng bận chuyện khác.
 
-Đêm qua Hệ thống lại thúc giục anh thêm một lần, bảo anh mau chóng hoàn thành phân đoạn phản diện mấu chốt kia: đâm thương Lâm Huyền Độ, đẩy hắn xuống vách núi để hắn nhận được truyền thừa thượng cổ.
+Đêm qua Hệ thống lại thúc giục y thêm một lần, bảo y mau chóng hoàn thành phân đoạn phản diện mấu chốt kia: đâm thương Lâm Huyền Độ, đẩy hắn xuống vách núi để hắn nhận được truyền thừa thượng cổ.
 
-Chuyện này anh đã trì hoãn quá lâu.
+Chuyện này y đã trì hoãn quá lâu.
 
-Mỗi lần nhìn vào đôi mắt của Lâm Huyền Độ, trong lòng anh lại nghẹn ứ.
+Mỗi lần nhìn vào đôi mắt của Lâm Huyền Độ, trong lòng y lại nghẹn ứ.
 
-Khi người kia nhìn anh, trong đôi con ngươi đen nhánh ánh lên hình bóng anh, ngoan ngoãn mà chuyên chú, tựa như đem trọn vẹn mọi tin cậy và niềm yêu mến dâng lên trước mặt anh.
+Khi người kia nhìn y, trong đôi con ngươi đen nhánh ánh lên hình bóng y, ngoan ngoãn mà chuyên chú, tựa như đem trọn vẹn mọi tin cậy và niềm yêu mến dâng lên trước mặt y.
 
-Một người như thế, anh làm sao nỡ xuống tay?
+Một người như thế, y làm sao nỡ xuống tay?
 
 Ân Vân Thương càng nghĩ càng phiền.
 
-Anh vốn đã muốn tìm kẻ nào đó để luyện tay trút giận từ lâu, con thủy yêu lần này vừa khéo đâm đầu vào họng súng, đành tự cầu phúc cho bản thân vậy.
+Y vốn đã muốn tìm kẻ nào đó để luyện tay trút giận từ lâu, con thủy yêu lần này vừa khéo đâm đầu vào họng súng, đành tự cầu phúc cho bản thân vậy.
 
 Tới phủ quan, người phụ trách lập tức ra đón tiếp họ.
 
@@ -104,7 +104,7 @@ Lý chính của trấn Lâm Khê là một ông lão gầy quắt họ Lữ, v�
 
 Ân Vân Thương tặc lưỡi một tiếng, khẽ nhấc tay, dùng linh lực đỡ Lữ lý chính đứng dậy: “Không cần đa lễ, chúng ta đến đây chính là để giải quyết chuyện này giúp các ngươi.”
 
-“Tên Hà Thần kia trông bộ dạng thế nào?” Anh hỏi.
+“Tên Hà Thần kia trông bộ dạng thế nào?” Y hỏi.
 
 “Tiểu lão nhi chưa từng tận mắt thấy, chỉ nghe người lái đò chở lễ vật kể lại, lúc ban đêm sương mù nổi lên, giữa lòng sông sẽ trỗi dậy một quầng sáng vàng óng trông như ngai vàng, thứ kia ngồi chễm chệ phía trên, mờ mờ ảo ảo chẳng nhìn rõ mặt mũi……”
 
@@ -114,7 +114,7 @@ Cá chép tinh tầm ngũ giai.
 
 Đối với vị sát thần như Ân Vân Thương mà nói, chẳng đáng là gì.
 
-Anh xoay người bước ra ngoài: “Bao giờ thì đưa lễ vật đi?”
+Y xoay người bước ra ngoài: “Bao giờ thì đưa lễ vật đi?”
 
 Lữ lý chính khựng lại một chút: “Ngay…… ngay đêm nay, vào giờ canh ba ạ.”
 
@@ -128,7 +128,7 @@ Lâm Huyền Độ không lên thuyền.
 
 Hắn ẩn mình trong bụi lau sậy bên bờ, lặng lẽ dõi theo mặt nước.
 
-Trước đó Ân Vân Thương dặn hắn canh giữ trên bờ, là phòng khi con cá chép tinh kia quả thực có chút bản lĩnh, trốn thoát khỏi tay anh được thì đường duy nhất để chạy trốn ắt là đường bộ.
+Trước đó Ân Vân Thương dặn hắn canh giữ trên bờ, là phòng khi con cá chép tinh kia quả thực có chút bản lĩnh, trốn thoát khỏi tay y được thì đường duy nhất để chạy trốn ắt là đường bộ.
 
 Đương nhiên, xác suất đó gần như bằng không.
 
@@ -142,11 +142,11 @@ Bóng hình kia ngự cao trên mặt nước, mình khoác giáp vàng, đầu 
 
 Nó mở miệng, giọng nói trầm đục vang dội, cố tình tạo ra vẻ uy nghiêm.
 
-Ân Vân Thương không đáp lời. Anh chỉ đứng dậy, thong thả phủi lớp bụi vốn chẳng tồn tại trên vạt áo, rồi bước về phía quầng kim quang kia.
+Ân Vân Thương không đáp lời. Y chỉ đứng dậy, thong thả phủi lớp bụi vốn chẳng tồn tại trên vạt áo, rồi bước về phía quầng kim quang kia.
 
-Anh giẫm lên mặt nước, được linh khí nâng đỡ bước đi giữa không trung, thế nhưng mỗi bước chân đều vững vàng như giẫm trên đất liền; gợn sóng từ dưới chân anh lan tỏa thành từng vòng tròn rồi lại trở về phẳng lặng.
+Y giẫm lên mặt nước, được linh khí nâng đỡ bước đi giữa không trung, thế nhưng mỗi bước chân đều vững vàng như giẫm trên đất liền; gợn sóng từ dưới chân y lan tỏa thành từng vòng tròn rồi lại trở về phẳng lặng.
 
-Gió đêm thổi bay những lọn tóc lòa xòa trước trán anh, để lộ đôi mắt vàng kim trong trẻo lạnh lẽo, rực sáng hơn quầng sáng phù phiếm trên mặt nước kia gấp bao nhiêu lần.
+Gió đêm thổi bay những lọn tóc lòa xòa trước trán y, để lộ đôi mắt vàng kim trong trẻo lạnh lẽo, rực sáng hơn quầng sáng phù phiếm trên mặt nước kia gấp bao nhiêu lần.
 
 “Ngươi chính là Hà Thần?”
 
@@ -176,7 +176,7 @@ Bản thể của cá chép tinh lộ nguyên hình——một con cá chép to�
 
 Rồi rơi xuống mặt hồ.
 
-Anh thong dong lên tiếng, giọng không lớn nhưng truyền rõ mồn một khắp cả dải bờ sông: “Chạy cái gì? Mấy chiêu mèo cào mà ngươi lấy làm kiêu hãnh chẳng phải đều bị ta phá sạch rồi sao?”
+Y thong dong lên tiếng, giọng không lớn nhưng truyền rõ mồn một khắp cả dải bờ sông: “Chạy cái gì? Mấy chiêu mèo cào mà ngươi lấy làm kiêu hãnh chẳng phải đều bị ta phá sạch rồi sao?”
 
 Con cá chép tinh kia khựng lại cách đó trăm mét, ngoái đầu nhìn, trong đôi đồng tử dọc ngập tràn kinh hãi và oán độc. Nó đã đâm sầm vào kết giới linh lực do Ân Vân Thương giăng sẵn, căn bản không thể thoát ra.
 

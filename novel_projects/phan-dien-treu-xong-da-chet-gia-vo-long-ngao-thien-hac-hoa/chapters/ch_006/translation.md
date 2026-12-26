@@ -32,7 +32,7 @@ Lâm Huyền Độ đành ngoan ngoãn ngậm miệng.
 
 Hắn mở trừng mắt, nhìn chằm chằm vào đỉnh màn, lắng nghe tiếng mưa ngoài cửa sổ rốt cuộc cũng trút xuống, cảm nhận hơi thở của người trên vai mình dần trở nên dài và đều.
 
-Thân nhiệt của Ân Vân Thương xuyên qua lớp áo mỏng truyền sang, cánh tay anh vòng ngang eo Lâm Huyền Độ, ôm rất chặt, cứ như sợ hắn chạy trốn.
+Thân nhiệt của Ân Vân Thương xuyên qua lớp áo mỏng truyền sang, cánh tay y vòng ngang eo Lâm Huyền Độ, ôm rất chặt, cứ như sợ hắn chạy trốn.
 
 Ân Vân Thương thật sự ngủ say.
 
@@ -76,9 +76,9 @@ Chẳng biết từ lúc nào, cũng thiếp đi.
 
 Sáng sớm.
 
-Lúc Ân Vân Thương tỉnh dậy, anh cảm thấy đầu hơi choáng, cả người cứ như bị ai lấy dây thừng trói chặt suốt một đêm, khắp mình mẩy chẳng chỗ nào thoải mái.
+Lúc Ân Vân Thương tỉnh dậy, y cảm thấy đầu hơi choáng, cả người cứ như bị ai lấy dây thừng trói chặt suốt một đêm, khắp mình mẩy chẳng chỗ nào thoải mái.
 
-Anh lật người, sờ sang bên cạnh chỉ thấy mảng đệm trống trơn.
+Y lật người, sờ sang bên cạnh chỉ thấy mảng đệm trống trơn.
 
 Chăn được gấp gọn gàng vuông vức, gối đặt ngay ngắn chỉnh tề, ngay cả nếp nhăn trên ga giường cũng được vuốt phẳng phiu cẩn thận, trên tấm chăn bông vẫn còn vương chút hơi ấm sót lại, nhưng người thì đã đi đâu mất bóng.
 
@@ -86,39 +86,39 @@ Chăn được gấp gọn gàng vuông vức, gối đặt ngay ngắn chỉnh 
 
 Người nào cơ?
 
-Chẳng phải xưa nay anh vẫn ngủ một mình hay sao? Tại sao anh lại có cảm giác bên cạnh mình lẽ ra phải có thêm một người nữa?
+Chẳng phải xưa nay y vẫn ngủ một mình hay sao? Tại sao y lại có cảm giác bên cạnh mình lẽ ra phải có thêm một người nữa?
 
 Ân Vân Thương nằm nguyên tại chỗ, nhìn chằm chằm đỉnh màn, bắt đầu ra sức hồi tưởng xem tối qua đã xảy ra chuyện gì.
 
-Anh nhớ mình đã uống rượu. Nhớ Lâm Huyền Độ tới châm hương. Nhớ mình bị đau đầu. Nhớ mình bảo Lâm Huyền Độ bóp đầu cho.
+Y nhớ mình đã uống rượu. Nhớ Lâm Huyền Độ tới châm hương. Nhớ mình bị đau đầu. Nhớ mình bảo Lâm Huyền Độ bóp đầu cho.
 
 Sau đó thì sao?
 
-Sau đó… hình như anh gối đầu lên đùi Lâm Huyền Độ.
+Sau đó… hình như y gối đầu lên đùi Lâm Huyền Độ.
 
 Ân Vân Thương nhắm tịt mắt lại.
 
-Rồi sau đó nữa… hình như anh túm lấy Lâm Huyền Độ không cho hắn đi.
+Rồi sau đó nữa… hình như y túm lấy Lâm Huyền Độ không cho hắn đi.
 
 Hàng mi Ân Vân Thương run lên bần bật.
 
-Rồi sau nữa… hình như anh kéo Lâm Huyền Độ lên giường, ôm người ta ngủ nguyên đêm.
+Rồi sau nữa… hình như y kéo Lâm Huyền Độ lên giường, ôm người ta ngủ nguyên đêm.
 
 Ân Vân Thương vùi mặt vào trong chăn, bật ra một tiếng rên nghẹn gần như tuyệt vọng.
 
-Anh nhớ ra rồi.
+Y nhớ ra rồi.
 
 Nhớ ra sạch sành sanh.
 
-Bao gồm cả bộ dạng anh gối lên đùi Lâm Huyền Độ mà ư ử rên rỉ, bao gồm cả dáng vẻ anh níu tay áo Lâm Huyền Độ làm nũng, bao gồm cả cảnh anh vùi mặt vào hõm cổ Lâm Huyền Độ cọ tới cọ lui.
+Bao gồm cả bộ dạng y gối lên đùi Lâm Huyền Độ mà ư ử rên rỉ, bao gồm cả dáng vẻ y níu tay áo Lâm Huyền Độ làm nũng, bao gồm cả cảnh y vùi mặt vào hõm cổ Lâm Huyền Độ cọ tới cọ lui.
 
-Anh tiêu đời rồi.
+Y tiêu đời rồi.
 
 Đường đường là Ân Vân Thương, đại đệ tử thủ tịch Thái Diễn Tông, thiên tài kiếm đạo Kim Đan kỳ, thế mà lại lôi một tên tạp dịch ngoại môn ngủ cùng mình suốt một đêm.
 
-Chuyện này mà đồn ra ngoài, anh còn mặt mũi nào sống trong tông môn nữa?
+Chuyện này mà đồn ra ngoài, y còn mặt mũi nào sống trong tông môn nữa?
 
-“Hệ thống.” Anh vùi trong chăn cất tiếng.
+“Hệ thống.” Y vùi trong chăn cất tiếng.
 
 [Có.]
 
@@ -138,7 +138,7 @@ Chuyện này mà đồn ra ngoài, anh còn mặt mũi nào sống trong tông 
 
 [Có.]
 
-“Ngươi nói xem giờ tôi ra ngoài gặp hắn, có phải cũng sẽ ngượng lắm không?”
+“Ngươi nói xem giờ ta ra ngoài gặp hắn, có phải cũng sẽ ngượng lắm không?”
 
 [Theo phân tích của hệ thống, xác suất lớn là có. Đề nghị ký chủ giả vờ như chưa từng có chuyện gì xảy ra, đợi tâm trạng ổn định rồi hãy tiếp xúc với Lâm Huyền Độ.]
 
@@ -148,9 +148,9 @@ Chuyện này mà đồn ra ngoài, anh còn mặt mũi nào sống trong tông 
 
 Ân Vân Thương ngẫm nghĩ.
 
-Cũng phải. Dù sao bình thường anh đối xử với Lâm Huyền Độ vẫn là thái độ này. Hôm nay cứ giữ nguyên thế là xong.
+Cũng phải. Dù sao bình thường y đối xử với Lâm Huyền Độ vẫn là thái độ này. Hôm nay cứ giữ nguyên thế là xong.
 
-Anh hít sâu một hơi, vừa định đứng dậy thì chợt nhớ ra điều gì.
+Y hít sâu một hơi, vừa định đứng dậy thì chợt nhớ ra điều gì.
 
 “À đúng rồi, còn điểm phản diện thì sao? Tối qua có tăng chút nào không?”
 
@@ -160,7 +160,7 @@ Anh hít sâu một hơi, vừa định đứng dậy thì chợt nhớ ra đi�
 
 Hai trăm? Một đêm mà tăng hẳn hai trăm?
 
-Trước đây anh sai bưng trà rót nước, gánh nước phạt đứng, bận rộn mấy ngày trời mới tăng chưa tới một trăm. Kết quả tối qua chỉ đau đầu, uống rượu, ôm Lâm Huyền Độ ngủ một giấc mà tăng vọt hai trăm?
+Trước đây y sai bưng trà rót nước, gánh nước phạt đứng, bận rộn mấy ngày trời mới tăng chưa tới một trăm. Kết quả tối qua chỉ đau đầu, uống rượu, ôm Lâm Huyền Độ ngủ một giấc mà tăng vọt hai trăm?
 
 “Hệ thống, ngươi có tính nhầm không đấy?”
 
@@ -168,11 +168,11 @@ Trước đây anh sai bưng trà rót nước, gánh nước phạt đứng, b�
 
 Ân Vân Thương im lặng một lát.
 
-“Nghĩa là tôi càng mất mặt, điểm phản diện càng cao?”
+“Nghĩa là ta càng mất mặt, điểm phản diện càng cao?”
 
 [Có thể hiểu như vậy.]
 
-“Thế chẳng lẽ sau này tôi phải năng mất mặt một chút mới hoàn thành được nhiệm vụ à?”
+“Thế chẳng lẽ sau này ta phải năng mất mặt một chút mới hoàn thành được nhiệm vụ à?”
 
 […Hệ thống không kiến nghị ký chủ cố ý làm vậy. Nhưng xét trên phương diện khách quan, phản ứng chân thật của ký chủ trong trạng thái thả lỏng quả thực dễ kích hoạt tăng trưởng điểm phản diện hơn.]
 
@@ -184,9 +184,9 @@ Chẳng phải chỉ là ôm nhau ngủ một giấc thôi sao? Chẳng phải c
 
 Qua hết rồi.
 
-Dẫu sao anh — Ân Vân Thương — cây ngay không sợ chết đứng, chẳng có gì phải giấu giếm.
+Dẫu sao y — Ân Vân Thương — cây ngay không sợ chết đứng, chẳng có gì phải giấu giếm.
 
-Anh nghĩ vậy rồi bước xuống giường, rửa mặt thay y phục, đoạn đẩy cửa phòng bước ra.
+Y nghĩ vậy rồi bước xuống giường, rửa mặt thay y phục, đoạn đẩy cửa phòng bước ra.
 
 Ngoài sân mưa đã tạnh, không khí trong lành đến mức ngọt lịm. Lâm Huyền Độ đang đứng ở cửa bếp, trên tay bưng bát canh giải rượu vừa nấu xong, cúi đầu nhìn làn khói ấm bốc lên từ miệng bát.
 
@@ -204,33 +204,33 @@ Cả hai cứ mặt không biểu cảm nhìn nhau như thế, làm như tối q
 
 Ân Vân Thương bước tới, đón lấy bát từ tay hắn, cúi đầu uống một ngụm.
 
-“Cũng được.” Anh nói, giọng nhàn nhạt.
+“Cũng được.” Y nói, giọng nhàn nhạt.
 
 Lâm Huyền Độ rũ mắt xuống, vẫn giữ nguyên vẻ vinh nhục chẳng màng, bình tĩnh khó lường: “Đa tạ đại sư huynh quá khen.”
 
 Một cơn gió thổi qua, làm lay động mấy sợi tóc mai của Ân Vân Thương.
 
-Anh đưa bát trả lại, nhìn Lâm Huyền Độ, đôi mắt đào hoa khẽ nheo, trên mặt chẳng nhìn ra chút cảm xúc nào.
+Y đưa bát trả lại, nhìn Lâm Huyền Độ, đôi mắt đào hoa khẽ nheo, trên mặt chẳng nhìn ra chút cảm xúc nào.
 
-“Tối qua—” Anh mở miệng.
+“Tối qua—” Y mở miệng.
 
 Lâm Huyền Độ ngẩng đầu lên.
 
 “Tối qua ngươi châm hương rất khá.” Ân Vân Thương nói, ngữ điệu vẫn hờ hững như cũ, “Hương an thần công hiệu rất tốt.”
 
-Lâm Huyền Độ nhìn anh một thoáng.
+Lâm Huyền Độ nhìn y một thoáng.
 
 “…Vâng, thưa đại sư huynh.”
 
 Ân Vân Thương xoay người bỏ đi.
 
-Anh bước đi rất vững, nhịp chân khoan thai chẳng vội vã, vạt áo bào khẽ tung trong gió sớm, toát lên trọn vẹn khí chất tiên phong đạo cốt, siêu phàm thoát tục.
+Y bước đi rất vững, nhịp chân khoan thai chẳng vội vã, vạt áo bào khẽ tung trong gió sớm, toát lên trọn vẹn khí chất tiên phong đạo cốt, siêu phàm thoát tục.
 
-Chỉ có chính anh biết, tim mình đang đập nhanh muốn nổ tung.
+Chỉ có chính y biết, tim mình đang đập nhanh muốn nổ tung.
 
-Còn đôi tai của anh nữa.
+Còn đôi tai của y nữa.
 
-Nếu anh đoán không nhầm, lúc này hẳn đang đỏ rực.
+Nếu y đoán không nhầm, lúc này hẳn đang đỏ rực.
 
 May mà Lâm Huyền Độ chỉ nhìn thấy mỗi tấm lưng.
 

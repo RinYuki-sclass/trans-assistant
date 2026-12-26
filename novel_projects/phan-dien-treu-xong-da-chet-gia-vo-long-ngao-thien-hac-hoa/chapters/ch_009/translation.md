@@ -2,9 +2,9 @@
 
 Lúc Ân Vân Thương thu kiếm, vầng trăng đã lên tới đỉnh trời.
 
-Anh khẽ thở dốc, bên thái dương rịn ra một lớp mồ hôi mỏng, y phục trắng thấm ướt dính sát vào người, phác họa đường nét thân hình thanh mảnh mà rắn rỏi của thiếu niên. Ánh trăng rọi xuống người anh, phản chiếu lớp mồ hôi mỏng ấy lấp lánh tựa vụn bạc.
+Y khẽ thở dốc, bên thái dương rịn ra một lớp mồ hôi mỏng, y phục trắng thấm ướt dính sát vào người, phác họa đường nét thân hình thanh mảnh mà rắn rỏi của thiếu niên. Ánh trăng rọi xuống người y, phản chiếu lớp mồ hôi mỏng ấy lấp lánh tựa vụn bạc.
 
-Anh chợt giơ tay, ngón trỏ hơi cong lại, búng nhẹ về phía cây lê.
+Y chợt giơ tay, ngón trỏ hơi cong lại, búng nhẹ về phía cây lê.
 
 Một luồng kiếm khí từ đầu ngón tay bay ra, chuẩn xác chém đứt cành lá phía trên nhánh cây nơi Lâm Huyền Độ đang ngồi.
 
@@ -40,7 +40,7 @@ Thế là hắn làm ra hành động táo bạo nhất suốt năm năm qua.
 
 Ân Vân Thương đang bước vào nhà, chợt nghe sau lưng truyền tới một tiếng trầm đục.
 
-Anh thu kiếm quay đầu lại, trông thấy Lâm Huyền Độ vừa từ trên cây nhảy xuống.
+Y thu kiếm quay đầu lại, trông thấy Lâm Huyền Độ vừa từ trên cây nhảy xuống.
 
 Nói chính xác hơn là ngã xuống, bởi tư thế tiếp đất rõ ràng không ổn, cả người hắn lảo đảo về phía trước hai bước, suýt chút nữa thì ngã nhào.
 
@@ -52,7 +52,7 @@ Không giống nhục thân cường kiện của tu sĩ Kim Đan kỳ, người
 
 Ngu chết cho xong!
 
-…… Không được, hắn chết đi thì mình ăn gì? Từ khổ sang sướng thì dễ, từ sướng sang khổ mới khó. Đã ăn quen cơm canh hợp khẩu vị thế này, bắt anh quay lại ăn những thứ cơm rau đạm bạc kia thì làm sao nuốt trôi?
+…… Không được, hắn chết đi thì mình ăn gì? Từ khổ sang sướng thì dễ, từ sướng sang khổ mới khó. Đã ăn quen cơm canh hợp khẩu vị thế này, bắt y quay lại ăn những thứ cơm rau đạm bạc kia thì làm sao nuốt trôi?
 
 Tóm lại tên này tuyệt đối không thể chết một cách lãng nhách như vậy.
 
@@ -62,9 +62,9 @@ Trước sự bất mãn của Ân Vân Thương, Lâm Huyền Độ đứng v�
 
 Ân Vân Thương chau cặp mày dài liếc hắn một cái, hừ lạnh một tiếng, tựa hồ đang ghét bỏ hắn rước thêm phiền phức cho mình.
 
-Nhưng anh vẫn bước tới, một tay túm lấy cổ áo sau của Lâm Huyền Độ, nhấc bổng người đặt lên chiếc ghế đá bên cạnh.
+Nhưng y vẫn bước tới, một tay túm lấy cổ áo sau của Lâm Huyền Độ, nhấc bổng người đặt lên chiếc ghế đá bên cạnh.
 
-Động tác chẳng lấy gì làm dịu dàng, thậm chí có phần thô lỗ, nhưng Lâm Huyền Độ nhận ra anh cố ý chỉnh lại vạt áo lót xuống ghế đá trước, ngăn không cho hắn ngồi trực tiếp lên mặt đá lạnh lẽo.
+Động tác chẳng lấy gì làm dịu dàng, thậm chí có phần thô lỗ, nhưng Lâm Huyền Độ nhận ra y cố ý chỉnh lại vạt áo lót xuống ghế đá trước, ngăn không cho hắn ngồi trực tiếp lên mặt đá lạnh lẽo.
 
 “Không muốn giữ đôi chân nữa phải không?” Ân Vân Thương buông tay, giọng điệu vẫn cay nghiệt như cũ, “Cao như thế mà một tên phế vật Luyện Khí kỳ như ngươi cũng dám nhảy? Chán sống thì hà tất phải cố tình chết ngay trong sân nhà ta.”
 
@@ -82,9 +82,9 @@ Trong sân lặng đi một thoáng.
 
 Đôi đồng tử vàng kim của người này dưới ánh trăng trở nên sâu thẳm lạ thường, mái tóc dài rủ xuống theo động tác, có một lọn gần như theo gió phất qua trước mắt Lâm Huyền Độ, mang theo mùi hương trầm thoang thoảng gần như không thể nhận ra len lỏi vào tận đáy lòng hắn.
 
-Anh nhìn Lâm Huyền Độ, tựa như đang đánh giá một món đồ chưa xác định rõ giá trị.
+Y nhìn Lâm Huyền Độ, tựa như đang đánh giá một món đồ chưa xác định rõ giá trị.
 
-Lâm Huyền Độ không né tránh ánh mắt của anh.
+Lâm Huyền Độ không né tránh ánh mắt của y.
 
 Hắn nắm lấy bàn tay Ân Vân Thương vẫn đang đặt trên ghế đá.
 
@@ -102,7 +102,7 @@ Hắn cứ ngỡ Ân Vân Thương sẽ không chút lưu tình mà châm chọc
 
 Nhưng Ân Vân Thương đã không làm thế.
 
-Anh thậm chí còn nghiêm túc suy nghĩ một lát rồi mới nói thêm một câu:
+Y thậm chí còn nghiêm túc suy nghĩ một lát rồi mới nói thêm một câu:
 
 “Nhưng ta thấy, ngươi cũng chẳng nhất thiết phải cố chấp với kiếm.”
 
@@ -110,7 +110,7 @@ Anh thậm chí còn nghiêm túc suy nghĩ một lát rồi mới nói thêm m�
 
 “Ngươi hẳn từng nghe qua thanh kiếm của ta.”
 
-Trong thần sắc anh mang theo sự chắc chắn và kiêu ngạo không cho phép nghi ngờ.
+Trong thần sắc y mang theo sự chắc chắn và kiêu ngạo không cho phép nghi ngờ.
 
 “Nó tên là Vô Ngung.”
 
@@ -132,7 +132,7 @@ Thanh kiếm này quả thực xứng với đại sư huynh.
 
 “Không phải người chọn kiếm, mà là kiếm chọn người. Bài học đầu tiên kiếm tu cần tu luyện không phải thứ gì khác, chính là học cách tôn trọng đạo của bản thân.”
 
-Lúc nói câu này, anh hiếm khi nghiêm túc đến thế, trong mắt không có vẻ mỉa mai, không có sự cay nghiệt, chỉ có một thứ thành kính thuần túy dành cho kiếm đạo: “Đợi ngày nào ngươi tu thành, có thanh kiếm chịu thừa nhận ngươi, lúc đó hãy quay lại hỏi ta chuyện này.”
+Lúc nói câu này, y hiếm khi nghiêm túc đến thế, trong mắt không có vẻ mỉa mai, không có sự cay nghiệt, chỉ có một thứ thành kính thuần túy dành cho kiếm đạo: “Đợi ngày nào ngươi tu thành, có thanh kiếm chịu thừa nhận ngươi, lúc đó hãy quay lại hỏi ta chuyện này.”
 
 Lâm Huyền Độ im lặng.
 
@@ -146,7 +146,7 @@ Ngày tiên cốt bị rút đi, kiếm đạo của hắn cũng chết theo.
 
 Ân Vân Thương liếc nhìn bàn tay vừa được buông ra của mình, đồng tử vàng kim khẽ động, nhưng không nói gì.
 
-“Được, về ngủ đi.” Anh phất tay, rõ ràng đã hạ lệnh tiễn khách, “Ta buồn ngủ.”
+“Được, về ngủ đi.” Y phất tay, rõ ràng đã hạ lệnh tiễn khách, “Ta buồn ngủ.”
 
 Lâm Huyền Độ đứng dậy, hành lễ một cái rồi xoay người bước ra ngoài.
 
@@ -162,7 +162,7 @@ Lâm Huyền Độ quay đầu lại.
 
 Ân Vân Thương đứng dưới tán cây lê, thật sự là hiện thân sống động của bốn chữ quang phong tễ nguyệt.
 
-Ánh mắt Lâm Huyền Độ dời xuống cổ tay trắng ngần của anh. Thầm nghĩ làn da nơi ấy có lẽ vẫn còn lưu lại hơi ấm từ lòng bàn tay mình.
+Ánh mắt Lâm Huyền Độ dời xuống cổ tay trắng ngần của y. Thầm nghĩ làn da nơi ấy có lẽ vẫn còn lưu lại hơi ấm từ lòng bàn tay mình.
 
 Lô biên nhân tự nguyệt, hạo uyển ngưng sương tuyết.
 
@@ -218,7 +218,7 @@ Ngày mai…… làm món măng Nguyệt Hoa xào thanh đạm cho đại sư hu
 
 Ngoài sân, Ân Vân Thương vẫn chưa ngủ.
 
-Anh tựa vào cột hành lang, trong tay xoay vần thanh phi kiếm trắng bạc kia, đôi đồng tử vàng kim phản chiếu ánh trăng, chẳng nhìn ra cảm xúc gì.
+Y tựa vào cột hành lang, trong tay xoay vần thanh phi kiếm trắng bạc kia, đôi đồng tử vàng kim phản chiếu ánh trăng, chẳng nhìn ra cảm xúc gì.
 
 [Đinh — Điểm phản diện +0. Điểm phản diện hiện tại: 465.]
 
@@ -228,7 +228,7 @@ Anh tựa vào cột hành lang, trong tay xoay vần thanh phi kiếm trắng b
 
 Ân Vân Thương hơi ngơ ngác.
 
-Cộng mười lăm? Anh nói gì cơ chứ?
+Cộng mười lăm? Y nói gì cơ chứ?
 
 [Theo phân tích của hệ thống, Lâm Huyền Độ đã dành sự đánh giá tích cực cực kỳ cao cho hành vi chỉ điểm tối nay của ký chủ. Kích hoạt tăng vọt độ hảo cảm.]
 
@@ -238,11 +238,11 @@ Cộng mười lăm? Anh nói gì cơ chứ?
 
 [Có mặt.]
 
-“Lúc nãy khi hắn hỏi tôi có thể học kiếm không,” giọng Ân Vân Thương rất thấp, thấp đến mức gần như không nghe rõ, “tôi nhìn ra được hắn thật sự rất thích kiếm.”
+“Lúc nãy khi hắn hỏi ta có thể học kiếm không,” giọng Ân Vân Thương rất thấp, thấp đến mức gần như không nghe rõ, “ta nhìn ra được hắn thật sự rất thích kiếm.”
 
 […… Ký chủ đang thương cảm cho hắn sao?]
 
-“Ai thèm thương cảm cho hắn?” Ân Vân Thương lập tức bật chế độ chiến đấu, cười lạnh một tiếng, “Tôi chỉ đang nghĩ, một tên phế vật mà cũng mơ tưởng học kiếm, đúng là không biết tự lượng sức mình.”
+“Ai thèm thương cảm cho hắn?” Ân Vân Thương lập tức bật chế độ chiến đấu, cười lạnh một tiếng, “Ta chỉ đang nghĩ, một tên phế vật mà cũng mơ tưởng học kiếm, đúng là không biết tự lượng sức mình.”
 
 [Rõ thưa ký chủ. Hệ thống đã ghi nhận: Khẩu thị tâm phi +2.]
 
@@ -250,7 +250,7 @@ Cộng mười lăm? Anh nói gì cơ chứ?
 
 Ân Vân Thương mặt không cảm xúc, im lặng hồi lâu.
 
-“Tôi đời nào để hắn học kiếm, cho dù hắn có thật sự học kiếm thì tôi cũng chẳng đời nào dạy hắn. Lúc hắn giết tôi trong mộng…… chẳng phải cũng dùng kiếm đấy sao?”
+“Ta đời nào để hắn học kiếm, cho dù hắn có thật sự học kiếm thì ta cũng chẳng đời nào dạy hắn. Lúc hắn giết ta trong mộng…… chẳng phải cũng dùng kiếm đấy sao?”
 
 Thế nhưng rất lâu sau đó, trong không khí lại vang lên một câu lẩm bẩm khẽ đến mức gần như tan vào gió:
 

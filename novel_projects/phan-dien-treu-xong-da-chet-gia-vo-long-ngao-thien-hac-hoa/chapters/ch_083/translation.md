@@ -80,7 +80,7 @@ Tần Diệp quay đầu lại, giọng khàn đặc: “Đó là thứ gì?”
 
 Nắm tay đang nắm chặt cát của Tần Diệp siết mạnh.
 
-Những hạt thạch anh thô ráp cấn lên lòng bàn tay y thành từng vệt đỏ, song y như chẳng cảm giác được, cúi đầu để mặc bờ vai khẽ run.
+Những hạt thạch y thô ráp cấn lên lòng bàn tay y thành từng vệt đỏ, song y như chẳng cảm giác được, cúi đầu để mặc bờ vai khẽ run.
 
 An Già Phất Diên cúi nhìn y, giây lát sau thở dài một tiếng, vươn tay ra trước mặt: “Đứng lên đi. Hắn nhiều nhất ba ngày là ra. Kẻ đi vào hoặc chết, hoặc mang đầy thu hoạch trở về. Loại người như hắn, ngươi nghĩ sẽ là vế trước sao?”
 

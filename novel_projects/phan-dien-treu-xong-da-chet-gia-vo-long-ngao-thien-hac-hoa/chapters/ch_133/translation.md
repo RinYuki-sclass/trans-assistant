@@ -10,7 +10,7 @@ Tình huống thế này rốt cuộc tính là hỷ hay tính là bi? Hiện t�
 
 Bởi vừa trông thấy Ân Vân Thương, toàn bộ cảm giác mệt mỏi và bất lực bị hắn cưỡng ép đè nén xuống bấy lâu liền đồng loạt bùng phát.
 
-Ngay khoảnh khắc Ân Vân Thương đưa tay chạm lên mặt hắn, hắn gần như phản xạ có điều kiện mà nắm chặt lấy cổ tay đối phương, áp gò má vào lòng bàn tay anh, khẽ cọ cọ, tràn đầy vẻ quyến luyến ỷ lại.
+Ngay khoảnh khắc Ân Vân Thương đưa tay chạm lên mặt hắn, hắn gần như phản xạ có điều kiện mà nắm chặt lấy cổ tay đối phương, áp gò má vào lòng bàn tay y, khẽ cọ cọ, tràn đầy vẻ quyến luyến ỷ lại.
 
 Hơi ấm quen thuộc khiến lòng người an tâm.
 
@@ -40,7 +40,7 @@ Dẫu trông thấy sư huynh rất vui, nhưng an toàn của sư huynh quan tr
 
 Ân Vân Thương nhìn vẻ mặt khẽ nhíu mày của hắn liền biết ngay hắn đang nghĩ gì.
 
-Bàn tay vốn áp lên má hắn đổi thành nhéo, véo lấy phần thịt mềm trên gò má, kéo Lâm Huyền Độ tỉnh táo lại từ cơn trầm tư một mình, ngơ ngác ngước mắt nhìn anh.
+Bàn tay vốn áp lên má hắn đổi thành nhéo, véo lấy phần thịt mềm trên gò má, kéo Lâm Huyền Độ tỉnh táo lại từ cơn trầm tư một mình, ngơ ngác ngước mắt nhìn y.
 
 “Ta sẽ không đi đâu.” Ân Vân Thương ngữ khí nhàn nhạt, nhưng từng chữ chắc nịch: “Trừ phi đưa hết mọi người ở đây đi, bằng không ta sẽ không rời bước.”
 
@@ -146,27 +146,27 @@ Bản thân hắn lúc này đã sắp thần trí hoảng hốt, vậy mà vẫ
 
 Thế nhưng Ân Vân Thương lại chẳng hề chật vật như trong tưởng tượng của hắn.
 
-Anh thậm chí vẫn đang đứng vững.
+Y thậm chí vẫn đang đứng vững.
 
-Dưới đáy Ma Uyên không lọt lấy một tia sáng này, khi tất cả mọi người bị chấp niệm của chính mình kéo lê, cúi đầu khuất phục trước dục vọng bản thân, anh vẫn đứng thẳng.
+Dưới đáy Ma Uyên không lọt lấy một tia sáng này, khi tất cả mọi người bị chấp niệm của chính mình kéo lê, cúi đầu khuất phục trước dục vọng bản thân, y vẫn đứng thẳng.
 
 Thân cao ngọc thụ, tách biệt khỏi thế gian.
 
-Tựa hồ nhân thế có bao nhiêu nhiễu nhương phức tạp, rơi xuống người anh đều hóa nhẹ bẫng.
+Tựa hồ nhân thế có bao nhiêu nhiễu nhương phức tạp, rơi xuống người y đều hóa nhẹ bẫng.
 
 Tình cảm cuồn cuộn như sông lớn bị Tâm Ma hệt như dội thẳng một chậu nước lạnh từ đỉnh đầu xuống, rót thẳng vào đại não tất cả mọi người. Ai nấy đều bị cuốn vào cơn sóng dữ thất tình lục dục mà vùng vẫy đau đớn, gào khóc thảm thiết.
 
 Duy chỉ Ân Vân Thương khẽ rũ mi cụp mắt.
 
-Giữa chân mày ánh mắt anh mang theo nỗi bi thương gần như từ bi, chút bóng râm nhạt nhòa do sống mày gập khúc hắt xuống làm dịu đi đường nét tựa ngọc điêu của anh, phảng phất nét mông lung như ngắm hoa trong sương.
+Giữa chân mày ánh mắt y mang theo nỗi bi thương gần như từ bi, chút bóng râm nhạt nhòa do sống mày gập khúc hắt xuống làm dịu đi đường nét tựa ngọc điêu của y, phảng phất nét mông lung như ngắm hoa trong sương.
 
-Có lẽ vì linh lực đang vận chuyển, cả người anh thậm chí toát lên vài phần ánh sáng trắng ngà phi thực. Nếu có bức tượng Quan Âm bằng sứ được thờ phụng trên thần đàn, hưởng khói hương cúng bái lại chứng kiến hết thảy nỗi khổ nhân gian, hẳn cũng sẽ lộ ra thần sắc như thế này.
+Có lẽ vì linh lực đang vận chuyển, cả người y thậm chí toát lên vài phần ánh sáng trắng ngà phi thực. Nếu có bức tượng Quan Âm bằng sứ được thờ phụng trên thần đàn, hưởng khói hương cúng bái lại chứng kiến hết thảy nỗi khổ nhân gian, hẳn cũng sẽ lộ ra thần sắc như thế này.
 
 Đã biết càn khôn rộng lớn, vẫn xót cỏ cây xanh.
 
-Nhìn chúng sinh dày vò khôn nguôi trong dòng dục vọng vật chất cuồn cuộn và tâm hỏa sôi sục, cảm nhận chút yêu hận của bản thân đâm xuyên lồng ngực, nỗi bất cam thống khổ của bao con người suốt ngàn trăm năm đè nặng lên vai anh, khiến hàng mi đen nhánh tựa lông quạ của anh khẽ run rẩy.
+Nhìn chúng sinh dày vò khôn nguôi trong dòng dục vọng vật chất cuồn cuộn và tâm hỏa sôi sục, cảm nhận chút yêu hận của bản thân đâm xuyên lồng ngực, nỗi bất cam thống khổ của bao con người suốt ngàn trăm năm đè nặng lên vai y, khiến hàng mi đen nhánh tựa lông quạ của y khẽ run rẩy.
 
-Thế nhưng sau cùng anh chỉ nhẹ nhàng thở dài một tiếng, khép mắt lại.
+Thế nhưng sau cùng y chỉ nhẹ nhàng thở dài một tiếng, khép mắt lại.
 
 Đoạn, một giọt nước mắt ấm nóng từ khóe mắt trượt xuống, men theo gò má, lặng lẽ chảy xuôi.
 
@@ -174,6 +174,6 @@ Trời cao nhân thế, biển khổ vô biên, thoáng chốc nương dâu hóa
 
 Muôn vàn sầu tư nói cạn.
 
-Mọi chấp niệm đối với anh.
+Mọi chấp niệm đối với y.
 
 Chỉ là một giọt lệ trong.

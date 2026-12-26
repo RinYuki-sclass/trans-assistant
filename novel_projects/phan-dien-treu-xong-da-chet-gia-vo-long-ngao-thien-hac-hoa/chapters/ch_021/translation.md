@@ -32,7 +32,7 @@ Giống như bị thứ gì đó chặn ngang, chẳng đau đớn dữ dội, n
 
 Không thích hắn.
 
-Chuyện này thực ra hắn sớm đã biết. Ân Vân Thương đối với bất kỳ ai cũng giữ bộ dáng hờ hững chẳng buồn để tâm, việc anh chịu dành cho hắn thêm vài phần kiên nhẫn so với người khác đã là ân huệ ngập trời. Hắn có tư cách gì mà dám mơ tưởng xa xôi hơn?
+Chuyện này thực ra hắn sớm đã biết. Ân Vân Thương đối với bất kỳ ai cũng giữ bộ dáng hờ hững chẳng buồn để tâm, việc y chịu dành cho hắn thêm vài phần kiên nhẫn so với người khác đã là ân huệ ngập trời. Hắn có tư cách gì mà dám mơ tưởng xa xôi hơn?
 
 Nhưng trớ trêu thay, đại sư huynh lại có người trong lòng khác.
 
@@ -86,11 +86,11 @@ Lâm Huyền Độ đưa tay, đầu ngón tay khẽ vuốt qua chỗ vết gãy
 
 [Có mặt.]
 
-“Nhiệm vụ của tôi là gì?”
+“Nhiệm vụ của ta là gì?”
 
 [Nhiệm vụ chính tuyến hiện tại của ký chủ: Sống sót. Điều tra rõ chân tướng vụ diệt môn Lâm gia năm xưa, tìm ra kẻ đứng sau Đồ Linh Vệ. Hệ thống sẽ hỗ trợ ký chủ hoàn thành mục tiêu này.]
 
-“Vậy tôi cần làm gì?”
+“Vậy ta cần làm gì?”
 
 [Hệ thống đề nghị ký chủ nhanh chóng nâng cao tu vi. Hiện tại tuy ký chủ đã đột phá Trúc Cơ, nhưng thực lực vẫn chưa đủ ứng phó với các mối uy hiếp cấp cao. Đề nghị ký chủ tiếp nhận chuỗi nhiệm vụ tu luyện do hệ thống ban bố để đẩy nhanh tốc độ trưởng thành.]
 
@@ -128,7 +128,7 @@ Huống hồ hắn vốn đã hai bàn tay trắng, còn gì để bận tâm n�
 
 Cùng lắm cũng chỉ đánh đổi cái mạng tàn này.
 
-“Tôi chấp nhận.”
+“Ta chấp nhận.”
 
 Lời vừa dứt, một luồng khí ấm trào ra từ trong thức hải, men theo kinh mạch chảy khắp tứ chi bách hài. Đó là cảm giác hắn chưa từng trải nghiệm bao giờ, như thể có thứ gì đó đang bén rễ nảy mầm nơi sâu nhất trong linh căn của hắn, điên cuồng sinh trưởng.
 
@@ -138,7 +138,7 @@ Lâm Huyền Độ nhắm mắt, cảm nhận luồng linh lực cuồn cuộn k
 
 Hắn phải mạnh lên.
 
-Không chỉ để báo thù, mà còn để một ngày nào đó có thể đường đường chính chính đứng trước mặt người kia, nói với anh rằng——lời đại sư huynh nói, đệ tử nghe thấy hết rồi.
+Không chỉ để báo thù, mà còn để một ngày nào đó có thể đường đường chính chính đứng trước mặt người kia, nói với y rằng——lời đại sư huynh nói, đệ tử nghe thấy hết rồi.
 
 Nhưng đệ tử cố tình không nhận.
 
@@ -148,9 +148,9 @@ Ban ngày, hắn vẫn làm tạp dịch trên Thanh Hư Phong. Mọi công vi�
 
 Chỉ là hắn không còn đến bãi luyện kiếm vào nửa đêm nữa.
 
-Đêm hôm ấy, Ân Vân Thương đã đợi hắn ở bãi luyện kiếm rất lâu. Anh vô cảm tựa lưng vào gốc tùng, thân kiếm Vô Ngung dưới ánh trăng ánh lên vẻ lạnh lẽo sắc bén.
+Đêm hôm ấy, Ân Vân Thương đã đợi hắn ở bãi luyện kiếm rất lâu. Y vô cảm tựa lưng vào gốc tùng, thân kiếm Vô Ngung dưới ánh trăng ánh lên vẻ lạnh lẽo sắc bén.
 
-“Hệ thống.” Anh lên tiếng.
+“Hệ thống.” Y lên tiếng.
 
 [Có mặt.]
 
@@ -160,7 +160,7 @@ Chỉ là hắn không còn đến bãi luyện kiếm vào nửa đêm nữa.
 
 “Không cần.” Ân Vân Thương thu kiếm, xoay người đi về, “Không tới thì thôi. Bớt một kẻ chướng mắt càng khỏe.”
 
-Giọng anh hết sức bình thản, bình thản đến mức ngay cả hệ thống cũng không dò ra chút dao động cảm xúc rõ rệt nào.
+Giọng y hết sức bình thản, bình thản đến mức ngay cả hệ thống cũng không dò ra chút dao động cảm xúc rõ rệt nào.
 
 Nhưng đêm đó, Ân Vân Thương ngồi bên cửa sổ rất lâu, lâu đến khi vầng trăng từ phương đông nhích hẳn lên giữa đỉnh trời.
 
@@ -168,7 +168,7 @@ Mấy ngày sau đó, Lâm Huyền Độ vẫn không đến.
 
 Ân Vân Thương cũng không đợi thêm nữa.
 
-“Ngươi xem đấy,” anh khẽ nói với Vô Ngung, “Tự hắn không tới đấy nhé. Đã bảo với ngươi là nhân vật chính khó nuôi rồi mà. Phản diện cứ cố sáp lại gần thì chỉ rước lấy kết cục thế này. Đồ vong ân bội nghĩa.”
+“Ngươi xem đấy,” y khẽ nói với Vô Ngung, “Tự hắn không tới đấy nhé. Đã bảo với ngươi là nhân vật chính khó nuôi rồi mà. Phản diện cứ cố sáp lại gần thì chỉ rước lấy kết cục thế này. Đồ vong ân bội nghĩa.”
 
 Vô Ngung khẽ ngân lên một tiếng, tựa như đang đáp lời, lại như đang thở dài.
 

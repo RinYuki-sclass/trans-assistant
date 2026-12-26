@@ -1,9 +1,8 @@
 {
-  "chapter_id": "ch_044",
-  "chapter_number": 44,
-  "title": "第41章 我不要和你分手 (1)",
-  "n_paragraphs": 268,
-  "status": "RAW",
-  "source_url": "https://www.xbanxia.cc/books/240352/41342558.html",
-  "imported_at": "2026-12-01T22:24:57.260568+07:00"
+  "chapter": "ch_044",
+  "source_paras": 268,
+  "trans_paras": 268,
+  "diff": 0,
+  "modal_tails": 0,
+  "qc_approved": true
 }

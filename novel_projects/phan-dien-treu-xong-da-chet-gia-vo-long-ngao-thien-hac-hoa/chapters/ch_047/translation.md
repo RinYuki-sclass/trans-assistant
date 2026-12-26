@@ -1,16 +1,16 @@
 # Chương 47: Căn bản không cắt đuôi nổi
 
-Lúc Ân Vân Thương dắt tay con gái bước ra khỏi đầu hẻm, lòng bàn tay anh đẫm mồ hôi.
+Lúc Ân Vân Thương dắt tay con gái bước ra khỏi đầu hẻm, lòng bàn tay y đẫm mồ hôi.
 
-Tuy đã mất sạch tu vi, nhưng ngũ giác của anh vẫn nhạy bén hơn người thường rất nhiều, có thể cảm nhận được ánh nhìn nơi góc phố kia cứ dán chặt lên lưng mình, tựa một sợi chỉ không nặng không nhẹ móc vào cổ áo sau của anh.
+Tuy đã mất sạch tu vi, nhưng ngũ giác của y vẫn nhạy bén hơn người thường rất nhiều, có thể cảm nhận được ánh nhìn nơi góc phố kia cứ dán chặt lên lưng mình, tựa một sợi chỉ không nặng không nhẹ móc vào cổ áo sau của y.
 
 Mãi tới khi rẽ qua khúc quanh, ánh nhìn ấy mới hoàn toàn biến mất.
 
-Anh dừng bước, khom lưng bế Vân Niệm Niệm lên, cảm nhận sức nặng quen thuộc, không nhịn được xốc nhẹ hai cái. Trong lòng đầy cảm khái.
+Y dừng bước, khom lưng bế Vân Niệm Niệm lên, cảm nhận sức nặng quen thuộc, không nhịn được xốc nhẹ hai cái. Trong lòng đầy cảm khái.
 
 Vẫn là có con gái thật tốt.
 
-“Cha ơi,” Vân Niệm Niệm bị anh xốc cho kêu ối một tiếng, thân hình bé xíu nằm vắt lên vai anh, nghiêng đầu hỏi, “Ca ca ban nãy cứ nhìn cha mãi. Người đó là ai vậy ạ? Người đó hung dữ với cha lắm, con không thích đâu.”
+“Cha ơi,” Vân Niệm Niệm bị y xốc cho kêu ối một tiếng, thân hình bé xíu nằm vắt lên vai y, nghiêng đầu hỏi, “Ca ca ban nãy cứ nhìn cha mãi. Người đó là ai vậy ạ? Người đó hung dữ với cha lắm, con không thích đâu.”
 
 Hừ, đó chính là vị Lâm tiên tôn mà con vẫn hằng sùng bái đấy.
 
@@ -22,9 +22,9 @@ Bước chân Ân Vân Thương khựng lại.
 
 …… Ví von cũng sát thực ra phết.
 
-Anh giơ tay véo nhẹ má con bé: “Bớt nhìn chó lại đi. Người ta là tu sĩ, nhìn ai mà chẳng như thế, đừng nghĩ lung tung.”
+Y giơ tay véo nhẹ má con bé: “Bớt nhìn chó lại đi. Người ta là tu sĩ, nhìn ai mà chẳng như thế, đừng nghĩ lung tung.”
 
-Cô bé ồ một tiếng, không hỏi gặng nữa, nằm trên vai anh ngáp một cái.
+Cô bé ồ một tiếng, không hỏi gặng nữa, nằm trên vai y ngáp một cái.
 
 Ân Vân Thương bế con bé đi qua hai con phố, dừng lại trước một quầy hàng bán kẹo hồ lô ở đầu ngõ, mua cho con bé một xiên.
 
@@ -34,33 +34,33 @@ Vân Niệm Niệm giơ xiên kẹo hồ lô, hí hửng liếm một cái, lún
 
 “Tại sao ạ?”
 
-“Chẳng tại sao cả.” Anh xốc con bé lên cao hơn chút cho nằm vững hơn, “Ca ca kia ồn ào quá.”
+“Chẳng tại sao cả.” Y xốc con bé lên cao hơn chút cho nằm vững hơn, “Ca ca kia ồn ào quá.”
 
 Con bé khó hiểu nhíu mày, nhưng cũng không hỏi tiếp, lại cúi đầu vật lộn với xiên kẹo hồ lô của mình.
 
 Ân Vân Thương rảo bước về nhà.
 
-Vừa vào tới cổng sân, anh đặt con gái xuống, nhìn con bé chạy tọt vào phòng chơi kiếm gỗ, rồi tựa lưng vào khung cửa thở phào một hơi dài.
+Vừa vào tới cổng sân, y đặt con gái xuống, nhìn con bé chạy tọt vào phòng chơi kiếm gỗ, rồi tựa lưng vào khung cửa thở phào một hơi dài.
 
 Trái tim vẫn đang đập, nhanh hơn bình thường một chút.
 
 Chỉ một chút xíu.
 
-Anh tháo chiếc mặt nạ trên mặt xuống, ném lên bàn, đứng ngẩn ra trong sân một lát, bỗng bị con bồ câu đưa thư bay từ ngoài tường viện vào đâm trúng trán.
+Y tháo chiếc mặt nạ trên mặt xuống, ném lên bàn, đứng ngẩn ra trong sân một lát, bỗng bị con bồ câu đưa thư bay từ ngoài tường viện vào đâm trúng trán.
 
-Anh xoa trán mở tờ giấy viết thư ra, trên đó viết bằng chữ tiểu khải ngay ngắn:
+Y xoa trán mở tờ giấy viết thư ra, trên đó viết bằng chữ tiểu khải ngay ngắn:
 
 “Giờ Ngọ ngày mai, Phục Linh Đường tái khám. Đơn thuốc của Niệm Niệm đến lúc phải điều chỉnh. Ngoài ra——hắn có lẽ cũng sẽ tới. Hứa.”
 
 Ân Vân Thương nhìn chằm chằm vào dòng “có lẽ cũng sẽ tới” rất lâu.
 
-Đoạn anh mặt không biểu cảm gấp tờ giấy lại, nhét xuống gầm bếp, dùng làm giấy nhóm lửa đốt sạch.
+Đoạn y mặt không biểu cảm gấp tờ giấy lại, nhét xuống gầm bếp, dùng làm giấy nhóm lửa đốt sạch.
 
 “Hệ thống.”
 
 [Có mặt.]
 
-“Hắn nhận ra tôi rồi sao?”
+“Hắn nhận ra ta rồi sao?”
 
 [Theo kiểm tra, chưa phát hiện nhận thức mang tính xác nhận. Lâm Huyền Độ hiện tại chỉ có sai lệch cảm nhận mơ hồ, chưa liên kết thân phận Vân Triệt với Ân Vân Thương.]
 
@@ -70,9 +70,9 @@ Anh xoa trán mở tờ giấy viết thư ra, trên đó viết bằng chữ ti
 
 Ân Vân Thương im lặng.
 
-Anh nhìn khóm cúc dại vàng tươi nơi góc sân. Là mùa thu năm ngoái anh tự tay trồng xuống, nay đã nở hết lứa này tới lứa khác.
+Y nhìn khóm cúc dại vàng tươi nơi góc sân. Là mùa thu năm ngoái y tự tay trồng xuống, nay đã nở hết lứa này tới lứa khác.
 
-“Nói cách khác,” anh mở lời, giọng hơi khàn, “nếu hắn thật sự muốn điều tra, tôi ngay cả một chút thủ đoạn phòng ngự cũng không có.”
+“Nói cách khác,” y mở lời, giọng hơi khàn, “nếu hắn thật sự muốn điều tra, ta ngay cả một chút thủ đoạn phòng ngự cũng không có.”
 
 [Về mặt lý thuyết là đúng.]
 
@@ -80,21 +80,21 @@ Anh nhìn khóm cúc dại vàng tươi nơi góc sân. Là mùa thu năm ngoái
 
 Quả thực chẳng thể đánh đồng với ngày xưa.
 
-Anh day day ấn đường, thở dài: “Được rồi. Đi bước nào hay bước nấy vậy.”
+Y day day ấn đường, thở dài: “Được rồi. Đi bước nào hay bước nấy vậy.”
 
 Sự thật sau đó chứng minh, cái kiểu “đi bước nào hay bước nấy” này thường là thứ nguy hiểm nhất.
 
-Bởi vì kể từ hôm ấy, anh bắt đầu năm bữa nửa tháng lại chạm mặt Lâm Huyền Độ ở đủ mọi nơi không ngờ tới.
+Bởi vì kể từ hôm ấy, y bắt đầu năm bữa nửa tháng lại chạm mặt Lâm Huyền Độ ở đủ mọi nơi không ngờ tới.
 
-Anh ngồi ăn hoành thánh ở quầy mì góc phố, vừa ngẩng đầu liền thấy Lâm Huyền Độ đang ngồi ở bàn chếch đối diện, cầm một đôi đũa tre, phảng phất như vừa khéo ghé qua nếm thử chút hương vị khói lửa phàm trần.
+Y ngồi ăn hoành thánh ở quầy mì góc phố, vừa ngẩng đầu liền thấy Lâm Huyền Độ đang ngồi ở bàn chếch đối diện, cầm một đôi đũa tre, phảng phất như vừa khéo ghé qua nếm thử chút hương vị khói lửa phàm trần.
 
-Anh ra chợ chọn nguyên liệu vá kiếm, vừa bước ra khỏi cửa tiệm vài bước đã nghe phía sau có người hỏi chủ sạp: “Loại vật liệu này, còn nữa không?”
+Y ra chợ chọn nguyên liệu vá kiếm, vừa bước ra khỏi cửa tiệm vài bước đã nghe phía sau có người hỏi chủ sạp: “Loại vật liệu này, còn nữa không?”
 
-Giọng nói quá đỗi quen thuộc, suýt nữa làm máu khắp người anh đông cứng lại.
+Giọng nói quá đỗi quen thuộc, suýt nữa làm máu khắp người y đông cứng lại.
 
-Ngày thứ ba, anh dừng bước trước cửa tiệm kiếm cũ, thấy có người đang đứng ngoài cửa nhìn một tờ cáo thị ố vàng trên tường.
+Ngày thứ ba, y dừng bước trước cửa tiệm kiếm cũ, thấy có người đang đứng ngoài cửa nhìn một tờ cáo thị ố vàng trên tường.
 
-Người nọ nghe thấy tiếng bước chân liền quay đầu lại, khẽ gật đầu với anh.
+Người nọ nghe thấy tiếng bước chân liền quay đầu lại, khẽ gật đầu với y.
 
 “Thầy Vân.” Hắn mỉm cười nói, “Lại gặp nhau nữa.”
 
@@ -104,9 +104,9 @@ Xong đời.
 
 Lâm Huyền Độ tuyệt đối đã nhìn ra điều gì đó.
 
-Anh căn bản không cắt đuôi nổi con người này.
+Y căn bản không cắt đuôi nổi con người này.
 
-Anh vịn khung cửa, nói thầm trong lòng với Hệ thống: “Ngươi bảo hắn có phải cố ý không.”
+Y vịn khung cửa, nói thầm trong lòng với Hệ thống: “Ngươi bảo hắn có phải cố ý không.”
 
 Hệ thống im lặng giây lát, rồi đáp lại bằng một giọng điệu hết sức thận trọng:
 
@@ -120,15 +120,15 @@ Hệ thống im lặng giây lát, rồi đáp lại bằng một giọng điệ
 
 Ân Vân Thương đau khổ lấy tay che mặt.
 
-Anh sống bình yên ổn thỏa ở phàm trần suốt năm năm, ngỡ rằng mình đã quen với cuộc sống tĩnh lặng này, thế nhưng Lâm Huyền Độ vừa xuất hiện, sự thản nhiên mà anh vất vả lắm mới tích góp được liền sụp đổ như ngôi nhà dán giấy.
+Y sống bình yên ổn thỏa ở phàm trần suốt năm năm, ngỡ rằng mình đã quen với cuộc sống tĩnh lặng này, thế nhưng Lâm Huyền Độ vừa xuất hiện, sự thản nhiên mà y vất vả lắm mới tích góp được liền sụp đổ như ngôi nhà dán giấy.
 
 Hễ nhìn thấy hắn là cứ như nhìn thấy quãng năm tháng trước kia của chính mình. Nhớ tới linh căn và Kim Đan của bản thân. Nhớ tới Vô Ngung. Nhớ tới trước khi đâm xuyên tim Lâm Huyền Độ một kiếm còn từng hôn người này đến khó rời.
 
 …… Thôi được, kỳ thực nụ hôn đó đúng là rất chân tình thật ý.
 
-Ngượng ngùng, thấp thỏm, bơ vơ lúng túng đan xen làm một, khiến anh đứng ngồi không yên, chẳng có lỗ nào mà chui.
+Ngượng ngùng, thấp thỏm, bơ vơ lúng túng đan xen làm một, khiến y đứng ngồi không yên, chẳng có lỗ nào mà chui.
 
-Anh căn bản không thể đối diện bình thường với Lâm Huyền Độ.
+Y căn bản không thể đối diện bình thường với Lâm Huyền Độ.
 
 Ân Vân Thương cứng đờ ngẩng đầu, nhìn thẳng vào mặt hắn.
 
@@ -142,15 +142,15 @@ Phiên phiên ngã công tử, cơ xảo hốt nhược thần.
 
 Thật vừa quen thuộc lại vừa xa lạ.
 
-“Tu sĩ.” Anh nghe thấy mình mở lời, giọng vẫn còn khá vững, “Sao ngài lại đi tới tận chỗ này?”
+“Tu sĩ.” Y nghe thấy mình mở lời, giọng vẫn còn khá vững, “Sao ngài lại đi tới tận chỗ này?”
 
-Lâm Huyền Độ nhìn anh, ánh mắt dừng trên mặt anh giây lát, rồi hơi nghiêng đầu nhìn vào những thanh kiếm cũ treo trong tiệm.
+Lâm Huyền Độ nhìn y, ánh mắt dừng trên mặt y giây lát, rồi hơi nghiêng đầu nhìn vào những thanh kiếm cũ treo trong tiệm.
 
 “Đi ngang qua.” Hắn nói, giọng vẫn ôn hòa như cũ, “Vừa khéo trông thấy cửa tiệm này. Thầy Vân hiểu về kiếm sao?”
 
 “Biết sơ sơ.” Ân Vân Thương gượng cười, “Làm nghề thợ bạc mà, thi thoảng cũng sửa qua vỏ kiếm.”
 
-Anh không nói thêm gì nữa, gật đầu với Lâm Huyền Độ một cái, xoay người rảo bước đi về phía đầu phố bên kia.
+Y không nói thêm gì nữa, gật đầu với Lâm Huyền Độ một cái, xoay người rảo bước đi về phía đầu phố bên kia.
 
 Lâm Huyền Độ đứng trước cửa tiệm kiếm cũ, nhìn bóng lưng kia khuất vào dòng người, rồi cúi đầu nhìn thoáng qua thanh Thừa Ảnh bên hông mình.
 

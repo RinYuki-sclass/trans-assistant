@@ -88,7 +88,7 @@ Biết đâu thật sự dùng được.
 
 Thế là cô bước thẳng tới trước mặt Mạc Vãn Nghiêu, thần sắc ngưng trọng, thêm vài phần nghiêm túc hơn hẳn vừa nãy.
 
-“Cho tôi xem thử trước, có lẽ hợp dùng.”
+“Cho ta xem thử trước, có lẽ hợp dùng.”
 
 Mạc Vãn Nghiêu khẽ giơ tay, hai tên thị tòng liền khiêng chiếc rương chạm trổ cầu kỳ ngoài cửa vào trong.
 

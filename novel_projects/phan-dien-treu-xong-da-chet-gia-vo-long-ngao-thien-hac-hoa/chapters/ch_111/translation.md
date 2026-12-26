@@ -150,7 +150,7 @@ Lối đi chính thống trong tu tiên cổ pháp. Nội thánh ngoại vương
 
 Cũng là gốc rễ để Lâm Huyền Độ về sau dù trải qua bao nhiêu thăng trầm vẫn có thể đứng vững lập thân tại Tu Chân giới.
 
-Ân Vân Thương đối với hắn, thực sự như cha như anh, vừa là thầy vừa là bạn.
+Ân Vân Thương đối với hắn, thực sự như cha như y, vừa là thầy vừa là bạn.
 
 Khó lòng diễn tả, chẳng biết lấy gì báo đáp.
 

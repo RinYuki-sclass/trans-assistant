@@ -12,7 +12,7 @@ Khí vận của Long Ngạo Thiên thường sẽ thể hiện vào những lú
 
 Ân Vân Thương quan sát thần thái của Lâm Huyền Độ một lượt, sau đó mới lên tiếng: “Đi lối thứ hai bên phải.”
 
-Chu trưởng lão không có mặt, các đệ tử trong đội tự nhiên lấy anh làm đầu, tuy có thắc mắc nhưng cũng không hỏi nhiều.
+Chu trưởng lão không có mặt, các đệ tử trong đội tự nhiên lấy y làm đầu, tuy có thắc mắc nhưng cũng không hỏi nhiều.
 
 Cả đoàn rẽ vào ngã rẽ, đi khoảng hai khắc, chướng khí càng lúc càng đặc quánh, tầm nhìn phía trước đã không tới năm thước. Ân Vân Thương đi đầu, thân kiếm Vô Ngu tỏa ra ánh bạc nhàn nhạt, tựa như một ngọn đèn di động, đẩy lùi chướng khí xung quanh ra xa ba thước.
 
@@ -34,9 +34,9 @@ Có người hiếu kỳ ghé sát lại nhìn một cái, phiến lá của lin
 
 Ân Vân Thương dẫn đầu bước lên cầu treo.
 
-Bước chân anh vững vàng, đi được nửa đường chợt dừng lại, nghiêng tai lắng nghe điều gì đó, đôi mày nhíu chặt.
+Bước chân y vững vàng, đi được nửa đường chợt dừng lại, nghiêng tai lắng nghe điều gì đó, đôi mày nhíu chặt.
 
-Sau đó anh quay đầu lại, hét lớn về phía sau: “Dưới cầu có thứ gì đó, chạy qua mau, đừng dừng!”
+Sau đó y quay đầu lại, hét lớn về phía sau: “Dưới cầu có thứ gì đó, chạy qua mau, đừng dừng!”
 
 Lời chưa dứt, từ dưới vực sâu vọng lên một tiếng rít chói tai. Tiếp đó có một con quái vật khổng lồ bò trườn từ trong bóng tối lên, tóm chặt hai đầu cầu treo.
 
@@ -48,7 +48,7 @@ Hắn vừa thu kiếm, bên cạnh chợt có một đạo kiếm quang trắng
 
 Lâm Huyền Độ ngoảnh đầu, thấy Ân Vân Thương đứng ở đầu cầu bên kia, một tay nắm Vô Ngu, đôi mắt đào hoa liếc xéo hắn một cái, đoạn xoay người bước đi.
 
-Lâm Huyền Độ nhìn bóng lưng anh, trong lòng ấm áp hẳn lên, sải bước nhanh theo sau.
+Lâm Huyền Độ nhìn bóng lưng y, trong lòng ấm áp hẳn lên, sải bước nhanh theo sau.
 
 Qua cầu treo là một đoạn hành lang ngầm khác, đi tới tận cùng, tất cả mọi người đều dừng bước.
 
@@ -60,11 +60,11 @@ Trên cửa đá không có khóa, không có cơ quan, chỉ có một vết ki
 
 Ân Vân Thương bước lại gần nhìn thoáng qua, đồng tử vàng kim hơi nheo lại.
 
-“Vết kiếm này… là dùng kiếm khí khắc nên.” Anh giơ tay mô phỏng hờ theo hướng vết tích kia, “Ít nhất cũng phải từ Hóa Thần kỳ trở lên.”
+“Vết kiếm này… là dùng kiếm khí khắc nên.” Y giơ tay mô phỏng hờ theo hướng vết tích kia, “Ít nhất cũng phải từ Hóa Thần kỳ trở lên.”
 
 “Giờ phải làm sao?” Có đệ tử hỏi, “Cửa này không mở được sao?”
 
-Ân Vân Thương không đáp. Anh nhìn chằm chằm vết kiếm kia giây lát, bỗng nghiêng đầu nhìn về phía Lâm Huyền Độ.
+Ân Vân Thương không đáp. Y nhìn chằm chằm vết kiếm kia giây lát, bỗng nghiêng đầu nhìn về phía Lâm Huyền Độ.
 
 Đối phương đang đứng phía sau đám đông, dáng vẻ trầm tĩnh, nhưng Ân Vân Thương để ý thấy mấy ngón tay nắm Quy Khư của hắn đang hơi siết chặt, ánh mắt dừng trên vết kiếm kia, sâu trong đồng tử tựa hồ có thứ gì đang cuộn trào.
 
@@ -98,11 +98,11 @@ Nơi chôn thây của kiếm tu thượng cổ, chốn chung cuộc của Vạn
 
 Ân Vân Thương đứng bên trong cửa đá, ánh mắt quét qua toàn bộ Kiếm Trủng, nét mặt chẳng lộ cảm xúc, song thần thức đã trải rộng ra ngoài.
 
-Anh cảm nhận được trong không gian này tràn ngập một luồng kiếm ý cổ xưa mà bàng bạc, những thanh kiếm kia tuy vô chủ, nhưng linh tính còn sót lại vẫn đang hô ứng lẫn nhau, tựa như bầy thú say ngủ trở mình trong giấc mộng.
+Y cảm nhận được trong không gian này tràn ngập một luồng kiếm ý cổ xưa mà bàng bạc, những thanh kiếm kia tuy vô chủ, nhưng linh tính còn sót lại vẫn đang hô ứng lẫn nhau, tựa như bầy thú say ngủ trở mình trong giấc mộng.
 
-Anh chẳng có ý định đi tìm kiếm. Có Vô Ngu là đủ, anh không cần thanh thứ hai.
+Y chẳng có ý định đi tìm kiếm. Có Vô Ngu là đủ, y không cần thanh thứ hai.
 
-Anh chỉ tựa người vào vách đá bên cửa, khoanh tay trước ngực, ánh mắt thoạt nhìn như hờ hững lướt qua đám đông, kỳ thực luôn khóa chặt bóng dáng đen tuyền kia.
+Y chỉ tựa người vào vách đá bên cửa, khoanh tay trước ngực, ánh mắt thoạt nhìn như hờ hững lướt qua đám đông, kỳ thực luôn khóa chặt bóng dáng đen tuyền kia.
 
 Lâm Huyền Độ đi ở đầu đoàn người, bước chân nhanh hơn trước đôi chút, tựa như đang lần theo thứ gì mà tiến lên. Quy Khư của hắn trong vỏ rung lên dữ dội, phát ra tiếng ngân dài trầm đục, cứ như có thứ gì đang đáp lời nó.
 
@@ -142,13 +142,13 @@ Hắn nghe thấy có người đang gọi tên mình, là giọng của Ân Vâ
 
 Sau đó vạn vật quy về tĩnh lặng.
 
-Ân Vân Thương đã lao ra ngay khoảnh khắc Lâm Huyền Độ nắm lấy chuôi kiếm. Anh xông về phía bệ đá ấy, Vô Ngu trong tay hóa thành một đạo lưu quang trắng bạc chém thẳng về phía vòng xoáy vàng kim kia——vốn dĩ anh định kéo Lâm Huyền Độ ra ngoài.
+Ân Vân Thương đã lao ra ngay khoảnh khắc Lâm Huyền Độ nắm lấy chuôi kiếm. Y xông về phía bệ đá ấy, Vô Ngu trong tay hóa thành một đạo lưu quang trắng bạc chém thẳng về phía vòng xoáy vàng kim kia——vốn dĩ y định kéo Lâm Huyền Độ ra ngoài.
 
-Nhưng kim quang còn nhanh hơn anh.
+Nhưng kim quang còn nhanh hơn y.
 
-Vòng xoáy bỗng chốc bành trướng vào sát na anh chạm vào Lâm Huyền Độ, nuốt chửng cả hai người vào trong.
+Vòng xoáy bỗng chốc bành trướng vào sát na y chạm vào Lâm Huyền Độ, nuốt chửng cả hai người vào trong.
 
-Rồi anh nghe thấy giọng của hệ thống vang lên trong đầu, mang theo vẻ gấp gáp hiếm thấy:
+Rồi y nghe thấy giọng của hệ thống vang lên trong đầu, mang theo vẻ gấp gáp hiếm thấy:
 
 [Đinh—— Phát hiện ký chủ tiến vào không gian huyễn cảnh. Loại huyễn cảnh: Tâm Ma Huyễn Cảnh. Cấp độ nguy hiểm: Cao cấp. Ký chủ xin lưu ý, tử vong trong huyễn cảnh này đồng nghĩa với cái chết thực sự.]
 

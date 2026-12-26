@@ -1,0 +1,181 @@
+[
+  {
+    "id": "cyan_bubble_white_stroke_0",
+    "image": "images/cyan_bubble_white_stroke_0.png",
+    "date_added": "2026-12-26",
+    "bug_note": "Nền bong bóng xanh ngọc pastel khiến Stage 1 trượt do str_sat ~50, rơi xuống Stage 2 đảo ngược chữ đen thành stroke và lỗ chữ thành fill.",
+    "expected": {
+      "fill": {
+        "is_gradient": false,
+        "max_luminance": 45
+      },
+      "stroke": {
+        "enabled": true,
+        "color_hex": "#FFFFFF",
+        "min_size_px": 2.0,
+        "max_size_px": 6.0
+      }
+    }
+  },
+  {
+    "id": "cyan_bubble_white_stroke_1",
+    "image": "images/cyan_bubble_white_stroke_1.png",
+    "date_added": "2026-12-26",
+    "bug_note": "Chữ đen viền trắng trên bong bóng xanh ngọc (từng bị nhận nhầm fill #BEEEF3 + stroke #000000).",
+    "expected": {
+      "fill": {
+        "is_gradient": false,
+        "max_luminance": 45
+      },
+      "stroke": {
+        "enabled": true,
+        "color_hex": "#FFFFFF",
+        "min_size_px": 2.0,
+        "max_size_px": 6.0
+      }
+    }
+  },
+  {
+    "id": "cyan_bubble_white_stroke_2",
+    "image": "images/cyan_bubble_white_stroke_2.png",
+    "date_added": "2026-12-26",
+    "bug_note": "Chữ đen viền trắng trên bong bóng xanh ngọc (từng bị nhận nhầm fill #FFFFFF + stroke #000000).",
+    "expected": {
+      "fill": {
+        "is_gradient": false,
+        "max_luminance": 45
+      },
+      "stroke": {
+        "enabled": true,
+        "color_hex": "#FFFFFF",
+        "min_size_px": 2.0,
+        "max_size_px": 6.0
+      }
+    }
+  },
+  {
+    "id": "cyan_bubble_white_stroke_3",
+    "image": "images/cyan_bubble_white_stroke_3.png",
+    "date_added": "2026-12-26",
+    "bug_note": "Chữ đen viền trắng trên bong bóng xanh ngọc, fallback crop hẹp (từng bị nhận nhầm fill #B0EAF3 + stroke #000000).",
+    "expected": {
+      "fill": {
+        "is_gradient": false,
+        "max_luminance": 45
+      },
+      "stroke": {
+        "enabled": true,
+        "color_hex": "#FFFFFF",
+        "min_size_px": 2.0,
+        "max_size_px": 6.0
+      }
+    }
+  },
+  {
+    "id": "cyan_bubble_white_stroke_4",
+    "image": "images/cyan_bubble_white_stroke_4.png",
+    "date_added": "2026-12-26",
+    "bug_note": "Chữ đen viền trắng trên bong bóng xanh ngọc (từng bị nhận nhầm fill #B8E8F1 + stroke #000000).",
+    "expected": {
+      "fill": {
+        "is_gradient": false,
+        "max_luminance": 45
+      },
+      "stroke": {
+        "enabled": true,
+        "color_hex": "#FFFFFF",
+        "min_size_px": 2.0,
+        "max_size_px": 6.0
+      }
+    }
+  },
+  {
+    "id": "cyan_bubble_white_stroke_5",
+    "image": "images/cyan_bubble_white_stroke_5.png",
+    "date_added": "2026-12-26",
+    "bug_note": "Chữ đen viền trắng trên bong bóng xanh ngọc nét mảnh (từng bị nhận nhầm fill #B6E7F1 + stroke #000000).",
+    "expected": {
+      "fill": {
+        "is_gradient": false,
+        "max_luminance": 45
+      },
+      "stroke": {
+        "enabled": true,
+        "color_hex": "#FFFFFF",
+        "min_size_px": 2.0,
+        "max_size_px": 6.0
+      }
+    }
+  },
+  {
+    "id": "cyan_bubble_white_stroke_6",
+    "image": "images/cyan_bubble_white_stroke_6.png",
+    "date_added": "2026-12-26",
+    "bug_note": "Chữ đen viền trắng trên bong bóng xanh ngọc (từng bị nhận nhầm fill #BCF2F6 + stroke #000000).",
+    "expected": {
+      "fill": {
+        "is_gradient": false,
+        "max_luminance": 45
+      },
+      "stroke": {
+        "enabled": true,
+        "color_hex": "#FFFFFF",
+        "min_size_px": 2.0,
+        "max_size_px": 6.0
+      }
+    }
+  },
+  {
+    "id": "cyan_bubble_white_stroke_7",
+    "image": "images/cyan_bubble_white_stroke_7.png",
+    "date_added": "2026-12-26",
+    "bug_note": "Chữ đen viền trắng trên bong bóng xanh ngọc (từng bị nhận nhầm fill #BAF1F5 + stroke #000000).",
+    "expected": {
+      "fill": {
+        "is_gradient": false,
+        "max_luminance": 45
+      },
+      "stroke": {
+        "enabled": true,
+        "color_hex": "#FFFFFF",
+        "min_size_px": 2.0,
+        "max_size_px": 6.0
+      }
+    }
+  },
+  {
+    "id": "salmon_bg_white_text",
+    "image": "images/salmon_bg_white_text.png",
+    "date_added": "2026-12-26",
+    "bug_note": "Chữ trắng trơn trên nền hồng cam/san hô sáng bị nhận nhầm thành fill #000000",
+    "expected": {
+      "fill": {
+        "is_gradient": false,
+        "solid_hex": "#FFFFFF"
+      },
+      "stroke": {
+        "enabled": false
+      }
+    }
+  },
+  {
+    "id": "dark_sky_white_text_dark_stroke_glow_5",
+    "image": "images/dark_sky_white_text_dark_stroke_glow_5.png",
+    "date_added": "2026-12-26",
+    "bug_note": "Chữ trắng viền tối + outer glow tối trên nền trời xanh đậm từng bị Stage 1 đảo ngược thành fill #243243, stroke trắng 5.5px và outer glow trắng giả 7px.",
+    "expected": {
+      "fill": {
+        "is_gradient": false,
+        "solid_hex": "#FFFFFF"
+      },
+      "stroke": {
+        "enabled": true,
+        "color_hex": "#263141"
+      },
+      "outer_glow": {
+        "enabled": true,
+        "color_hex": "#203043"
+      }
+    }
+  }
+]

@@ -10,13 +10,13 @@ Bình thường đây là nơi Ân Vân Thương một mình luyện kiếm, tro
 
 Khi Lâm Huyền Độ tới nơi, Ân Vân Thương đã có mặt ở đó.
 
-Anh đã thay một bộ kình trang, trường bào tay hẹp màu đen huyền, mái tóc dài buộc cao, cả người trông bớt đi vài phần biếng nhác thường ngày mà thêm vài phần sắc bén. Ánh trăng phủ lên người anh, soi rọi gương mặt tinh xảo quá mức ấy trắng mịn tựa ngọc.
+Y đã thay một bộ kình trang, trường bào tay hẹp màu đen huyền, mái tóc dài buộc cao, cả người trông bớt đi vài phần biếng nhác thường ngày mà thêm vài phần sắc bén. Ánh trăng phủ lên người y, soi rọi gương mặt tinh xảo quá mức ấy trắng mịn tựa ngọc.
 
 Ân Vân Thương đang cúi đầu lau thanh kiếm trong tay, nghe thấy tiếng bước chân liền ngước mắt lên.
 
 “Trễ một nhịp thở.” Ân Vân Thương lên tiếng, giọng điệu nhàn nhạt, không nghe ra là đang trách móc hay chỉ đơn thuần thuật lại sự thật.
 
-“Xin đại sư huynh thứ tội.” Lâm Huyền Độ dừng bước ở chỗ cách anh ba bước chân, cúi đầu hành lễ.
+“Xin đại sư huynh thứ tội.” Lâm Huyền Độ dừng bước ở chỗ cách y ba bước chân, cúi đầu hành lễ.
 
 Ân Vân Thương đánh giá hắn một lượt từ trên xuống dưới. Hôm nay Lâm Huyền Độ ăn mặc gọn gàng, cổ tay áo dùng dải vải buộc chặt, để lộ một đoạn cổ tay trông rất sạch sẽ lanh lợi. Tóc đen buộc sau đầu, để lộ hàng mày thanh tú cùng đôi mắt đen trầm tĩnh.
 
@@ -28,9 +28,9 @@ Lâm Huyền Độ nghĩ ngợi một lát: “Linh khí ban đêm thanh tĩnh, 
 
 Lâm Huyền Độ cụp mắt, khóe môi khẽ động.
 
-Hắn để ý thấy lúc Ân Vân Thương nói câu này, ngón giữa và ngón cái tay phải của anh vô thức xoa nhẹ vào nhau.
+Hắn để ý thấy lúc Ân Vân Thương nói câu này, ngón giữa và ngón cái tay phải của y vô thức xoa nhẹ vào nhau.
 
-Đây là thói quen nhỏ anh chỉ làm khi căng thẳng hoặc chột dạ—— Lâm Huyền Độ quan sát anh lâu như vậy, đã sớm nhận ra từ lâu.
+Đây là thói quen nhỏ y chỉ làm khi căng thẳng hoặc chột dạ—— Lâm Huyền Độ quan sát y lâu như vậy, đã sớm nhận ra từ lâu.
 
 Rõ ràng là tự mình thích ra ngoài vào ban đêm, vậy mà cứ phải tìm một cái cớ đường hoàng.
 
@@ -40,7 +40,7 @@ Khẩu thị tâm phi.
 
 Ân Vân Thương liếc nhìn hắn một cái, cứ thấy người này cười có gì đó không đúng lắm, nhưng lại chẳng nói rõ được là sai ở đâu.
 
-“…… Hiểu là tốt.” Anh quay mặt đi, “Lại đây.”
+“…… Hiểu là tốt.” Y quay mặt đi, “Lại đây.”
 
 Lâm Huyền Độ bước lại gần thêm hai bước.
 
@@ -116,7 +116,7 @@ Năm năm. Hắn vào Thái Diễn Tông năm năm, ngay cả cổng lớn tông
 
 Âm thanh nhắc nhở của hệ thống vang lên trong đầu, nhưng Ân Vân Thương chẳng còn tâm trí đâu mà để ý.
 
-Anh nhìn hàng mi cụp xuống của Lâm Huyền Độ, nhìn gương mặt thanh tú ấy dưới ánh trăng trông tĩnh lặng đến lạ.
+Y nhìn hàng mi cụp xuống của Lâm Huyền Độ, nhìn gương mặt thanh tú ấy dưới ánh trăng trông tĩnh lặng đến lạ.
 
 Nhưng đó không phải sự bình tĩnh thực sự, mà là lớp vỏ bọc bình thản sau khi đã đè nén toàn bộ khát vọng, cam chịu và phẫn nộ xuống tận đáy lòng.
 
@@ -128,19 +128,19 @@ Năm nay Lâm Huyền Độ cũng chỉ mới mười lăm tuổi. Vẫn là m�
 
 Ân Vân Thương bỗng thấy trong lòng nghẹn ứ khó chịu.
 
-Vẻ mặt như vậy, anh không muốn nhìn thêm nữa.
+Vẻ mặt như vậy, y không muốn nhìn thêm nữa.
 
-“Ngươi đợi đấy.” Anh nói, giọng thấp xuống vài phần so với ngày thường.
+“Ngươi đợi đấy.” Y nói, giọng thấp xuống vài phần so với ngày thường.
 
 Lâm Huyền Độ ngẩng đầu lên.
 
-Ân Vân Thương đã quay người bước tới bên khe đá, tùy tay vẫy một cái, Vô Ngung liền tuốt vỏ, lơ lửng bên cạnh anh, mũi kiếm chúc xuống dưới, phát ra tiếng ngân trầm thấp.
+Ân Vân Thương đã quay người bước tới bên khe đá, tùy tay vẫy một cái, Vô Ngung liền tuốt vỏ, lơ lửng bên cạnh y, mũi kiếm chúc xuống dưới, phát ra tiếng ngân trầm thấp.
 
 “Lên đây.”
 
-Ân Vân Thương nhảy lên thân kiếm, vạt áo tung bay phần phật trong gió đêm. Anh cúi đầu nhìn Lâm Huyền Độ, đáy mắt phản chiếu ánh trăng, vừa lạnh lẽo vừa sáng ngời.
+Ân Vân Thương nhảy lên thân kiếm, vạt áo tung bay phần phật trong gió đêm. Y cúi đầu nhìn Lâm Huyền Độ, đáy mắt phản chiếu ánh trăng, vừa lạnh lẽo vừa sáng ngời.
 
-“Không phải nói chưa từng thấy sao?” Anh vươn tay ra, giọng điệu mang theo một tia ý cười gần như khó nhận ra, “Ta đưa ngươi đi xem.”
+“Không phải nói chưa từng thấy sao?” Y vươn tay ra, giọng điệu mang theo một tia ý cười gần như khó nhận ra, “Ta đưa ngươi đi xem.”
 
 Lâm Huyền Độ sững sờ.
 
@@ -194,9 +194,9 @@ Gió lùa vào tay áo, thổi vạt bào phần phật. Mái tóc hắn bị gi
 
 “Đa tạ.”
 
-Ân Vân Thương không quay lại nhìn hắn. Giọng anh vọng qua làn gió, vẫn là điệu bộ biếng nhác chẳng thèm để tâm ấy: “Đa tạ cái gì mà đa tạ. Ta chỉ sợ ngươi luyện lệch kiếm pháp Trấn Nhạc, làm mất mặt ta. Truyền ra ngoài người ta lại bảo người do Ân Vân Thương dạy ra đến dùng kiếm cũng không xong, mặt mũi ta để đâu?”
+Ân Vân Thương không quay lại nhìn hắn. Giọng y vọng qua làn gió, vẫn là điệu bộ biếng nhác chẳng thèm để tâm ấy: “Đa tạ cái gì mà đa tạ. Ta chỉ sợ ngươi luyện lệch kiếm pháp Trấn Nhạc, làm mất mặt ta. Truyền ra ngoài người ta lại bảo người do Ân Vân Thương dạy ra đến dùng kiếm cũng không xong, mặt mũi ta để đâu?”
 
-Lâm Huyền Độ nghe những lời này của anh, khóe môi từ từ cong lên.
+Lâm Huyền Độ nghe những lời này của y, khóe môi từ từ cong lên.
 
 Thế nhưng chẳng bao lâu hắn liền cười không nổi nữa.
 
@@ -214,7 +214,7 @@ Một tay Lâm Huyền Độ nắm chặt vạt áo Ân Vân Thương, cố gắ
 
 “…… Ngươi phiền phức thật đấy.”
 
-Anh vươn tay, giữ chặt cổ tay Lâm Huyền Độ, kéo mạnh hắn về phía trước.
+Y vươn tay, giữ chặt cổ tay Lâm Huyền Độ, kéo mạnh hắn về phía trước.
 
 Cả người Lâm Huyền Độ bị kéo chúi nhào tới trước, ngã thẳng vào lòng đại sư huynh.
 
@@ -224,9 +224,9 @@ Mặt hắn va phải bả vai Ân Vân Thương, còn chưa kịp phản ứng 
 
 Các ngón tay Lâm Huyền Độ cứng đờ trong giây lát, sau đó từ từ siết chặt cánh tay, vòng qua ôm lấy eo Ân Vân Thương.
 
-Eo Ân Vân Thương rất thon, cách một lớp vải vẫn cảm nhận được đường nét cơ bắp săn chắc uyển chuyển vùng thắt lưng. Hơi ấm cơ thể anh xuyên qua lớp áo mỏng truyền sang, âm ấm, phảng phất mùi hương trầm dịu nhẹ.
+Eo Ân Vân Thương rất thon, cách một lớp vải vẫn cảm nhận được đường nét cơ bắp săn chắc uyển chuyển vùng thắt lưng. Hơi ấm cơ thể y xuyên qua lớp áo mỏng truyền sang, âm ấm, phảng phất mùi hương trầm dịu nhẹ.
 
-Má Lâm Huyền Độ áp sát vai anh, có thể cảm nhận nhịp thở của anh kéo theo lồng ngực phập phồng, cảm nhận được xúc cảm khe khẽ khi gió lùa qua từng sợi tóc.
+Má Lâm Huyền Độ áp sát vai y, có thể cảm nhận nhịp thở của y kéo theo lồng ngực phập phồng, cảm nhận được xúc cảm khe khẽ khi gió lùa qua từng sợi tóc.
 
 Hắn không dám nhúc nhích, ngay cả hơi thở cũng kìm nhẹ lại.
 

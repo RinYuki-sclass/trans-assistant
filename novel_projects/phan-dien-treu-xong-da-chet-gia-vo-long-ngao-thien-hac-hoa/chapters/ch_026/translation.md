@@ -6,7 +6,7 @@ Kiếm Trủng ba năm mở một lần, Thái Diễn Tông lần này chỉ có
 
 Ân Vân Thương thân là người dẫn đội phụ trách, đứng ở vị trí đầu tiên trong hàng, cẩm bào trắng ngà thêu vân bạc, tóc đen búi cao, ngọc quan tỏa sáng lấp lánh dưới ánh ban mai, nổi bật xuất chúng một cách đương nhiên.
 
-Anh ôm Vô Ngung trong lòng, trên mặt chẳng lộ biểu cảm gì, ánh mắt lại đảo một vòng trong đám đông, rồi dừng lại trên người đứng ở cuối hàng.
+Y ôm Vô Ngung trong lòng, trên mặt chẳng lộ biểu cảm gì, ánh mắt lại đảo một vòng trong đám đông, rồi dừng lại trên người đứng ở cuối hàng.
 
 Lâm Huyền Độ đứng nơi đó, trang phục kình trang màu đen, sống lưng thẳng tắp, Quy Khư treo bên hông, những đường vân đỏ sẫm lờ mờ ẩn hiện nơi miệng vỏ kiếm.
 
@@ -40,7 +40,7 @@ Lòng Lâm Huyền Độ khẽ động.
 
 Kỳ thực hắn rất muốn lên tiếng.
 
-Ba ngày ngự kiếm, đồng hành cùng đại sư huynh, dẫu chẳng nói một lời, chỉ đứng bên cạnh anh, ngắm biển mây cuồn cuộn, núi non lùi dần về sau……
+Ba ngày ngự kiếm, đồng hành cùng đại sư huynh, dẫu chẳng nói một lời, chỉ đứng bên cạnh y, ngắm biển mây cuồn cuộn, núi non lùi dần về sau……
 
 Nhưng hắn còn chưa kịp mở miệng, một người bên cạnh đã kéo tay áo hắn.
 
@@ -58,13 +58,13 @@ Liễu Thanh Âm nói rất tùy ý, như lời dặn dò thuận miệng, trong
 
 Lòng Lâm Huyền Độ chìm xuống đôi chút.
 
-Hóa ra là thế. Câu nói vừa nãy của đại sư huynh, có lẽ cũng là do Liễu Thanh Âm dặn trước. Anh nào phải thực sự muốn mang theo mình, chẳng qua chỉ nể mặt vị hôn thê nên tiện thể chiếu cố một phen.
+Hóa ra là thế. Câu nói vừa nãy của đại sư huynh, có lẽ cũng là do Liễu Thanh Âm dặn trước. Y nào phải thực sự muốn mang theo mình, chẳng qua chỉ nể mặt vị hôn thê nên tiện thể chiếu cố một phen.
 
 Hắn nén xuống chút chua xót nơi lồng ngực, gật đầu với Triệu sư huynh: “Được.”
 
 Bàn tay lau kiếm của Ân Vân Thương hoàn toàn dừng hẳn.
 
-Anh không thể tin nổi mà ngước mắt lên, đôi mắt đào hoa mở lớn thêm vài phần, đồng tử vàng kim dưới ánh nắng ban mai sáng đến hơi chói mắt, tầm nhìn xuyên qua đám người rơi thẳng lên người Lâm Huyền Độ.
+Y không thể tin nổi mà ngước mắt lên, đôi mắt đào hoa mở lớn thêm vài phần, đồng tử vàng kim dưới ánh nắng ban mai sáng đến hơi chói mắt, tầm nhìn xuyên qua đám người rơi thẳng lên người Lâm Huyền Độ.
 
 Lâm Huyền Độ và tên họ Triệu kia đứng sóng vai bên nhau, đang cúi đầu bàn bạc gì đó, dáng vẻ quen thuộc, cứ như đã hẹn sẵn sẽ đồng hành suốt chặng đường.
 
@@ -74,7 +74,7 @@ Tốt lắm.
 
 Ân Vân Thương tra Vô Ngung vào vỏ đánh cạch, xoay người bỏ đi.
 
-“Xuất phát.” Giọng anh truyền lại từ phía trước, vừa lạnh lẽo vừa cứng nhắc.
+“Xuất phát.” Giọng y truyền lại từ phía trước, vừa lạnh lẽo vừa cứng nhắc.
 
 “Ấy, chẳng phải vẫn còn……”
 
@@ -108,7 +108,7 @@ Lão dẫn đoàn người Thái Diễn Tông vào khu đóng quân, sắp xếp
 
 Ân Vân Thương nhận lấy lệnh bài liền đi thẳng, chẳng nói cảm tạ cũng chẳng nói phiền hà, dáng vẻ kiêu căng như ông lớn đi thị sát.
 
-Hứa trú thủ cũng không giận, nhìn theo bóng lưng anh lắc đầu, quay sang trông thấy Lâm Huyền Độ, ánh mắt dừng lại trên thanh Quy Khư bên hông hắn trong chớp mắt, đáy mắt thoáng qua một tia kinh ngạc, đoạn lại cười ha hả chắp tay: “Tiểu hữu trông lạ mặt quá, là cao đồ mới thu nhận của Thái Diễn Tông ư?”
+Hứa trú thủ cũng không giận, nhìn theo bóng lưng y lắc đầu, quay sang trông thấy Lâm Huyền Độ, ánh mắt dừng lại trên thanh Quy Khư bên hông hắn trong chớp mắt, đáy mắt thoáng qua một tia kinh ngạc, đoạn lại cười ha hả chắp tay: “Tiểu hữu trông lạ mặt quá, là cao đồ mới thu nhận của Thái Diễn Tông ư?”
 
 Lâm Huyền Độ đáp lễ: “Vãn bối Lâm Huyền Độ, mới vào Linh Ẩn Phong không lâu.”
 

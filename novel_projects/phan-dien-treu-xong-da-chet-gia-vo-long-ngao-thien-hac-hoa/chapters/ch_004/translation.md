@@ -16,7 +16,7 @@ Tên cầm đầu gọi là Vương Hoành, tạp dịch lâu năm của ngoại
 
 Lâm Huyền Độ dừng bước, sắc mặt bình tĩnh: “Vương sư huynh có điều gì chỉ giáo?”
 
-“Chỉ giáo thì không dám.” Vương Hoành đứng thẳng dậy, tiến tới trước mặt hắn, vỗ vỗ vai hắn, lực đạo không nặng không nhẹ nhưng mang theo ác ý rõ rệt, “Chỉ muốn nhắc một câu, trèo lên cành cao đừng quên anh em cũ. Đồ tốt trên Thanh Hư Phong, cũng chia cho tụi ta chút chứ?”
+“Chỉ giáo thì không dám.” Vương Hoành đứng thẳng dậy, tiến tới trước mặt hắn, vỗ vỗ vai hắn, lực đạo không nặng không nhẹ nhưng mang theo ác ý rõ rệt, “Chỉ muốn nhắc một câu, trèo lên cành cao đừng quên huynh đệ cũ. Đồ tốt trên Thanh Hư Phong, cũng chia cho tụi ta chút chứ?”
 
 Lâm Huyền Độ nhìn gã, không lên tiếng.
 
@@ -54,7 +54,7 @@ Ba tên còn lại hoảng hốt, nhìn quanh bốn phía nhưng chẳng thấy 
 
 “Có... có ma?” Một tên run cầm cập lên tiếng.
 
-“Ma cái đầu mày! Mau chạy!” Một tên khác kéo Vương Hoành dậy, bốn kẻ lăn lê bò toài chạy mất dạng.
+“Ma cái đầu ngươi! Mau chạy!” Một tên khác kéo Vương Hoành dậy, bốn kẻ lăn lê bò toài chạy mất dạng.
 
 Lâm Huyền Độ đứng yên tại chỗ, nhìn bóng lưng tháo chạy của bọn chúng, im lặng giây lát.
 
@@ -76,13 +76,13 @@ Trong rừng cây, Ân Vân Thương tựa vào thân cây, đôi mắt vàng ki
 
 [Đinh—— Ký chủ, vừa rồi ngài ra tay giúp Lâm Huyền Độ. Chuyện này không tăng điểm phản diện đâu.]
 
-“Tôi biết.”
+“Ta biết.”
 
 [Vậy sao ngài vẫn giúp hắn?]
 
 Ân Vân Thương im lặng giây lát.
 
-“Ai giúp hắn?” Anh nói, giọng mang theo vài phần mất kiên nhẫn, “Tôi thấy mấy tên kia chướng mắt. Dám gây sự dưới chân núi Thanh Hư Phong, đồn ra ngoài người ta lại tưởng Ân Vân Thương tôi không quản nổi địa bàn của mình.”
+“Ai giúp hắn?” Y nói, giọng mang theo vài phần mất kiên nhẫn, “Ta thấy mấy tên kia chướng mắt. Dám gây sự dưới chân núi Thanh Hư Phong, đồn ra ngoài người ta lại tưởng Ân Vân Thương ta không quản nổi địa bàn của mình.”
 
 [...Vậy ký chủ ra tay là để bảo vệ thanh danh của Thanh Hư Phong?]
 
@@ -98,7 +98,7 @@ Trong rừng cây, Ân Vân Thương tựa vào thân cây, đôi mắt vàng ki
 
 Ân Vân Thương nhảy từ trên cây xuống, phủi bụi trên vạt áo, cất bước lên núi.
 
-Đi được vài bước, anh chợt khựng lại.
+Đi được vài bước, y chợt khựng lại.
 
 Lúc mấy kẻ kia túm cổ áo Lâm Huyền Độ, hắn không hề phản kháng.
 
@@ -114,7 +114,7 @@ Như thể có một luồng khí mắc nghẹn nơi cổ họng, nuốt không 
 
 Ấm ức.
 
-Dù sao cũng là người dưới trướng anh, bước ra ngoài cứ bị người ta bắt nạt, ra thể thống gì chứ?
+Dù sao cũng là người dưới trướng y, bước ra ngoài cứ bị người ta bắt nạt, ra thể thống gì chứ?
 
 “Hệ thống.”
 
@@ -136,7 +136,7 @@ Trung bình một tháng bốn vụ.
 
 Ân Vân Thương không hỏi thêm nữa.
 
-Anh tiếp tục bước lên núi, sải chân nhanh hơn bình thường đôi chút.
+Y tiếp tục bước lên núi, sải chân nhanh hơn bình thường đôi chút.
 
 Khi về tới Thanh Hư Phong, Lâm Huyền Độ đã đang tất bật trong bếp. Hương thơm của thức ăn bay ra từ khung cửa sổ, thơm đến mức khiến người ta xao xuyến.
 
@@ -162,15 +162,15 @@ Người đến là Chu trưởng lão của chính sự đường, tóc bạc p
 
 Ân Vân Thương đã sớm chuẩn bị sẵn lời thoại.
 
-Theo yêu cầu của hệ thống, anh cần bôi nhọ hình tượng Lâm Huyền Độ ở nơi công khai để thúc đẩy cốt truyện phản diện.
+Theo yêu cầu của hệ thống, y cần bôi nhọ hình tượng Lâm Huyền Độ ở nơi công khai để thúc đẩy cốt truyện phản diện.
 
 “Người này vụng tay vụng chân,” Ân Vân Thương mặt không cảm xúc nói, “ở ngoại môn ngay cả việc tạp dịch cơ bản nhất cũng làm không xong, nhiều lần bị quản sự trách phạt. Đệ tử thấy hắn đáng thương nên mới điều lên Thanh Hư Phong, sai làm vài việc bưng trà rót nước. Cũng coi như... cho hắn một cơ hội sửa sai làm lại.”
 
-Nói xong, anh hỏi hệ thống trong lòng: “Thế nào? Đủ phản diện chưa?”
+Nói xong, y hỏi hệ thống trong lòng: “Thế nào? Đủ phản diện chưa?”
 
 [...Ký chủ, ngài chắc chắn đây là đang bôi nhọ hắn?]
 
-“Không thì sao? Tôi bảo hắn vụng tay vụng chân rồi đấy.”
+“Không thì sao? Ta bảo hắn vụng tay vụng chân rồi đấy.”
 
 [Ngài bảo hắn ngay cả việc tạp dịch cơ bản nhất cũng làm không xong, nhưng theo hệ thống được biết, năng lực tạp dịch của Lâm Huyền Độ xếp hạng nhất ngoại môn.]
 
@@ -178,7 +178,7 @@ Nói xong, anh hỏi hệ thống trong lòng: “Thế nào? Đủ phản diệ
 
 [Ngài bảo nhiều lần bị quản sự trách phạt, nhưng phần lớn hình phạt đó đều do đám tạp dịch khác vu oan giá họa, không phải lỗi của Lâm Huyền Độ.]
 
-“Trọng điểm không phải sự thật. Trọng điểm là—— tôi nói xấu hắn rồi. Như thế chẳng lẽ không tính là bôi nhọ?”
+“Trọng điểm không phải sự thật. Trọng điểm là—— ta nói xấu hắn rồi. Như thế chẳng lẽ không tính là bôi nhọ?”
 
 [...Tính. Nhưng hiệu quả e rằng không lý tưởng lắm.]
 
@@ -194,33 +194,33 @@ Quả nhiên, Chu trưởng lão nghe xong lời của Ân Vân Thương chẳng
 
 Ân Vân Thương suýt thì bóp nát chén trà.
 
-Anh cực khổ bịa ra từng ấy lời dối trá, kết quả lại bị xem thành phát thiện tâm?
+Y cực khổ bịa ra từng ấy lời dối trá, kết quả lại bị xem thành phát thiện tâm?
 
 Thế giới này bị bệnh à?
 
-Chu trưởng lão thấy anh không nói gì, bèn lật thêm một trang sổ, đổi sang chuyện khác.
+Chu trưởng lão thấy y không nói gì, bèn lật thêm một trang sổ, đổi sang chuyện khác.
 
 “Phải rồi, còn một chuyện nữa. Chưởng môn bế quan đã được hai năm, hôm kia truyền tin về nói bình cảnh tu vi đã phá, không lâu nữa sẽ xuất quan.”
 
 Ân Vân Thương khẽ ngước mắt.
 
-“Sau khi chưởng môn xuất quan,” Chu trưởng lão đặt sổ xuống, nhìn anh, giọng điệu ôn hòa nhưng hàm ý sâu xa, “hôn sự giữa cháu và Thanh Âm cũng nên đưa vào lịch trình rồi.”
+“Sau khi chưởng môn xuất quan,” Chu trưởng lão đặt sổ xuống, nhìn y, giọng điệu ôn hòa nhưng hàm ý sâu xa, “hôn sự giữa cháu và Thanh Âm cũng nên đưa vào lịch trình rồi.”
 
 Biểu cảm trên mặt Ân Vân Thương không chút thay đổi.
 
-“Đệ tử hiểu.” Anh đáp, giọng bình thản.
+“Đệ tử hiểu.” Y đáp, giọng bình thản.
 
-Chu trưởng lão gật đầu, lại dặn dò thêm vài chuyện khác, đại khái là bảo anh chuẩn bị tốt cho đợt tuyển chọn bí cảnh Kiếm Trủng nửa năm sau, dẫn dắt thêm các đệ tử trẻ trong tông môn, kiểu như vậy.
+Chu trưởng lão gật đầu, lại dặn dò thêm vài chuyện khác, đại khái là bảo y chuẩn bị tốt cho đợt tuyển chọn bí cảnh Kiếm Trủng nửa năm sau, dẫn dắt thêm các đệ tử trẻ trong tông môn, kiểu như vậy.
 
 Ân Vân Thương lần lượt vâng lời.
 
-Rời khỏi chính sự đường, anh đứng dưới hiên nhìn biển mây xa xa, im lặng giây lát.
+Rời khỏi chính sự đường, y đứng dưới hiên nhìn biển mây xa xa, im lặng giây lát.
 
 “Hệ thống.”
 
 [Có.]
 
-“Sau khi chưởng môn xuất quan, tôi phải thành hôn với Liễu Thanh Âm.”
+“Sau khi chưởng môn xuất quan, ta phải thành hôn với Liễu Thanh Âm.”
 
 [Hệ thống biết. Trong cốt truyện nguyên tác có đoạn này.]
 
@@ -228,25 +228,25 @@ Rời khỏi chính sự đường, anh đứng dưới hiên nhìn biển mây 
 
 [Liễu Thanh Âm, con gái độc nhất của chưởng môn, song linh căn thủy mộc, Trúc Cơ hậu kỳ. Tính cách ngoài mềm trong cứng, tâm tư tinh tế, song chịu sự quản thúc nghiêm khắc của cha nên tiếng nói trong tông môn có hạn. Trong nguyên tác, đất diễn của nàng chủ yếu tập trung vào——]
 
-“Tôi không hỏi ngươi cái đó.” Ân Vân Thương ngắt lời, “Tôi hỏi ngươi, con người nàng ấy thế nào.”
+“Ta không hỏi ngươi cái đó.” Ân Vân Thương ngắt lời, “Ta hỏi ngươi, con người nàng ấy thế nào.”
 
 [...Hệ thống không hiểu rõ ý đồ của ký chủ lắm.]
 
 Ân Vân Thương thở dài một hơi.
 
-Mối quan hệ giữa anh và Liễu Thanh Âm nói ra kỳ thực rất đơn giản.
+Mối quan hệ giữa y và Liễu Thanh Âm nói ra kỳ thực rất đơn giản.
 
-Hai năm trước, trước khi bế quan chưởng môn tìm tới anh, đề nghị hai nhà liên hôn. Lúc ấy Ân Vân Thương vừa mới tỏa sáng tại đại bỉ tông môn tu chân giới, đang lúc hăng hái bừng bừng, chẳng có chút khái niệm nào về hai chữ thành hôn.
+Hai năm trước, trước khi bế quan chưởng môn tìm tới y, đề nghị hai nhà liên hôn. Lúc ấy Ân Vân Thương vừa mới tỏa sáng tại đại bỉ tông môn tu chân giới, đang lúc hăng hái bừng bừng, chẳng có chút khái niệm nào về hai chữ thành hôn.
 
-Anh về nhà hỏi gia chủ. Gia chủ bảo: “Nhà họ Liễu là gia tộc nắm quyền ở Thái Diễn Tông, liên hôn có lợi cho nhà họ Ân.”
+Y về nhà hỏi gia chủ. Gia chủ bảo: “Nhà họ Liễu là gia tộc nắm quyền ở Thái Diễn Tông, liên hôn có lợi cho nhà họ Ân.”
 
-Nhưng thực ra anh không mấy cam tâm.
+Nhưng thực ra y không mấy cam tâm.
 
-Thế nên anh lại đi hỏi chính Liễu Thanh Âm.
+Thế nên y lại đi hỏi chính Liễu Thanh Âm.
 
-Liễu Thanh Âm hẹn anh ra hậu sơn, hai người ngồi đối diện nhau trên một tảng đá lớn.
+Liễu Thanh Âm hẹn y ra hậu sơn, hai người ngồi đối diện nhau trên một tảng đá lớn.
 
-“Ân Vân Thương, ta nói thật với ngươi.” Liễu Thanh Âm nhìn anh, ánh mắt thẳng thắn, “Ta không muốn gả cho ngươi.”
+“Ân Vân Thương, ta nói thật với ngươi.” Liễu Thanh Âm nhìn y, ánh mắt thẳng thắn, “Ta không muốn gả cho ngươi.”
 
 Ân Vân Thương chán nản đáp: “Trùng hợp thay, ta cũng chẳng muốn cưới ngươi.”
 
@@ -258,7 +258,7 @@ Liễu Thanh Âm ngẫm nghĩ: “Chúng ta hợp tác đi.”
 
 “Hợp tác kiểu gì?”
 
-“Hai chúng ta giả vờ kết hôn. Thực chất ai sống đời nấy.” Liễu Thanh Âm nhìn anh, đôi mắt sáng long lanh, “Ngươi cứ tiếp tục luyện kiếm của ngươi, ta cứ tiếp tục làm việc của ta. Đợi khi cha ta hoàn toàn buông quyền, chúng ta sẽ hòa ly. Nếu lúc đó ngươi có người mình thích, ta sẽ giúp ngươi giải thích.”
+“Hai chúng ta giả vờ kết hôn. Thực chất ai sống đời nấy.” Liễu Thanh Âm nhìn y, đôi mắt sáng long lanh, “Ngươi cứ tiếp tục luyện kiếm của ngươi, ta cứ tiếp tục làm việc của ta. Đợi khi cha ta hoàn toàn buông quyền, chúng ta sẽ hòa ly. Nếu lúc đó ngươi có người mình thích, ta sẽ giúp ngươi giải thích.”
 
 Ân Vân Thương nhìn nàng giây lát.
 
@@ -270,7 +270,7 @@ Liễu Thanh Âm ngẫm nghĩ: “Chúng ta hợp tác đi.”
 
 “Được. Cứ quyết định thế đi.”
 
-Kể từ đó, Liễu Thanh Âm trở thành một trong số ít “người nhà” của Ân Vân Thương trong tông môn. Anh giúp nàng chặn bớt những buổi xã giao và xem mắt không cần thiết, nàng giúp anh nói tốt trước mặt chưởng môn. Hai người mỗi bên lấy thứ mình cần, phối hợp ăn ý.
+Kể từ đó, Liễu Thanh Âm trở thành một trong số ít “người nhà” của Ân Vân Thương trong tông môn. Y giúp nàng chặn bớt những buổi xã giao và xem mắt không cần thiết, nàng giúp y nói tốt trước mặt chưởng môn. Hai người mỗi bên lấy thứ mình cần, phối hợp ăn ý.
 
 Trong mắt người ngoài, Ân Vân Thương nhất nhất nghe theo Liễu Thanh Âm, hết mực che chở, đúng chuẩn một kẻ lụy tình cực phẩm.
 
@@ -280,12 +280,12 @@ Chỉ có chính họ mới biết, mối hôn ước này chẳng khác gì m�
 
 Hình như cũng tạm ổn.
 
-Đằng nào anh vốn cũng chẳng nghĩ tới chuyện thích ai.
+Đằng nào y vốn cũng chẳng nghĩ tới chuyện thích ai.
 
 Có kiếm là đủ rồi.
 
-Cuộc sống của Ân Vân Thương vốn đơn giản, anh quá dễ thỏa mãn, cũng chẳng có thứ gì khao khát, cứ thế nhàn nhạt đi hết một đời dường như cũng là lựa chọn không tồi.
+Cuộc sống của Ân Vân Thương vốn đơn giản, y quá dễ thỏa mãn, cũng chẳng có thứ gì khao khát, cứ thế nhàn nhạt đi hết một đời dường như cũng là lựa chọn không tồi.
 
-Ít ra trước kia anh từng nghĩ như vậy.
+Ít ra trước kia y từng nghĩ như vậy.
 
 Còn về sau này... một đời dài đến thế, ai mà nói trước được sau này chứ?

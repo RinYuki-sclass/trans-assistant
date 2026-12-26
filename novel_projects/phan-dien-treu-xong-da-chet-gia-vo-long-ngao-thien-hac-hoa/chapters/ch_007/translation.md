@@ -2,7 +2,7 @@
 
 Hôm nay Ân Vân Thương khó khăn lắm mới nghĩ ra thêm được một ý tưởng mới.
 
-Anh thấy sở dĩ mấy thủ đoạn làm khó trước đây của mình hiệu quả chẳng ra sao, là vì vẫn còn quá nhẹ tay.
+Y thấy sở dĩ mấy thủ đoạn làm khó trước đây của mình hiệu quả chẳng ra sao, là vì vẫn còn quá nhẹ tay.
 
 Bưng trà rót nước, quét dọn thư phòng, gánh nước lên núi — những việc này Lâm Huyền Độ làm ở ngoại môn suốt năm năm, sớm đã thuần thục đến mức không thể thuần thục hơn. Sai hắn làm mấy thứ này, thì khác nào bảo hắn về nhà nghỉ ngơi?
 
@@ -10,17 +10,17 @@ Phải nghĩ trò gì mới mẻ chút mới được.
 
 Ân Vân Thương tựa lưng vào ghế suy tư, ngón tay vô thức gõ nhẹ lên tay vịn.
 
-Chợt anh nhớ tới rừng linh mộc sét đánh ở núi sau.
+Chợt y nhớ tới rừng linh mộc sét đánh ở núi sau.
 
 Những cây linh mộc kia sau khi bị thiên lôi giáng trúng, thớ gỗ trở nên cứng rắn dị thường, đao kiếm tầm thường chém lên ngay cả một vết xước trắng cũng chẳng để lại nổi. Trong tông môn thông thường chỉ có tu sĩ Kim Đan kỳ mới dùng linh lực chấn nát chúng, đem đi luyện khí.
 
-“Lâm Huyền Độ.” Anh gọi một tiếng.
+“Lâm Huyền Độ.” Y gọi một tiếng.
 
 Lâm Huyền Độ từ ngoài cửa bước vào, chắp tay đứng ngay ngắn: “Đại sư huynh có gì căn dặn?”
 
 “Rừng mộc sét đánh ở núi sau, ngươi biết chứ?” Ân Vân Thương hơi hất cằm, “Đi bổ một bó củi về đây. Ta dùng để nhóm lửa.”
 
-Lâm Huyền Độ ngẩng đầu nhìn anh một cái.
+Lâm Huyền Độ ngẩng đầu nhìn y một cái.
 
 Gỗ sét đánh. Nhóm lửa.
 
@@ -32,9 +32,9 @@ Huống hồ ai mà chẳng biết gỗ sét đánh cứng như sắt đá, tu s
 
 Lâm Huyền Độ cụp mắt xuống: “Vâng, đại sư huynh. Đệ tử đi ngay.”
 
-Ân Vân Thương nhìn bóng lưng hắn, khóe môi khẽ cong lên. Lần này chắc hẳn phải có hiệu quả chứ nhỉ? Một tên Luyện Khí kỳ đi bổ gỗ sét đánh, bổ chẳng nổi, lủi thủi quay về, anh có thể đường đường chính chính mắng hắn là đồ phế vật. Điểm phản diện hẳn sẽ cộng thêm không ít.
+Ân Vân Thương nhìn bóng lưng hắn, khóe môi khẽ cong lên. Lần này chắc hẳn phải có hiệu quả chứ nhỉ? Một tên Luyện Khí kỳ đi bổ gỗ sét đánh, bổ chẳng nổi, lủi thủi quay về, y có thể đường đường chính chính mắng hắn là đồ phế vật. Điểm phản diện hẳn sẽ cộng thêm không ít.
 
-Anh hài lòng gật gù, bưng chén trà lên, ngồi đợi xem kịch hay.
+Y hài lòng gật gù, bưng chén trà lên, ngồi đợi xem kịch hay.
 
 Nửa canh giờ trôi qua.
 
@@ -54,7 +54,7 @@ Một canh giờ trôi qua.
 
 Đừng có chết dí ngoài đó đấy…
 
-Anh trầm ngâm giây lát rồi sải bước đi về phía núi sau.
+Y trầm ngâm giây lát rồi sải bước đi về phía núi sau.
 
 Rừng gỗ sét đánh núi sau.
 
@@ -90,7 +90,7 @@ Ngón tay hắn chậm rãi di chuyển trên thớ gỗ, miệng lẩm bẩm kh
 
 Ân Vân Thương nín thở.
 
-Anh quá quen thuộc với trạng thái này. Chính anh mỗi lần trước khi đột phá đều rơi vào cảm giác y hệt vậy.
+Y quá quen thuộc với trạng thái này. Chính y mỗi lần trước khi đột phá đều rơi vào cảm giác y hệt vậy.
 
 Linh đài thanh minh, linh khí giữa đất trời trở nên gần gũi như chạm tay là tới, từng chiêu từng thức đều tựa hồ được một nguồn sức mạnh cao siêu hơn dẫn dắt.
 
@@ -98,7 +98,7 @@ Lâm Huyền Độ đang ngộ đạo.
 
 Sao lại thành ra đưa cơ duyên cho hắn thế này… Kiểu này còn kiếm được điểm phản diện không vậy?
 
-Ân Vân Thương chẳng biết phải nói sao cho phải. Anh dựa lưng vào thân cây, khoanh tay trước ngực, chằm chằm dõi theo bóng lưng Lâm Huyền Độ không chớp mắt.
+Ân Vân Thương chẳng biết phải nói sao cho phải. Y dựa lưng vào thân cây, khoanh tay trước ngực, chằm chằm dõi theo bóng lưng Lâm Huyền Độ không chớp mắt.
 
 Gỗ sét đánh dưới tay Lâm Huyền Độ từng chút một tách rời, hóa thành từng thanh củi ngay ngắn gọn gàng. Động tác của hắn ngày càng nhanh, ngày càng trôi chảy, đến cuối cùng gần như không nhìn rõ quỹ đạo lưỡi rìu nữa, chỉ thấy từng tia sáng bạc loáng loáng lướt qua, mảnh gỗ văng tung tóe.
 
@@ -132,7 +132,7 @@ Dao động linh lực dần lắng xuống, bốn bề lại khôi phục vẻ 
 
 Ân Vân Thương lặng lẽ nhìn hắn.
 
-Anh hiểu thứ cảm giác đó. Rõ ràng chỉ còn cách đúng một bước, nhưng cố tình bước chân ấy dẫu thế nào cũng không nhấc nổi qua. Cứ như bị ngăn bởi một lớp giấy dán cửa sổ, rõ ràng biết nó mỏng tựa cánh ve, thế mà chọc mãi chẳng thủng.
+Y hiểu thứ cảm giác đó. Rõ ràng chỉ còn cách đúng một bước, nhưng cố tình bước chân ấy dẫu thế nào cũng không nhấc nổi qua. Cứ như bị ngăn bởi một lớp giấy dán cửa sổ, rõ ràng biết nó mỏng tựa cánh ve, thế mà chọc mãi chẳng thủng.
 
 Lâm Huyền Độ ngồi dưới đất rất lâu.
 

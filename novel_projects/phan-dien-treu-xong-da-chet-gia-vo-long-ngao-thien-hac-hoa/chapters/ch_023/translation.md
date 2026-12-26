@@ -4,23 +4,23 @@ Trong điện có ba vị trưởng lão đang ngồi, Tống trưởng lão ng�
 
 Lâm Huyền Độ đứng giữa đại điện, hai tay buông xuôi ngay ngắn, hiển nhiên cũng bị gọi tới đây.
 
-“Vân Thương tới rồi.” Tống trưởng lão ngước mắt nhìn anh một cái, lại nhìn sang Lâm Huyền Độ, chẳng khách sáo mà đi thẳng vào chính sự, “Đứa nhỏ Lâm Huyền Độ này, ngươi dạy dỗ rất khá. Lão phu muốn thu nó vào môn hạ của mình, ngươi thấy thế nào?”
+“Vân Thương tới rồi.” Tống trưởng lão ngước mắt nhìn y một cái, lại nhìn sang Lâm Huyền Độ, chẳng khách sáo mà đi thẳng vào chính sự, “Đứa nhỏ Lâm Huyền Độ này, ngươi dạy dỗ rất khá. Lão phu muốn thu nó vào môn hạ của mình, ngươi thấy thế nào?”
 
 Hàng mi Ân Vân Thương khẽ run lên.
 
-Anh nhìn sang Lâm Huyền Độ, đối phương cũng vừa vặn ngước mắt, ánh nhìn hai người thoáng giao nhau giữa không trung rồi cùng lúc tránh đi.
+Y nhìn sang Lâm Huyền Độ, đối phương cũng vừa vặn ngước mắt, ánh nhìn hai người thoáng giao nhau giữa không trung rồi cùng lúc tránh đi.
 
 “Đệ tử không có ý kiến.” Ân Vân Thương mở lời, giọng điệu bình ổn, “Chuyện này cứ để tự Lâm Huyền Độ quyết định.”
 
-Anh cứ ngỡ mình sẽ nghe thấy những lời như “Đệ tử nguyện ở lại bên cạnh đại sư huynh”, dù sao độ hảo cảm của Lâm Huyền Độ đối với anh cũng đã cao đến mức này.
+Y cứ ngỡ mình sẽ nghe thấy những lời như “Đệ tử nguyện ở lại bên cạnh đại sư huynh”, dù sao độ hảo cảm của Lâm Huyền Độ đối với y cũng đã cao đến mức này.
 
 Đợi đối phương nói bản thân không muốn đi trước, Ân Vân Thương lại giả vờ giả vịt răn dạy vài câu, cuối cùng mới đẩy hắn sang chỗ Tống trưởng lão, chắc hẳn càng cày được nhiều điểm phản diện hơn.
 
-Chỉ cần lần này Lâm Huyền Độ thể hiện cho tốt, anh sẽ xí xóa chuyện hắn lén đi bái người khác làm sư.
+Chỉ cần lần này Lâm Huyền Độ thể hiện cho tốt, y sẽ xí xóa chuyện hắn lén đi bái người khác làm sư.
 
-Tên nhóc này vẫn còn dưới trướng anh mà đã dám học trộm từ người ngoài, trong mắt rốt cuộc còn coi Ân Vân Thương anh ra gì nữa không?
+Tên nhóc này vẫn còn dưới trướng y mà đã dám học trộm từ người ngoài, trong mắt rốt cuộc còn coi Ân Vân Thương y ra gì nữa không?
 
-Nếu chẳng phải là Lâm Huyền Độ, kẻ nào chịu ơn anh xong còn dám ngang nhiên phản bội trắng trợn như vậy, sớm đã bị anh đánh cho trọng thương nằm liệt giường.
+Nếu chẳng phải là Lâm Huyền Độ, kẻ nào chịu ơn y xong còn dám ngang nhiên phản bội trắng trợn như vậy, sớm đã bị y đánh cho trọng thương nằm liệt giường.
 
 Xét theo cốt truyện, muốn giữ Lâm Huyền Độ không đi chắc chắn là điều bất khả thi.
 
@@ -38,9 +38,9 @@ Sau đó hắn quỳ xuống, hướng về phía Tống trưởng lão.
 
 Ngón tay Ân Vân Thương trong tay áo bỗng siết chặt.
 
-Anh không nhớ nổi mình đã kiềm chế vẻ mặt ra sao, chỉ nhớ bản thân nghe thấy chính mình hỏi một câu: “Ngươi suy nghĩ kỹ rồi?”
+Y không nhớ nổi mình đã kiềm chế vẻ mặt ra sao, chỉ nhớ bản thân nghe thấy chính mình hỏi một câu: “Ngươi suy nghĩ kỹ rồi?”
 
-Lâm Huyền Độ không ngẩng đầu nhìn anh. Giọng hắn rất vững vàng, không có lấy nửa phần do dự hay run rẩy.
+Lâm Huyền Độ không ngẩng đầu nhìn y. Giọng hắn rất vững vàng, không có lấy nửa phần do dự hay run rẩy.
 
 “Tư chất đệ tử ngu độn, đại sư huynh công việc bận rộn, bất tiện thường xuyên chỉ điểm. Tống trưởng lão tu vi thâm hậu, đệ tử nếu có thể đi theo trưởng lão tu tập, nhất định không phụ kỳ vọng của trưởng lão.”
 
@@ -50,7 +50,7 @@ Hắn nói năng kín kẽ không chê vào đâu được.
 
 Ân Vân Thương sinh ra tuấn mỹ lạnh lùng, chỉ khi cười lên mới lộ rõ vẻ diễm lệ, thế nhưng lần này tia sáng trong đôi mắt đào hoa kia lại lạnh lẽo khác thường, đồng tử màu vàng kim sâu hun hút không thấy đáy.
 
-Anh bước tới trước mặt Lâm Huyền Độ, từ trên cao nhìn xuống người đang quỳ dưới đất, buông một câu giọng chẳng lớn, nhưng từng chữ từng lời đều rành rọt.
+Y bước tới trước mặt Lâm Huyền Độ, từ trên cao nhìn xuống người đang quỳ dưới đất, buông một câu giọng chẳng lớn, nhưng từng chữ từng lời đều rành rọt.
 
 “Cũng phải. Nuôi phế vật trong sân, quả thực chướng mắt.”
 
@@ -58,7 +58,7 @@ Dứt lời, Ân Vân Thương liền xoay người sải bước đi thẳng ra
 
 Lâm Huyền Độ ngẩng đầu lên, trông thấy đại sư huynh đi không ngoảnh lại, giơ tay gọi Vô Ngung tới, vạt áo ngoài cửa tung bay phần phật trong gió.
 
-Anh vậy mà tức giận đến mức phớt lờ môn quy, trực tiếp ngự kiếm rời đi ngay tại khu vực cấm bay trong tông môn.
+Y vậy mà tức giận đến mức phớt lờ môn quy, trực tiếp ngự kiếm rời đi ngay tại khu vực cấm bay trong tông môn.
 
 Hắn chợt nhớ tới ngày đầu tiên gặp Ân Vân Thương trên Thanh Hư Phong, người kia tựa lưng vào ghế, thản nhiên nói: “Từ hôm nay trở đi, ngươi đến sân viện của ta làm tạp dịch.”
 
@@ -118,7 +118,7 @@ Chỉ là đặt cạnh những màn xã giao giả tạo kia, tấm chân tình
 
 Có lẽ chỉ duy nhất đại sư huynh là chưa từng giả dối với hắn.
 
-Vừa mới tách ra, sao đã bắt đầu nhớ anh rồi?
+Vừa mới tách ra, sao đã bắt đầu nhớ y rồi?
 
 Hắn ngồi bên cửa sổ, thanh Quy Khư đặt ngang trên đầu gối.
 

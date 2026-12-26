@@ -70,7 +70,7 @@ Thẩm Thấu nhíu mày, giọng điệu nặng nề.
 
 Lâm Huyền Độ liếc nhìn về phía cửa sổ một cái, trận pháp giam cầm đang vận hành ổn định từng khắc đều báo cho hắn biết nhất cử nhất động của Ân Vân Thương, gần như có thể nói hắn đang nắm giữ nhịp tim của Ân Vân Thương trong lòng bàn tay, cảm giác này quá đỗi an tâm, đến mức hắn đã muốn mặc kệ đúng sai thị phi.
 
-Nếu ở gần anh chưa chắc hạnh phúc, mà rời xa anh tất nhiên đau khổ, vậy thì là yêu hay là si, lẽ nào ngươi thật sự không hiểu?
+Nếu ở gần y chưa chắc hạnh phúc, mà rời xa y tất nhiên đau khổ, vậy thì là yêu hay là si, lẽ nào ngươi thật sự không hiểu?
 
 “Ta biết, ta sớm đã nghĩ kỹ rồi.” Sau một thoáng im lặng, Lâm Huyền Độ khẽ nói, “Những chuyện khác không quan trọng, chỉ cần hai chúng ta vẫn ở bên nhau là được.”
 
@@ -90,7 +90,7 @@ Lâm Huyền Độ về phòng liền trông thấy Ân Vân Thương khoác h�
 
 Ban đầu còn bày ra dáng vẻ nhàm chán vô vị, đôi mắt đào hoa rũ xuống uể oải, thấy hắn trở về mi mục lập tức giãn ra đôi chút, nhưng vẫn cố tỏ vẻ mất kiên nhẫn: “Nàng ấy kéo ngươi ra ngoài nói gì thế?”
 
-Lâm Huyền Độ nhịn không được, bước tới nâng mặt anh hôn hai cái trước đã, bấy giờ mới cười: “Sư huynh hỏi vậy là có ý gì? Đệ phải báo cáo với phu nhân sao?”
+Lâm Huyền Độ nhịn không được, bước tới nâng mặt y hôn hai cái trước đã, bấy giờ mới cười: “Sư huynh hỏi vậy là có ý gì? Đệ phải báo cáo với phu nhân sao?”
 
 “… Không nói thì thôi.” Ân Vân Thương định quay mặt đi lại bị bẻ trở lại hôn thêm một cái nữa, hậm hực nói, “Ai thèm quản ngươi.”
 
@@ -100,13 +100,13 @@ Lâm Huyền Độ biết điểm dừng, giọng điệu hiếm khi nghiêm tú
 
 “Thế ngươi nói thế nào?”
 
-Ân Vân Thương vừa nhìn thần sắc của Lâm Huyền Độ liền hiểu, đối phương lúc này quả thực đang nghiêm túc đối diện với câu hỏi của anh.
+Ân Vân Thương vừa nhìn thần sắc của Lâm Huyền Độ liền hiểu, đối phương lúc này quả thực đang nghiêm túc đối diện với câu hỏi của y.
 
-Ngón tay anh vô thức co lại một chút, chẳng nói rõ được trong lòng mang cảm giác gì, chỉ khẽ hỏi một câu.
+Ngón tay y vô thức co lại một chút, chẳng nói rõ được trong lòng mang cảm giác gì, chỉ khẽ hỏi một câu.
 
 “Ngươi nói thế nào về quan hệ giữa ngươi và ta?”
 
-Lâm Huyền Độ chăm chú nhìn anh, ánh mắt lướt qua hàng mày đôi mắt đẹp đẽ của Ân Vân Thương, sống mũi cao thẳng thanh tú, cuối cùng dừng lại trên đôi môi mỏng mềm mại phớt hồng, chỉ cảm thấy không một chỗ nào chẳng hợp ý mình, trong lòng mềm nhũn thành một vũng nước.
+Lâm Huyền Độ chăm chú nhìn y, ánh mắt lướt qua hàng mày đôi mắt đẹp đẽ của Ân Vân Thương, sống mũi cao thẳng thanh tú, cuối cùng dừng lại trên đôi môi mỏng mềm mại phớt hồng, chỉ cảm thấy không một chỗ nào chẳng hợp ý mình, trong lòng mềm nhũn thành một vũng nước.
 
 “Đệ đáp rằng, đệ sớm đã nghĩ thông suốt rồi.”
 

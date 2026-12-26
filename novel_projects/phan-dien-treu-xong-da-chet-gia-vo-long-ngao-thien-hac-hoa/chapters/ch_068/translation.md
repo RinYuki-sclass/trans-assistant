@@ -12,33 +12,33 @@ Niệm Niệm lại thích nơi này, vừa chạm đất đã chạy loạn kh�
 
 Tính tình tiền bối Trình sấm rền gió cuốn, nói một là một, tới Cửu Châu ngày thứ ba đã đón cả người lẫn hành lý đi.
 
-Lúc Niệm Niệm đi lại kiên cường hơn tưởng tượng của Ân Vân Thương, ôm chân anh quấn quýt một lát, khụt khịt mũi nói “Cha nhớ tới thăm con đấy”, rồi được tiền bối Trình dắt tay vừa đi vừa ngoái đầu nhìn lại.
+Lúc Niệm Niệm đi lại kiên cường hơn tưởng tượng của Ân Vân Thương, ôm chân y quấn quýt một lát, khụt khịt mũi nói “Cha nhớ tới thăm con đấy”, rồi được tiền bối Trình dắt tay vừa đi vừa ngoái đầu nhìn lại.
 
 Ân Vân Thương đứng trước cửa viện tiễn cô bé đi xa, bóng dáng nhỏ xíu men theo con phố dài càng lúc càng nhỏ, cuối cùng rẽ qua đầu ngõ khuất dạng.
 
-Anh đứng yên tại chỗ không nhúc nhích, mặt trời từ đỉnh đầu dịch chuyển tới mái hiên phía tây, bóng cây lê kéo dài rồi lại rút ngắn, anh mới chậm rãi xoay người trở vào nhà.
+Y đứng yên tại chỗ không nhúc nhích, mặt trời từ đỉnh đầu dịch chuyển tới mái hiên phía tây, bóng cây lê kéo dài rồi lại rút ngắn, y mới chậm rãi xoay người trở vào nhà.
 
-Đêm hôm đó anh ngủ rất không yên giấc.
+Đêm hôm đó y ngủ rất không yên giấc.
 
 Vừa chợp mắt được một lát liền giật mình tỉnh dậy, sau đó trằn trọc tới tận khi trăng lên đỉnh đầu vẫn chẳng ngủ lại nổi, trong đầu toàn là khuôn mặt nhỏ khi khóc khi cười của Niệm Niệm.
 
-Đây vẫn là lần đầu tiên anh xa Niệm Niệm lâu đến thế.
+Đây vẫn là lần đầu tiên y xa Niệm Niệm lâu đến thế.
 
 Khó tránh khỏi chưa quen.
 
-Anh lăn qua lộn lại, giày vò không biết bao nhiêu lượt, rốt cuộc đánh thức người đang ngủ say bên cạnh.
+Y lăn qua lộn lại, giày vò không biết bao nhiêu lượt, rốt cuộc đánh thức người đang ngủ say bên cạnh.
 
 Lâm Huyền Độ mơ màng mở mắt, đôi mắt phượng khép hờ, giọng nói mang theo vẻ khàn đục ngái ngủ: “Sư huynh…… sao thế?”
 
 “Không có gì.” Ân Vân Thương nói gọn lỏn, kéo kéo chăn, “Ngủ của ngươi đi.”
 
-Lúc nói câu này giọng anh trầm đục, mang theo một sự bực bội đến chính anh cũng không nhận ra.
+Lúc nói câu này giọng y trầm đục, mang theo một sự bực bội đến chính y cũng không nhận ra.
 
-Lâm Huyền Độ nghe giọng điệu đó của anh, cơn buồn ngủ lập tức tan đi quá nửa, chống khuỷu tay ngồi nửa người dậy nhìn anh: “Huynh không ngủ được à?”
+Lâm Huyền Độ nghe giọng điệu đó của y, cơn buồn ngủ lập tức tan đi quá nửa, chống khuỷu tay ngồi nửa người dậy nhìn y: “Huynh không ngủ được à?”
 
 Ân Vân Thương im lặng một lát, vô cùng miễn cưỡng thừa nhận: “Mơ thấy Niệm Niệm bị bắt nạt, tức tỉnh.”
 
-Lâm Huyền Độ nghe vậy bèn giơ tay xoa xoa sau gáy anh: “Niệm Niệm có tiền bối Trình trông chừng, sư huynh yên tâm, con bé sẽ ổn thôi.”
+Lâm Huyền Độ nghe vậy bèn giơ tay xoa xoa sau gáy y: “Niệm Niệm có tiền bối Trình trông chừng, sư huynh yên tâm, con bé sẽ ổn thôi.”
 
 “Nhưng con bé mới nhỏ xíu thế kia, lần đầu tiên xa nhà……”
 
@@ -48,25 +48,25 @@ Lâm Huyền Độ nghe vậy bèn giơ tay xoa xoa sau gáy anh: “Niệm Ni�
 
 Không đúng, là gái đi xa nhà cha mất ngủ.
 
-Lâm Huyền Độ không nhịn được bị liên tưởng của chính mình chọc cười, giơ tay kéo kéo tay áo anh: “Sư huynh, huynh qua đây.”
+Lâm Huyền Độ không nhịn được bị liên tưởng của chính mình chọc cười, giơ tay kéo kéo tay áo y: “Sư huynh, huynh qua đây.”
 
 Ân Vân Thương không động đậy.
 
-“Người đệ ấm lắm.” Lâm Huyền Độ dùng đầu gối chạm nhẹ chân anh, “Lại đây chút đi.”
+“Người đệ ấm lắm.” Lâm Huyền Độ dùng đầu gối chạm nhẹ chân y, “Lại đây chút đi.”
 
 Ân Vân Thương bị hắn chạm cho nhích sang bên nửa tấc, rồi dứt khoát ôm lấy hắn, vùi mặt thẳng vào hõm cổ hắn.
 
-Lâm Huyền Độ đưa tay vòng qua lưng anh, có thể cảm nhận được đường nét cơ bắp căng cứng dưới lớp vải mỏng kia, chẳng hề có ý định thả lỏng chút nào.
+Lâm Huyền Độ đưa tay vòng qua lưng y, có thể cảm nhận được đường nét cơ bắp căng cứng dưới lớp vải mỏng kia, chẳng hề có ý định thả lỏng chút nào.
 
 Xem ra đúng là có điều bận tâm.
 
 “Ngủ của ngươi đi.” Ân Vân Thương rầu rĩ nói, “Cho ta ôm một lát.”
 
-Lâm Huyền Độ đương nhiên không thể ngủ nổi. Hơi thở của Ân Vân Thương phả ngay phía trên xương quai xanh hắn, ấm nóng, mang theo mùi bạch đàn quen thuộc của anh, gợi lên chút ngứa ngáy khe khẽ.
+Lâm Huyền Độ đương nhiên không thể ngủ nổi. Hơi thở của Ân Vân Thương phả ngay phía trên xương quai xanh hắn, ấm nóng, mang theo mùi bạch đàn quen thuộc của y, gợi lên chút ngứa ngáy khe khẽ.
 
-Cánh tay anh vòng qua không tính là chặt, nhưng cái cảm giác ỷ lại vô thức ấy quá rõ rệt, khiến Lâm Huyền Độ bất giác mở cờ trong bụng.
+Cánh tay y vòng qua không tính là chặt, nhưng cái cảm giác ỷ lại vô thức ấy quá rõ rệt, khiến Lâm Huyền Độ bất giác mở cờ trong bụng.
 
-“Sư huynh,” Lâm Huyền Độ cúi đầu nhìn sau gáy anh đang vùi trong hõm vai mình, khóe miệng bất giác nhếch lên, “Huynh làm thế này đệ ngủ sao nổi.”
+“Sư huynh,” Lâm Huyền Độ cúi đầu nhìn sau gáy y đang vùi trong hõm vai mình, khóe miệng bất giác nhếch lên, “Huynh làm thế này đệ ngủ sao nổi.”
 
 “Vậy ngươi cũng đừng ngủ nữa.”
 
@@ -84,11 +84,11 @@ Lâm Huyền Độ ngẩn ra một thoáng, ngón tay túm lấy cổ tay áo Â
 
 “Hành ngươi một trận, mệt rồi sẽ dễ ngủ.”
 
-Lâm Huyền Độ bị anh làm cho cả người rụt vào trong chăn đệm, không nhịn được bật cười, hai má nóng bừng, khẽ nói: “Sư huynh, huynh thế này…… huynh chắc chắn làm xong chuyện đó sẽ càng mệt chứ không phải càng tỉnh táo à?”
+Lâm Huyền Độ bị y làm cho cả người rụt vào trong chăn đệm, không nhịn được bật cười, hai má nóng bừng, khẽ nói: “Sư huynh, huynh thế này…… huynh chắc chắn làm xong chuyện đó sẽ càng mệt chứ không phải càng tỉnh táo à?”
 
 Ân Vân Thương vẫn tiếp tục động tác trên tay, giọng điệu tùy ý cứ như đang nói một chuyện hết sức bình thường: “Không sao, ngươi buồn ngủ thì cứ ngủ, ta làm xong rồi ngủ.”
 
-Lâm Huyền Độ bị anh giày vò đến mức nhịp thở cũng rối loạn, vạt áo xộc xệch mở ra, lộ một đoạn xương quai xanh và vai cổ thanh thoát.
+Lâm Huyền Độ bị y giày vò đến mức nhịp thở cũng rối loạn, vạt áo xộc xệch mở ra, lộ một đoạn xương quai xanh và vai cổ thanh thoát.
 
 Hắn ngửa đầu lên, âm cuối mang theo run rẩy, giọng điệu bất lực: “Sư huynh…… huynh thế này đệ ngủ sao được…… huynh ở đây giày vò đệ, đệ mà vẫn ngủ được thì mới thật sự có vấn đề đấy.”
 
@@ -96,7 +96,7 @@ Hắn ngửa đầu lên, âm cuối mang theo run rẩy, giọng điệu bất 
 
 “Sư huynh……” Đồng tử Lâm Huyền Độ hơi mất tiêu cự, nhưng vẫn cố chấp nói cho hết câu, “Huynh còn nhớ…… hôm nay là ngày gì không?”
 
-Ân Vân Thương rủ mắt, hàng mi dài đen nhánh thấm ướt mồ hôi, anh giơ tay vuốt đám tóc vụn lòa xòa trước trán ra sau, ngửa đầu thở hắt một hơi, ngẫm nghĩ một phen, phát hiện chẳng thu hoạch được gì.
+Ân Vân Thương rủ mắt, hàng mi dài đen nhánh thấm ướt mồ hôi, y giơ tay vuốt đám tóc vụn lòa xòa trước trán ra sau, ngửa đầu thở hắt một hơi, ngẫm nghĩ một phen, phát hiện chẳng thu hoạch được gì.
 
 “Sao thế?”
 
@@ -126,15 +126,15 @@ Không biết qua bao lâu, trong phòng cuối cùng cũng hết động tĩnh.
 
 Ân Vân Thương nằm ngửa, nhìn đỉnh màn, thần sắc an tường, trong lòng rốt cuộc trở về bình lặng.
 
-Lâm Huyền Độ nằm nghiêng bên cạnh, đã vừa mệt vừa buồn ngủ, sắp mở mắt không nổi nữa, vẫn vươn tay đặt lên eo anh, đầu ngón tay vô thức vẽ vòng tròn.
+Lâm Huyền Độ nằm nghiêng bên cạnh, đã vừa mệt vừa buồn ngủ, sắp mở mắt không nổi nữa, vẫn vươn tay đặt lên eo y, đầu ngón tay vô thức vẽ vòng tròn.
 
 “Sư huynh, giờ huynh mệt chưa?”
 
 Ân Vân Thương gạt tay hắn ra: “Đừng quậy. Ngủ.”
 
-Nhưng giọng điệu anh rõ ràng đã mềm mại hơn ban nãy rất nhiều, tựa như sợi dây đàn căng cứng kia rốt cuộc được một lực đạo nào đó xoa dịu phần nào.
+Nhưng giọng điệu y rõ ràng đã mềm mại hơn ban nãy rất nhiều, tựa như sợi dây đàn căng cứng kia rốt cuộc được một lực đạo nào đó xoa dịu phần nào.
 
-Lâm Huyền Độ mỉm cười, xích lại gần áp mặt lên bên vai anh, khép mắt lại.
+Lâm Huyền Độ mỉm cười, xích lại gần áp mặt lên bên vai y, khép mắt lại.
 
 Gió ngoài cửa sổ lại lay động hàng cây một hồi, cành lá xào xạc vang tiếng, nhưng chẳng thể quấy nhiễu giấc ngủ ngon suốt đêm của hai người.
 

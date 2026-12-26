@@ -44,17 +44,17 @@ Nàng ta như vừa nghe thấy chuyện gì nực cười lắm, khẽ nhếch 
 
 Ân Vân Thương nhìn nàng ta, không lập tức tiếp lời.
 
-Anh đương nhiên hiểu Mạc Vãn Nghiêu có ý gì.
+Y đương nhiên hiểu Mạc Vãn Nghiêu có ý gì.
 
 Đám người Trường Sinh Điện kia lúc nào cũng chằm chằm theo dõi trong cung, hễ phát hiện công chúa sắp thoát khỏi tầm khống chế, bọn chúng tự nhiên sẽ hành động trước hoàng đế. Nhưng lọt vào mắt hoàng đế lại biến chất hoàn toàn, trông chẳng khác nào bọn chúng muốn đi lôi kéo công chúa. Sự thăm dò giữa hai phe sẽ chỉ tự tiêu hao lẫn nhau, để Mạc Vãn Nghiêu ngư ông đắc lợi.
 
-Đây dĩ nhiên là một vở kịch chó cắn chó, hắc ăn hắc đặc sắc, nhưng anh vẫn thấy không yên tâm.
+Đây dĩ nhiên là một vở kịch chó cắn chó, hắc ăn hắc đặc sắc, nhưng y vẫn thấy không yên tâm.
 
 “Cô nói tuy là vậy,” Ngón tay Ân Vân Thương chầm chậm vuốt ve tay vịn ghế hai cái, giọng hạ thấp xuống, “nhưng nói đi nói lại, lực lượng ngoài sáng hiện giờ cô có thể điều động trong tay chẳng qua chỉ là một đội phủ binh ở tít tận đất phong.”
 
 “Ám cọc của Trường Sinh Điện trong cung có bao nhiêu, tu vi ra sao, có thể điều động những cấm chế nào…… những thứ đó cô còn chưa chắc đã nắm rõ hoàn toàn. Cô lấy gì đảm bảo bản thân nhất định thắng?”
 
-Mạc Vãn Nghiêu nhìn anh, thần sắc lại chẳng mảy may dao động.
+Mạc Vãn Nghiêu nhìn y, thần sắc lại chẳng mảy may dao động.
 
 “Tiên trưởng, ta đã từng nói với ngài rồi mà.”
 
@@ -64,7 +64,7 @@ Mạc Vãn Nghiêu bước tới sau thư án, lấy từ ngăn bí mật ra m�
 
 Ân Vân Thương tiến lại gần, cúi đầu nhìn thoáng qua.
 
-Trong hộp gỗ xếp ngay ngắn mấy món đồ anh chưa từng thấy bao giờ, kiểu dáng kỳ quái.
+Trong hộp gỗ xếp ngay ngắn mấy món đồ y chưa từng thấy bao giờ, kiểu dáng kỳ quái.
 
 Có thứ trông giống gậy ngắn, ở giữa khảm một đoạn ống sắt; có thứ lại giống nỏ, nhưng ngắn hơn và nhẹ hơn nỏ thường, phía dưới còn nối thêm một hộp cơ quan không rõ công dụng; bên cạnh là mấy hàng viên sắt cỡ ngón tay cái, xếp ngay ngắn chỉnh tề, ánh lên tia sáng lạnh lẽo trong bóng tối lờ mờ.
 
@@ -84,13 +84,13 @@ Một tiếng nổ đục nặng vang lên.
 
 Ân Vân Thương nhìn chằm chằm cái lỗ thủng kia, im lặng giây lát.
 
-Anh thậm chí chẳng hề cảm nhận được chút dao động linh lực nào.
+Y thậm chí chẳng hề cảm nhận được chút dao động linh lực nào.
 
 Đòn công kích ấy hoàn toàn không mang theo bất kỳ linh lực nào, thuần túy là sức mạnh phát huy từ sự kết hợp giữa sắt phàm và cơ quan.
 
 Thế nhưng tốc độ và uy lực đều sánh ngang một đòn toàn lực của tu sĩ Trúc Cơ hậu kỳ.
 
-Mạc Vãn Nghiêu đặt món đồ trên tay về lại vào hộp, xoay người nhìn anh, trong mắt rực sáng niềm kiêu hãnh hoàn toàn xứng đáng. Linh hồn nàng ta có lẽ dùng dã tâm làm nhiên liệu thiêu đốt, bằng không sao có thể mang khí phách hào hùng đến thế.
+Mạc Vãn Nghiêu đặt món đồ trên tay về lại vào hộp, xoay người nhìn y, trong mắt rực sáng niềm kiêu hãnh hoàn toàn xứng đáng. Linh hồn nàng ta có lẽ dùng dã tâm làm nhiên liệu thiêu đốt, bằng không sao có thể mang khí phách hào hùng đến thế.
 
 “Ngày nay, nhân gian sớm đã đổi khác rồi.”
 
@@ -98,7 +98,7 @@ Nàng ta cười nói.
 
 Ân Vân Thương đứng trong mật thất, dời tầm mắt khỏi lỗ thủng kia, nhìn lại gương mặt Mạc Vãn Nghiêu.
 
-Anh còn chưa kịp mở lời, trong đầu bỗng vang lên một tiếng nhắc nhở dồn dập.
+Y còn chưa kịp mở lời, trong đầu bỗng vang lên một tiếng nhắc nhở dồn dập.
 
 [Ting—— Hệ thống kiểm tra khẩn cấp!]
 
@@ -114,7 +114,7 @@ Hệ thống im bặt một nhịp thở, tựa như bị câu hỏi này làm n
 
 Ân Vân Thương nghe xong, tiêu hóa một lát rồi hỏi một câu: “Vậy nếu cô ta định dùng thứ này để đối phó ông hoàng huynh kia, phần thắng lớn đến mức nào?”
 
-Câu trả lời của Hệ thống còn dứt khoát hơn cả dự liệu của anh:
+Câu trả lời của Hệ thống còn dứt khoát hơn cả dự liệu của y:
 
 [Nếu ở trong phạm vi cung điện, với điều kiện tiên quyết có long mạch trấn áp linh lực……]
 

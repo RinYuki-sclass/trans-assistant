@@ -1,6 +1,6 @@
 # Chương 108: Hai chữ ái tình, thật vất vả
 
-Ân Vân Thương đối với những lời lẽ cố tình miêu tả như thể anh rất mong gả của Lâm Huyền Độ chẳng mấy ấn tượng, tựa như sớm đã quen với thói tự nói tự nghe của hắn, anh bỏ ngoài tai toàn bộ mà đi thẳng vào vấn đề chính.
+Ân Vân Thương đối với những lời lẽ cố tình miêu tả như thể y rất mong gả của Lâm Huyền Độ chẳng mấy ấn tượng, tựa như sớm đã quen với thói tự nói tự nghe của hắn, y bỏ ngoài tai toàn bộ mà đi thẳng vào vấn đề chính.
 
 “Vậy đổi kiểu khóa khác cho ta, ngày nào cũng còng trên giường thế này còn ra thể thống gì, nhốt trong phòng ngủ cứ như nuôi thú cưng, ta không chịu.”
 
@@ -8,7 +8,7 @@
 
 Lâm Huyền Độ trả lời trật lất, bắt đầu xắn tay áo múc cháo cho Ân Vân Thương, ra dáng một người hiền lương thục đức mẫu mực: “Sư huynh có muốn dùng chút cá chiên không? Cách làm gia truyền chỉ vùng duyên hải Nam Quốc mới có, ta học lỏm được vài chiêu, hương vị cũng khá ổn.”
 
-Sự chú ý của Ân Vân Thương quả thật bị hắn kéo đi mất một thoáng, suy nghĩ giây lát, anh theo thói quen làm khó hắn: “Ngươi đừng quản ta ăn hay không. Gỡ hết xương đi rồi hãy hỏi ta.”
+Sự chú ý của Ân Vân Thương quả thật bị hắn kéo đi mất một thoáng, suy nghĩ giây lát, y theo thói quen làm khó hắn: “Ngươi đừng quản ta ăn hay không. Gỡ hết xương đi rồi hãy hỏi ta.”
 
 Lâm Huyền Độ khẽ cười hai tiếng, đáp: “Tuân mệnh.”
 
@@ -16,7 +16,7 @@ Lâm Huyền Độ khẽ cười hai tiếng, đáp: “Tuân mệnh.”
 
 Ân Vân Thương cảm thấy hơi khó tin.
 
-Anh muộn màng nếm ra vài phần bất thường: “Ngươi đang…… cứu vãn hình tượng đấy à?”
+Y muộn màng nếm ra vài phần bất thường: “Ngươi đang…… cứu vãn hình tượng đấy à?”
 
 Mọi hành động sáng nay của Lâm Huyền Độ rõ ràng đều đang cố gắng đắp nặn lại hình tượng sư đệ ngoan ngoãn của mình.
 
@@ -26,7 +26,7 @@ Nhưng toan tính của hắn ngoài việc đổ sông đổ bể ra thì căn 
 
 Dẫu vậy đã có người tình nguyện hầu hạ, Ân Vân Thương cũng vui vẻ hưởng thụ cảnh cơm dâng tận miệng áo mặc tận tay, nghiêng người tựa trên sập, giọng điệu mang theo chút lười biếng: “Làm sao ta lại không biết bản tính thật sự của ngươi thế nào.”
 
-Anh hừ cười một tiếng: “Ngươi cũng xem thường ta quá.”
+Y hừ cười một tiếng: “Ngươi cũng xem thường ta quá.”
 
 Lâm Huyền Độ im lặng.
 
@@ -38,9 +38,9 @@ Hắn cúi đầu chậm rãi khuấy bát cháo để nguội bớt, mím môi 
 
 “Nhưng ghét hay không thì liên quan gì tới việc ngươi là người thế nào? Ngươi thích trở thành bộ dáng gì thì cứ làm bộ dáng đó, chẳng nên dính dáng nửa xu nào tới sở thích của ta.”
 
-“Huống hồ, nếu ta thật sự ghét ngươi, sau khi ngươi làm ra mấy chuyện này với ta mà còn dám đứng trước mặt ta nói mấy lời nhảm nhí……” Anh thản nhiên nói, trong giọng điệu lại ẩn chứa sát ý nhẹ nhàng, “Ta sẽ bắt ngươi cả đời này chỉ có thể quỳ dưới đất.”
+“Huống hồ, nếu ta thật sự ghét ngươi, sau khi ngươi làm ra mấy chuyện này với ta mà còn dám đứng trước mặt ta nói mấy lời nhảm nhí……” Y thản nhiên nói, trong giọng điệu lại ẩn chứa sát ý nhẹ nhàng, “Ta sẽ bắt ngươi cả đời này chỉ có thể quỳ dưới đất.”
 
-Lâm Huyền Độ nhìn anh chăm chú, hồi lâu sau mới chầm chậm bật cười một tiếng, âm thanh mang theo ý vị khó đoán: “Sư huynh à…… sao huynh lúc nào cũng như vậy chứ?”
+Lâm Huyền Độ nhìn y chăm chú, hồi lâu sau mới chầm chậm bật cười một tiếng, âm thanh mang theo ý vị khó đoán: “Sư huynh à…… sao huynh lúc nào cũng như vậy chứ?”
 
 Lúc cần tàn nhẫn lại mềm lòng, lúc không nên nương tay lại động chân tình.
 
@@ -56,7 +56,7 @@ Chủ đề này quá nguy hiểm, Ân Vân Thương chẳng muốn trả lời 
 
 Nhưng giọng điệu Lâm Huyền Độ bức thiết, trông bộ dáng như nhất quyết không đáp không xong.
 
-Thế nên anh bèn tùy ý chỉ đại một thời điểm mà tự anh cho rằng Lâm Huyền Độ hận anh nhất, cũng là lúc hắn đau khổ nhất:
+Thế nên y bèn tùy ý chỉ đại một thời điểm mà tự y cho rằng Lâm Huyền Độ hận y nhất, cũng là lúc hắn đau khổ nhất:
 
 “Ngày ở vách núi.”
 
@@ -92,9 +92,9 @@ Giọng hắn dần hạ thấp xuống.
 
 Ân Vân Thương đưa tay chạm vào nốt ruồi lệ nơi đuôi mắt Lâm Huyền Độ.
 
-Anh nói: “Không sao, hận ta cũng được, ta biết ngươi đang đau khổ chuyện gì, lần này ta sẽ không bỏ đi nữa.”
+Y nói: “Không sao, hận ta cũng được, ta biết ngươi đang đau khổ chuyện gì, lần này ta sẽ không bỏ đi nữa.”
 
-Anh lại nói: “Lâm Huyền Độ, ngươi đừng khóc.”
+Y lại nói: “Lâm Huyền Độ, ngươi đừng khóc.”
 
 Nước mắt nhẹ bẫng lại rẻ mạt, việc vô ích cớ sao vẫn cứ làm?
 
@@ -108,7 +108,7 @@ Hai chữ ái tình, thật vất vả.
 
 Ân Vân Thương vẫy tay gọi hắn, đầu óc Lâm Huyền Độ còn chưa kịp phản ứng thì đôi chân đã tự động bước tới.
 
-Hắn quỳ một gối bên mép sập, gần như gục lên đầu gối Ân Vân Thương; anh giơ tay giữ lấy sau gáy hắn, kéo sát về phía mình.
+Hắn quỳ một gối bên mép sập, gần như gục lên đầu gối Ân Vân Thương; y giơ tay giữ lấy sau gáy hắn, kéo sát về phía mình.
 
 Gò má Lâm Huyền Độ áp lên bụng Ân Vân Thương, mùi hương bạch đàn quen thuộc mang lại cảm giác an tâm quẩn quanh chóp mũi, ấm áp bao bọc lấy hắn.
 
@@ -128,13 +128,13 @@ Một lúc lâu sau, Lâm Huyền Độ mới tìm lại được giọng nói c
 
 Đồng tử Lâm Huyền Độ bất giác giãn to, phản chiếu đường nét mày mắt thư thái tựa thần tượng bằng sứ của Ân Vân Thương.
 
-Gương mặt xinh đẹp này của sư huynh ngày thường khi không biểu cảm thì toát lên vẻ ngạo nghễ, tiên tư ngọc dung coi trời bằng vung, song hiếm người ngoài nào từng thấy dáng vẻ riêng tư của anh, lúc chẳng biết anh đang ấp ủ ý xấu gì lại bất giác mỉm cười, nơi đuôi mày khóe mắt đều vương nét phong tình tinh quái nhàn nhạt, vừa quỷ dị vừa diễm lệ.
+Gương mặt xinh đẹp này của sư huynh ngày thường khi không biểu cảm thì toát lên vẻ ngạo nghễ, tiên tư ngọc dung coi trời bằng vung, song hiếm người ngoài nào từng thấy dáng vẻ riêng tư của y, lúc chẳng biết y đang ấp ủ ý xấu gì lại bất giác mỉm cười, nơi đuôi mày khóe mắt đều vương nét phong tình tinh quái nhàn nhạt, vừa quỷ dị vừa diễm lệ.
 
-Ngay cả Lâm Huyền Độ cũng ít khi thấy anh lộ ra dáng vẻ nghiêm túc nhường này.
+Ngay cả Lâm Huyền Độ cũng ít khi thấy y lộ ra dáng vẻ nghiêm túc nhường này.
 
 Gần như từ bi, lại lộ vẻ đa tình, khẽ giọng trò chuyện cùng hắn, thành kính tựa như đang tuyên bố một chân lý vận hành vĩ đại nào đó của đất trời.
 
-Anh nói.
+Y nói.
 
 “Vừa nãy ngươi nói nhiều đến thế, kỳ thực đều chỉ vì nhớ ta.”
 
@@ -148,7 +148,7 @@ Chiếc cằm được nhẹ nhàng nâng lên.
 
 Lâm Huyền Độ thuận thế ngước mắt, giữa ánh nắng rực rỡ nhìn thấy Ân Vân Thương cúi đầu hôn lên mày mắt mình tựa thánh phụ thương con.
 
-“Ta cũng để tâm tới ngươi……” Anh thấp giọng nói, “Hơn những gì ngươi tưởng rất nhiều rất nhiều.”
+“Ta cũng để tâm tới ngươi……” Y thấp giọng nói, “Hơn những gì ngươi tưởng rất nhiều rất nhiều.”
 
 “Ta sẽ không đi nữa, từ nay về sau ngươi có oán báo oán, có thù báo thù, yêu cũng được, hận cũng xong, đều chẳng sao cả, chỉ cần ngươi vẫn còn nghĩ tới ta, ta sẽ luôn ở bên cạnh ngươi.”
 

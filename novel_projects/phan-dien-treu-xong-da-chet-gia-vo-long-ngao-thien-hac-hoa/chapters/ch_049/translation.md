@@ -2,9 +2,9 @@
 
 Ân Vân Thương cúi đầu, khóe mắt lại vẫn luôn quan sát phản ứng của Lâm Huyền Độ.
 
-Anh cảm thấy ánh nhìn kia rơi trên người mình, tựa như một vật hữu hình, nặng nề đè xuống.
+Y cảm thấy ánh nhìn kia rơi trên người mình, tựa như một vật hữu hình, nặng nề đè xuống.
 
-Sau đó anh nghe thấy Lâm Huyền Độ lên tiếng: “Phu nhân của thầy Vân…… qua đời bao lâu rồi?”
+Sau đó y nghe thấy Lâm Huyền Độ lên tiếng: “Phu nhân của thầy Vân…… qua đời bao lâu rồi?”
 
 Ân Vân Thương không nhanh không chậm ngẩng đầu lên, ánh mắt chạm phải Lâm Huyền Độ, nhìn vào đôi đồng tử đen sâu không thấy đáy kia, giọng điệu càng thả nhẹ hơn: “Cũng được ba năm rồi. Nàng ấy đi vào năm Niệm Niệm vừa tròn nửa tuổi.”
 
@@ -12,9 +12,9 @@ Sau đó anh nghe thấy Lâm Huyền Độ lên tiếng: “Phu nhân của th�
 
 “Sau sinh thân thể suy nhược.” Ân Vân Thương cụp mắt xuống, trong giọng nói mang theo chút nghèn nghẹn vừa vặn, “Nhiễm phải phong hàn, không gượng qua nổi.”
 
-Anh nói xong lời này liền nâng chén trà nhấp một ngụm, uống rất chậm, tựa như đang nuốt xuống những nỗi đau khó nói thành lời.
+Y nói xong lời này liền nâng chén trà nhấp một ngụm, uống rất chậm, tựa như đang nuốt xuống những nỗi đau khó nói thành lời.
 
-Lúc Ân Vân Thương đặt chén trà xuống, anh thở dài một tiếng nhẹ đến mức gần như chẳng thể nghe thấy.
+Lúc Ân Vân Thương đặt chén trà xuống, y thở dài một tiếng nhẹ đến mức gần như chẳng thể nghe thấy.
 
 Nhưng Lâm Huyền Độ đã nghe thấy.
 
@@ -28,7 +28,7 @@ Hắn chỉ nhìn Ân Vân Thương, thần sắc khó lường.
 
 “Hứa đại phu, ta về trước đây. Niệm Niệm sắp tới giờ uống thuốc rồi.” Ân Vân Thương gật đầu với Hứa Phục Linh, đoạn quay sang Lâm Huyền Độ, khẽ gật đầu khách khí mà xa cách, “Tu sĩ, cáo từ.”
 
-Sau đó anh xoay người rời đi, vạt áo lướt qua khung cửa trong nháy mắt, biến mất vào ánh nắng buổi xế chiều.
+Sau đó y xoay người rời đi, vạt áo lướt qua khung cửa trong nháy mắt, biến mất vào ánh nắng buổi xế chiều.
 
 Lâm Huyền Độ vẫn ngồi nguyên tại chỗ, không nhúc nhích.
 
@@ -70,7 +70,7 @@ Chỉ là công sức này e rằng cũng uổng phí.
 
 Theo hiểu biết của nàng về Ân Vân Thương, kỳ thực lớp ngụy trang này chẳng chống đỡ được bao lâu sẽ tự sụp đổ.
 
-Bởi vì tính cách của Ân Vân Thương vốn dĩ chẳng giỏi nói dối. Huống hồ đối diện lại là Lâm Huyền Độ, một kẻ vừa từng sớm tối chung đụng với anh vừa tâm tư thâm trầm, hiểu rõ Ân Vân Thương tới tận chân tơ kẽ tóc.
+Bởi vì tính cách của Ân Vân Thương vốn dĩ chẳng giỏi nói dối. Huống hồ đối diện lại là Lâm Huyền Độ, một kẻ vừa từng sớm tối chung đụng với y vừa tâm tư thâm trầm, hiểu rõ Ân Vân Thương tới tận chân tơ kẽ tóc.
 
 Làm sao có chuyện giấu trời qua biển mãi được?
 
@@ -94,13 +94,13 @@ Thế nhưng những ngón tay nắm chặt Thừa Ảnh của hắn, đốt ng�
 
 Nếu người kia không phải Ân Vân Thương, mọi việc hắn làm chẳng qua là quấy rầy vô cớ một gã nam tử phàm trần không hề quen biết.
 
-Nhưng nếu đúng là anh thì sao?
+Nhưng nếu đúng là y thì sao?
 
 Nếu người kia còn sống, sống trong một con ngõ nhỏ chẳng mấy ai để ý ở kinh thành Nam Quốc, có thê tử, có con gái, yên ổn sống cuộc đời của một phàm nhân. Vậy tất cả những thứ của hắn——của Lâm Huyền Độ này trong suốt năm năm qua——
 
 Tất cả hận thù, tất cả giãy giụa, tất cả thống khổ, tất cả tu luyện, tất cả kiên trì, tất cả những đêm trằn trọc chẳng thể chợp mắt rốt cuộc tính là gì? Rốt cuộc tính là gì?
 
-Hắn hận sự lừa dối và phản bội của Ân Vân Thương, hận từng câu từng chữ đâm thấu xương tủy anh nói ở khoảnh khắc cuối cùng. Nhưng bên dưới nỗi hận ấy lại ẩn chứa một tầng cảm xúc hắn trước sau chẳng muốn thừa nhận, song cũng vĩnh viễn chẳng thể chối bỏ.
+Hắn hận sự lừa dối và phản bội của Ân Vân Thương, hận từng câu từng chữ đâm thấu xương tủy y nói ở khoảnh khắc cuối cùng. Nhưng bên dưới nỗi hận ấy lại ẩn chứa một tầng cảm xúc hắn trước sau chẳng muốn thừa nhận, song cũng vĩnh viễn chẳng thể chối bỏ.
 
 Hắn không biết đó là thứ gì.
 
@@ -122,7 +122,7 @@ Một người giống Ân Vân Thương tới thế.
 
 Hắn nghĩ, nếu y không phải Ân Vân Thương, bản thân hẳn nên cảm thấy may mắn.
 
-May mắn Vân Triệt không phải anh, may mắn Ân Vân Thương chỉ là đã chết, chứ không phải trở thành trượng phu của người khác, rũ mắt đứng trước mộ phần kẻ khác, ôm đứa nhỏ rơi nước mắt, ném sạch mọi chuyện ở tu chân giới vào dĩ vãng, toàn tâm toàn ý yêu thương gia đình mình, trong lòng chẳng chừa lại dù chỉ nửa phần khe hở cho hắn.
+May mắn Vân Triệt không phải y, may mắn Ân Vân Thương chỉ là đã chết, chứ không phải trở thành trượng phu của người khác, rũ mắt đứng trước mộ phần kẻ khác, ôm đứa nhỏ rơi nước mắt, ném sạch mọi chuyện ở tu chân giới vào dĩ vãng, toàn tâm toàn ý yêu thương gia đình mình, trong lòng chẳng chừa lại dù chỉ nửa phần khe hở cho hắn.
 
 May mà không phải. Tốt nhất là đừng phải.
 
@@ -150,7 +150,7 @@ Sao có thể? Sao có thể!
 
 Hắn không cho phép, không đời nào cho phép!
 
-Sư huynh nếu đã chẳng thể sống cùng chăn với hắn, vậy thà hai người sớm chết chung huyệt, cùng xuống hoàng tuyền làm đôi uyên ương ma; không lấy được chân tâm của anh thì lấy tính mạng anh cũng được, dù sao pháp môn kết âm hôn hắn cũng đâu phải không biết……
+Sư huynh nếu đã chẳng thể sống cùng chăn với hắn, vậy thà hai người sớm chết chung huyệt, cùng xuống hoàng tuyền làm đôi uyên ương ma; không lấy được chân tâm của y thì lấy tính mạng y cũng được, dù sao pháp môn kết âm hôn hắn cũng đâu phải không biết……
 
 Nhận ra cảm xúc của mình đã mất khống chế, hắn nhắm mắt lại, chậm rãi thở ra một hơi.
 

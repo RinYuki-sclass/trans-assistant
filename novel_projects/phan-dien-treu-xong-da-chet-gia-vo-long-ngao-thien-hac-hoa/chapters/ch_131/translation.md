@@ -50,13 +50,13 @@ Ngay lúc nàng đang gấp gáp suy tính xem mình nên đoạt quyền soán 
 
 Ân Vân Thương.
 
-Cuối cùng anh vẫn uống viên đan dược kia, tái tạo linh căn, giờ trong cơ thể đã vùi tiên cốt, linh khí một lần nữa cúi đầu xưng thần dưới tay anh.
+Cuối cùng y vẫn uống viên đan dược kia, tái tạo linh căn, giờ trong cơ thể đã vùi tiên cốt, linh khí một lần nữa cúi đầu xưng thần dưới tay y.
 
-Tuy rằng tu vi vẫn chưa khôi phục về trạng thái đỉnh phong năm nào, nhưng cách anh vận dụng linh khí vẫn phiêu dật tựa chim hồng lướt sóng, phối hợp cùng thiên phú kiếm đạo bẩm sinh, cũng coi như đủ dùng.
+Tuy rằng tu vi vẫn chưa khôi phục về trạng thái đỉnh phong năm nào, nhưng cách y vận dụng linh khí vẫn phiêu dật tựa chim hồng lướt sóng, phối hợp cùng thiên phú kiếm đạo bẩm sinh, cũng coi như đủ dùng.
 
-Chỉ có điều từ sau khi tỉnh lại, anh chưa từng nghỉ ngơi lấy một khắc. Theo tin tức nàng nhận được, ngày thứ hai sau khi bò dậy khỏi giường, Ân Vân Thương thậm chí chẳng kịp kiểm tra xem tình trạng hồi phục thế nào đã chạy đi tìm Niệm Niệm.
+Chỉ có điều từ sau khi tỉnh lại, y chưa từng nghỉ ngơi lấy một khắc. Theo tin tức nàng nhận được, ngày thứ hai sau khi bò dậy khỏi giường, Ân Vân Thương thậm chí chẳng kịp kiểm tra xem tình trạng hồi phục thế nào đã chạy đi tìm Niệm Niệm.
 
-Quen biết ngần ấy năm, tên này lúc nào cũng giữ bộ dạng thong dong tự tại, chẳng nhanh chẳng chậm. Nàng chưa từng thấy anh vội vàng đến vậy.
+Quen biết ngần ấy năm, tên này lúc nào cũng giữ bộ dạng thong dong tự tại, chẳng nhanh chẳng chậm. Nàng chưa từng thấy y vội vàng đến vậy.
 
 Có lẽ bởi những chuyện này đều liên quan tới Lâm Huyền Độ.
 
@@ -66,7 +66,7 @@ Mục đích Ân Vân Thương tìm nàng cũng rất đơn giản.
 
 Chỉ xoay quanh trận đại kiếp này.
 
-“Thiên hạ sắp loạn.” Anh rũ mắt nhìn nàng, trong thần sắc mang theo vẻ ngưng trọng và bi mẫn mà nàng chẳng tài nào gọi thành tên: “Mọi thứ ở tu chân giới này, đều phải sớm liệu đường tính toán.”
+“Thiên hạ sắp loạn.” Y rũ mắt nhìn nàng, trong thần sắc mang theo vẻ ngưng trọng và bi mẫn mà nàng chẳng tài nào gọi thành tên: “Mọi thứ ở tu chân giới này, đều phải sớm liệu đường tính toán.”
 
 “Ở đây chẳng còn ai đáng tin nữa đâu, chỉ có thể tự dựa vào chính muội thôi. Nhất định phải thận trọng.”
 
@@ -82,7 +82,7 @@ Thế gia ngày ngày rao giảng mấy thứ đạo nghĩa liêm sỉ kia, có 
 
 Vốn dĩ bọn họ chỉ tính toán như vậy. Dạy dỗ từng lớp tử đệ, truyền thụ thi thư lễ nhạc.
 
-Nào ngờ giữa muôn vạn con người lại nảy ra một Ân Vân Thương thực sự dám xả thân thủ nghĩa như anh.
+Nào ngờ giữa muôn vạn con người lại nảy ra một Ân Vân Thương thực sự dám xả thân thủ nghĩa như y.
 
 Liễu Thanh Âm mang một linh cảm vô cùng mãnh liệt, có lẽ lần từ biệt này sẽ là vĩnh biệt.
 
@@ -98,7 +98,7 @@ Thế nên ta chỉ muốn hỏi thêm một câu, vậy còn huynh thì sao? C�
 
 Huynh hãy nghĩ cho mình nhiều hơn một chút đi, có được không?
 
-Ân Vân Thương không nói gì, cũng chỉ lẳng lặng nhìn nàng. Một lát sau anh chợt khẽ mỉm cười, ngữ khí nhàn nhạt, lại đáp chẳng ăn nhập gì với câu hỏi: “Ta chợt nhận ra, đúng là chúng ta đã rất lâu không gặp nhau rồi.”
+Ân Vân Thương không nói gì, cũng chỉ lẳng lặng nhìn nàng. Một lát sau y chợt khẽ mỉm cười, ngữ khí nhàn nhạt, lại đáp chẳng ăn nhập gì với câu hỏi: “Ta chợt nhận ra, đúng là chúng ta đã rất lâu không gặp nhau rồi.”
 
 “Tóc muội đã dài tới mức này cơ đấy.”
 

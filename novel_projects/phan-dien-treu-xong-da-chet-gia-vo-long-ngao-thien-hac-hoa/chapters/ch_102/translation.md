@@ -6,9 +6,9 @@ Bàng chủ sự lộ vẻ khó xử.
 
 “Phía đông trấn có một ‘Vạn Thông Thương Hiệu’, do một phú thương họ Hàn mở ra, chuyên buôn bán luân chuyển linh tài Tây Cương. Trong tay lão nắm quá nửa tuyến thương lộ bên Tây Cương này, bảo vật chất trong kho linh tài nhiều không đếm xuể. Song chưởng quỹ nhà lão nổi tiếng khó nói chuyện, giá cả cao hơn giá thị trường chẳng chỉ ba phần, lại còn thích bán kèm mấy thứ vô dụng.”
 
-“Chúng tôi vốn định mượn đồ của bọn họ dùng ứng cấp, sau này đợi ngân khoản cấp xuống sẽ hoàn trả lại. Thuộc hạ cũng đã tìm lão bàn bạc hai lượt, đều bị đuổi thẳng cổ về. Bảo rằng nếu không chịu miễn thuế quan xuất nhập của Tiên Minh năm nay cho bọn họ thì nhất quyết không cho mượn.”
+“Bọn thuộc hạ vốn định mượn đồ của bọn họ dùng ứng cấp, sau này đợi ngân khoản cấp xuống sẽ hoàn trả lại. Thuộc hạ cũng đã tìm lão bàn bạc hai lượt, đều bị đuổi thẳng cổ về. Bảo rằng nếu không chịu miễn thuế quan xuất nhập của Tiên Minh năm nay cho bọn họ thì nhất quyết không cho mượn.”
 
-“Ngài cũng biết đấy, thứ thuế quan xuất nhập này căn bản chẳng phải chuyện mấy tên tiểu quản sự như chúng tôi có thể tự quyết……”
+“Ngài cũng biết đấy, thứ thuế quan xuất nhập này căn bản chẳng phải chuyện mấy tên tiểu quản sự như bọn thuộc hạ có thể tự quyết……”
 
 Lâm Huyền Độ trầm ngâm giây lát, hỏi: “Sửa chữa cần bao nhiêu linh tài?”
 

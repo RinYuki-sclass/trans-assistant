@@ -56,7 +56,7 @@ Thậm chí đừng nói ban thưởng, ngay cả một câu khen hay lời cả
 
 Ân Vân Thương chẳng qua trông có vẻ cay nghiệt.
 
-Hơn nữa sự cay nghiệt của anh nói đi nói lại cũng chỉ có mấy câu, lặp tới lặp lui, chẳng chút mới mẻ.
+Hơn nữa sự cay nghiệt của y nói đi nói lại cũng chỉ có mấy câu, lặp tới lặp lui, chẳng chút mới mẻ.
 
 Lâm Huyền Độ thậm chí bắt đầu nghi ngờ, phải chăng Ân Vân Thương vốn không biết mắng người.
 
@@ -74,7 +74,7 @@ Chỉ đành thầm thở dài trong lòng: Đại sư huynh ơi, nếu huynh th
 
 Song bản thân Ân Vân Thương không hề nghĩ vậy.
 
-Ngày nào anh cũng nghiêm túc tính toán điểm phản diện.
+Ngày nào y cũng nghiêm túc tính toán điểm phản diện.
 
 [Đinh—— Điểm phản diện +20. Điểm phản diện hiện tại: 120.]
 
@@ -90,9 +90,9 @@ Bàn tay bưng trà của Ân Vân Thương khựng lại.
 
 Đôi mắt đào hoa cao quý của Ân Vân Thương trợn lớn thêm chút, trên mặt thoáng qua vẻ khó tin trong chớp mắt.
 
-Thấy anh ấu trĩ?
+Thấy y ấu trĩ?
 
-Anh đường đường đại sư huynh Thái Diễn Tông...!
+Y đường đường đại sư huynh Thái Diễn Tông...!
 
 Tuy mấy thứ này đều là bàng môn tả đạo, chẳng có gì đáng tranh chấp, nhưng bị một tên tạp dịch ngoại môn đánh giá như thế?
 
@@ -134,9 +134,9 @@ Ngoài ngoại môn rốt cuộc có những ngưu quỷ xà thần gì?
 
 Đó có phải nơi cho người ở không vậy?
 
-Anh chợt hơi muốn biết.
+Y chợt hơi muốn biết.
 
-Nhưng lại không muốn hỏi. Hỏi ra lại có vẻ như anh quan tâm lắm.
+Nhưng lại không muốn hỏi. Hỏi ra lại có vẻ như y quan tâm lắm.
 
 Ngày thứ năm, Ân Vân Thương bắt Lâm Huyền Độ đứng phạt dưới nắng.
 
@@ -154,19 +154,19 @@ Sắc mặt Lâm Huyền Độ vẫn bình thường, đến mồ hôi cũng ch�
 
 Ân Vân Thương há miệng, không thốt ra lời.
 
-Anh xoay người bỏ đi.
+Y xoay người bỏ đi.
 
 [Đinh—— Điểm phản diện +5. Điểm phản diện hiện tại: 135.]
 
 [Đinh—— Hệ thống phát hiện dao động cảm xúc của ký chủ: dường như là... áy náy?]
 
-“Ai áy náy?” Ân Vân Thương cười lạnh trong lòng, “Tôi chỉ thấy nắng quá to, phơi lâu sẽ cảm nắng. Hắn cảm nắng rồi thì ai hầu hạ tôi?”
+“Ai áy náy?” Ân Vân Thương cười lạnh trong lòng, “Ta chỉ thấy nắng quá to, phơi lâu sẽ cảm nắng. Hắn cảm nắng rồi thì ai hầu hạ ta?”
 
 [...Vâng, ký chủ.]
 
 Ân Vân Thương muộn màng nhận ra một vấn đề.
 
-Đủ mọi thủ đoạn anh dùng lên Lâm Huyền Độ dường như căn bản chẳng mang lại hiệu quả như mong đợi.
+Đủ mọi thủ đoạn y dùng lên Lâm Huyền Độ dường như căn bản chẳng mang lại hiệu quả như mong đợi.
 
 Bưng trà rót nước? Lâm Huyền Độ làm ở ngoại môn lâu rồi, tay nghề thuần thục đến đáng sợ.
 
@@ -180,7 +180,7 @@ Phạt đứng? Người ta đứng trước lò thiện đường ba canh giờ
 
 Con người này không biết mệt sao?
 
-Anh không nhịn được hỏi hệ thống: “Lâm Huyền Độ có điểm yếu nào không?”
+Y không nhịn được hỏi hệ thống: “Lâm Huyền Độ có điểm yếu nào không?”
 
 [Theo phân tích dữ liệu của hệ thống, điểm yếu của Lâm Huyền Độ là: có tình cảm với đồ ăn. Đặc biệt là món tự tay mình nấu, bị người khác đổ đi sẽ rất buồn.]
 
@@ -190,7 +190,7 @@ Anh không nhịn được hỏi hệ thống: “Lâm Huyền Độ có điểm
 
 Thế thì lãng phí quá.
 
-Món hắn nấu ngon đến thế, đổ đi thì đừng nói Lâm Huyền Độ, chính anh cũng thấy tiếc đứt ruột.
+Món hắn nấu ngon đến thế, đổ đi thì đừng nói Lâm Huyền Độ, chính y cũng thấy tiếc đứt ruột.
 
 Ân Vân Thương từ bỏ phương án này.
 
@@ -208,37 +208,37 @@ Một ngày sáu canh giờ làm bạn với kiếm, sáu canh giờ còn lại 
 
 Lâm Huyền Độ thậm chí còn tổng kết ra một bộ 《Cẩm Nang Tốc Hành Dỗ Đại Sư Huynh Vui》:
 
-Thứ nhất, mọi chuyện anh yêu cầu đều phải đúng giờ.
+Thứ nhất, mọi chuyện y yêu cầu đều phải đúng giờ.
 
-Bất kể là cơm nước hay bưng trà rót nước. Sớm quá anh chê qua loa, muộn quá anh bảo chậm trễ, bắt buộc phải quan sát thật tỉ mỉ mới nắm bắt chuẩn xác được biến chuyển tâm trạng của anh.
+Bất kể là cơm nước hay bưng trà rót nước. Sớm quá y chê qua loa, muộn quá y bảo chậm trễ, bắt buộc phải quan sát thật tỉ mỉ mới nắm bắt chuẩn xác được biến chuyển tâm trạng của y.
 
-Đôi lúc Lâm Huyền Độ thật sự nghi ngờ có phải anh từng đi học lớp bồi dưỡng tuyệt chiêu nắm thóp đạo lữ hay không, chứ sao trình độ vô lý gây chuyện lại thâm hậu đến vậy.
+Đôi lúc Lâm Huyền Độ thật sự nghi ngờ có phải y từng đi học lớp bồi dưỡng tuyệt chiêu nắm thóp đạo lữ hay không, chứ sao trình độ vô lý gây chuyện lại thâm hậu đến vậy.
 
 Nhưng biết làm sao được? Cứ coi như nuôi một con mèo chủ tử đi. Đằng nào đại sư huynh cũng đối xử với hắn rất tốt.
 
 Thứ hai, khẩu vị phải ổn định.
 
-Món ăn hôm nay và hôm qua nếu mặn nhạt khác nhau, anh đều nếm ra được, rồi sẽ mặt không cảm xúc hỏi hôm nay có chuyện gì?
+Món ăn hôm nay và hôm qua nếu mặn nhạt khác nhau, y đều nếm ra được, rồi sẽ mặt không cảm xúc hỏi hôm nay có chuyện gì?
 
 Ngữ khí hệt như đang thẩm vấn phạm nhân.
 
 Song cũng chỉ sấm to mưa nhỏ. Dẫu vậy Lâm Huyền Độ không dám thử thách giới hạn của đại sư huynh ở mấy chuyện nhỏ nhặt này, luôn ngoan ngoãn nhận lỗi. Rồi đổi lấy một tiếng hừ lạnh cùng lời đe dọa lần sau còn dám thì đánh chết ngươi.
 
-Thứ ba, đừng làm phiền lúc anh đang luyện kiếm.
+Thứ ba, đừng làm phiền lúc y đang luyện kiếm.
 
-Nhưng nếu ngươi bưng chén linh trà anh thích đứng chờ từ xa, luyện xong anh sẽ tự bước tới cầm lấy, không nói cảm ơn, nhưng sẽ gật đầu một cái.
+Nhưng nếu ngươi bưng chén linh trà y thích đứng chờ từ xa, luyện xong y sẽ tự bước tới cầm lấy, không nói cảm ơn, nhưng sẽ gật đầu một cái.
 
 Gật đầu.
 
 Cái gật đầu của đại sư huynh chính là lời đánh giá cao nhất. Năm năm ở ngoại môn, số lần quản sự gật đầu với Lâm Huyền Độ cộng lại còn không bằng chín ngày Ân Vân Thương gật đầu với hắn.
 
-Hơn nữa hắn phát hiện lúc Ân Vân Thương vui vẻ, anh ra tay thật sự hào phóng đến khó tin.
+Hơn nữa hắn phát hiện lúc Ân Vân Thương vui vẻ, y ra tay thật sự hào phóng đến khó tin.
 
 Ngày thứ nhất, cá Ngọc Linh nấu ngon, thưởng một viên Trúc Cơ đan.
 
 Ngày thứ ba, canh nấm tam tiên canh lửa hoàn mỹ, thưởng một gốc linh thảo trăm năm.
 
-Ngày thứ năm, bánh linh hoa quế ngọt vừa hợp ý anh, thưởng một chiếc nhẫn trữ vật.
+Ngày thứ năm, bánh linh hoa quế ngọt vừa hợp ý y, thưởng một chiếc nhẫn trữ vật.
 
 Lâm Huyền Độ nhìn tài nguyên tu luyện tự dưng xuất hiện trong nhẫn trữ vật, lặng lẽ nhẩm tính trong lòng: theo tốc độ này, hắn ở Thanh Hư Phong một năm là tích góp được gia sản mà ở ngoại môn ba mươi năm cũng chưa chắc có nổi.
 
@@ -250,9 +250,9 @@ Cho dù Ân Vân Thương có phiền phức thêm nữa cũng vẫn dễ sống
 
 Vả lại Lâm Huyền Độ không thể không thừa nhận, Ân Vân Thương kỳ thực chẳng khó ở chung chút nào.
 
-Miệng anh tuy cay nghiệt đôi chút, nhưng chưa từng vô cớ đánh mắng kẻ dưới. Quy củ anh tuy nhiều, nhưng đương thời có vị tiên quân đạo nhân nổi danh nào lại không thế? So ra, chút tật xấu này của Ân Vân Thương lại trông đáng yêu gần gũi hẳn. Tính khí anh đúng là rất tệ, nhưng chỉ cần ngươi làm tốt việc, anh chưa bao giờ keo kiệt ban thưởng.
+Miệng y tuy cay nghiệt đôi chút, nhưng chưa từng vô cớ đánh mắng kẻ dưới. Quy củ y tuy nhiều, nhưng đương thời có vị tiên quân đạo nhân nổi danh nào lại không thế? So ra, chút tật xấu này của Ân Vân Thương lại trông đáng yêu gần gũi hẳn. Tính khí y đúng là rất tệ, nhưng chỉ cần ngươi làm tốt việc, y chưa bao giờ keo kiệt ban thưởng.
 
-Anh thậm chí sẽ nhân lúc ngươi bưng trà tới, giả vờ vô tình nhắc một câu: “Nước nóng quá, lần sau để nguội bớt hẵng bưng, bằng không ta uống thế nào, đồ ngốc.”
+Y thậm chí sẽ nhân lúc ngươi bưng trà tới, giả vờ vô tình nhắc một câu: “Nước nóng quá, lần sau để nguội bớt hẵng bưng, bằng không ta uống thế nào, đồ ngốc.”
 
 Dẫu ngữ khí vẫn mang bộ dạng chê bai kiểu sao trên đời lại có kẻ không biết cả chuyện này.
 

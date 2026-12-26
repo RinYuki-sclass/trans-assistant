@@ -1,9 +1,8 @@
 {
-  "chapter_id": "ch_045",
-  "chapter_number": 45,
-  "title": "第41章 我不要和你分手 (2)",
-  "n_paragraphs": 15,
-  "status": "RAW",
-  "source_url": "https://www.xbanxia.cc/books/240352/41342589.html",
-  "imported_at": "2026-12-01T22:24:57.006899+07:00"
+  "chapter": "ch_045",
+  "source_paras": 15,
+  "trans_paras": 15,
+  "diff": 0,
+  "modal_tails": 0,
+  "qc_approved": true
 }

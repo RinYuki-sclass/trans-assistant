@@ -1,9 +1,8 @@
 {
-  "chapter_id": "ch_066",
-  "chapter_number": 66,
-  "title": "第62章 小奶狗就是聽話",
-  "n_paragraphs": 87,
-  "status": "RAW",
-  "source_url": "https://www.xbanxia.cc/books/240352/41342789.html",
-  "imported_at": "2026-12-01T22:25:01.653282+07:00"
+  "chapter": "ch_066",
+  "source_paras": 87,
+  "trans_paras": 87,
+  "diff": 0,
+  "modal_tails": 0,
+  "qc_approved": true
 }

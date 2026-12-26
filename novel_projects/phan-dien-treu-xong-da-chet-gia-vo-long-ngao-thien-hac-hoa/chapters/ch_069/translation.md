@@ -32,7 +32,7 @@ Mới mấy ngày không gặp, hai người này lại bày ra chuyện gì n�
 
 Nàng cố nén tính nhẫn nại nghe thêm một lúc, càng nghe càng thấy hoang đường.
 
-Trí tưởng tượng của dân chúng là vô tận, đối với mỹ nhân lai lịch bất minh trong viện của Lâm Tiên Tôn, mọi người có đủ loại suy đoán về thân phận của anh——
+Trí tưởng tượng của dân chúng là vô tận, đối với mỹ nhân lai lịch bất minh trong viện của Lâm Tiên Tôn, mọi người có đủ loại suy đoán về thân phận của y——
 
 Có kẻ nói mỹ nhân này đến từ Nam Quốc, thủ đoạn cao tay, đã hạ tình cổ lên người Tiên Tôn; cũng có kẻ bảo mỹ nhân đó là hồ tộc hóa thân, chuyên hút tinh khí người khác; còn có lời đồn hoang đường hơn nữa, nói mỹ nhân kia kỳ thực là đại năng thượng cổ nào đó chuyển thế, dùng bí thuật câu mất hồn phách của Lâm Tiên Tôn.
 
@@ -96,7 +96,7 @@ Còn chưa kịp gõ cửa đã nghe thấy bên trong truyền ra chút động
 
 Ánh nắng ngày thu không gắt, dịu dàng trải lên người hai kẻ ngồi cạnh nhau, sưởi cho dãy hành lang gỗ hơi ấm lên.
 
-Ân Vân Thương tựa nghiêng lên vai Lâm Huyền Độ, mắt khép hờ, mang dáng vẻ lười biếng buồn ngủ. Lâm Huyền Độ mặc cho anh không xương mà dựa vào người mình, tay bóc một quả quýt.
+Ân Vân Thương tựa nghiêng lên vai Lâm Huyền Độ, mắt khép hờ, mang dáng vẻ lười biếng buồn ngủ. Lâm Huyền Độ mặc cho y không xương mà dựa vào người mình, tay bóc một quả quýt.
 
 Hắn tỉ mỉ gỡ sạch từng sợi xơ trắng, sau đó mới tách một múi đưa đến bên miệng Ân Vân Thương.
 
@@ -106,19 +106,19 @@ Bàn tay đang bóc quýt của Lâm Huyền Độ khựng lại, ngay sau đó 
 
 “Chẳng phải ta chỉ đến chỗ ngươi ở vài ngày thôi sao?” Ân Vân Thương nhíu mày, vẻ mặt trăm nghĩ không ra, “Có làm chuyện gì họa quốc ương dân đâu, dựa vào đâu mà bọn họ nói ta như vậy?”
 
-Lâm Huyền Độ lại đưa một múi quýt nữa đến bên miệng anh, đợi anh ngậm lấy mới thong thả mở lời:
+Lâm Huyền Độ lại đưa một múi quýt nữa đến bên miệng y, đợi y ngậm lấy mới thong thả mở lời:
 
 “Đương nhiên là vì sư huynh kéo đệ đêm đêm ca múa, ban ngày hoang dâm, thanh danh Tiên Tôn này của đệ đều bị huynh làm hỏng hết rồi.”
 
-Khi nói câu này, giọng điệu hắn mang theo ý cười, đáy mắt tràn đầy tia trêu chọc, rõ ràng là đang lấy anh ra làm trò đùa.
+Khi nói câu này, giọng điệu hắn mang theo ý cười, đáy mắt tràn đầy tia trêu chọc, rõ ràng là đang lấy y ra làm trò đùa.
 
 Ân Vân Thương hừ lạnh một tiếng, nghiêng đầu nhìn hắn: “Nếu ngươi thật sự không muốn, ta hiện giờ tay trói gà không chặt, lẽ nào còn ép buộc được ngươi?”
 
-Câu này nói quả thực không sai. Anh hiện tại linh lực hoàn toàn biến mất, Lâm Huyền Độ chỉ cần một đầu ngón tay là có thể ấn chặt anh tại chỗ không nhúc nhích nổi.
+Câu này nói quả thực không sai. Y hiện tại linh lực hoàn toàn biến mất, Lâm Huyền Độ chỉ cần một đầu ngón tay là có thể ấn chặt y tại chỗ không nhúc nhích nổi.
 
 Nói cho đúng thì ai ép buộc ai còn chưa biết chừng.
 
-Lâm Huyền Độ cũng chẳng biện bạch, chỉ nghiêng người về phía anh, bày ra vẻ mặt tủi thân đáng thương, đôi mắt phượng khẽ rũ xuống, giọng nói hạ xuống vừa nhẹ vừa mềm: “Vậy mà sư huynh hại đệ giờ đây thanh danh tổn hại, người ta đều mắng đệ hoang dâm vô đạo, chuyện này biết làm sao đây?”
+Lâm Huyền Độ cũng chẳng biện bạch, chỉ nghiêng người về phía y, bày ra vẻ mặt tủi thân đáng thương, đôi mắt phượng khẽ rũ xuống, giọng nói hạ xuống vừa nhẹ vừa mềm: “Vậy mà sư huynh hại đệ giờ đây thanh danh tổn hại, người ta đều mắng đệ hoang dâm vô đạo, chuyện này biết làm sao đây?”
 
 Lúc hắn nói câu này, nốt ruồi nhỏ nơi đuôi mắt khẽ động theo động tác cụp mắt, thoạt nhìn quả thực có vài phần đáng thương.
 
@@ -126,13 +126,13 @@ Nhưng ý cười không giấu nổi nơi khóe miệng đã bán đứng hắn
 
 Ân Vân Thương bị bộ dáng cố tỏ ra đáng thương này của hắn chọc cho cong nhẹ khóe môi, nhưng không tiếp lời.
 
-Lâm Huyền Độ thấy anh cười, lá gan liền lớn thêm chút nữa, lại nhích sát về phía anh, chóp mũi gần như sắp chạm vào chóp mũi anh.
+Lâm Huyền Độ thấy y cười, lá gan liền lớn thêm chút nữa, lại nhích sát về phía y, chóp mũi gần như sắp chạm vào chóp mũi y.
 
 Ân Vân Thương rũ mắt, có thể nhìn rõ độ cong hàng mi của hắn và nốt ruồi nhỏ nơi đuôi mắt hiện lên vô cùng rõ ràng dưới ánh nắng.
 
-Anh bỗng nảy sinh chút tâm tư trêu chọc, Lâm Huyền Độ càng tiến sát, anh càng lùi ra sau.
+Y bỗng nảy sinh chút tâm tư trêu chọc, Lâm Huyền Độ càng tiến sát, y càng lùi ra sau.
 
-Lâm Huyền Độ nhận ra, lại nhích về phía anh gần hơn.
+Lâm Huyền Độ nhận ra, lại nhích về phía y gần hơn.
 
 Ân Vân Thương tiếp tục né ra sau.
 
@@ -140,11 +140,11 @@ Lâm Huyền Độ kiên trì không bỏ cuộc mà tiến tới.
 
 Hai người cứ thế kẻ lùi người tiến, lưng Ân Vân Thương rất nhanh đã chạm vào cột hành lang, không còn đường lui.
 
-Lâm Huyền Độ thuận thế áp sát lại, hai tay chống lên sàn gỗ hai bên đùi anh, vây chặt anh giữa lồng ngực mình và cây cột.
+Lâm Huyền Độ thuận thế áp sát lại, hai tay chống lên sàn gỗ hai bên đùi y, vây chặt y giữa lồng ngực mình và cây cột.
 
 Khi hắn cúi đầu hôn xuống, Ân Vân Thương không né tránh, ngửa mặt mặc cho hắn hôn.
 
-Đầu lưỡi Lâm Huyền Độ tỉ mỉ phác họa đường viền môi anh, lại cạy mở khớp hàm tiến vào trong, dịu dàng mà quấn quýt.
+Đầu lưỡi Lâm Huyền Độ tỉ mỉ phác họa đường viền môi y, lại cạy mở khớp hàm tiến vào trong, dịu dàng mà quấn quýt.
 
 Không biết vị quýt thanh ngọt trên môi răng của ai khiến nụ hôn này trở nên càng thêm khó lòng dứt ra.
 
@@ -152,27 +152,27 @@ Không rõ đã hôn bao lâu, Ân Vân Thương bỗng bắt đầu đẩy hắ
 
 Ban đầu đẩy không mạnh, giống như nửa đẩy nửa từ. Lâm Huyền Độ chẳng mảy may bận tâm, ngược lại càng thêm hưng phấn, tưởng rằng đây là thú vui mới mẻ gì đó.
 
-Hắn thuận theo lực đẩy ấy nắm chặt lấy tay Ân Vân Thương, giữ cổ tay anh ấn lên cây cột, tay còn lại vòng qua siết chặt eo anh, cố định người gọn trong lòng mình, cúi đầu tiếp tục hôn, còn có phần mạnh bạo hơn vừa nãy.
+Hắn thuận theo lực đẩy ấy nắm chặt lấy tay Ân Vân Thương, giữ cổ tay y ấn lên cây cột, tay còn lại vòng qua siết chặt eo y, cố định người gọn trong lòng mình, cúi đầu tiếp tục hôn, còn có phần mạnh bạo hơn vừa nãy.
 
-Hắn hôn vừa gấp gáp vừa sâu, hơi thở của Ân Vân Thương bị hắn khuấy cho có phần rối loạn, cổ tay bị ghì chặt, ngón cái của Lâm Huyền Độ còn chậm rãi vuốt ve xương cổ tay anh, giãy giụa hai cái cũng không thoát ra được, sau gáy tựa vào mặt cột lạnh lẽo, chẳng thể nhúc nhích.
+Hắn hôn vừa gấp gáp vừa sâu, hơi thở của Ân Vân Thương bị hắn khuấy cho có phần rối loạn, cổ tay bị ghì chặt, ngón cái của Lâm Huyền Độ còn chậm rãi vuốt ve xương cổ tay y, giãy giụa hai cái cũng không thoát ra được, sau gáy tựa vào mặt cột lạnh lẽo, chẳng thể nhúc nhích.
 
 Ân Vân Thương dứt khoát từ bỏ.
 
-Thấy anh phối hợp, Lâm Huyền Độ hôn càng sâu hơn, đầu lưỡi quấn lấy lưỡi anh, hơi thở nóng rực, mang theo một thứ cố chấp dính người.
+Thấy y phối hợp, Lâm Huyền Độ hôn càng sâu hơn, đầu lưỡi quấn lấy lưỡi y, hơi thở nóng rực, mang theo một thứ cố chấp dính người.
 
-Khó khăn lắm Lâm Huyền Độ mới chịu buông anh ra, lùi lại nửa tấc, đôi mắt phượng sáng lấp lánh, sắc môi bị hôn đến đỏ thẫm, giọng nói mang theo chút thở dốc gấp gáp cùng vẻ hưng phấn không giấu nổi:
+Khó khăn lắm Lâm Huyền Độ mới chịu buông y ra, lùi lại nửa tấc, đôi mắt phượng sáng lấp lánh, sắc môi bị hôn đến đỏ thẫm, giọng nói mang theo chút thở dốc gấp gáp cùng vẻ hưng phấn không giấu nổi:
 
 “Sư huynh, lần này chơi kích thích thật…… đệ thích……”
 
 Ân Vân Thương lại không đáp lời hắn.
 
-Anh sắc mặt phức tạp nhìn Lâm Huyền Độ, đôi môi khẽ hé, giống như đang điều chỉnh lại hơi thở, lại giống như đang cân nhắc lời nói gì đó.
+Y sắc mặt phức tạp nhìn Lâm Huyền Độ, đôi môi khẽ hé, giống như đang điều chỉnh lại hơi thở, lại giống như đang cân nhắc lời nói gì đó.
 
 Nhưng Lâm Huyền Độ không hiểu.
 
 Hắn chỉ cười hì hì ghé lại định làm thêm lần nữa, Ân Vân Thương liền giơ tay chặn trước ngực hắn, sắc mặt phức tạp liếc hắn một cái.
 
-Anh hạ thấp giọng, gần như nghiến răng nghiến lợi mà thốt ra mấy chữ: “Sư phụ ngươi ở phía sau kìa.”
+Y hạ thấp giọng, gần như nghiến răng nghiến lợi mà thốt ra mấy chữ: “Sư phụ ngươi ở phía sau kìa.”
 
 Lâm Huyền Độ khựng lại một chút.
 

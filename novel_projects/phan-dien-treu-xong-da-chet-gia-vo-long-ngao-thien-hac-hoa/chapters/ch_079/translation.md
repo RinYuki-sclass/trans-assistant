@@ -2,27 +2,27 @@
 
 Có lẽ giữa đôi lứa yêu nhau thật sự có tâm linh tương thông, bởi lẽ giờ phút này Ân Vân Thương cũng chưa ngủ.
 
-Hiện tại anh không còn ở Cửu Châu nữa, mà đã quay về tiểu viện nơi Nam Quốc, vì ở Cửu Châu một mình chẳng có gì thú vị.
+Hiện tại y không còn ở Cửu Châu nữa, mà đã quay về tiểu viện nơi Nam Quốc, vì ở Cửu Châu một mình chẳng có gì thú vị.
 
 Niệm Niệm đã về chỗ sư phụ con bé, Lâm Huyền Độ lại đi Tây Cương. Cái sân rộng lớn bỗng chốc trở nên trống trải, ngay cả không khí cũng có vẻ loãng đi.
 
-Ban đêm Ân Vân Thương nằm trên sập, bàn tay vươn ra chạm phải khoảng không, đầu ngón tay chỉ đụng trúng mặt đệm lạnh lẽo, không có vòng eo luôn rúc vào lòng anh kia, cũng chẳng có bàn tay luôn lén nắm lấy cổ tay anh lúc nửa đêm.
+Ban đêm Ân Vân Thương nằm trên sập, bàn tay vươn ra chạm phải khoảng không, đầu ngón tay chỉ đụng trúng mặt đệm lạnh lẽo, không có vòng eo luôn rúc vào lòng y kia, cũng chẳng có bàn tay luôn lén nắm lấy cổ tay y lúc nửa đêm.
 
-Anh nhìn chằm chằm nửa bên giường trống không hồi lâu, đoạn mặt không cảm xúc kéo chiếc gối Lâm Huyền Độ hay dùng nhét vào lòng, xui khiến thế nào lại cúi đầu ngửi thử, phát hiện mùi hương của hắn cũng nhạt đi, càng thêm bực bội.
+Y nhìn chằm chằm nửa bên giường trống không hồi lâu, đoạn mặt không cảm xúc kéo chiếc gối Lâm Huyền Độ hay dùng nhét vào lòng, xui khiến thế nào lại cúi đầu ngửi thử, phát hiện mùi hương của hắn cũng nhạt đi, càng thêm bực bội.
 
-Anh xuống giường, tìm vài bộ y phục thường mặc Lâm Huyền Độ chưa mang theo ôm vào lòng, vùi mặt vào trong, lần này mới thấy dễ chịu hơn chút, nhắm mắt lại.
+Y xuống giường, tìm vài bộ y phục thường mặc Lâm Huyền Độ chưa mang theo ôm vào lòng, vùi mặt vào trong, lần này mới thấy dễ chịu hơn chút, nhắm mắt lại.
 
 Nhưng làm vậy cũng chẳng ích gì, Ân Vân Thương vẫn không ngủ ngon giấc.
 
-Cầm cự như vậy vài ngày, Ân Vân Thương thực sự chịu hết thấu, anh dứt khoát thu dọn vài bộ quần áo thay đổi, mang theo Vô Ngung đi gõ cửa phòng Hứa Phục Linh.
+Cầm cự như vậy vài ngày, Ân Vân Thương thực sự chịu hết thấu, y dứt khoát thu dọn vài bộ quần áo thay đổi, mang theo Vô Ngung đi gõ cửa phòng Hứa Phục Linh.
 
-“Ta về Nam Quốc cùng ngươi.” Anh nói.
+“Ta về Nam Quốc cùng ngươi.” Y nói.
 
 Hứa Phục Linh đang thu xếp hòm thuốc, nghe vậy đầu cũng chẳng ngẩng lên: “Chẳng phải ngươi bảo ở lại đây chờ Lâm Huyền Độ về sao?”
 
 “Lười chờ.” Ân Vân Thương tựa vào khung cửa, giọng điệu bình thản, tựa như đang trần thuật một việc hết sức hiển nhiên, “Hắn không có ở đây, ta ở lại cũng chỉ phí thời gian. Về chỗ ngươi ở, tiện điều dưỡng.”
 
-Hứa Phục Linh ngẩng đầu liếc nhìn anh một cái, bật cười, mang theo vài phần ý vị nhìn thấu hết thảy:
+Hứa Phục Linh ngẩng đầu liếc nhìn y một cái, bật cười, mang theo vài phần ý vị nhìn thấu hết thảy:
 
 “Được thôi, vừa khéo ta cũng phải quay về Phục Linh Đường, bên đó có một bệnh nhân ca khó. Đang nghĩ không biết tính sao với ngươi đây, đã vậy thì tiện quá. Thu dọn xong xuôi thì lên đường đi.”
 
@@ -52,17 +52,17 @@ Hai bên đường dài treo đầy đủ các kiểu hoa đăng, trên mái con
 
 Thế nhưng dù ăn vận giản dị đến đâu, vóc dáng cùng diện mạo ấy cứ đứng vào giữa đám đông vẫn nổi bật đến chói mắt.
 
-Các cô nương đi ngang qua đều lén nhìn anh, ghé tai thì thầm bàn tán điều gì đó. Ân Vân Thương đều làm ngơ như không thấy, cứ thế bước tiếp.
+Các cô nương đi ngang qua đều lén nhìn y, ghé tai thì thầm bàn tán điều gì đó. Ân Vân Thương đều làm ngơ như không thấy, cứ thế bước tiếp.
 
 Đi đến khu vực trung tâm thành, người bỗng đông hẳn lên. Vây kín trong ba tầng ngoài ba tầng, tiếng chiêng trống và tiếng reo hò hòa làm một, chấn động đến nhức cả màng nhĩ.
 
-Anh vốn định đi vòng qua, nhưng đám đông chen chúc kín như bưng, anh dịch sang trái hai bước liền bị biển người đẩy ngược lại, lách sang phải lại càng bị chẹn cứng không nhúc nhích nổi.
+Y vốn định đi vòng qua, nhưng đám đông chen chúc kín như bưng, y dịch sang trái hai bước liền bị biển người đẩy ngược lại, lách sang phải lại càng bị chẹn cứng không nhúc nhích nổi.
 
-Anh khẽ thở dài, ôm Vô Ngung tựa vào cột đèn bên cạnh, định bụng đợi cơn náo nhiệt này qua đi hẳn bước tiếp.
+Y khẽ thở dài, ôm Vô Ngung tựa vào cột đèn bên cạnh, định bụng đợi cơn náo nhiệt này qua đi hẳn bước tiếp.
 
-Đúng lúc ấy, anh nghe thấy trên đỉnh đầu vang lên một tiếng xé gió.
+Đúng lúc ấy, y nghe thấy trên đỉnh đầu vang lên một tiếng xé gió.
 
-Anh theo bản năng giơ tay đỡ lấy, một vật lành lạnh vững vàng rơi vào lòng anh.
+Y theo bản năng giơ tay đỡ lấy, một vật lành lạnh vững vàng rơi vào lòng y.
 
 Cúi đầu nhìn kỹ, hóa ra là một quả tú cầu.
 
@@ -78,7 +78,7 @@ Xung quanh lặng ngắt trong giây lát, đoạn bùng nổ tiếng reo hò va
 
 Ân Vân Thương ôm quả tú cầu kia, mặt không cảm xúc ngước mắt nhìn lên một cái.
 
-Trên lầu cao phía trước ngồi một cô nương ăn vận lộng lẫy, độ mười sáu mười bảy tuổi, vàng ngọc trâm cài rực rỡ, gương mặt tựa hoa đào mùa xuân, đang dùng quạt tròn che nửa khuôn mặt, hướng về phía anh mỉm cười.
+Trên lầu cao phía trước ngồi một cô nương ăn vận lộng lẫy, độ mười sáu mười bảy tuổi, vàng ngọc trâm cài rực rỡ, gương mặt tựa hoa đào mùa xuân, đang dùng quạt tròn che nửa khuôn mặt, hướng về phía y mỉm cười.
 
 Giữa hàng mày khóe mắt nàng ta mang nét rực rỡ trương dương, dung sắc cành vàng lá ngọc kiều diễm động lòng người như thế, dẫu là Ân Vân Thương cũng có thể nhận ra ngay đó là ai.
 
@@ -88,19 +88,19 @@ Bào muội ruột của đương kim thánh thượng Nam Quốc, Cảnh Chiêu
 
 Trong đầu chỉ vỏn vẹn một câu: Hỏng bét.
 
-Lâm Huyền Độ mà biết anh ra đường dạo phố lại bị người ta kén làm phò mã, khéo không chừng phóng thẳng từ Tây Cương về ngay trong đêm để tìm anh tính sổ.
+Lâm Huyền Độ mà biết y ra đường dạo phố lại bị người ta kén làm phò mã, khéo không chừng phóng thẳng từ Tây Cương về ngay trong đêm để tìm y tính sổ.
 
 Toàn gây chuyện phiền phức.
 
 Phải nghĩ cách thoát thân.
 
-Đang mải suy tính, một thị nữ từ bên sườn đài bước xuống, len qua đám đông tới trước mặt anh, hành lễ, giọng nói trong trẻo: “Vị công tử này, công chúa mời ngài lên lầu trò chuyện đôi câu.”
+Đang mải suy tính, một thị nữ từ bên sườn đài bước xuống, len qua đám đông tới trước mặt y, hành lễ, giọng nói trong trẻo: “Vị công tử này, công chúa mời ngài lên lầu trò chuyện đôi câu.”
 
-Ân Vân Thương đang định mở miệng khéo léo từ chối, nhưng lời còn chưa thốt ra, anh bỗng khựng lại.
+Ân Vân Thương đang định mở miệng khéo léo từ chối, nhưng lời còn chưa thốt ra, y bỗng khựng lại.
 
 Khi thị nữ kia hành lễ, vậy mà lại dấy lên một tia dao động linh lực cực kỳ nhạt.
 
-Dao động ấy vô cùng yếu ớt, nếu không phải anh trời sinh ngũ giác nhạy bén, lại được Thần Hồn Khế bên chỗ Lâm Huyền Độ ôn dưỡng suốt thời gian qua, hầu như chẳng thể bắt được.
+Dao động ấy vô cùng yếu ớt, nếu không phải y trời sinh ngũ giác nhạy bén, lại được Thần Hồn Khế bên chỗ Lâm Huyền Độ ôn dưỡng suốt thời gian qua, hầu như chẳng thể bắt được.
 
 Chuyện này không đúng.
 
@@ -122,9 +122,9 @@ Chuyện này e là có ẩn tình.
 
 Ân Vân Thương rũ mắt, tung nhẹ quả tú cầu trong tay, sau đó mỉm cười với thị nữ kia: “Làm phiền dẫn đường.”
 
-Anh theo thị nữ xuyên qua đám đông, bước lên cầu thang gỗ tiến lên đài cao.
+Y theo thị nữ xuyên qua đám đông, bước lên cầu thang gỗ tiến lên đài cao.
 
-Cảnh Chiêu công chúa đã từ trên đài trở vào, ngồi trong một gian noãn các buông rèm châu, thấy anh bước vào liền uyển chuyển đứng dậy, vươn tay về phía anh, giọng nói ngọt như tẩm mật: “Công tử dung mạo thật tuấn tú, ta nên gọi chàng là gì đây?”
+Cảnh Chiêu công chúa đã từ trên đài trở vào, ngồi trong một gian noãn các buông rèm châu, thấy y bước vào liền uyển chuyển đứng dậy, vươn tay về phía y, giọng nói ngọt như tẩm mật: “Công tử dung mạo thật tuấn tú, ta nên gọi chàng là gì đây?”
 
 Ân Vân Thương dừng bước trước mặt nàng ta, phong thái ung dung, khẽ gật đầu: “Vân Triệt.”
 
@@ -140,31 +140,31 @@ Mạc Vãn Nghiêu bèn lấy quạt tròn che nửa mặt, ra vẻ e thẹn b�
 
 Nhưng dân gian đều đồn khuê danh của vị công chúa này là chữ Uyển trong uyển nhược du long, chữ Dao trong Dao Trì tiên nữ cơ mà?
 
-Lời giải thích đích thân của công chúa hôm nay là cố ý nói cho anh nghe.
+Lời giải thích đích thân của công chúa hôm nay là cố ý nói cho y nghe.
 
 Hàm ý ẩn giấu bên trong đã quá rõ ràng.
 
-Ân Vân Thương mơ hồ nhận ra chuyện này không hề giống với những gì anh từng suy đoán.
+Ân Vân Thương mơ hồ nhận ra chuyện này không hề giống với những gì y từng suy đoán.
 
-Song anh giả vờ không biết, chỉ cười khen ngợi một câu: “Tên hay, khí phách lắm.”
+Song y giả vờ không biết, chỉ cười khen ngợi một câu: “Tên hay, khí phách lắm.”
 
 “Công tử quá khen……”
 
 Nàng ta vừa nói vừa ghé sát qua khoác lấy cánh tay Ân Vân Thương, động tác thân mật mà tự nhiên, hệt như thiếu nữ mới biết yêu.
 
-Ân Vân Thương mặc nàng ta khoác tay, không rút về, nhưng anh nhận ra ngón tay công chúa chỉ hờ hững đặt lên cẳng tay anh, căn bản không hề nắm chặt.
+Ân Vân Thương mặc nàng ta khoác tay, không rút về, nhưng y nhận ra ngón tay công chúa chỉ hờ hững đặt lên cẳng tay y, căn bản không hề nắm chặt.
 
 Những nụ cười e ấp, giọng điệu ngọt lịm, cử chỉ hớn hở kia hết thảy đều là màn kịch giả dối.
 
 Nhưng diễn cho ai xem chứ?
 
-Thế nên anh cũng bật cười, thuận theo lực của nàng ta khẽ nghiêng người, cúi đầu ghé sát lại gần hơn chút, hạ thấp giọng, cứ như thật sự đang thủ thỉ lời tâm tình: “Công chúa, hiện giờ chúng ta nói chuyện e là không tiện lắm nhỉ.”
+Thế nên y cũng bật cười, thuận theo lực của nàng ta khẽ nghiêng người, cúi đầu ghé sát lại gần hơn chút, hạ thấp giọng, cứ như thật sự đang thủ thỉ lời tâm tình: “Công chúa, hiện giờ chúng ta nói chuyện e là không tiện lắm nhỉ.”
 
-Mạc Vãn Nghiêu thuận thế tựa nhẹ lên vai anh, nụ cười trên mặt không đổi: “Chàng cảm nhận được sao?”
+Mạc Vãn Nghiêu thuận thế tựa nhẹ lên vai y, nụ cười trên mặt không đổi: “Chàng cảm nhận được sao?”
 
 “Tất nhiên.”
 
-Mạc Vãn Nghiêu khoác tay anh đi sâu thêm vài bước vào trong noãn các, cất cao giọng vọng ra ngoài: “Ta và phò mã gia nói vài câu chuyện riêng tư, các ngươi lui xuống trước đi.”
+Mạc Vãn Nghiêu khoác tay y đi sâu thêm vài bước vào trong noãn các, cất cao giọng vọng ra ngoài: “Ta và phò mã gia nói vài câu chuyện riêng tư, các ngươi lui xuống trước đi.”
 
 Ngoài rèm truyền đến tiếng dạ vâng của đám thị nữ cùng tiếng bước chân rời đi xa dần.
 
@@ -182,23 +182,23 @@ Cầu thang tối xoắn ốc đi xuống, ngọn đèn trên vách đá lần l
 
 Đi xuống chừng mấy chục bậc thềm, trước mắt bỗng bừng sáng khoáng đạt, đây là một mật thất vuông vức rộng chưa đầy một trượng, bốn vách khảm phù thạch, trên mặt đất vẽ một trận văn cực kỳ phức tạp, ngay chính giữa đặt một chiếc hộp ngọc.
 
-Chiếc hộp ngọc toàn thân ôn nhuận, không có lấy một tia linh lực tràn ra ngoài, nhưng khoảnh khắc Ân Vân Thương đặt chân vào mật thất, anh liền cảm nhận được một luồng khí tức vô cùng quen thuộc từ trong hộp tuôn ra.
+Chiếc hộp ngọc toàn thân ôn nhuận, không có lấy một tia linh lực tràn ra ngoài, nhưng khoảnh khắc Ân Vân Thương đặt chân vào mật thất, y liền cảm nhận được một luồng khí tức vô cùng quen thuộc từ trong hộp tuôn ra.
 
 Đây là……
 
-Anh đứng trước chiếc hộp ngọc kia, cúi đầu nhìn nó.
+Y đứng trước chiếc hộp ngọc kia, cúi đầu nhìn nó.
 
-Mạc Vãn Nghiêu đứng cách sau lưng anh một bước, hạ giọng thật nhẹ: “Chàng biết đây là thứ gì, đúng không?”
+Mạc Vãn Nghiêu đứng cách sau lưng y một bước, hạ giọng thật nhẹ: “Chàng biết đây là thứ gì, đúng không?”
 
 Ân Vân Thương không trả lời.
 
-Anh chậm rãi ngồi xổm xuống, thần sắc ngưng trọng, vươn tay ra, đầu ngón tay chạm cực khẽ lên bề mặt hộp ngọc.
+Y chậm rãi ngồi xổm xuống, thần sắc ngưng trọng, vươn tay ra, đầu ngón tay chạm cực khẽ lên bề mặt hộp ngọc.
 
-Men theo điểm tiếp xúc, linh khí tự nhiên thấm vào cơ thể anh, chậm rãi lưu chuyển dọc theo kinh mạch.
+Men theo điểm tiếp xúc, linh khí tự nhiên thấm vào cơ thể y, chậm rãi lưu chuyển dọc theo kinh mạch.
 
 E rằng không thể nhầm được.
 
-Anh nghe thấy Mạc Vãn Nghiêu cất tiếng nói nhỏ phía sau lưng mình, nội dung lời nói khiến bất kỳ ai nghe thấy cũng phải kinh hãi trong lòng:
+Y nghe thấy Mạc Vãn Nghiêu cất tiếng nói nhỏ phía sau lưng mình, nội dung lời nói khiến bất kỳ ai nghe thấy cũng phải kinh hãi trong lòng:
 
 “Đây là tiên cốt đến từ Lâm gia.”
 

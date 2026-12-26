@@ -2,7 +2,7 @@
 
 Con hồ ly nhỏ lông đỏ cuộn tròn nơi góc bàn, cặp mắt đậu đen đảo qua đảo lại, nhìn Lâm Huyền Độ rồi lại nhìn Ân Vân Thương, phát ra một tiếng “chít” rất khẽ.
 
-Ân Vân Thương cảm nhận được có thứ gì đó vừa nhảy từ trên bàn xuống, bước bốn cái chân nhỏ tới bên chân anh, đoạn cọ vào mũi giày anh rồi thuận thế ngã lăn ra, phơi cả cái bụng lên trời.
+Ân Vân Thương cảm nhận được có thứ gì đó vừa nhảy từ trên bàn xuống, bước bốn cái chân nhỏ tới bên chân y, đoạn cọ vào mũi giày y rồi thuận thế ngã lăn ra, phơi cả cái bụng lên trời.
 
 “……Nó làm trò gì thế này?”
 
@@ -14,7 +14,7 @@ Lâm Huyền Độ bước tới cúi đầu nhìn thoáng qua, khóe miệng h�
 
 Miệng nói vậy, nhưng Ân Vân Thương vẫn rất nể mặt đưa tay xoa đầu nó.
 
-Lâm Huyền Độ nhìn anh một cái, rõ ràng trên mắt vẫn quấn dải vải trắng, thế mà người này lại mang dáng vẻ như đã bình phục quá nửa, ngồi ngay ngắn bên mép giường chỉ trỏ chỗ này sai bảo chỗ kia, đúng là ra dáng lắm.
+Lâm Huyền Độ nhìn y một cái, rõ ràng trên mắt vẫn quấn dải vải trắng, thế mà người này lại mang dáng vẻ như đã bình phục quá nửa, ngồi ngay ngắn bên mép giường chỉ trỏ chỗ này sai bảo chỗ kia, đúng là ra dáng lắm.
 
 Hắn ngồi xổm xuống, đưa tay nhấc con hồ ly lông đỏ đang phơi bụng lên đặt lại lên vai mình, bóp nhẹ bàn chân nhỏ xíu đầy lông của nó, thấp giọng nói một câu: “Ngươi cũng biết nhìn mặt người mà chọn món nhỉ.”
 
@@ -32,9 +32,9 @@ Khi Ân Vân Thương nằm xuống mới phát hiện chiếc giường trong c
 
 Tiếng sột soạt của vạt áo Lâm Huyền Độ vang lên ngay bên cạnh, tiếp đó là nhịp thở của hắn, đều đặn bình ổn, mang theo cảm giác vững tâm khó tả.
 
-Ân Vân Thương bất kể mở mắt hay nhắm mắt, trước mắt đều là một màn tối đen đặc quánh chẳng thấy gì, điều này đối với một người từ nhỏ ngũ cảm nhạy bén như anh cũng là một trải nghiệm kỳ lạ.
+Ân Vân Thương bất kể mở mắt hay nhắm mắt, trước mắt đều là một màn tối đen đặc quánh chẳng thấy gì, điều này đối với một người từ nhỏ ngũ cảm nhạy bén như y cũng là một trải nghiệm kỳ lạ.
 
-Anh cảm nhận được bờ vai Lâm Huyền Độ kề ngay sát vai mình, cách hai lớp vải áo vẫn truyền tới hơi ấm nhàn nhạt.
+Y cảm nhận được bờ vai Lâm Huyền Độ kề ngay sát vai mình, cách hai lớp vải áo vẫn truyền tới hơi ấm nhàn nhạt.
 
 Con hồ ly nhỏ lông đỏ chẳng biết chui vào giữa hai người từ lúc nào, cuộn thành một cục nhỏ xíu, bộ lông mềm mại ấm áp đè lên mặt chăn hệt như một chiếc lò sưởi nhỏ.
 
@@ -50,7 +50,7 @@ Im lặng một thoáng.
 
 Ân Vân Thương không lập tức trả lời.
 
-Qua rất lâu, lâu tới mức tiếng dòng sông chảy ngoài cửa sổ cũng trở nên dịu dàng mờ ảo, anh mới khẽ mở miệng.
+Qua rất lâu, lâu tới mức tiếng dòng sông chảy ngoài cửa sổ cũng trở nên dịu dàng mờ ảo, y mới khẽ mở miệng.
 
 “Hôm nay ngươi đã làm được rồi.”
 
@@ -60,7 +60,7 @@ Sau đó hắn xoay người, nằm nghiêng hướng về phía Ân Vân Thươ
 
 Con hồ ly trở mình, lật ngửa cái bụng ra, phát ra một tiếng khò khè thỏa mãn.
 
-Một lát sau, Ân Vân Thương cảm nhận được có một bàn tay vượt qua chiếc bụng của tiểu hồ ly, chạm cực nhẹ lên đốt ngón tay anh đang đặt ngoài mép chăn. Dừng lại một thoáng, rồi thu về.
+Một lát sau, Ân Vân Thương cảm nhận được có một bàn tay vượt qua chiếc bụng của tiểu hồ ly, chạm cực nhẹ lên đốt ngón tay y đang đặt ngoài mép chăn. Dừng lại một thoáng, rồi thu về.
 
 “……Đại sư huynh, ngủ ngon.”
 
@@ -68,7 +68,7 @@ Giọng Lâm Huyền Độ rất khẽ, như sợ đánh thức điều gì.
 
 Ân Vân Thương không đáp lời.
 
-Nhưng ngón tay anh lại dịch sang bên cạnh một tấc, nhẹ nhàng đặt lên bụng tiểu hồ ly.
+Nhưng ngón tay y lại dịch sang bên cạnh một tấc, nhẹ nhàng đặt lên bụng tiểu hồ ly.
 
 Vừa vặn chạm sát vào đầu ngón tay Lâm Huyền Độ vừa thu lại.
 
@@ -76,19 +76,19 @@ Ngoài tường nước sông róc rách, ánh trăng lọt qua khe cửa sổ r
 
 Sáng sớm hôm sau, Lâm Huyền Độ liền ra ngoài.
 
-Ân Vân Thương ngồi bên chiếc bàn cạnh cửa sổ quán trọ, trên bàn đặt một bát cháo cùng hai đĩa đồ ăn kèm, là do Lâm Huyền Độ gọi sẵn giúp anh trước khi đi.
+Ân Vân Thương ngồi bên chiếc bàn cạnh cửa sổ quán trọ, trên bàn đặt một bát cháo cùng hai đĩa đồ ăn kèm, là do Lâm Huyền Độ gọi sẵn giúp y trước khi đi.
 
-Anh gắp một miếng củ cải muối cho vào miệng nhai hai cái, khẽ nhíu mày.
+Y gắp một miếng củ cải muối cho vào miệng nhai hai cái, khẽ nhíu mày.
 
 Không ngon bằng Lâm Huyền Độ làm.
 
-Anh đặt đũa xuống, tựa vào lưng ghế, lười biếng tỏa thần thức bao phủ nửa con phố.
+Y đặt đũa xuống, tựa vào lưng ghế, lười biếng tỏa thần thức bao phủ nửa con phố.
 
 Bóng dáng Lâm Huyền Độ đang len qua đám đông chợ sớm tiến về phía tây thị trấn, bước chân thong thả, con hồ ly nhỏ lông đỏ nằm sấp trên vai hắn, chiếc đuôi buông thõng sau gáy ve vẩy qua lại.
 
 Ân Vân Thương thu hồi thần thức, bưng bát cháo lên từ từ húp, trên mặt không lộ biểu cảm gì.
 
-Hệ thống im lặng hồi lâu trong đầu anh chợt bật ra một câu:
+Hệ thống im lặng hồi lâu trong đầu y chợt bật ra một câu:
 
 [Ký chủ, phát hiện nhân vật cốt truyện quan trọng trong nguyên tác đang tiếp cận.]
 
@@ -100,13 +100,13 @@ Bàn tay bưng bát cháo của Ân Vân Thương khựng lại: “Ai?”
 
 Ân Vân Thương lặp lại cụm từ này, ngữ điệu vi diệu chẳng nghe ra cảm xúc gì.
 
-Anh đặt bát cháo xuống, đưa tay sờ dải vải vẫn còn quấn trên mắt: “Nàng ta tới đây làm gì?”
+Y đặt bát cháo xuống, đưa tay sờ dải vải vẫn còn quấn trên mắt: “Nàng ta tới đây làm gì?”
 
 [Hệ thống đang tra cứu. Nút thắt cốt truyện hiện tại nghi ngờ có liên quan tới sự vụ nội bộ của Ngự Thú Tông. Kiến nghị ký chủ duy trì theo dõi.]
 
 Ân Vân Thương không hỏi thêm.
 
-Nhưng tư thế tựa vào lưng ghế của anh rõ ràng căng thẳng hơn vừa nãy một phần.
+Nhưng tư thế tựa vào lưng ghế của y rõ ràng căng thẳng hơn vừa nãy một phần.
 
 Lâm Huyền Độ dạo một vòng ở phía tây thị trấn, moi được chút manh mối từ miệng một lão thợ săn: gần nửa năm nay quả thực có người từng thấy một cái bóng màu đỏ sẫm trong núi, nhưng nó chạy quá nhanh, chẳng ai nhìn rõ được.
 
@@ -194,30 +194,30 @@ Tại quán trọ nơi xa, Ân Vân Thương đang tựa vào lưng ghế, nhàm
 
 Ân Vân Thương bất giác nhíu mày lại, nhưng rất nhanh lại giãn ra.
 
-“Ồ.” Anh nhàn nhạt đáp một tiếng: “Vậy là hắn đi anh hùng cứu mỹ nhân?”
+“Ồ.” Y nhàn nhạt đáp một tiếng: “Vậy là hắn đi anh hùng cứu mỹ nhân?”
 
 [Theo giám sát của hệ thống, Lâm Huyền Độ quả thực đã chạm trán Tô Tiểu Mãn bị hung thú vây công trong rừng rậm phía tây trấn, và đã giải vây thành công. Hai người hiện đang tiến hành giao lưu thân thiện.]
 
 “Giao lưu thân thiện.” Ân Vân Thương lại lặp lại cụm từ này: “Hắn cũng khéo kết bạn thật đấy.”
 
-Anh ngửa mặt lên, đưa tay day ấn huyệt thái dương, cơn đau âm ỉ kia vẫn còn, nhưng đã khá hơn hôm qua đôi chút. Dải vải trên mắt bị động tác của anh kéo động, khẽ cọ qua mí mắt mang lại cảm giác ngứa ran rất nhẹ.
+Y ngửa mặt lên, đưa tay day ấn huyệt thái dương, cơn đau âm ỉ kia vẫn còn, nhưng đã khá hơn hôm qua đôi chút. Dải vải trên mắt bị động tác của y kéo động, khẽ cọ qua mí mắt mang lại cảm giác ngứa ran rất nhẹ.
 
-Anh chợt thấy hơi bực bội.
+Y chợt thấy hơi bực bội.
 
 Chẳng nói rõ được tại sao. Chỉ là…… trong lòng nghẹn ứ khó chịu.
 
-Hôm qua khi Lâm Huyền Độ dắt anh đi qua con phố kia, anh còn thấy chuyến đi này cũng ổn. Giờ chỉ còn lại một mình anh ngồi đây, ổn chỗ nào chứ.
+Hôm qua khi Lâm Huyền Độ dắt y đi qua con phố kia, y còn thấy chuyến đi này cũng ổn. Giờ chỉ còn lại một mình y ngồi đây, ổn chỗ nào chứ.
 
 Biết thế ngay từ đầu đã chẳng thèm đi làm nhiệm vụ cùng hắn.
 
-Ân Vân Thương anh thân phận gì, tu vi thế nào, từ bao giờ rơi vào cảnh phải ngồi chờ một người suốt nửa ngày trời thế này?
+Ân Vân Thương y thân phận gì, tu vi thế nào, từ bao giờ rơi vào cảnh phải ngồi chờ một người suốt nửa ngày trời thế này?
 
 [Ting——Hệ thống phát hiện trạng thái cảm xúc hiện tại của ký chủ bất thường. Có muốn mở dịch vụ xoa dịu cảm xúc không?]
 
-“Xoa dịu cái gì. Tôi rất ổn, ngươi bớt xen vào chuyện bao đồng đi.”
+“Xoa dịu cái gì. Ta rất ổn, ngươi bớt xen vào chuyện bao đồng đi.”
 
 [Vâng thưa ký chủ. Hệ thống chỉ nhắc nhở, Lâm Huyền Độ đang di chuyển về phía quán trọ, dự kiến sẽ tới nơi trong vòng một tuần hương.]
 
 Ân Vân Thương không đáp lời, chỉ cầm đôi đũa lên lại, gắp thêm một đũa củ cải muối bỏ vào miệng.
 
-Anh chỉ cảm thấy miếng củ cải trong miệng vị mặn càng nồng hơn, thậm chí hơi đắng chát, nhưng anh vẫn cứ nhai như thế, hai má hơi phồng lên, nhai từng chút một, cũng chẳng nhổ ra.
+Y chỉ cảm thấy miếng củ cải trong miệng vị mặn càng nồng hơn, thậm chí hơi đắng chát, nhưng y vẫn cứ nhai như thế, hai má hơi phồng lên, nhai từng chút một, cũng chẳng nhổ ra.

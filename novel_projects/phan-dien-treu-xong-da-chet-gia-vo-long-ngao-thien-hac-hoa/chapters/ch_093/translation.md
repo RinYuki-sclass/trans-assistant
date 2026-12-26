@@ -10,11 +10,11 @@ Vừa rồi áp chế hư ảnh giao long, bị tiếng rồng ngâm kia phản 
 
 Lực đạo không lớn, nhưng vừa khéo cho nàng một điểm tựa để mượn lực. Vừa không khiến nàng kiệt sức thất thố, cũng chẳng khiến kẻ khác cảm thấy nàng đang phải nương tựa vào ai.
 
-Mạc Vãn Nghiêu hiểu ý anh, vỗ nhẹ mu bàn tay anh ra hiệu bản thân không sao.
+Mạc Vãn Nghiêu hiểu ý y, vỗ nhẹ mu bàn tay y ra hiệu bản thân không sao.
 
 Ân Vân Thương trong lòng hơi yên tâm, nhưng cũng không vội buông tay, chỉ đỡ cánh tay nàng chậm rãi bước lên bậc thềm đại điện.
 
-Anh biết, những chuyện tiếp theo đây chẳng còn là việc bản thân cần phải bận tâm nữa.
+Y biết, những chuyện tiếp theo đây chẳng còn là việc bản thân cần phải bận tâm nữa.
 
 ……
 
@@ -168,21 +168,21 @@ Bởi vì mẫu phi chết quá dễ dàng. Việc trích máu quanh năm khiế
 
 Ngày hôm sau vừa khéo là dịp Ân Vân Thương tới trừ giao, Tiên đế mở yến tiệc, tiện thể cho nàng cũng được dự phần thơm lây.
 
-Tiên đế tự tay rót rượu mời anh, Ân Vân Thương ngay cả liếc cũng chẳng buồn liếc một cái, trước lời tâng bốc nịnh hót của cả triều đình vẫn thản nhiên đón nhận.
+Tiên đế tự tay rót rượu mời y, Ân Vân Thương ngay cả liếc cũng chẳng buồn liếc một cái, trước lời tâng bốc nịnh hót của cả triều đình vẫn thản nhiên đón nhận.
 
 Thuở ấy nàng ngồi ở bên dưới, ngồi nơi hàng ghế cuối cùng, từ đằng xa ngắm nhìn vị tiên nhân kia.
 
-Chẳng hiểu vì sao, nàng cứ cảm thấy anh nhất định biết, biết rõ tất cả mọi chuyện này rốt cuộc là vì lẽ gì.
+Chẳng hiểu vì sao, nàng cứ cảm thấy y nhất định biết, biết rõ tất cả mọi chuyện này rốt cuộc là vì lẽ gì.
 
-Sau này Mạc Vãn Nghiêu nghĩ đủ mọi cách, mượn cớ dẫn đường cho nội thị, nhân lúc anh rời tiệc ra ngự hoa viên giải rượu mà chặn đường Ân Vân Thương.
+Sau này Mạc Vãn Nghiêu nghĩ đủ mọi cách, mượn cớ dẫn đường cho nội thị, nhân lúc y rời tiệc ra ngự hoa viên giải rượu mà chặn đường Ân Vân Thương.
 
-Ân Vân Thương có lẽ chẳng nhớ nổi, đêm hôm ấy từng có một nàng công chúa gầy yếu thất sủng lách ra từ góc tối, ngửa mặt hỏi anh: “Trên đời này thật sự có thần Phật sao?”
+Ân Vân Thương có lẽ chẳng nhớ nổi, đêm hôm ấy từng có một nàng công chúa gầy yếu thất sủng lách ra từ góc tối, ngửa mặt hỏi y: “Trên đời này thật sự có thần Phật sao?”
 
-Lúc ấy anh bị mời rượu đến phát phiền, tâm trạng chẳng lấy gì làm tốt, cũng không kiên nhẫn ứng phó với trẻ con, nhưng anh vẫn dừng bước suy nghĩ đôi chút rồi đáp lời nàng.
+Lúc ấy y bị mời rượu đến phát phiền, tâm trạng chẳng lấy gì làm tốt, cũng không kiên nhẫn ứng phó với trẻ con, nhưng y vẫn dừng bước suy nghĩ đôi chút rồi đáp lời nàng.
 
 “Tin thì có, không tin thì không.”
 
-Anh nói nhẹ bẫng như mây khói.
+Y nói nhẹ bẫng như mây khói.
 
 “Ngươi có bằng lòng tin rằng trời xanh có ý định sẵn hay không, tùy thuộc vào việc ngươi có muốn nắm giữ vận mệnh của chính mình hay không.”
 

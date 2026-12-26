@@ -94,7 +94,7 @@ Thời tiết thuận lợi, đoàn người Lâm Huyền Độ lên đường c
 
 Để giữ lời hứa mời Giang Phùng Chu uống rượu, Lâm Huyền Độ đang định tìm một tửu quán tươm tất, kết quả vừa đi chưa được mấy bước liền đụng mặt ngay một vị tu sĩ trung niên.
 
-Người kia dung mạo sầu khổ, hai má hóp lại, dưới mắt hằn một quầng thâm đen như thể đã thức trắng liền mấy đêm chưa chợp mắt. Thấy Lâm Huyền Độ, mắt gã sáng rực lên, bước nhanh tới đón, chắp tay vái rạp: “Lâm Tiên tôn! Cuối cùng cũng gặp được ngài! Ngài nhất định phải cứu lấy chúng tôi!”
+Người kia dung mạo sầu khổ, hai má hóp lại, dưới mắt hằn một quầng thâm đen như thể đã thức trắng liền mấy đêm chưa chợp mắt. Thấy Lâm Huyền Độ, mắt gã sáng rực lên, bước nhanh tới đón, chắp tay vái rạp: “Lâm Tiên tôn! Cuối cùng cũng gặp được ngài! Ngài nhất định phải cứu lấy chúng ta!”
 
 Giang Phùng Chu tránh sang bên nửa bước, đẩy Lâm Huyền Độ lên phía trước, tự mình bày ra tư thế đứng xem kịch vui.
 

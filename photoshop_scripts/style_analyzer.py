@@ -115,7 +115,7 @@ def _analyze_rings_for_glow(raw_np, mask_all, bg_med):
     d = mask_all.astype(np.uint8)
     ring_rgbs = []
     ring_des = []
-    for _ in range(1, 10):
+    for _ in range(1, 28):
         d_next = cv2.dilate(d, kernel)
         ring = (d_next > 0) & (d == 0)
         if ring.sum() > 15:
@@ -129,8 +129,8 @@ def _analyze_rings_for_glow(raw_np, mask_all, bg_med):
 
     # Bỏ qua ring_des[0] (1px anti-aliasing sát mép chữ/viền) để tránh gắn nhầm Outer Glow lên chữ trơn
     peak_de = max(ring_des[1:4])
-    tail_de = ring_des[-1]
-    if peak_de > 38.0 and ring_des[2] > 24.0 and tail_de < peak_de * 0.80:
+    tail_de = ring_des[min(8, len(ring_des) - 1)]
+    if peak_de > 30.0 and ring_des[2] > 24.0 and tail_de < peak_de * 0.80:
         sample_idx = 1 if len(ring_rgbs) > 1 else 0
         c_sample = ring_rgbs[sample_idx]
         alpha = 0.65
@@ -140,19 +140,25 @@ def _analyze_rings_for_glow(raw_np, mask_all, bg_med):
         else:
             glow_hex = to_hex(c_unblend)
 
-        glow_radius = 6.0
+        glow_lum = float(0.299 * c_unblend[0] + 0.587 * c_unblend[1] + 0.114 * c_unblend[2])
+        bg_lum_local = float(0.299 * bg_med[0] + 0.587 * bg_med[1] + 0.114 * bg_med[2])
+        glow_blend = "multiply" if (glow_lum < bg_lum_local - 15) else "normal"
+
+        # Đo bán kính thực tế bên ngoài chữ/viền nơi độ tương phản giảm dưới 45% đỉnh (không còn bị cắt ở 9px/12px)
+        glow_radius = float(len(ring_des))
         for i in range(1, len(ring_des)):
             if ring_des[i] < peak_de * 0.45:
                 glow_radius = float(i + 2)
                 break
-        glow_size = max(4.0, min(12.0, glow_radius))
+        glow_size = max(6.0, min(28.0, glow_radius))
         opacity = min(90, max(50, int(45 + peak_de * 0.35)))
         return {
             "enabled": True,
             "color_hex": glow_hex,
             "size_px": glow_size,
             "opacity_percent": opacity,
-            "choke_percent": 15
+            "choke_percent": 15,
+            "blend_mode": glow_blend
         }
     return {"enabled": False, "color_hex": "#FFFFFF", "size_px": 5.0, "opacity_percent": 60}
 
@@ -439,10 +445,25 @@ def analyze_with_local_cv(image_path):
         ratio_enc = enclosed.sum() / max(1, stroke_near.sum())
         enc_med = np.median(raw_np[enclosed], axis=0)
         enc_lum = float(0.299 * enc_med[0] + 0.587 * enc_med[1] + 0.114 * enc_med[2])
-        str_med = np.median(raw_np[stroke_near], axis=0) if stroke_near.any() else np.array([255, 255, 255])
+        stroke_inner = white_stroke & (cv2.dilate(enclosed.astype(np.uint8), np.ones((5, 5), np.uint8)) > 0)
+        str_sample = stroke_inner if stroke_inner.sum() >= 30 else stroke_near
+        str_med = np.median(raw_np[str_sample], axis=0) if str_sample.any() else np.array([255, 255, 255])
         str_sat = float(np.max(str_med) - np.min(str_med))
+        str_min_ch = float(np.min(str_med))
+        de_str_bg = delta_e_simple(str_med, bg_med)
 
-        if ratio_enc >= 0.28 and enc_lum < 175 and str_sat < 40 and delta_e_simple(enc_med, bg_med) > 22 and delta_e_simple(str_med, bg_med) > 22:
+        # Cho phép str_sat tới < 60 nếu viền trắng rất sáng (min_ch > 185) và tách biệt rõ với nền màu (de_str_bg > 40)
+        # (tránh trượt khi viền trắng bán trong suốt / anti-aliasing trên nền bong bóng màu pastel như xanh ngọc).
+        str_sat_ok = (str_sat < 40) or (str_sat < 60 and str_min_ch > 185 and de_str_bg > 40)
+
+        # Tránh nhầm ruột chữ trắng dày (có viền tối hoặc không viền) thành "viền trắng":
+        # Viền trắng thực tế luôn mỏng (erode 5x5 tiêu biến phần lớn) và tập trung sát vùng lõi bị bao.
+        ws_sum = max(1, int(white_stroke.sum()))
+        ws_near_ratio = stroke_near.sum() / ws_sum
+        ws_e5 = (cv2.erode(white_stroke.astype(np.uint8), np.ones((5, 5), np.uint8)) > 0).sum() / ws_sum
+        is_thin_white_shell = (ws_near_ratio >= 0.25) and (ws_e5 < 0.40)
+
+        if is_thin_white_shell and ratio_enc >= 0.28 and enc_lum < 175 and str_sat_ok and delta_e_simple(enc_med, bg_med) > 22 and de_str_bg > 22:
             enc_d1 = cv2.dilate(enclosed.astype(np.uint8), np.ones((3, 3), np.uint8)) > 0
             perim = (enc_d1 & ~enclosed).sum()
             thick = max(2.0, min(5.5, round(stroke_near.sum() / max(1, perim) * 1.2, 1)))
@@ -503,7 +524,8 @@ def analyze_with_local_cv(image_path):
     inner[pad_in:-pad_in, pad_in:-pad_in] = True
     de_bg = np.sqrt(np.sum((raw_np.astype(float) - bg_med[None, None, :])**2, axis=2))
 
-    cand_white = (np.min(raw_np, axis=2) > 175) & (raw_sat < 65) & (de_bg > 45) & inner & (bg_lum < 165)
+    bg_sat = float(np.max(bg_med) - np.min(bg_med))
+    cand_white = (np.min(raw_np, axis=2) > 175) & (raw_sat < 65) & (de_bg > 45) & inner & ((bg_lum < 165) | (bg_sat >= 45))
     cand_black = (raw_lum < 60) & (raw_sat < 45) & (de_bg > 45) & inner & (bg_lum > 105)
     cand_bright_core = (raw_lum > 175) & (de_bg > 60) & inner & (bg_lum < 115)
     cand_color = (de_bg > 50) & (raw_sat > 75) & inner
@@ -586,7 +608,7 @@ def analyze_with_local_cv(image_path):
     fg_mask = delta > np.percentile(delta, 85)
     if fg_mask.sum() > 30:
         fg_rgb = np.median(smooth[fg_mask], axis=0).astype(int)
-        if bg_lum_corners > 150 and np.mean(fg_rgb) > 150:
+        if bg_sat_corners < 35 and bg_lum_corners > 150 and np.mean(fg_rgb) > 150:
             fg_rgb = np.array([0, 0, 0])
         result["fill"] = {
             "is_gradient": False,
@@ -707,6 +729,11 @@ Output ONLY valid JSON:
                 ai_data["outer_glow"]["enabled"] = True
                 ai_data["outer_glow"]["color_hex"] = cv_result["outer_glow"]["color_hex"]
                 ai_data["outer_glow"]["size_px"] = cv_result["outer_glow"]["size_px"]
+                ai_data["outer_glow"]["opacity_percent"] = cv_result["outer_glow"].get("opacity_percent", 75)
+                if "choke_percent" in cv_result["outer_glow"]:
+                    ai_data["outer_glow"]["choke_percent"] = cv_result["outer_glow"]["choke_percent"]
+                if "blend_mode" in cv_result["outer_glow"]:
+                    ai_data["outer_glow"]["blend_mode"] = cv_result["outer_glow"]["blend_mode"]
             else:
                 ai_data["outer_glow"]["enabled"] = False
                 

@@ -164,7 +164,7 @@ Rồi hắn lao thẳng lên.
 
 Thanh Hư Phong.
 
-Ân Vân Thương đang ngồi trong chính điện nghe Chu trưởng lão càm ràm chuyện bí cảnh Kiếm Trủng. Anh ngồi ở ghế khách, tư thế đoan chính, đôi mắt vàng kim hơi cụp xuống, trông như đang chăm chú lắng nghe nhưng thực chất trong đầu lại đang nghĩ tối nay bảo Lâm Huyền Độ nấu món gì.
+Ân Vân Thương đang ngồi trong chính điện nghe Chu trưởng lão càm ràm chuyện bí cảnh Kiếm Trủng. Y ngồi ở ghế khách, tư thế đoan chính, đôi mắt vàng kim hơi cụp xuống, trông như đang chăm chú lắng nghe nhưng thực chất trong đầu lại đang nghĩ tối nay bảo Lâm Huyền Độ nấu món gì.
 
 Cá Ngọc Linh đã ăn qua. Măng Nguyệt Hoa cũng từng nấu. Bánh linh quế hoa lần trước Lâm Huyền Độ mới cải tiến công thức mới……
 
@@ -180,27 +180,27 @@ Chu trưởng lão vẫn đang nói tiếp: “Vân Thương à, đợt tuyển 
 
 “Trưởng lão.” Ân Vân Thương đứng dậy, giọng vẫn vững vàng nhưng tốc độ nói nhanh hơn bình thường vài phần, “Đệ tử chợt nhớ trên đỉnh núi còn có việc gấp, xin phép cáo lui trước.”
 
-Anh không đợi Chu trưởng lão trả lời, xoay người bỏ đi ngay.
+Y không đợi Chu trưởng lão trả lời, xoay người bỏ đi ngay.
 
-Chu trưởng lão nhìn bóng lưng anh, vuốt râu lẩm bẩm: “Thằng nhỏ này, hôm nay sao lại hấp tấp thế không biết.”
+Chu trưởng lão nhìn bóng lưng y, vuốt râu lẩm bẩm: “Thằng nhỏ này, hôm nay sao lại hấp tấp thế không biết.”
 
-Ân Vân Thương bước ra khỏi chính điện, bước chân càng lúc càng nhanh, sau cùng gần như chạy băng băng. Nhưng anh chạy được mấy bước liền khựng lại—— anh không thể đích thân tới đó.
+Ân Vân Thương bước ra khỏi chính điện, bước chân càng lúc càng nhanh, sau cùng gần như chạy băng băng. Nhưng y chạy được mấy bước liền khựng lại—— y không thể đích thân tới đó.
 
-Chu trưởng lão đang nhìn theo phía sau, các trưởng lão Chính Sự Đường đều ở ngay gần đây, nếu anh ngự kiếm bay về phía hậu sơn, lập tức sẽ có người bám theo.
+Chu trưởng lão đang nhìn theo phía sau, các trưởng lão Chính Sự Đường đều ở ngay gần đây, nếu y ngự kiếm bay về phía hậu sơn, lập tức sẽ có người bám theo.
 
-Một đại sư huynh Kim Đan kỳ, vô duyên vô cớ bay tới hậu sơn chắc chắn sẽ gây nghi ngờ. Nếu anh tự mình đi, chẳng những có khả năng không kịp cứu Lâm Huyền Độ, mà còn khiến chuyện này bị làm lớn lên, ầm ĩ tới tận Chính Sự Đường và trước mặt chưởng môn.
+Một đại sư huynh Kim Đan kỳ, vô duyên vô cớ bay tới hậu sơn chắc chắn sẽ gây nghi ngờ. Nếu y tự mình đi, chẳng những có khả năng không kịp cứu Lâm Huyền Độ, mà còn khiến chuyện này bị làm lớn lên, ầm ĩ tới tận Chính Sự Đường và trước mặt chưởng môn.
 
 Đến lúc đó, quan hệ giữa hai người chẳng chịu nổi sự soi xét đâu.
 
-Vị hôn thê trên danh nghĩa của anh dù sao vẫn là Liễu Thanh Âm.
+Vị hôn thê trên danh nghĩa của y dù sao vẫn là Liễu Thanh Âm.
 
-Tông môn không dám làm gì anh, nhưng còn Lâm Huyền Độ thì sao? Những ngày tháng của hắn trong tông môn cũng chẳng thể yên ổn tiếp tục. Rời khỏi nơi này, con đường tiên lộ của hắn chỉ càng thêm suy sụp.
+Tông môn không dám làm gì y, nhưng còn Lâm Huyền Độ thì sao? Những ngày tháng của hắn trong tông môn cũng chẳng thể yên ổn tiếp tục. Rời khỏi nơi này, con đường tiên lộ của hắn chỉ càng thêm suy sụp.
 
-Những chuyện Lâm Huyền Độ đã tính toán bấy lâu nay, không thể vì sự sơ suất của anh mà tan thành mây khói trong chốc lát.
+Những chuyện Lâm Huyền Độ đã tính toán bấy lâu nay, không thể vì sự sơ suất của y mà tan thành mây khói trong chốc lát.
 
 Ân Vân Thương nghiến chặt hàm răng.
 
-Anh đứng giữa sân, nhắm mắt lại rồi phóng thích thần thức ra ngoài. Anh có thể cảm nhận được dao động linh lực của Lâm Huyền Độ trong hậu sơn—— yếu ớt, hỗn loạn, đang chập chờn dữ dội.
+Y đứng giữa sân, nhắm mắt lại rồi phóng thích thần thức ra ngoài. Y có thể cảm nhận được dao động linh lực của Lâm Huyền Độ trong hậu sơn—— yếu ớt, hỗn loạn, đang chập chờn dữ dội.
 
 Hắn vẫn còn sống. Nhưng không cầm cự được bao lâu.
 
@@ -208,7 +208,7 @@ Hắn vẫn còn sống. Nhưng không cầm cự được bao lâu.
 
 Ân Vân Thương mở mắt, đôi đồng tử màu vàng kim giữa ánh chiều tà trông lạnh lẽo đến lạ.
 
-Anh vươn tay, kiếm Vô Ngung từ trong phòng bay vút ra, lơ lửng ngay trước mặt anh. Thân kiếm trắng muốt tựa sương tuyết, ngân lên tiếng rung trầm thấp.
+Y vươn tay, kiếm Vô Ngung từ trong phòng bay vút ra, lơ lửng ngay trước mặt y. Thân kiếm trắng muốt tựa sương tuyết, ngân lên tiếng rung trầm thấp.
 
 “Đi.” Ân Vân Thương ra lệnh, giọng rất trầm, “Tìm thấy hắn.”
 
@@ -216,11 +216,11 @@ Vô Ngung phát ra một tiếng ngân dài thanh thoát, hóa thành vệt sán
 
 Ân Vân Thương đứng nguyên tại chỗ, dõi theo vệt sáng kia biến mất nơi chân trời, các ngón tay vô thức nắm chặt lấy cổ tay áo.
 
-“Hệ thống.” Anh gọi.
+“Hệ thống.” Y gọi.
 
 [Có.]
 
-“Nếu hắn chết,” Giọng Ân Vân Thương rất nhạt, nhạt như đang nói tới lịch trình thường nhật hôm nay, “ngươi báo trước cho tôi một tiếng.”
+“Nếu hắn chết,” Giọng Ân Vân Thương rất nhạt, nhạt như đang nói tới lịch trình thường nhật hôm nay, “ngươi báo trước cho ta một tiếng.”
 
 […… Ký chủ, rõ ràng ngài đang rất lo lắng——]
 
@@ -230,4 +230,4 @@ Vô Ngung phát ra một tiếng ngân dài thanh thoát, hóa thành vệt sán
 
 Ân Vân Thương không nói thêm lời nào.
 
-Bước chân anh rất nhanh, tựa như đang vội vã lên đường, lại tựa như đang trốn tránh điều gì.
+Bước chân y rất nhanh, tựa như đang vội vã lên đường, lại tựa như đang trốn tránh điều gì.

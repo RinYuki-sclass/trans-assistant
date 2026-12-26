@@ -22,7 +22,7 @@ Lúc này cách ngày đại hôn cũng chẳng quá một tuần, ngày đại 
 
 Ân Vân Thương chậm rãi bước từ phía sau tới, tỳ cằm lên vai hắn, rũ mắt đọc hết bức thư này, cũng nhịn không được cau mày.
 
-“Ngươi định tính sao?” Anh nói, “Chuyến này rủi ro tuyệt đối không nhỏ, hay là ngươi đừng đi nữa…”
+“Ngươi định tính sao?” Y nói, “Chuyến này rủi ro tuyệt đối không nhỏ, hay là ngươi đừng đi nữa…”
 
 Lâm Huyền Độ lắc đầu.
 
@@ -58,7 +58,7 @@ Hắn không để Ân Vân Thương tiễn, đại khái vì trong lòng sốt 
 
 Ân Vân Thương đứng trong sân, ngẩng đầu nhìn theo hướng ánh kiếm kia biến mất, bỗng nhiên cảm thấy nơi cuống họng nghẹn ứ khó chịu.
 
-Anh giơ tay ấn lên vị trí trái tim, nơi đó có dấu ấn của khế ước Thần Hồn, rõ ràng đang báo cho anh biết sự bình an của Lâm Huyền Độ, thế nhưng vẫn khiến anh bất an một cách khó hiểu.
+Y giơ tay ấn lên vị trí trái tim, nơi đó có dấu ấn của khế ước Thần Hồn, rõ ràng đang báo cho y biết sự bình an của Lâm Huyền Độ, thế nhưng vẫn khiến y bất an một cách khó hiểu.
 
 Ân Vân Thương cau mày, chẳng hiểu cảm giác tim đập loạn nhịp này từ đâu mà tới.
 
@@ -66,13 +66,13 @@ Lâm Huyền Độ đương nhiên sẽ chẳng có việc gì, sẽ sống sót
 
 Thế nhưng cảm giác bức bối đó thế nào cũng chẳng đè xuống nổi.
 
-Anh quay vào trong nhà, lấy Vô Ngu từ trong hộp ra, đặt lên đầu gối, từng nhịp từng nhịp lau chùi thân kiếm.
+Y quay vào trong nhà, lấy Vô Ngu từ trong hộp ra, đặt lên đầu gối, từng nhịp từng nhịp lau chùi thân kiếm.
 
-Mặt kiếm trắng bạc phản chiếu khuôn mặt anh, nét nóng nảy bồn chồn giữa hàng mày bị chính anh cưỡng ép vuốt phẳng.
+Mặt kiếm trắng bạc phản chiếu khuôn mặt y, nét nóng nảy bồn chồn giữa hàng mày bị chính y cưỡng ép vuốt phẳng.
 
 “Hệ thống.”
 
-Anh lâu lắm rồi mới mở miệng đánh thức Hệ thống. Bởi dạo gần đây chuyện dây dưa giữa anh và Lâm Huyền Độ quá nhiều, nếu để Hệ thống nhìn thấy thì thật ngại chết đi được. Cho nên gần đây luôn để đối phương ở trạng thái ngủ đông, chưa từng đánh thức.
+Y lâu lắm rồi mới mở miệng đánh thức Hệ thống. Bởi dạo gần đây chuyện dây dưa giữa y và Lâm Huyền Độ quá nhiều, nếu để Hệ thống nhìn thấy thì thật ngại chết đi được. Cho nên gần đây luôn để đối phương ở trạng thái ngủ đông, chưa từng đánh thức.
 
 Hôm nay là lần đầu tiên kể từ dạo ấy đến giờ.
 
@@ -88,15 +88,15 @@ Vậy tức là chẳng thể có bất kỳ cảnh báo nguy hiểm nào.
 
 Ngón tay Ân Vân Thương khựng lại trên thân kiếm Vô Ngu.
 
-Anh cúi đầu nhìn đôi mắt mình phản chiếu trên mặt kiếm, đồng tử vàng lưu ly dưới ánh mặt trời sáng đến chói mắt.
+Y cúi đầu nhìn đôi mắt mình phản chiếu trên mặt kiếm, đồng tử vàng lưu ly dưới ánh mặt trời sáng đến chói mắt.
 
-Anh không biết Lâm Huyền Độ sẽ gặp phải chuyện gì ở Tiên Minh, cũng chẳng biết đằng sau tất cả những vòng vo uẩn khúc này rốt cuộc còn cất giấu bao nhiêu thứ.
+Y không biết Lâm Huyền Độ sẽ gặp phải chuyện gì ở Tiên Minh, cũng chẳng biết đằng sau tất cả những vòng vo uẩn khúc này rốt cuộc còn cất giấu bao nhiêu thứ.
 
-Anh chỉ biết, năm ngày, anh đợi tối đa năm ngày.
+Y chỉ biết, năm ngày, y đợi tối đa năm ngày.
 
-Sau năm ngày, mặc kệ Tiên Minh hay thế gia gì, anh đều phải đi tìm người về. Dẫu cho ngoài thanh Vô Ngu ra anh chẳng còn chỗ dựa nào khác, anh cũng sẽ đi.
+Sau năm ngày, mặc kệ Tiên Minh hay thế gia gì, y đều phải đi tìm người về. Dẫu cho ngoài thanh Vô Ngu ra y chẳng còn chỗ dựa nào khác, y cũng sẽ đi.
 
-Vô Ngu trên đầu gối anh phát ra một tiếng ngân khe khẽ, tựa như đang đáp lời.
+Vô Ngu trên đầu gối y phát ra một tiếng ngân khe khẽ, tựa như đang đáp lời.
 
 Lúc Lâm Huyền Độ đến tổng đàn Tiên Minh, trời vừa hửng sáng.
 

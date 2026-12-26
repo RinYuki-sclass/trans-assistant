@@ -104,7 +104,7 @@ Nàng chưa hẳn không biết mối quan hệ giữa hai người này rốt c
 
 Ân Vân Thương mấy năm nay nửa câu cũng chẳng nhắc tới Lâm Huyền Độ, hẳn là cũng chẳng muốn gặp hắn.
 
-Là bạn bè, nàng phải giúp anh che giấu một chút.
+Là bạn bè, nàng phải giúp y che giấu một chút.
 
 Thế là nàng gượng nở nụ cười, mở lời đầy tự nhiên: “Đó là thầy Vân, cố hữu của ta, đưa con gái tới tái khám. Con gái thầy ấy bẩm sinh kinh mạch bị tổn thương, điều dưỡng ở chỗ ta hai năm nay, giờ đã khỏi bảy tám phần.”
 
@@ -112,13 +112,13 @@ Lâm Huyền Độ không đáp lời. Hắn đứng trước cửa y quán, nh�
 
 Cách lớp mặt nạ, Lâm Huyền Độ cảm nhận được một ánh nhìn dừng trên người mình thoáng chốc, rồi dời đi như không có chuyện gì.
 
-Hứa Phục Linh đang hơi nhíu mày, khẽ lắc đầu với anh, ra hiệu đừng lại gần.
+Hứa Phục Linh đang hơi nhíu mày, khẽ lắc đầu với y, ra hiệu đừng lại gần.
 
 Nào ngờ Ân Vân Thương cứ như chẳng nhìn thấy, sải bước đi thẳng về phía này.
 
 Đây rốt cuộc là có ý gì?
 
-“Thầy Vân.” Hứa Phục Linh nén vẻ khó hiểu trên mặt xuống, mỉm cười, lại nháy mắt ra hiệu anh đi được thì mau đi đi, “Hôm nay thầy tới thật đúng lúc, vừa nãy ta còn đang bảo mới thu được lô linh dược, thầy có muốn lấy vài cây về ngâm tắm cho Niệm Niệm không? Có ích cho việc hồi phục kinh mạch lắm.”
+“Thầy Vân.” Hứa Phục Linh nén vẻ khó hiểu trên mặt xuống, mỉm cười, lại nháy mắt ra hiệu y đi được thì mau đi đi, “Hôm nay thầy tới thật đúng lúc, vừa nãy ta còn đang bảo mới thu được lô linh dược, thầy có muốn lấy vài cây về ngâm tắm cho Niệm Niệm không? Có ích cho việc hồi phục kinh mạch lắm.”
 
 Ân Vân Thương dừng chân cách Lâm Huyền Độ vài bước, khẽ gật đầu với Hứa Phục Linh coi như chào hỏi, đồng thời tỏ ý mình hiểu tâm ý của nàng.
 
@@ -130,7 +130,7 @@ Nào ngờ Ân Vân Thương cứ như chẳng nhìn thấy, sải bước đi t
 
 Thôi kệ, thuyền đến đầu cầu ắt tự thẳng.
 
-Đang lúc nói chuyện, cục bột nhỏ kia nhảy nhót chạy tới, ôm lấy chân Ân Vân Thương, ngửa đầu nhìn anh, rồi rụt rè liếc Lâm Huyền Độ một cái, đoạn nhanh chóng rụt đầu ra sau chân anh.
+Đang lúc nói chuyện, cục bột nhỏ kia nhảy nhót chạy tới, ôm lấy chân Ân Vân Thương, ngửa đầu nhìn y, rồi rụt rè liếc Lâm Huyền Độ một cái, đoạn nhanh chóng rụt đầu ra sau chân y.
 
 Lâm Huyền Độ không nhịn được cúi đầu nhìn cô bé.
 
@@ -170,11 +170,11 @@ Lâm Huyền Độ nhìn chằm chằm vào mắt Ân Vân Thương, dường nh
 
 Ân Vân Thương thấy hắn truy hỏi không buông, trong lòng bực bội khó tả, bèn không chút khách khí đáp: “Con gái ta hơn ba tuổi rồi, ngài nói xem?”
 
-Lâm Huyền Độ bị nghẹn họng một chút, cũng chẳng giận, tiếp tục thong thả hỏi anh.
+Lâm Huyền Độ bị nghẹn họng một chút, cũng chẳng giận, tiếp tục thong thả hỏi y.
 
 “Vậy tôn phu nhân——”
 
-“Qua đời rồi.” Giọng anh nhẹ bẫng như mây khói, “Chính thê của ta mất sớm, con lại hay đau ốm, ta đưa con bé đi cầu y tìm tới tận chỗ Hứa đại phu đây, để tiện chữa trị nên định cư lại luôn.”
+“Qua đời rồi.” Giọng y nhẹ bẫng như mây khói, “Chính thê của ta mất sớm, con lại hay đau ốm, ta đưa con bé đi cầu y tìm tới tận chỗ Hứa đại phu đây, để tiện chữa trị nên định cư lại luôn.”
 
 “Ngài một mình nuôi con, hẳn là vất vả lắm nhỉ.”
 
@@ -192,9 +192,9 @@ Ngón cái giữ sau tai, bốn ngón còn lại khẽ khum lấy đỉnh đầu
 
 Hắn theo bản năng muốn nhìn kỹ người nọ thêm một lần.
 
-Nhưng Ân Vân Thương đã xoay người đi, đón lấy gói thuốc Hứa Phục Linh đưa tới, cúi đầu dặn dò con gái câu gì đó, cô bé ngoan ngoãn túm lấy vạt áo anh, hai cha con bước ra ngoài cửa.
+Nhưng Ân Vân Thương đã xoay người đi, đón lấy gói thuốc Hứa Phục Linh đưa tới, cúi đầu dặn dò con gái câu gì đó, cô bé ngoan ngoãn túm lấy vạt áo y, hai cha con bước ra ngoài cửa.
 
-“Thầy Vân.” Lâm Huyền Độ cất tiếng phía sau anh.
+“Thầy Vân.” Lâm Huyền Độ cất tiếng phía sau y.
 
 Ân Vân Thương dừng bước.
 
@@ -204,7 +204,7 @@ Nhưng Ân Vân Thương đã xoay người đi, đón lấy gói thuốc Hứa 
 
 Ân Vân Thương đến đầu cũng chẳng ngoái lại, giọng điệu bình thản: “Ta xuất thân thợ bạc bình thường, chẳng có nửa phần tiên duyên. Ngài nhận nhầm người rồi.”
 
-Nói đoạn anh liền dắt con gái bước đi, nhịp chân không nhanh không chậm, khuất dạng nơi góc phố.
+Nói đoạn y liền dắt con gái bước đi, nhịp chân không nhanh không chậm, khuất dạng nơi góc phố.
 
 Lâm Huyền Độ đứng yên tại chỗ, dõi theo bóng lưng kia ngày một xa dần, cuối cùng biến mất hẳn.
 

@@ -16,7 +16,7 @@ Hắn gục trên bàn gương, vòng eo dưới bàn tay Ân Vân Thương căn
 
 Lâm Huyền Độ hơi liếc mắt liền trông thấy hình ảnh phản chiếu trong gương, chính là Ân Vân Thương phía sau lưng mình.
 
-Trang phục lộng lẫy cùng đường nét mày mắt đẹp đến quá mức ấy khiến anh dưới ánh đèn nến chập chờn trông yêu diễm đến kinh tâm động phách, rõ ràng nốt chu sa giữa trán vốn khiến người trang điểm mang thêm vài phần khí chất thanh tao thoát tục, thế nhưng rơi nơi mi tâm anh lại vô cớ sinh ra nét mập mờ như u hồn nửa đêm đi đòi mạng tình lang.
+Trang phục lộng lẫy cùng đường nét mày mắt đẹp đến quá mức ấy khiến y dưới ánh đèn nến chập chờn trông yêu diễm đến kinh tâm động phách, rõ ràng nốt chu sa giữa trán vốn khiến người trang điểm mang thêm vài phần khí chất thanh tao thoát tục, thế nhưng rơi nơi mi tâm y lại vô cớ sinh ra nét mập mờ như u hồn nửa đêm đi đòi mạng tình lang.
 
 Bóng đẹp u hồn, sắc đỏ diễm lệ, nét mông lung mang hơi hướng quỷ mị.
 
@@ -40,7 +40,7 @@ Mọi vẻ điềm tĩnh thong dong bên ngoài đều vỡ tan tành, chỉ cò
 
 Nhưng Ân Vân Thương vẫn chưa dừng tay.
 
-Anh cúi rạp xuống, giọng nói thấp đến mức chỉ hai người nghe thấy: “Còn nữa? Nghĩ lại xem.”
+Y cúi rạp xuống, giọng nói thấp đến mức chỉ hai người nghe thấy: “Còn nữa? Nghĩ lại xem.”
 
 Mấy ngón tay Lâm Huyền Độ bấu chặt lấy mép bàn gương, siết đến đốt ngón tay trắng bệch.
 
@@ -52,7 +52,7 @@ Sau đó bờ vai hắn bắt đầu run lên.
 
 Đáng thương thật. Đáng yêu thật.
 
-Anh không nhịn được cúi xuống hôn nhẹ lên nốt ruồi nhỏ nơi đuôi mắt Lâm Huyền Độ, lại hỏi: “Nói lại lần nữa, ta là ai?”
+Y không nhịn được cúi xuống hôn nhẹ lên nốt ruồi nhỏ nơi đuôi mắt Lâm Huyền Độ, lại hỏi: “Nói lại lần nữa, ta là ai?”
 
 Lần này Lâm Huyền Độ cuối cùng cũng đưa ra đáp án chính xác.
 
@@ -62,11 +62,11 @@ Trong giọng nói của Lâm Huyền Độ mang theo tiếng nức nở: “Đ�
 
 Ân Vân Thương khựng lại.
 
-Vừa nãy lòng hiếu thắng bị Lâm Huyền Độ chọc lên, anh chẳng nghĩ ngợi nhiều mà làm tới bến luôn. Vốn dĩ chỉ định tùy tiện tìm một cái cớ hành hạ người ta chút đỉnh, nào ngờ lại thực sự khiến hắn nhớ ra.
+Vừa nãy lòng hiếu thắng bị Lâm Huyền Độ chọc lên, y chẳng nghĩ ngợi nhiều mà làm tới bến luôn. Vốn dĩ chỉ định tùy tiện tìm một cái cớ hành hạ người ta chút đỉnh, nào ngờ lại thực sự khiến hắn nhớ ra.
 
 Vậy phải làm sao đây?
 
-Anh đang ngẫm nghĩ xem nên thu vén thế nào, chợt cảm nhận Lâm Huyền Độ xoay người lại, đầu ngón tay run rẩy câu lấy cổ anh, kéo xuống.
+Y đang ngẫm nghĩ xem nên thu vén thế nào, chợt cảm nhận Lâm Huyền Độ xoay người lại, đầu ngón tay run rẩy câu lấy cổ y, kéo xuống.
 
 Giây tiếp theo, hai người lại môi chạm môi quấn lấy nhau.
 
@@ -74,7 +74,7 @@ Giây tiếp theo, hai người lại môi chạm môi quấn lấy nhau.
 
 …Làm gì thế?! Sao nhớ ra rồi mà vẫn hôn?!
 
-Anh vội cúi đầu nhìn thẳng vào mắt Lâm Huyền Độ, phát hiện đúng là hàng thật nguyên bản không sai vào đâu.
+Y vội cúi đầu nhìn thẳng vào mắt Lâm Huyền Độ, phát hiện đúng là hàng thật nguyên bản không sai vào đâu.
 
 Lâm Huyền Độ chân chính đã trồi lên từ bên dưới lớp vỏ bọc huyễn cảnh, mang theo toàn bộ ký ức, toàn bộ thống khổ, toàn bộ những điều không thể nói thành lời, trở về lại trong thân xác này.
 
@@ -106,7 +106,7 @@ Lâm Huyền Độ lên tiếng, thanh âm vẫn còn đôi chút khàn đặc.
 
 “Chuyện vừa nãy, quên đi.” Giọng Ân Vân Thương cứng nhắc, “Ngươi bị huyễn cảnh nhốt chặt, ta đang giúp ngươi tỉnh lại. Chỉ có thế. Không có gì khác.”
 
-Lâm Huyền Độ nhìn nốt chu sa được điểm giữa trán anh cùng vành tai đỏ bừng, chợt khẽ cong khóe môi.
+Lâm Huyền Độ nhìn nốt chu sa được điểm giữa trán y cùng vành tai đỏ bừng, chợt khẽ cong khóe môi.
 
 Nụ cười rất nhạt, mang theo chút thấu hiểu ngầm trong lòng.
 
@@ -126,23 +126,23 @@ Lúc hai người từ trong kim quang rơi trở về hiện thực, tư thế 
 
 Ân Vân Thương tâm tư lơ đãng nên không để ý, vấp loạng choạng suýt ngã, một tay chống xuống đất, vô cùng chật vật.
 
-Bộ giá y mặc trong huyễn cảnh đã biến mất, đổi lại thành bộ cẩm bào màu nguyệt bạch trước khi anh bước vào Kiếm Trủng.
+Bộ giá y mặc trong huyễn cảnh đã biến mất, đổi lại thành bộ cẩm bào màu nguyệt bạch trước khi y bước vào Kiếm Trủng.
 
-Anh cúi đầu nhìn bản thân, xác nhận y quan chỉnh tề mới thở phào nhẹ nhõm.
+Y cúi đầu nhìn bản thân, xác nhận y quan chỉnh tề mới thở phào nhẹ nhõm.
 
-Sau đó anh nghiêng đầu liếc sang bên cạnh, thấy Lâm Huyền Độ vững vàng hơn anh nhiều, một gối chạm đất, tư thế tiêu sái.
+Sau đó y nghiêng đầu liếc sang bên cạnh, thấy Lâm Huyền Độ vững vàng hơn y nhiều, một gối chạm đất, tư thế tiêu sái.
 
 Ân Vân Thương còn chưa kịp mở miệng, bỗng cảm thấy trong đan điền có thứ gì đang cuộn trào.
 
-Anh thoáng sững người, nhắm mắt nội thị, phát hiện Kim Đan của mình lớn hơn hẳn một vòng so với trước lúc vào huyễn cảnh, sắc ánh càng thêm trong suốt thuần khiết, linh lực sung mãn cứ như vừa nuốt trọn một bình Tụ Linh đan thượng phẩm.
+Y thoáng sững người, nhắm mắt nội thị, phát hiện Kim Đan của mình lớn hơn hẳn một vòng so với trước lúc vào huyễn cảnh, sắc ánh càng thêm trong suốt thuần khiết, linh lực sung mãn cứ như vừa nuốt trọn một bình Tụ Linh đan thượng phẩm.
 
 Kim Đan trung kỳ.
 
 Ân Vân Thương mở bừng hai mắt, không dám tin mà dò xét lại lần nữa——không sai, là thật.
 
-Chẳng phải anh đang ở Kim Đan sơ kỳ sao, sao mới đi dạo một vòng trong huyễn cảnh ra đã đột phá?
+Chẳng phải y đang ở Kim Đan sơ kỳ sao, sao mới đi dạo một vòng trong huyễn cảnh ra đã đột phá?
 
-Anh quay sang nhìn Lâm Huyền Độ.
+Y quay sang nhìn Lâm Huyền Độ.
 
 Đối phương cũng vừa hay ngẩng đầu lên, ánh mắt hai người chạm nhau. Ân Vân Thương thấy nơi đáy mắt hắn ánh lên một tầng kim quang cực nhạt, dao động linh lực thâm hậu hơn trước hẳn một bậc——
 
@@ -150,15 +150,15 @@ Trúc Cơ hậu kỳ.
 
 Ân Vân Thương im lặng.
 
-Anh cúi đầu nhìn bàn tay mình, lại liếc nhìn vết răng lúc ẩn lúc hiện bên cổ Lâm Huyền Độ, trong đầu bỗng hiện lên đủ thứ hình ảnh hỗn loạn trong huyễn cảnh vừa qua.
+Y cúi đầu nhìn bàn tay mình, lại liếc nhìn vết răng lúc ẩn lúc hiện bên cổ Lâm Huyền Độ, trong đầu bỗng hiện lên đủ thứ hình ảnh hỗn loạn trong huyễn cảnh vừa qua.
 
-Vành tai anh nóng bừng lên tức thì.
+Vành tai y nóng bừng lên tức thì.
 
-Ân Vân Thương hạ giọng chất vấn trong lòng: “Hệ thống, ngươi ra đây cho tôi.”
+Ân Vân Thương hạ giọng chất vấn trong lòng: “Hệ thống, ngươi ra đây cho ta.”
 
 [Có mặt.]
 
-“Tôi thật sự mang thể chất lô đỉnh sao?”
+“Ta thật sự mang thể chất lô đỉnh sao?”
 
 [Hệ thống kiểm tra: Ký chủ là thiên giai kim linh căn, hoàn toàn không có bất kỳ liên hệ nào với lô đỉnh. Đột phá tu vi hiện tại của ký chủ thuộc về thăng tiến tự nhiên sau quá trình tích lũy tu luyện bình thường, không liên quan đến thể chất lô đỉnh.]
 
@@ -170,17 +170,17 @@ Vành tai anh nóng bừng lên tức thì.
 
 Biểu cảm trên mặt Ân Vân Thương cứng đờ.
 
-Bốn chữ “tâm ý tương thông” tựa như một cây kim, đâm không nặng không nhẹ vào tim anh, đâm đến mức anh vừa ngứa ngáy vừa bực bội.
+Bốn chữ “tâm ý tương thông” tựa như một cây kim, đâm không nặng không nhẹ vào tim y, đâm đến mức y vừa ngứa ngáy vừa bực bội.
 
-Anh há miệng định nói gì đó phản bác, song lại chẳng biết nên nói gì.
+Y há miệng định nói gì đó phản bác, song lại chẳng biết nên nói gì.
 
 Suy cho cùng tu vi đã tăng lên rành rành, linh lực Kim Đan trung kỳ luân chuyển trong đan điền rõ ràng rành mạch, chẳng thể chối cãi.
 
-Anh quyết định giả vờ như chưa nghe thấy gì.
+Y quyết định giả vờ như chưa nghe thấy gì.
 
-“Ờ.” Anh nói một câu vô cảm, đoạn đứng dậy, phủi bụi trên y bào.
+“Ờ.” Y nói một câu vô cảm, đoạn đứng dậy, phủi bụi trên y bào.
 
-Anh bước qua, thấy Lâm Huyền Độ đã quay trở lại bên cạnh thanh hắc kiếm kia.
+Y bước qua, thấy Lâm Huyền Độ đã quay trở lại bên cạnh thanh hắc kiếm kia.
 
 Lần này hắn đưa tay ra, nắm lấy chuôi kiếm một cách cực kỳ tự nhiên, rút nó ra khỏi bệ đá.
 
@@ -194,12 +194,12 @@ Lâm Huyền Độ cúi đầu nhìn nó, ánh mắt vô cùng phức tạp, t�
 
 Thân kiếm lại phát ra một tiếng ngân khẽ, tựa như đang đáp lời.
 
-Ân Vân Thương đứng từ xa nhìn cảnh tượng này, chẳng rõ vì sao cơn bực bội khó tả trong lòng anh bỗng tan biến, thay vào đó là một thứ cảm xúc phức tạp mà chính anh cũng không gọi thành tên.
+Ân Vân Thương đứng từ xa nhìn cảnh tượng này, chẳng rõ vì sao cơn bực bội khó tả trong lòng y bỗng tan biến, thay vào đó là một thứ cảm xúc phức tạp mà chính y cũng không gọi thành tên.
 
-Tóm lại, nhìn thấy Lâm Huyền Độ toại nguyện như ý, anh thấy vui.
+Tóm lại, nhìn thấy Lâm Huyền Độ toại nguyện như ý, y thấy vui.
 
-Anh nhàn nhạt dời mắt đi, đè nén toàn bộ những cảm xúc vô cớ trong lòng xuống, thầm nghĩ cứ mặc kệ vậy.
+Y nhàn nhạt dời mắt đi, đè nén toàn bộ những cảm xúc vô cớ trong lòng xuống, thầm nghĩ cứ mặc kệ vậy.
 
-Dù sao… người ta vẫn bảo một ngày vợ chồng trăm ngày ân, dẫu chỉ là huyễn cảnh thì cũng đều như nhau cả. Vậy nên anh đối xử tốt với Lâm Huyền Độ thêm chút cũng chẳng hại gì.
+Dù sao… người ta vẫn bảo một ngày vợ chồng trăm ngày ân, dẫu chỉ là huyễn cảnh thì cũng đều như nhau cả. Vậy nên y đối xử tốt với Lâm Huyền Độ thêm chút cũng chẳng hại gì.
 
 Chỉ đơn giản là vậy.

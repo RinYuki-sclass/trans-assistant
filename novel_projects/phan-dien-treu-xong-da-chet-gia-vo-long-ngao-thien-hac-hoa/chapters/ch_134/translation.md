@@ -14,17 +14,17 @@ Bởi chí khí con người hướng lên cao. Dẫu rơi vào cảnh khốn c�
 
 Ân Vân Thương chậm rãi mở mắt, giơ tay dùng đốt ngón tay vội vã gạt đi giọt lệ trong ấy, ngẩng đầu nhìn về phía hư không vô tận trong Ma Uyên.
 
-“Ta hiểu rồi.” Anh khẽ nói: “Thảo nào ta luôn chọn làm như vậy.”
+“Ta hiểu rồi.” Y khẽ nói: “Thảo nào ta luôn chọn làm như vậy.”
 
-Cuối cùng anh cũng thấu hiểu tại sao trong mỗi vòng luân hồi bản thân đều lựa chọn kết cục như thế.
+Cuối cùng y cũng thấu hiểu tại sao trong mỗi vòng luân hồi bản thân đều lựa chọn kết cục như thế.
 
 Bởi ngoài con đường ấy ra, chẳng còn lối nào khác.
 
-Tất cả mọi người đều bị chấp niệm quấn thân, tầng tầng lớp lớp không tài nào giải thoát, nhưng anh vốn là kẻ thuần túy tới mức không có dục cầu, kiêu ngạo tới mức chẳng biết hối hận. Những thứ đó anh không bận tâm, tự nhiên chẳng trói buộc nổi anh.
+Tất cả mọi người đều bị chấp niệm quấn thân, tầng tầng lớp lớp không tài nào giải thoát, nhưng y vốn là kẻ thuần túy tới mức không có dục cầu, kiêu ngạo tới mức chẳng biết hối hận. Những thứ đó y không bận tâm, tự nhiên chẳng trói buộc nổi y.
 
 Thế nhưng, thế nhưng.
 
-Giọt lệ kia lại chứng minh anh tuyệt đối không thể một mình phủi tay rời đi.
+Giọt lệ kia lại chứng minh y tuyệt đối không thể một mình phủi tay rời đi.
 
 Lâm Huyền Độ rõ ràng đầu óc đang hỗn độn mơ màng, nhưng trong cõi u minh lại cảm thấy một nỗi hoảng loạn mãnh liệt. Hắn ngẩng đầu, dùng kiếm Thừa Ảnh chống đỡ thân thể, gắng gượng đứng lên, định túm lấy Ân Vân Thương: “Sư huynh……”
 
@@ -34,7 +34,7 @@ Sư huynh, huynh định đi làm gì?
 
 Điều này khiến trong lòng Ân Vân Thương cũng đau nhói từng cơn li ti.
 
-“Đừng sợ.” Anh hạ giọng nói, giơ tay nắm lấy sau gáy Lâm Huyền Độ, rót vào trong một luồng linh lực ôn hòa: “Có sư huynh ở đây.”
+“Đừng sợ.” Y hạ giọng nói, giơ tay nắm lấy sau gáy Lâm Huyền Độ, rót vào trong một luồng linh lực ôn hòa: “Có sư huynh ở đây.”
 
 Tựa hồ chút linh lực ấy thực sự phát huy tác dụng, trong kinh mạch khiến luồng ma khí cuồng bạo vốn đang đâm ngang xé dọc trở nên ngoan ngoãn hơn hẳn.
 
@@ -42,17 +42,17 @@ Tựa hồ chút linh lực ấy thực sự phát huy tác dụng, trong kinh m
 
 Tiên cốt và ma khí vốn cùng một cội nguồn…… Hóa ra ứng nghiệm ở chỗ này.
 
-Anh thở dài một hơi, kéo Lâm Huyền Độ — người tuy hơi thở đã bình ổn hơn nhiều nhưng vẫn chưa thể hoàn toàn đoạt lại quyền kiểm soát thân thể — bước tới bên cạnh Giang Phùng Chu đang ở gần bọn họ nhất.
+Y thở dài một hơi, kéo Lâm Huyền Độ — người tuy hơi thở đã bình ổn hơn nhiều nhưng vẫn chưa thể hoàn toàn đoạt lại quyền kiểm soát thân thể — bước tới bên cạnh Giang Phùng Chu đang ở gần bọn họ nhất.
 
 Giang Phùng Chu vốn còn đang khổ sở chống chọi trong mê trận chấp niệm của chính mình, bỗng cảm thấy linh đài mát rượi một trận, tức thì thanh minh hơn hẳn, giãy khỏi được đôi chút trói buộc chưa quá ngoan cố. Gã mở mắt ra mới nhìn rõ tình cảnh trước mắt.
 
-Đầu ngón tay Ân Vân Thương chạm ngay mi tâm gã, luồng khí thanh mát kia chính là bắt nguồn từ linh lực anh truyền vào.
+Đầu ngón tay Ân Vân Thương chạm ngay mi tâm gã, luồng khí thanh mát kia chính là bắt nguồn từ linh lực y truyền vào.
 
-“Ngươi xem chừng còn thông suốt hơn bọn họ một chút.” Anh ngữ khí nhàn nhạt: “Có thể khôi phục tới mức độ nào?”
+“Ngươi xem chừng còn thông suốt hơn bọn họ một chút.” Y ngữ khí nhàn nhạt: “Có thể khôi phục tới mức độ nào?”
 
 Ân Vân Thương……
 
-Tâm trạng Giang Phùng Chu hơi phức tạp, bởi lần gặp nhau trước đó giữa hai người vẫn là cảnh gã chặn ngay trước cửa nhà người ta, chất vấn anh tại sao lại phản bội Lâm Huyền Độ.
+Tâm trạng Giang Phùng Chu hơi phức tạp, bởi lần gặp nhau trước đó giữa hai người vẫn là cảnh gã chặn ngay trước cửa nhà người ta, chất vấn y tại sao lại phản bội Lâm Huyền Độ.
 
 Lúc ấy gã thực sự cảm thấy tên này đúng là đệ nhất ngụy quân tử thiên hạ.
 
@@ -86,7 +86,7 @@ Lâm Huyền Độ lưng tựa vách đá ngã ngồi xuống đất, dẫu đã
 
 Ân Vân Thương lắc đầu: “Lần này khác.”
 
-Tuy biết Lâm Huyền Độ lúc này xác suất cao không giãy ra nổi, nhưng anh vẫn không yên tâm, quay đầu nhìn Giang Phùng Chu: “Phù lục.”
+Tuy biết Lâm Huyền Độ lúc này xác suất cao không giãy ra nổi, nhưng y vẫn không yên tâm, quay đầu nhìn Giang Phùng Chu: “Phù lục.”
 
 “À…… ờ ờ.”
 
@@ -100,7 +100,7 @@ Lâm Huyền Độ không nói nữa, chỉ gắt gao nhìn chằm chằm Ân V�
 
 Vô Ngu được rút ra, hàn quang lẫm liệt.
 
-Ân Vân Thương dựng kiếm trước người, bàn tay kia vuốt dọc theo lưỡi kiếm, từ thân kiếm tới mũi nhọn. Lòng bàn tay anh bị rạch rách, máu đỏ tươi chảy dọc theo Vô Ngu, từng đường từng nét lấp đầy những hoa văn cổ phác trên thân kiếm. Khi chảy tới rìa kiếm sắp sửa nhỏ xuống, dòng máu lại tựa như bốc cháy, bùng lên ánh hào quang rực rỡ chói lòa.
+Ân Vân Thương dựng kiếm trước người, bàn tay kia vuốt dọc theo lưỡi kiếm, từ thân kiếm tới mũi nhọn. Lòng bàn tay y bị rạch rách, máu đỏ tươi chảy dọc theo Vô Ngu, từng đường từng nét lấp đầy những hoa văn cổ phác trên thân kiếm. Khi chảy tới rìa kiếm sắp sửa nhỏ xuống, dòng máu lại tựa như bốc cháy, bùng lên ánh hào quang rực rỡ chói lòa.
 
 Lâm Huyền Độ nhận ra đây là thứ gì.
 
@@ -118,7 +118,7 @@ Lâm Huyền Độ nghiến chặt răng, gắt gao nhìn chằm chằm bóng l�
 
 Mẹ ruột của Ân Vân Thương xuất thân từ Mạnh gia……
 
-Điều đó chứng tỏ trên người anh chảy dòng máu nhà họ Mạnh, có thể kế thừa thiên phú gia tộc của Mạnh gia——
+Điều đó chứng tỏ trên người y chảy dòng máu nhà họ Mạnh, có thể kế thừa thiên phú gia tộc của Mạnh gia——
 
 Tế Kiếm.
 
@@ -130,13 +130,13 @@ Ngay khi luồng ánh sáng chói mắt kia bùng nổ, âm thanh điện tử t
 
 [Tiến độ hiện tại: 99%]
 
-Ân Vân Thương đương nhiên chú ý tới động tĩnh phía sau, nhưng anh không còn bận tâm nữa. Hiện tại anh đã bước vào một trạng thái ngộ đạo huyền diệu. Quy tắc thiên địa rõ ràng đã bị che chắn bên trong Ma Uyên, lại giúp anh lĩnh ngộ ra một thứ đại đạo chí cực khác.
+Ân Vân Thương đương nhiên chú ý tới động tĩnh phía sau, nhưng y không còn bận tâm nữa. Hiện tại y đã bước vào một trạng thái ngộ đạo huyền diệu. Quy tắc thiên địa rõ ràng đã bị che chắn bên trong Ma Uyên, lại giúp y lĩnh ngộ ra một thứ đại đạo chí cực khác.
 
-Đạo tâm vốn có vết rạn của anh đáng lẽ không gánh nổi sự vận hành linh lực khổng lồ đến thế, đáng lẽ sẽ khiến khí thế của anh bỗng chốc sụp đổ tiêu tan.
+Đạo tâm vốn có vết rạn của y đáng lẽ không gánh nổi sự vận hành linh lực khổng lồ đến thế, đáng lẽ sẽ khiến khí thế của y bỗng chốc sụp đổ tiêu tan.
 
 Thế nhưng ngay trong khoảnh khắc huyền diệu khôn tả ấy, Ân Vân Thương bỗng nhận ra đạo tâm của chính mình rốt cuộc nên bắt nguồn từ đâu.
 
-Trước kia anh chỉ nói đạo ở trong tâm, nhưng lại chẳng biết sự vận hành của tâm nên tuân theo nguyên tắc nào.
+Trước kia y chỉ nói đạo ở trong tâm, nhưng lại chẳng biết sự vận hành của tâm nên tuân theo nguyên tắc nào.
 
 Nào biết rằng đạo của thánh nhân, bản tính ta vốn tự đầy đủ, kẻ hướng ra sự vật bên ngoài mà cầu lý đều là sai lầm.
 
@@ -152,7 +152,7 @@ Bởi tâm tức lý, bởi con người chính là thước đo của thế gi�
 
 Chân mày ánh mắt nhẹ nhõm, nét nhìn rạng rỡ sinh huy, đôi đồng tử vàng kim sáng tới mức chẳng gì sánh nổi, ý cười trong đáy mắt sinh sôi dạt dào tươi tốt.
 
-Anh cảm thấy cả đời này mình chưa từng cười lớn sảng khoái đến thế. Linh lực bàng bạc sinh trưởng trong kinh mạch anh, tựa hồ anh đã hóa thành trung tâm của toàn bộ thế giới, mọi luồng linh lực đều xoay vần hướng về phía anh, còn anh đạo vận trường thịnh, linh đài thanh minh.
+Y cảm thấy cả đời này mình chưa từng cười lớn sảng khoái đến thế. Linh lực bàng bạc sinh trưởng trong kinh mạch y, tựa hồ y đã hóa thành trung tâm của toàn bộ thế giới, mọi luồng linh lực đều xoay vần hướng về phía y, còn y đạo vận trường thịnh, linh đài thanh minh.
 
 Nhưng nơi đây chẳng chỉ trở thành trung tâm của linh lực, mà càng trở thành tiêu điểm dõi theo của toàn bộ tu chân giới.
 
@@ -166,25 +166,25 @@ Còn Ân Vân Thương chỉ mỉm cười.
 
 “Kẻ hèn này nửa đời gập ghềnh trắc trở, hôm nay may mắn đi được tới bước này, nếu dám nói càn rằng cả gan đấu với trời, thật là mặt dày không biết hổ thẹn.”
 
-Giọng điệu của anh vẫn mang theo vẻ bất cần cố hữu kia, âm cuối khẽ nhếch lên, tựa hồ hết thảy thế gian đều chẳng xứng lọt vào mắt anh.
+Giọng điệu của y vẫn mang theo vẻ bất cần cố hữu kia, âm cuối khẽ nhếch lên, tựa hồ hết thảy thế gian đều chẳng xứng lọt vào mắt y.
 
 “Nhưng có một số việc, suy cho cùng vẫn phải có người đứng ra làm.”
 
 Linh lực của Ân Vân Thương vận chuyển tới cực hạn, uy áp tỏa ra mạnh mẽ mà bàng bạc.
 
-Ánh hào quang tựa quầng trăng quấn quanh chu vi thân thể, khiến cả người anh như mang theo thiên uy rực rỡ chói lòa, khiến kẻ khác không dám nhìn thẳng, hoa mắt thần mê.
+Ánh hào quang tựa quầng trăng quấn quanh chu vi thân thể, khiến cả người y như mang theo thiên uy rực rỡ chói lòa, khiến kẻ khác không dám nhìn thẳng, hoa mắt thần mê.
 
-“Cho nên……” Anh cười: “Để ta làm đi.”
+“Cho nên……” Y cười: “Để ta làm đi.”
 
 “Vô Ngu kiếm, Ân Vân Thương.”
 
 “Mời Thiên Đạo chịu chết.”
 
-Anh chậm rãi giơ tay, hào quang trên Vô Ngu sáng rực tới tột đỉnh, mũi kiếm chĩa thẳng vào Tâm Ma, tựa như sao băng giữa ban ngày.
+Y chậm rãi giơ tay, hào quang trên Vô Ngu sáng rực tới tột đỉnh, mũi kiếm chĩa thẳng vào Tâm Ma, tựa như sao băng giữa ban ngày.
 
 Sắc bén không gì cản nổi, không gì không phá vỡ.
 
-“Không biết ngươi còn hiểu nổi thứ gọi là ký ức hay không.” Anh ngẩng đầu nhìn thẳng vào thứ đang tồn tại dưới hình thái mà nhân loại chẳng thể lý giải kia, khẽ nói: “Nhưng thực lòng mong ngươi với tư cách một đối thủ, hãy ghi nhớ nhát kiếm tiếp theo này của ta.”
+“Không biết ngươi còn hiểu nổi thứ gọi là ký ức hay không.” Y ngẩng đầu nhìn thẳng vào thứ đang tồn tại dưới hình thái mà nhân loại chẳng thể lý giải kia, khẽ nói: “Nhưng thực lòng mong ngươi với tư cách một đối thủ, hãy ghi nhớ nhát kiếm tiếp theo này của ta.”
 
 Suy cho cùng……
 

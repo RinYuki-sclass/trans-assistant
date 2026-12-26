@@ -24,7 +24,7 @@
     "52shuku": "https://www.52shuku.net/jiakong/09_b/bkfx8.html"
   },
   "cover_url": "",
-  "style_guide": "Chủ công, tu chân/tiên hiệp, sư huynh đệ, phản diện mỹ công × âm thấp bệnh kiều Long Ngạo Thiên thụ, tử độn, gương vỡ lại lành, song cường song khiết HE.\n1. Khoảng cách đoạn văn chuẩn \\n\\n, khớp 1:1 với bản gốc.\n2. Lời thoại ngoặc kép cong “...”.\n3. Trần thuật ngôi 3: Ân Vân Thương (công) xưng 'anh', Lâm Huyền Độ (thụ) xưng 'hắn'.\n4. Cấm đệm đuôi cảm thán thừa trong tự sự (Mục 13).",
+  "style_guide": "Chủ công, tu chân/tiên hiệp, sư huynh đệ, phản diện mỹ công × âm thấp bệnh kiều Long Ngạo Thiên thụ, tử độn, gương vỡ lại lành, song cường song khiết HE.\n1. Khoảng cách đoạn văn chuẩn \\n\\n, khớp 1:1 với bản gốc.\n2. Lời thoại ngoặc kép cong “...”.\n3. Trần thuật ngôi 3: Ân Vân Thương (công) dùng 'y', Lâm Huyền Độ (thụ) dùng 'hắn' (riêng ngoại truyện hiện đại ch_138 giữ 'anh'/'cậu').\n4. Cấm đệm đuôi cảm thán thừa trong tự sự (Mục 13).",
   "confidence_threshold": 0.8,
   "chunk_size": 20,
   "created_at": "2026-12-26T16:19:18+07:00",

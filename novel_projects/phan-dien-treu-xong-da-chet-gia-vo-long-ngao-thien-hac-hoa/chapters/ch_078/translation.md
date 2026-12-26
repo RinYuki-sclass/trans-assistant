@@ -114,7 +114,7 @@ Qua một lát, hắn lại nhấc bút lên, lần này chẳng cân nhắc câ
 
 Hắn viết tới đây thì dừng lại một chút, cúi đầu đọc lại, khóe môi bất giác cong lên.
 
-Hắn phát hiện những thứ mình viết thật lộn xộn đầu cua tai nheo, nhớ tới đâu viết tới đó, hệt như đang tán gẫu với Ân Vân Thương, muốn ghi chép lại hết thảy mọi chuyện nhỏ nhặt xảy ra ở bên này để anh biết hắn đang làm gì.
+Hắn phát hiện những thứ mình viết thật lộn xộn đầu cua tai nheo, nhớ tới đâu viết tới đó, hệt như đang tán gẫu với Ân Vân Thương, muốn ghi chép lại hết thảy mọi chuyện nhỏ nhặt xảy ra ở bên này để y biết hắn đang làm gì.
 
 Thế là hắn tiếp tục viết.
 
@@ -132,7 +132,7 @@ Chiếc hộp vẫn còn trống hơn phân nửa, chỉ nằm lẻ loi một t�
 
 Ngày hắn quay về còn sớm, cứ từ từ viết, thế nào cũng tích cóp được một xấp dày.
 
-Đến lúc ấy dốc hết một lượt đưa cho sư huynh. Anh thích xem lúc nào thì xem lúc ấy.
+Đến lúc ấy dốc hết một lượt đưa cho sư huynh. Y thích xem lúc nào thì xem lúc ấy.
 
 Lâm Huyền Độ nghĩ tới biểu cảm có thể lộ ra của Ân Vân Thương khi nhận được thư, trong lòng liền trào dâng đầy ắp ngọt ngào. Hắn khom lưng nhấc Mộ Ân từ dưới đất lên, nhét vào trong chăn, bản thân cũng nằm trở lại lên sập.
 
