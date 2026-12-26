@@ -588,7 +588,7 @@ Hai phó quan cũng mỗi người một việc, quay trở lại vị trí côn
 
 Khoang kết nối được tháo dỡ, phi thuyền của hạm đội tuần tra rất nhanh rời đi.
 
-Tần Câu dẫn hai người tới phòng nghỉ riêng của gã, phòng nghỉ chật hẹp, nhưng cũng chẳng còn chỗ nào khác để ở, chẳng lẽ để ông chú già và Chu Đồng Phong này chui vào nhà vệ sinh ở cùng nhau?
+Tần Câu dẫn hai người tới phòng nghỉ riêng của gã, phòng nghỉ chật hẹp, nhưng cũng chẳng còn chỗ nào khác để ở, chẳng lẽ để ông chú và Chu Đồng Phong này chui vào nhà vệ sinh ở cùng nhau?
 
 “Đây là bàn học, đây là ghế, đây là giường……”
 
@@ -636,7 +636,7 @@ Trên mặt Tần Câu lộ rõ vẻ không tin, gã lắc đầu: “Chắc th�
 
 Nói tới đây, Tần Câu vẫn còn sợ hãi cảm thán: “Lần này đúng là ngàn cân treo sợi tóc! Nếu cậu không khơi thông nổi cho thủ trưởng thì cũng đừng buồn, dù sao cậu cũng chỉ là cấp E, ngay cả Dẫn đường cấp cao hơn cậu còn bó tay kia mà. Cơ mà nhìn sắc mặt ngài ấy có vẻ tốt hơn hẳn……”
 
-Thương Trạc Trần nãy giờ vẫn nhắm mắt dưỡng thần bỗng lên tiếng: “Lúc trước là tôi nhất thời lỡ lời, Phong Phong không phải Dẫn đường độc quyền của tôi, cậu ấy là ân nhân cứu mạng của tôi. Hồi đó toàn thân tôi bị bỏng nặng, suýt chút nữa mất mạng, chính cậu ấy đã cứu tôi.”
+Thương Trạc Trần nãy giờ vẫn nhắm mắt dưỡng thần bỗng lên tiếng: “Lúc trước là chú nhất thời lỡ lời, Phong Phong không phải Dẫn đường độc quyền của chú, cậu ấy là ân nhân cứu mạng của chú. Hồi đó toàn thân chú bị bỏng nặng, suýt chút nữa mất mạng, chính cậu ấy đã cứu chú.”
 
 Hóa ra còn có chuyện này nữa à? Tần Câu lập tức sinh lòng kính nể.
 
@@ -644,9 +644,9 @@ Nhưng mà…… “Phong Phong?”
 
 Gọi thân mật tới mức này luôn cơ à?
 
-“Ừ.” Thương Trạc Trần gật đầu: “Cậu ấy là anh em tốt của tôi.”
+“Ừ.” Thương Trạc Trần gật đầu: “Cậu ấy là anh em tốt của chú.”
 
-Thương Trạc Trần mở mắt ra, đôi đồng tử xám lam ấy nhìn thẳng vào Tần Câu: “Tôi gọi thế, cậu có ý kiến gì không?”
+Thương Trạc Trần mở mắt ra, đôi đồng tử xám lam ấy nhìn thẳng vào Tần Câu: “Chú gọi thế, cháu có ý kiến gì không?”
 
 Tần Câu chợt nhớ tới một câu nói từng thịnh hành ở trường học trước kia——Hổ mà mở mắt ra, chính là sắp ăn thịt người.
 

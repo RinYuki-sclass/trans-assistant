@@ -95,7 +95,7 @@ class TestManhwaPipeline(unittest.TestCase):
                 stripped = line.strip()
                 if not stripped:
                     continue
-                if re.match(r'^\[.*\]', stripped):
+                if re.match(r'^\[[^\[\]]+\]$', stripped):
                     continue
                 if re.match(r'^KR\s*:', stripped):
                     continue
@@ -122,6 +122,25 @@ class TestManhwaPipeline(unittest.TestCase):
             "Han Yoojin-gun, cậu đang nghĩ gì thế?"
         )
         self.assertEqual(output_text.strip(), expected.strip())
+
+        bracket_input = (
+            "[Hệ thống]\n"
+            "KR: [ 메인 퀘스트 ] 각 지역에 원반을 설치해 주세요! 퀘스트 완료 시 던전 공략 정보가 업데이트되며 '신입'과 연락이 가능해집니다.\n"
+            "[ Nhiệm vụ chính ] Hãy lắp đặt đĩa tròn tại mỗi khu vực!\n"
+            "Khi hoàn thành nhiệm vụ, thông tin chinh phục ngục tối sẽ được cập nhật và có thể liên lạc với 'Người Mới'.\n\n"
+            "[Hệ thống]\n"
+            "KR: [ 서브 퀘스트 ] 초보의 몬스터 사냥(완료) 도시를 지키는 가드가 되기 위한 첫 사냥 성공!\n"
+            "[ Nhiệm vụ phụ ] Tân binh săn quái vật (Hoàn thành) Thành công trong cuộc đi săn đầu tiên để trở thành Vệ binh bảo vệ thành phố!"
+        )
+        bracket_expected = (
+            "[ Nhiệm vụ chính ] Hãy lắp đặt đĩa tròn tại mỗi khu vực!\n"
+            "Khi hoàn thành nhiệm vụ, thông tin chinh phục ngục tối sẽ được cập nhật và có thể liên lạc với 'Người Mới'.\n"
+            "[ Nhiệm vụ phụ ] Tân binh săn quái vật (Hoàn thành) Thành công trong cuộc đi săn đầu tiên để trở thành Vệ binh bảo vệ thành phố!"
+        )
+        self.assertEqual(
+            reformat_translation_script(bracket_input, case_mode="Giữ nguyên (As-is)").strip(),
+            bracket_expected.strip(),
+        )
 
     def test_google_docs_tag_preservation(self):
         # Logic from app.py:L2533

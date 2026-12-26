@@ -200,9 +200,9 @@ Sắc mặt Thương Trạc Trần cũng chẳng khá khẩm hơn, đôi mắt x
 
 Tần Câu sắp tuyệt vọng tới nơi, sao mấy chuyện vụn vặt thường ngày thế này cũng phải nghe báo cáo chứ!
 
-Trước đó tôi đâu có ghi chép lại đâu!
+Trước đó cháu đâu có ghi chép lại đâu!
 
-Hơn nữa ông chú già không ra văn phòng xử lý đống này, trái lại còn gọi thẳng mình tới tận đây.
+Hơn nữa ông chú không ra văn phòng xử lý đống này, trái lại còn gọi thẳng cháu tới tận đây.
 
 Nếu ở văn phòng thì ít ra vẫn còn đồng nghiệp chia sẻ bớt hỏa lực.
 
@@ -222,9 +222,9 @@ Tần Câu nghẹn ứ nơi cổ họng, câu báo cáo đang nói dở mắc k�
 
 “Đang bận ạ?” Chu Đồng Phong đứng ngay chân cầu thang, dù đã cố gắng ép giọng nũng nịu, nhưng vì mới ngủ dậy nên âm thanh vẫn hơi khàn đặc: “Không phải cơ mật gì đấy chứ? Em có được nghe không thế?”
 
-“Chẳng có việc gì lớn.” Thương Trạc Trần liếc nhìn Tần Câu một cái: “Cậu về trước đi.”
+“Chẳng có việc gì lớn.” Thương Trạc Trần liếc nhìn Tần Câu một cái: “Cháu về trước đi.”
 
-“Vâng vâng, vậy tôi đi ăn cơm đây ạ.”
+“Vâng vâng, vậy cháu đi ăn cơm đây ạ.”
 
 Tần Câu như được đại xá, thu dọn đồ đạc xoay người chuồn thẳng, một khắc cũng chẳng muốn nán lại thêm.
 

@@ -120,13 +120,13 @@ Khó chịu quá, sự chênh lệch giữa người với người thật sự 
 
 Ủ rũ thì ủ rũ, Tần Câu vẫn không quên báo cáo xong liền nhanh chóng nộp đơn xin nghỉ phép.
 
-Anh ta đưa túi xách tay cho Thương Trạc Trần: “Thưa trưởng quan, đây là tài liệu về cuộc thí nghiệm gen.”
+Anh ta đưa túi xách tay cho Thương Trạc Trần: “Thưa chú, đây là tài liệu về cuộc thí nghiệm gen.”
 
 Anh ta chỉ lọc chọn một số phần hữu ích mang về, vậy mà dù đã sàng lọc qua vẫn nhét đầy ứ cả chiếc túi này.
 
 Thương Trạc Trần nhận lấy túi xách, bên trong nhét đầy ắp tài liệu, phồng căng tròn trịa, cảm giác như sắp bung rách đến nơi.
 
-“Cậu vất vả rồi, làm tốt lắm.”
+“Cháu vất vả rồi, làm tốt lắm.”
 
 Thương Trạc Trần đặt chiếc túi sang một bên, nhiều tài liệu như thế, lúc này cũng chưa vội xem, lát nữa mình có thể vào thư phòng đọc từ từ.
 
@@ -182,7 +182,7 @@ Tần Câu lập tức bật dậy như lò xo khỏi ghế sofa: “Không đâ
 
 “Bộ phận y tế cũng chẳng vội gì một bữa cơm đâu, ăn xong rồi hãy đi mà……” Chu Đồng Phong cầm xẻng nấu ăn bước ra, cố tình giữ chân.
 
-“Thật sự không cần đâu! Tôi đi trước đây!” Tần Câu ba chân bốn cẳng chạy biến như cháy đít, “À đúng rồi trưởng quan, tọa độ cụ thể nơi tôi chạm trán đàn Trùng tộc đã gửi cho ngài, sào huyệt của bọn chúng chắc chắn nằm quanh khu vực đó!”
+“Thật sự không cần đâu! Tôi đi trước đây!” Tần Câu ba chân bốn cẳng chạy biến như cháy đít, “À đúng rồi chú, tọa độ cụ thể nơi cháu chạm trán đàn Trùng tộc đã gửi cho chú, sào huyệt của bọn chúng chắc chắn nằm quanh khu vực đó!”
 
 Mọi chuyện mình đều bàn giao xong xuôi cả, vậy nên sau này trong kỳ nghỉ phép, ông chú có rảnh rỗi cũng đừng tìm mình làm gì!
 

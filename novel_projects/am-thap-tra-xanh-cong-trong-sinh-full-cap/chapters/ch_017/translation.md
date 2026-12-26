@@ -448,7 +448,7 @@ Kết quả khóe mắt gã vừa liếc thấy sườn mặt lạnh nhạt củ
 
 “Có thương xót cấp dưới tới đâu,” Tần Câu mặt cứng đờ như gỗ nói: “cũng chẳng ai hơi đâu hở tí là lột quần áo đưa cho người khác mặc cả.”
 
-Thương Trạc Trần nghiêm túc chỉnh lại lời Tần Câu: “Không phải hở tí là đưa. Phong Phong đứng trong gió đêm quá lâu, không mặc thêm sẽ bị cảm lạnh. Em ấy còn hắt hơi đấy.”
+Thương Trạc Trần nghiêm túc chỉnh lại lời Tần Câu: “Không phải hở tí là đưa. Phong Phong đứng trong gió đêm quá lâu, không mặc thêm sẽ bị cảm lạnh. Cậu ấy còn hắt hơi đấy.”
 
 Tần Câu im bặt không nói thêm lời nào, biểu cảm của gã như đang hồi tưởng lại chuyện gì đó vô cùng thống khổ.
 
@@ -484,7 +484,7 @@ Tần Câu tức tối bất bình, đẹp trai thế thì có ích gì?
 
 Cho dù là đàn ông, thì cũng là hồ ly tinh đực!
 
-Ông chú già bị hồ ly tinh mê hoặc mất sạch lý trí!
+Ông chú bị hồ ly tinh mê hoặc mất sạch lý trí!
 
 Chu Đồng Phong cảm nhận ánh mắt Tần Câu nhìn mình hơi sai sai, quay đầu lại, vừa khéo chạm thẳng vào ánh mắt Tần Câu.
 
@@ -542,7 +542,7 @@ Nghĩ kỹ cũng phải, người này không nằm trong hệ thống quân đ�
 
 Chú đối xử tốt với cậu ta hơn một chút cũng chẳng có gì lạ, dù sao quân nhân và dân chúng vẫn khác nhau.
 
-Hơn nữa đúng thật từ sau khi chú trở về, trạng thái tinh thần của ngài ấy ổn định hơn rất nhiều, toàn bộ dấu hiệu sắp bạo loạn trước kia đều biến mất sạch.
+Hơn nữa đúng thật từ sau khi chú trở về, trạng thái tinh thần của chú ổn định hơn rất nhiều, toàn bộ dấu hiệu sắp bạo loạn trước kia đều biến mất sạch.
 
 Ừm, cậu Chu Đồng Phong này, đúng là có tác dụng thật.
 
@@ -550,7 +550,7 @@ Thế là Tần Câu bắt đầu tự kiểm điểm sao mình lại có thể 
 
 Quả thực quá không nên chút nào.
 
-Thương Trạc Trần thuận theo ánh mắt của Tần Câu liếc sang một cái, đoạn nói với quân y: “Kiểm tra cho em ấy luôn đi. Tần Câu, tôi định sắp xếp cho Chu Đồng Phong một công việc văn phòng, cậu ghi nhớ lấy, em ấy có thể làm Dẫn đường độc quyền của tôi. Ở cạnh em ấy thấy an tâm, không phiền phức, chắc cũng có ích cho việc điều trị của tôi.”
+Thương Trạc Trần thuận theo ánh mắt của Tần Câu liếc sang một cái, đoạn nói với quân y: “Kiểm tra cho cậu ấy luôn đi. Tần Câu, tôi định sắp xếp cho Chu Đồng Phong một công việc văn phòng, cậu ghi nhớ lấy, cậu ấy có thể làm Dẫn đường độc quyền của tôi. Ở cạnh cậu ấy thấy an tâm, không phiền phức, chắc cũng có ích cho việc điều trị của tôi.”
 
 Tần Câu: ???
 
@@ -560,7 +560,7 @@ Khoan đã, hóa ra cậu ta sắp gia nhập quân đội thật à?
 
 Vào quân đội mà hưởng đãi ngộ kiểu đó, Tần Câu ghen tị đến mức chua lòm, nước chua trong lòng sắp trào ngược từ cuống họng ra ngoài.
 
-Ông chú già bao giờ nói những lời như thế, trao đãi ngộ như thế cho ai bao giờ chưa? Hắn vẫn là hắn đấy chứ? Ông chú già của tôi chẳng lẽ bị thứ quái quỷ nào đoạt xá hay sao?
+Ông chú bao giờ nói những lời như thế, trao đãi ngộ như thế cho ai bao giờ chưa? Chú vẫn là chú đấy chứ? Ông chú của cháu chẳng lẽ bị thứ quái quỷ nào đoạt xá hay sao?
 
 Chẳng lẽ Trùng tộc bây giờ đã có thể giả trang giống hệt tới mức này sao?
 
@@ -570,7 +570,7 @@ Gã liếc nhìn cổ tay mảnh mai tựa như bẻ nhẹ là gãy của Chu Đ
 
 Đây hoàn toàn là một con gà con chính hiệu!
 
-Thương Trạc Trần phất tay, bình thản đáp: “Không sao, sau này tôi sẽ trực tiếp dẫn dắt em ấy.”
+Thương Trạc Trần phất tay, bình thản đáp: “Không sao, sau này tôi sẽ trực tiếp dẫn dắt cậu ấy.”
 
 Tóm lại, chuyện Thương Trạc Trần đã quyết định thì chẳng ai có quyền cãi lại.
 

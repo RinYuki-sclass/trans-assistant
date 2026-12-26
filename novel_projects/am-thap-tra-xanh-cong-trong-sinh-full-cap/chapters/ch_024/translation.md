@@ -212,15 +212,15 @@ Bài tập hôm nay rốt cuộc cũng kết thúc, Tần Câu lê lết đôi c
 
 Lúc Thương Trạc Trần tiến lại gần, cậu ta đã uống nước đến mức suýt chảy cả dãi, qua hai giây mới sực nhận ra là Thương Trạc Trần, thế là vội vàng lấy lại thần trí lau sạch nước bên mép.
 
-“Thưa trưởng quan!”
+“Thưa chú!”
 
-“Biết vì sao khối lượng huấn luyện của cậu nhiều nhất không?”
+“Biết vì sao khối lượng huấn luyện của cháu nhiều nhất không?”
 
-“Tại trước đó tôi thể hiện chưa tốt……”
+“Tại trước đó cháu thể hiện chưa tốt……”
 
 “Còn gì nữa?”
 
-“Tôi không nên nói nhiều trong nhóm chat như vậy, nhỡ có Trùng tộc ẩn nấp trà trộn vào, chúng sẽ nắm được hành tung của ngài.”
+“Cháu không nên nói nhiều trong nhóm chat như vậy, nhỡ có Trùng tộc ẩn nấp trà trộn vào, chúng sẽ nắm được hành tung của chú.”
 
 Chu Đồng Phong đứng bên nghe vậy nghĩ thầm đúng thật, đông Lính gác như thế mà chẳng một ai phát hiện ra chủ nhóm chính là vợ mình.
 
@@ -228,7 +228,7 @@ Nếu có Trùng tộc trà trộn vào thật, liệu họ có phát hiện n�
 
 E rằng cũng khó nói lắm.
 
-Thương Trạc Trần gật đầu: “Đợt huấn luyện này kết thúc, có một nhiệm vụ giao cho cậu. Cần cậu rời đi vài ngày, độc lập thi hành. Lát nữa cậu xuất phát luôn đi.”
+Thương Trạc Trần gật đầu: “Đợt huấn luyện này kết thúc, có một nhiệm vụ giao cho cháu. Cần cháu rời đi vài ngày, độc lập thi hành. Lát nữa cháu xuất phát luôn đi.”
 
 Hai mắt Tần Câu lập tức bừng sáng rực rỡ!
 

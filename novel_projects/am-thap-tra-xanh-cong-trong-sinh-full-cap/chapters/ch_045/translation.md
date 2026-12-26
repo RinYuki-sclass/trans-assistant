@@ -8,11 +8,11 @@ Bác sĩ đẩy nhẹ gọng kính, đối diện với Công tước Bạch H�
 
 “Tình trạng này thỉnh thoảng sẽ xuất hiện ở một số Dẫn đường có mức độ phụ thuộc cực cao vào một Lính gác cụ thể, đại khái là Dẫn đường đã quen thuộc với trường tinh thần lực của Lính gác đó, một khi tách khỏi trường lực này trong thời gian dài, tinh thần đồ cảnh sẽ xuất hiện trạng thái bất ổn tương tự như hội chứng cai nghiện.”
 
-Một tràng dài kiến thức chuyên môn nghe đến mức Thương Trạc Trần nhíu chặt mày: “Vậy tóm lại? Nói thẳng ra thì chỉ cần rời xa tôi là em ấy phát bệnh lo âu. Đúng không?”
+Một tràng dài kiến thức chuyên môn nghe đến mức Thương Trạc Trần nhíu chặt mày: “Vậy tóm lại? Nói thẳng ra thì chỉ cần rời xa tôi là cậu ấy phát bệnh lo âu. Đúng không?”
 
 Bác sĩ lắp bắp đáp: “Vâng, vâng ạ.”
 
-“Nghĩa là em ấy không thể rời xa tôi?”
+“Nghĩa là cậu ấy không thể rời xa tôi?”
 
 “Ờ, có thể nói là như vậy.”
 
@@ -54,7 +54,7 @@ Vết thương không nặng, nhưng lại để lại bóng ma tâm lý cực k
 
 Trời đất ơi, vẫn nên cẩn ngôn thận trọng giữ bình an thì hơn!
 
-Thương Trạc Trần hỏi: “Vậy em ấy nên điều trị thế nào? Có cần uống thuốc gì hay làm phẫu thuật gì không?”
+Thương Trạc Trần hỏi: “Vậy cậu ấy nên điều trị thế nào? Có cần uống thuốc gì hay làm phẫu thuật gì không?”
 
 Vừa nói, Thương Trạc Trần vừa lật bàn tay siết chặt lấy tay Chu Đồng Phong hơn nữa.
 
@@ -68,7 +68,7 @@ Hắn là Lính gác, đâu phải Dẫn đường, bắt hắn đi xoa dịu ti
 
 Nhưng nhìn sắc mặt tái nhợt của Chu Đồng Phong trên giường bệnh cùng bàn tay đang nắm chặt ngón tay mình không rời, hắn vẫn nuốt ngược lời chất vấn vào trong.
 
-“Vậy thưa bác sĩ, tôi nên xoa dịu tinh thần cho em ấy bằng cách nào?”
+“Vậy thưa bác sĩ, tôi nên xoa dịu tinh thần cho cậu ấy bằng cách nào?”
 
 Bác sĩ dường như nhận ra Thương Trạc Trần hiểu nhầm ý gì đó, bèn vội giải thích: “Không phải bảo ngài đi khơi thông tinh thần cho Dẫn đường, mà là ngài trao cho cậu ấy cơ hội được xoa dịu là được.
 
@@ -110,7 +110,7 @@ Thương Trạc Trần cúi đầu xuống, phát hiện Chu Đồng Phong cũng
 
 Thương Trạc Trần thầm nghĩ, tiếc là hiện tại cả hắn lẫn cậu đều có việc riêng phải làm, không thể ngày nào cũng kè kè bên nhau.
 
-Vậy nên mới dẫn tới nông nỗi em ấy bị thế này sao?
+Vậy nên mới dẫn tới nông nỗi cậu ấy bị thế này sao?
 
 Thương Trạc Trần khẽ hỏi: “Phong Phong, bây giờ em thấy thế nào?”
 
@@ -152,7 +152,7 @@ Mũi bị ép bẹp dúm hết cả, sắp ngạt thở đến nơi, hạnh phú
 
 Thương Trạc Trần ôm Chu Đồng Phong, cảm nhận cơ thể gầy gò trong lòng đang khẽ run rẩy.
 
-Tình huống hôm nay xảy ra quá đột ngột, Phong Phong thật sự bị dọa cho phát hoảng, hẳn là em ấy đang sợ hãi lắm.
+Tình huống hôm nay xảy ra quá đột ngột, Phong Phong thật sự bị dọa cho phát hoảng, hẳn là cậu ấy đang sợ hãi lắm.
 
 Bàn tay đặt sau lưng cậu của Thương Trạc Trần lại siết chặt thêm vài phần.
 

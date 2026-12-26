@@ -26,6 +26,6 @@
   "created_at": "2026-12-01T16:58:00",
   "chapters_count": 85,
   "is_completed": false,
-  "is_dropped": false,
+  "is_dropped": true,
   "pov_tag": "Chủ công"
 }

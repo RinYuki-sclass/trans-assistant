@@ -3846,7 +3846,7 @@ if tabs.is_active(9):
                 stripped = line.strip()
                 if not stripped:
                     continue
-                if re.match(r'^\[.*\]', stripped):
+                if re.match(r'^\[[^\[\]]+\]$', stripped):
                     continue
                 if re.match(r'^KR\s*:', stripped):
                     continue

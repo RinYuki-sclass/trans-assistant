@@ -26,9 +26,11 @@ Tuân thủ **Mục 6** (chốt cứng 1 đại từ tự xưng mỗi giai đo�
 | Cặp nhân vật | Người nói → Người nghe | Giai đoạn | Tự xưng | Gọi đối phương | Ghi chú |
 |---|---|---|---|---|---|
 | Chu Đồng Phong → Thương Trạc Trần | Công → Thụ | Giả ngoan / Làm em trai nhỏ (`ch_001`–`ch_015`+) | **`em`** | **`anh`** | Tự gọi *"Phong Phong"* khi làm nũng/trà xanh. Độc thoại nội tâm vẫn gọi thầm là *"vợ"*. |
-| Thương Trạc Trần → Chu Đồng Phong | Thụ → Công | Gặp lại / Che chở | **`anh`** | **`cậu`** / **`Phong Phong`** | Khi đã xác lập tình cảm anh em thân thiết có thể chuyển sang **`em`**. |
+| Thương Trạc Trần → Chu Đồng Phong | Thụ → Công | Gặp lại / Che chở (các arc đầu) | **`anh`** | **`cậu`** / **`Phong Phong`** (khi nhắc tới ngôi 3: chốt **`cậu ấy`**, không dùng `em ấy`) | Khi đã xác lập tình cảm thân thiết hơn có thể chuyển sang **`em`**. |
 | Chu Đồng Phong → Lão Tôn | Công → Phụ | Thường ngày | **`cháu`** | **`ông`** | Tự nhiên, gần gũi kiểu hàng xóm cũ. |
 | Lão Tôn → Chu Đồng Phong | Phụ → Công | Thường ngày | **`tao`** / **`lão`** | **`mày`** / **`cậu`** | Chốt **`tôi - cậu`** nếu nói chuyện bình thường; **`ông già này`** khi tự trêu. |
+| Tần Câu → Thương Trạc Trần | Cháu → Chú | Mọi tình huống (kể cả suy nghĩ nội tâm) | **`cháu`** | **`chú`** | Chú cháu ruột. Không dùng `tôi - ngài`/`tôi - anh`/`tôi - Công tước` khi đối thoại trực tiếp giữa hai chú cháu (trừ khi nguyên tác cố tình dùng chức danh giả vờ xa cách trước mặt người ngoài ở quân bộ — phải ghi chú rõ). |
+| Thương Trạc Trần → Tần Câu | Chú → Cháu | Mọi tình huống | **`chú`** | **`cháu`** | Không dùng `tôi - cậu` hoặc `tôi - anh`. |
 | Kẻ thù / Trùm bang / Chủ sạp | Độc thoại cãi vã | Xung đột | **`tao`** | **`mày`** | Bắt buộc đồng bộ `tao - mày`. |
 
 ---

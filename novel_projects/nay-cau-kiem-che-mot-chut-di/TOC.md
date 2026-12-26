@@ -1,62 +1,62 @@
 # Mục Lục Tiểu Thuyết: Này! Cậu Kiềm Chế Một Chút Đi!
 
 > **Tác giả:** Lục Giác Tuyết (六角雪 — 《喂！你克制一点啊！》)
-> **Tiến độ dịch:** 0/52 Chương (0.0%)
+> **Tiến độ dịch:** 52/52 Chương (100.0%)
 
 ---
 
-- [Chương 1: 第1章 穿越实验。](chapters/ch_001/source.md) - **Chưa dịch**
-- [Chương 2: 第2章 刺杀失败。](chapters/ch_002/source.md) - **Chưa dịch**
-- [Chương 3: 第3章 丝线困境](chapters/ch_003/source.md) - **Chưa dịch**
-- [Chương 4: 第4章 舌尖糖果。](chapters/ch_004/source.md) - **Chưa dịch**
-- [Chương 5: 第5章 爽到发抖。](chapters/ch_005/source.md) - **Chưa dịch**
-- [Chương 6: 第6章 凑那么近。](chapters/ch_006/source.md) - **Chưa dịch**
-- [Chương 7: 第7章 亲了一口。](chapters/ch_007/source.md) - **Chưa dịch**
-- [Chương 8: 第8章 抢夺基因。](chapters/ch_008/source.md) - **Chưa dịch**
-- [Chương 9: 第9章 王子之死。](chapters/ch_009/source.md) - **Chưa dịch**
-- [Chương 10: 第10章 不该奖励。](chapters/ch_010/source.md) - **Chưa dịch**
-- [Chương 11: 第11章 恶魔降临](chapters/ch_011/source.md) - **Chưa dịch**
-- [Chương 12: 第12章 你完蛋了。](chapters/ch_012/source.md) - **Chưa dịch**
-- [Chương 13: 第13章 求个抱抱。](chapters/ch_013/source.md) - **Chưa dịch**
-- [Chương 14: 第14章 克制一点！](chapters/ch_014/source.md) - **Chưa dịch**
-- [Chương 15: 第15章 那是初吻。](chapters/ch_015/source.md) - **Chưa dịch**
-- [Chương 16: 第16章 神圣之路。](chapters/ch_016/source.md) - **Chưa dịch**
-- [Chương 17: 第17章 战栗起来](chapters/ch_017/source.md) - **Chưa dịch**
-- [Chương 18: 第18章 好用力啊。](chapters/ch_018/source.md) - **Chưa dịch**
-- [Chương 19: 第19章 会治好的。](chapters/ch_019/source.md) - **Chưa dịch**
-- [Chương 20: 第20章 极致快乐。](chapters/ch_020/source.md) - **Chưa dịch**
-- [Chương 21: 第21章 请咬我吧。](chapters/ch_021/source.md) - **Chưa dịch**
-- [Chương 22: 第22章 咬深咬破。](chapters/ch_022/source.md) - **Chưa dịch**
-- [Chương 23: 第23章 没做过爱。](chapters/ch_023/source.md) - **Chưa dịch**
-- [Chương 24: 第24章 听见你喘。](chapters/ch_024/source.md) - **Chưa dịch**
-- [Chương 25: 第25章 太浪费了。](chapters/ch_025/source.md) - **Chưa dịch**
-- [Chương 26: 第26章 会出人命。](chapters/ch_026/source.md) - **Chưa dịch**
-- [Chương 27: 第27章 算殉情吗？](chapters/ch_027/source.md) - **Chưa dịch**
-- [Chương 28: 第28章 疼啊沈继。](chapters/ch_028/source.md) - **Chưa dịch**
-- [Chương 29: 第29章 感觉好爽。](chapters/ch_029/source.md) - **Chưa dịch**
-- [Chương 30: 第30章 主人级别。](chapters/ch_030/source.md) - **Chưa dịch**
-- [Chương 31: 第31章 手在干嘛？](chapters/ch_031/source.md) - **Chưa dịch**
-- [Chương 32: 第32章 偷袭强吻。](chapters/ch_032/source.md) - **Chưa dịch**
-- [Chương 33: 第33章 摸了个遍。](chapters/ch_033/source.md) - **Chưa dịch**
-- [Chương 34: 第34章 沼泽监狱。](chapters/ch_034/source.md) - **Chưa dịch**
-- [Chương 35: 第35章 omega！](chapters/ch_035/source.md) - **Chưa dịch**
-- [Chương 36: 第36章 疯狂争夺。](chapters/ch_036/source.md) - **Chưa dịch**
-- [Chương 37: 第37章 我要你闻。](chapters/ch_037/source.md) - **Chưa dịch**
-- [Chương 38: 第38章 很像偷情。](chapters/ch_038/source.md) - **Chưa dịch**
-- [Chương 39: 第39章 手感好好。](chapters/ch_039/source.md) - **Chưa dịch**
-- [Chương 40: 第40章 取悦神经。](chapters/ch_040/source.md) - **Chưa dịch**
-- [Chương 41: 第41章 爱的偷窥。](chapters/ch_041/source.md) - **Chưa dịch**
-- [Chương 42: 第42章 忍耐一下。](chapters/ch_042/source.md) - **Chưa dịch**
-- [Chương 43: 第43章 末日逃离？](chapters/ch_043/source.md) - **Chưa dịch**
-- [Chương 44: 第44章 说错话了。](chapters/ch_044/source.md) - **Chưa dịch**
-- [Chương 45: 第45章 二叔沈衣。](chapters/ch_045/source.md) - **Chưa dịch**
-- [Chương 46: 第46章 第四十六章 想我了嗎？](chapters/ch_046/source.md) - **Chưa dịch**
-- [Chương 47: 第47章 猛烈疯狂。](chapters/ch_047/source.md) - **Chưa dịch**
-- [Chương 48: 第48章 第四十八章 羁絆床伴。](chapters/ch_048/source.md) - **Chưa dịch**
-- [Chương 49: 第49章 第 四十九章 沈继刚刚走出广场，……](chapters/ch_049/source.md) - **Chưa dịch**
-- [Chương 50: 第50章 只喜欢你。](chapters/ch_050/source.md) - **Chưa dịch**
-- [Chương 51: 第51章 不死不休。](chapters/ch_051/source.md) - **Chưa dịch**
-- [Chương 52: 第52章 （正文完结） 改……](chapters/ch_052/source.md) - **Chưa dịch**
+- [Chương 1: Thí nghiệm xuyên không.](chapters/ch_001/translation.md) - **Đã dịch**
+- [Chương 2: Ám sát thất bại.](chapters/ch_002/translation.md) - **Đã dịch**
+- [Chương 3: Khốn cảnh tơ tinh thần](chapters/ch_003/translation.md) - **Đã dịch**
+- [Chương 4: Viên kẹo đầu lưỡi.](chapters/ch_004/translation.md) - **Đã dịch**
+- [Chương 5: Sướng Đến Run Người.](chapters/ch_005/translation.md) - **Đã dịch**
+- [Chương 6: Ghé Sát Thế Làm Gì.](chapters/ch_006/translation.md) - **Đã dịch**
+- [Chương 7: Hôn Một Cái.](chapters/ch_007/translation.md) - **Đã dịch**
+- [Chương 8: Cướp Đoạt Gen.](chapters/ch_008/translation.md) - **Đã dịch**
+- [Chương 9: Cái chết của vương tử](chapters/ch_009/translation.md) - **Đã dịch**
+- [Chương 10: Không nên ban thưởng](chapters/ch_010/translation.md) - **Đã dịch**
+- [Chương 11: Ác ma giáng lâm](chapters/ch_011/translation.md) - **Đã dịch**
+- [Chương 12: Cậu xong đời rồi](chapters/ch_012/translation.md) - **Đã dịch**
+- [Chương 13: Xin một cái ôm.](chapters/ch_013/translation.md) - **Đã dịch**
+- [Chương 14: Kiềm chế chút đi!](chapters/ch_014/translation.md) - **Đã dịch**
+- [Chương 15: Đó là nụ hôn đầu.](chapters/ch_015/translation.md) - **Đã dịch**
+- [Chương 16: Con đường thần thánh.](chapters/ch_016/translation.md) - **Đã dịch**
+- [Chương 17: Run rẩy lên nào](chapters/ch_017/translation.md) - **Đã dịch**
+- [Chương 18: Mạnh tay quá đi mất.](chapters/ch_018/translation.md) - **Đã dịch**
+- [Chương 19: Sẽ chữa khỏi thôi.](chapters/ch_019/translation.md) - **Đã dịch**
+- [Chương 20: Khoái lạc tột đỉnh.](chapters/ch_020/translation.md) - **Đã dịch**
+- [Chương 21: Hãy cắn tôi đi.](chapters/ch_021/translation.md) - **Đã dịch**
+- [Chương 22: Cắn sâu, cắn rách đi.](chapters/ch_022/translation.md) - **Đã dịch**
+- [Chương 23: Chưa từng làm tình.](chapters/ch_023/translation.md) - **Đã dịch**
+- [Chương 24: Nghe thấy anh thở dốc.](chapters/ch_024/translation.md) - **Đã dịch**
+- [Chương 25: Lãng phí quá.](chapters/ch_025/translation.md) - **Đã dịch**
+- [Chương 26: Sẽ có án mạng đấy.](chapters/ch_026/translation.md) - **Đã dịch**
+- [Chương 27: Tính là tuẫn tình sao?](chapters/ch_027/translation.md) - **Đã dịch**
+- [Chương 28: Đau quá Thẩm Kế.](chapters/ch_028/translation.md) - **Đã dịch**
+- [Chương 29: Cảm giác thật sảng khoái.](chapters/ch_029/translation.md) - **Đã dịch**
+- [Chương 30: Cấp độ chủ nhân.](chapters/ch_030/translation.md) - **Đã dịch**
+- [Chương 31: Tay đang làm gì thế?](chapters/ch_031/translation.md) - **Đã dịch**
+- [Chương 32: Đánh lén cưỡng hôn.](chapters/ch_032/translation.md) - **Đã dịch**
+- [Chương 33: Sờ khắp một lượt.](chapters/ch_033/translation.md) - **Đã dịch**
+- [Chương 34: Nhà tù Đầm Lầy.](chapters/ch_034/translation.md) - **Đã dịch**
+- [Chương 35: Omega!](chapters/ch_035/translation.md) - **Đã dịch**
+- [Chương 36: Điên cuồng tranh giành.](chapters/ch_036/translation.md) - **Đã dịch**
+- [Chương 37: Anh muốn em ngửi.](chapters/ch_037/translation.md) - **Đã dịch**
+- [Chương 38: Rất giống vụng trộm.](chapters/ch_038/translation.md) - **Đã dịch**
+- [Chương 39: Sờ thích thật đấy.](chapters/ch_039/translation.md) - **Đã dịch**
+- [Chương 40: Làm vui dây thần kinh.](chapters/ch_040/translation.md) - **Đã dịch**
+- [Chương 41: Ánh mắt nhìn lén của tình yêu.](chapters/ch_041/translation.md) - **Đã dịch**
+- [Chương 42: Nhẫn nhịn một chút.](chapters/ch_042/translation.md) - **Đã dịch**
+- [Chương 43: Chạy trốn tận thế?](chapters/ch_043/translation.md) - **Đã dịch**
+- [Chương 44: Lỡ lời rồi.](chapters/ch_044/translation.md) - **Đã dịch**
+- [Chương 45: Chú hai Thẩm Y.](chapters/ch_045/translation.md) - **Đã dịch**
+- [Chương 46: Có nhớ anh không?](chapters/ch_046/translation.md) - **Đã dịch**
+- [Chương 47: Mãnh liệt điên cuồng.](chapters/ch_047/translation.md) - **Đã dịch**
+- [Chương 48: Ràng buộc bạn giường.](chapters/ch_048/translation.md) - **Đã dịch**
+- [Chương 49: Thẩm Kế vừa bước ra khỏi quảng trường...](chapters/ch_049/translation.md) - **Đã dịch**
+- [Chương 50: Chỉ thích mình anh.](chapters/ch_050/translation.md) - **Đã dịch**
+- [Chương 51: Không chết không thôi.](chapters/ch_051/translation.md) - **Đã dịch**
+- [Chương 52: (Chính văn hoàn kết) Sửa...](chapters/ch_052/translation.md) - **Đã dịch**
 
 ---
 

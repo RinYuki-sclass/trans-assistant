@@ -1,233 +1,233 @@
 # MỤC LỤC: Hôm Nay Cũng Đang Giả Vờ Yếu Đuối [Mạt Thế] (今天也在伪装柔弱[末世])
 
-> Tổng số chương: 227 mục chương (từ `第1章` đến `第228章`, bản raw `52shuku.net` gộp nội dung Chương 11 vào cuối Chương 10).
+> Tổng số chương: **227/227 mục chương (100.0%)** — từ `第1章` đến `第228章` (bản raw `52shuku.net` gộp nội dung Chương 11 vào cuối Chương 10).
 
-| Chương | Tên chương gốc | Số đoạn | Trạng thái |
+| Mục | Tên chương (Tiếng Việt) | Số đoạn | Trạng thái |
 | :---: | :--- | :---: | :---: |
-| 1 | 第1章 我是……植物……人？ | 107 | Chờ dịch (RAW) |
-| 2 | 第2章 向外探索 | 108 | Chờ dịch (RAW) |
-| 3 | 第3章 弱鸡属性配小白脸？ | 88 | Chờ dịch (RAW) |
-| 4 | 第4章 终于抵达芜城基地 | 114 | Chờ dịch (RAW) |
-| 5 | 第5章 鸟人？ | 124 | Chờ dịch (RAW) |
-| 6 | 第6章 你属性等级是什么 | 115 | Chờ dịch (RAW) |
-| 7 | 第7章 度蕴，植物类属性，E级 | 97 | Chờ dịch (RAW) |
-| 8 | 第8章 原来是来要饭的 | 131 | Chờ dịch (RAW) |
-| 9 | 第9章 听说是个桃树…… | 94 | Chờ dịch (RAW) |
-| 10 | 第10章 美滋滋 | 233 | Chờ dịch (RAW) |
-| 11 | 第12章 李光宇的车队回来了！ | 161 | Chờ dịch (RAW) |
-| 12 | 第13章 应长珩微抿唇瓣，更慎重了几分。 | 131 | Chờ dịch (RAW) |
-| 13 | 第14章 应长珩轻轻笑了下 | 111 | Chờ dịch (RAW) |
-| 14 | 第15章 我是E级？ | 127 | Chờ dịch (RAW) |
-| 15 | 第16章 只好暗暗默念他的名字：度蕴。 | 113 | Chờ dịch (RAW) |
-| 16 | 第17章 估摸着桃树下午会来E区 | 168 | Chờ dịch (RAW) |
-| 17 | 第18章 谁像度蕴似的，莫名其妙把…往身上戴 | 324 | Chờ dịch (RAW) |
-| 18 | 第19章 不愧是他们下定决心要追随的大佬！ | 160 | Chờ dịch (RAW) |
-| 19 | 第20章 露出一张剑眉星目的面庞 | 142 | Chờ dịch (RAW) |
-| 20 | 第21章 度蕴：下次还有果子吗？ | 135 | Chờ dịch (RAW) |
-| 21 | 第22章 要不要给他顺便带一套衣服 | 143 | Chờ dịch (RAW) |
-| 22 | 第23章 原来官方才是真正的黑市！ | 117 | Chờ dịch (RAW) |
-| 23 | 第24章 自由潇洒的度蕴 | 244 | Chờ dịch (RAW) |
-| 24 | 第25章 应长珩心神震了下 | 96 | Chờ dịch (RAW) |
-| 25 | 第26章 “应长珩，你的眼睛好漂亮。” | 127 | Chờ dịch (RAW) |
-| 26 | 第27章 有自助餐送上门来了！ | 126 | Chờ dịch (RAW) |
-| 27 | 第28章 看见应长珩衣衫.不整的模样 | 117 | Chờ dịch (RAW) |
-| 28 | 第29章 度蕴同情地看应长珩一眼。 | 123 | Chờ dịch (RAW) |
-| 29 | 第30章 噢，原来不是看度蕴啊。 | 95 | Chờ dịch (RAW) |
-| 30 | 第31章 越幸运除了这句，全是假的。 | 120 | Chờ dịch (RAW) |
-| 31 | 第32章 “应长珩，你是一棵树！” | 120 | Chờ dịch (RAW) |
-| 32 | 第33章 “所以是曙光。” | 131 | Chờ dịch (RAW) |
-| 33 | 第34章 很有可能不是同一条狂蚺 | 146 | Chờ dịch (RAW) |
-| 34 | 第35章 养父应渠 | 177 | Chờ dịch (RAW) |
-| 35 | 第36章 “应长珩，你真好。”“应长珩，你真大方。” | 152 | Chờ dịch (RAW) |
-| 36 | 第37章 应长珩始乱终弃？ | 148 | Chờ dịch (RAW) |
-| 37 | 第38章 “谁说度蕴不配加入我的队伍？！” | 254 | Chờ dịch (RAW) |
-| 38 | 第39章 “要组队吗？我缺个做后勤的搭档。” | 198 | Chờ dịch (RAW) |
-| 39 | 第40章 应长珩，我答应你的邀请了 | 131 | Chờ dịch (RAW) |
-| 40 | 第41章 “不要成为幸存的那一个。” | 120 | Chờ dịch (RAW) |
-| 41 | 第42章 “应长珩，你觉得我的能力是什么啊？” | 159 | Chờ dịch (RAW) |
-| 42 | 第43章 应长珩：“你说什么就是什么” | 148 | Chờ dịch (RAW) |
-| 43 | 第44章 难怪会令桃花发抖 | 231 | Chờ dịch (RAW) |
-| 44 | 第45章 应长珩耳朵有点热 | 153 | Chờ dịch (RAW) |
-| 45 | 第46章 耳鬓厮磨？ | 152 | Chờ dịch (RAW) |
-| 46 | 第47章 应长珩你真厉害，一个人比三个…… | 129 | Chờ dịch (RAW) |
-| 47 | 第48章 “你有余力带上他们吗？”应长珩认真问道。 | 142 | Chờ dịch (RAW) |
-| 48 | 第49章 应长珩的声音拔高：“度蕴——” | 122 | Chờ dịch (RAW) |
-| 49 | 第50章 “应长珩，你真漂亮啊——” | 173 | Chờ dịch (RAW) |
-| 50 | 第51章 “准备好哦应长珩，我要吃你了！” | 124 | Chờ dịch (RAW) |
-| 51 | 第52章 应长珩贴上了度蕴面颊 | 133 | Chờ dịch (RAW) |
-| 52 | 第53章 “其实——我没有记忆。” | 123 | Chờ dịch (RAW) |
-| 53 | 第54章 “你最担心我。” | 151 | Chờ dịch (RAW) |
-| 54 | 第55章 意外于度蕴竟然在宽慰自己 | 163 | Chờ dịch (RAW) |
-| 55 | 第56章 度蕴：“没关系，我给你授粉不就好了。” | 119 | Chờ dịch (RAW) |
-| 56 | 第57章 “因为你还不懂什么是感情。” | 125 | Chờ dịch (RAW) |
-| 57 | 第58章 “也不知道安安怎么样了。” | 121 | Chờ dịch (RAW) |
-| 58 | 第59章 “我头疼……想看桃花。” | 148 | Chờ dịch (RAW) |
-| 59 | 第60章 “应长珩，你竟然锁门！” | 122 | Chờ dịch (RAW) |
-| 60 | 第61章 他们用控诉的眼神看向应长珩 | 132 | Chờ dịch (RAW) |
-| 61 | 第62章 上位不靠实力靠美色？ | 131 | Chờ dịch (RAW) |
-| 62 | 第63章 “应长珩，都怪你的心跳太大声了。” | 144 | Chờ dịch (RAW) |
-| 63 | 第64章 “那你别捆着我的手，我要解拉链。” | 108 | Chờ dịch (RAW) |
-| 64 | 第65章 和他寻找的养父是同一个人？ | 119 | Chờ dịch (RAW) |
-| 65 | 第66章 这是什么时候发生的改变？ | 106 | Chờ dịch (RAW) |
-| 66 | 第67章 “摸摸毛，吓不着。” | 143 | Chờ dịch (RAW) |
-| 67 | 第68章 “应长珩，我不要积分，只要你就行了。” | 177 | Chờ dịch (RAW) |
-| 68 | 第69章 “因为你是我的桃树。” | 161 | Chờ dịch (RAW) |
-| 69 | 第70章 紧迫之中，下意识呼唤：“度蕴！” | 139 | Chờ dịch (RAW) |
-| 70 | 第71章 “应长珩，你真厉害。” | 118 | Chờ dịch (RAW) |
-| 71 | 第72章 “所以你也是孤儿吗？” | 140 | Chờ dịch (RAW) |
-| 72 | 第73章 ——人鱼不愧是海里人啊！ | 94 | Chờ dịch (RAW) |
-| 73 | 第74章 不过度蕴看着应长珩的时候又是另一种反应 | 89 | Chờ dịch (RAW) |
-| 74 | 第75章 看到了传说中的美人鱼的错觉。 | 141 | Chờ dịch (RAW) |
-| 75 | 第76章 被称作灭鱼能人呢 | 87 | Chờ dịch (RAW) |
-| 76 | 第77章 “我想吃你” | 100 | Chờ dịch (RAW) |
-| 77 | 第78章 凑近贴了贴应长珩抿直的唇瓣 | 124 | Chờ dịch (RAW) |
-| 78 | 第79章 唉，小情侣啊 | 180 | Chờ dịch (RAW) |
-| 79 | 第80章 突然用舌头碰了一下他的掌心！ | 142 | Chờ dịch (RAW) |
-| 80 | 第81章 “我想碰碰你的嘴巴喔。” | 177 | Chờ dịch (RAW) |
-| 81 | 第82章 亲吧 | 161 | Chờ dịch (RAW) |
-| 82 | 第83章 “五十天，我的底线。” | 154 | Chờ dịch (RAW) |
-| 83 | 第84章 “那不是生气。”“是难过。” | 138 | Chờ dịch (RAW) |
-| 84 | 第85章 接力编瞎话 | 128 | Chờ dịch (RAW) |
-| 85 | 第86章 而上上签清剿队不参与搜寻 | 131 | Chờ dịch (RAW) |
-| 86 | 第87章 “你不要我上交工资吗？” | 114 | Chờ dịch (RAW) |
-| 87 | 第88章 “你们希望我们帮忙调查何览的死因？” | 76 | Chờ dịch (RAW) |
-| 88 | 第89章 队长被暧昧对象压在了走廊拐角的墙上 | 123 | Chờ dịch (RAW) |
-| 89 | 第90章 曙光动态 | 134 | Chờ dịch (RAW) |
-| 90 | 第91章 “我觉得我现在懂感情了。” | 144 | Chờ dịch (RAW) |
-| 91 | 第92章 招募不顺 | 155 | Chờ dịch (RAW) |
-| 92 | 第93章 度蕴，我想见越平安和越幸运 | 87 | Chờ dịch (RAW) |
-| 93 | 第94章 我有理由怀疑度蕴才是越平安 | 168 | Chờ dịch (RAW) |
-| 94 | 第95章 低烧 | 89 | Chờ dịch (RAW) |
-| 95 | 第96章 都显得莫名旖旎了 | 120 | Chờ dịch (RAW) |
-| 96 | 第97章 “我的弟弟和妹妹。” | 109 | Chờ dịch (RAW) |
-| 97 | 第98章 一告、二反、三伏、四闯、五验、六造谣 | 107 | Chờ dịch (RAW) |
-| 98 | 第99章 桃树恋爱脑的传闻竟然是真的 | 180 | Chờ dịch (RAW) |
-| 99 | 第100章 “吃啊，别客气！” | 124 | Chờ dịch (RAW) |
-| 100 | 第101章 劳改营的暴乱发生在电光石火间 | 226 | Chờ dịch (RAW) |
-| 101 | 第102章 摸了摸自己的桃树的眉心 | 135 | Chờ dịch (RAW) |
-| 102 | 第103章 “物是人非，出去还有什么意义呢？” | 160 | Chờ dịch (RAW) |
-| 103 | 第104章 “应长珩——你不行吗？！” | 189 | Chờ dịch (RAW) |
-| 104 | 第105章 董其叙到底是不是被.操纵了 | 107 | Chờ dịch (RAW) |
-| 105 | 第106章 刚才那个司机叫做易仁文 | 158 | Chờ dịch (RAW) |
-| 106 | 第107章 “应长珩——你喜欢我呀？” | 177 | Chờ dịch (RAW) |
-| 107 | 第108章 #震惊！桃树竟然拒绝我！#“来。”，应长珩主动启唇。 | 183 | Chờ dịch (RAW) |
-| 108 | 第109章 裂谷之下群英荟萃 | 190 | Chờ dịch (RAW) |
-| 109 | 第110章 就是觉得你们感情很好 | 171 | Chờ dịch (RAW) |
-| 110 | 第111章 想吃桃子吗？ | 267 | Chờ dịch (RAW) |
-| 111 | 第112章 度哥，你是鬼才啊！ | 203 | Chờ dịch (RAW) |
-| 112 | 第113章 度蕴大方地收下并享受这份善意就好 | 169 | Chờ dịch (RAW) |
-| 113 | 第114章 他们的脑子是不是有问题？ | 152 | Chờ dịch (RAW) |
-| 114 | 第115章 生命不息，少年不死—— | 205 | Chờ dịch (RAW) |
-| 115 | 第116章 “是上上签！” | 170 | Chờ dịch (RAW) |
-| 116 | 第117章 “度蕴，你真厉害！” | 197 | Chờ dịch (RAW) |
-| 117 | 第118章 “你们疯了吗？上上签还在后面！” | 170 | Chờ dịch (RAW) |
-| 118 | 第119章 “一啄一饮皆定数，善有善报，恶有恶报。” | 169 | Chờ dịch (RAW) |
-| 119 | 第120章 “我去，我们捅了乱葬岗吗？” | 185 | Chờ dịch (RAW) |
-| 120 | 第121章 “看来你们不太想活着。” | 174 | Chờ dịch (RAW) |
-| 121 | 第122章 度蕴无声地落下泪来 | 212 | Chờ dịch (RAW) |
-| 122 | 第123章 “别怕——”，“跑到安全的地方。” | 169 | Chờ dịch (RAW) |
-| 123 | 第124章 “人呢？我那么大一个安安呢？” | 188 | Chờ dịch (RAW) |
-| 124 | 第125章 “你怀疑厉大头不在繁芜隧道？” | 188 | Chờ dịch (RAW) |
-| 125 | 第126章 “那是因为度蕴放出了藤蔓。” | 202 | Chờ dịch (RAW) |
-| 126 | 第127章 “鸳鸳山和鸯鸯山。” | 216 | Chờ dịch (RAW) |
-| 127 | 第128章 度蕴不需要过度保护 | 223 | Chờ dịch (RAW) |
-| 128 | 第129章 随意出手，一箭双雕 | 192 | Chờ dịch (RAW) |
-| 129 | 第130章 ——是阿屠！ | 237 | Chờ dịch (RAW) |
-| 130 | 第131章 应长珩怎么还不来？知不知道家里的鱼快要被人吃完啦！ | 195 | Chờ dịch (RAW) |
-| 131 | 第132章 看到了遍体鳞伤的度蕴 | 235 | Chờ dịch (RAW) |
-| 132 | 第133章 那可是以一己之力化作一座山脉的存在 | 256 | Chờ dịch (RAW) |
-| 133 | 第134章 然后，逃出生天 | 194 | Chờ dịch (RAW) |
-| 134 | 第135章 应长珩说：“我们打算去蜜瓜基地。” | 160 | Chờ dịch (RAW) |
-| 135 | 第136章 “别急，李猛波已经不成气候了。” | 170 | Chờ dịch (RAW) |
-| 136 | 第137章 “可以把所有的水果都上一遍吗？！” | 146 | Chờ dịch (RAW) |
-| 137 | 第138章 “还有一群小崽子在等着你呢。” | 156 | Chờ dịch (RAW) |
-| 138 | 第139章 “华清，种植是华国的根基。” | 207 | Chờ dịch (RAW) |
-| 139 | 第140章 “应长珩——你什么时候让我授粉？” | 187 | Chờ dịch (RAW) |
-| 140 | 第141章 “——度蕴就是安安。” | 149 | Chờ dịch (RAW) |
-| 141 | 第142章 如果屈赢知道他养的两个儿子内部消化了，会是什么表情？ | 167 | Chờ dịch (RAW) |
-| 142 | 第143章 “度蕴，等我回来。” | 215 | Chờ dịch (RAW) |
-| 143 | 第144章 只剩馥郁的芬芳填满属于他们的世界 | 261 | Chờ dịch (RAW) |
-| 144 | 第145章 据说昨晚应长珩还陪护了度蕴一夜呢！ | 156 | Chờ dịch (RAW) |
-| 145 | 第146章 “看来有人趁着动荡在浑水摸鱼啊。” | 185 | Chờ dịch (RAW) |
-| 146 | 第147章 “是不是授粉频率越高桃子就长得越快？！” | 177 | Chờ dịch (RAW) |
-| 147 | 第148章 “是我的爸爸妈妈喔，他们已经死了。” | 198 | Chờ dịch (RAW) |
-| 148 | 第149章 他还得先搞清楚为什么桃树不长桃子才行 | 164 | Chờ dịch (RAW) |
-| 149 | 第150章 他认为度蕴的藤得开花呀 | 161 | Chờ dịch (RAW) |
-| 150 | 第151章 葫芦娃商队——葫芦娃商队在哪里？随我们入城！ | 191 | Chờ dịch (RAW) |
-| 151 | 第152章 “大佬，你们终于来了！” | 140 | Chờ dịch (RAW) |
-| 152 | 第153章 等回去了，他就要和应长珩说那些人眼光不好！ | 182 | Chờ dịch (RAW) |
-| 153 | 第154章 “芜城基地出事了。” | 226 | Chờ dịch (RAW) |
-| 154 | 第155章 桃树才刚离开，它就想找他告状了 | 223 | Chờ dịch (RAW) |
-| 155 | 第156章 “度哥，这人和你一个姓吗？” | 179 | Chờ dịch (RAW) |
-| 156 | 第157章 “应长珩，你什么时候才能回来？” | 206 | Chờ dịch (RAW) |
-| 157 | 第158章 应长珩：“嗯，我回来了。” | 169 | Chờ dịch (RAW) |
-| 158 | 第159章 “应长珩……你亲亲我呀。” | 220 | Chờ dịch (RAW) |
-| 159 | 第160章 整个恒星基地的谣言甚嚣尘上 | 167 | Chờ dịch (RAW) |
-| 160 | 第161章 “A级确实无法与你对抗……” | 199 | Chờ dịch (RAW) |
-| 161 | 第162章 “还想让我当实验体吗？” | 190 | Chờ dịch (RAW) |
-| 162 | 第163章 难不成……又一个S级属性者？！ | 170 | Chờ dịch (RAW) |
-| 163 | 第164章 任何一个人都休想再为了他挺身而出 | 186 | Chờ dịch (RAW) |
-| 164 | 第165章 芜城来信 | 165 | Chờ dịch (RAW) |
-| 165 | 第166章 屈赢风中凌乱了 | 163 | Chờ dịch (RAW) |
-| 166 | 第167章 嘉元看上了曲宁雁的九号男宠 | 177 | Chờ dịch (RAW) |
-| 167 | 第168章 我想与度蕴和应长珩取得联络 | 215 | Chờ dịch (RAW) |
-| 168 | 第169章 猪叫没听到，倒是听到蝙蝠鬼叫了 | 198 | Chờ dịch (RAW) |
-| 169 | 第170章 “别担心，我们有间谍。” | 227 | Chờ dịch (RAW) |
-| 170 | 第171章 ……老签？这谁啊，来碰瓷上上签吗？ | 194 | Chờ dịch (RAW) |
-| 171 | 第172章 “屈赢——” | 210 | Chờ dịch (RAW) |
-| 172 | 第173章 一波未平一波又起 | 231 | Chờ dịch (RAW) |
-| 173 | 第174章 度蕴和应长珩并肩而来。 | 199 | Chờ dịch (RAW) |
-| 174 | 第175章 毕竟我觉醒的可是热爱和平的柔软植物，对吧？ | 251 | Chờ dịch (RAW) |
-| 175 | 第176章 “看不出来吗？这是情侣装啊。” | 184 | Chờ dịch (RAW) |
-| 176 | 第177章 梦里的安安很高兴 | 172 | Chờ dịch (RAW) |
-| 177 | 第178章 “丧尸围城了——！！！” | 177 | Chờ dịch (RAW) |
-| 178 | 第179章 “早说过我觉醒的是爱好和平的植物啊。” | 206 | Chờ dịch (RAW) |
-| 179 | 第180章 “这是铁线虫。” | 183 | Chờ dịch (RAW) |
-| 180 | 第181章 “看到那些任务报告以后，我想起一段回忆。” | 217 | Chờ dịch (RAW) |
-| 181 | 第182章 “让人类与丧尸融合，嘉元疯了吗？！” | 188 | Chờ dịch (RAW) |
-| 182 | 第183章 “给你检查身体，走！” | 197 | Chờ dịch (RAW) |
-| 183 | 第184章 北狼乱战 | 170 | Chờ dịch (RAW) |
-| 184 | 第185章 嘉元竟然还藏了这么一层后手！ | 180 | Chờ dịch (RAW) |
-| 185 | 第186章 “那我是不是能开花了？” | 183 | Chờ dịch (RAW) |
-| 186 | 第187章 他一定要回去看看芜城基地到底怎么样了 | 167 | Chờ dịch (RAW) |
-| 187 | 第188章 “炸桥吧。” | 164 | Chờ dịch (RAW) |
-| 188 | 第189章 新翻过的田垄散发着芬芳的泥土气息 | 151 | Chờ dịch (RAW) |
-| 189 | 第190章 这明明是某种稀有晶体矿啊！ | 197 | Chờ dịch (RAW) |
-| 190 | 第191章 分兵行动 | 178 | Chờ dịch (RAW) |
-| 191 | 第192章 眼前哪里还有什么植物园？ | 165 | Chờ dịch (RAW) |
-| 192 | 第193章 你们到底是来战斗还是来献血的？！ | 149 | Chờ dịch (RAW) |
-| 193 | 第194章 “保护我们吧度蕴，做你想做的事情。” | 172 | Chờ dịch (RAW) |
-| 194 | 第195章 “啵。”一个小小的花苞率先冒了出来。 | 188 | Chờ dịch (RAW) |
-| 195 | 第196章 “带上我吧，不是说好一起见爸爸妈妈吗？” | 171 | Chờ dịch (RAW) |
-| 196 | 第197章 有关于父母死亡的真相。 | 170 | Chờ dịch (RAW) |
-| 197 | 第198章 你当爸还当上瘾了，一个鸠占鹊巢的冒牌货，装什么装？！ | 158 | Chờ dịch (RAW) |
-| 198 | 第199章 病毒泄露了 | 189 | Chờ dịch (RAW) |
-| 199 | 第200章 “操！他们变成丧尸了！” | 180 | Chờ dịch (RAW) |
-| 200 | 第201章 “吾言即真——越幸运，力当复元。” | 175 | Chờ dịch (RAW) |
-| 201 | 第202章 看到既定的未来，催化必然的结果 | 181 | Chờ dịch (RAW) |
-| 202 | 第203章 “你们的二次感染怎么还没来？” | 163 | Chờ dịch (RAW) |
-| 203 | 第204章 乌黑发亮的眼睛盯着应长珩看了好久 | 182 | Chờ dịch (RAW) |
-| 204 | 第205章 踏破铁鞋无觅处，得来全不费功夫。 | 165 | Chờ dịch (RAW) |
-| 205 | 第206章 “我好喜欢你。” | 153 | Chờ dịch (RAW) |
-| 206 | 第207章 “桃子。” | 136 | Chờ dịch (RAW) |
-| 207 | 第208章 应长珩陪着度蕴在住所数了一整天桃子 | 161 | Chờ dịch (RAW) |
-| 208 | 第209章 芜城基地紧急备战 | 170 | Chờ dịch (RAW) |
-| 209 | 第210章 “爸爸，你说！我能把阿梌追求到手吗？！” | 133 | Chờ dịch (RAW) |
-| 210 | 第211章 可惜路屿暂时还做不到这么没有羞耻心。 | 189 | Chờ dịch (RAW) |
-| 211 | 第212章 “再过十四天，就是你的生日。” | 174 | Chờ dịch (RAW) |
-| 212 | 第213章 “不好！杨学弈已经转移了。” | 140 | Chờ dịch (RAW) |
-| 213 | 第214章 两人并肩而战 | 189 | Chờ dịch (RAW) |
-| 214 | 第215章 “给，还是你的头筹。” | 151 | Chờ dịch (RAW) |
-| 215 | 第216章 “我知道杨学弈的去向了。” | 222 | Chờ dịch (RAW) |
-| 216 | 第217章 应长珩一点点揉散度蕴的焦虑 | 174 | Chờ dịch (RAW) |
-| 217 | 第218章 有对象了不起吗？ | 167 | Chờ dịch (RAW) |
-| 218 | 第219章 “表演结束，我们该去找杨学弈包饺子了。” | 178 | Chờ dịch (RAW) |
-| 219 | 第220章 迎风蔽空，旌旗猎猎作响 | 153 | Chờ dịch (RAW) |
-| 220 | 第221章 “洪廉，救我——我是许俊彦！我还不想死！求你救救我吧！” | 181 | Chờ dịch (RAW) |
-| 221 | 第222章 “抓住你了。” | 156 | Chờ dịch (RAW) |
-| 222 | 第223章 ——专心杀鱼，别走神 | 162 | Chờ dịch (RAW) |
-| 223 | 第224章 “这是一个很好的生日。” | 170 | Chờ dịch (RAW) |
-| 224 | 第225章 长时间的封锁导致物资紧缺 | 179 | Chờ dịch (RAW) |
-| 225 | 第226章 平安锁不止饱含了长辈们对小孩的祝福，还是个辅助战斗的武器 | 187 | Chờ dịch (RAW) |
-| 226 | 第227章 深海大战 | 194 | Chờ dịch (RAW) |
-| 227 | 第228章 “安安——生日快乐！” | 282 | Chờ dịch (RAW) |
+| 1 | [Chương 1: Tôi Là... Người... Thực Vật?](chapters/ch_001/translation.md) | 108 | Đã dịch |
+| 2 | [Chương 2: Thăm Dò Ra Bên Ngoài](chapters/ch_002/translation.md) | 109 | Đã dịch |
+| 3 | [Chương 3: Thuộc Tính Gà Mờ Đi Với Gã Mặt Trắng?](chapters/ch_003/translation.md) | 89 | Đã dịch |
+| 4 | [Chương 4: Rốt Cuộc Cũng Tới Căn Cứ Vu Thành](chapters/ch_004/translation.md) | 115 | Đã dịch |
+| 5 | [Chương 5: Người chim?](chapters/ch_005/translation.md) | 125 | Đã dịch |
+| 6 | [Chương 6: Cấp độ thuộc tính của cậu là gì](chapters/ch_006/translation.md) | 116 | Đã dịch |
+| 7 | [Chương 7: Độ Uẩn, thuộc tính hệ thực vật, cấp E](chapters/ch_007/translation.md) | 98 | Đã dịch |
+| 8 | [Chương 8: Hóa ra là tới xin ăn](chapters/ch_008/translation.md) | 132 | Đã dịch |
+| 9 | [Chương 9: Nghe nói là một cây đào……](chapters/ch_009/translation.md) | 95 | Đã dịch |
+| 10 | [Chương 10: Khoái chí](chapters/ch_010/translation.md) | 234 | Đã dịch |
+| 11 | [Chương 12: Đoàn xe của Lý Quang Vũ quay về rồi!](chapters/ch_011/translation.md) | 162 | Đã dịch |
+| 12 | [Chương 13: Ứng Trường Hành khẽ mím môi, càng thêm thận trọng đôi phần.](chapters/ch_012/translation.md) | 132 | Đã dịch |
+| 13 | [Chương 14: Ứng Trường Hành khẽ cười](chapters/ch_013/translation.md) | 112 | Đã dịch |
+| 14 | [Chương 15: Tôi là cấp E?](chapters/ch_014/translation.md) | 128 | Đã dịch |
+| 15 | [Chương 16: Đành lặng lẽ đọc thầm tên anh: Độ Uẩn.](chapters/ch_015/translation.md) | 114 | Đã dịch |
+| 16 | [Chương 17: Ước chừng chiều nay cây đào sẽ tới khu E](chapters/ch_016/translation.md) | 169 | Đã dịch |
+| 17 | [Chương 18: Có ai như Độ Uẩn đâu, tự dưng lại đem… đeo lên người](chapters/ch_017/translation.md) | 325 | Đã dịch |
+| 18 | [Chương 19: Không hổ là đại lão mà họ quyết tâm đi theo!](chapters/ch_018/translation.md) | 161 | Đã dịch |
+| 19 | [Chương 20: Lộ ra gương mặt mày kiếm mắt sao](chapters/ch_019/translation.md) | 143 | Đã dịch |
+| 20 | [Chương 21: Độ Uẩn: Lần sau còn quả nữa không?](chapters/ch_020/translation.md) | 136 | Đã dịch |
+| 21 | [Chương 22: Có Nên Tiện Tay Mang Cho Anh Một Bộ Quần Áo Không](chapters/ch_021/translation.md) | 144 | Đã dịch |
+| 22 | [Chương 23: Hóa Ra Chính Quy Mới Là Chợ Đen Thật Sự!](chapters/ch_022/translation.md) | 118 | Đã dịch |
+| 23 | [Chương 24: Độ Uẩn Tự Do Phóng Khoáng](chapters/ch_023/translation.md) | 245 | Đã dịch |
+| 24 | [Chương 25: Tâm Thần Ứng Trường Hành Chấn Động](chapters/ch_024/translation.md) | 97 | Đã dịch |
+| 25 | [Chương 26: “Ứng Trường Hành, mắt anh đẹp thật đấy.”](chapters/ch_025/translation.md) | 128 | Đã dịch |
+| 26 | [Chương 27: Có tiệc buffet tự động dâng tới tận cửa!](chapters/ch_026/translation.md) | 127 | Đã dịch |
+| 27 | [Chương 28: Nhìn thấy bộ dạng xộc xệch của Ứng Trường Hành](chapters/ch_027/translation.md) | 118 | Đã dịch |
+| 28 | [Chương 29: Độ Uẩn đồng cảm nhìn Ứng Trường Hành một cái.](chapters/ch_028/translation.md) | 124 | Đã dịch |
+| 29 | [Chương 30: Ồ, hóa ra không phải nhìn Độ Uẩn à.](chapters/ch_029/translation.md) | 96 | Đã dịch |
+| 30 | [Chương 31: Việt Hạnh Vận ngoài câu này ra, tất cả đều là giả.](chapters/ch_030/translation.md) | 121 | Đã dịch |
+| 31 | [Chương 32: “Ứng Trường Hành, anh là một cái cây!”](chapters/ch_031/translation.md) | 121 | Đã dịch |
+| 32 | [Chương 33: “Cho nên là Ánh Bình Minh.”](chapters/ch_032/translation.md) | 132 | Đã dịch |
+| 33 | [Chương 34: Rất có khả năng không phải cùng một con Cuồng Nhiễm](chapters/ch_033/translation.md) | 147 | Đã dịch |
+| 34 | [Chương 35: Cha nuôi Ứng Cừ](chapters/ch_034/translation.md) | 178 | Đã dịch |
+| 35 | [Chương 36: “Ứng Trường Hành, anh tốt thật đấy.” “Ứng Trường Hành, anh hào phóng thật đấy.”](chapters/ch_035/translation.md) | 153 | Đã dịch |
+| 36 | [Chương 37: Ứng Trường Hành phụ tình bỏ rơi?](chapters/ch_036/translation.md) | 149 | Đã dịch |
+| 37 | [Chương 38: “Ai nói Độ Uẩn không xứng gia nhập đội của tôi?!”](chapters/ch_037/translation.md) | 255 | Đã dịch |
+| 38 | [Chương 39: “Có muốn lập đội không? Tôi đang thiếu một cộng sự làm hậu cần.”](chapters/ch_038/translation.md) | 199 | Đã dịch |
+| 39 | [Chương 40: Ứng Trường Hành, tôi đồng ý lời mời của anh](chapters/ch_039/translation.md) | 132 | Đã dịch |
+| 40 | [Chương 41: “Đừng trở thành người duy nhất sống sót.”](chapters/ch_040/translation.md) | 121 | Đã dịch |
+| 41 | [Chương 42 “Ứng Trường Hành, anh thấy năng lực của tôi là gì?”](chapters/ch_041/translation.md) | 160 | Đã dịch |
+| 42 | [Chương 43 Ứng Trường Hành: “Anh nói là gì thì là cái đó”](chapters/ch_042/translation.md) | 149 | Đã dịch |
+| 43 | [Chương 44 Bảo sao khiến Hoa đào run rẩy](chapters/ch_043/translation.md) | 232 | Đã dịch |
+| 44 | [Chương 45 Tai Ứng Trường Hành hơi nóng](chapters/ch_044/translation.md) | 154 | Đã dịch |
+| 45 | [Chương 46: Kề tai áp má?](chapters/ch_045/translation.md) | 153 | Đã dịch |
+| 46 | [Chương 47: Ứng Trường Hành anh giỏi thật, một người bằng ba...](chapters/ch_046/translation.md) | 130 | Đã dịch |
+| 47 | [Chương 48: “Anh còn sức mang theo bọn họ không?” Ứng Trường Hành nghiêm túc hỏi.](chapters/ch_047/translation.md) | 143 | Đã dịch |
+| 48 | [Chương 49: Giọng Ứng Trường Hành cao vút: “Độ Uẩn——”](chapters/ch_048/translation.md) | 123 | Đã dịch |
+| 49 | [Chương 50: “Ứng Trường Hành, anh đẹp thật đấy——”](chapters/ch_049/translation.md) | 174 | Đã dịch |
+| 50 | [Chương 51: “Chuẩn bị nhé Ứng Trường Hành, tôi sắp ăn anh rồi đấy!”](chapters/ch_050/translation.md) | 125 | Đã dịch |
+| 51 | [Chương 52: Ứng Trường Hành áp sát gò má Độ Uẩn](chapters/ch_051/translation.md) | 134 | Đã dịch |
+| 52 | [Chương 53: “Thật ra——tôi không có ký ức.”](chapters/ch_052/translation.md) | 124 | Đã dịch |
+| 53 | [Chương 54: “Anh lo cho tôi nhất.”](chapters/ch_053/translation.md) | 152 | Đã dịch |
+| 54 | [Chương 55: Bất ngờ vì Độ Uẩn lại đang an ủi mình](chapters/ch_054/translation.md) | 164 | Đã dịch |
+| 55 | [Chương 56: Độ Uẩn: “Không sao, tôi thụ phấn cho anh là được rồi.”](chapters/ch_055/translation.md) | 120 | Đã dịch |
+| 56 | [Chương 57: “Bởi vì anh vẫn chưa hiểu thế nào là tình cảm.”](chapters/ch_056/translation.md) | 126 | Đã dịch |
+| 57 | [Chương 58: “Cũng không biết An An thế nào rồi.”](chapters/ch_057/translation.md) | 122 | Đã dịch |
+| 58 | [Chương 59: “Tôi đau đầu... muốn ngắm hoa đào.”](chapters/ch_058/translation.md) | 149 | Đã dịch |
+| 59 | [Chương 60: “Ứng Trường Hành, anh lại khóa cửa!”](chapters/ch_059/translation.md) | 123 | Đã dịch |
+| 60 | [Chương 61: Họ dùng ánh mắt tố cáo nhìn về phía Ứng Trường Hành](chapters/ch_060/translation.md) | 133 | Đã dịch |
+| 61 | [Chương 62: Lên vị trí không nhờ thực lực mà nhờ nhan sắc?](chapters/ch_061/translation.md) | 132 | Đã dịch |
+| 62 | [Chương 63: “Ứng Trường Hành, tại nhịp tim của anh to quá đấy.”](chapters/ch_062/translation.md) | 145 | Đã dịch |
+| 63 | [Chương 64: “Vậy anh đừng trói tay tôi nữa, tôi phải kéo khóa.”](chapters/ch_063/translation.md) | 109 | Đã dịch |
+| 64 | [Chương 65: Là cùng một người với cha nuôi mà y đang tìm kiếm sao?](chapters/ch_064/translation.md) | 120 | Đã dịch |
+| 65 | [Chương 66: Sự thay đổi này diễn ra từ bao giờ?](chapters/ch_065/translation.md) | 107 | Đã dịch |
+| 66 | [Chương 67: “Xoa đầu chút, không sợ đâu.”](chapters/ch_066/translation.md) | 144 | Đã dịch |
+| 67 | [Chương 68: “Ứng Trường Hành, tôi không cần điểm tích lũy, chỉ cần anh là đủ.”](chapters/ch_067/translation.md) | 178 | Đã dịch |
+| 68 | [Chương 69: “Vì anh là cây đào của tôi.”](chapters/ch_068/translation.md) | 162 | Đã dịch |
+| 69 | [Chương 70: Trong lúc cấp bách, theo bản năng gọi tên: “Độ Uẩn!”](chapters/ch_069/translation.md) | 140 | Đã dịch |
+| 70 | [Chương 71: “Ứng Trường Hành, anh giỏi thật.”](chapters/ch_070/translation.md) | 119 | Đã dịch |
+| 71 | [Chương 72: “Vậy nên anh cũng là trẻ mồ côi à?”](chapters/ch_071/translation.md) | 141 | Đã dịch |
+| 72 | [Chương 73: — Người cá đúng là dân biển mà!](chapters/ch_072/translation.md) | 95 | Đã dịch |
+| 73 | [Chương 74: Nhưng khi Độ Uẩn nhìn Ứng Trường Hành lại là một phản ứng khác](chapters/ch_073/translation.md) | 90 | Đã dịch |
+| 74 | [Chương 75: Ảo giác như đã nhìn thấy mỹ nhân ngư trong truyền thuyết.](chapters/ch_074/translation.md) | 142 | Đã dịch |
+| 75 | [Chương 76: Được gọi là cao thủ diệt cá đấy](chapters/ch_075/translation.md) | 88 | Đã dịch |
+| 76 | [Chương 77: “Tôi muốn ăn anh”](chapters/ch_076/translation.md) | 101 | Đã dịch |
+| 77 | [Chương 78: Ghé sát chạm lên đôi môi mím chặt của Ứng Trường Hành](chapters/ch_077/translation.md) | 125 | Đã dịch |
+| 78 | [Chương 79: Haizz, cặp đôi trẻ đấy mà](chapters/ch_078/translation.md) | 181 | Đã dịch |
+| 79 | [Chương 80: Đột nhiên dùng lưỡi chạm vào lòng bàn tay y!](chapters/ch_079/translation.md) | 143 | Đã dịch |
+| 80 | [Chương 81: “Tôi muốn chạm vào miệng anh đấy.”](chapters/ch_080/translation.md) | 178 | Đã dịch |
+| 81 | [Chương 82: Hôn đi](chapters/ch_081/translation.md) | 162 | Đã dịch |
+| 82 | [Chương 83: “Năm mươi ngày, giới hạn cuối cùng của tôi.”](chapters/ch_082/translation.md) | 155 | Đã dịch |
+| 83 | [Chương 84: “Đó không phải giận.” “Là buồn.”](chapters/ch_083/translation.md) | 139 | Đã dịch |
+| 84 | [Chương 85: Tiếp sức bịa chuyện](chapters/ch_084/translation.md) | 129 | Đã dịch |
+| 85 | [Chương 86: Còn đội thanh trừng Thượng Thượng Thiêm không tham gia tìm kiếm](chapters/ch_085/translation.md) | 132 | Đã dịch |
+| 86 | [Chương 87: “Anh không muốn tôi nộp lương sao?”](chapters/ch_086/translation.md) | 115 | Đã dịch |
+| 87 | [Chương 88: “Các anh muốn chúng tôi giúp điều tra nguyên nhân cái chết của Hà Lãm?”](chapters/ch_087/translation.md) | 77 | Đã dịch |
+| 88 | [Chương 89: Đội trưởng bị đối tượng mập mờ ép vào tường ở góc hành lang](chapters/ch_088/translation.md) | 124 | Đã dịch |
+| 89 | [Chương 90: Động thái của Thự Quang](chapters/ch_089/translation.md) | 135 | Đã dịch |
+| 90 | [Chương 91: “Tôi cảm thấy bây giờ mình hiểu tình cảm rồi.”](chapters/ch_090/translation.md) | 145 | Đã dịch |
+| 91 | [Chương 92: Tuyển mộ không thuận lợi](chapters/ch_091/translation.md) | 156 | Đã dịch |
+| 92 | [Chương 93: Độ Uẩn, tôi muốn gặp Việt Bình An và Việt Hạnh Vận](chapters/ch_092/translation.md) | 88 | Đã dịch |
+| 93 | [Chương 94: Tôi có lý do nghi ngờ Độ Uẩn mới là Việt Bình An](chapters/ch_093/translation.md) | 169 | Đã dịch |
+| 94 | [Chương 95: Sốt nhẹ](chapters/ch_094/translation.md) | 90 | Đã dịch |
+| 95 | [Chương 96: Đều trở nên ám muội lạ thường](chapters/ch_095/translation.md) | 121 | Đã dịch |
+| 96 | [Chương 97: “Em trai và em gái của tôi.”](chapters/ch_096/translation.md) | 110 | Đã dịch |
+| 97 | [Chương 98: Một cáo, hai phản, ba phục, bốn xông, năm khám, sáu tung tin](chapters/ch_097/translation.md) | 108 | Đã dịch |
+| 98 | [Chương 99: Lời đồn cây đào lụy tình hóa ra là thật](chapters/ch_098/translation.md) | 181 | Đã dịch |
+| 99 | [Chương 100: “Ăn đi, đừng khách sáo!”](chapters/ch_099/translation.md) | 125 | Đã dịch |
+| 100 | [Chương 101: Cuộc nổi loạn trong trại cải tạo diễn ra trong chớp mắt](chapters/ch_100/translation.md) | 227 | Đã dịch |
+| 101 | [Chương 102: Xoa giữa chân mày cây đào của mình](chapters/ch_101/translation.md) | 136 | Đã dịch |
+| 102 | [Chương 103: “Vật đổi sao dời, ra ngoài còn có ý nghĩa gì nữa?”](chapters/ch_102/translation.md) | 161 | Đã dịch |
+| 103 | [Chương 104: “Ứng Trường Hành — anh không được à?!”](chapters/ch_103/translation.md) | 190 | Đã dịch |
+| 104 | [Chương 105: Đổng Kỳ Tự rốt cuộc có bị thao túng hay không](chapters/ch_104/translation.md) | 108 | Đã dịch |
+| 105 | [Chương 106: Người tài xế vừa rồi tên là Dịch Nhân Văn](chapters/ch_105/translation.md) | 159 | Đã dịch |
+| 106 | [Chương 107: “Ứng Trường Hành — Anh thích tôi à?”](chapters/ch_106/translation.md) | 178 | Đã dịch |
+| 107 | [Chương 108: #Chấn động! Cây đào thế mà lại từ chối tôi!# “Tới đây.” Ứng Trường Hành chủ động mở lời.](chapters/ch_107/translation.md) | 184 | Đã dịch |
+| 108 | [Chương 109: Quần hùng tụ hội dưới khe nứt](chapters/ch_108/translation.md) | 191 | Đã dịch |
+| 109 | [Chương 110: Chỉ là cảm thấy hai người tình cảm rất tốt](chapters/ch_109/translation.md) | 172 | Đã dịch |
+| 110 | [Chương 111: Có muốn ăn đào không?](chapters/ch_110/translation.md) | 268 | Đã dịch |
+| 111 | [Chương 112: Anh Độ, anh đúng là thiên tài quái kiệt!](chapters/ch_111/translation.md) | 204 | Đã dịch |
+| 112 | [Chương 113: Độ Uẩn cứ hào phóng nhận lấy và tận hưởng thiện ý này là được](chapters/ch_112/translation.md) | 170 | Đã dịch |
+| 113 | [Chương 114: Đầu óc bọn họ có vấn đề sao?](chapters/ch_113/translation.md) | 153 | Đã dịch |
+| 114 | [Chương 115: Sự sống còn mãi, thiếu niên bất tử——](chapters/ch_114/translation.md) | 206 | Đã dịch |
+| 115 | [Chương 116: “Là Thượng Thượng Thiêm!”](chapters/ch_115/translation.md) | 171 | Đã dịch |
+| 116 | [Chương 117: “Độ Uẩn, anh lợi hại thật!”](chapters/ch_116/translation.md) | 198 | Đã dịch |
+| 117 | [Chương 118: “Các người điên rồi sao? Thượng Thượng Ký còn ở phía sau!”](chapters/ch_117/translation.md) | 171 | Đã dịch |
+| 118 | [Chương 119: “Một miếng ăn một ngụm uống đều có định số, ở hiền gặp lành, ác giả ác báo.”](chapters/ch_118/translation.md) | 170 | Đã dịch |
+| 119 | [Chương 120: “Chết tiệt, chúng ta đào trúng bãi tha ma à?”](chapters/ch_119/translation.md) | 186 | Đã dịch |
+| 120 | [Chương 121: “Xem ra các người không muốn sống lắm.”](chapters/ch_120/translation.md) | 175 | Đã dịch |
+| 121 | [Chương 122: Độ Uẩn lặng lẽ rơi lệ](chapters/ch_121/translation.md) | 213 | Đã dịch |
+| 122 | [Chương 123: “Đừng sợ——”, “Hãy chạy đến nơi an toàn.”](chapters/ch_122/translation.md) | 170 | Đã dịch |
+| 123 | [Chương 124: “Người đâu? Một An An to lớn như thế của tôi đâu rồi?”](chapters/ch_123/translation.md) | 189 | Đã dịch |
+| 124 | [Chương 125: “Anh nghi ngờ Lệ Đại Đầu không có ở Đường hầm Phồn Vu?”](chapters/ch_124/translation.md) | 189 | Đã dịch |
+| 125 | [Chương 126 “Đó là vì Độ Uẩn đã thả dây leo ra.”](chapters/ch_125/translation.md) | 203 | Đã dịch |
+| 126 | [Chương 127 “Núi Uyên Uyên và Núi Ương Ương.”](chapters/ch_126/translation.md) | 217 | Đã dịch |
+| 127 | [Chương 128 Độ Uẩn không cần bảo vệ quá mức](chapters/ch_127/translation.md) | 224 | Đã dịch |
+| 128 | [Chương 129 Tiện tay ra đòn, nhất tiễn song điêu](chapters/ch_128/translation.md) | 193 | Đã dịch |
+| 129 | [Chương 130: — Là A Đồ!](chapters/ch_129/translation.md) | 238 | Đã dịch |
+| 130 | [Chương 131: Sao Ứng Trường Hành vẫn chưa tới? Có biết con cá ở nhà sắp bị người ta ăn hết không!](chapters/ch_130/translation.md) | 196 | Đã dịch |
+| 131 | [Chương 132: Trông thấy Độ Uẩn đầy thương tích](chapters/ch_131/translation.md) | 236 | Đã dịch |
+| 132 | [Chương 133: Đó là tồn tại dùng sức một mình hóa thành cả một dãy núi](chapters/ch_132/translation.md) | 257 | Đã dịch |
+| 133 | [Chương 134: Sau đó, thoát khỏi cửa tử](chapters/ch_133/translation.md) | 195 | Đã dịch |
+| 134 | [Chương 135: Ứng Trường Hành nói: “Chúng tôi định đến Căn cứ Mật Qua.”](chapters/ch_134/translation.md) | 161 | Đã dịch |
+| 135 | [Chương 136: “Đừng vội, Lý Mãnh Ba chẳng còn là mối họa lớn nữa.”](chapters/ch_135/translation.md) | 171 | Đã dịch |
+| 136 | [Chương 137: “Có thể dọn hết toàn bộ trái cây lên một lượt không?!”](chapters/ch_136/translation.md) | 147 | Đã dịch |
+| 137 | [Chương 138: “Vẫn còn cả một đám nhóc con đang đợi cậu đấy.”](chapters/ch_137/translation.md) | 157 | Đã dịch |
+| 138 | [Chương 139: “Hoa Thanh, trồng trọt là gốc rễ của nước Hoa.”](chapters/ch_138/translation.md) | 208 | Đã dịch |
+| 139 | [Chương 140: “Ứng Trường Hành—— khi nào anh mới cho tôi thụ phấn?”](chapters/ch_139/translation.md) | 188 | Đã dịch |
+| 140 | [Chương 141: “—— Độ Uẩn chính là An An.”](chapters/ch_140/translation.md) | 150 | Đã dịch |
+| 141 | [Chương 142: Nếu Khuất Doanh biết hai đứa con trai mình nuôi tự tiêu hóa lẫn nhau, ông ta sẽ có biểu cảm gì?](chapters/ch_141/translation.md) | 168 | Đã dịch |
+| 142 | [Chương 143: “Độ Uẩn, đợi tôi quay về.”](chapters/ch_142/translation.md) | 216 | Đã dịch |
+| 143 | [Chương 144: Chỉ còn hương thơm ngào ngạt lấp đầy thế giới thuộc về riêng hai người](chapters/ch_143/translation.md) | 262 | Đã dịch |
+| 144 | [Chương 145: Nghe nói tối qua Ứng Trường Hành còn túc trực chăm sóc Độ Uẩn cả đêm đấy!](chapters/ch_144/translation.md) | 157 | Đã dịch |
+| 145 | [Chương 146 “Xem ra có kẻ nhân lúc hỗn loạn mà đục nước béo cò.”](chapters/ch_145/translation.md) | 186 | Đã dịch |
+| 146 | [Chương 147 “Có phải tần suất thụ phấn càng cao thì quả đào càng lớn nhanh không?!”](chapters/ch_146/translation.md) | 178 | Đã dịch |
+| 147 | [Chương 148 “Là bố mẹ em đó, họ đều mất hết rồi.”](chapters/ch_147/translation.md) | 199 | Đã dịch |
+| 148 | [Chương 149 Y vẫn phải làm rõ xem vì sao cây đào không kết quả trước đã](chapters/ch_148/translation.md) | 165 | Đã dịch |
+| 149 | [Chương 150: Ông ấy cho rằng dây leo của Độ Uẩn phải nở hoa](chapters/ch_149/translation.md) | 162 | Đã dịch |
+| 150 | [Chương 151: Thương đội Hồ Lô Oa — Thương đội Hồ Lô Oa ở đâu? Theo chúng tôi vào thành!](chapters/ch_150/translation.md) | 192 | Đã dịch |
+| 151 | [Chương 152: “Đại lão, mọi người cuối cùng cũng tới rồi!”](chapters/ch_151/translation.md) | 141 | Đã dịch |
+| 152 | [Chương 153: Đợi về rồi, anh sẽ nói với Ứng Trường Hành là mắt nhìn của mấy người kia kém cỏi!](chapters/ch_152/translation.md) | 183 | Đã dịch |
+| 153 | [Chương 154: “Căn cứ Vu Thành xảy ra chuyện rồi.”](chapters/ch_153/translation.md) | 227 | Đã dịch |
+| 154 | [Chương 155: Cây đào mới vừa rời đi, nó đã muốn tìm y mách lẻo rồi](chapters/ch_154/translation.md) | 224 | Đã dịch |
+| 155 | [Chương 156: “Anh Độ, người này cùng họ với anh à?”](chapters/ch_155/translation.md) | 180 | Đã dịch |
+| 156 | [Chương 157: “Ứng Trường Hành, bao giờ anh mới về?”](chapters/ch_156/translation.md) | 207 | Đã dịch |
+| 157 | [Chương 158: Ứng Trường Hành: “Ừ, tôi về rồi.”](chapters/ch_157/translation.md) | 170 | Đã dịch |
+| 158 | [Chương 159: “Ứng Trường Hành…… anh hôn tôi đi mà.”](chapters/ch_158/translation.md) | 221 | Đã dịch |
+| 159 | [Chương 160: Tin đồn lan rộng khắp Căn cứ Hằng Tinh](chapters/ch_159/translation.md) | 168 | Đã dịch |
+| 160 | [Chương 161: “Cấp A quả thực không thể đối kháng với ông……”](chapters/ch_160/translation.md) | 200 | Đã dịch |
+| 161 | [Chương 162 “Còn muốn tôi làm vật thí nghiệm nữa không?”](chapters/ch_161/translation.md) | 191 | Đã dịch |
+| 162 | [Chương 163 Chẳng lẽ... lại thêm một người thức tỉnh cấp S nữa sao?!](chapters/ch_162/translation.md) | 171 | Đã dịch |
+| 163 | [Chương 164 Bất kỳ ai cũng đừng hòng đứng ra chắn trước mặt anh ta nữa](chapters/ch_163/translation.md) | 187 | Đã dịch |
+| 164 | [Chương 165 Thư từ Vu Thành](chapters/ch_164/translation.md) | 166 | Đã dịch |
+| 165 | [Chương 166: Khuất Doanh rối bời trong gió](chapters/ch_165/translation.md) | 164 | Đã dịch |
+| 166 | [Chương 167: Gia Nguyên để mắt tới sủng nam số chín của Khúc Ninh Nhạn](chapters/ch_166/translation.md) | 178 | Đã dịch |
+| 167 | [Chương 168: Tôi muốn liên lạc với Độ Uẩn và Ứng Trường Hành](chapters/ch_167/translation.md) | 216 | Đã dịch |
+| 168 | [Chương 169: Chẳng nghe tiếng heo kêu, lại nghe tiếng dơi rú](chapters/ch_168/translation.md) | 199 | Đã dịch |
+| 169 | [Chương 170: “Đừng lo, chúng ta có gián điệp.”](chapters/ch_169/translation.md) | 228 | Đã dịch |
+| 170 | [Chương 171: …… Lão Thiêm? Là ai thế, tới ăn vạ Thượng Thượng Thiêm à?](chapters/ch_170/translation.md) | 195 | Đã dịch |
+| 171 | [Chương 172: “Khuất Doanh ——”](chapters/ch_171/translation.md) | 211 | Đã dịch |
+| 172 | [Chương 173: Sóng này chưa yên sóng khác lại nổi](chapters/ch_172/translation.md) | 232 | Đã dịch |
+| 173 | [Chương 174 Độ Uẩn và Ứng Trường Hành sóng vai bước tới.](chapters/ch_173/translation.md) | 200 | Đã dịch |
+| 174 | [Chương 175 Suy cho cùng thuộc tính tôi thức tỉnh là thực vật mềm mại yêu hòa bình, đúng không?](chapters/ch_174/translation.md) | 252 | Đã dịch |
+| 175 | [Chương 176 “Không nhìn ra sao? Đây là đồ đôi mà.”](chapters/ch_175/translation.md) | 185 | Đã dịch |
+| 176 | [Chương 177 An An trong mơ rất vui](chapters/ch_176/translation.md) | 173 | Đã dịch |
+| 177 | [Chương 178: “Tang thi vây thành rồi——!!!”](chapters/ch_177/translation.md) | 178 | Đã dịch |
+| 178 | [Chương 179: “Đã bảo sớm là thứ tôi thức tỉnh là thực vật yêu hòa bình mà.”](chapters/ch_178/translation.md) | 207 | Đã dịch |
+| 179 | [Chương 180: “Đây là giun bờm ngựa.”](chapters/ch_179/translation.md) | 184 | Đã dịch |
+| 180 | [Chương 181: “Sau khi nhìn thấy những bản báo cáo nhiệm vụ đó, tôi nhớ lại một đoạn ký ức.”](chapters/ch_180/translation.md) | 218 | Đã dịch |
+| 181 | [Chương 182: “Cho con người dung hợp với tang thi, Gia Nguyên điên rồi sao?!”](chapters/ch_181/translation.md) | 189 | Đã dịch |
+| 182 | [Chương 183: “Đi kiểm tra cơ thể cho anh, đi thôi!”](chapters/ch_182/translation.md) | 198 | Đã dịch |
+| 183 | [Chương 184: Hỗn chiến Bắc Lang](chapters/ch_183/translation.md) | 171 | Đã dịch |
+| 184 | [Chương 185: Gia Nguyên vậy mà còn giấu một quân bài sau lưng đến thế!](chapters/ch_184/translation.md) | 181 | Đã dịch |
+| 185 | [Chương 186: “Vậy chẳng phải tôi có thể nở hoa sao?”](chapters/ch_185/translation.md) | 184 | Đã dịch |
+| 186 | [Chương 187: Ông ta nhất định phải quay về xem Căn cứ Vu Thành rốt cuộc ra sao](chapters/ch_186/translation.md) | 168 | Đã dịch |
+| 187 | [Chương 188: “Phá cầu đi.”](chapters/ch_187/translation.md) | 165 | Đã dịch |
+| 188 | [Chương 189: Những luống đất mới xới tỏa ra mùi hương đất ẩm thơm ngát](chapters/ch_188/translation.md) | 152 | Đã dịch |
+| 189 | [Chương 190: Đây rõ ràng là một loại quặng tinh thể hiếm mà!](chapters/ch_189/translation.md) | 198 | Đã dịch |
+| 190 | [Chương 191: Chia quân hành động](chapters/ch_190/translation.md) | 179 | Đã dịch |
+| 191 | [Chương 192: Trước mắt làm gì còn vườn bách thảo nào nữa?](chapters/ch_191/translation.md) | 166 | Đã dịch |
+| 192 | [Chương 193: Rốt cuộc mấy người tới chiến đấu hay tới hiến máu đấy?!](chapters/ch_192/translation.md) | 150 | Đã dịch |
+| 193 | [Chương 194: “Hãy bảo vệ chúng tôi đi Độ Uẩn, làm điều anh muốn làm.”](chapters/ch_193/translation.md) | 173 | Đã dịch |
+| 194 | [Chương 195: “Bụp.” Một nụ hoa nhỏ xíu bật ra trước tiên.](chapters/ch_194/translation.md) | 189 | Đã dịch |
+| 195 | [Chương 196: “Đưa tôi theo với, chẳng phải đã nói cùng đi gặp bố mẹ sao?”](chapters/ch_195/translation.md) | 172 | Đã dịch |
+| 196 | [Chương 197: Chân tướng liên quan đến cái chết của cha mẹ.](chapters/ch_196/translation.md) | 171 | Đã dịch |
+| 197 | [Chương 198: Làm bố đến nghiện à, thứ hàng giả chiếm tổ chim tu hú, còn giả vờ cái gì?!](chapters/ch_197/translation.md) | 159 | Đã dịch |
+| 198 | [Chương 199: Virus rò rỉ](chapters/ch_198/translation.md) | 190 | Đã dịch |
+| 199 | [Chương 200: “Chết tiệt! Bọn họ biến thành tang thi rồi!”](chapters/ch_199/translation.md) | 181 | Đã dịch |
+| 200 | [Chương 201: “Lời ta là thật—— Việt Hạnh Vận, lực lượng phục nguyên.”](chapters/ch_200/translation.md) | 176 | Đã dịch |
+| 201 | [Chương 202: Nhìn thấy tương lai đã định, xúc tác kết quả tất yếu](chapters/ch_201/translation.md) | 182 | Đã dịch |
+| 202 | [Chương 203: “Sao cơn tái nhiễm của hai người vẫn chưa tới?”](chapters/ch_202/translation.md) | 164 | Đã dịch |
+| 203 | [Chương 204: Đôi mắt đen láy sáng ngời nhìn chằm chằm Ứng Trường Hành hồi lâu](chapters/ch_203/translation.md) | 183 | Đã dịch |
+| 204 | [Chương 205: Tìm mòn giày sắt chẳng thấy đâu, lúc gặp lại chẳng tốn chút công phu.](chapters/ch_204/translation.md) | 166 | Đã dịch |
+| 205 | [Chương 206: “Tôi rất thích anh.”](chapters/ch_205/translation.md) | 154 | Đã dịch |
+| 206 | [Chương 207: “Quả đào.”](chapters/ch_206/translation.md) | 137 | Đã dịch |
+| 207 | [Chương 208: Ứng Trường Hành cùng Độ Uẩn ở nhà đếm đào suốt cả ngày](chapters/ch_207/translation.md) | 162 | Đã dịch |
+| 208 | [Chương 209: Căn cứ Vu Thành khẩn trương chuẩn bị chiến đấu](chapters/ch_208/translation.md) | 171 | Đã dịch |
+| 209 | [Chương 210: “Bố ơi, bố nói xem! Con có theo đuổi được A Đồ không?!”](chapters/ch_209/translation.md) | 134 | Đã dịch |
+| 210 | [Chương 211: Tiếc là Lộ Tự tạm thời vẫn chưa làm được việc không biết xấu hổ đến thế.](chapters/ch_210/translation.md) | 190 | Đã dịch |
+| 211 | [Chương 212: “Còn mười bốn ngày nữa là sinh nhật anh.”](chapters/ch_211/translation.md) | 175 | Đã dịch |
+| 212 | [Chương 213: “Hỏng rồi! Dương Học Dịch đã di chuyển rồi.”](chapters/ch_212/translation.md) | 141 | Đã dịch |
+| 213 | [Chương 214: Hai người kề vai chiến đấu](chapters/ch_213/translation.md) | 190 | Đã dịch |
+| 214 | [Chương 215: “Cho anh, vẫn là phần mở hàng đầu tiên của anh.”](chapters/ch_214/translation.md) | 152 | Đã dịch |
+| 215 | [Chương 216: “Tôi biết Dương Học Dịch đi đâu rồi.”](chapters/ch_215/translation.md) | 223 | Đã dịch |
+| 216 | [Chương 217: Ứng Trường Hành từng chút xoa dịu nỗi lo âu của Độ Uẩn](chapters/ch_216/translation.md) | 175 | Đã dịch |
+| 217 | [Chương 218: Có người yêu thì ghê gớm lắm à?](chapters/ch_217/translation.md) | 168 | Đã dịch |
+| 218 | [Chương 219: “Diễn xong rồi, chúng ta đi tìm Dương Học Dịch gói sủi cảo thôi.”](chapters/ch_218/translation.md) | 179 | Đã dịch |
+| 219 | [Chương 220: Che rợp gió trời, cờ xí bay phần phật](chapters/ch_219/translation.md) | 154 | Đã dịch |
+| 220 | [Chương 221: “Hồng Liêm, cứu tôi — tôi là Hứa Tuấn Ngạn! Tôi chưa muốn chết! Cầu xin anh cứu tôi đi!”](chapters/ch_220/translation.md) | 182 | Đã dịch |
+| 221 | [Chương 222: “Bắt được mày rồi.”](chapters/ch_221/translation.md) | 157 | Đã dịch |
+| 222 | [Chương 223: ——Tập trung giết cá đi, đừng lơ đễnh](chapters/ch_222/translation.md) | 163 | Đã dịch |
+| 223 | [Chương 224: “Đây là một sinh nhật rất tuyệt.”](chapters/ch_223/translation.md) | 171 | Đã dịch |
+| 224 | [Chương 225: Phong tỏa kéo dài khiến vật tư khan hiếm](chapters/ch_224/translation.md) | 180 | Đã dịch |
+| 225 | [Chương 226: Khóa bình an không chỉ chứa đựng lời chúc phúc của bậc trưởng bối dành cho đứa trẻ, mà còn là một vũ khí hỗ trợ chiến đấu](chapters/ch_225/translation.md) | 188 | Đã dịch |
+| 226 | [Chương 227: Đại chiến biển sâu](chapters/ch_226/translation.md) | 195 | Đã dịch |
+| 227 | [Chương 228: “An An——Chúc mừng sinh nhật!”](chapters/ch_227/translation.md) | 283 | Đã dịch |

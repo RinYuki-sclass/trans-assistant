@@ -176,7 +176,7 @@ Chu Đồng Phong nói: “Đám bọ mà anh gặp trước đó hẳn là tàn
 
 Tần Câu giữ nguyên gương mặt liệt cơ mà ngờ vực hỏi: “Nhưng theo lý mà nói, gặp phải kẻ đi lẻ loi, nhiều Trùng tộc như thế, dẫu có đang chạy trốn cũng chẳng đời nào nương tay. Tham lam là bản năng của Trùng tộc.”
 
-“Khả năng thứ nhất, bọn chúng tưởng tôi đang ở trên phi hành khí của cậu.”
+“Khả năng thứ nhất, bọn chúng tưởng chú đang ở trên phi hành khí của cháu.”
 
 Hai người đồng loạt quay đầu lại, Thương Trạc Trần không biết đã đứng sau lưng họ từ bao giờ, chắc hẳn là bị tiếng trò chuyện của hai người thu hút ra ngoài.
 

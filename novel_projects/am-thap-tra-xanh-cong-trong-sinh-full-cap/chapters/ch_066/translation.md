@@ -2,11 +2,11 @@
 
 Tóm lại bầu không khí thực sự quá đỗi ngượng ngùng, Thương Trạc Trần quả thực không chịu nổi việc bị Tần Câu nhìn chằm chằm như thế.
 
-Hắn đứng ở cửa, hỏi Tần Câu: “Cậu có chuyện gì à?”
+Hắn đứng ở cửa, hỏi Tần Câu: “Cháu có chuyện gì à?”
 
 Ờm, giọng điệu này, ông chú hình như hơi phật ý.
 
-Tần Câu vội vàng thu lại đôi mắt đang liếc ngang liếc dọc của mình, nhanh nhảu đáp: “Thưa Công tước, là thiết bị hình như gặp chút vấn đề. Họ không liên lạc được với ngài, gọi mấy cuộc liên lạc đều không bắt máy, máy của Chu Đồng Phong cũng không gọi được, thế là tìm tới chỗ tôi. Giờ thấy hai người bình an vô sự tôi cũng yên tâm phần nào.”
+Tần Câu vội vàng thu lại đôi mắt đang liếc ngang liếc dọc của mình, nhanh nhảu đáp: “Thưa chú, là thiết bị hình như gặp chút vấn đề. Họ không liên lạc được với chú, gọi mấy cuộc liên lạc đều không bắt máy, máy của Chu Đồng Phong cũng không gọi được, thế là tìm tới chỗ cháu. Giờ thấy hai người bình an vô sự cháu cũng yên tâm phần nào.”
 
 Lúc Tần Câu nói câu này, tốc độ nói nhanh như gió, chỉ hận không thể bàn giao nhiệm vụ xong xuôi rồi chuồn thẳng.
 
@@ -46,7 +46,7 @@ Thương Trạc Trần, kẻ cảm thấy tình bạn sắp sửa tan vỡ đế
 
 Tần Câu lại lùi thêm nửa bước, muốn kéo thứ gì đó ra che trước mặt mình, nhưng đáng tiếc sau lưng anh ta chẳng có một bóng người.
 
-“Ờm…… thực ra cụ thể thế nào tôi cũng không rõ, bên kia chỉ nói hình như chương trình gì đó có chút trục trặc, bảo tôi qua đây xác nhận trạng thái của hai người trước.”
+“Ờm…… thực ra cụ thể thế nào cháu cũng không rõ, bên kia chỉ nói hình như chương trình gì đó có chút trục trặc, bảo cháu qua đây xác nhận trạng thái của hai người trước.”
 
 Hổ dữ là biết ăn thịt người đấy nhé, lúc đám người kia cuống cuồng giục giã mình, Tần Câu còn tưởng Chu Đồng Phong sắp bị ông chú ăn tươi nuốt sống.
 

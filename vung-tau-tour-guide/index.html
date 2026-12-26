@@ -457,7 +457,7 @@ const BOOKING_SECTIONS = [
   { id: 'tours', label: 'Vé tham quan & Tour', icon: '🎟' }
 ];
 
-const FERRY_BOOKING_URL = 'https://taucanhngamvungtau.com/muave/?noidi=tp-hcm&noiden=vung-tau&ngaydi=08/01/2027&ngayve=10/01/2027';
+const FERRY_BOOKING_URL = 'https://greenlines-dp.com';
 const BUS_VEXERE_ALL_URL = 'https://vexere.com/vi-VN/ve-xe-khach-tu-ba-ria-vung-tau-di-ho-chi-minh-12t1291.html?date=10-01-2027&lf=1&lt=1';
 const BUS_HONG_MINH_VEXERE_URL = 'https://vexere.com/vi-VN/ve-xe-khach-hong-minh-travel-tu-ba-ria-vung-tau-di-sai-gon-12t1291-63700.html?date=10-01-2027&lf=1';
 const BUS_HONG_MINH_FB_URL = 'https://www.facebook.com/hongminhtravelvn/';
@@ -482,17 +482,14 @@ const VUNG_TAU_PLACES = [
   { id:'p8', stt:8, name:'Bạch Dinh', address:'4–6 Trần Phú, Phường 1, Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Bach+Dinh+4+Tran+Phu+Vung+Tau', price:'15k', type:'Di tích', rating:'', tiktokUrl:'https://www.tiktok.com/@kheonhatnha/video/7693205073719053575?is_from_webapp=1&sender_device=pc', schedule:'10/01/2027 (CN) - Sáng', dayKey:'day3', priority:'Đi chính', coords:[10.3507,107.0686], note:'Ngay gần Bến Hồ Mây (14h30 ra bến)' },
   { id:'p9', stt:9, name:'Vũng Tàu museum', address:'4 Trần Phú, Phường 1, Vũng Tàu', mapsUrl:'https://maps.app.goo.gl/inLVXMVaqiTYWnsx5', price:'', type:'Bảo tàng', rating:'', tiktokUrl:'', schedule:'10/01/2027 (CN) - Sáng', dayKey:'day3', priority:'Đi chính', coords:[10.3505,107.0697], note:'Ngay sát Bạch Dinh' },
   { id:'p10', stt:10, name:'Bảo tàng Vũ khí cổ Robert Taylor', address:'98 Trần Hưng Đạo, Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Bao+tang+Vu+khi+co+Robert+Taylor+98+Tran+Hung+Dao+Vung+Tau', price:'', type:'Bảo tàng', rating:'', tiktokUrl:'', schedule:'10/01/2027 (CN) - Trưa/Đầu chiều', dayKey:'day3', priority:'Tùy chọn', coords:[10.3511,107.0748], note:'Đi tránh nắng trước khi ra bến 14h30' },
-  { id:'p11', stt:11, name:'Cà phê chó (Cat Coffee)', address:'(Chưa chọn quán — mẫu: 603 Nguyễn An Ninh)', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Cat+Coffee+603+Nguyen+An+Ninh+Vung+Tau', price:'', type:'Cà phê thú cưng', rating:'', tiktokUrl:'', schedule:'10/01/2027 (CN) - Trưa/Đầu chiều', dayKey:'day3', priority:'Tùy chọn', coords:[10.3701,107.0802], note:'Ngồi mát đợi giờ về' },
-  { id:'p12', stt:12, name:'Tháp Tam Thắng', address:'Giao lộ Thùy Vân & Lê Hồng Phong, Bãi Sau, Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Thap+Tam+Thang+Thuy+Van+Vung+Tau', price:'Miễn phí', type:'Check-in / Quảng trường', rating:'', tiktokUrl:'', schedule:'08/01/2027 (T6) - Tối', dayKey:'day1', priority:'Đi chính', coords:[10.3454,107.0973], note:'Nằm trong Quảng trường Tam Thắng (Công viên Thùy Vân), lên đèn đẹp buổi tối' },
-  { id:'p13', stt:13, name:'Chợ đêm Vũng Tàu', address:'Hẻm 151 Thùy Vân (Nguyễn Biểu – Đào Duy Từ), Bãi Sau, Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Cho+dem+Vung+Tau+151+Thuy+Van', price:'', type:'Ăn uống / Chợ đêm', rating:'', tiktokUrl:'', schedule:'08/01/2027 (T6) - Tối', dayKey:'day1', priority:'Đi chính', coords:[10.3401,107.0909], note:'Mở ~15:00–01:00 (đông nhất 19:00–22:00), ngay sau The Imperial Hotel' },
-  { id:'p14', stt:14, name:'Công viên Vũng Tàu (Công viên Thùy Vân)', address:'Dọc đường Thùy Vân, Bãi Sau, Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Cong+vien+Thuy+Van+Vung+Tau', price:'Miễn phí', type:'Dạo biển / Công viên', rating:'', tiktokUrl:'', schedule:'08/01/2027 (T6) - Tối', dayKey:'day1', priority:'Đi chính', coords:[10.3398,107.0932], note:'Dạo biển mát mẻ buổi tối, nối liền Tháp Tam Thắng' },
-  { id:'p15', stt:15, name:'Moco Coffee (Long Hải)', address:'445 Nguyễn Tất Thành, Long Hải, Bà Rịa - Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=The+Moco+Coffee+445+Nguyen+Tat+Thanh+Long+Hai', price:'', type:'Check-in / Cà phê', rating:'', tiktokUrl:'', schedule:'-', dayKey:'', priority:'Tùy chọn', coords:[10.3981,107.2348], note:'Giờ mở 07:00–22:00 · sát Dinh Cô (~1,3 km), để tùy chọn do Ngày 2 đi trọn Hồ Mây' }
+  { id:'p12', stt:11, name:'Tháp Tam Thắng', address:'Giao lộ Thùy Vân & Lê Hồng Phong, Bãi Sau, Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Thap+Tam+Thang+Thuy+Van+Vung+Tau', price:'Miễn phí', type:'Check-in / Quảng trường', rating:'', tiktokUrl:'', schedule:'08/01/2027 (T6) - Tối', dayKey:'day1', priority:'Đi chính', coords:[10.3454,107.0973], note:'Nằm trong Quảng trường Tam Thắng (Công viên Thùy Vân), lên đèn đẹp buổi tối' },
+  { id:'p13', stt:12, name:'Chợ đêm Vũng Tàu', address:'Hẻm 151 Thùy Vân (Nguyễn Biểu – Đào Duy Từ), Bãi Sau, Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Cho+dem+Vung+Tau+151+Thuy+Van', price:'', type:'Ăn uống / Chợ đêm', rating:'', tiktokUrl:'', schedule:'08/01/2027 (T6) - Tối', dayKey:'day1', priority:'Đi chính', coords:[10.3401,107.0909], note:'Mở ~15:00–01:00 (đông nhất 19:00–22:00), ngay sau The Imperial Hotel' },
+  { id:'p14', stt:13, name:'Công viên Vũng Tàu (Công viên Thùy Vân)', address:'Dọc đường Thùy Vân, Bãi Sau, Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Cong+vien+Thuy+Van+Vung+Tau', price:'Miễn phí', type:'Dạo biển / Công viên', rating:'', tiktokUrl:'', schedule:'08/01/2027 (T6) - Tối', dayKey:'day1', priority:'Đi chính', coords:[10.3398,107.0932], note:'Dạo biển mát mẻ buổi tối, nối liền Tháp Tam Thắng' },
+  { id:'p15', stt:14, name:'Moco Coffee (Long Hải)', address:'445 Nguyễn Tất Thành, Long Hải, Bà Rịa - Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=The+Moco+Coffee+445+Nguyen+Tat+Thanh+Long+Hai', price:'', type:'Check-in / Cà phê', rating:'', tiktokUrl:'', schedule:'-', dayKey:'', priority:'Tùy chọn', coords:[10.3981,107.2348], note:'Giờ mở 07:00–22:00 · sát Dinh Cô (~1,3 km), để tùy chọn do Ngày 2 đi trọn Hồ Mây' }
 ];
 
 const ACCOMMODATION_SUGGESTIONS = [
-  { id:'s1', stt:1, code:'H1', name:'Summer Beach Hotel - Back Beach', address:'45/18 Thùy Vân, Phường 2, TP. Vũng Tàu, Bà Rịa - Vũng Tàu', area:'Bãi Sau', price:'1tr2/2 đêm (2p 1g: 300k/p/đêm)', note:'ĐÃ CHỐT · 2 phòng 1 giường: 300k/phòng/đêm (600k/đêm × 2 đêm = 1.200.000đ).', coords:[10.3315,107.0864], mapsUrl:'https://www.google.com/maps/search/?api=1&query=Summer+Beach+Hotel+Back+Beach+45%2F18+Thuy+Van+Phuong+2+Vung+Tau', bookingUrl:'https://www.traveloka.com/vi-vn/hotel/vietnam/summer-beach-hotel---back-beach-3000020013205', bookingLabel:'Traveloka' },
-  { id:'s3', stt:2, code:'H2', name:'Dory Hotel', address:'145A Thùy Vân, Phường Thắng Tam, TP. Vũng Tàu', area:'Bãi Sau', price:'', note:'Khách sạn khu vực Bãi Sau, cách bãi tắm vài phút đi bộ.', coords:[10.3403,107.0930], mapsUrl:'https://www.google.com/maps/search/?api=1&query=Dory+Hotel+145A+Thuy+Van+Vung+Tau' },
-  { id:'s4', stt:3, code:'H3', name:'Costa Hotel (Dory Hotel chi nhánh 2)', address:'2/5 Phó Đức Chính, Phường Vũng Tàu, TP. HCM', area:'Bãi Sau', price:'', note:'Có phòng 1–3 giường, thang máy, sát biển. ĐT: 0796533648 · 0979.374.339. STK: 666001718888 - SeABank - Đỗ Thái Hoàng.', coords:[10.3373,107.0896], mapsUrl:'https://www.google.com/maps/search/?api=1&query=Costa+Hotel+2%2F5+Pho+Duc+Chinh+Vung+Tau' }
+  { id:'s1', stt:1, code:'H1', name:'Summer Beach Hotel - Back Beach', address:'45/18 Thùy Vân, Phường 2, TP. Vũng Tàu, Bà Rịa - Vũng Tàu', area:'Bãi Sau', price:'1tr2/2 đêm (2p 1g: 300k/p/đêm)', note:'ĐÃ CHỐT · 2 phòng 1 giường: 300k/phòng/đêm (600k/đêm × 2 đêm = 1.200.000đ).', coords:[10.3315,107.0864], mapsUrl:'https://www.google.com/maps/search/?api=1&query=Summer+Beach+Hotel+Back+Beach+45%2F18+Thuy+Van+Phuong+2+Vung+Tau', bookingUrl:'https://www.traveloka.com/vi-vn/hotel/vietnam/summer-beach-hotel---back-beach-3000020013205', bookingLabel:'Traveloka' }
 ];
 
 let uidCounter = 1;
@@ -508,35 +505,34 @@ function getVungTauDefaultData() {
       endDate: '2027-01-10',
       scheduleStartHour: '09:00',
       totalBudget: 0,
-      notes: '2 nữ (Nhung, Châu): Day 1 8h30 có mặt tại bến tàu (di chuyển bằng Green SM), 9h tàu chạy (cập bến 12h), về 15h (14h30 ra bến). Thuê xe máy VT: CS1 207/2 Võ Thị Sáu (082.661.8888) — Xe số 80k, xe ga 100k, có ship tận nơi & gửi vali. Nam (Nguyên): đi xe riêng từ TP.HCM → VT, hẹn gặp tại Bến Hồ Mây lúc 12h00.',
+      notes: '2 nữ (Nhông, Chou): Day 1 8h30 có mặt tại bến tàu (di chuyển bằng Green SM), 9h tàu chạy (cập bến 12h), về 15h (14h30 ra bến). Thuê xe máy VT: CS1 207/2 Võ Thị Sáu (082.661.8888) — Xe số 80k, xe ga 100k, có ship tận nơi & gửi vali. Nam (Nghiêng): đi xe riêng từ TP.HCM → VT, hẹn gặp tại Bến Hồ Mây lúc 12h00.',
       destinations: [
         { id: uid('dst'), country: 'Việt Nam', city: 'Vũng Tàu' },
         { id: uid('dst'), country: 'Việt Nam', city: 'Long Hải (Dinh Cô)' }
       ],
       members: [
-        { id: uid('mem'), name: 'Nhung', phone: '' },
-        { id: uid('mem'), name: 'Châu', phone: '' },
-        { id: uid('mem'), name: 'Nguyên', phone: '' }
+        { id: uid('mem'), name: 'Nhông', phone: '' },
+        { id: uid('mem'), name: 'Chou', phone: '' },
+        { id: uid('mem'), name: 'Nghiêng', phone: '' }
       ]
     },
     visitedPlaces: {},
     budgetItems: [
-      { id: 'b1', category: 'Di chuyển', info: 'Tàu cao tốc chiều đi (2 nữ)', note: 'Nhung & Châu (350k/người)', qty: 2, unitPrice: 350000 },
-      { id: 'b1b', category: 'Di chuyển', info: 'Xe khách chiều về (2 nữ)', note: 'Nhung & Châu (200k/người)', qty: 2, unitPrice: 200000 },
+      { id: 'b1', category: 'Di chuyển', info: 'Tàu cao tốc chiều đi (2 nữ)', note: 'Nhông & Chou (350k/người)', qty: 2, unitPrice: 350000 },
+      { id: 'b1b', category: 'Di chuyển', info: 'Xe khách chiều về (2 nữ)', note: 'Nhông & Chou (200k/người)', qty: 2, unitPrice: 200000 },
       { id: 'b2', category: 'Chỗ ở', info: 'Summer Beach Hotel (2 phòng 1g × 2 đêm)', note: '1 phòng = 300k/đêm · 2 phòng = 600k/đêm × 2 đêm = 1.200.000đ', qty: 2, unitPrice: 600000 },
       { id: 'b3', category: 'Di chuyển', info: 'Thuê 1 xe máy Honda (3 ngày · 2 nữ)', note: 'Xe số 80k/ngày · Xe ga 100k/ngày · có ship tận nơi & gửi vali', qty: 3, unitPrice: 100000 },
-      { id: 'b4', category: 'Di chuyển', info: 'Xăng xe / đi lại xe riêng HCM ↔ VT (Nguyên)', note: 'Khứ hồi (đi & về)', qty: 2, unitPrice: 0 },
+      { id: 'b4', category: 'Di chuyển', info: 'Xăng xe / đi lại xe riêng HCM ↔ VT (Nghiêng)', note: 'Khứ hồi (đi & về)', qty: 2, unitPrice: 0 },
       { id: 'b5', category: 'Phí tham quan', info: 'Vé Hồ Mây (3 người)', note: '~500k/người', qty: 3, unitPrice: 500000 },
       { id: 'b6', category: 'Phí tham quan', info: 'Vé Bạch Dinh (3 người)', note: '15k/người', qty: 3, unitPrice: 15000 }
     ],
     prepTasks: [
-      { id: 'c1', done: false, task: 'Đặt vé tàu cao tốc khứ hồi cho 2 nữ (Nhung, Châu: 8h30 có mặt bằng Green SM, 9h tàu chạy, về 15h)', dueDate: '2027-01-01', assignee: 'Nhung', note: '' },
+      { id: 'c1', done: false, task: 'Đặt vé tàu cao tốc khứ hồi cho 2 nữ (Nhông, Chou: 8h30 có mặt bằng Green SM, 9h tàu chạy, về 15h)', dueDate: '2027-01-01', assignee: 'Nhông', note: '' },
       { id: 'c2', done: false, task: 'Chốt và đặt phòng (2 đêm: 08/01 – 10/01/2027)', dueDate: '2027-01-02', assignee: 'Cả nhóm', note: '' },
-      { id: 'c3', done: false, task: 'Đặt thuê xe máy VT (CS1: 207/2 Võ Thị Sáu - 082.661.8888)', dueDate: '2027-01-04', assignee: 'Châu', note: 'Xe số 80k, xe ga 100k · có ship tận nơi & gửi vali' },
-      { id: 'c4', done: false, task: 'Kiểm tra xe riêng HCM ↔ VT & hẹn giờ gặp 2 nữ ở Bến Hồ Mây (12h T6 - 08/01/2027)', dueDate: '2027-01-06', assignee: 'Nguyên', note: '' },
+      { id: 'c3', done: false, task: 'Đặt thuê xe máy VT (CS1: 207/2 Võ Thị Sáu - 082.661.8888)', dueDate: '2027-01-04', assignee: 'Chou', note: 'Xe số 80k, xe ga 100k · có ship tận nơi & gửi vali' },
+      { id: 'c4', done: false, task: 'Kiểm tra xe riêng HCM ↔ VT & hẹn giờ gặp 2 nữ ở Bến Hồ Mây (12h T6 - 08/01/2027)', dueDate: '2027-01-06', assignee: 'Nghiêng', note: '' },
       { id: 'c5', done: false, task: 'Check trước lịch show Hồ Mây đêm tối Thứ 7 (09/01/2027)', dueDate: '2027-01-06', assignee: 'Cả nhóm', note: '' },
-      { id: 'c6', done: false, task: 'Chọn quán cà phê thú cưng (mẫu: Cat Coffee - 603 Nguyễn An Ninh)', dueDate: '2027-01-06', assignee: 'Cả nhóm', note: '' },
-      { id: 'c7', done: false, task: '2 nữ trả xe & có mặt ở Bến Hồ Mây lúc 14h30 ngày CN (10/01/2027, tàu chạy 15h00)', dueDate: '2027-01-10', assignee: 'Nhung', note: '' }
+      { id: 'c7', done: false, task: '2 nữ trả xe & có mặt ở Bến Hồ Mây lúc 14h30 ngày CN (10/01/2027, tàu chạy 15h00)', dueDate: '2027-01-10', assignee: 'Nhông', note: '' }
     ],
     packingCategories: DEFAULT_PACKING_CATS.map(c => ({ id: uid('pc'), ...c })),
     packingItems: [
@@ -547,9 +543,9 @@ function getVungTauDefaultData() {
     ],
     bookings: {
       transport: [
-        { id: uid('tr'), confirmed: false, pickDate: '2027-01-08', pickTime: '08:30', pickPlace: 'Bến Bạch Đằng (10B Tôn Đức Thắng, Q.1)', dropDate: '2027-01-08', dropTime: '12:00', dropPlace: 'Bến tàu cao tốc Hồ Mây (1A Trần Phú)', price: 0, provider: 'Tàu cao tốc (2 nữ: Nhung, Châu)', bookedBy: 'Nhung', note: '8h30 có mặt (đi Green SM), 9h tàu chạy. Chiều về: 10/01/2027 14h30 ra bến, 15h tàu chạy' },
-        { id: uid('tr'), confirmed: false, pickDate: '2027-01-08', pickTime: '12:00', pickPlace: 'CS1: 207/2 Võ Thị Sáu (082.661.8888)', dropDate: '2027-01-10', dropTime: '14:30', dropPlace: 'Ship tận nơi / trả tại tiệm', price: 0, provider: 'Thuê xe máy Vũng Tàu (2 nữ)', bookedBy: 'Châu', note: 'Xe số 80k · Xe ga 100k · có ship tận nơi, có cho gửi vali' },
-        { id: uid('tr'), confirmed: false, pickDate: '2027-01-08', pickTime: '08:30', pickPlace: 'TP.HCM', dropDate: '2027-01-08', dropTime: '12:00', dropPlace: 'Bến tàu Hồ Mây (hẹn gặp 2 nữ)', price: 0, provider: 'Xe riêng (Nguyên · HCM ↔ VT)', bookedBy: 'Nguyên', note: 'Chủ động đi & về TP.HCM bằng xe riêng' }
+        { id: uid('tr'), confirmed: false, pickDate: '2027-01-08', pickTime: '08:30', pickPlace: 'Bến Bạch Đằng (10B Tôn Đức Thắng, Q.1)', dropDate: '2027-01-08', dropTime: '12:00', dropPlace: 'Bến tàu cao tốc Hồ Mây (1A Trần Phú)', price: 0, provider: 'Tàu cao tốc (2 nữ: Nhông, Chou)', bookedBy: 'Nhông', note: '8h30 có mặt (đi Green SM), 9h tàu chạy. Chiều về: 10/01/2027 14h30 ra bến, 15h tàu chạy' },
+        { id: uid('tr'), confirmed: false, pickDate: '2027-01-08', pickTime: '12:00', pickPlace: 'CS1: 207/2 Võ Thị Sáu (082.661.8888)', dropDate: '2027-01-10', dropTime: '14:30', dropPlace: 'Ship tận nơi / trả tại tiệm', price: 0, provider: 'Thuê xe máy Vũng Tàu (2 nữ)', bookedBy: 'Chou', note: 'Xe số 80k · Xe ga 100k · có ship tận nơi, có cho gửi vali' },
+        { id: uid('tr'), confirmed: false, pickDate: '2027-01-08', pickTime: '08:30', pickPlace: 'TP.HCM', dropDate: '2027-01-08', dropTime: '12:00', dropPlace: 'Bến tàu Hồ Mây (hẹn gặp 2 nữ)', price: 0, provider: 'Xe riêng (Nghiêng · HCM ↔ VT)', bookedBy: 'Nghiêng', note: 'Chủ động đi & về TP.HCM bằng xe riêng' }
       ],
       flights: [],
       hotels: [],
@@ -598,30 +594,30 @@ function getVungTauDefaultData() {
       0: {
         location: 'Bến Bạch Đằng → Trần Phú → Bãi Dâu',
         stay: 'Summer Beach Hotel - Back Beach (45/18 Thùy Vân)',
-        transport: '2 nữ: Tàu đi + Xe khách về + 1 xe thuê · Nguyên: xe riêng',
-        note: '8h30 có mặt tại bến tàu (di chuyển bằng Green SM), 9h tàu chạy (cập bến 12h); Nguyên chạy xe riêng từ TP.HCM gặp nhau tại Bến Hồ Mây.',
+        transport: '2 nữ: Tàu đi + Xe khách về + 1 xe thuê · Nghiêng: xe riêng',
+        note: '8h30 có mặt tại bến tàu (di chuyển bằng Green SM), 9h tàu chạy (cập bến 12h); Nghiêng chạy xe riêng từ TP.HCM gặp nhau tại Bến Hồ Mây.',
         events: [
           { id: 'd1_bf', done: false, time: '07:15', tag: 'Ăn uống', activity: 'Ăn sáng (chưa chọn quán)', mapsUrl: '' },
           { id: 'd1_go', done: false, time: '08:00', tag: 'Di chuyển', activity: 'Đặt Green SM & rời nhà ra Bến Bạch Đằng (~30 phút di chuyển)', mapsUrl: FERRY_TERMINALS[0].mapsUrl },
           { id: 'e0', done: false, time: '08:30', tag: 'Di chuyển', activity: 'Có mặt tại Bến Bạch Đằng (di chuyển ra bến tàu bằng Green SM)', mapsUrl: FERRY_TERMINALS[0].mapsUrl },
-          { id: 'e1', done: false, time: '09:00', tag: 'Di chuyển', activity: '2 nữ lên tàu cao tốc ở Bến Bạch Đằng (Nguyên xuất phát xe riêng từ HCM)', mapsUrl: FERRY_TERMINALS[0].mapsUrl },
-          { id: 'e2', done: false, time: '12:00', tag: 'Di chuyển', activity: 'Gặp nhau tại Bến Hồ Mây · Nhận xe máy thuê (ship tận nơi) & gửi hành lý / vali', mapsUrl: FERRY_TERMINALS[1].mapsUrl },
-          { id: 'd1_lu', done: false, time: '12:30', tag: 'Ăn uống', activity: 'Ăn trưa (chưa chọn quán)', mapsUrl: '' },
+          { id: 'e1', done: false, time: '09:00', tag: 'Di chuyển', activity: '2 nữ lên tàu cao tốc ở Bến Bạch Đằng (Nghiêng xuất phát xe riêng từ HCM)', mapsUrl: FERRY_TERMINALS[0].mapsUrl },
+          { id: 'e2', done: false, time: '12:00', tag: 'Di chuyển', activity: 'Gặp nhau tại Bến Hồ Mây (Nghiêng đem nón bảo hiểm theo) · Nhông ôm hành lý được Nghiêng chở về KS gửi đồ + chờ lấy xe ở Shop 88 (giao xe tận nơi) · Chou ở lại bến tàu, vào quán Coffee Suối Bên Biển chờ Nghiêng quay lại đón', mapsUrl: FERRY_TERMINALS[1].mapsUrl },
+          { id: 'd1_lu', done: false, time: '12:45', tag: 'Ăn uống', activity: 'Ăn trưa (sau khi cả 3 tụ họp & nhận xong xe máy ở KS)', mapsUrl: '' },
           { id: 'd1_tohotel', done: false, time: '13:45', tag: 'Di chuyển', activity: 'Di chuyển từ quán ăn trưa về khách sạn (~10–15 phút)', mapsUrl: '' },
           { id: 'e2b', done: false, time: '14:00', tag: 'Lưu trú', activity: 'Nhận phòng khách sạn (check-in), cất đồ & nghỉ tay', mapsUrl: '' },
           { id: 'e3', done: false, time: '14:45', tag: 'Tham quan', activity: 'Chùa Hộ Pháp (Thích Ca Phật Đài) — chạy xe ~15 phút từ Bãi Sau', mapsUrl: VUNG_TAU_PLACES[0].mapsUrl },
           { id: 'e4', done: false, time: '15:45', tag: 'Tham quan', activity: 'Đền Thánh Đức Mẹ Bãi Dâu — chạy xe ~5 phút từ Chùa Hộ Pháp', mapsUrl: VUNG_TAU_PLACES[1].mapsUrl },
           { id: 'e5', done: false, time: '16:45', tag: 'Ăn uống', activity: 'Moana — ngắm hoàng hôn (chạy xe ~3–5 phút từ Bãi Dâu)', mapsUrl: VUNG_TAU_PLACES[2].mapsUrl },
           { id: 'd1_rest', done: false, time: '18:15', tag: 'Lưu trú', activity: 'Về KS tắm rửa / nghỉ ngơi (~15 phút từ Moana)', mapsUrl: '' },
-          { id: 'd1_dn', done: false, time: '19:15', tag: 'Ăn uống', activity: 'Ăn tối (chưa chọn quán — có thể ghé Chợ đêm Vũng Tàu)', mapsUrl: VUNG_TAU_PLACES[12].mapsUrl },
-          { id: 'd1_walk', done: false, time: '20:45', tag: 'Tham quan', activity: 'Công viên Vũng Tàu (Thùy Vân), check-in Tháp Tam Thắng & dạo Chợ đêm Vũng Tàu', mapsUrl: VUNG_TAU_PLACES[11].mapsUrl },
+          { id: 'd1_dn', done: false, time: '19:15', tag: 'Ăn uống', activity: 'Ăn tối (chưa chọn quán — có thể ghé Chợ đêm Vũng Tàu)', mapsUrl: VUNG_TAU_PLACES[11].mapsUrl },
+          { id: 'd1_walk', done: false, time: '20:45', tag: 'Tham quan', activity: 'Công viên Vũng Tàu (Thùy Vân), check-in Tháp Tam Thắng & dạo Chợ đêm Vũng Tàu', mapsUrl: VUNG_TAU_PLACES[10].mapsUrl },
           { id: 'd1_sleep', done: false, time: '22:15', tag: 'Lưu trú', activity: 'Về khách sạn nghỉ ngơi', mapsUrl: '' }
         ]
       },
       1: {
         location: 'Hồ Mây Park (trọn ngày)',
         stay: 'Summer Beach Hotel - Back Beach (45/18 Thùy Vân)',
-        transport: '1 xe thuê (2 nữ) + 1 xe riêng (Nguyên)',
+        transport: '1 xe thuê (2 nữ) + 1 xe riêng (Nghiêng)',
         note: 'Dành trọn Ngày 2 (09/01/2027) vui chơi ở Hồ Mây từ sáng tới tối, ăn trưa & tối trên núi nối tiếp xem Hồ Mây đêm.',
         events: [
           { id: 'd2_wake', done: false, time: '07:00', tag: 'Khác', activity: 'Dậy & chuẩn bị đồ đi Hồ Mây cả ngày (mang nước, kem chống nắng, đồ nhẹ)', mapsUrl: '' },
@@ -638,8 +634,8 @@ function getVungTauDefaultData() {
       2: {
         location: 'Mũi Nghinh Phong → Bạch Dinh → Bến Hồ Mây',
         stay: 'Trả phòng & về TP.HCM',
-        transport: '1 xe thuê (2 nữ) + xe riêng (Nguyên) + Tàu về',
-        note: 'Đi sớm Mũi Nghinh Phong cho mát; 14h30 2 nữ trả xe thuê & ra Bến Hồ Mây (15h tàu về), Nguyên chạy xe riêng về TP.HCM.',
+        transport: '1 xe thuê (2 nữ) + xe riêng (Nghiêng) + Tàu về',
+        note: 'Đi sớm Mũi Nghinh Phong cho mát; 14h30 2 nữ trả xe thuê & ra Bến Hồ Mây (15h tàu về), Nghiêng chạy xe riêng về TP.HCM.',
         events: [
           { id: 'd3_wake', done: false, time: '06:15', tag: 'Khác', activity: 'Thức dậy & chuẩn bị đi sớm Mũi Nghinh Phong', mapsUrl: '' },
           { id: 'e9', done: false, time: '06:45', tag: 'Tham quan', activity: 'Mũi Nghinh Phong — Cổng Trời & biển hai mặt (~10 phút từ Bãi Sau)', mapsUrl: VUNG_TAU_PLACES[6].mapsUrl },
@@ -649,10 +645,10 @@ function getVungTauDefaultData() {
           { id: 'd3_pack', done: false, time: '11:15', tag: 'Lưu trú', activity: 'Về KS dọn vali & kiểm tra đồ đạc / sạc / giấy tờ (~10–15 phút chạy xe)', mapsUrl: '' },
           { id: 'e11b', done: false, time: '12:00', tag: 'Lưu trú', activity: 'Trả phòng khách sạn (check-out) & gửi hành lý', mapsUrl: '' },
           { id: 'd3_lu', done: false, time: '12:15', tag: 'Ăn uống', activity: 'Ăn trưa (chưa chọn quán)', mapsUrl: '' },
-          { id: 'e12', done: false, time: '13:15', tag: 'Khác', activity: 'Tránh nắng tùy chọn: Bảo tàng Vũ khí cổ / Cà phê chó', mapsUrl: VUNG_TAU_PLACES[9].mapsUrl },
+          { id: 'e12', done: false, time: '13:15', tag: 'Khác', activity: 'Tránh nắng tùy chọn: Bảo tàng Vũ khí cổ', mapsUrl: VUNG_TAU_PLACES[9].mapsUrl },
           { id: 'd3_gift', done: false, time: '13:55', tag: 'Khác', activity: 'Ghé mua đặc sản / quà mang về (nếu có)', mapsUrl: '' },
           { id: 'e13', done: false, time: '14:30', tag: 'Di chuyển', activity: '2 nữ trả 1 xe thuê tại Bến Hồ Mây & làm thủ tục lên tàu (~10–15 phút)', mapsUrl: FERRY_TERMINALS[1].mapsUrl },
-          { id: 'e14', done: false, time: '15:00', tag: 'Di chuyển', activity: '2 nữ tàu cao tốc về · Nguyên chạy xe riêng về TP.HCM', mapsUrl: FERRY_TERMINALS[0].mapsUrl },
+          { id: 'e14', done: false, time: '15:00', tag: 'Di chuyển', activity: '2 nữ tàu cao tốc về · Nghiêng chạy xe riêng về TP.HCM', mapsUrl: FERRY_TERMINALS[0].mapsUrl },
           { id: 'd3_arr', done: false, time: '17:00', tag: 'Di chuyển', activity: 'Tàu cập bến Bạch Đằng (TP.HCM) & gọi xe về nhà', mapsUrl: FERRY_TERMINALS[0].mapsUrl },
           { id: 'd3_dn', done: false, time: '18:30', tag: 'Ăn uống', activity: 'Ăn tối (chưa chọn quán)', mapsUrl: '' }
         ]
@@ -949,7 +945,7 @@ function renderSetup(){
     </div>
 
     <div class="grid-3" style="margin-bottom:18px">
-      <div class="logi-card"><div class="logi-cat">⛴ Phương tiện (HCM ↔ VT)</div><div class="logi-title">Đi tàu 350k · Về xe khách 200k</div><p class="logi-note">Nhung &amp; Châu: đi tàu (8h30 có mặt đi Green SM, 9h chạy · 350k), về xe khách (200k). Nguyên: xe riêng. <a class="ext-link" href="${FERRY_BOOKING_URL}" target="_blank" rel="noopener">Đặt vé tàu ↗</a> · <a class="ext-link" href="${BUS_VEXERE_ALL_URL}" target="_blank" rel="noopener">Đặt xe khách ↗</a></p></div>
+      <div class="logi-card"><div class="logi-cat">⛴ Phương tiện (HCM ↔ VT)</div><div class="logi-title">Đi tàu 350k · Về xe khách 200k</div><p class="logi-note">Nhông &amp; Chou: đi tàu (8h30 có mặt đi Green SM, 9h chạy · 350k), về xe khách (200k). Nghiêng: xe riêng. <a class="ext-link" href="${FERRY_BOOKING_URL}" target="_blank" rel="noopener">Đặt vé tàu ↗</a> · <a class="ext-link" href="${BUS_VEXERE_ALL_URL}" target="_blank" rel="noopener">Đặt xe khách ↗</a></p></div>
       <div class="logi-card"><div class="logi-cat">🏨 Đặt phòng (Đã chốt)</div><div class="logi-title">Summer Beach Hotel - Back Beach</div><p class="logi-note">45/18 Thùy Vân, Phường 2, TP. Vũng Tàu<br>2 phòng 1g: <strong>300k/p/đêm → 600k/đêm (1tr2/2 đêm)</strong></p></div>
       <div class="logi-card"><div class="logi-cat">🛵 Di chuyển tại Vũng Tàu</div><div class="logi-title">1 xe thuê + 1 xe riêng</div><p class="logi-note">Xe số <strong>80k</strong> · Xe ga <strong>100k</strong> (ship tận nơi, gửi vali).<br>CS1: 207/2 Võ Thị Sáu (082.661.8888)</p></div>
     </div>
@@ -967,11 +963,33 @@ function renderSetup(){
 
     <div class="card">
       <div class="card-head"><div><h2 class="card-title">👥 Thành viên nhóm (${t.members.length})</h2></div><button class="btn btn-primary btn-sm" onclick="addMember()">+ Thêm người</button></div>
-      <div class="table-wrap"><table style="min-width:100%"><thead><tr><th style="width:40px">#</th><th>Tên thành viên</th><th>SĐT</th><th style="width:44px"></th></tr></thead><tbody>
-        ${t.members.map((m,i)=>`<tr><td>${i+1}</td><td><input value="${esc(m.name)}" oninput="state.trip.members[${i}].name=this.value;saveState()"></td><td><input value="${esc(m.phone)}" oninput="state.trip.members[${i}].phone=this.value;saveState()"></td><td class="center"><button class="btn-icon del" onclick="removeMember(${i})">✕</button></td></tr>`).join('')}
+      <div class="table-wrap"><table style="min-width:100%"><thead><tr><th style="width:40px">#</th><th>Tên thành viên</th><th>SĐT</th><th style="width:92px" class="center">Gọi nhanh</th><th style="width:44px"></th></tr></thead><tbody>
+        ${t.members.map((m,i)=>{
+          const cleanTel = String(m.phone||'').replace(/[^\d+]/g,'');
+          return `<tr><td>${i+1}</td><td><input value="${esc(m.name)}" oninput="state.trip.members[${i}].name=this.value;saveState()"></td><td><input type="tel" value="${esc(m.phone)}" placeholder="Nhập SĐT..." oninput="updateMemberPhone(${i},this.value)"></td><td class="center"><a id="memCall_${i}" class="btn btn-sm" href="${cleanTel?`tel:${cleanTel}`:'#'}" title="${cleanTel?`Gọi ${esc(m.name||m.phone)}`:'Chưa có SĐT'}" style="padding:4px 10px;font-size:12px;white-space:nowrap;text-decoration:none;${cleanTel?'':'opacity:0.45;pointer-events:none'}">📞 Gọi</a></td><td class="center"><button class="btn-icon del" onclick="removeMember(${i})">✕</button></td></tr>`;
+        }).join('')}
       </tbody></table></div>
     </div>
   `;
+}
+function updateMemberPhone(i, val){
+  state.trip.members[i].phone = val;
+  saveState();
+  const btn = document.getElementById(`memCall_${i}`);
+  if (btn) {
+    const cleanTel = String(val||'').replace(/[^\d+]/g,'');
+    if (cleanTel) {
+      btn.href = `tel:${cleanTel}`;
+      btn.title = `Gọi ${state.trip.members[i].name || val}`;
+      btn.style.opacity = '';
+      btn.style.pointerEvents = '';
+    } else {
+      btn.href = '#';
+      btn.title = 'Chưa có SĐT';
+      btn.style.opacity = '0.45';
+      btn.style.pointerEvents = 'none';
+    }
+  }
 }
 function addMember(){ state.trip.members.push({id:uid('mem'),name:'',phone:''}); saveState(); renderSetup(); }
 function removeMember(i){ if(state.trip.members.length<=1){toast('Cần giữ ít nhất 1 người');return;} state.trip.members.splice(i,1); saveState(); renderSetup(); }
@@ -1275,10 +1293,10 @@ function renderStaysTab(){
     <div class="card">
       <div class="card-head">
         <div>
-          <h2 class="card-title">🏠 Lựa chọn lưu trú (3 nơi)</h2>
-          <p class="card-desc">Dành cho nhóm <strong>3 người (2 nữ, 1 nam)</strong>. Khi đặt nhớ xác nhận lại tổng giá đúng 2 đêm và phụ thu người thứ 3 (nếu có).</p>
+          <h2 class="card-title">🏠 Lưu trú đã chốt: Summer Beach Hotel - Back Beach</h2>
+          <p class="card-desc">Dành cho nhóm <strong>3 người (2 nữ, 1 nam)</strong> · 2 đêm <strong>08/01/2027 – 10/01/2027</strong>.</p>
         </div>
-        <button class="btn btn-sm" onclick="setMapFilterOnly('stay');switchTab('map')">🗺 Xem cả 3 trên bản đồ</button>
+        <button class="btn btn-sm" onclick="setMapFilterOnly('stay');switchTab('map')">🗺 Xem trên bản đồ</button>
       </div>
       <div class="pills">
         ${areas.map(a=>{
@@ -1324,10 +1342,10 @@ function renderBooking(){
     <div class="card">
       <div class="card-head">
         <div>
-          <h2 class="card-title">🏨 3 lựa chọn lưu trú (nhóm 3 người: 2 nữ, 1 nam)</h2>
-          <p class="card-desc">Khi đặt nhớ xác nhận lại tổng giá đúng 2 đêm và phụ thu người thứ 3 (nếu có).</p>
+          <h2 class="card-title">🏨 Lưu trú đã chốt (nhóm 3 người: 2 nữ, 1 nam)</h2>
+          <p class="card-desc">Summer Beach Hotel - Back Beach · 2 phòng 1 giường: <strong>300k/phòng/đêm (1.200.000đ / 2 đêm)</strong>.</p>
         </div>
-        <button class="btn btn-sm" onclick="setMapFilterOnly('stay');switchTab('map')">🗺 Xem cả 3 trên bản đồ</button>
+        <button class="btn btn-sm" onclick="setMapFilterOnly('stay');switchTab('map')">🗺 Xem trên bản đồ</button>
       </div>
       <div class="table-wrap">
         <table>
@@ -1354,8 +1372,8 @@ function renderBooking(){
     <div class="card">
       <div class="card-head">
         <div>
-          <h2 class="card-title">⛴ Nơi đặt vé tàu cánh ngầm (TP.HCM ↔ Vũng Tàu)</h2>
-          <p class="card-desc">Link đã điền sẵn ngày đi <strong>08/01/2027</strong> và ngày về <strong>10/01/2027</strong>. Day 1: <strong>08:30 có mặt</strong> (di chuyển ra bến tàu bằng <strong>Green SM</strong>), <strong>09:00 tàu chạy</strong>.</p>
+          <h2 class="card-title">⛴ Nơi đặt vé tàu cao tốc (TP.HCM ↔ Vũng Tàu)</h2>
+          <p class="card-desc">Đặt vé qua <strong>Greenlines DP</strong> (ngày đi <strong>08/01/2027</strong>). Day 1: <strong>08:30 có mặt</strong> (di chuyển ra bến tàu bằng <strong>Green SM</strong>), <strong>09:00 tàu chạy</strong>.</p>
         </div>
         <a class="btn btn-primary btn-sm" href="${FERRY_BOOKING_URL}" target="_blank" rel="noopener">Đặt vé tàu ↗</a>
       </div>
@@ -1701,7 +1719,7 @@ function delActualExpense(kind, id){
 
 /* ============ 6. DANH SÁCH ĐỒ ============ */
 function renderPacking(){
-  const members=getMemberNames(), opts=['Đồ chung',...members], cats=state.packingCategories.map(c=>c.name);
+  const members=getMemberNames(), extraMembers=[...new Set(state.packingItems.map(i=>i.member).filter(m=>m&&m!=='Đồ chung'&&!members.includes(m)))], opts=['Đồ chung',...members,...extraMembers], cats=state.packingCategories.map(c=>c.name);
   const done=state.packingItems.filter(i=>i.packed).length, total=state.packingItems.length, pct=total?Math.round(done/total*100):0;
   const filtered=state.packingItems.filter(i=>(packingFilterMember==='Tất cả'||i.member===packingFilterMember)&&(packingFilterCat==='Tất cả'||i.category===packingFilterCat));
   document.getElementById('panel-packing').innerHTML=`<div class="card"><div class="card-head"><div><h2 class="card-title">🧳 Danh sách đồ nhóm (${done}/${total} · ${pct}%)</h2></div></div><div class="progress-bar" style="margin-bottom:14px"><div class="progress-fill" style="width:${pct}%"></div></div>
