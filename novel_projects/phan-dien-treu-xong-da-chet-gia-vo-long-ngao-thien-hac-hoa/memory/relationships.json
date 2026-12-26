@@ -1,0 +1,28 @@
+{
+  "relationships": [
+    {
+      "from": "Ân Vân Thương",
+      "to": "Lâm Huyền Độ",
+      "stage": "Thanh Hư Phong (ch_001+)",
+      "self_pronoun": "ta",
+      "other_pronoun": "ngươi / Lâm Huyền Độ",
+      "notes": "Điểm hảo cảm ban đầu -20, công giả bộ làm khó nhưng khẩu thị tâm phi và thưởng đan dược."
+    },
+    {
+      "from": "Lâm Huyền Độ",
+      "to": "Ân Vân Thương",
+      "stage": "Thanh Hư Phong (ch_001+)",
+      "self_pronoun": "đệ tử",
+      "other_pronoun": "đại sư huynh",
+      "notes": "Bề ngoài cung kính nhẫn nhịn, bên trong nhìn thấu nét ngây thơ của đại sư huynh."
+    },
+    {
+      "from": "Ân Vân Thương",
+      "to": "Hệ thống",
+      "stage": "Toàn truyện",
+      "self_pronoun": "tôi",
+      "other_pronoun": "ngươi / Hệ thống",
+      "notes": "Giao tiếp nội bộ."
+    }
+  ]
+}

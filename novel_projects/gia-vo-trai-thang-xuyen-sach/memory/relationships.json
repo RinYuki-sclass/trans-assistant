@@ -1,0 +1,18 @@
+[
+  {
+    "pair": ["Lý Tấu Tinh", "Cố Vấn Thành"],
+    "stage": "Giai đoạn 1 (ch_001+)",
+    "status": "Bạn cùng phòng / Đồng đội nhập học",
+    "a_to_b": { "self": "tôi", "other": "cậu" },
+    "b_to_a": { "self": "tôi", "other": "cậu" },
+    "notes": "Cố Vấn Thành hay gọi thẳng tên 'Tấu Tinh'. Chưa xác lập tình cảm."
+  },
+  {
+    "pair": ["Tế Du", "Hi Nam"],
+    "stage": "Giai đoạn 1 (ch_003+)",
+    "status": "Bạn thân / Đồng đội",
+    "a_to_b": { "self": "tôi", "other": "cậu" },
+    "b_to_a": { "self": "tao", "other": "mày" },
+    "notes": "Hi Nam thỉnh thoảng tự xưng 'ông đây' hoặc 'tao' theo ngữ cảnh cảm xúc."
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "relationships": [
+    {
+      "from": "Kỷ Bạch (Khương Trầm)",
+      "to": "Triệu Liên",
+      "stage": "Mở màn Thế giới 1 (ch_001–ch_020)",
+      "self_pronoun": "tại hạ / thảo dân / thần",
+      "other_pronoun": "đại nhân / điện hạ",
+      "notes": "Chưa lật thân phận Kỷ Bạch; công chủ động quan sát và tìm cách hạ hắc hóa cho học trò cũ."
+    },
+    {
+      "from": "Triệu Liên",
+      "to": "Kỷ Bạch (Khương Trầm)",
+      "stage": "Mở màn Thế giới 1 (ch_001–ch_020)",
+      "self_pronoun": "bản cung / ta",
+      "other_pronoun": "ngươi",
+      "notes": "Lạnh lùng, khiết phích nặng, giữ khoảng cách nhưng để mắt tới Khương Trầm."
+    },
+    {
+      "from": "Kỷ Bạch",
+      "to": "Hệ thống",
+      "stage": "Toàn truyện",
+      "self_pronoun": "tôi",
+      "other_pronoun": "cậu / Hệ thống",
+      "notes": "Giao tiếp nội bộ hiện đại."
+    }
+  ]
+}

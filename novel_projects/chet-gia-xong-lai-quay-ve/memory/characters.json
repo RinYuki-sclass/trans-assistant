@@ -1,0 +1,55 @@
+{
+  "characters": [
+    {
+      "name_vi": "Kỷ Bạch",
+      "alias_vi": ["Khương Trầm"],
+      "name_cn": "纪白",
+      "alias_cn": ["姜沉"],
+      "role": "Công (Chủ công)",
+      "narration_pronoun": "anh",
+      "notes": "Lục nguyên cập đệ năm 17 tuổi, cựu Hàn Lâm viện Tu soạn kiêm Giám sát Ngự sử. Tự nguyện chết giả dưới mưa tên bảo vệ Triệu Liên, dặn hỏa táng. Sau 5 năm quay lại thế giới 1 nhập vào sĩ tử nghèo Khương Trầm."
+    },
+    {
+      "name_vi": "Triệu Liên",
+      "name_cn": "赵涟",
+      "role": "Thụ",
+      "narration_pronoun": "hắn",
+      "notes": "Thập lục hoàng tử năm xưa, nay là Thái tử Đại Tân. Do Kỷ Bạch một tay dạy dỗ. Sạch sẽ đến ám ảnh (khiết phích), lạnh lùng như tượng ngọc, hắc hóa vì chấp niệm với Kỷ Bạch."
+    },
+    {
+      "name_vi": "Triệu Ngộ",
+      "name_cn": "赵遇",
+      "role": "Phụ (Tình địch / Người cũ)",
+      "narration_pronoun": "y",
+      "notes": "Tam Vương, lạnh lùng khó gần, luôn nhớ thương Kỷ Bạch 5 năm, khinh bỉ trò tìm thế thân nhưng dao động trước gương mặt của Tiêu Hoài."
+    },
+    {
+      "name_vi": "Triệu Dật",
+      "name_cn": "赵逸",
+      "role": "Phụ (Tình địch / Người cũ)",
+      "narration_pronoun": "gã",
+      "notes": "Ngũ Vương, Kỷ si, hay thu gom người giống Kỷ Bạch và bao bọc Tiêu Hoài."
+    },
+    {
+      "name_vi": "Tiêu Hoài",
+      "name_cn": "椒怀",
+      "role": "Phản diện phụ (Thế thân)",
+      "narration_pronoun": "hắn ta",
+      "notes": "17–18 tuổi, mặt giống hệt và giọng giống 9 phần Kỷ Bạch. Kiêu căng, tận dụng danh thế thân để trèo lên tầng lớp quyền quý."
+    },
+    {
+      "name_vi": "Tưởng Kim",
+      "name_cn": "想今",
+      "role": "Phụ",
+      "narration_pronoun": "gã",
+      "notes": "Thuộc hạ đi theo Tam Vương Triệu Ngộ."
+    },
+    {
+      "name_vi": "Hệ thống",
+      "name_cn": "系统",
+      "role": "Phụ",
+      "narration_pronoun": "nó",
+      "notes": "Hệ thống phụ trợ thực tập mới được Chủ hệ thống phân công theo Kỷ Bạch."
+    }
+  ]
+}

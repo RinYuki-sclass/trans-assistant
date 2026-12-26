@@ -1,0 +1,62 @@
+[
+  {
+    "id": "wei_yunbai",
+    "name_raw": "危云白",
+    "name_vi": "Nguy Vân Bạch",
+    "role": "Công (nhân vật chính)",
+    "narration_pronoun": "anh",
+    "traits": [
+      "Nhan sắc nghịch thiên",
+      "Bề ngoài dịu dàng lễ phép",
+      "Bên trong điên ngầm, tâm cơ sâu",
+      "Từng bị nhốt viện tâm thần 5 năm"
+    ],
+    "notes": "Xuyên thân qua nhiều thế giới để trở thành nhân vật chính thứ hai và nhận sức mạnh bản nguyên do Thiên đạo ban tặng."
+  },
+  {
+    "id": "wulicuo",
+    "name_raw": "乌力措",
+    "name_vi": "Ô Lực Thố",
+    "role": "Thụ (Arc 1 — Thảo Nguyên Vương)",
+    "narration_pronoun": "hắn",
+    "traits": [
+      "Thiền vu Bắc Nhung",
+      "Cao lớn cường tráng, hoang dã tàn bạo",
+      "Dục vọng chiếm hữu cực mạnh",
+      "Thích mỹ nhân"
+    ],
+    "notes": "Lên ngôi năm 20 tuổi, 3 năm thống nhất thảo nguyên Mạc Bắc."
+  },
+  {
+    "id": "heyi",
+    "name_raw": "和怡公主",
+    "name_vi": "Công chúa Hòa Di",
+    "role": "Nhân vật phụ (Arc 1)",
+    "narration_pronoun": "nàng",
+    "traits": ["Công chúa Đại Chiêu sang hòa thân", "Nhút nhát, yếu đuối"]
+  },
+  {
+    "id": "halai",
+    "name_raw": "哈赖",
+    "name_vi": "Cáp Lại",
+    "role": "Nhân vật phụ (Arc 1)",
+    "narration_pronoun": "gã",
+    "traits": ["Thủ hạ Bắc Nhung của Ô Lực Thố", "Hằn học, ác ý với người Đại Chiêu"]
+  },
+  {
+    "id": "alilang",
+    "name_raw": "阿力郎",
+    "name_vi": "A Lực Lang",
+    "role": "Nhân vật phụ (Arc 1)",
+    "narration_pronoun": "y",
+    "traits": ["Ít nói, cô độc", "Khéo chăm sóc gia súc và ủ rượu"]
+  },
+  {
+    "id": "system",
+    "name_raw": "系统",
+    "name_vi": "Hệ thống",
+    "role": "Đồng hành",
+    "narration_pronoun": "nó",
+    "traits": ["Hơi sợ Nguy Vân Bạch"]
+  }
+]

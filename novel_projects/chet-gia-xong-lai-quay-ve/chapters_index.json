@@ -1,0 +1,732 @@
+[
+  {
+    "id": "ch_001",
+    "number": 1,
+    "title_cn": "男主黑化",
+    "title_vi": "",
+    "status": "raw_ready",
+    "source": "jjwxc_free",
+    "chars": 3463,
+    "paragraphs": 93
+  },
+  {
+    "id": "ch_002",
+    "number": 2,
+    "title_cn": "攻略男主",
+    "title_vi": "",
+    "status": "raw_ready",
+    "source": "jjwxc_free",
+    "chars": 3426,
+    "paragraphs": 105
+  },
+  {
+    "id": "ch_003",
+    "number": 3,
+    "title_cn": "解决赝品",
+    "title_vi": "",
+    "status": "raw_ready",
+    "source": "jjwxc_free",
+    "chars": 3584,
+    "paragraphs": 114
+  },
+  {
+    "id": "ch_004",
+    "number": 4,
+    "title_cn": "一个不落",
+    "title_vi": "",
+    "status": "raw_ready",
+    "source": "jjwxc_free",
+    "chars": 3243,
+    "paragraphs": 101
+  },
+  {
+    "id": "ch_005",
+    "number": 5,
+    "title_cn": "全部滚下",
+    "title_vi": "",
+    "status": "raw_ready",
+    "source": "jjwxc_free",
+    "chars": 3373,
+    "paragraphs": 110
+  },
+  {
+    "id": "ch_006",
+    "number": 6,
+    "title_cn": "进展太快",
+    "title_vi": "",
+    "status": "raw_ready",
+    "source": "jjwxc_free",
+    "chars": 3404,
+    "paragraphs": 117
+  },
+  {
+    "id": "ch_007",
+    "number": 7,
+    "title_cn": "我跪自己",
+    "title_vi": "",
+    "status": "raw_ready",
+    "source": "jjwxc_free",
+    "chars": 3420,
+    "paragraphs": 117
+  },
+  {
+    "id": "ch_008",
+    "number": 8,
+    "title_cn": "调查姜沉",
+    "title_vi": "",
+    "status": "raw_ready",
+    "source": "jjwxc_free",
+    "chars": 3307,
+    "paragraphs": 106
+  },
+  {
+    "id": "ch_009",
+    "number": 9,
+    "title_cn": "要穿红色",
+    "title_vi": "",
+    "status": "raw_ready",
+    "source": "jjwxc_free",
+    "chars": 3372,
+    "paragraphs": 109
+  },
+  {
+    "id": "ch_010",
+    "number": 10,
+    "title_cn": "随侍身侧",
+    "title_vi": "",
+    "status": "raw_ready",
+    "source": "jjwxc_free",
+    "chars": 3444,
+    "paragraphs": 109
+  },
+  {
+    "id": "ch_011",
+    "number": 11,
+    "title_cn": "复杂感情",
+    "title_vi": "",
+    "status": "raw_ready",
+    "source": "jjwxc_free",
+    "chars": 3510,
+    "paragraphs": 124
+  },
+  {
+    "id": "ch_012",
+    "number": 12,
+    "title_cn": "进入祠堂",
+    "title_vi": "",
+    "status": "raw_ready",
+    "source": "jjwxc_free",
+    "chars": 3254,
+    "paragraphs": 122
+  },
+  {
+    "id": "ch_013",
+    "number": 13,
+    "title_cn": "又见旧识",
+    "title_vi": "",
+    "status": "raw_ready",
+    "source": "jjwxc_free",
+    "chars": 3461,
+    "paragraphs": 121
+  },
+  {
+    "id": "ch_014",
+    "number": 14,
+    "title_cn": "进入翰林",
+    "title_vi": "",
+    "status": "raw_ready",
+    "source": "jjwxc_free",
+    "chars": 3274,
+    "paragraphs": 106
+  },
+  {
+    "id": "ch_015",
+    "number": 15,
+    "title_cn": "莫名瘆人",
+    "title_vi": "",
+    "status": "raw_ready",
+    "source": "jjwxc_free",
+    "chars": 3238,
+    "paragraphs": 111
+  },
+  {
+    "id": "ch_016",
+    "number": 16,
+    "title_cn": "翰林出事",
+    "title_vi": "",
+    "status": "raw_ready",
+    "source": "jjwxc_free",
+    "chars": 3325,
+    "paragraphs": 113
+  },
+  {
+    "id": "ch_017",
+    "number": 17,
+    "title_cn": "参与政务",
+    "title_vi": "",
+    "status": "raw_ready",
+    "source": "jjwxc_free",
+    "chars": 3438,
+    "paragraphs": 112
+  },
+  {
+    "id": "ch_018",
+    "number": 18,
+    "title_cn": "暗中保护",
+    "title_vi": "",
+    "status": "raw_ready",
+    "source": "jjwxc_free",
+    "chars": 3386,
+    "paragraphs": 104
+  },
+  {
+    "id": "ch_019",
+    "number": 19,
+    "title_cn": "外来刺激",
+    "title_vi": "",
+    "status": "raw_ready",
+    "source": "jjwxc_free",
+    "chars": 3389,
+    "paragraphs": 121
+  },
+  {
+    "id": "ch_020",
+    "number": 20,
+    "title_cn": "浓烈恨意",
+    "title_vi": "",
+    "status": "raw_ready",
+    "source": "jjwxc_free",
+    "chars": 3242,
+    "paragraphs": 110
+  },
+  {
+    "id": "ch_021",
+    "number": 21,
+    "title_cn": "动了心思",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_022",
+    "number": 22,
+    "title_cn": "戳破真相",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_023",
+    "number": 23,
+    "title_cn": "拜堂成亲",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_024",
+    "number": 24,
+    "title_cn": "不准出声",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_025",
+    "number": 25,
+    "title_cn": "重新管控",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_026",
+    "number": 26,
+    "title_cn": "无需知会",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_027",
+    "number": 27,
+    "title_cn": "不会罚你",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_028",
+    "number": 28,
+    "title_cn": "天真神色",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_029",
+    "number": 29,
+    "title_cn": "世界结束",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_030",
+    "number": 30,
+    "title_cn": "白月光回国",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_031",
+    "number": 31,
+    "title_cn": "用这种方式",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_032",
+    "number": 32,
+    "title_cn": "交往其他人",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_033",
+    "number": 33,
+    "title_cn": "真的想听吗",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_034",
+    "number": 34,
+    "title_cn": "怎么不客气",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_035",
+    "number": 35,
+    "title_cn": "他只会爱他",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_036",
+    "number": 36,
+    "title_cn": "没什么差别",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_037",
+    "number": 37,
+    "title_cn": "算是能忍的",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_038",
+    "number": 38,
+    "title_cn": "肮脏的内在",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_039",
+    "number": 39,
+    "title_cn": "想要玩弄你",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_040",
+    "number": 40,
+    "title_cn": "本世界结束",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_041",
+    "number": 41,
+    "title_cn": "人死了",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_042",
+    "number": 42,
+    "title_cn": "纪先生",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_043",
+    "number": 43,
+    "title_cn": "大少爷",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_044",
+    "number": 44,
+    "title_cn": "来爱我",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_045",
+    "number": 45,
+    "title_cn": "是例外",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_046",
+    "number": 46,
+    "title_cn": "我没哭",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_047",
+    "number": 47,
+    "title_cn": "好朋友",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_048",
+    "number": 48,
+    "title_cn": "真聪明",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_049",
+    "number": 49,
+    "title_cn": "不孝女",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_050",
+    "number": 50,
+    "title_cn": "本卷终",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_051",
+    "number": 51,
+    "title_cn": "有何贵干",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_052",
+    "number": 52,
+    "title_cn": "一半精血",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_053",
+    "number": 53,
+    "title_cn": "奇异感觉",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_054",
+    "number": 54,
+    "title_cn": "惊喜万分",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_055",
+    "number": 55,
+    "title_cn": "同归于尽",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_056",
+    "number": 56,
+    "title_cn": "渡劫修为",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_057",
+    "number": 57,
+    "title_cn": "心脉受损",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_058",
+    "number": 58,
+    "title_cn": "起死回生",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_059",
+    "number": 59,
+    "title_cn": "成为道侣",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_060",
+    "number": 60,
+    "title_cn": "吃醋含酸",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_061",
+    "number": 61,
+    "title_cn": "喊我一声",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_062",
+    "number": 62,
+    "title_cn": "当众发难",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_063",
+    "number": 63,
+    "title_cn": "世界结束",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_064",
+    "number": 64,
+    "title_cn": "一模一样",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_065",
+    "number": 65,
+    "title_cn": "轻轻勾动",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_066",
+    "number": 66,
+    "title_cn": "你也不想",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_067",
+    "number": 67,
+    "title_cn": "痛苦沉沦",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_068",
+    "number": 68,
+    "title_cn": "如出一辙",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_069",
+    "number": 69,
+    "title_cn": "得到纪白",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_070",
+    "number": 70,
+    "title_cn": "他知道的",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_071",
+    "number": 71,
+    "title_cn": "又想哭了",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_072",
+    "number": 72,
+    "title_cn": "夸张变形",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  },
+  {
+    "id": "ch_073",
+    "number": 73,
+    "title_cn": "全文完结",
+    "title_vi": "",
+    "status": "vip_locked",
+    "source": "jjwxc_vip",
+    "chars": 0,
+    "paragraphs": 0
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "pair": ["Nguy Vân Bạch", "Ô Lực Thố"],
+    "stage": "Arc 1 - Giai đoạn 1 (ch_001+)",
+    "status": "Sứ thần hòa thân & Thiền vu Bắc Nhung",
+    "a_to_b": { "self": "ta", "other": "Thiền vu / ngài" },
+    "b_to_a": { "self": "ta", "other": "ngươi" },
+    "notes": "Cố định cổ đại, không dùng tôi - cậu giữa hai nhân vật này."
+  },
+  {
+    "pair": ["Nguy Vân Bạch", "Công chúa Hòa Di"],
+    "stage": "Arc 1 (ch_001+)",
+    "status": "Chủ tớ / hộ tống hòa thân",
+    "a_to_b": { "self": "ti chức", "other": "công chúa" },
+    "b_to_a": { "self": "ta", "other": "Vân Bạch" }
+  },
+  {
+    "pair": ["Nguy Vân Bạch", "Hệ thống"],
+    "stage": "Toàn truyện",
+    "status": "Ký chủ - Hệ thống",
+    "a_to_b": { "self": "tôi", "other": "cậu" },
+    "b_to_a": { "self": "tôi", "other": "anh / ký chủ" }
+  }
+]

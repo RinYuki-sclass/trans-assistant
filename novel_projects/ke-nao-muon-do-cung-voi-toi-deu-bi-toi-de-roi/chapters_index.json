@@ -1,0 +1,929 @@
+[
+  {
+    "id": "ch_001",
+    "number": 1,
+    "title_raw": "第1章 草原王（1）",
+    "title_vi": "",
+    "paragraphs": 87,
+    "chars": 2854,
+    "status": "raw"
+  },
+  {
+    "id": "ch_002",
+    "number": 2,
+    "title_raw": "第2章 草原王（2）",
+    "title_vi": "",
+    "paragraphs": 96,
+    "chars": 3133,
+    "status": "raw"
+  },
+  {
+    "id": "ch_003",
+    "number": 3,
+    "title_raw": "第3章 草原王（3）",
+    "title_vi": "",
+    "paragraphs": 112,
+    "chars": 3498,
+    "status": "raw"
+  },
+  {
+    "id": "ch_004",
+    "number": 4,
+    "title_raw": "第4章 草原王（4）",
+    "title_vi": "",
+    "paragraphs": 96,
+    "chars": 2997,
+    "status": "raw"
+  },
+  {
+    "id": "ch_005",
+    "number": 5,
+    "title_raw": "第5章 草原王（5）",
+    "title_vi": "",
+    "paragraphs": 118,
+    "chars": 3077,
+    "status": "raw"
+  },
+  {
+    "id": "ch_006",
+    "number": 6,
+    "title_raw": "第6章 草原王（6）",
+    "title_vi": "",
+    "paragraphs": 105,
+    "chars": 2846,
+    "status": "raw"
+  },
+  {
+    "id": "ch_007",
+    "number": 7,
+    "title_raw": "第7章 草原王（7）",
+    "title_vi": "",
+    "paragraphs": 116,
+    "chars": 3192,
+    "status": "raw"
+  },
+  {
+    "id": "ch_008",
+    "number": 8,
+    "title_raw": "第8章 草原王（8）",
+    "title_vi": "",
+    "paragraphs": 120,
+    "chars": 3038,
+    "status": "raw"
+  },
+  {
+    "id": "ch_009",
+    "number": 9,
+    "title_raw": "第9章 草原王（9）",
+    "title_vi": "",
+    "paragraphs": 88,
+    "chars": 2924,
+    "status": "raw"
+  },
+  {
+    "id": "ch_010",
+    "number": 10,
+    "title_raw": "第10章 草原王（10）",
+    "title_vi": "",
+    "paragraphs": 76,
+    "chars": 2585,
+    "status": "raw"
+  },
+  {
+    "id": "ch_011",
+    "number": 11,
+    "title_raw": "第11章 草原王（11）",
+    "title_vi": "",
+    "paragraphs": 99,
+    "chars": 2703,
+    "status": "raw"
+  },
+  {
+    "id": "ch_012",
+    "number": 12,
+    "title_raw": "第12章 草原王（12）",
+    "title_vi": "",
+    "paragraphs": 80,
+    "chars": 2335,
+    "status": "raw"
+  },
+  {
+    "id": "ch_013",
+    "number": 13,
+    "title_raw": "第13章 草原王（13）",
+    "title_vi": "",
+    "paragraphs": 131,
+    "chars": 3546,
+    "status": "raw"
+  },
+  {
+    "id": "ch_014",
+    "number": 14,
+    "title_raw": "第14章 草原王（14）",
+    "title_vi": "",
+    "paragraphs": 122,
+    "chars": 3104,
+    "status": "raw"
+  },
+  {
+    "id": "ch_015",
+    "number": 15,
+    "title_raw": "第15章 草原王（15）",
+    "title_vi": "",
+    "paragraphs": 74,
+    "chars": 2020,
+    "status": "raw"
+  },
+  {
+    "id": "ch_016",
+    "number": 16,
+    "title_raw": "第16章 草原王（16）",
+    "title_vi": "",
+    "paragraphs": 73,
+    "chars": 2195,
+    "status": "raw"
+  },
+  {
+    "id": "ch_017",
+    "number": 17,
+    "title_raw": "第17章 草原王（17）",
+    "title_vi": "",
+    "paragraphs": 109,
+    "chars": 3494,
+    "status": "raw"
+  },
+  {
+    "id": "ch_018",
+    "number": 18,
+    "title_raw": "第18章 草原王（18）",
+    "title_vi": "",
+    "paragraphs": 74,
+    "chars": 2207,
+    "status": "raw"
+  },
+  {
+    "id": "ch_019",
+    "number": 19,
+    "title_raw": "第19章 草原王（19）",
+    "title_vi": "",
+    "paragraphs": 90,
+    "chars": 2702,
+    "status": "raw"
+  },
+  {
+    "id": "ch_020",
+    "number": 20,
+    "title_raw": "第20章 草原王（20）",
+    "title_vi": "",
+    "paragraphs": 190,
+    "chars": 5546,
+    "status": "raw"
+  },
+  {
+    "id": "ch_021",
+    "number": 21,
+    "title_raw": "第21章 草原王（21）",
+    "title_vi": "",
+    "paragraphs": 68,
+    "chars": 2273,
+    "status": "raw"
+  },
+  {
+    "id": "ch_022",
+    "number": 22,
+    "title_raw": "第22章 草原王（22）",
+    "title_vi": "",
+    "paragraphs": 77,
+    "chars": 2349,
+    "status": "raw"
+  },
+  {
+    "id": "ch_023",
+    "number": 23,
+    "title_raw": "第23章 草原王（23）",
+    "title_vi": "",
+    "paragraphs": 78,
+    "chars": 2600,
+    "status": "raw"
+  },
+  {
+    "id": "ch_024",
+    "number": 24,
+    "title_raw": "第24章 草原王（24）",
+    "title_vi": "",
+    "paragraphs": 81,
+    "chars": 2911,
+    "status": "raw"
+  },
+  {
+    "id": "ch_025",
+    "number": 25,
+    "title_raw": "第25章 草原王（25）",
+    "title_vi": "",
+    "paragraphs": 98,
+    "chars": 3220,
+    "status": "raw"
+  },
+  {
+    "id": "ch_026",
+    "number": 26,
+    "title_raw": "第26章 草原王（26）",
+    "title_vi": "",
+    "paragraphs": 92,
+    "chars": 2823,
+    "status": "raw"
+  },
+  {
+    "id": "ch_027",
+    "number": 27,
+    "title_raw": "第27章 草原王（27）",
+    "title_vi": "",
+    "paragraphs": 97,
+    "chars": 3237,
+    "status": "raw"
+  },
+  {
+    "id": "ch_028",
+    "number": 28,
+    "title_raw": "第28章 草原王（28）",
+    "title_vi": "",
+    "paragraphs": 106,
+    "chars": 3222,
+    "status": "raw"
+  },
+  {
+    "id": "ch_029",
+    "number": 29,
+    "title_raw": "第29章 草原王（29）",
+    "title_vi": "",
+    "paragraphs": 117,
+    "chars": 3262,
+    "status": "raw"
+  },
+  {
+    "id": "ch_030",
+    "number": 30,
+    "title_raw": "第30章 草原王（30）",
+    "title_vi": "",
+    "paragraphs": 128,
+    "chars": 3253,
+    "status": "raw"
+  },
+  {
+    "id": "ch_031",
+    "number": 31,
+    "title_raw": "第31章 草原王（31）",
+    "title_vi": "",
+    "paragraphs": 118,
+    "chars": 3465,
+    "status": "raw"
+  },
+  {
+    "id": "ch_032",
+    "number": 32,
+    "title_raw": "第32章 草原王（32）",
+    "title_vi": "",
+    "paragraphs": 116,
+    "chars": 3294,
+    "status": "raw"
+  },
+  {
+    "id": "ch_033",
+    "number": 33,
+    "title_raw": "第33章 草原王（33）",
+    "title_vi": "",
+    "paragraphs": 126,
+    "chars": 3821,
+    "status": "raw"
+  },
+  {
+    "id": "ch_034",
+    "number": 34,
+    "title_raw": "第34章 草原王（34）",
+    "title_vi": "",
+    "paragraphs": 140,
+    "chars": 3878,
+    "status": "raw"
+  },
+  {
+    "id": "ch_035",
+    "number": 35,
+    "title_raw": "第35章 草原王（35）",
+    "title_vi": "",
+    "paragraphs": 139,
+    "chars": 3560,
+    "status": "raw"
+  },
+  {
+    "id": "ch_036",
+    "number": 36,
+    "title_raw": "第36章 死神（1）",
+    "title_vi": "",
+    "paragraphs": 95,
+    "chars": 3077,
+    "status": "raw"
+  },
+  {
+    "id": "ch_037",
+    "number": 37,
+    "title_raw": "第37章 死神（2）",
+    "title_vi": "",
+    "paragraphs": 71,
+    "chars": 2110,
+    "status": "raw"
+  },
+  {
+    "id": "ch_038",
+    "number": 38,
+    "title_raw": "第38章 死神（3）",
+    "title_vi": "",
+    "paragraphs": 121,
+    "chars": 3226,
+    "status": "raw"
+  },
+  {
+    "id": "ch_039",
+    "number": 39,
+    "title_raw": "第39章 死神（4）",
+    "title_vi": "",
+    "paragraphs": 128,
+    "chars": 3076,
+    "status": "raw"
+  },
+  {
+    "id": "ch_040",
+    "number": 40,
+    "title_raw": "第40章 死神（5）",
+    "title_vi": "",
+    "paragraphs": 108,
+    "chars": 3058,
+    "status": "raw"
+  },
+  {
+    "id": "ch_041",
+    "number": 41,
+    "title_raw": "第41章 死神（6）",
+    "title_vi": "",
+    "paragraphs": 112,
+    "chars": 3299,
+    "status": "raw"
+  },
+  {
+    "id": "ch_042",
+    "number": 42,
+    "title_raw": "第42章 死神（7）",
+    "title_vi": "",
+    "paragraphs": 118,
+    "chars": 3224,
+    "status": "raw"
+  },
+  {
+    "id": "ch_043",
+    "number": 43,
+    "title_raw": "第43章 死神（8）",
+    "title_vi": "",
+    "paragraphs": 121,
+    "chars": 3337,
+    "status": "raw"
+  },
+  {
+    "id": "ch_044",
+    "number": 44,
+    "title_raw": "第44章 死神（9）",
+    "title_vi": "",
+    "paragraphs": 134,
+    "chars": 3540,
+    "status": "raw"
+  },
+  {
+    "id": "ch_045",
+    "number": 45,
+    "title_raw": "第45章 死神（10）",
+    "title_vi": "",
+    "paragraphs": 119,
+    "chars": 3058,
+    "status": "raw"
+  },
+  {
+    "id": "ch_046",
+    "number": 46,
+    "title_raw": "第46章 死神（11）",
+    "title_vi": "",
+    "paragraphs": 104,
+    "chars": 3025,
+    "status": "raw"
+  },
+  {
+    "id": "ch_047",
+    "number": 47,
+    "title_raw": "第47章 死神（12）",
+    "title_vi": "",
+    "paragraphs": 103,
+    "chars": 2553,
+    "status": "raw"
+  },
+  {
+    "id": "ch_048",
+    "number": 48,
+    "title_raw": "第48章 死神（13）",
+    "title_vi": "",
+    "paragraphs": 115,
+    "chars": 3267,
+    "status": "raw"
+  },
+  {
+    "id": "ch_049",
+    "number": 49,
+    "title_raw": "第49章 死神（14）",
+    "title_vi": "",
+    "paragraphs": 118,
+    "chars": 3412,
+    "status": "raw"
+  },
+  {
+    "id": "ch_050",
+    "number": 50,
+    "title_raw": "第50章 死神（15）",
+    "title_vi": "",
+    "paragraphs": 118,
+    "chars": 3311,
+    "status": "raw"
+  },
+  {
+    "id": "ch_051",
+    "number": 51,
+    "title_raw": "第51章 死神（16）",
+    "title_vi": "",
+    "paragraphs": 106,
+    "chars": 3322,
+    "status": "raw"
+  },
+  {
+    "id": "ch_052",
+    "number": 52,
+    "title_raw": "第52章 死神（17）",
+    "title_vi": "",
+    "paragraphs": 110,
+    "chars": 3045,
+    "status": "raw"
+  },
+  {
+    "id": "ch_053",
+    "number": 53,
+    "title_raw": "第53章 死神（18）",
+    "title_vi": "",
+    "paragraphs": 103,
+    "chars": 3046,
+    "status": "raw"
+  },
+  {
+    "id": "ch_054",
+    "number": 54,
+    "title_raw": "第54章 死神（19）",
+    "title_vi": "",
+    "paragraphs": 122,
+    "chars": 3221,
+    "status": "raw"
+  },
+  {
+    "id": "ch_055",
+    "number": 55,
+    "title_raw": "第55章 霸总（1）",
+    "title_vi": "Chương 55: Bá tổng (1)",
+    "paragraphs": 89,
+    "chars": 3081,
+    "status": "translated"
+  },
+  {
+    "id": "ch_056",
+    "number": 56,
+    "title_raw": "第56章 霸总（2）",
+    "title_vi": "Chương 56: Bá tổng (2)",
+    "paragraphs": 95,
+    "chars": 3326,
+    "status": "translated"
+  },
+  {
+    "id": "ch_057",
+    "number": 57,
+    "title_raw": "第57章 霸总（3）",
+    "title_vi": "Chương 57: Bá tổng (3)",
+    "paragraphs": 96,
+    "chars": 3535,
+    "status": "translated"
+  },
+  {
+    "id": "ch_058",
+    "number": 58,
+    "title_raw": "第58章 霸总（4）",
+    "title_vi": "Chương 58: Bá tổng (4)",
+    "paragraphs": 81,
+    "chars": 3068,
+    "status": "translated"
+  },
+  {
+    "id": "ch_059",
+    "number": 59,
+    "title_raw": "第59章 霸总（5）",
+    "title_vi": "Chương 59: Bá tổng (5)",
+    "paragraphs": 91,
+    "chars": 3027,
+    "status": "translated"
+  },
+  {
+    "id": "ch_060",
+    "number": 60,
+    "title_raw": "第60章 霸总（6）",
+    "title_vi": "Chương 60: Bá tổng (6)",
+    "paragraphs": 96,
+    "chars": 3225,
+    "status": "translated"
+  },
+  {
+    "id": "ch_061",
+    "number": 61,
+    "title_raw": "第61章 霸总（7）",
+    "title_vi": "Chương 61: Bá tổng (7)",
+    "paragraphs": 102,
+    "chars": 3219,
+    "status": "translated"
+  },
+  {
+    "id": "ch_062",
+    "number": 62,
+    "title_raw": "第62章 霸总（8）",
+    "title_vi": "Chương 62: Bá tổng (8)",
+    "paragraphs": 89,
+    "chars": 3282,
+    "status": "translated"
+  },
+  {
+    "id": "ch_063",
+    "number": 63,
+    "title_raw": "第63章 霸总（9）",
+    "title_vi": "Chương 63: Bá tổng (9)",
+    "paragraphs": 103,
+    "chars": 3292,
+    "status": "translated"
+  },
+  {
+    "id": "ch_064",
+    "number": 64,
+    "title_raw": "第64章 霸总（10）",
+    "title_vi": "Chương 64: Bá tổng (10)",
+    "paragraphs": 98,
+    "chars": 3278,
+    "status": "translated"
+  },
+  {
+    "id": "ch_065",
+    "number": 65,
+    "title_raw": "第65章 霸总（11）",
+    "title_vi": "Chương 65: Bá tổng (11)",
+    "paragraphs": 89,
+    "chars": 3311,
+    "status": "translated"
+  },
+  {
+    "id": "ch_066",
+    "number": 66,
+    "title_raw": "第66章 霸总（12）",
+    "title_vi": "Chương 66: Bá tổng (12)",
+    "paragraphs": 85,
+    "chars": 3265,
+    "status": "translated"
+  },
+  {
+    "id": "ch_067",
+    "number": 67,
+    "title_raw": "第67章 霸总（13）",
+    "title_vi": "Chương 67: Bá Tổng (13)",
+    "paragraphs": 97,
+    "chars": 3039,
+    "status": "translated"
+  },
+  {
+    "id": "ch_068",
+    "number": 68,
+    "title_raw": "第68章 霸总（14）",
+    "title_vi": "Chương 68: Bá Tổng (14)",
+    "paragraphs": 96,
+    "chars": 3076,
+    "status": "translated"
+  },
+  {
+    "id": "ch_069",
+    "number": 69,
+    "title_raw": "第69章 霸总（15）",
+    "title_vi": "Chương 69: Bá Tổng (15)",
+    "paragraphs": 110,
+    "chars": 3369,
+    "status": "translated"
+  },
+  {
+    "id": "ch_070",
+    "number": 70,
+    "title_raw": "第70章 霸总（16）",
+    "title_vi": "Chương 70: Bá Tổng (16)",
+    "paragraphs": 123,
+    "chars": 3687,
+    "status": "translated"
+  },
+  {
+    "id": "ch_071",
+    "number": 71,
+    "title_raw": "第71章 帝王家（1）",
+    "title_vi": "",
+    "paragraphs": 72,
+    "chars": 3055,
+    "status": "raw"
+  },
+  {
+    "id": "ch_072",
+    "number": 72,
+    "title_raw": "第72章 帝王家（2）",
+    "title_vi": "",
+    "paragraphs": 99,
+    "chars": 3350,
+    "status": "raw"
+  },
+  {
+    "id": "ch_073",
+    "number": 73,
+    "title_raw": "第73章 帝王家（3）",
+    "title_vi": "",
+    "paragraphs": 86,
+    "chars": 3284,
+    "status": "raw"
+  },
+  {
+    "id": "ch_074",
+    "number": 74,
+    "title_raw": "第74章 帝王家（4）",
+    "title_vi": "",
+    "paragraphs": 89,
+    "chars": 3023,
+    "status": "raw"
+  },
+  {
+    "id": "ch_075",
+    "number": 75,
+    "title_raw": "第75章 帝王家（5）",
+    "title_vi": "",
+    "paragraphs": 92,
+    "chars": 3257,
+    "status": "raw"
+  },
+  {
+    "id": "ch_076",
+    "number": 76,
+    "title_raw": "第76章 帝王家（6）",
+    "title_vi": "",
+    "paragraphs": 81,
+    "chars": 3249,
+    "status": "raw"
+  },
+  {
+    "id": "ch_077",
+    "number": 77,
+    "title_raw": "第77章 帝王家（7）",
+    "title_vi": "",
+    "paragraphs": 91,
+    "chars": 3086,
+    "status": "raw"
+  },
+  {
+    "id": "ch_078",
+    "number": 78,
+    "title_raw": "第78章 帝王家（8）",
+    "title_vi": "",
+    "paragraphs": 81,
+    "chars": 3028,
+    "status": "raw"
+  },
+  {
+    "id": "ch_079",
+    "number": 79,
+    "title_raw": "第79章 帝王家（9）",
+    "title_vi": "",
+    "paragraphs": 100,
+    "chars": 3268,
+    "status": "raw"
+  },
+  {
+    "id": "ch_080",
+    "number": 80,
+    "title_raw": "第80章 帝王家（10）",
+    "title_vi": "",
+    "paragraphs": 104,
+    "chars": 3076,
+    "status": "raw"
+  },
+  {
+    "id": "ch_081",
+    "number": 81,
+    "title_raw": "第81章 帝王家（11）",
+    "title_vi": "",
+    "paragraphs": 85,
+    "chars": 3083,
+    "status": "raw"
+  },
+  {
+    "id": "ch_082",
+    "number": 82,
+    "title_raw": "第82章 帝王家（12）",
+    "title_vi": "",
+    "paragraphs": 98,
+    "chars": 3088,
+    "status": "raw"
+  },
+  {
+    "id": "ch_083",
+    "number": 83,
+    "title_raw": "第83章 帝王家（13）",
+    "title_vi": "",
+    "paragraphs": 87,
+    "chars": 3059,
+    "status": "raw"
+  },
+  {
+    "id": "ch_084",
+    "number": 84,
+    "title_raw": "第84章 帝王家（14）",
+    "title_vi": "",
+    "paragraphs": 111,
+    "chars": 3029,
+    "status": "raw"
+  },
+  {
+    "id": "ch_085",
+    "number": 85,
+    "title_raw": "第85章 帝王家（15）",
+    "title_vi": "",
+    "paragraphs": 87,
+    "chars": 3039,
+    "status": "raw"
+  },
+  {
+    "id": "ch_086",
+    "number": 86,
+    "title_raw": "第86章 帝王家（16）",
+    "title_vi": "",
+    "paragraphs": 78,
+    "chars": 2691,
+    "status": "raw"
+  },
+  {
+    "id": "ch_087",
+    "number": 87,
+    "title_raw": "第87章 帝王家（17）",
+    "title_vi": "",
+    "paragraphs": 89,
+    "chars": 3221,
+    "status": "raw"
+  },
+  {
+    "id": "ch_088",
+    "number": 88,
+    "title_raw": "第88章 帝王家（18）",
+    "title_vi": "",
+    "paragraphs": 87,
+    "chars": 3024,
+    "status": "raw"
+  },
+  {
+    "id": "ch_089",
+    "number": 89,
+    "title_raw": "第89章 帝王家（19）",
+    "title_vi": "",
+    "paragraphs": 92,
+    "chars": 3249,
+    "status": "raw"
+  },
+  {
+    "id": "ch_090",
+    "number": 90,
+    "title_raw": "第90章 帝王家（20）",
+    "title_vi": "",
+    "paragraphs": 113,
+    "chars": 3284,
+    "status": "raw"
+  },
+  {
+    "id": "ch_091",
+    "number": 91,
+    "title_raw": "第91章 危先生（1）",
+    "title_vi": "",
+    "paragraphs": 85,
+    "chars": 3084,
+    "status": "raw"
+  },
+  {
+    "id": "ch_092",
+    "number": 92,
+    "title_raw": "第92章 危先生（2）",
+    "title_vi": "",
+    "paragraphs": 114,
+    "chars": 3264,
+    "status": "raw"
+  },
+  {
+    "id": "ch_093",
+    "number": 93,
+    "title_raw": "第93章 危先生（3）",
+    "title_vi": "",
+    "paragraphs": 86,
+    "chars": 2544,
+    "status": "raw"
+  },
+  {
+    "id": "ch_094",
+    "number": 94,
+    "title_raw": "第94章 危先生（4）",
+    "title_vi": "",
+    "paragraphs": 121,
+    "chars": 3224,
+    "status": "raw"
+  },
+  {
+    "id": "ch_095",
+    "number": 95,
+    "title_raw": "第95章 危先生（5）",
+    "title_vi": "",
+    "paragraphs": 96,
+    "chars": 3046,
+    "status": "raw"
+  },
+  {
+    "id": "ch_096",
+    "number": 96,
+    "title_raw": "第96章 危先生（6）",
+    "title_vi": "",
+    "paragraphs": 92,
+    "chars": 3037,
+    "status": "raw"
+  },
+  {
+    "id": "ch_097",
+    "number": 97,
+    "title_raw": "第97章 危先生（7）",
+    "title_vi": "",
+    "paragraphs": 107,
+    "chars": 3247,
+    "status": "raw"
+  },
+  {
+    "id": "ch_098",
+    "number": 98,
+    "title_raw": "第98章 危先生（8）",
+    "title_vi": "",
+    "paragraphs": 103,
+    "chars": 3274,
+    "status": "raw"
+  },
+  {
+    "id": "ch_099",
+    "number": 99,
+    "title_raw": "第99章 危先生（9）",
+    "title_vi": "",
+    "paragraphs": 85,
+    "chars": 3076,
+    "status": "raw"
+  },
+  {
+    "id": "ch_100",
+    "number": 100,
+    "title_raw": "第100章 危先生（10）",
+    "title_vi": "",
+    "paragraphs": 91,
+    "chars": 3070,
+    "status": "raw"
+  },
+  {
+    "id": "ch_101",
+    "number": 101,
+    "title_raw": "第101章 危先生（11）",
+    "title_vi": "",
+    "paragraphs": 130,
+    "chars": 4056,
+    "status": "raw"
+  },
+  {
+    "id": "ch_102",
+    "number": 102,
+    "title_raw": "第102章 番外一",
+    "title_vi": "",
+    "paragraphs": 80,
+    "chars": 3469,
+    "status": "raw"
+  },
+  {
+    "id": "ch_103",
+    "number": 103,
+    "title_raw": "第103章 番外二",
+    "title_vi": "",
+    "paragraphs": 113,
+    "chars": 3368,
+    "status": "raw"
+  }
+]

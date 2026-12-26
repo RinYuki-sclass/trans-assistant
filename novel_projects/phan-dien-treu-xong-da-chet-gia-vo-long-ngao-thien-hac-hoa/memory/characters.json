@@ -1,0 +1,33 @@
+{
+  "characters": [
+    {
+      "name_vi": "Ân Vân Thương",
+      "name_cn": "殷云商",
+      "alias": ["Ngọc Tu La"],
+      "role": "Công (Chủ công)",
+      "narration_pronoun": "anh",
+      "notes": "Đại đệ tử thủ tịch Thái Diễn Tông, Thiên giai kim linh căn, 17 tuổi kết Kim Đan. Kiêu ngạo, độc miệng, khẩu thị tâm phi, cày điểm phản diện và độ hảo cảm."
+    },
+    {
+      "name_vi": "Lâm Huyền Độ",
+      "name_cn": "林玄度",
+      "role": "Thụ",
+      "narration_pronoun": "hắn",
+      "notes": "Nam chính Long Ngạo Thiên trong 《Cửu Thiên Tiên Đồ》, gia biến bị rút tiên cốt, làm tạp dịch 5 năm. Trước ôn nhu bụng đen nấu ăn giỏi, sau hắc hóa âm thấp bệnh kiều."
+    },
+    {
+      "name_vi": "Liễu Thanh Âm",
+      "name_cn": "柳清音",
+      "role": "Phụ",
+      "narration_pronoun": "nàng",
+      "notes": "Con gái chưởng môn, vị hôn thê trên danh nghĩa của Ân Vân Thương trong nguyên tác."
+    },
+    {
+      "name_vi": "Hệ thống",
+      "name_cn": "系统",
+      "role": "Phụ",
+      "narration_pronoun": "nó",
+      "notes": "Hệ thống nhiệm vụ phản diện."
+    }
+  ]
+}

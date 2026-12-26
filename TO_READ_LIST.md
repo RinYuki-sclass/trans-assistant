@@ -168,3 +168,22 @@ Tác giả: Nguyên Lai Thị Lạc Lạc (原来是落落)
 - **Tiến độ dịch Arc 1:** Đã dịch & QC Passed trọn vẹn **10/34 chương (Chương 1 đến Chương 10)**. Raw đã cào đủ 34 chương.
 - **Project:** `novel_projects/tiến-hành-cứu-rỗi-phản-diện-bi-tình/`
 
+---
+
+### 🍵 Nhóm Tổ Hợp Tag: "Chủ Công Âm Thấp/Trà Xanh/Bụng Đen + Plot Dày + Hiểu Lầm Gỡ Nhanh"
+- **Đặc trưng thiết lập:**
+  - **Công:** Chủ công, tâm cơ / bụng đen / giả ngoan / trà xanh / âm thấp (ngoài mềm trong cứng, chiếm hữu cao hoặc diễn sâu nhưng không hèn).
+  - **Plot:** Có cốt truyện dày, gay cấn (tinh tế, lính gác-dẫn đường, mạt thế, vô hạn lưu, showbiz đấu trí, hệ thống) — tránh kiểu bánh ngọt đời thường quá nhạt.
+  - **Tuyến tình cảm:** Có yếu tố ngược nhẹ / hiểu lầm / chênh lệch thông tin để kéo căng cảm xúc, nhưng **giải quyết nhanh gọn**, không dây dưa cả chục chương.
+- **Loại trừ:** Không lấy truyện nặng tâm lý tình cảm, ly hôn/hỏa táng tràng lê thê (kiểu `《钓系攻的霸总丈夫失忆了》`), và **cảnh giác nhầm sang BG** (ví dụ `《重回和阴湿高岭之花be前》` là ngôn tình).
+- **Quy tắc trình bày khi tìm truyện:** Mỗi khi đề xuất danh sách truyện mới, **luôn ghi kèm review chi tiết cho từng bộ** (CP, tóm tắt cốt truyện, độ dày plot, mức độ hiểu lầm/tử độn, lưu ý/mìn nhẹ, và kiểm tra chắc chắn đúng Chủ công).
+- **Bộ từ khóa (Tag) tìm Raw tiếng Trung:** `主攻` + `阴湿攻` / `绿茶攻` / `白切黑` / `装乖` + `强强` / `剧情流` / `哨向` / `无限流` / `末世` / `星际` + `误会` / `信息差` / `掉马` / `微虐`
+- **Các bộ đã lọc để theo dõi / cân nhắc `init`:**
+  1. `《绿茶反派对情敌真香了》` — Tác giả: 茄汁小狗 (Chủ công, xuyên thư, showbiz, hệ thống, cường cường, đã hoàn)
+  2. `《地球人可以娶星际老婆吗》` — Tác giả: 藏锋铸金 (Chủ công, tinh tế, lính gác-dẫn đường, cường cường, thụ trọng sinh)
+  3. `《阴湿Beta攻了纯情A》` — Tác giả: 安乐薯 (Chủ công, ABO, niên hạ, hạ khắc thượng, âm thấp trà xanh B công × thuần tình A thụ)
+  4. `《白切黑小狗又在装乖了》` — Tác giả: 七分月 (Chủ công, mạt thế/phế thổ, niên hạ, cường cường, đã hoàn)
+  5. `《白切黑玩家穿成雄虫后》` — Tác giả: 千秋楽 (Chủ công, vô hạn lưu + tinh tế trùng tộc, cường cường, đã hoàn)
+  6. Đã có trong kho: `am-thap-tra-xanh-cong-trong-sinh-full-cap` và `hom-nay-cung-dang-gia-vo-yeu-duoi-mat-the`
+
+

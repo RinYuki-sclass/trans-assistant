@@ -1,0 +1,63 @@
+[
+  {
+    "id": "li_zouxing",
+    "name_raw": "李奏星",
+    "name_vi": "Lý Tấu Tinh",
+    "role": "Công (nhân vật chính)",
+    "narration_pronoun": "cậu",
+    "traits": [
+      "Xuyên sách",
+      "Gay chuẩn (top sắt thép)",
+      "Bề ngoài mặt trời nhỏ",
+      "Bên trong thích nắm quyền chủ động",
+      "Thích thả thính nhưng giả ngây"
+    ],
+    "notes": "Tinh thần lực ban đầu 1890, đứng đầu Bắc Đẩu Tinh. Mang bàn tay vàng khiến phản diện có thiện cảm ngay lần đầu gặp."
+  },
+  {
+    "id": "gu_wencheng",
+    "name_raw": "顾问成",
+    "name_vi": "Cố Vấn Thành",
+    "role": "Thụ (nguyên nam chính)",
+    "narration_pronoun": "hắn",
+    "traits": [
+      "Tâm trí hơn 30 tuổi, cơ thể trẻ lại nhờ bí dược",
+      "Thanh thuần pha lẫn chín chắn",
+      "Muộn tao, mưu mô",
+      "Dục vọng chiếm hữu cực mạnh"
+    ],
+    "notes": "Nguyên nam chính truyện ngựa đực 《Thủ Thượng Chinh Đồ》. Giấu tinh thần lực thực > 2300 thành 1850."
+  },
+  {
+    "id": "na_an",
+    "name_raw": "娜安",
+    "name_vi": "Na An",
+    "role": "Nhân vật phụ (nữ)",
+    "narration_pronoun": "cô",
+    "traits": ["Một trong các bóng hồng nguyên tác quen biết Cố Vấn Thành"]
+  },
+  {
+    "id": "ji_yu",
+    "name_raw": "际俞",
+    "name_vi": "Tế Du",
+    "role": "Đồng đội",
+    "narration_pronoun": "cậu ta",
+    "traits": ["Ít nói nhưng chân thành, thẳng thắn", "Bạn thân Hi Nam"]
+  },
+  {
+    "id": "xi_nan",
+    "name_raw": "希南",
+    "name_vi": "Hi Nam",
+    "role": "Đồng đội",
+    "narration_pronoun": "cậu ta",
+    "traits": ["Vóc dáng vạm vỡ, mặt dữ nhưng dễ khóc", "Tính cách thẳng ruột ngựa"]
+  },
+  {
+    "id": "ling_nian",
+    "name_raw": "凌年",
+    "name_vi": "Lăng Niên",
+    "role": "Đồng đội (dự kiến)",
+    "narration_pronoun": "cậu ta",
+    "traits": ["Thiên tài cơ khí và Tinh võng"]
+  }
+]

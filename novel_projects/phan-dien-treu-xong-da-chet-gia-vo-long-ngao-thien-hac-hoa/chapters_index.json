@@ -1,0 +1,1392 @@
+[
+  {
+    "id": "ch_001",
+    "number": 1,
+    "title_cn": "第1章 系统",
+    "title_vi": "Chương 1: Hệ Thống",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3984,
+    "paragraphs": 140
+  },
+  {
+    "id": "ch_002",
+    "number": 2,
+    "title_cn": "第2章 厨子",
+    "title_vi": "Chương 2: Đầu Bếp",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3553,
+    "paragraphs": 139
+  },
+  {
+    "id": "ch_003",
+    "number": 3,
+    "title_cn": "第3章 二品灵剑",
+    "title_vi": "Chương 3: Linh Kiếm Nhị Phẩm",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3763,
+    "paragraphs": 155
+  },
+  {
+    "id": "ch_004",
+    "number": 4,
+    "title_cn": "第4章 护短",
+    "title_vi": "Chương 4: Che Chở",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 4013,
+    "paragraphs": 145
+  },
+  {
+    "id": "ch_005",
+    "number": 5,
+    "title_cn": "第5章 雨天",
+    "title_vi": "Chương 5: Ngày mưa",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3734,
+    "paragraphs": 143
+  },
+  {
+    "id": "ch_006",
+    "number": 6,
+    "title_cn": "第6章 酒醒",
+    "title_vi": "Chương 6: Tỉnh rượu",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3108,
+    "paragraphs": 127
+  },
+  {
+    "id": "ch_007",
+    "number": 7,
+    "title_cn": "第7章 突破失败",
+    "title_vi": "Chương 7: Đột phá thất bại",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 1997,
+    "paragraphs": 73
+  },
+  {
+    "id": "ch_008",
+    "number": 8,
+    "title_cn": "第8章 月下练剑",
+    "title_vi": "Chương 8: Luyện kiếm dưới trăng",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2966,
+    "paragraphs": 108
+  },
+  {
+    "id": "ch_009",
+    "number": 9,
+    "title_cn": "第9章 你觉得我可以练剑吗",
+    "title_vi": "Chương 9: Ngươi thấy ta có thể luyện kiếm không",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3504,
+    "paragraphs": 128
+  },
+  {
+    "id": "ch_010",
+    "number": 10,
+    "title_cn": "第10章 梦见往事",
+    "title_vi": "Chương 10: Mộng về chuyện cũ",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3866,
+    "paragraphs": 127
+  },
+  {
+    "id": "ch_011",
+    "number": 11,
+    "title_cn": "第11章 剑冢",
+    "title_vi": "Chương 11: Kiếm Trủng",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3362,
+    "paragraphs": 113
+  },
+  {
+    "id": "ch_012",
+    "number": 12,
+    "title_cn": "第12章 我教你啊",
+    "title_vi": "Chương 12: Ta dạy ngươi",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2798,
+    "paragraphs": 132
+  },
+  {
+    "id": "ch_013",
+    "number": 13,
+    "title_cn": "第13章 带你去看",
+    "title_vi": "Chương 13: Đưa ngươi đi xem",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3659,
+    "paragraphs": 120
+  },
+  {
+    "id": "ch_014",
+    "number": 14,
+    "title_cn": "第14章 查询宿主好感度",
+    "title_vi": "Chương 14: Tra cứu độ hảo cảm của ký chủ",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3018,
+    "paragraphs": 117
+  },
+  {
+    "id": "ch_015",
+    "number": 15,
+    "title_cn": "第15章 突破和麻烦",
+    "title_vi": "Chương 15: Đột phá và rắc rối",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3298,
+    "paragraphs": 116
+  },
+  {
+    "id": "ch_016",
+    "number": 16,
+    "title_cn": "第16章 无隅剑",
+    "title_vi": "Chương 16: Kiếm Vô Ngung",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 1926,
+    "paragraphs": 73
+  },
+  {
+    "id": "ch_017",
+    "number": 17,
+    "title_cn": "第17章 觉醒",
+    "title_vi": "Chương 17: Thức Tỉnh",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2502,
+    "paragraphs": 90
+  },
+  {
+    "id": "ch_018",
+    "number": 18,
+    "title_cn": "第18章 土地庙",
+    "title_vi": "Chương 18: Miếu Thổ Địa",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2485,
+    "paragraphs": 89
+  },
+  {
+    "id": "ch_019",
+    "number": 19,
+    "title_cn": "第19章 腾黄",
+    "title_vi": "Chương 19: Đằng Hoàng",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2656,
+    "paragraphs": 92
+  },
+  {
+    "id": "ch_020",
+    "number": 20,
+    "title_cn": "第20章 不可能喜欢",
+    "title_vi": "Chương 20: Không Thể Nào Thích",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2376,
+    "paragraphs": 93
+  },
+  {
+    "id": "ch_021",
+    "number": 21,
+    "title_cn": "第21章 筑基中期",
+    "title_vi": "Chương 21: Trúc Cơ trung kỳ",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2619,
+    "paragraphs": 99
+  },
+  {
+    "id": "ch_022",
+    "number": 22,
+    "title_cn": "第22章 逆袭内门弟子",
+    "title_vi": "Chương 22: Nghịch tập đệ tử nội môn",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2091,
+    "paragraphs": 79
+  },
+  {
+    "id": "ch_023",
+    "number": 23,
+    "title_cn": "第23章 搬走",
+    "title_vi": "Chương 23: Dọn đi",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2053,
+    "paragraphs": 70
+  },
+  {
+    "id": "ch_024",
+    "number": 24,
+    "title_cn": "第24章 偷亲",
+    "title_vi": "Chương 24: Hôn trộm",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2904,
+    "paragraphs": 111
+  },
+  {
+    "id": "ch_025",
+    "number": 25,
+    "title_cn": "第25章 意乱情迷",
+    "title_vi": "Chương 25: Ý Loạn Tình Mê",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2929,
+    "paragraphs": 111
+  },
+  {
+    "id": "ch_026",
+    "number": 26,
+    "title_cn": "第26章 出发寻剑",
+    "title_vi": "Chương 26: Xuất Phát Tìm Kiếm",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3062,
+    "paragraphs": 83
+  },
+  {
+    "id": "ch_027",
+    "number": 27,
+    "title_cn": "第27章 主角团汇集",
+    "title_vi": "Chương 27: Nhóm Nhân Vật Chính Tụ Họp",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2849,
+    "paragraphs": 93
+  },
+  {
+    "id": "ch_028",
+    "number": 28,
+    "title_cn": "第28章 夜里的承诺",
+    "title_vi": "Chương 28: Lời Hứa Trong Đêm",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2697,
+    "paragraphs": 95
+  },
+  {
+    "id": "ch_029",
+    "number": 29,
+    "title_cn": "第29章 剑冢开启",
+    "title_vi": "Chương 29: Kiếm Trủng Khai Mở",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2609,
+    "paragraphs": 80
+  },
+  {
+    "id": "ch_030",
+    "number": 30,
+    "title_cn": "第30章 陷入幻境",
+    "title_vi": "Chương 30: Lạc Vào Huyễn Cảnh",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2747,
+    "paragraphs": 77
+  },
+  {
+    "id": "ch_031",
+    "number": 31,
+    "title_cn": "第31章 洞房花烛夜？",
+    "title_vi": "Chương 31: Đêm Động Phòng Hoa Chúc?",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2959,
+    "paragraphs": 89
+  },
+  {
+    "id": "ch_032",
+    "number": 32,
+    "title_cn": "第32章 醒来",
+    "title_vi": "Chương 32: Tỉnh Lại",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2970,
+    "paragraphs": 102
+  },
+  {
+    "id": "ch_033",
+    "number": 33,
+    "title_cn": "第33章 对龙傲天发出游历邀请",
+    "title_vi": "Chương 33: Gửi Lời Mời Du Ngoạn Tới Long Ngạo Thiên",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3603,
+    "paragraphs": 105
+  },
+  {
+    "id": "ch_034",
+    "number": 34,
+    "title_cn": "第34章 任务开始",
+    "title_vi": "Chương 34: Nhiệm Vụ Bắt Đầu",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2589,
+    "paragraphs": 70
+  },
+  {
+    "id": "ch_035",
+    "number": 35,
+    "title_cn": "第35章 契约兽",
+    "title_vi": "Chương 35: Khế Ước Thú",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 4176,
+    "paragraphs": 108
+  },
+  {
+    "id": "ch_036",
+    "number": 36,
+    "title_cn": "第36章 御兽宗",
+    "title_vi": "Chương 36: Ngự Thú Tông",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 4101,
+    "paragraphs": 111
+  },
+  {
+    "id": "ch_037",
+    "number": 37,
+    "title_cn": "第37章 三人行动",
+    "title_vi": "Chương 37: Hành động ba người",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3298,
+    "paragraphs": 89
+  },
+  {
+    "id": "ch_038",
+    "number": 38,
+    "title_cn": "第38章 除水妖",
+    "title_vi": "Chương 38: Trừ thủy yêu",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2994,
+    "paragraphs": 95
+  },
+  {
+    "id": "ch_039",
+    "number": 39,
+    "title_cn": "第39章 决心",
+    "title_vi": "Chương 39: Quyết tâm",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2774,
+    "paragraphs": 91
+  },
+  {
+    "id": "ch_040",
+    "number": 40,
+    "title_cn": "第40章 大师兄婚期已定",
+    "title_vi": "Chương 40: Hôn kỳ của đại sư huynh đã định",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2575,
+    "paragraphs": 80
+  },
+  {
+    "id": "ch_041",
+    "number": 41,
+    "title_cn": "第41章 去死吧，我的好师弟",
+    "title_vi": "Chương 41: Chết đi, hảo sư đệ của ta",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3423,
+    "paragraphs": 107
+  },
+  {
+    "id": "ch_042",
+    "number": 42,
+    "title_cn": "第42章 封印松动",
+    "title_vi": "Chương 42: Phong ấn nới lỏng",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3149,
+    "paragraphs": 96
+  },
+  {
+    "id": "ch_043",
+    "number": 43,
+    "title_cn": "第43章 以身殉道",
+    "title_vi": "Chương 43: Lấy thân tuẫn đạo",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 4145,
+    "paragraphs": 138
+  },
+  {
+    "id": "ch_044",
+    "number": 44,
+    "title_cn": "第44章 在凡间",
+    "title_vi": "Chương 44: Nơi phàm trần",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3074,
+    "paragraphs": 94
+  },
+  {
+    "id": "ch_045",
+    "number": 45,
+    "title_cn": "第45章 人算不如天算",
+    "title_vi": "Chương 45: Người tính không bằng trời tính",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2219,
+    "paragraphs": 64
+  },
+  {
+    "id": "ch_046",
+    "number": 46,
+    "title_cn": "第46章 我女儿都三岁多了，你说呢？",
+    "title_vi": "Chương 46: Con gái ta hơn ba tuổi rồi, ngài nói xem?",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3646,
+    "paragraphs": 112
+  },
+  {
+    "id": "ch_047",
+    "number": 47,
+    "title_cn": "第47章 根本甩不掉",
+    "title_vi": "Chương 47: Căn bản không cắt đuôi nổi",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2425,
+    "paragraphs": 83
+  },
+  {
+    "id": "ch_048",
+    "number": 48,
+    "title_cn": "第48章 师兄深情人设加载中",
+    "title_vi": "Chương 48: Thiết lập sư huynh si tình đang tải",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2575,
+    "paragraphs": 80
+  },
+  {
+    "id": "ch_049",
+    "number": 49,
+    "title_cn": "第49章 师弟黑化指数狂飙中",
+    "title_vi": "Chương 49: Chỉ số hắc hóa của sư đệ đang tăng vọt",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2424,
+    "paragraphs": 84
+  },
+  {
+    "id": "ch_050",
+    "number": 50,
+    "title_cn": "第50章 邪祟作乱",
+    "title_vi": "Chương 50: Tà vật quấy nhiễu",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2902,
+    "paragraphs": 92
+  },
+  {
+    "id": "ch_051",
+    "number": 51,
+    "title_cn": "第51章 天下谁人不识君",
+    "title_vi": "Chương 51: Thiên hạ nào ai chẳng biết người",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3837,
+    "paragraphs": 133
+  },
+  {
+    "id": "ch_052",
+    "number": 52,
+    "title_cn": "第52章 一见钟情",
+    "title_vi": "Chương 52: Nhất kiến chung tình",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2979,
+    "paragraphs": 92
+  },
+  {
+    "id": "ch_053",
+    "number": 53,
+    "title_cn": "第53章 私定终身",
+    "title_vi": "Chương 53: Tư Định Chung Thân",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2234,
+    "paragraphs": 65
+  },
+  {
+    "id": "ch_054",
+    "number": 54,
+    "title_cn": "第54章 杀妻证道",
+    "title_vi": "Chương 54: Sát Thê Chứng Đạo",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3423,
+    "paragraphs": 96
+  },
+  {
+    "id": "ch_055",
+    "number": 55,
+    "title_cn": "第55章 生死与共",
+    "title_vi": "Chương 55: Đồng Sinh Cộng Tử",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3054,
+    "paragraphs": 96
+  },
+  {
+    "id": "ch_056",
+    "number": 56,
+    "title_cn": "第56章 意料之外的和平",
+    "title_vi": "Chương 56: Sự Yên Bình Ngoài Dự Liệu",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2563,
+    "paragraphs": 81
+  },
+  {
+    "id": "ch_057",
+    "number": 57,
+    "title_cn": "第57章 反将一军",
+    "title_vi": "Chương 57: Gậy Ông Đập Lưng Ông",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2360,
+    "paragraphs": 76
+  },
+  {
+    "id": "ch_058",
+    "number": 58,
+    "title_cn": "第58章 恋爱脑已把朋友气哭",
+    "title_vi": "Chương 58: Kẻ Lụy Tình Đã Chọc Bạn Thân Tức Phát Khóc",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2841,
+    "paragraphs": 82
+  },
+  {
+    "id": "ch_059",
+    "number": 59,
+    "title_cn": "第59章 天聋地哑，爱恨无终",
+    "title_vi": "Chương 59: Trời Điếc Đất Câm, Yêu Hận Không Hồi Kết",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2191,
+    "paragraphs": 72
+  },
+  {
+    "id": "ch_060",
+    "number": 60,
+    "title_cn": "第60章 眼泪和镣铐",
+    "title_vi": "Chương 60: Nước Mắt Và Xiềng Xích",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2876,
+    "paragraphs": 88
+  },
+  {
+    "id": "ch_061",
+    "number": 61,
+    "title_cn": "第61章 勾搭人夫……",
+    "title_vi": "Chương 61: Câu Dẫn Chồng Người……",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3262,
+    "paragraphs": 99
+  },
+  {
+    "id": "ch_062",
+    "number": 62,
+    "title_cn": "第62章 又半夜翻窗",
+    "title_vi": "Chương 62: Lại Trèo Cửa Sổ Lúc Nửa Đêm",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2241,
+    "paragraphs": 63
+  },
+  {
+    "id": "ch_063",
+    "number": 63,
+    "title_cn": "第63章 念念的天赋",
+    "title_vi": "Chương 63: Thiên Phú Của Niệm Niệm",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3584,
+    "paragraphs": 103
+  },
+  {
+    "id": "ch_064",
+    "number": 64,
+    "title_cn": "第64章 回九州",
+    "title_vi": "Chương 64: Trở Về Cửu Châu",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3095,
+    "paragraphs": 88
+  },
+  {
+    "id": "ch_065",
+    "number": 65,
+    "title_cn": "第65章 再见柳清音",
+    "title_vi": "Chương 65: Gặp lại Liễu Thanh Âm",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2439,
+    "paragraphs": 75
+  },
+  {
+    "id": "ch_066",
+    "number": 66,
+    "title_cn": "第66章 知道内情",
+    "title_vi": "Chương 66: Biết rõ nội tình",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2820,
+    "paragraphs": 81
+  },
+  {
+    "id": "ch_067",
+    "number": 67,
+    "title_cn": "第67章 可以一直这样吗？",
+    "title_vi": "Chương 67: Có thể mãi như thế này không?",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3192,
+    "paragraphs": 93
+  },
+  {
+    "id": "ch_068",
+    "number": 68,
+    "title_cn": "第68章 夜间运动有益身心",
+    "title_vi": "Chương 68: Vận động ban đêm có ích cho thân tâm",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2963,
+    "paragraphs": 92
+  },
+  {
+    "id": "ch_069",
+    "number": 69,
+    "title_cn": "第69章 昏君妖妃？",
+    "title_vi": "Chương 69: Hôn quân yêu phi?",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3181,
+    "paragraphs": 93
+  },
+  {
+    "id": "ch_070",
+    "number": 70,
+    "title_cn": "第70章 被师父撞见",
+    "title_vi": "Chương 70: Bị sư phụ bắt gặp",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3052,
+    "paragraphs": 79
+  },
+  {
+    "id": "ch_071",
+    "number": 71,
+    "title_cn": "第71章 不能去",
+    "title_vi": "Chương 71: Không thể đi",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2016,
+    "paragraphs": 56
+  },
+  {
+    "id": "ch_072",
+    "number": 72,
+    "title_cn": "第72章 和念念的团聚",
+    "title_vi": "Chương 72: Đoàn tụ cùng Niệm Niệm",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2208,
+    "paragraphs": 51
+  },
+  {
+    "id": "ch_073",
+    "number": 73,
+    "title_cn": "第73章 泡灵泉",
+    "title_vi": "Chương 73: Ngâm linh tuyền",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2468,
+    "paragraphs": 65
+  },
+  {
+    "id": "ch_074",
+    "number": 74,
+    "title_cn": "第74章 念念不忘",
+    "title_vi": "Chương 74: Niệm niệm bất vong",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3390,
+    "paragraphs": 103
+  },
+  {
+    "id": "ch_075",
+    "number": 75,
+    "title_cn": "第75章 小兔子，戴帽子",
+    "title_vi": "Chương 75: Thỏ nhỏ, đội mũ vào",
+    "status": "needs_review",
+    "source": "52shuku",
+    "chars": 2581,
+    "paragraphs": 86
+  },
+  {
+    "id": "ch_076",
+    "number": 76,
+    "title_cn": "第76章 安伽拂延",
+    "title_vi": "Chương 76: An Già Phất Diên",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3317,
+    "paragraphs": 97
+  },
+  {
+    "id": "ch_077",
+    "number": 77,
+    "title_cn": "第77章 仙骨的规律",
+    "title_vi": "Chương 77: Quy luật của tiên cốt",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2593,
+    "paragraphs": 93
+  },
+  {
+    "id": "ch_078",
+    "number": 78,
+    "title_cn": "第78章 写信",
+    "title_vi": "Chương 78: Viết thư",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2379,
+    "paragraphs": 72
+  },
+  {
+    "id": "ch_079",
+    "number": 79,
+    "title_cn": "第79章 公主招驸马",
+    "title_vi": "Chương 79: Công chúa kén phò mã",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3345,
+    "paragraphs": 102
+  },
+  {
+    "id": "ch_080",
+    "number": 80,
+    "title_cn": "第80章 长生殿",
+    "title_vi": "Chương 80: Trường Sinh Điện",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2644,
+    "paragraphs": 75
+  },
+  {
+    "id": "ch_081",
+    "number": 81,
+    "title_cn": "第81章 昭君之盟",
+    "title_vi": "Chương 81: Minh ước Chiêu Quân",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2060,
+    "paragraphs": 79
+  },
+  {
+    "id": "ch_082",
+    "number": 82,
+    "title_cn": "第82章 再遇安伽",
+    "title_vi": "Chương 82: Gặp lại An Già",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2911,
+    "paragraphs": 87
+  },
+  {
+    "id": "ch_083",
+    "number": 83,
+    "title_cn": "第83章 龙谷",
+    "title_vi": "Chương 83: Long Cốc",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2754,
+    "paragraphs": 67
+  },
+  {
+    "id": "ch_084",
+    "number": 84,
+    "title_cn": "第84章 仙尊的故事",
+    "title_vi": "Chương 84: Câu chuyện về tiên tôn",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2516,
+    "paragraphs": 59
+  },
+  {
+    "id": "ch_085",
+    "number": 85,
+    "title_cn": "第85章 修炼方式",
+    "title_vi": "Chương 85: Phương thức tu luyện",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2164,
+    "paragraphs": 64
+  },
+  {
+    "id": "ch_086",
+    "number": 86,
+    "title_cn": "第86章 出来",
+    "title_vi": "Chương 86: Bước ra",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2177,
+    "paragraphs": 60
+  },
+  {
+    "id": "ch_087",
+    "number": 87,
+    "title_cn": "第87章 两边的进展",
+    "title_vi": "Chương 87: Tiến triển hai bên",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2449,
+    "paragraphs": 81
+  },
+  {
+    "id": "ch_088",
+    "number": 88,
+    "title_cn": "第88章 时代变了",
+    "title_vi": "Chương 88: Thời đại thay đổi rồi",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2078,
+    "paragraphs": 60
+  },
+  {
+    "id": "ch_089",
+    "number": 89,
+    "title_cn": "第89章 入宫",
+    "title_vi": "Chương 89: Tiến cung",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2534,
+    "paragraphs": 71
+  },
+  {
+    "id": "ch_090",
+    "number": 90,
+    "title_cn": "第90章 鸿门宴",
+    "title_vi": "Chương 90: Tiệc Hồng Môn",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2524,
+    "paragraphs": 72
+  },
+  {
+    "id": "ch_091",
+    "number": 91,
+    "title_cn": "第91章 梨花枝",
+    "title_vi": "Chương 91: Nhành Hoa Lê",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2528,
+    "paragraphs": 80
+  },
+  {
+    "id": "ch_092",
+    "number": 92,
+    "title_cn": "第92章 持花无常",
+    "title_vi": "Chương 92: Trì Hoa Vô Thường",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3059,
+    "paragraphs": 97
+  },
+  {
+    "id": "ch_093",
+    "number": 93,
+    "title_cn": "第93章 成王败寇",
+    "title_vi": "Chương 93: Thành Vương Bại Khấu",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3601,
+    "paragraphs": 116
+  },
+  {
+    "id": "ch_094",
+    "number": 94,
+    "title_cn": "第94章 礼义廉耻",
+    "title_vi": "Chương 94: Lễ Nghĩa Liêm Sỉ",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2193,
+    "paragraphs": 63
+  },
+  {
+    "id": "ch_095",
+    "number": 95,
+    "title_cn": "第95章 生死匆匆，天地悠悠",
+    "title_vi": "Chương 95: Sinh tử vội vã, thiên địa mênh mang",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2936,
+    "paragraphs": 89
+  },
+  {
+    "id": "ch_096",
+    "number": 96,
+    "title_cn": "第96章 荒墟",
+    "title_vi": "Chương 96: Hoang Khư",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 1986,
+    "paragraphs": 57
+  },
+  {
+    "id": "ch_097",
+    "number": 97,
+    "title_cn": "第97章 虚影",
+    "title_vi": "Chương 97: Hư Ảnh",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2213,
+    "paragraphs": 73
+  },
+  {
+    "id": "ch_098",
+    "number": 98,
+    "title_cn": "第98章 石匣",
+    "title_vi": "Chương 98: Hộp Đá",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2163,
+    "paragraphs": 66
+  },
+  {
+    "id": "ch_099",
+    "number": 99,
+    "title_cn": "第99章 宿命镜",
+    "title_vi": "Chương 99: Túc Mệnh Kính",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2473,
+    "paragraphs": 82
+  },
+  {
+    "id": "ch_100",
+    "number": 100,
+    "title_cn": "第100章 江逢舟来访",
+    "title_vi": "Chương 100: Giang Phùng Chu tới thăm",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2218,
+    "paragraphs": 66
+  },
+  {
+    "id": "ch_101",
+    "number": 101,
+    "title_cn": "第101章 时间线并行",
+    "title_vi": "Chương 101: Dòng thời gian song song",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2264,
+    "paragraphs": 53
+  },
+  {
+    "id": "ch_102",
+    "number": 102,
+    "title_cn": "第102章 敲竹杠",
+    "title_vi": "Chương 102: Bắt chẹt",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2516,
+    "paragraphs": 63
+  },
+  {
+    "id": "ch_103",
+    "number": 103,
+    "title_cn": "第103章 关于林家",
+    "title_vi": "Chương 103: Chuyện về Lâm gia",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2277,
+    "paragraphs": 62
+  },
+  {
+    "id": "ch_104",
+    "number": 104,
+    "title_cn": "第104章 水性杨花？",
+    "title_vi": "Chương 104: Lẳng lơ trăng hoa?",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2913,
+    "paragraphs": 92
+  },
+  {
+    "id": "ch_105",
+    "number": 105,
+    "title_cn": "第105章 床头吵架只能床上解决",
+    "title_vi": "Chương 105: Đầu giường cãi vã chỉ có thể giải quyết trên giường",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2540,
+    "paragraphs": 61
+  },
+  {
+    "id": "ch_106",
+    "number": 106,
+    "title_cn": "第106章 师弟一直在欺负师兄",
+    "title_vi": "Chương 106: Sư đệ luôn bắt nạt sư huynh",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2482,
+    "paragraphs": 84
+  },
+  {
+    "id": "ch_107",
+    "number": 107,
+    "title_cn": "第107章 得寸进尺就是这样做的",
+    "title_vi": "Chương 107: Được đằng chân lân đằng đầu chính là làm như thế",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2171,
+    "paragraphs": 65
+  },
+  {
+    "id": "ch_108",
+    "number": 108,
+    "title_cn": "第108章 爱情两个字，好辛苦",
+    "title_vi": "Chương 108: Hai chữ ái tình, thật vất vả",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2598,
+    "paragraphs": 77
+  },
+  {
+    "id": "ch_109",
+    "number": 109,
+    "title_cn": "第109章 取字和拥有",
+    "title_vi": "Chương 109: Đặt tên tự và sở hữu",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 1718,
+    "paragraphs": 46
+  },
+  {
+    "id": "ch_110",
+    "number": 110,
+    "title_cn": "第110章 爱情两个字，好痛苦",
+    "title_vi": "Chương 110: Hai chữ ái tình, thật thống khổ",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2008,
+    "paragraphs": 51
+  },
+  {
+    "id": "ch_111",
+    "number": 111,
+    "title_cn": "第111章 覆灭孟家",
+    "title_vi": "Chương 111: Diệt trừ Mạnh gia",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2671,
+    "paragraphs": 82
+  },
+  {
+    "id": "ch_112",
+    "number": 112,
+    "title_cn": "第112章 不反悔",
+    "title_vi": "Chương 112: Không nuốt lời",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2423,
+    "paragraphs": 65
+  },
+  {
+    "id": "ch_113",
+    "number": 113,
+    "title_cn": "第113章 公布婚讯",
+    "title_vi": "Chương 113: Công bố hôn sự",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2141,
+    "paragraphs": 60
+  },
+  {
+    "id": "ch_114",
+    "number": 114,
+    "title_cn": "第114章 仙盟的质询会",
+    "title_vi": "Chương 114: Buổi chất vấn của Tiên Minh",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3698,
+    "paragraphs": 120
+  },
+  {
+    "id": "ch_115",
+    "number": 115,
+    "title_cn": "第115章 真相",
+    "title_vi": "Chương 115: Chân tướng",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3801,
+    "paragraphs": 118
+  },
+  {
+    "id": "ch_116",
+    "number": 116,
+    "title_cn": "第116章 李道",
+    "title_vi": "Chương 116: Lý Đạo",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 1987,
+    "paragraphs": 66
+  },
+  {
+    "id": "ch_117",
+    "number": 117,
+    "title_cn": "第117章 保证宿主生命安全",
+    "title_vi": "Chương 117: Bảo đảm an toàn tính mạng ký chủ",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2785,
+    "paragraphs": 96
+  },
+  {
+    "id": "ch_118",
+    "number": 118,
+    "title_cn": "第118章 要变天了",
+    "title_vi": "Chương 118: Trời sắp đổi sắc",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 1940,
+    "paragraphs": 65
+  },
+  {
+    "id": "ch_119",
+    "number": 119,
+    "title_cn": "第119章 救命恩人",
+    "title_vi": "Chương 119: Ân nhân cứu mạng",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3774,
+    "paragraphs": 117
+  },
+  {
+    "id": "ch_120",
+    "number": 120,
+    "title_cn": "第120章 系统或者林玄度",
+    "title_vi": "Chương 120: Hệ Thống Hay Là Lâm Huyền Độ",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3125,
+    "paragraphs": 117
+  },
+  {
+    "id": "ch_121",
+    "number": 121,
+    "title_cn": "第121章 周目一",
+    "title_vi": "Chương 121: Vòng Lặp Thứ Nhất",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2348,
+    "paragraphs": 67
+  },
+  {
+    "id": "ch_122",
+    "number": 122,
+    "title_cn": "第122章 第一次的结局",
+    "title_vi": "Chương 122: Kết Cục Của Lần Đầu Tiên",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2230,
+    "paragraphs": 70
+  },
+  {
+    "id": "ch_123",
+    "number": 123,
+    "title_cn": "第123章 再来一遍",
+    "title_vi": "Chương 123: Làm Lại Lần Nữa",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3678,
+    "paragraphs": 119
+  },
+  {
+    "id": "ch_124",
+    "number": 124,
+    "title_cn": "第124章 首席，师兄",
+    "title_vi": "Chương 124: Thủ Tịch, Sư Huynh",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3599,
+    "paragraphs": 121
+  },
+  {
+    "id": "ch_125",
+    "number": 125,
+    "title_cn": "第125章 瓷观音",
+    "title_vi": "Chương 125: Quan Âm Sứ",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2279,
+    "paragraphs": 84
+  },
+  {
+    "id": "ch_126",
+    "number": 126,
+    "title_cn": "第126章 我们还会有很多下一次吗",
+    "title_vi": "Chương 126: Chúng Ta Còn Nhiều Lần Sau Nữa Không",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3082,
+    "paragraphs": 103
+  },
+  {
+    "id": "ch_127",
+    "number": 127,
+    "title_cn": "第127章 心魔",
+    "title_vi": "Chương 127: Tâm Ma",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2753,
+    "paragraphs": 98
+  },
+  {
+    "id": "ch_128",
+    "number": 128,
+    "title_cn": "第128章 不止不休",
+    "title_vi": "Chương 128: Không Ngừng Không Dứt",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 1708,
+    "paragraphs": 52
+  },
+  {
+    "id": "ch_129",
+    "number": 129,
+    "title_cn": "第129章 天厌族支线",
+    "title_vi": "Chương 129: Nhánh Truyện Thiên Yếm Tộc",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 4385,
+    "paragraphs": 128
+  },
+  {
+    "id": "ch_130",
+    "number": 130,
+    "title_cn": "第130章 灵童转世",
+    "title_vi": "Chương 130: Linh Đồng Chuyển Thế",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 5377,
+    "paragraphs": 190
+  },
+  {
+    "id": "ch_131",
+    "number": 131,
+    "title_cn": "第131章 天裂之后",
+    "title_vi": "Chương 131: Sau Khi Trời Nứt",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 1893,
+    "paragraphs": 65
+  },
+  {
+    "id": "ch_132",
+    "number": 132,
+    "title_cn": "第132章 别怪师兄来晚了",
+    "title_vi": "Chương 132: Đừng Trách Sư Huynh Đến Muộn",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3457,
+    "paragraphs": 116
+  },
+  {
+    "id": "ch_133",
+    "number": 133,
+    "title_cn": "第133章 只是一滴清泪",
+    "title_vi": "Chương 133: Chỉ Là Một Giọt Lệ Trong",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2627,
+    "paragraphs": 89
+  },
+  {
+    "id": "ch_134",
+    "number": 134,
+    "title_cn": "第134章 问道无隅",
+    "title_vi": "Chương 134: Vấn Đạo Vô Ngu",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3203,
+    "paragraphs": 102
+  },
+  {
+    "id": "ch_135",
+    "number": 135,
+    "title_cn": "第135章 乾坤大阵",
+    "title_vi": "Chương 135: Càn Khôn Đại Trận",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2376,
+    "paragraphs": 76
+  },
+  {
+    "id": "ch_136",
+    "number": 136,
+    "title_cn": "第136章 无隅剑和承影剑",
+    "title_vi": "Chương 136: Vô Ngu Kiếm và Thừa Ảnh Kiếm",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 2237,
+    "paragraphs": 67
+  },
+  {
+    "id": "ch_137",
+    "number": 137,
+    "title_cn": "第137章 英雄时代的终结",
+    "title_vi": "Chương 137: Hồi kết của thời đại anh hùng",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 1998,
+    "paragraphs": 49
+  },
+  {
+    "id": "ch_138",
+    "number": 138,
+    "title_cn": "第138章 世界线合并",
+    "title_vi": "Chương 138: Đường thế giới hợp nhất",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 3450,
+    "paragraphs": 122
+  },
+  {
+    "id": "ch_139",
+    "number": 139,
+    "title_cn": "第139章 正文完结感言",
+    "title_vi": "Chương 139: Lời bạt hoàn chính văn",
+    "status": "translated",
+    "source": "52shuku",
+    "chars": 1394,
+    "paragraphs": 33
+  }
+]
