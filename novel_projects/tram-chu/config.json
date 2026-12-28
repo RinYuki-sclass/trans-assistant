@@ -1,0 +1,32 @@
+{
+  "title": "Trầm Chu",
+  "chinese_title": "沉舟",
+  "original_title": "沉舟",
+  "author": "Sở Hàn Y Thanh (楚寒衣青)",
+  "slug": "tram-chu",
+  "source_lang": "Chinese",
+  "target_lang": "Vietnamese",
+  "source_url": "https://www.52shuku.net/chongsheng/183.html",
+  "genre": [
+    "Đam mỹ",
+    "Hiện đại",
+    "Chính kịch",
+    "Cán bộ cấp cao (Cao cán)",
+    "Quan trường / Thương trường",
+    "Trọng sinh",
+    "Chủ công",
+    "Cường cường",
+    "Tương ái tương sát",
+    "1v1",
+    "HE"
+  ],
+  "description": "Năm hai mươi tuổi, Cố Trầm Chu vì Chu Hành mà quyết liệt đoạn tuyệt với gia đình. Từng tranh cãi, từng cầu xin, thậm chí từng quỳ gối, để rồi cuối cùng bị áp giải lên chuyến bay ra nước ngoài, trở thành trò cười nổi tiếng nhất trong giới quyền quý Tứ Cửu Thành.\n\nBa tháng sau, người từng thề non hẹn biển yêu anh lại leo lên giường kẻ thù không đội trời chung của anh.\n\nQuãng đời còn lại của Cố Trầm Chu lẽ ra phải trôi qua trong sự lưu đày và u mê của gia tộc. Nhưng vào một ngày nọ, anh bỗng nhiên tỉnh lại.\n\nCặp đôi chính: Cố Trầm Chu (Cố thiếu, công) × Hạ Hải Lâu (từ kẻ điên khùng cặn bã chuyển sang trung khuyển, thụ). 1v1, chủ công, cường cường, HE.",
+  "style_guide": "Chủ công, chính kịch, hiện đại quan trường - thương trường.\n1. Định dạng \\n\\n giữa các đoạn văn.\n2. Lời thoại ngoặc kép “...”.\n3. Giọng văn sắc sảo, điềm tĩnh, mạch lạc; tránh trợ từ đuôi thừa trong văn tự sự.",
+  "confidence_threshold": 0.8,
+  "chunk_size": 20,
+  "created_at": "2026-12-27T16:46:00+07:00",
+  "chapters_count": 167,
+  "is_completed": false,
+  "is_dropped": false,
+  "pov_tag": "Chủ công"
+}

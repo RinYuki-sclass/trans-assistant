@@ -59,7 +59,21 @@ monetize_projects/
 
 ---
 
-## ⚡ 5. CÂU LỆNH MẪU ĐỂ TÁI SỬ DỤNG TRONG CÁC PHIÊN SAU
+## 🎯 5. BỘ TIÊU CHUẨN TÌM TRUYỆN MỚI (`18.foxaholic.com` + KO-FI)
+
+Mỗi khi tìm kiếm, đề xuất hoặc `init` bộ truyện cao H mới vào `monetize_projects/`, bắt buộc đối chiếu đủ các tiêu chuẩn sau:
+
+1. **Cao H không che:** Nội dung 18+ trực diện (nguồn Hải Đường / Phế Văn / PO18), không kéo rèm.
+2. **Đã hoàn 100% ở bản gốc & có full free raw:** Có nhãn `全本` / `完结` (hoặc chương cuối đã khép lại trọn vẹn, không lấy truyện `连载` bị drop lâu ngày) và cào được đủ toàn bộ chương miễn phí trên mirror/web raw.
+3. **100% nhân vật trưởng thành (0 underage):** Tuyệt đối không có tình tiết hay hồi ức liên quan đến nhân vật dưới 18 tuổi (bảo đảm tuân thủ chính sách `18.foxaholic.com`, Ko-fi, PayPal/Stripe).
+4. **Cường thụ:** Thụ mạnh mẽ, kiêu ngạo, có thực lực hoặc địa vị (quân nhân, tướng quân, lão đại, đại đế, nam chính cũ...).
+5. **Mindbreak:** Có yếu tố sụp đổ tâm lý, ác đọa / thư đọa, cưỡng ép thuần phục, giam cầm hoặc điều giáo tinh thần.
+6. **Độc quyền EN:** Chưa có bản dịch trên `foxaholic.com` và `novelupdates.com` (tránh trùng lặp / sniping).
+7. **Tránh BDSM thuần câu lạc bộ:** Ưu tiên cốt truyện áp chế, thuần phục, giam cầm hoặc biến đổi nhận thức hơn là S/M đồng thuận kiểu club.
+
+---
+
+## ⚡ 6. CÂU LỆNH MẪU ĐỂ TÁI SỬ DỤNG TRONG CÁC PHIÊN SAU
 
 * **Dịch + Chạy đủ 2 subagent cho 1 chương hoặc 1 batch:**
   > `"Dịch ch_002 đến ch_005 bộ lau-dai-den-phuc-dam sang tiếng Anh vào monetize_projects/, sau đó lần lượt chạy novel-deai-humanizer rồi novel-consistency-guardian và cập nhật glossary_en.json + PUBLISH_TRACKER.md."`

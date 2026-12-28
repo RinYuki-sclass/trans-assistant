@@ -1,9 +1,10 @@
 {
-  "chapter_id": "ch_027",
+  "chapter": "ch_027",
   "chapter_number": 27,
   "title": "第27章支持正版晉江文學城",
-  "n_paragraphs": 78,
-  "status": "RAW",
-  "source_url": "https://www.xbanxia.cc/books/232651/55929159.html",
-  "imported_at": "2026-12-01T21:39:13.591659+07:00"
+  "n_paragraphs_src": 78,
+  "n_paragraphs_tr": 78,
+  "status": "TRANSLATED",
+  "alignment_1_1": true,
+  "translated_at": "2026-12-27T12:33:56"
 }

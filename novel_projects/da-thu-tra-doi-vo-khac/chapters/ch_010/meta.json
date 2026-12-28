@@ -1,9 +1,10 @@
 {
-  "chapter_id": "ch_010",
+  "chapter": "ch_010",
   "chapter_number": 10,
   "title": "第10章 支持正版晉江文學",
-  "n_paragraphs": 125,
-  "status": "RAW",
-  "source_url": "https://www.xbanxia.cc/books/232651/40636005.html",
-  "imported_at": "2026-12-01T21:39:12.389868+07:00"
+  "n_paragraphs_src": 125,
+  "n_paragraphs_tr": 125,
+  "status": "TRANSLATED",
+  "alignment_1_1": true,
+  "translated_at": "2026-12-27T12:33:56"
 }

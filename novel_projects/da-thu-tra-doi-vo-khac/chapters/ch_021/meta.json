@@ -1,9 +1,10 @@
 {
-  "chapter_id": "ch_021",
+  "chapter": "ch_021",
   "chapter_number": 21,
   "title": "第21章支持正版晉江文學",
-  "n_paragraphs": 69,
-  "status": "RAW",
-  "source_url": "https://www.xbanxia.cc/books/232651/55929153.html",
-  "imported_at": "2026-12-01T21:39:13.240835+07:00"
+  "n_paragraphs_src": 69,
+  "n_paragraphs_tr": 69,
+  "status": "TRANSLATED",
+  "alignment_1_1": true,
+  "translated_at": "2026-12-27T12:33:56"
 }

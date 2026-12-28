@@ -1,0 +1,200 @@
+{
+  "planVersion": 13,
+  "trip": {
+    "name": "Vũng Tàu 3N2Đ",
+    "type": "Du lịch nhóm",
+    "startDate": "2027-01-08",
+    "endDate": "2027-01-10",
+    "scheduleStartHour": "09:00",
+    "totalBudget": 0,
+    "notes": "2 nữ (Nhông, Chou): đi tàu cao tốc (350k, 8h30 có mặt đi Green SM, 9h chạy) · về xe khách (200k). Thuê xe máy VT: CS1 207/2 Võ Thị Sáu (082.661.8888) — Xe số 80k, xe ga 100k, ship tận nơi & gửi vali. Đã chốt KS Summer Beach Hotel (45/18 Thùy Vân): 2 phòng 1g = 300k/phòng/đêm (600k/đêm × 2 đêm = 1tr2). Nam (Nghiêng): xe riêng HCM ↔ VT.",
+    "destinations": [
+      { "id": "dst_1797932369053_1", "country": "Việt Nam", "city": "Vũng Tàu" },
+      { "id": "dst_1797932369053_2", "country": "Việt Nam", "city": "Long Hải (Dinh Cô)" }
+    ],
+    "members": [
+      { "id": "mem_1797932369053_3", "name": "Nhông", "phone": "0968497133" },
+      { "id": "mem_1797932369053_4", "name": "Chou", "phone": "0968380164" },
+      { "id": "mem_1797932369053_5", "name": "Nghiêng", "phone": "0334713831" }
+    ]
+  },
+  "visitedPlaces": {},
+  "budgetItems": [
+    { "id": "b1", "category": "Di chuyển", "info": "Tàu cao tốc chiều đi (2 nữ)", "note": "Nhông & Chou (350k/người)", "qty": 2, "unitPrice": 350000 },
+    { "id": "b1b", "category": "Di chuyển", "info": "Xe khách chiều về (2 nữ)", "note": "Nhông & Chou (200k/người)", "qty": 2, "unitPrice": 200000 },
+    { "id": "b2", "category": "Chỗ ở", "info": "Summer Beach Hotel (2 phòng 1g × 2 đêm)", "note": "1 phòng = 300k/đêm · 2 phòng = 600k/đêm × 2 đêm = 1.200.000đ", "qty": 2, "unitPrice": 600000 },
+    { "id": "b3", "category": "Di chuyển", "info": "Thuê 1 xe máy Honda (3 ngày · 2 nữ)", "note": "Xe số 80k/ngày · Xe ga 100k/ngày · có ship tận nơi & gửi vali", "qty": 2, "unitPrice": 100000 },
+    { "id": "b5", "category": "Phí tham quan", "info": "Vé Hồ Mây (3 người)", "note": "~500k/người", "qty": 3, "unitPrice": 600000 },
+    { "id": "b6", "category": "Phí tham quan", "info": "Vé Bạch Dinh (3 người)", "note": "15k/người", "qty": 3, "unitPrice": 15000 }
+  ],
+  "prepTasks": [
+    { "id": "c1", "done": false, "task": "Đặt vé tàu cao tốc chiều đi (350k) & xe khách chiều về (200k) cho 2 nữ", "dueDate": "2027-01-01", "assignee": "Nhông", "note": "" },
+    { "id": "c2", "done": true, "task": "Đã chốt Summer Beach Hotel (45/18 Thùy Vân · 08/01/2027 – 10/01/2027)", "dueDate": "2027-01-02", "assignee": "Cả nhóm", "note": "2 phòng 1g: 300k/phòng/đêm (600k/đêm × 2 đêm = 1.200.000đ)" },
+    { "id": "c3", "done": false, "task": "Đặt thuê xe máy VT (CS1: 207/2 Võ Thị Sáu - 082.661.8888)", "dueDate": "2027-01-04", "assignee": "Chou", "note": "Xe số 80k, xe ga 100k · có ship tận nơi & gửi vali" },
+    { "id": "c4", "done": false, "task": "Kiểm tra xe riêng HCM ↔ VT & hẹn giờ gặp 2 nữ ở Bến Hồ Mây (12h T6 - 08/01/2027)", "dueDate": "2027-01-06", "assignee": "Nghiêng", "note": "" },
+    { "id": "c5", "done": false, "task": "Check trước lịch show Hồ Mây đêm tối Thứ 7 (09/01/2027)", "dueDate": "2027-01-06", "assignee": "Cả nhóm", "note": "" },
+    { "id": "c7", "done": false, "task": "2 nữ trả xe & có mặt ở Bến Hồ Mây lúc 14h30 ngày CN (10/01/2027, tàu chạy 15h00)", "dueDate": "2027-01-10", "assignee": "Nhông", "note": "" }
+  ],
+  "packingCategories": [
+    { "id": "pc_1797932369053_6", "name": "Giấy tờ bắt buộc", "required": true },
+    { "id": "pc_1797932369053_7", "name": "Quần áo", "required": true },
+    { "id": "pc_1797932369053_8", "name": "Vệ sinh cá nhân", "required": false },
+    { "id": "pc_1797932369053_9", "name": "Chăm sóc sức khỏe", "required": false },
+    { "id": "pc_1797932369053_10", "name": "Đồ điện tử", "required": false },
+    { "id": "pc_1797932369053_11", "name": "Phụ kiện", "required": false },
+    { "id": "pc_1797932369053_12", "name": "Đồ linh tinh khác", "required": false }
+  ],
+  "packingItems": [
+    { "id": "pk_1797999005538_16", "name": "bình nước", "qty": 1, "packed": false, "member": "Chou", "category": "Đồ linh tinh khác" },
+    { "id": "pk_1797999006344_17", "name": "đồ ăn nhẹ", "qty": 1, "packed": false, "member": "Chou", "category": "Đồ linh tinh khác" },
+    { "id": "pk_1797999007136_18", "name": "tai nghe", "qty": 1, "packed": false, "member": "Chou", "category": "Đồ điện tử" },
+    { "id": "pk_1797999007927_19", "name": "quạt mini (2 cây)", "qty": 1, "packed": false, "member": "Chou", "category": "Đồ điện tử" },
+    { "id": "pk_1797999009615_21", "name": "sạc dự phòng (x1)", "qty": 1, "packed": false, "member": "Chou", "category": "Đồ điện tử" },
+    { "id": "pk_1797999023476_24", "name": "dao", "qty": 1, "packed": false, "member": "Chou", "category": "Đồ linh tinh khác" },
+    { "id": "pk_1797999024259_25", "name": "khăn", "qty": 1, "packed": false, "member": "Chou", "category": "Vệ sinh cá nhân" },
+    { "id": "pk_1797999025074_26", "name": "dây sạc", "qty": 1, "packed": false, "member": "Chou", "category": "Đồ điện tử" },
+    { "id": "pk_1797999025857_27", "name": "củ sạc", "qty": 1, "packed": false, "member": "Chou", "category": "Đồ điện tử" },
+    { "id": "pk_1797999026631_28", "name": "quần áo cá nhân x2", "qty": 1, "packed": false, "member": "Chou", "category": "Quần áo" },
+    { "id": "pk_1797999042066_29", "name": "kem đánh răng", "qty": 1, "packed": false, "member": "Chou", "category": "Vệ sinh cá nhân" },
+    { "id": "pk_1797999042871_30", "name": "bản chải đánh răng", "qty": 1, "packed": false, "member": "Chou", "category": "Vệ sinh cá nhân" },
+    { "id": "pk_1797999043659_31", "name": "ví (cccd)", "qty": 1, "packed": false, "member": "Chou", "category": "Giấy tờ bắt buộc" },
+    { "id": "pk_1797999044463_32", "name": "tiền mặt (1tr)", "qty": 1, "packed": false, "member": "Chou", "category": "Giấy tờ bắt buộc" },
+    { "id": "pk_1797999045315_33", "name": "khăn giấy khô + khăn giấy ướt", "qty": 1, "packed": false, "member": "Chou", "category": "Vệ sinh cá nhân" },
+    { "id": "pk_1797999046089_34", "name": "dầu gió", "qty": 1, "packed": false, "member": "Chou", "category": "Chăm sóc sức khỏe" },
+    { "id": "pk_1797999046865_35", "name": "makeup", "qty": 1, "packed": false, "member": "Chou", "category": "Vệ sinh cá nhân" },
+    { "id": "pk_1797999060171_39", "name": "nón", "qty": 1, "packed": false, "member": "Chou", "category": "Phụ kiện" },
+    { "id": "pk_1797999060967_40", "name": "2 bộ quần áo", "qty": 1, "packed": false, "member": "Chou", "category": "Quần áo" },
+    { "id": "pk_1797999078872_45", "name": "dù", "qty": 1, "packed": false, "member": "Chou", "category": "Phụ kiện" },
+    { "id": "pk_1797999080306_46", "name": "khẩu trang x3", "qty": 1, "packed": false, "member": "Chou", "category": "Chăm sóc sức khỏe" },
+    { "id": "pk_1797999081153_47", "name": "dầu gội, dầu xả", "qty": 1, "packed": false, "member": "Chou", "category": "Vệ sinh cá nhân" },
+    { "id": "pk_nguyen_non", "category": "Phụ kiện", "name": "Nón bảo hiểm", "qty": 1, "packed": false, "member": "Nghiêng" },
+    { "id": "pk_nhong_1798184845291_1", "category": "Đồ linh tinh khác", "name": "muỗng", "qty": 1, "packed": false, "member": "Nhông" },
+    { "id": "pk_nhong_1798184845291_2", "category": "Đồ linh tinh khác", "name": "bình nước", "qty": 1, "packed": false, "member": "Nhông" },
+    { "id": "pk_nhong_1798184845291_3", "category": "Đồ linh tinh khác", "name": "đồ ăn nhẹ", "qty": 1, "packed": false, "member": "Nhông" },
+    { "id": "pk_nhong_1798184845291_4", "category": "Đồ điện tử", "name": "tai nghe", "qty": 1, "packed": false, "member": "Nhông" },
+    { "id": "pk_nhong_1798184845291_5", "category": "Vệ sinh cá nhân", "name": "lược", "qty": 1, "packed": false, "member": "Nhông" },
+    { "id": "pk_nhong_1798184845291_6", "category": "Đồ điện tử", "name": "sạc dự phòng (x1)", "qty": 1, "packed": false, "member": "Nhông" },
+    { "id": "pk_nhong_1798184845291_7", "category": "Vệ sinh cá nhân", "name": "kem đánh răng", "qty": 1, "packed": false, "member": "Nhông" },
+    { "id": "pk_nhong_1798184845291_8", "category": "Vệ sinh cá nhân", "name": "bản chải đánh răng", "qty": 1, "packed": false, "member": "Nhông" },
+    { "id": "pk_nhong_1798184845291_9", "category": "Đồ linh tinh khác", "name": "dao", "qty": 1, "packed": false, "member": "Nhông" },
+    { "id": "pk_nhong_1798184845291_10", "category": "Vệ sinh cá nhân", "name": "khăn", "qty": 1, "packed": false, "member": "Nhông" },
+    { "id": "pk_nhong_1798184845291_11", "category": "Đồ điện tử", "name": "quạt mini (2 cây)", "qty": 1, "packed": false, "member": "Nhông" },
+    { "id": "pk_nhong_1798184845291_12", "category": "Đồ điện tử", "name": "củ sạc", "qty": 1, "packed": false, "member": "Nhông" },
+    { "id": "pk_nhong_1798184845291_13", "category": "Quần áo", "name": "quần áo cá nhân x2", "qty": 1, "packed": false, "member": "Nhông" },
+    { "id": "pk_nhong_1798184845291_14", "category": "Giấy tờ bắt buộc", "name": "ví (cccd)", "qty": 1, "packed": false, "member": "Nhông" },
+    { "id": "pk_nhong_1798184845291_15", "category": "Giấy tờ bắt buộc", "name": "tiền mặt (1tr)", "qty": 1, "packed": false, "member": "Nhông" },
+    { "id": "pk_nhong_1798184845291_16", "category": "Vệ sinh cá nhân", "name": "khăn giấy khô + khăn giấy ướt", "qty": 1, "packed": false, "member": "Nhông" },
+    { "id": "pk_nhong_1798184845291_17", "category": "Chăm sóc sức khỏe", "name": "dầu gió", "qty": 1, "packed": false, "member": "Nhông" },
+    { "id": "pk_nhong_1798184845291_18", "category": "Đồ điện tử", "name": "dây sạc", "qty": 1, "packed": false, "member": "Nhông" },
+    { "id": "pk_nhong_1798184845291_19", "category": "Vệ sinh cá nhân", "name": "makeup", "qty": 1, "packed": false, "member": "Nhông" },
+    { "id": "pk_nhong_1798184845291_20", "category": "Phụ kiện", "name": "kẹp tóc, lô cuốn", "qty": 1, "packed": false, "member": "Nhông" },
+    { "id": "pk_nhong_1798184845291_21", "category": "Chăm sóc sức khỏe", "name": "thuốc (sổ mũi, panadol, bao tử), salonpas", "qty": 1, "packed": false, "member": "Nhông" },
+    { "id": "pk_nhong_1798184845291_22", "category": "Đồ điện tử", "name": "máy đọc sách", "qty": 1, "packed": false, "member": "Nhông" },
+    { "id": "pk_nhong_1798184845291_23", "category": "Phụ kiện", "name": "nón", "qty": 1, "packed": false, "member": "Nhông" },
+    { "id": "pk_nhong_1798184845291_24", "category": "Quần áo", "name": "2 bộ quần áo", "qty": 1, "packed": false, "member": "Nhông" },
+    { "id": "pk_nhong_1798184845291_25", "category": "Phụ kiện", "name": "vòng cổ", "qty": 1, "packed": false, "member": "Nhông" },
+    { "id": "pk_nhong_1798184845291_26", "category": "Phụ kiện", "name": "nhẫn", "qty": 1, "packed": false, "member": "Nhông" },
+    { "id": "pk_nhong_1798184845291_27", "category": "Đồ điện tử", "name": "máy dò", "qty": 1, "packed": false, "member": "Nhông" },
+    { "id": "pk_nhong_1798184845291_28", "category": "Đồ linh tinh khác", "name": "chặn cửa", "qty": 1, "packed": false, "member": "Nhông" },
+    { "id": "pk_nhong_1798184845291_29", "category": "Phụ kiện", "name": "dù", "qty": 1, "packed": false, "member": "Nhông" },
+    { "id": "pk_nhong_1798184845291_30", "category": "Chăm sóc sức khỏe", "name": "khẩu trang x3", "qty": 1, "packed": false, "member": "Nhông" },
+    { "id": "pk_nhong_1798184845291_31", "category": "Vệ sinh cá nhân", "name": "dầu gội, dầu xả", "qty": 1, "packed": false, "member": "Nhông" },
+    { "id": "pk_1798190525303_1", "name": "CCCD (cả nhóm)", "qty": 1, "packed": false, "member": "Đồ chung", "category": "Giấy tờ bắt buộc" },
+    { "id": "pk_1798190544319_2", "name": "Bằng lái xe (cả nhóm)", "qty": 1, "packed": false, "member": "Đồ chung", "category": "Giấy tờ bắt buộc" },
+    { "id": "pk_1798190555901_3", "name": "kem chống nắng", "qty": 1, "packed": false, "member": "Đồ chung", "category": "Chăm sóc sức khỏe" },
+    { "id": "pk_1798190559600_6", "name": "thuốc say tàu xe, băng cá nhân", "qty": 1, "packed": false, "member": "Đồ chung", "category": "Chăm sóc sức khỏe" },
+    { "id": "pk_1798190560698_7", "name": "túi đựng đồ ướt", "qty": 1, "packed": false, "member": "Đồ chung", "category": "Đồ linh tinh khác" }
+  ],
+  "bookings": {
+    "transport": [
+      { "id": "tr_1797932369053_17", "confirmed": false, "pickDate": "2027-01-08", "pickTime": "08:30", "pickPlace": "Bến Bạch Đằng (10B Tôn Đức Thắng, Q.1)", "dropDate": "2027-01-08", "dropTime": "12:00", "dropPlace": "Bến tàu cao tốc Hồ Mây (1A Trần Phú)", "price": 350000, "provider": "Tàu cao tốc (2 nữ: Nhông, Chou)", "bookedBy": "Nhông", "note": "Đi: tàu cao tốc 350k/người (8h30 có mặt đi Green SM, 9h chạy). Về: xe khách 200k/người (10/01/2027)" },
+      { "id": "tr_1797932369053_18", "confirmed": false, "pickDate": "2027-01-08", "pickTime": "12:00", "pickPlace": "CS1: 207/2 Võ Thị Sáu (082.661.8888)", "dropDate": "2027-01-10", "dropTime": "14:30", "dropPlace": "Ship tận nơi / trả tại tiệm", "price": 0, "provider": "Thuê xe máy Vũng Tàu (2 nữ)", "bookedBy": "Chou", "note": "Xe số 80k · Xe ga 100k · có ship tận nơi, có cho gửi vali" },
+      { "id": "tr_1797932369053_19", "confirmed": false, "pickDate": "2027-01-08", "pickTime": "08:30", "pickPlace": "TP.HCM", "dropDate": "2027-01-08", "dropTime": "12:00", "dropPlace": "Bến tàu Hồ Mây (hẹn gặp 2 nữ)", "price": 0, "provider": "Xe riêng (Nghiêng · HCM ↔ VT)", "bookedBy": "Nghiêng", "note": "Chủ động đi & về TP.HCM bằng xe riêng" }
+    ],
+    "flights": [],
+    "hotels": [
+      { "id": "ht_summer_beach", "confirmed": true, "name": "Summer Beach Hotel - Back Beach", "inDate": "2027-01-08", "inTime": "14:00", "outDate": "2027-01-10", "outTime": "12:00", "nights": 2, "code": "", "address": "45/18 Thùy Vân, Phường 2, TP. Vũng Tàu", "bookedBy": "Cả nhóm", "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Summer+Beach+Hotel+Back+Beach+45%2F18+Thuy+Van+Phuong+2+Vung+Tau", "note": "2 phòng 1 giường: 300k/phòng/đêm (600k/đêm × 2 đêm = 1.200.000đ)" }
+    ],
+    "restaurants": [
+      { "id": "restaurants_1797936283369_21", "confirmed": false, "bookedBy": "Nhông", "name": "Quán hải sản Hùng Chi", "date": "2027-01-08", "meal": "Trưa", "priceFrom": 50000, "priceTo": 100000, "phone": "", "address": "F19 đường Ông Ích Khiêm, Phường Thắng Nhất (Bến Đình), Vũng Tàu", "mapsUrl": "https://maps.app.goo.gl/G4uyA6v47nMx2dog9", "coords": [10.3763, 107.0962], "menuUrl": "menus/hung-chi-menu.jpg" },
+      { "id": "restaurants_1797936300020_22", "confirmed": false, "bookedBy": "Nhông", "name": "Quán Hàu Sữa Quý Mập (Phước Hải)", "date": "2027-01-09", "meal": "Trưa", "priceFrom": 100000, "priceTo": 200000, "phone": "", "address": "Đường Trần Hưng Đạo, bờ kè Phước Hải, Đất Đỏ, Bà Rịa – Vũng Tàu", "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Quan+Hau+Sua+Quy+Map+Phuoc+Hai+Ba+Ria+Vung+Tau", "coords": [10.4258, 107.2959], "reviewUrl": "https://bloganchoi.com/review-quan-hau-sua-quy-map-o-phuoc-hai-vung-tau/", "note": "Giờ mở: 09:00–21:00 • Sát bờ kè Phước Hải, cách trung tâm VT ~16 km (hợp ghé sau Dinh Cô Long Hải)" },
+      { "id": "rs_lien_tam", "confirmed": false, "name": "Buffet Chay Liên Tâm", "address": "A8-6/2 Trung Tâm Đô Thị Chí Linh, Phường Rạch Dừa (P.10 cũ), TP. Vũng Tàu", "date": "2027-01-08", "meal": "Trưa / Tối", "priceFrom": 39000, "priceTo": 59000, "phone": "", "bookedBy": "Cả nhóm", "mapsUrl": "https://maps.app.goo.gl/YG1iFbCePhhtskFJ7", "coords": [10.3788, 107.1123], "note": "Giờ mở: 06:00–13:30 & 17:00–20:30 • Sáng/trưa ~39k, lẩu tối ~59k (mùng 1/rằm: 59k–79k)" },
+      { "id": "rs_1798472760909_23", "confirmed": false, "name": "Quán mì mực 130 Hạ Long", "address": "130 Hạ Long, Phường 2, TP. Vũng Tàu", "date": "2027-01-10", "meal": "Sáng / Trưa / Tối", "priceFrom": 70000, "priceTo": 114000, "phone": "", "bookedBy": "Cả nhóm", "mapsUrl": "https://www.google.com/maps/search/?api=1&query=130+Ha+Long+Phuong+2+Vung+Tau", "coords": [10.3338, 107.0725], "note": "Giờ mở tham khảo: T2–T6 (06:00–13:00 & 16:00–22:00), T7–CN (06:00–22:00) • Đường biển Hạ Long, tiện đường từ Bãi Sau qua cáp treo Hồ Mây" }
+    ],
+    "tours": [
+      { "id": "to_1798472760909_24", "confirmed": false, "date": "2027-01-09", "time": "18:30", "event": "Hồ Mây đêm (3 người)", "duration": "Buổi tối (18:30–21:00)", "place": "1A Trần Phú, P.1, Vũng Tàu", "contact": "", "bookedBy": "Cả nhóm", "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ho+May+Park+1A+Tran+Phu+Vung+Tau", "note": "Show/cảnh đêm tối T7 (check lịch show T7)" },
+      { "id": "to_1798472760909_25", "confirmed": false, "date": "2027-01-10", "time": "08:00", "event": "Hồ Mây Park ban ngày (3 người)", "duration": "Buổi sáng (08:00–11:15)", "place": "1A Trần Phú, P.1, Vũng Tàu", "contact": "", "bookedBy": "Cả nhóm", "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ho+May+Park+1A+Tran+Phu+Vung+Tau", "note": "~500k/người (đi sáng CN trước khi check-out)" }
+    ]
+  },
+  "itinerary": {
+    "0": {
+      "location": "Bến Bạch Đằng → Trần Phú → Bãi Dâu",
+      "stay": "Summer Beach Hotel - Back Beach (45/18 Thùy Vân)",
+      "transport": "",
+      "note": "8h30 có mặt tại bến tàu (di chuyển bằng Green SM), 9h tàu chạy (cập bến 12h); Nghiêng chạy xe riêng từ TP.HCM gặp nhau tại Bến Hồ Mây.",
+      "events": [
+        { "id": "d1_bf", "done": false, "time": "07:15", "tag": "Ăn uống", "activity": "Ăn sáng (chưa chọn quán)", "mapsUrl": "" },
+        { "id": "d1_go", "done": false, "time": "08:00", "tag": "Di chuyển", "activity": "Đặt Green SM & rời nhà ra Bến Bạch Đằng (~30 phút di chuyển)", "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ben+Bach+Dang+10B+Ton+Duc+Thang+Quan+1+TPHCM" },
+        { "id": "e0", "done": false, "time": "08:30", "tag": "Di chuyển", "activity": "Có mặt tại Bến Bạch Đằng (di chuyển ra bến tàu bằng Green SM)", "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ben+Bach+Dang+10B+Ton+Duc+Thang+Quan+1+TPHCM" },
+        { "id": "e1", "done": false, "time": "09:00", "tag": "Di chuyển", "activity": "2 nữ lên tàu cao tốc ở Bến Bạch Đằng (Nghiêng xuất phát xe riêng từ HCM)", "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ben+Bach+Dang+10B+Ton+Duc+Thang+Quan+1+TPHCM" },
+        { "id": "e2", "done": false, "time": "12:00", "tag": "Di chuyển", "activity": "Gặp nhau tại Bến Hồ Mây (Nghiêng đem nón bảo hiểm theo) · Nhông ôm hành lý được Nghiêng chở về KS gửi đồ + chờ lấy xe ở Shop 88 (giao xe tận nơi) · Chou ở lại bến tàu, vào quán Coffee Suối Bên Biển chờ Nghiêng quay lại đón", "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ben+tau+cao+toc+Ho+May+1A+Tran+Phu+Vung+Tau" },
+        { "id": "d1_lu", "done": false, "time": "12:45", "tag": "Ăn uống", "activity": "Ăn trưa (sau khi cả 3 tụ họp & nhận xong xe máy ở KS)", "mapsUrl": "" },
+        { "id": "d1_tohotel", "done": false, "time": "13:45", "tag": "Di chuyển", "activity": "Di chuyển từ quán ăn trưa về khách sạn (~10–15 phút)", "mapsUrl": "" },
+        { "id": "e2b", "done": false, "time": "14:00", "tag": "Lưu trú", "activity": "Nhận phòng khách sạn (check-in), cất đồ & nghỉ tay", "mapsUrl": "" },
+        { "id": "e3", "done": false, "time": "14:45", "tag": "Tham quan", "activity": "Chùa Hộ Pháp (Thích Ca Phật Đài) — chạy xe ~15 phút từ Bãi Sau", "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chua+Ho+Phap+Thich+Ca+Phat+Dai+608+Tran+Phu+Vung+Tau" },
+        { "id": "e4", "done": false, "time": "15:45", "tag": "Tham quan", "activity": "Đền Thánh Đức Mẹ Bãi Dâu — chạy xe ~5 phút từ Chùa Hộ Pháp", "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Den+Thanh+Duc+Me+Bai+Dau+140A+Tran+Phu+Vung+Tau" },
+        { "id": "e5", "done": false, "time": "16:45", "tag": "Ăn uống", "activity": "Moana — ngắm hoàng hôn (chạy xe ~3–5 phút từ Bãi Dâu)", "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Moana+Hem+60+Tran+Phu+Vung+Tau" },
+        { "id": "d1_rest", "done": false, "time": "18:15", "tag": "Lưu trú", "activity": "Về KS tắm rửa / nghỉ ngơi (~15 phút từ Moana)", "mapsUrl": "" },
+        { "id": "d1_dn", "done": false, "time": "19:15", "tag": "Ăn uống", "activity": "Ăn tối (chưa chọn quán — có thể ghé Chợ đêm Vũng Tàu)", "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cho+dem+Vung+Tau+151+Thuy+Van" },
+        { "id": "d1_walk", "done": false, "time": "20:45", "tag": "Tham quan", "activity": "Công viên Vũng Tàu (Thùy Vân), check-in Tháp Tam Thắng & dạo Chợ đêm Vũng Tàu", "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Thap+Tam+Thang+Thuy+Van+Vung+Tau" },
+        { "id": "d1_sleep", "done": false, "time": "22:15", "tag": "Lưu trú", "activity": "Về khách sạn nghỉ ngơi", "mapsUrl": "" }
+      ]
+    },
+    "1": {
+      "location": "Long Hải (Dinh Cô) → Hồ Mây đêm",
+      "stay": "Summer Beach Hotel - Back Beach (45/18 Thùy Vân)",
+      "transport": "1 xe thuê (2 nữ) + 1 xe riêng (Nghiêng)",
+      "note": "Sáng đi Long Hải (Dinh Cô, ~35–45 phút/chiều), ăn trưa rồi về khách sạn nghỉ ngơi; tối đi Hồ Mây đêm xem show & cảnh đêm.",
+      "events": [
+        { "id": "d2_wake", "done": false, "time": "06:30", "tag": "Khác", "activity": "Dậy & chuẩn bị đồ đi Long Hải (mang nước, kem chống nắng)", "mapsUrl": "" },
+        { "id": "d2_bf", "done": false, "time": "07:00", "tag": "Ăn uống", "activity": "Ăn sáng (chưa chọn quán)", "mapsUrl": "" },
+        { "id": "d2_go", "done": false, "time": "07:45", "tag": "Di chuyển", "activity": "Xuất phát đi Long Hải (~15–20 km, ~35–45 phút chạy xe)", "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dinh+Co+Long+Hai+Ba+Ria+Vung+Tau" },
+        { "id": "e6", "done": false, "time": "08:30", "tag": "Tham quan", "activity": "Dinh Cô (Long Hải) — tham quan & lễ bái", "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dinh+Co+Long+Hai+Ba+Ria+Vung+Tau" },
+        { "id": "d2_cf", "done": false, "time": "10:00", "tag": "Ăn uống", "activity": "Tùy chọn: ghé Moco Coffee (Long Hải) nghỉ uống nước (~1,3 km từ Dinh Cô)", "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The+Moco+Coffee+445+Nguyen+Tat+Thanh+Long+Hai" },
+        { "id": "d2_lu", "done": false, "time": "11:30", "tag": "Ăn uống", "activity": "Ăn trưa (gợi ý: Quán Hàu Sữa Quý Mập - Phước Hải)", "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Quan+Hau+Sua+Quy+Map+Phuoc+Hai+Ba+Ria+Vung+Tau" },
+        { "id": "d2_back", "done": false, "time": "13:30", "tag": "Di chuyển", "activity": "Chạy xe về lại trung tâm Vũng Tàu (~40 phút)", "mapsUrl": "" },
+        { "id": "d2_rest", "done": false, "time": "14:15", "tag": "Lưu trú", "activity": "Về KS nghỉ ngơi tránh nắng (tùy chọn dạo biển / Mũi Nghinh Phong chiều mát)", "mapsUrl": "" },
+        { "id": "d2_dn", "done": false, "time": "17:30", "tag": "Ăn uống", "activity": "Ăn tối sớm (chưa chọn quán) trước khi lên Hồ Mây đêm", "mapsUrl": "" },
+        { "id": "d2_hm_go", "done": false, "time": "18:30", "tag": "Di chuyển", "activity": "Xuất phát ra chân cáp treo Hồ Mây (~10–15 phút từ Bãi Sau)", "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ho+May+Park+1A+Tran+Phu+Vung+Tau" },
+        { "id": "e8", "done": false, "time": "19:00", "tag": "Tham quan", "activity": "Hồ Mây đêm (check trước lịch show T7)", "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ho+May+Park+1A+Tran+Phu+Vung+Tau", "tiktokUrl": "https://www.tiktok.com/@homayshow72/video/7681856457909882132?is_from_webapp=1&sender_device=pc" },
+        { "id": "d2_sleep", "done": false, "time": "21:15", "tag": "Lưu trú", "activity": "Xuống cáp treo & về khách sạn nghỉ ngơi (~10–15 phút)", "mapsUrl": "" }
+      ]
+    },
+    "2": {
+      "location": "Hồ Mây Park → Bến Hồ Mây",
+      "stay": "Trả phòng & về TP.HCM",
+      "transport": "1 xe thuê (2 nữ) + xe riêng (Nghiêng) + Xe khách về",
+      "note": "Sáng đi Hồ Mây Park; trưa về trả phòng 12h00, ăn trưa & mua quà. 14h30 2 nữ trả xe thuê, 15h về TP.HCM bằng xe khách (200k), Nghiêng chạy xe riêng về TP.HCM.",
+      "events": [
+        { "id": "d3_wake", "done": false, "time": "06:30", "tag": "Khác", "activity": "Thức dậy, thu gọn đồ cơ bản & chuẩn bị đi Hồ Mây buổi sáng", "mapsUrl": "" },
+        { "id": "d3_bf", "done": false, "time": "07:00", "tag": "Ăn uống", "activity": "Ăn sáng sớm — Quán mì mực 130 Hạ Long (trên đường qua Hồ Mây)", "mapsUrl": "https://www.google.com/maps/search/?api=1&query=130+Ha+Long+Phuong+2+Vung+Tau" },
+        { "id": "d3_hm_go", "done": false, "time": "07:45", "tag": "Di chuyển", "activity": "Xuất phát ra chân cáp treo Hồ Mây mua/đổi vé (~10–15 phút từ Bãi Sau)", "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ho+May+Park+1A+Tran+Phu+Vung+Tau" },
+        { "id": "e7", "done": false, "time": "08:15", "tag": "Tham quan", "activity": "Hồ Mây Park (~500k) — tham quan & vui chơi buổi sáng", "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ho+May+Park+1A+Tran+Phu+Vung+Tau" },
+        { "id": "d3_pack", "done": false, "time": "11:15", "tag": "Lưu trú", "activity": "Xuống cáp treo, về KS dọn vali & kiểm tra đồ đạc / sạc / giấy tờ (~10–15 phút)", "mapsUrl": "" },
+        { "id": "e11b", "done": false, "time": "12:00", "tag": "Lưu trú", "activity": "Trả phòng khách sạn (check-out) & gửi hành lý", "mapsUrl": "" },
+        { "id": "d3_lu", "done": false, "time": "12:15", "tag": "Ăn uống", "activity": "Ăn trưa (chưa chọn quán)", "mapsUrl": "" },
+        { "id": "e12", "done": false, "time": "13:15", "tag": "Khác", "activity": "Tránh nắng tùy chọn: Bảo tàng Vũ khí cổ / Bạch Dinh (nếu còn giờ)", "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bao+tang+Vu+khi+co+Robert+Taylor+98+Tran+Hung+Dao+Vung+Tau" },
+        { "id": "d3_gift", "done": false, "time": "13:55", "tag": "Khác", "activity": "Ghé mua đặc sản / quà mang về (nếu có)", "mapsUrl": "" },
+        { "id": "e13", "done": false, "time": "14:30", "tag": "Di chuyển", "activity": "2 nữ trả 1 xe thuê & chuẩn bị lên xe khách về TP.HCM", "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ben+tau+cao+toc+Ho+May+1A+Tran+Phu+Vung+Tau" },
+        { "id": "e14", "done": false, "time": "15:00", "tag": "Di chuyển", "activity": "2 nữ về TP.HCM bằng xe khách (200k) · Nghiêng chạy xe riêng về TP.HCM", "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ben+Bach+Dang+10B+Ton+Duc+Thang+Quan+1+TPHCM" },
+        { "id": "d3_arr", "done": false, "time": "17:00", "tag": "Di chuyển", "activity": "Về tới TP.HCM & gọi xe về nhà", "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ben+Bach+Dang+10B+Ton+Duc+Thang+Quan+1+TPHCM" },
+        { "id": "d3_dn", "done": false, "time": "18:30", "tag": "Ăn uống", "activity": "Ăn tối (chưa chọn quán)", "mapsUrl": "" }
+      ]
+    }
+  },
+  "expensesPlanned": [
+    { "id": "ex_1798084098636_1", "category": "Thực phẩm & Ăn uống", "info": "Vé tàu", "amount": 700000, "date": "2026-12-24", "member": "Nhông", "splitWith": ["Nhông", "Chou"], "method": "Chuyển khoản", "note": "", "done": true },
+    { "id": "ex_1798193856375_1", "category": "Thực phẩm & Ăn uống", "info": "Cọc summer beach", "amount": 300000, "date": "2026-12-25", "member": "Chou", "splitWith": ["Nhông", "Chou", "Nghiêng"], "method": "Chuyển khoản", "note": "", "done": true }
+  ],
+  "expensesExtra": []
+}

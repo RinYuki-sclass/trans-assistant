@@ -1,0 +1,32 @@
+{
+  "project": "moi-the-gioi-deu-bi-thoi-mien-tay-nao",
+  "characters": [
+    {
+      "id": "zero_nine",
+      "raw": "零九",
+      "en": "Zero Nine",
+      "vi": "Linh Cửu",
+      "pronouns_en": "he/him/his",
+      "pronouns_vi": "cậu",
+      "role": "Người xuyên nhanh tổng thụ, mỹ cường thụ, mất ký ức ngoài thế giới và dễ bị thôi miên."
+    },
+    {
+      "id": "adam",
+      "raw": "亚当·圣·赛凡尼克斯",
+      "en": "Adam St. Sevanix",
+      "vi": "Adam St. Sevanix",
+      "pronouns_en": "he/him/his",
+      "pronouns_vi": "anh",
+      "role": "Thế giới 1 — Thánh kỵ sĩ NPC tóc đỏ trong game VRMMO."
+    },
+    {
+      "id": "kyogoku",
+      "raw": "京极久让",
+      "en": "Kyogoku Hisayori",
+      "vi": "Kinh Cực Cửu Nhượng",
+      "pronouns_en": "he/him/his",
+      "pronouns_vi": "cậu",
+      "role": "Thế giới 3 — Tay ném bóng át chủ bài 19 tuổi đại học (đẩy tuổi 18+)."
+    }
+  ]
+}

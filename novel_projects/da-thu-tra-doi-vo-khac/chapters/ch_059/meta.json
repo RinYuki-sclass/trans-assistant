@@ -1,9 +1,10 @@
 {
-  "chapter_id": "ch_059",
+  "chapter": "ch_059",
   "chapter_number": 59,
   "title": "第58章支持正版晉江文學城",
-  "n_paragraphs": 91,
-  "status": "RAW",
-  "source_url": "https://www.xbanxia.cc/books/232651/55929191.html",
-  "imported_at": "2026-12-01T21:39:19.734400+07:00"
+  "n_paragraphs_src": 91,
+  "n_paragraphs_tr": 91,
+  "status": "TRANSLATED",
+  "alignment_1_1": true,
+  "translated_at": "2026-12-27T12:33:56"
 }

@@ -1,0 +1,15 @@
+{
+  "terms": [
+    {"original": "四九城", "vietnamese": "Tứ Cửu Thành", "note": "Cách gọi giới quyền quý/khu nội thành Bắc Kinh"},
+    {"original": "国色天香", "vietnamese": "Quốc Sắc Thiên Hương", "note": "Câu lạc bộ cao cấp"},
+    {"original": "千和亭", "vietnamese": "Thiên Hòa Đình", "note": "Khu đình riêng ở sân sau Quốc Sắc Thiên Hương"},
+    {"original": "益清楼", "vietnamese": "Ích Thanh Lâu", "note": "Sảnh/lầu VIP tại Quốc Sắc Thiên Hương"},
+    {"original": "梭哈", "vietnamese": "xì tố (stud poker)", "note": "Tên trò bài ở ch_003–ch_004"},
+    {"original": "沙蟹", "vietnamese": "sa giải (xì tố)", "note": "Tên gọi khác của梭哈"},
+    {"original": "十全十美", "vietnamese": "thập toàn thập mỹ", "note": "Luật cược 1 vạn – 10 vạn"},
+    {"original": "羊脂玉", "vietnamese": "ngọc mỡ cừu (dương chi ngọc)", "note": "Chuỗi 18 hạt ngọc trắng Cố Trầm Chu đeo tay trái"},
+    {"original": "扬淮省", "vietnamese": "tỉnh Dương Hoài", "note": "Địa bàn công tác của Cố Tân Quân"},
+    {"original": "福徽省", "vietnamese": "tỉnh Phúc Huy", "note": "Địa bàn công tác của Hạ Nam Sơn"},
+    {"original": "红色圈子", "vietnamese": "giới con ông cháu cha / giới hồng sắc", "note": "Tùy ngữ cảnh chọn 'giới quyền quý' hoặc 'giới hồng sắc' cho tự nhiên"}
+  ]
+}

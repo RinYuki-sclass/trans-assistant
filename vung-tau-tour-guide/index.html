@@ -415,7 +415,7 @@
 
 <script>
 const STORAGE_KEY = 'vung_tau_group_planner_v5';
-const MIN_PLAN_VERSION = 9;
+const MIN_PLAN_VERSION = 13;
 const SYNC_URL_KEY = 'vt_group_sheets_url';
 const SYNC_UPDATED_KEY = 'vt_group_sheets_updated_at';
 // Dán link Web App Google Apps Script vào đây trước khi kéo thả lên Netlify để cả nhóm mở link là tự đồng bộ:
@@ -475,17 +475,17 @@ const VUNG_TAU_PLACES = [
   { id:'p1', stt:1, name:'Chùa Hộ Pháp (Thích Ca Phật Đài)', address:'608 Trần Phú', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Chua+Ho+Phap+Thich+Ca+Phat+Dai+608+Tran+Phu+Vung+Tau', price:'', type:'Chùa', rating:'4.5/5', tiktokUrl:'', schedule:'08/01/2027 (T6) - Chiều', dayKey:'day1', priority:'Đi chính', coords:[10.3746,107.0705], note:'Sau khi ăn trưa/check-in KS; dừng nhanh nếu mệt' },
   { id:'p2', stt:2, name:'Đền Thánh Đức Mẹ Bãi Dâu', address:'140A Trần Phú', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Den+Thanh+Duc+Me+Bai+Dau+140A+Tran+Phu+Vung+Tau', price:'', type:'Nhà thờ', rating:'4.8/5', tiktokUrl:'', schedule:'08/01/2027 (T6) - Chiều', dayKey:'day1', priority:'Đi chính', coords:[10.3715,107.0624], note:'Đại diện nhóm Nhà thờ, view biển đẹp' },
   { id:'p3', stt:3, name:'Moana', address:'Hẻm 60 Trần Phú, Bãi Dâu, Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Moana+Hem+60+Tran+Phu+Vung+Tau', price:'', type:'Check-in / Cà phê', rating:'', tiktokUrl:'', schedule:'08/01/2027 (T6) - Chiều', dayKey:'day1', priority:'Đi chính', coords:[10.3777,107.0557], note:'Ngắm hoàng hôn' },
-  { id:'p4', stt:4, name:'Dinh Cô (Long Hải)', address:'Đường Hai Bà Trưng, Long Hải, Long Điền', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Dinh+Co+Long+Hai+Ba+Ria+Vung+Tau', price:'', type:'Di tích / Tâm linh', rating:'', tiktokUrl:'', schedule:'-', dayKey:'', priority:'Tùy chọn', coords:[10.3863,107.2356], note:'Đã nhường Ngày 2 cho Hồ Mây trọn ngày (cách trung tâm VT ~15–20 km, ~35–45 phút/chiều)' },
-  { id:'p5', stt:5, name:'Hồ Mây', address:'1A Trần Phú, Phường 1, Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Ho+May+Park+1A+Tran+Phu+Vung+Tau', price:'~500k', type:'Tham quan / Vui chơi', rating:'', tiktokUrl:'', schedule:'09/01/2027 (T7) - Cả ngày', dayKey:'day2', priority:'Đi chính', coords:[10.3595,107.0677], note:'Đi trọn ngày 2 (sáng → tối), nối tiếp xem Hồ Mây đêm' },
-  { id:'p6', stt:6, name:'Hồ Mây đêm', address:'1A Trần Phú, Phường 1, Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Ho+May+Park+1A+Tran+Phu+Vung+Tau', price:'', type:'Tham quan / Vui chơi', rating:'', tiktokUrl:'https://www.tiktok.com/@homayshow72/video/7681856457909882132?is_from_webapp=1&sender_device=pc', schedule:'09/01/2027 (T7) - Tối', dayKey:'day2', priority:'Đi chính', coords:[10.3598,107.0682], note:'Show/cảnh đêm (check trước lịch show T7)' },
-  { id:'p7', stt:7, name:'Mũi Nghinh Phong', address:'1 Hạ Long, Phường 2, Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Mui+Nghinh+Phong+1+Ha+Long+Vung+Tau', price:'Miễn phí', type:'Ngắm biển / Check-in', rating:'', tiktokUrl:'', schedule:'10/01/2027 (CN) - Sáng', dayKey:'day3', priority:'Đi chính', coords:[10.3205,107.0837], note:'Đi sớm cho mát, Cổng Trời & biển hai mặt' },
-  { id:'p8', stt:8, name:'Bạch Dinh', address:'4–6 Trần Phú, Phường 1, Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Bach+Dinh+4+Tran+Phu+Vung+Tau', price:'15k', type:'Di tích', rating:'', tiktokUrl:'https://www.tiktok.com/@kheonhatnha/video/7693205073719053575?is_from_webapp=1&sender_device=pc', schedule:'10/01/2027 (CN) - Sáng', dayKey:'day3', priority:'Đi chính', coords:[10.3507,107.0686], note:'Ngay gần Bến Hồ Mây (14h30 ra bến)' },
-  { id:'p9', stt:9, name:'Vũng Tàu museum', address:'4 Trần Phú, Phường 1, Vũng Tàu', mapsUrl:'https://maps.app.goo.gl/inLVXMVaqiTYWnsx5', price:'', type:'Bảo tàng', rating:'', tiktokUrl:'', schedule:'10/01/2027 (CN) - Sáng', dayKey:'day3', priority:'Đi chính', coords:[10.3505,107.0697], note:'Ngay sát Bạch Dinh' },
+  { id:'p4', stt:4, name:'Dinh Cô (Long Hải)', address:'Đường Hai Bà Trưng, Long Hải, Long Điền', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Dinh+Co+Long+Hai+Ba+Ria+Vung+Tau', price:'', type:'Di tích / Tâm linh', rating:'', tiktokUrl:'', schedule:'09/01/2027 (T7) - Sáng', dayKey:'day2', priority:'Đi chính', coords:[10.3863,107.2356], note:'Sáng Ngày 2 đi Long Hải (cách trung tâm VT ~15–20 km, ~35–45 phút/chiều)' },
+  { id:'p5', stt:5, name:'Hồ Mây', address:'1A Trần Phú, Phường 1, Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Ho+May+Park+1A+Tran+Phu+Vung+Tau', price:'~500k', type:'Tham quan / Vui chơi', rating:'', tiktokUrl:'', schedule:'10/01/2027 (CN) - Sáng', dayKey:'day3', priority:'Đi chính', coords:[10.3595,107.0677], note:'Đi sáng Ngày 3 (10/01), tranh thủ vui chơi trước khi check-out 12h00' },
+  { id:'p6', stt:6, name:'Hồ Mây đêm', address:'1A Trần Phú, Phường 1, Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Ho+May+Park+1A+Tran+Phu+Vung+Tau', price:'', type:'Tham quan / Vui chơi', rating:'', tiktokUrl:'https://www.tiktok.com/@homayshow72/video/7681856457909882132?is_from_webapp=1&sender_device=pc', schedule:'09/01/2027 (T7) - Tối', dayKey:'day2', priority:'Đi chính', coords:[10.3598,107.0682], note:'Show/cảnh đêm tối T7 (check trước lịch show T7)' },
+  { id:'p7', stt:7, name:'Mũi Nghinh Phong', address:'1 Hạ Long, Phường 2, Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Mui+Nghinh+Phong+1+Ha+Long+Vung+Tau', price:'Miễn phí', type:'Ngắm biển / Check-in', rating:'', tiktokUrl:'', schedule:'Tùy chọn (nếu còn giờ)', dayKey:'day2', priority:'Tùy chọn', coords:[10.3205,107.0837], note:'Cổng Trời & biển hai mặt (có thể ghé chiều T7 nếu về sớm)' },
+  { id:'p8', stt:8, name:'Bạch Dinh', address:'4–6 Trần Phú, Phường 1, Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Bach+Dinh+4+Tran+Phu+Vung+Tau', price:'15k', type:'Di tích', rating:'', tiktokUrl:'https://www.tiktok.com/@kheonhatnha/video/7693205073719053575?is_from_webapp=1&sender_device=pc', schedule:'10/01/2027 (CN) - Trưa/Tùy chọn', dayKey:'day3', priority:'Tùy chọn', coords:[10.3507,107.0686], note:'Ngay gần Bến Hồ Mây (14h30 ra bến)' },
+  { id:'p9', stt:9, name:'Vũng Tàu museum', address:'4 Trần Phú, Phường 1, Vũng Tàu', mapsUrl:'https://maps.app.goo.gl/inLVXMVaqiTYWnsx5', price:'', type:'Bảo tàng', rating:'', tiktokUrl:'', schedule:'10/01/2027 (CN) - Trưa/Tùy chọn', dayKey:'day3', priority:'Tùy chọn', coords:[10.3505,107.0697], note:'Ngay sát Bạch Dinh' },
   { id:'p10', stt:10, name:'Bảo tàng Vũ khí cổ Robert Taylor', address:'98 Trần Hưng Đạo, Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Bao+tang+Vu+khi+co+Robert+Taylor+98+Tran+Hung+Dao+Vung+Tau', price:'', type:'Bảo tàng', rating:'', tiktokUrl:'', schedule:'10/01/2027 (CN) - Trưa/Đầu chiều', dayKey:'day3', priority:'Tùy chọn', coords:[10.3511,107.0748], note:'Đi tránh nắng trước khi ra bến 14h30' },
   { id:'p12', stt:11, name:'Tháp Tam Thắng', address:'Giao lộ Thùy Vân & Lê Hồng Phong, Bãi Sau, Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Thap+Tam+Thang+Thuy+Van+Vung+Tau', price:'Miễn phí', type:'Check-in / Quảng trường', rating:'', tiktokUrl:'', schedule:'08/01/2027 (T6) - Tối', dayKey:'day1', priority:'Đi chính', coords:[10.3454,107.0973], note:'Nằm trong Quảng trường Tam Thắng (Công viên Thùy Vân), lên đèn đẹp buổi tối' },
   { id:'p13', stt:12, name:'Chợ đêm Vũng Tàu', address:'Hẻm 151 Thùy Vân (Nguyễn Biểu – Đào Duy Từ), Bãi Sau, Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Cho+dem+Vung+Tau+151+Thuy+Van', price:'', type:'Ăn uống / Chợ đêm', rating:'', tiktokUrl:'', schedule:'08/01/2027 (T6) - Tối', dayKey:'day1', priority:'Đi chính', coords:[10.3401,107.0909], note:'Mở ~15:00–01:00 (đông nhất 19:00–22:00), ngay sau The Imperial Hotel' },
   { id:'p14', stt:13, name:'Công viên Vũng Tàu (Công viên Thùy Vân)', address:'Dọc đường Thùy Vân, Bãi Sau, Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Cong+vien+Thuy+Van+Vung+Tau', price:'Miễn phí', type:'Dạo biển / Công viên', rating:'', tiktokUrl:'', schedule:'08/01/2027 (T6) - Tối', dayKey:'day1', priority:'Đi chính', coords:[10.3398,107.0932], note:'Dạo biển mát mẻ buổi tối, nối liền Tháp Tam Thắng' },
-  { id:'p15', stt:14, name:'Moco Coffee (Long Hải)', address:'445 Nguyễn Tất Thành, Long Hải, Bà Rịa - Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=The+Moco+Coffee+445+Nguyen+Tat+Thanh+Long+Hai', price:'', type:'Check-in / Cà phê', rating:'', tiktokUrl:'', schedule:'-', dayKey:'', priority:'Tùy chọn', coords:[10.3981,107.2348], note:'Giờ mở 07:00–22:00 · sát Dinh Cô (~1,3 km), để tùy chọn do Ngày 2 đi trọn Hồ Mây' }
+  { id:'p15', stt:14, name:'Moco Coffee (Long Hải)', address:'445 Nguyễn Tất Thành, Long Hải, Bà Rịa - Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=The+Moco+Coffee+445+Nguyen+Tat+Thanh+Long+Hai', price:'', type:'Check-in / Cà phê', rating:'', tiktokUrl:'', schedule:'09/01/2027 (T7) - Sáng/Trưa', dayKey:'day2', priority:'Tùy chọn', coords:[10.3981,107.2348], note:'Giờ mở 07:00–22:00 · sát Dinh Cô (~1,3 km), tiện ghé nghỉ uống nước sau Dinh Cô' }
 ];
 
 const ACCOMMODATION_SUGGESTIONS = [
@@ -584,10 +584,22 @@ function getVungTauDefaultData() {
           mapsUrl: 'https://maps.app.goo.gl/YG1iFbCePhhtskFJ7',
           coords: [10.3788, 107.1123],
           note: 'Giờ mở: 06:00–13:30 & 17:00–20:30 • Sáng/trưa ~39k, lẩu tối ~59k (mùng 1/rằm: 59k–79k)'
+        },
+        {
+          id: uid('rs'), confirmed: false,
+          name: 'Quán mì mực 130 Hạ Long',
+          address: '130 Hạ Long, Phường 2, TP. Vũng Tàu',
+          date: '2027-01-10', meal: 'Sáng / Trưa / Tối',
+          priceFrom: 70000, priceTo: 114000,
+          phone: '', bookedBy: 'Cả nhóm',
+          mapsUrl: 'https://www.google.com/maps/search/?api=1&query=130+Ha+Long+Phuong+2+Vung+Tau',
+          coords: [10.3338, 107.0725],
+          note: 'Giờ mở tham khảo: T2–T6 (06:00–13:00 & 16:00–22:00), T7–CN (06:00–22:00) • Đường biển Hạ Long, tiện đường từ Bãi Sau qua cáp treo Hồ Mây'
         }
       ],
       tours: [
-        { id: uid('to'), confirmed: false, date: '2027-01-09', time: '09:00', event: 'Hồ Mây Park & Hồ Mây đêm (3 người)', duration: 'Cả ngày (09:00–20:45)', place: '1A Trần Phú, P.1, Vũng Tàu', contact: '', bookedBy: 'Cả nhóm', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Ho+May+Park+1A+Tran+Phu+Vung+Tau', note: '~500k/người (check lịch show T7)' }
+        { id: uid('to'), confirmed: false, date: '2027-01-09', time: '18:30', event: 'Hồ Mây đêm (3 người)', duration: 'Buổi tối (18:30–21:00)', place: '1A Trần Phú, P.1, Vũng Tàu', contact: '', bookedBy: 'Cả nhóm', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Ho+May+Park+1A+Tran+Phu+Vung+Tau', note: 'Show/cảnh đêm tối T7 (check lịch show T7)' },
+        { id: uid('to'), confirmed: false, date: '2027-01-10', time: '08:00', event: 'Hồ Mây Park ban ngày (3 người)', duration: 'Buổi sáng (08:00–11:15)', place: '1A Trần Phú, P.1, Vũng Tàu', contact: '', bookedBy: 'Cả nhóm', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Ho+May+Park+1A+Tran+Phu+Vung+Tau', note: '~500k/người (đi sáng CN trước khi check-out)' }
       ]
     },
     itinerary: {
@@ -615,37 +627,39 @@ function getVungTauDefaultData() {
         ]
       },
       1: {
-        location: 'Hồ Mây Park (trọn ngày)',
+        location: 'Long Hải (Dinh Cô) → Hồ Mây đêm',
         stay: 'Summer Beach Hotel - Back Beach (45/18 Thùy Vân)',
         transport: '1 xe thuê (2 nữ) + 1 xe riêng (Nghiêng)',
-        note: 'Dành trọn Ngày 2 (09/01/2027) vui chơi ở Hồ Mây từ sáng tới tối, ăn trưa & tối trên núi nối tiếp xem Hồ Mây đêm.',
+        note: 'Sáng đi Long Hải (Dinh Cô, ~35–45 phút/chiều), ăn trưa rồi về khách sạn nghỉ ngơi; tối đi Hồ Mây đêm xem show & cảnh đêm.',
         events: [
-          { id: 'd2_wake', done: false, time: '07:00', tag: 'Khác', activity: 'Dậy & chuẩn bị đồ đi Hồ Mây cả ngày (mang nước, kem chống nắng, đồ nhẹ)', mapsUrl: '' },
-          { id: 'd2_bf', done: false, time: '07:30', tag: 'Ăn uống', activity: 'Ăn sáng (chưa chọn quán)', mapsUrl: '' },
-          { id: 'd2_ticket', done: false, time: '08:30', tag: 'Di chuyển', activity: 'Xuất phát ra chân cáp treo Hồ Mây mua/đổi vé (~10–15 phút từ Bãi Sau)', mapsUrl: VUNG_TAU_PLACES[4].mapsUrl },
-          { id: 'e7', done: false, time: '09:00', tag: 'Tham quan', activity: 'Hồ Mây Park (~500k) — tham quan & vui chơi buổi sáng', mapsUrl: VUNG_TAU_PLACES[4].mapsUrl },
-          { id: 'd2_lu', done: false, time: '12:00', tag: 'Ăn uống', activity: 'Ăn trưa trên Hồ Mây (chưa chọn quán)', mapsUrl: '' },
-          { id: 'd2_rest', done: false, time: '13:30', tag: 'Khác', activity: 'Nghỉ ngơi tránh nắng & tiếp tục chơi các trò / tham quan buổi chiều', mapsUrl: VUNG_TAU_PLACES[4].mapsUrl },
-          { id: 'd2_dn', done: false, time: '17:30', tag: 'Ăn uống', activity: 'Ăn tối trên Hồ Mây (chưa chọn quán — tránh xuống núi tốn vé & 20–30p đi lại)', mapsUrl: '' },
+          { id: 'd2_wake', done: false, time: '06:30', tag: 'Khác', activity: 'Dậy & chuẩn bị đồ đi Long Hải (mang nước, kem chống nắng)', mapsUrl: '' },
+          { id: 'd2_bf', done: false, time: '07:00', tag: 'Ăn uống', activity: 'Ăn sáng (chưa chọn quán)', mapsUrl: '' },
+          { id: 'd2_go', done: false, time: '07:45', tag: 'Di chuyển', activity: 'Xuất phát đi Long Hải (~15–20 km, ~35–45 phút chạy xe)', mapsUrl: VUNG_TAU_PLACES[3].mapsUrl },
+          { id: 'e6', done: false, time: '08:30', tag: 'Tham quan', activity: 'Dinh Cô (Long Hải) — tham quan & lễ bái', mapsUrl: VUNG_TAU_PLACES[3].mapsUrl },
+          { id: 'd2_cf', done: false, time: '10:00', tag: 'Ăn uống', activity: 'Tùy chọn: ghé Moco Coffee (Long Hải) nghỉ uống nước (~1,3 km từ Dinh Cô)', mapsUrl: VUNG_TAU_PLACES[13].mapsUrl },
+          { id: 'd2_lu', done: false, time: '11:30', tag: 'Ăn uống', activity: 'Ăn trưa (gợi ý: Quán Hàu Sữa Quý Mập - Phước Hải)', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Quan+Hau+Sua+Quy+Map+Phuoc+Hai+Ba+Ria+Vung+Tau' },
+          { id: 'd2_back', done: false, time: '13:30', tag: 'Di chuyển', activity: 'Chạy xe về lại trung tâm Vũng Tàu (~40 phút)', mapsUrl: '' },
+          { id: 'd2_rest', done: false, time: '14:15', tag: 'Lưu trú', activity: 'Về KS nghỉ ngơi tránh nắng (tùy chọn dạo biển / Mũi Nghinh Phong chiều mát)', mapsUrl: '' },
+          { id: 'd2_dn', done: false, time: '17:30', tag: 'Ăn uống', activity: 'Ăn tối sớm (chưa chọn quán) trước khi lên Hồ Mây đêm', mapsUrl: '' },
+          { id: 'd2_hm_go', done: false, time: '18:30', tag: 'Di chuyển', activity: 'Xuất phát ra chân cáp treo Hồ Mây (~10–15 phút từ Bãi Sau)', mapsUrl: VUNG_TAU_PLACES[5].mapsUrl },
           { id: 'e8', done: false, time: '19:00', tag: 'Tham quan', activity: 'Hồ Mây đêm (check trước lịch show T7)', mapsUrl: VUNG_TAU_PLACES[5].mapsUrl, tiktokUrl: VUNG_TAU_PLACES[5].tiktokUrl },
-          { id: 'd2_sleep', done: false, time: '20:45', tag: 'Lưu trú', activity: 'Xuống cáp treo & về khách sạn nghỉ ngơi (~10–15 phút)', mapsUrl: '' }
+          { id: 'd2_sleep', done: false, time: '21:15', tag: 'Lưu trú', activity: 'Xuống cáp treo & về khách sạn nghỉ ngơi (~10–15 phút)', mapsUrl: '' }
         ]
       },
       2: {
-        location: 'Mũi Nghinh Phong → Bạch Dinh → Bến Hồ Mây',
+        location: 'Hồ Mây Park → Bến Hồ Mây',
         stay: 'Trả phòng & về TP.HCM',
         transport: '1 xe thuê (2 nữ) + xe riêng (Nghiêng) + Tàu về',
-        note: 'Đi sớm Mũi Nghinh Phong cho mát; 14h30 2 nữ trả xe thuê & ra Bến Hồ Mây (15h tàu về), Nghiêng chạy xe riêng về TP.HCM.',
+        note: 'Sáng đi Hồ Mây Park; trưa về trả phòng 12h00, ăn trưa & mua quà. 14h30 2 nữ trả xe thuê & ra Bến Hồ Mây (15h về), Nghiêng chạy xe riêng về TP.HCM.',
         events: [
-          { id: 'd3_wake', done: false, time: '06:15', tag: 'Khác', activity: 'Thức dậy & chuẩn bị đi sớm Mũi Nghinh Phong', mapsUrl: '' },
-          { id: 'e9', done: false, time: '06:45', tag: 'Tham quan', activity: 'Mũi Nghinh Phong — Cổng Trời & biển hai mặt (~10 phút từ Bãi Sau)', mapsUrl: VUNG_TAU_PLACES[6].mapsUrl },
-          { id: 'd3_bf', done: false, time: '08:15', tag: 'Ăn uống', activity: 'Ăn sáng (chưa chọn quán)', mapsUrl: '' },
-          { id: 'e10', done: false, time: '09:15', tag: 'Tham quan', activity: 'Bạch Dinh (15k) — chạy xe ~12–15 phút từ Mũi Nghinh Phong', mapsUrl: VUNG_TAU_PLACES[7].mapsUrl, tiktokUrl: VUNG_TAU_PLACES[7].tiktokUrl },
-          { id: 'e11', done: false, time: '10:15', tag: 'Tham quan', activity: 'Vũng Tàu museum (sát bên Bạch Dinh, đi bộ ~2 phút)', mapsUrl: VUNG_TAU_PLACES[8].mapsUrl },
-          { id: 'd3_pack', done: false, time: '11:15', tag: 'Lưu trú', activity: 'Về KS dọn vali & kiểm tra đồ đạc / sạc / giấy tờ (~10–15 phút chạy xe)', mapsUrl: '' },
+          { id: 'd3_wake', done: false, time: '06:30', tag: 'Khác', activity: 'Thức dậy, thu gọn đồ cơ bản & chuẩn bị đi Hồ Mây buổi sáng', mapsUrl: '' },
+          { id: 'd3_bf', done: false, time: '07:00', tag: 'Ăn uống', activity: 'Ăn sáng sớm — Quán mì mực 130 Hạ Long (trên đường qua Hồ Mây)', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=130+Ha+Long+Phuong+2+Vung+Tau' },
+          { id: 'd3_hm_go', done: false, time: '07:45', tag: 'Di chuyển', activity: 'Xuất phát ra chân cáp treo Hồ Mây mua/đổi vé (~10–15 phút từ Bãi Sau)', mapsUrl: VUNG_TAU_PLACES[4].mapsUrl },
+          { id: 'e7', done: false, time: '08:15', tag: 'Tham quan', activity: 'Hồ Mây Park (~500k) — tham quan & vui chơi buổi sáng', mapsUrl: VUNG_TAU_PLACES[4].mapsUrl },
+          { id: 'd3_pack', done: false, time: '11:15', tag: 'Lưu trú', activity: 'Xuống cáp treo, về KS dọn vali & kiểm tra đồ đạc / sạc / giấy tờ (~10–15 phút)', mapsUrl: '' },
           { id: 'e11b', done: false, time: '12:00', tag: 'Lưu trú', activity: 'Trả phòng khách sạn (check-out) & gửi hành lý', mapsUrl: '' },
           { id: 'd3_lu', done: false, time: '12:15', tag: 'Ăn uống', activity: 'Ăn trưa (chưa chọn quán)', mapsUrl: '' },
-          { id: 'e12', done: false, time: '13:15', tag: 'Khác', activity: 'Tránh nắng tùy chọn: Bảo tàng Vũ khí cổ', mapsUrl: VUNG_TAU_PLACES[9].mapsUrl },
+          { id: 'e12', done: false, time: '13:15', tag: 'Khác', activity: 'Tránh nắng tùy chọn: Bảo tàng Vũ khí cổ / Bạch Dinh (nếu còn giờ)', mapsUrl: VUNG_TAU_PLACES[9].mapsUrl },
           { id: 'd3_gift', done: false, time: '13:55', tag: 'Khác', activity: 'Ghé mua đặc sản / quà mang về (nếu có)', mapsUrl: '' },
           { id: 'e13', done: false, time: '14:30', tag: 'Di chuyển', activity: '2 nữ trả 1 xe thuê tại Bến Hồ Mây & làm thủ tục lên tàu (~10–15 phút)', mapsUrl: FERRY_TERMINALS[1].mapsUrl },
           { id: 'e14', done: false, time: '15:00', tag: 'Di chuyển', activity: '2 nữ tàu cao tốc về · Nghiêng chạy xe riêng về TP.HCM', mapsUrl: FERRY_TERMINALS[0].mapsUrl },
@@ -724,14 +738,69 @@ let placeTypeFilter = 'all';
 let stayFilterArea = 'all';
 let leafletMap = null, markerLayer = null, routeLayer = null;
 
+function migrateStateIfNeeded(p){
+  if (!p || !p.trip) return getVungTauDefaultData();
+  if (!p.visitedPlaces) p.visitedPlaces = {};
+  if (!p.bookings) p.bookings = { transport:[], flights:[], hotels:[], restaurants:[], tours:[] };
+  if (!Array.isArray(p.prepTasks)) p.prepTasks = [];
+  if (!Array.isArray(p.budgetItems)) p.budgetItems = [];
+  if (!Array.isArray(p.expensesPlanned)) p.expensesPlanned = [];
+  if (!Array.isArray(p.expensesExtra)) p.expensesExtra = [];
+  if (!Array.isArray(p.packingItems)) p.packingItems = [];
+  if (!Array.isArray(p.packingCategories)) p.packingCategories = DEFAULT_PACKING_CATS.map(c => ({ id: uid('pc'), ...c }));
+  if (!p.itinerary) p.itinerary = {};
+
+  const ver = Number(p.planVersion) || 0;
+  if (ver < MIN_PLAN_VERSION) {
+    const def = getVungTauDefaultData();
+    // Giữ lại toàn bộ todo list (prepTasks), dự toán (budgetItems), chi phí thực tế (expenses*),
+    // danh sách đồ (packing*), đã đi (visitedPlaces), thành viên/SĐT (trip), transport/flights/hotels.
+    // Chỉ cập nhật lịch trình Ngày 2 & Ngày 3 + tour Hồ Mây (bảo toàn trạng thái done theo id nếu có).
+    const oldDone = {};
+    Object.values(p.itinerary || {}).forEach(day => {
+      (day?.events || []).forEach(ev => { if (ev && ev.id && ev.done) oldDone[ev.id] = true; });
+    });
+    if (ver < 10) {
+      [1, 2].forEach(idx => {
+        const nd = def.itinerary[idx];
+        if (nd && Array.isArray(nd.events)) {
+          nd.events.forEach(ev => { if (oldDone[ev.id]) ev.done = true; });
+          p.itinerary[idx] = nd;
+        }
+      });
+      p.bookings.tours = def.bookings.tours;
+    }
+    if (!Array.isArray(p.bookings.restaurants)) p.bookings.restaurants = [];
+    // Bổ sung Quán mì mực 130 Hạ Long nếu chưa có (ver < 11)
+    if (ver < 11) {
+      const hasMiMuc = p.bookings.restaurants.some(r => /mì mực 130/i.test(r?.name || ''));
+      const miMucDef = def.bookings.restaurants.find(r => /mì mực 130/i.test(r?.name || ''));
+      if (!hasMiMuc && miMucDef) p.bookings.restaurants.push(miMucDef);
+      if (p.itinerary[2]?.events) {
+        const bf = p.itinerary[2].events.find(ev => ev.id === 'd3_bf');
+        const bfDef = def.itinerary[2].events.find(ev => ev.id === 'd3_bf');
+        if (bf && bfDef && /chưa chọn quán/i.test(bf.activity || '')) {
+          bf.activity = bfDef.activity;
+          bf.mapsUrl = bfDef.mapsUrl;
+        }
+      }
+    }
+    // Bỏ A Mập Food (F5) nếu có (ver < 13)
+    if (ver < 13) {
+      p.bookings.restaurants = p.bookings.restaurants.filter(r => !/A Mập Food/i.test(r?.name || ''));
+    }
+    p.planVersion = MIN_PLAN_VERSION;
+  }
+  return p;
+}
+
 function loadState(){
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (raw) {
       const p = JSON.parse(raw);
-      if (p && p.trip && (Number(p.planVersion) || 0) >= MIN_PLAN_VERSION) {
-        if (!p.visitedPlaces) p.visitedPlaces={};
-        return p;
+      if (p && p.trip) {
+        return migrateStateIfNeeded(p);
       }
     }
   } catch (e) {}
@@ -787,21 +856,13 @@ async function pullFromSheet(quiet=false, autoCheck=false){
     const r = await fetch(syncUrl + (syncUrl.includes('?')?'&':'?') + 't=' + Date.now());
     const j = await r.json();
     if (j && j.ok && j.data && j.data.trip) {
-      const serverVer = Number(j.data.planVersion) || 0;
-      if (serverVer < MIN_PLAN_VERSION) {
-        // Sheet đang lưu bản cũ — không ghi đè làm reset dữ liệu mới
-        setSyncStatus('syncing', 'Sheet có bản cũ · Bấm để cập nhật');
-        if (!quiet) toast('Google Sheets đang giữ bản cũ — bấm "↑ Đẩy lên ngay" để cập nhật bản mới (2 nữ)!');
-        return;
-      }
       const serverTs = String(j.updatedAt || '');
       if (autoCheck && serverTs && lastServerUpdatedAt && serverTs <= lastServerUpdatedAt) {
         return; // Không có thay đổi mới
       }
       const ae = document.activeElement;
       const typing = ae && (ae.tagName==='INPUT'||ae.tagName==='TEXTAREA'||ae.tagName==='SELECT');
-      state = j.data;
-      if (!state.visitedPlaces) state.visitedPlaces = {};
+      state = migrateStateIfNeeded(j.data);
       if (serverTs) { lastServerUpdatedAt = serverTs; localStorage.setItem(SYNC_UPDATED_KEY, serverTs); }
       saveState(null, true);
       if (!typing && activeTab!=='map') renderCurrentPanel();

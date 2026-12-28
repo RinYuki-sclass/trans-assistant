@@ -1,0 +1,32 @@
+{
+  "project": "cuong-ep-thuan-phuc",
+  "characters": [
+    {
+      "id": "adrian",
+      "raw": "艾德里安",
+      "en": "Adrian",
+      "vi": "Adrian",
+      "pronouns_en": "he/him/his",
+      "pronouns_vi": "hắn",
+      "role": "Thuyền trưởng One-Blade Star Pirates, Alpha đỉnh cấp (phi nhân loại Jörmungandr)."
+    },
+    {
+      "id": "lawrence",
+      "raw": "劳伦斯",
+      "en": "Lawrence",
+      "vi": "Lawrence",
+      "pronouns_en": "he/him/his",
+      "pronouns_vi": "anh",
+      "role": "Thiếu tướng Đế quốc, cường thụ Alpha mùi sô-cô-la đắng."
+    },
+    {
+      "id": "caesar",
+      "raw": "凯撒",
+      "en": "Caesar",
+      "vi": "Caesar",
+      "pronouns_en": "he/him/his",
+      "pronouns_vi": "gã",
+      "role": "AI chiến hạm của Adrian."
+    }
+  ]
+}

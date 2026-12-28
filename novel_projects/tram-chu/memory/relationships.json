@@ -1,0 +1,39 @@
+{
+  "relationships": [
+    {
+      "pair": ["Cố Trầm Chu", "Hạ Hải Lâu"],
+      "phases": [
+        {
+          "range": "ch_001 - ch_115",
+          "status": "Đối thủ, thăm dò, tương ái tương sát",
+          "pronouns": {"Cố -> Hạ": "tôi - anh", "Hạ -> Cố": "tôi - anh"}
+        },
+        {
+          "range": "ch_116 - ch_167",
+          "status": "Chuyển hóa trung khuyển, thừa nhận tình cảm (từ ch_129–ch_141)",
+          "pronouns": {"Cố -> Hạ": "chốt khi chạm mốc ch_136/ch_141", "Hạ -> Cố": "chốt khi chạm mốc ch_136/ch_141"}
+        }
+      ]
+    },
+    {
+      "pair": ["Cố Trầm Chu", "Vệ Tường Cẩm"],
+      "phases": [
+        {
+          "range": "ch_001 - ch_167",
+          "status": "Anh em thân thiết, đồng minh tin cậy",
+          "pronouns": {"Cố -> Vệ": "tôi - cậu", "Vệ -> Cố": "tôi - cậu"}
+        }
+      ]
+    },
+    {
+      "pair": ["Cố Trầm Chu", "Cố Tân Quân"],
+      "phases": [
+        {
+          "range": "ch_001 - ch_167",
+          "status": "Cha con nghiêm khắc, gắn lợi ích gia tộc",
+          "pronouns": {"Cố -> Cha": "con - cha", "Cha -> Cố": "ta - con"}
+        }
+      ]
+    }
+  ]
+}

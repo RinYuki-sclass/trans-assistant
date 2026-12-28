@@ -29,7 +29,7 @@
   "created_at": "2026-12-17T11:32:00",
   "chapters_count": 81,
   "is_completed": false,
-  "is_dropped": false,
+  "is_dropped": true,
   "drop_reason": "",
   "pov_tag": "Chủ công",
   "published_date": "2025-08-10"

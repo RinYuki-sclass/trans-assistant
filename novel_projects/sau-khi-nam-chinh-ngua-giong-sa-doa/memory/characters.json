@@ -1,0 +1,32 @@
+{
+  "project": "sau-khi-nam-chinh-ngua-giong-sa-doa",
+  "characters": [
+    {
+      "id": "chu_lin",
+      "raw": "楚林",
+      "en": "Chu Lin",
+      "vi": "Sở Lâm",
+      "pronouns_en": "he/him/his",
+      "pronouns_vi": "hắn",
+      "role": "Thụ chính — tàn hồn nam chính ngựa giống đoạt xá Nhậm Tinh Sương."
+    },
+    {
+      "id": "ren_xingshuang",
+      "raw": "任星霜",
+      "en": "Ren Xingshuang",
+      "vi": "Nhậm Tinh Sương",
+      "pronouns_en": "he/him/his",
+      "pronouns_vi": "cậu",
+      "role": "Nguyên chủ thân xác song tính ở thanh lâu."
+    },
+    {
+      "id": "mu_huaikong",
+      "raw": "木怀空",
+      "en": "Mu Huaikong",
+      "vi": "Mộc Hoài Không",
+      "pronouns_en": "he/him/his",
+      "pronouns_vi": "hắn",
+      "role": "Nhị công tử nhà họ Mộc, phát hiện bí mật song tính của Sở Lâm."
+    }
+  ]
+}

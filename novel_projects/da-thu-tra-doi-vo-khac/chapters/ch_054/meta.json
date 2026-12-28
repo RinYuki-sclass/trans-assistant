@@ -1,9 +1,10 @@
 {
-  "chapter_id": "ch_054",
+  "chapter": "ch_054",
   "chapter_number": 54,
   "title": "第53章支持正版晉江文學城",
-  "n_paragraphs": 71,
-  "status": "RAW",
-  "source_url": "https://www.xbanxia.cc/books/232651/55929186.html",
-  "imported_at": "2026-12-01T21:39:20.067264+07:00"
+  "n_paragraphs_src": 71,
+  "n_paragraphs_tr": 71,
+  "status": "TRANSLATED",
+  "alignment_1_1": true,
+  "translated_at": "2026-12-27T12:33:56"
 }

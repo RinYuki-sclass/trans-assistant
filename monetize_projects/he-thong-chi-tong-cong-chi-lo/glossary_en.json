@@ -1,0 +1,154 @@
+{
+  "project": "he-thong-chi-tong-cong-chi-lo",
+  "english_title": "System: Path of the Ultimate Gong",
+  "chinese_title": "系统之总攻之路",
+  "author": "Wei Shui Chang (为谁裳)",
+  "characters": [
+    {
+      "cn": "林箫",
+      "alias_cn": "林萧 / 林軒",
+      "en": "Lin Xiao",
+      "role": "Main Gong / Host",
+      "notes": "Ultimate gong protagonist, former Best Actor / 'National Husband', CEO of Kuangle Group in World 1, he/him"
+    },
+    {
+      "cn": "系统君",
+      "en": "System-kun",
+      "role": "Companion System",
+      "notes": "Erratic, snarky, dramatic quick-transmigration system, it/its"
+    },
+    {
+      "cn": "宁西",
+      "alias_cn": "林西",
+      "en": "Ning Xi",
+      "role": "World 1 Shou",
+      "notes": "Modern BDSM world protagonist/shou, he/him"
+    },
+    {
+      "cn": "欧阳域",
+      "alias_cn": "歐陽宇",
+      "en": "Ouyang Yu",
+      "role": "World 1 Character",
+      "notes": "CEO of Ouyang Group, introduced in Chapter 2, he/him"
+    },
+    {
+      "cn": "陈森",
+      "en": "Chen Sen",
+      "role": "World 1 Hidden Mission Character",
+      "notes": "Ouyang Yu's bespectacled assistant with anthropophobia, he/him"
+    },
+    {
+      "cn": "刘馨雨",
+      "alias_cn": "馨雨",
+      "en": "Liu Xinyu",
+      "alias_en": "Xinyu",
+      "role": "World 1 Wife",
+      "notes": "Lin Xiao's pregnant wife in World 1, she/her"
+    },
+    {
+      "cn": "王少",
+      "alias_cn": "王二少",
+      "en": "Young Master Wang",
+      "role": "World 1 Antagonist",
+      "notes": "Arrogant second son of Mayor Wang (Wang Gang), he/him"
+    },
+    {
+      "cn": "王刚",
+      "alias_cn": "王市长",
+      "en": "Wang Gang",
+      "alias_en": "Mayor Wang",
+      "role": "World 1 Supporting",
+      "notes": "Young Master Wang's father, he/him"
+    },
+    {
+      "cn": "谢筒",
+      "en": "Xie Tong",
+      "role": "World 1 Supporting",
+      "notes": "Lin Xiao's loyal male assistant, he/him"
+    },
+    {
+      "cn": "徐妈",
+      "en": "Auntie Xu",
+      "role": "World 1 Supporting",
+      "notes": "Housekeeper at Ouyang Yu's villa, she/her"
+    },
+    {
+      "cn": "张局长",
+      "alias_cn": "张局",
+      "en": "Director Zhang",
+      "role": "World 1 Supporting",
+      "notes": "Police director, he/him"
+    },
+    {
+      "cn": "刘父",
+      "en": "Father Liu",
+      "role": "World 1 Supporting",
+      "notes": "Liu Xinyu's father, he/him"
+    },
+    {
+      "cn": "莉莉",
+      "en": "Lily",
+      "role": "World 1 Minor",
+      "notes": "Young Master Wang's companion in ch_010, she/her"
+    },
+    {
+      "cn": "晨雨",
+      "en": "Chen Yu",
+      "role": "World 0 Flashback",
+      "notes": "Lin Xiao's past lover in flashback, he/him"
+    },
+    {
+      "cn": "于莎莎",
+      "en": "Yu Shasha",
+      "role": "World 0 TV Host",
+      "notes": "Female host of Unmasking the National Husband, she/her"
+    },
+    {
+      "cn": "king",
+      "en": "King",
+      "role": "World 1 Dom",
+      "notes": "Stage name of the S&M club star, he/him"
+    }
+  ],
+  "terms": {
+    "宿主": "Host",
+    "积分": "points",
+    "经验值": "experience points",
+    "总攻": "ultimate gong",
+    "主攻": "gong protagonist",
+    "快穿": "quick transmigration",
+    "兽人大陆": "Beastman Continent",
+    "调教": "training",
+    "影帝": "Best Actor",
+    "国民老公": "National Husband",
+    "国民老公大揭秘": "Unmasking the National Husband",
+    "斯德哥尔摩综合症": "Stockholm syndrome",
+    "混沌之界": "Chaos Realm",
+    "总系统": "Main System",
+    "还原系统": "Restoration System",
+    "还原种子": "Restoration Seed",
+    "还原草": "Restoration Grass",
+    "还原液": "Restoration Serum",
+    "还原丹": "Restoration Pill",
+    "初级道具": "beginner item",
+    "隐藏任务": "hidden mission",
+    "隐藏人物": "hidden character",
+    "控制面板": "control panel",
+    "商店": "Shop",
+    "对人恐惧症": "anthropophobia",
+    "恐人症": "anthropophobia",
+    "旷乐集团": "Kuangle Group",
+    "欧阳集团": "Ouyang Group",
+    "欧氏集团": "Ouyang Group",
+    "欧阳家": "Ouyang family",
+    "刘家": "Liu family",
+    "魅蓝": "Blue Charm",
+    "魅夜": "Night Charm",
+    "侬系": "Nongxi",
+    "滨江路": "Binjiang Road",
+    "鎏月": "Liuyue",
+    "华商": "Huashang",
+    "s市": "S City",
+    "x市": "City X"
+  }
+}

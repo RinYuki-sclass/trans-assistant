@@ -30,7 +30,7 @@ Y lăn qua lộn lại, giày vò không biết bao nhiêu lượt, rốt cuộc
 
 Lâm Huyền Độ mơ màng mở mắt, đôi mắt phượng khép hờ, giọng nói mang theo vẻ khàn đục ngái ngủ: “Sư huynh…… sao thế?”
 
-“Không có gì.” Ân Vân Thương nói gọn lỏn, kéo kéo chăn, “Ngủ của ngươi đi.”
+“Không có gì.” Ân Vân Thương nói gọn lỏn, kéo kéo chăn, “Ngủ đi.”
 
 Lúc nói câu này giọng y trầm đục, mang theo một sự bực bội đến chính y cũng không nhận ra.
 
@@ -60,7 +60,7 @@ Lâm Huyền Độ đưa tay vòng qua lưng y, có thể cảm nhận được 
 
 Xem ra đúng là có điều bận tâm.
 
-“Ngủ của ngươi đi.” Ân Vân Thương rầu rĩ nói, “Cho ta ôm một lát.”
+“Ngươi cứ ngủ tiếp đi.” Ân Vân Thương rầu rĩ nói, “Cho ta ôm một lát.”
 
 Lâm Huyền Độ đương nhiên không thể ngủ nổi. Hơi thở của Ân Vân Thương phả ngay phía trên xương quai xanh hắn, ấm nóng, mang theo mùi bạch đàn quen thuộc của y, gợi lên chút ngứa ngáy khe khẽ.
 
@@ -116,7 +116,7 @@ Thật ra chính bản thân Lâm Huyền Độ trong trạng thái thần hồn
 
 Lời nhắc suốt năm năm qua đều khiến hắn ảm đạm đau lòng, nhưng từ nay về sau sẽ không thế nữa.
 
-“Giờ ngươi nói cho ta biết, ta liền nhớ.” Ân Vân Thương cười một tiếng, cúi đầu hôn lên môi hắn, nói năng mơ hồ: “Ta sẽ ghi nhớ.”
+“Giờ ngươi nói thì ta biết rồi.” Ân Vân Thương cười một tiếng, cúi đầu hôn lên môi hắn, nói năng mơ hồ: “Ta sẽ ghi nhớ.”
 
 Những âm thanh mờ mịt còn lại đều tan chảy hết vào trong màn đêm.
 
@@ -182,4 +182,4 @@ Phó quan cảm thấy trái tim mình đã vỡ thành mấy mảnh. Muốn kh�
 
 Phó quan với tư cách là người hâm mộ sự nghiệp trung thành kiêm fan cứng lâu năm của Lâm Huyền Độ, lúc này chỉ còn lại một từ đau lòng nhức óc mới đủ miêu tả tâm trạng của y.
 
-Y đứng trước cửa, im lặng hồi lâu, rồi suy sụp chửi khẽ một câu: “Sắc lệnh trí hôn.”
+Y đứng trước cửa, im lặng hồi lâu, rồi suy sụp chửi khẽ một câu: “Mê sắc mờ trí.”

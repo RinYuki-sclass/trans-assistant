@@ -1,0 +1,77 @@
+{
+  "project": "cuong-ep-thuan-phuc",
+  "english_title": "Forcibly Tamed",
+  "chinese_title": "强制驯服",
+  "author": "Shan Xue Bie Yun Xiu (山雪别云岫)",
+  "characters": [
+    {
+      "raw": "艾德里安",
+      "en": "Adrian",
+      "aliases": {
+        "船长": "Captain"
+      },
+      "pronouns": "he/him/his",
+      "role": "Gong protagonist — top-tier Alpha captain of the One-Blade Star Pirates, dark-haired, ruthless, secretly non-human (Jörmungandr), obsessed with Major General Lawrence"
+    },
+    {
+      "raw": "劳伦斯",
+      "en": "Lawrence",
+      "aliases": {
+        "劳伦斯少将": "Major General Lawrence",
+        "少将": "Major General",
+        "少将大人": "Lord Major General"
+      },
+      "pronouns": "he/him/his",
+      "role": "Shou protagonist — handsome blond, blue-eyed Imperial Major General (Alpha, bitter chocolate pheromone), betrayed by the Imperial nobility on Planet Helli"
+    },
+    {
+      "raw": "凯撒",
+      "en": "Caesar",
+      "aliases": {},
+      "pronouns": "he/him/his",
+      "role": "Snarky high-level AI aboard Adrian's flagship, manifests in a golden ancient-Roman robe"
+    },
+    {
+      "raw": "奥利弗",
+      "en": "Oliver",
+      "aliases": {},
+      "pronouns": "he/him/his",
+      "role": "Chestnut-haired pirate crewman who mis-entered the jump coordinates and retrieved Lawrence"
+    },
+    {
+      "raw": "潘朵拉",
+      "en": "Pandora",
+      "aliases": {},
+      "pronouns": "she/her/hers",
+      "role": "Fiery red-haired female Alpha in the One-Blade Star Pirates"
+    },
+    {
+      "raw": "三皇子",
+      "en": "the Third Prince",
+      "aliases": {},
+      "pronouns": "he/him/his",
+      "role": "Imperial prince who orchestrated Lawrence's betrayal"
+    }
+  ],
+  "terms": {
+    "赫里星": "Planet Helli",
+    "帝星": "Capital Star",
+    "联邦": "the Federation",
+    "帝国": "the Empire",
+    "一把刀星盗团": "One-Blade Star Pirates",
+    "皇室护卫军": "Imperial Royal Guard",
+    "近卫队": "Royal Guard",
+    "古地球": "Old Earth",
+    "医疗舱": "medical pod",
+    "智脑": "AI core",
+    "信息素": "pheromones",
+    "苦巧克力味": "bitter chocolate",
+    "基因改造": "genetic modification",
+    "睡眠剥夺": "sleep deprivation",
+    "生殖腔": "reproductive cavity",
+    "发情期": "rut / heat",
+    "成结": "knot",
+    "耶梦加得": "Jörmungandr",
+    "润滑液": "lube"
+  }
+}

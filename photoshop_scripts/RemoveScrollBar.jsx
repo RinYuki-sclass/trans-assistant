@@ -2,8 +2,8 @@
  * RemoveScrollBar.jsx - Tự động Xóa Thanh Cuộn (Scrollbar) Chụp Màn Hình Điện Thoại
  * Tích hợp Reverse Alpha-Blending Computer Vision (scroll_remover.py):
  *   1. Chế độ A (Có vùng chọn Marquee): Xử lý đúng vùng đang khoanh.
- *   2. Chế độ B (Không có vùng chọn): Tự động quét toàn bộ dải mép phải (chia chunk dọc) trên layer 'raw' hoặc layer đang chọn.
- *   3. Tạo/cập nhật layer non-destructive "Scroll Cleaned" phía trên layer gốc, không phá tranh gốc.
+ *   2. Chế độ B (Không có vùng chọn): Tự động quét toàn bộ dải mép phải (chia chunk dọc) trên layer nền đã clean text ('Background (Clean)' / 'Background' / 'Layer 0').
+ *   3. Tạo/cập nhật layer non-destructive "Scroll Cleaned" phía trên layer nền gốc, không phá ảnh gốc.
  *   4. Tự động lưu ảnh đối chiếu Before | Mask | After vào thư mục debug_previews_scroll/.
  */
 
@@ -22,13 +22,13 @@ function main() {
     app.preferences.rulerUnits = Units.PIXELS;
 
     try {
-        // 1. Xác định layer nguồn (ưu tiên layer 'raw', nếu không có dùng activeLayer)
-        var srcLayer = findRawLayer(doc);
+        // 1. Xác định layer nguồn (ưu tiên nền đã clean text: 'Background (Clean)' > 'Background' > 'Layer 0' > activeLayer)
+        var srcLayer = findCleanSourceLayer(doc);
         if (!srcLayer) {
             srcLayer = doc.activeLayer;
         }
         if (!srcLayer || srcLayer.typename === "LayerSet") {
-            alert("Vui lòng chọn 1 Art Layer (hoặc đặt tên layer ảnh gốc là 'raw')!");
+            alert("Vui lòng chọn 1 Art Layer (hoặc đảm bảo có layer 'Background' / 'Background (Clean)')!");
             return;
         }
 
@@ -251,17 +251,33 @@ function main() {
     }
 }
 
-function findRawLayer(parent) {
-    for (var i = 0; i < parent.layers.length; i++) {
-        var lyr = parent.layers[i];
-        var n = lyr.name.toLowerCase();
-        if (n === "raw" || n === "background" || n === "layer 0") {
-            return lyr;
+function findCleanSourceLayer(doc) {
+    // Thứ tự ưu tiên: Background (Clean) -> Background (kể cả isBackgroundLayer) -> Layer 0 -> fallback raw
+    var byPriority = [null, null, null, null];
+
+    function scan(parent) {
+        for (var i = 0; i < parent.layers.length; i++) {
+            var lyr = parent.layers[i];
+            if (lyr.typename === "LayerSet") {
+                scan(lyr);
+                continue;
+            }
+            var n = lyr.name.toLowerCase();
+            if (n === "background (clean)" && !byPriority[0]) {
+                byPriority[0] = lyr;
+            } else if ((n === "background" || lyr.isBackgroundLayer) && !byPriority[1]) {
+                byPriority[1] = lyr;
+            } else if (n === "layer 0" && !byPriority[2]) {
+                byPriority[2] = lyr;
+            } else if (n === "raw" && !byPriority[3]) {
+                byPriority[3] = lyr;
+            }
         }
-        if (lyr.typename === "LayerSet") {
-            var sub = findRawLayer(lyr);
-            if (sub) return sub;
-        }
+    }
+
+    scan(doc);
+    for (var p = 0; p < byPriority.length; p++) {
+        if (byPriority[p]) return byPriority[p];
     }
     return null;
 }

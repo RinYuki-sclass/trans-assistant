@@ -1,9 +1,10 @@
 {
-  "chapter_id": "ch_067",
+  "chapter": "ch_067",
   "chapter_number": 67,
   "title": "第66章支持正版晉江文學城",
-  "n_paragraphs": 98,
-  "status": "RAW",
-  "source_url": "https://www.xbanxia.cc/books/232651/55929199.html",
-  "imported_at": "2026-12-01T21:39:21.111417+07:00"
+  "n_paragraphs_src": 98,
+  "n_paragraphs_tr": 98,
+  "status": "TRANSLATED",
+  "alignment_1_1": true,
+  "translated_at": "2026-12-27T12:33:56"
 }

@@ -1,0 +1,23 @@
+{
+  "project": "lau-xanh-cua-cac-trang-han",
+  "characters": [
+    {
+      "id": "xi_lianghai",
+      "raw": "西凉海",
+      "en": "Xi Lianghai",
+      "vi": "Tây Lương Hải",
+      "pronouns_en": "he/him/his",
+      "pronouns_vi": "gã",
+      "role": "Arc 1 tráng thụ — Chân Vũ Đại Đế 37 tuổi bị bắt làm tù binh."
+    },
+    {
+      "id": "emperor_tianji",
+      "raw": "天极皇帝",
+      "en": "Emperor of Tianji",
+      "vi": "Hoàng đế Thiên Cực",
+      "pronouns_en": "he/him/his",
+      "pronouns_vi": "hắn",
+      "role": "Arc 1 công — tiểu hoàng đế vương triều Trung Nguyên (đẩy tuổi 18/19 khi dịch EN)."
+    }
+  ]
+}

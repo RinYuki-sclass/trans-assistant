@@ -1,0 +1,76 @@
+{
+  "characters": [
+    {
+      "name": "Cố Trầm Chu",
+      "original_name": "顾沉舟",
+      "aliases": ["Cố thiếu", "Cố chủ nhiệm"],
+      "role": "protagonist_top",
+      "narration_pronoun": "anh",
+      "notes": "Đích tôn nhà họ Cố, từng lưu vong 3 năm sau vụ Chu Hành; tỉnh lại mang theo ký ức và đầu óc chiến lược."
+    },
+    {
+      "name": "Hạ Hải Lâu",
+      "original_name": "贺海楼",
+      "aliases": ["Hạ thiếu", "Hạ nhị khuyết"],
+      "role": "protagonist_bottom",
+      "narration_pronoun": "hắn",
+      "notes": "Con trai bí thư Hạ Nam Sơn; ban đầu ngông cuồng, tâm lý bất ổn, chiếm hữu cao; sau chuyển hóa thành trung khuyển."
+    },
+    {
+      "name": "Vệ Tường Cẩm",
+      "original_name": "卫祥锦",
+      "aliases": ["Vệ thiếu", "Vệ Tam"],
+      "role": "supporting_ally",
+      "narration_pronoun": "cậu",
+      "notes": "Đích tôn nhà họ Vệ, anh em chí cốt của Cố Trầm Chu."
+    },
+    {
+      "name": "Tôn Bái Minh",
+      "original_name": "孙沛明",
+      "aliases": ["Tôn thiếu", "Tôn Nhị"],
+      "role": "supporting_antagonist",
+      "narration_pronoun": "gã",
+      "notes": "Công tử nhà họ Tôn, có liên quan tới việc đẩy tin đồn hạ bệ Cố Trầm Chu 3 năm trước."
+    },
+    {
+      "name": "Chu Hành",
+      "original_name": "周行",
+      "aliases": [],
+      "role": "supporting_past",
+      "narration_pronoun": "y",
+      "notes": "Người cũ khiến Cố Trầm Chu bị trục xuất năm 20 tuổi."
+    },
+    {
+      "name": "Cố Tân Quân",
+      "original_name": "顾新军",
+      "aliases": ["Cố bí thư", "Cố bộ trưởng"],
+      "role": "supporting_family",
+      "narration_pronoun": "ông",
+      "notes": "Cha của Cố Trầm Chu, lãnh đạo tỉnh Dương Hoài."
+    },
+    {
+      "name": "Hạ Nam Sơn",
+      "original_name": "贺南山",
+      "aliases": [],
+      "role": "supporting_family",
+      "narration_pronoun": "ông",
+      "notes": "Cha của Hạ Hải Lâu, bí thư tỉnh Phúc Huy."
+    },
+    {
+      "name": "Trương Cảo Thanh",
+      "original_name": "张蒿声",
+      "aliases": ["thư ký Trương"],
+      "role": "supporting",
+      "narration_pronoun": "ông",
+      "notes": "Thư ký thân cận của Cố Tân Quân."
+    },
+    {
+      "name": "Trần Hạo",
+      "original_name": "陈浩",
+      "aliases": ["tiểu Trần"],
+      "role": "minor",
+      "narration_pronoun": "cậu ta",
+      "notes": "Thiếu gia 16 tuổi chia bài tại Thiên Hòa Đình."
+    }
+  ]
+}

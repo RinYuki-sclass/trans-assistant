@@ -1,9 +1,10 @@
 {
-  "chapter_id": "ch_025",
+  "chapter": "ch_025",
   "chapter_number": 25,
   "title": "第25章支持正版晉江文學城",
-  "n_paragraphs": 71,
-  "status": "RAW",
-  "source_url": "https://www.xbanxia.cc/books/232651/55929157.html",
-  "imported_at": "2026-12-01T21:39:14.574544+07:00"
+  "n_paragraphs_src": 71,
+  "n_paragraphs_tr": 71,
+  "status": "TRANSLATED",
+  "alignment_1_1": true,
+  "translated_at": "2026-12-27T12:33:56"
 }
