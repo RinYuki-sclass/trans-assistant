@@ -1,0 +1,14 @@
+{
+  "folder": "ch_014",
+  "title_vi": "Chương 14: Biên cảnh cô độc",
+  "paragraphs_raw": 223,
+  "paragraphs_vi": 223,
+  "aligned_1_to_1": true,
+  "tail_spam_count": 0,
+  "leftover_zh": 0,
+  "status": "needs_review",
+  "issues": [
+    "TAO_MISMATCH(1)"
+  ],
+  "updated_at": "2026-12-29T18:31:01+07:00"
+}

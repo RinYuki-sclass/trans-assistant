@@ -1,0 +1,51 @@
+[
+  {
+    "name_zh": "方白巡",
+    "name_vi": "Phương Bạch Tuần",
+    "role": "Công (Main Character)",
+    "narration_pronoun": "anh",
+    "gender": "Alpha",
+    "age": "27 tuổi (trọng sinh về năm 20 tuổi)",
+    "identity": "Hậu duệ thân vương cuối cùng của tinh cầu Ai Tư Lam Nhân",
+    "personality": "Điềm tĩnh, khéo léo, tỉnh táo, ngoài mặt cà khịa tùy tiện nhưng đầu óc sắc bén.",
+    "first_seen": "ch_001"
+  },
+  {
+    "name_zh": "修恩",
+    "name_vi": "Tu Ân",
+    "role": "Thụ (Love Interest)",
+    "narration_pronoun": "hắn",
+    "gender": "Alpha",
+    "age": "20 tuổi (trọng sinh)",
+    "identity": "Trưởng quan Kiểm sát trưởng biên cảnh, Chấp chính quan trẻ tuổi nhất Đế quốc",
+    "personality": "Tóc vàng mắt xám xanh, lạnh lùng uy nghiêm, trong lòng âm trầm cố chấp, chiếm hữu cực mạnh và dễ mất kiểm soát vì Phương Bạch Tuần.",
+    "first_seen": "ch_001"
+  },
+  {
+    "name_zh": "格林洛泽",
+    "name_vi": "Cách Lâm Lạc Trạch",
+    "role": "Nhân vật phụ",
+    "narration_pronoun": "hắn",
+    "gender": "Alpha",
+    "identity": "Thủ lĩnh nhóm người sống sót, cựu sĩ quan Sư đoàn 3 Ai Tư Lam Nhân",
+    "personality": "Trung thành tuyệt đối, trầm ổn, kính trọng thân vương và tiểu chủ nhân.",
+    "first_seen": "ch_003"
+  },
+  {
+    "name_zh": "科萨里里",
+    "name_vi": "Khoa Tát Lý Lý",
+    "role": "Nhân vật phụ",
+    "narration_pronoun": "hắn",
+    "identity": "Cựu Trưởng vệ binh Quân đoàn Hoàng gia thứ nhất (Ai Tư Lam Nhân)",
+    "first_seen": "ch_003"
+  },
+  {
+    "name_zh": "夏汾",
+    "name_vi": "Hạ Phần",
+    "role": "Nhân vật phụ",
+    "narration_pronoun": "cậu ta",
+    "identity": "Con trai thứ ba của Kiểm sát trưởng Nội các (Ai Tư Lam Nhân)",
+    "personality": "Trẻ tuổi, bộc trực, nói thẳng.",
+    "first_seen": "ch_003"
+  }
+]

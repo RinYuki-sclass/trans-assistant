@@ -1,0 +1,113 @@
+# Tra Công Trọng Sinh Xong Vợ Hắc Hóa Rồi (渣攻重生后老婆黑化了)
+
+- **Tác giả:** Tây Phong Dạ Phần (西风夜燔)
+- **Ngôn ngữ gốc:** Trung Quốc (JJWXC ID: `9237305`)
+- **Tổng số chương raw:** 103 chương
+- **Đã dịch:** 103/103 chương
+- **Nguồn raw:** https://www.52shuku.net/jiakong/08_b/bjYzb.html
+
+## Mục lục chương
+
+- [ch_001] Chương 1: Quay về bảy năm trước (93 đoạn) — `translated`
+- [ch_002] Chương 2: Tiếc nuối (95 đoạn) — `translated`
+- [ch_003] Chương 3: Ai Tư Lam Nhân (126 đoạn) — `translated`
+- [ch_004] Chương 4: Ba ống thuốc ức chế (111 đoạn) — `translated`
+- [ch_005] Chương 5: Lệch nhịp đôi ta (153 đoạn) — `translated`
+- [ch_006] Chương 6: Lãng quên quá nhiều (94 đoạn) — `translated`
+- [ch_007] Chương 7: Bất lực trước yêu và hận (101 đoạn) — `translated`
+- [ch_008] Chương 8: Chiếm hữu tuyệt đối (101 đoạn) — `translated`
+- [ch_009] Chương 9: Hai bài thử thách (148 đoạn) — `translated`
+- [ch_010] Chương 10: Phô trương thanh thế (88 đoạn) — `translated`
+- [ch_011] Chương 11: Tình thú (92 đoạn) — `translated`
+- [ch_012] Chương 12: Chẳng rõ say hay mơ (91 đoạn) — `translated`
+- [ch_013] Chương 13: Bệnh gì thế không biết (95 đoạn) — `translated`
+- [ch_014] Chương 14: Biên cảnh cô độc (223 đoạn) — `needs_review`
+- [ch_015] Chương 16: Một lời thành sấm (112 đoạn) — `translated`
+- [ch_016] Chương 17: Điềm báo (143 đoạn) — `translated`
+- [ch_017] Chương 18: Cược lòng mềm yếu của anh (171 đoạn) — `translated`
+- [ch_018] Chương 19: Theo thông lệ (117 đoạn) — `translated`
+- [ch_019] Chương 20: Vẻ dịu dàng giả tạo (103 đoạn) — `translated`
+- [ch_020] Chương 21: Kẻ cuồng cắn người (105 đoạn) — `translated`
+- [ch_021] Chương 22: Tha thứ cho cậu rồi (96 đoạn) — `translated`
+- [ch_022] Chương 23: Khẽ thử tìm đường chết (124 đoạn) — `translated`
+- [ch_023] Chương 24: Cẩm nang sinh tồn (108 đoạn) — `translated`
+- [ch_024] Chương 25: Cậu ta sẽ hận ngài (117 đoạn) — `translated`
+- [ch_025] Chương 26: Nước đổ khó hốt (103 đoạn) — `translated`
+- [ch_026] Chương 27: Sao băng và anh (104 đoạn) — `translated`
+- [ch_027] Chương 28: Nằm ở thái độ (111 đoạn) — `translated`
+- [ch_028] Chương 29: Cuộc trễ hẹn không lời ước (102 đoạn) — `translated`
+- [ch_029] Chương 30: Kỳ mẫn cảm (95 đoạn) — `translated`
+- [ch_030] Chương 31: Hoàng hôn vô tận (100 đoạn) — `translated`
+- [ch_031] Chương 32: Rơi xuống đáy vực (100 đoạn) — `translated`
+- [ch_032] Chương 33: Huấn luyện sự ỷ lại (96 đoạn) — `translated`
+- [ch_033] Chương 34: Điểm yếu (100 đoạn) — `translated`
+- [ch_034] Chương 35: Chọc khóc mất rồi (101 đoạn) — `translated`
+- [ch_035] Chương 36: Vạch rõ ranh giới (106 đoạn) — `translated`
+- [ch_036] Chương 37: Lời lẽ ám muội (84 đoạn) — `translated`
+- [ch_037] Chương 38: Quá cảm tính (100 đoạn) — `translated`
+- [ch_038] Chương 39: Suỵt (100 đoạn) — `translated`
+- [ch_039] Chương 40: Đánh giá độ tương thích (93 đoạn) — `translated`
+- [ch_040] Chương 41: Bồi dưỡng tình cảm (114 đoạn) — `translated`
+- [ch_041] Chương 42: Đèn vây không màu (97 đoạn) — `translated`
+- [ch_042] Chương 43: Tăng liều (114 đoạn) — `translated`
+- [ch_043] Chương 44: Cắn lại (111 đoạn) — `translated`
+- [ch_044] Chương 45: Giấc mơ vỡ vụn (101 đoạn) — `translated`
+- [ch_045] Chương 46: Một con cá tầm trắng (94 đoạn) — `translated`
+- [ch_046] Chương 47: Hoa, gấu nhỏ và nụ hôn (97 đoạn) — `translated`
+- [ch_047] Chương 48: Cân nhắc phi lý trí (105 đoạn) — `translated`
+- [ch_048] Chương 49: Một lần đền bù (106 đoạn) — `translated`
+- [ch_049] Chương 50: Chó bị bỏ rơi (110 đoạn) — `translated`
+- [ch_050] Chương 51: Mách tội (107 đoạn) — `translated`
+- [ch_051] Chương 52: Xứng đôi (107 đoạn) — `translated`
+- [ch_052] Chương 53: Món quà (114 đoạn) — `translated`
+- [ch_053] Chương 54: Trọng trách (89 đoạn) — `translated`
+- [ch_054] Chương 55: Hang ổ (85 đoạn) — `translated`
+- [ch_055] Chương 56: Hiểm cảnh (85 đoạn) — `translated`
+- [ch_056] Chương 57: Vợ tôi (88 đoạn) — `translated`
+- [ch_057] Chương 58: Đừng sợ (94 đoạn) — `translated`
+- [ch_058] Chương 59: Mặc cả (86 đoạn) — `translated`
+- [ch_059] Chương 60: Kết hợp (80 đoạn) — `translated`
+- [ch_060] Chương 61: Gây mê (81 đoạn) — `translated`
+- [ch_061] Chương 62: Báo thù (85 đoạn) — `translated`
+- [ch_062] Chương 63: Cãi vã (79 đoạn) — `translated`
+- [ch_063] Chương 64: Ký ức khô ráo (83 đoạn) — `translated`
+- [ch_064] Chương 65: Lần đầu gặp gỡ (105 đoạn) — `translated`
+- [ch_065] Chương 66: Hoa linh lan trắng (93 đoạn) — `translated`
+- [ch_066] Chương 67: Nguồn gốc (99 đoạn) — `translated`
+- [ch_067] Chương 68: Còng tay (94 đoạn) — `translated`
+- [ch_068] Chương 69: Nỗi sợ (102 đoạn) — `translated`
+- [ch_069] Chương 70: Không thư từ biệt (110 đoạn) — `translated`
+- [ch_070] Chương 71: Bất công (100 đoạn) — `translated`
+- [ch_071] Chương 72: Ăn vạ (104 đoạn) — `translated`
+- [ch_072] Chương 73: Không nói đạo lý (102 đoạn) — `translated`
+- [ch_073] Chương 74: Chim non (103 đoạn) — `translated`
+- [ch_074] Chương 75: Thói xấu thâm căn cố đế (117 đoạn) — `translated`
+- [ch_075] Chương 76: Bênh vực ra mặt (104 đoạn) — `translated`
+- [ch_076] Chương 77: Lạc lối (98 đoạn) — `translated`
+- [ch_077] Chương 78: Nghịch chuyển (98 đoạn) — `translated`
+- [ch_078] Chương 79: Lời hồi đáp không người hay biết (110 đoạn) — `translated`
+- [ch_079] Chương 80: Thế này cũng cãi nhau được sao? (73 đoạn) — `translated`
+- [ch_080] Chương 81: Bẩn thỉu lem luốc (92 đoạn) — `translated`
+- [ch_081] Chương 82: Không thành lập (91 đoạn) — `translated`
+- [ch_082] Chương 83: Sói đến rồi (71 đoạn) — `translated`
+- [ch_083] Chương 84: Khó đối phó (94 đoạn) — `translated`
+- [ch_084] Chương 85: Không đành lòng (80 đoạn) — `translated`
+- [ch_085] Chương 86: Lính đánh thuê (94 đoạn) — `translated`
+- [ch_086] Chương 87: Cam ngọt (89 đoạn) — `translated`
+- [ch_087] Chương 88: Giả bộ ngoan ngoãn (80 đoạn) — `translated`
+- [ch_088] Chương 89: Cố chấp (88 đoạn) — `translated`
+- [ch_089] Chương 90: Căn cứ mới (75 đoạn) — `translated`
+- [ch_090] Chương 91: Muốn nghe cậu nói (80 đoạn) — `translated`
+- [ch_091] Chương 92: Chột dạ (90 đoạn) — `translated`
+- [ch_092] Chương 93: Làm tốt lắm (77 đoạn) — `translated`
+- [ch_093] Chương 94: Lập lại trật tự (78 đoạn) — `translated`
+- [ch_094] Chương 95: Cắn tôi đi (76 đoạn) — `translated`
+- [ch_095] Chương 96: Cơ thể thành thật (75 đoạn) — `translated`
+- [ch_096] Chương 97: Đắc ý quên mình (73 đoạn) — `translated`
+- [ch_097] Chương 98: Hôn trộm (83 đoạn) — `translated`
+- [ch_098] Chương 99: Tôi không cam lòng (87 đoạn) — `translated`
+- [ch_099] Chương 100: Chân tướng phơi bày (71 đoạn) — `translated`
+- [ch_100] Chương 101: Còng tay (64 đoạn) — `translated`
+- [ch_101] Chương 102: Bất ngờ (77 đoạn) — `translated`
+- [ch_102] Chương 103: Chính văn hoàn kết (113 đoạn) — `translated`
+- [ch_103] Chương 104: Hậu ký (44 đoạn) — `translated`

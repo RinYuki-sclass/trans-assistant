@@ -1,0 +1,30 @@
+[
+  {
+    "pair": "Phương Bạch Tuần → Tu Ân",
+    "stage": "Giai đoạn 1 (ch_001+): Trọng sinh bị giam giữ trên chiến hạm",
+    "self": "tôi",
+    "address": "trưởng quan Tu Ân / cậu (trêu chọc: bảo bối, vợ)",
+    "notes": "Phương Bạch Tuần tưởng Tu Ân chưa hắc hóa hoàn toàn hoặc chưa rõ vì sao bị truy sát; khi tỉnh táo xưng tôi–cậu/trưởng quan, thỉnh thoảng buột miệng gọi bảo bối/vợ theo thói quen kiếp trước."
+  },
+  {
+    "pair": "Tu Ân → Phương Bạch Tuần",
+    "stage": "Giai đoạn 1 (ch_001+): Trọng sinh bị giam giữ trên chiến hạm",
+    "self": "tôi",
+    "address": "cậu",
+    "notes": "Lạnh lùng, công vụ, hay đe dọa nhưng hành động thực tế luôn quan tâm quá mức (lên thực đơn dinh dưỡng, chữa vết thương, giấu khóa mềm)."
+  },
+  {
+    "pair": "Thuộc hạ Ai Tư Lam Nhân → Phương Bạch Tuần",
+    "stage": "Xuyên suốt",
+    "self": "thuộc hạ",
+    "address": "Tiểu chủ nhân / ngài",
+    "notes": "Trung thành tuyệt đối; khuyên Tiểu chủ nhân tạm không bỏ trốn vì sợ Tu Ân phát điên."
+  },
+  {
+    "pair": "Phó quan → Tu Ân",
+    "stage": "Xuyên suốt",
+    "self": "thuộc hạ / tôi",
+    "address": "đại nhân",
+    "notes": "Phó quan hiểu rõ Tu Ân luôn mất kiểm soát khi mất liên lạc với Phương Bạch Tuần."
+  }
+]

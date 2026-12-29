@@ -1,0 +1,929 @@
+[
+  {
+    "index": 1,
+    "folder": "ch_001",
+    "title": "第1章    重回七年前【已修】",
+    "paragraphs": 93,
+    "chars": 3489,
+    "status": "translated",
+    "title_vi": "Chương 1: Quay về bảy năm trước"
+  },
+  {
+    "index": 2,
+    "folder": "ch_002",
+    "title": "第2章    惋惜【已修】",
+    "paragraphs": 95,
+    "chars": 3178,
+    "status": "translated",
+    "title_vi": "Chương 2: Tiếc nuối"
+  },
+  {
+    "index": 3,
+    "folder": "ch_003",
+    "title": "第3章    埃斯蓝茵【已修】",
+    "paragraphs": 126,
+    "chars": 4529,
+    "status": "translated",
+    "title_vi": "Chương 3: Ai Tư Lam Nhân"
+  },
+  {
+    "index": 4,
+    "folder": "ch_004",
+    "title": "第4章    三支抑制剂【已修】",
+    "paragraphs": 111,
+    "chars": 3440,
+    "status": "translated",
+    "title_vi": "Chương 4: Ba ống thuốc ức chế"
+  },
+  {
+    "index": 5,
+    "folder": "ch_005",
+    "title": "第5章    你我错位",
+    "paragraphs": 153,
+    "chars": 5118,
+    "status": "translated",
+    "title_vi": "Chương 5: Lệch nhịp đôi ta"
+  },
+  {
+    "index": 6,
+    "folder": "ch_006",
+    "title": "第6章    遗忘很多",
+    "paragraphs": 94,
+    "chars": 3398,
+    "status": "translated",
+    "title_vi": "Chương 6: Lãng quên quá nhiều"
+  },
+  {
+    "index": 7,
+    "folder": "ch_007",
+    "title": "第7章    爱怨无能",
+    "paragraphs": 101,
+    "chars": 3343,
+    "status": "translated",
+    "title_vi": "Chương 7: Bất lực trước yêu và hận"
+  },
+  {
+    "index": 8,
+    "folder": "ch_008",
+    "title": "第8章    绝对占有",
+    "paragraphs": 101,
+    "chars": 3912,
+    "status": "translated",
+    "title_vi": "Chương 8: Chiếm hữu tuyệt đối"
+  },
+  {
+    "index": 9,
+    "folder": "ch_009",
+    "title": "第9章    两场试炼",
+    "paragraphs": 148,
+    "chars": 5149,
+    "status": "translated",
+    "title_vi": "Chương 9: Hai bài thử thách"
+  },
+  {
+    "index": 10,
+    "folder": "ch_010",
+    "title": "第10章    虚张声势",
+    "paragraphs": 88,
+    "chars": 3137,
+    "status": "translated",
+    "title_vi": "Chương 10: Phô trương thanh thế"
+  },
+  {
+    "index": 11,
+    "folder": "ch_011",
+    "title": "第11章    情趣",
+    "paragraphs": 92,
+    "chars": 3036,
+    "status": "translated",
+    "title_vi": "Chương 11: Tình thú"
+  },
+  {
+    "index": 12,
+    "folder": "ch_012",
+    "title": "第12章    不知醉梦",
+    "paragraphs": 91,
+    "chars": 3071,
+    "status": "translated",
+    "title_vi": "Chương 12: Chẳng rõ say hay mơ"
+  },
+  {
+    "index": 13,
+    "folder": "ch_013",
+    "title": "第13章    什么毛病",
+    "paragraphs": 95,
+    "chars": 3351,
+    "status": "translated",
+    "title_vi": "Chương 13: Bệnh gì thế không biết"
+  },
+  {
+    "index": 14,
+    "folder": "ch_014",
+    "title": "第14章    孤独边境",
+    "paragraphs": 223,
+    "chars": 7146,
+    "status": "needs_review",
+    "title_vi": "Chương 14: Biên cảnh cô độc"
+  },
+  {
+    "index": 15,
+    "folder": "ch_015",
+    "title": "第16章    一语成谶",
+    "paragraphs": 112,
+    "chars": 3580,
+    "status": "translated",
+    "title_vi": "Chương 16: Một lời thành sấm"
+  },
+  {
+    "index": 16,
+    "folder": "ch_016",
+    "title": "第17章    前兆",
+    "paragraphs": 143,
+    "chars": 3968,
+    "status": "translated",
+    "title_vi": "Chương 17: Điềm báo"
+  },
+  {
+    "index": 17,
+    "folder": "ch_017",
+    "title": "第18章    赌你心软",
+    "paragraphs": 171,
+    "chars": 5404,
+    "status": "translated",
+    "title_vi": "Chương 18: Cược lòng mềm yếu của anh"
+  },
+  {
+    "index": 18,
+    "folder": "ch_018",
+    "title": "第19章    按照惯例",
+    "paragraphs": 117,
+    "chars": 3832,
+    "status": "translated",
+    "title_vi": "Chương 19: Theo thông lệ"
+  },
+  {
+    "index": 19,
+    "folder": "ch_019",
+    "title": "第20章    温柔假象",
+    "paragraphs": 103,
+    "chars": 3050,
+    "status": "translated",
+    "title_vi": "Chương 20: Vẻ dịu dàng giả tạo"
+  },
+  {
+    "index": 20,
+    "folder": "ch_020",
+    "title": "第21章    咬人狂魔",
+    "paragraphs": 105,
+    "chars": 3332,
+    "status": "translated",
+    "title_vi": "Chương 21: Kẻ cuồng cắn người"
+  },
+  {
+    "index": 21,
+    "folder": "ch_021",
+    "title": "第22章    原谅你了",
+    "paragraphs": 96,
+    "chars": 3027,
+    "status": "translated",
+    "title_vi": "Chương 22: Tha thứ cho cậu rồi"
+  },
+  {
+    "index": 22,
+    "folder": "ch_022",
+    "title": "第23章    浅作一死",
+    "paragraphs": 124,
+    "chars": 3520,
+    "status": "translated",
+    "title_vi": "Chương 23: Khẽ thử tìm đường chết"
+  },
+  {
+    "index": 23,
+    "folder": "ch_023",
+    "title": "第24章    生存指南",
+    "paragraphs": 108,
+    "chars": 3185,
+    "status": "translated",
+    "title_vi": "Chương 24: Cẩm nang sinh tồn"
+  },
+  {
+    "index": 24,
+    "folder": "ch_024",
+    "title": "第25章    他会恨你",
+    "paragraphs": 117,
+    "chars": 3459,
+    "status": "translated",
+    "title_vi": "Chương 25: Cậu ta sẽ hận ngài"
+  },
+  {
+    "index": 25,
+    "folder": "ch_025",
+    "title": "第26章    覆水",
+    "paragraphs": 103,
+    "chars": 3215,
+    "status": "translated",
+    "title_vi": "Chương 26: Nước đổ khó hốt"
+  },
+  {
+    "index": 26,
+    "folder": "ch_026",
+    "title": "第27章    流星与他",
+    "paragraphs": 104,
+    "chars": 3222,
+    "status": "translated",
+    "title_vi": "Chương 27: Sao băng và anh"
+  },
+  {
+    "index": 27,
+    "folder": "ch_027",
+    "title": "第28章    在于态度",
+    "paragraphs": 111,
+    "chars": 3560,
+    "status": "translated",
+    "title_vi": "Chương 28: Nằm ở thái độ"
+  },
+  {
+    "index": 28,
+    "folder": "ch_028",
+    "title": "第29章    没有约定的迟到",
+    "paragraphs": 102,
+    "chars": 3219,
+    "status": "translated",
+    "title_vi": "Chương 29: Cuộc trễ hẹn không lời ước"
+  },
+  {
+    "index": 29,
+    "folder": "ch_029",
+    "title": "第30章    易感期",
+    "paragraphs": 95,
+    "chars": 3186,
+    "status": "translated",
+    "title_vi": "Chương 30: Kỳ mẫn cảm"
+  },
+  {
+    "index": 30,
+    "folder": "ch_030",
+    "title": "第31章    无边落日",
+    "paragraphs": 100,
+    "chars": 2981,
+    "status": "translated",
+    "title_vi": "Chương 31: Hoàng hôn vô tận"
+  },
+  {
+    "index": 31,
+    "folder": "ch_031",
+    "title": "第32章    跌落谷底",
+    "paragraphs": 100,
+    "chars": 3251,
+    "status": "translated",
+    "title_vi": "Chương 32: Rơi xuống đáy vực"
+  },
+  {
+    "index": 32,
+    "folder": "ch_032",
+    "title": "第33章    依赖训练",
+    "paragraphs": 96,
+    "chars": 3029,
+    "status": "translated",
+    "title_vi": "Chương 33: Huấn luyện sự ỷ lại"
+  },
+  {
+    "index": 33,
+    "folder": "ch_033",
+    "title": "第34章    软肋",
+    "paragraphs": 100,
+    "chars": 3400,
+    "status": "translated",
+    "title_vi": "Chương 34: Điểm yếu"
+  },
+  {
+    "index": 34,
+    "folder": "ch_034",
+    "title": "第35章    惹哭了",
+    "paragraphs": 101,
+    "chars": 3179,
+    "status": "translated",
+    "title_vi": "Chương 35: Chọc khóc mất rồi"
+  },
+  {
+    "index": 35,
+    "folder": "ch_035",
+    "title": "第36章    划清界限",
+    "paragraphs": 106,
+    "chars": 3219,
+    "status": "translated",
+    "title_vi": "Chương 36: Vạch rõ ranh giới"
+  },
+  {
+    "index": 36,
+    "folder": "ch_036",
+    "title": "第37章    虎狼之词",
+    "paragraphs": 84,
+    "chars": 3474,
+    "status": "translated",
+    "title_vi": "Chương 37: Lời lẽ ám muội"
+  },
+  {
+    "index": 37,
+    "folder": "ch_037",
+    "title": "第38章    情绪化",
+    "paragraphs": 100,
+    "chars": 3159,
+    "status": "translated",
+    "title_vi": "Chương 38: Quá cảm tính"
+  },
+  {
+    "index": 38,
+    "folder": "ch_038",
+    "title": "第39章    嘘",
+    "paragraphs": 100,
+    "chars": 3218,
+    "status": "translated",
+    "title_vi": "Chương 39: Suỵt"
+  },
+  {
+    "index": 39,
+    "folder": "ch_039",
+    "title": "第40章    匹配评估",
+    "paragraphs": 93,
+    "chars": 3085,
+    "status": "translated",
+    "title_vi": "Chương 40: Đánh giá độ tương thích"
+  },
+  {
+    "index": 40,
+    "folder": "ch_040",
+    "title": "第41章    培养感情",
+    "paragraphs": 114,
+    "chars": 3144,
+    "status": "translated",
+    "title_vi": "Chương 41: Bồi dưỡng tình cảm"
+  },
+  {
+    "index": 41,
+    "folder": "ch_041",
+    "title": "第42章    无色围灯",
+    "paragraphs": 97,
+    "chars": 3075,
+    "status": "translated",
+    "title_vi": "Chương 42: Đèn vây không màu"
+  },
+  {
+    "index": 42,
+    "folder": "ch_042",
+    "title": "第43章    加大剂量",
+    "paragraphs": 114,
+    "chars": 3423,
+    "status": "translated",
+    "title_vi": "Chương 43: Tăng liều"
+  },
+  {
+    "index": 43,
+    "folder": "ch_043",
+    "title": "第44章    咬回来",
+    "paragraphs": 111,
+    "chars": 3248,
+    "status": "translated",
+    "title_vi": "Chương 44: Cắn lại"
+  },
+  {
+    "index": 44,
+    "folder": "ch_044",
+    "title": "第45章    碎梦",
+    "paragraphs": 101,
+    "chars": 3395,
+    "status": "translated",
+    "title_vi": "Chương 45: Giấc mơ vỡ vụn"
+  },
+  {
+    "index": 45,
+    "folder": "ch_045",
+    "title": "第46章    一尾白鲟",
+    "paragraphs": 94,
+    "chars": 3169,
+    "status": "translated",
+    "title_vi": "Chương 46: Một con cá tầm trắng"
+  },
+  {
+    "index": 46,
+    "folder": "ch_046",
+    "title": "第47章    花，小熊和吻",
+    "paragraphs": 97,
+    "chars": 3086,
+    "status": "translated",
+    "title_vi": "Chương 47: Hoa, gấu nhỏ và nụ hôn"
+  },
+  {
+    "index": 47,
+    "folder": "ch_047",
+    "title": "第48章    非理性考量",
+    "paragraphs": 105,
+    "chars": 3166,
+    "status": "translated",
+    "title_vi": "Chương 48: Cân nhắc phi lý trí"
+  },
+  {
+    "index": 48,
+    "folder": "ch_048",
+    "title": "第49章    一次补偿",
+    "paragraphs": 106,
+    "chars": 3068,
+    "status": "translated",
+    "title_vi": "Chương 49: Một lần đền bù"
+  },
+  {
+    "index": 49,
+    "folder": "ch_049",
+    "title": "第50章    弃犬",
+    "paragraphs": 110,
+    "chars": 2980,
+    "status": "translated",
+    "title_vi": "Chương 50: Chó bị bỏ rơi"
+  },
+  {
+    "index": 50,
+    "folder": "ch_050",
+    "title": "第51章    告状",
+    "paragraphs": 107,
+    "chars": 3029,
+    "status": "translated",
+    "title_vi": "Chương 51: Mách tội"
+  },
+  {
+    "index": 51,
+    "folder": "ch_051",
+    "title": "第52章    般配",
+    "paragraphs": 107,
+    "chars": 3049,
+    "status": "translated",
+    "title_vi": "Chương 52: Xứng đôi"
+  },
+  {
+    "index": 52,
+    "folder": "ch_052",
+    "title": "第53章    礼物",
+    "paragraphs": 114,
+    "chars": 3083,
+    "status": "translated",
+    "title_vi": "Chương 53: Món quà"
+  },
+  {
+    "index": 53,
+    "folder": "ch_053",
+    "title": "第54章    重担",
+    "paragraphs": 89,
+    "chars": 3164,
+    "status": "translated",
+    "title_vi": "Chương 54: Trọng trách"
+  },
+  {
+    "index": 54,
+    "folder": "ch_054",
+    "title": "第55章    巢穴",
+    "paragraphs": 85,
+    "chars": 3009,
+    "status": "translated",
+    "title_vi": "Chương 55: Hang ổ"
+  },
+  {
+    "index": 55,
+    "folder": "ch_055",
+    "title": "第56章    险境",
+    "paragraphs": 85,
+    "chars": 3199,
+    "status": "translated",
+    "title_vi": "Chương 56: Hiểm cảnh"
+  },
+  {
+    "index": 56,
+    "folder": "ch_056",
+    "title": "第57章    我老婆",
+    "paragraphs": 88,
+    "chars": 3174,
+    "status": "translated",
+    "title_vi": "Chương 57: Vợ tôi"
+  },
+  {
+    "index": 57,
+    "folder": "ch_057",
+    "title": "第58章    别怕",
+    "paragraphs": 94,
+    "chars": 3110,
+    "status": "translated",
+    "title_vi": "Chương 58: Đừng sợ"
+  },
+  {
+    "index": 58,
+    "folder": "ch_058",
+    "title": "第59章    讨价还价",
+    "paragraphs": 86,
+    "chars": 3181,
+    "status": "translated",
+    "title_vi": "Chương 59: Mặc cả"
+  },
+  {
+    "index": 59,
+    "folder": "ch_059",
+    "title": "第60章    结合",
+    "paragraphs": 80,
+    "chars": 3210,
+    "status": "translated",
+    "title_vi": "Chương 60: Kết hợp"
+  },
+  {
+    "index": 60,
+    "folder": "ch_060",
+    "title": "第61章    麻醉",
+    "paragraphs": 81,
+    "chars": 2992,
+    "status": "translated",
+    "title_vi": "Chương 61: Gây mê"
+  },
+  {
+    "index": 61,
+    "folder": "ch_061",
+    "title": "第62章    报复",
+    "paragraphs": 85,
+    "chars": 3302,
+    "status": "translated",
+    "title_vi": "Chương 62: Báo thù"
+  },
+  {
+    "index": 62,
+    "folder": "ch_062",
+    "title": "第63章    争吵",
+    "paragraphs": 79,
+    "chars": 3066,
+    "status": "translated",
+    "title_vi": "Chương 63: Cãi vã"
+  },
+  {
+    "index": 63,
+    "folder": "ch_063",
+    "title": "第64章    干燥回忆",
+    "paragraphs": 83,
+    "chars": 3202,
+    "status": "translated",
+    "title_vi": "Chương 64: Ký ức khô ráo"
+  },
+  {
+    "index": 64,
+    "folder": "ch_064",
+    "title": "第65章    初见",
+    "paragraphs": 105,
+    "chars": 3207,
+    "status": "translated",
+    "title_vi": "Chương 65: Lần đầu gặp gỡ"
+  },
+  {
+    "index": 65,
+    "folder": "ch_065",
+    "title": "第66章    白铃兰",
+    "paragraphs": 93,
+    "chars": 3141,
+    "status": "translated",
+    "title_vi": "Chương 66: Hoa linh lan trắng"
+  },
+  {
+    "index": 66,
+    "folder": "ch_066",
+    "title": "第67章    来源",
+    "paragraphs": 99,
+    "chars": 3252,
+    "status": "translated",
+    "title_vi": "Chương 67: Nguồn gốc"
+  },
+  {
+    "index": 67,
+    "folder": "ch_067",
+    "title": "第68章    手铐",
+    "paragraphs": 94,
+    "chars": 3155,
+    "status": "translated",
+    "title_vi": "Chương 68: Còng tay"
+  },
+  {
+    "index": 68,
+    "folder": "ch_068",
+    "title": "第69章    恐惧",
+    "paragraphs": 102,
+    "chars": 3390,
+    "status": "translated",
+    "title_vi": "Chương 69: Nỗi sợ"
+  },
+  {
+    "index": 69,
+    "folder": "ch_069",
+    "title": "第70章    诀别无书",
+    "paragraphs": 110,
+    "chars": 3483,
+    "status": "translated",
+    "title_vi": "Chương 70: Không thư từ biệt"
+  },
+  {
+    "index": 70,
+    "folder": "ch_070",
+    "title": "第71章    不公",
+    "paragraphs": 100,
+    "chars": 3346,
+    "status": "translated",
+    "title_vi": "Chương 71: Bất công"
+  },
+  {
+    "index": 71,
+    "folder": "ch_071",
+    "title": "第72章    耍赖",
+    "paragraphs": 104,
+    "chars": 3097,
+    "status": "translated",
+    "title_vi": "Chương 72: Ăn vạ"
+  },
+  {
+    "index": 72,
+    "folder": "ch_072",
+    "title": "第73章    不讲道理",
+    "paragraphs": 102,
+    "chars": 3123,
+    "status": "translated",
+    "title_vi": "Chương 73: Không nói đạo lý"
+  },
+  {
+    "index": 73,
+    "folder": "ch_073",
+    "title": "第74章    雏鸟",
+    "paragraphs": 103,
+    "chars": 2994,
+    "status": "translated",
+    "title_vi": "Chương 74: Chim non"
+  },
+  {
+    "index": 74,
+    "folder": "ch_074",
+    "title": "第75章    恶习深厚",
+    "paragraphs": 117,
+    "chars": 3372,
+    "status": "translated",
+    "title_vi": "Chương 75: Thói xấu thâm căn cố đế"
+  },
+  {
+    "index": 75,
+    "folder": "ch_075",
+    "title": "第76章    护上了",
+    "paragraphs": 104,
+    "chars": 3536,
+    "status": "translated",
+    "title_vi": "Chương 76: Bênh vực ra mặt"
+  },
+  {
+    "index": 76,
+    "folder": "ch_076",
+    "title": "第77章    迷失",
+    "paragraphs": 98,
+    "chars": 3430,
+    "status": "translated",
+    "title_vi": "Chương 77: Lạc lối"
+  },
+  {
+    "index": 77,
+    "folder": "ch_077",
+    "title": "第78章    逆转",
+    "paragraphs": 98,
+    "chars": 3386,
+    "status": "translated",
+    "title_vi": "Chương 78: Nghịch chuyển"
+  },
+  {
+    "index": 78,
+    "folder": "ch_078",
+    "title": "第79章    无人知晓的回应",
+    "paragraphs": 110,
+    "chars": 3829,
+    "status": "translated",
+    "title_vi": "Chương 79: Lời hồi đáp không người hay biết"
+  },
+  {
+    "index": 79,
+    "folder": "ch_079",
+    "title": "第80章    这都能吵起来？【修】",
+    "paragraphs": 73,
+    "chars": 2786,
+    "status": "translated",
+    "title_vi": "Chương 80: Thế này cũng cãi nhau được sao?"
+  },
+  {
+    "index": 80,
+    "folder": "ch_080",
+    "title": "第81章    脏兮兮的",
+    "paragraphs": 92,
+    "chars": 3109,
+    "status": "translated",
+    "title_vi": "Chương 81: Bẩn thỉu lem luốc"
+  },
+  {
+    "index": 81,
+    "folder": "ch_081",
+    "title": "第82章    不成立",
+    "paragraphs": 91,
+    "chars": 3356,
+    "status": "translated",
+    "title_vi": "Chương 82: Không thành lập"
+  },
+  {
+    "index": 82,
+    "folder": "ch_082",
+    "title": "第83章    狼来了",
+    "paragraphs": 71,
+    "chars": 2540,
+    "status": "translated",
+    "title_vi": "Chương 83: Sói đến rồi"
+  },
+  {
+    "index": 83,
+    "folder": "ch_083",
+    "title": "第84章    难缠",
+    "paragraphs": 94,
+    "chars": 3477,
+    "status": "translated",
+    "title_vi": "Chương 84: Khó đối phó"
+  },
+  {
+    "index": 84,
+    "folder": "ch_084",
+    "title": "第85章    不忍",
+    "paragraphs": 80,
+    "chars": 3231,
+    "status": "translated",
+    "title_vi": "Chương 85: Không đành lòng"
+  },
+  {
+    "index": 85,
+    "folder": "ch_085",
+    "title": "第86章    雇佣兵",
+    "paragraphs": 94,
+    "chars": 3275,
+    "status": "translated",
+    "title_vi": "Chương 86: Lính đánh thuê"
+  },
+  {
+    "index": 86,
+    "folder": "ch_086",
+    "title": "第87章    甜橙",
+    "paragraphs": 89,
+    "chars": 3143,
+    "status": "translated",
+    "title_vi": "Chương 87: Cam ngọt"
+  },
+  {
+    "index": 87,
+    "folder": "ch_087",
+    "title": "第88章    装得老实",
+    "paragraphs": 80,
+    "chars": 3249,
+    "status": "translated",
+    "title_vi": "Chương 88: Giả bộ ngoan ngoãn"
+  },
+  {
+    "index": 88,
+    "folder": "ch_088",
+    "title": "第89章    偏执",
+    "paragraphs": 88,
+    "chars": 3127,
+    "status": "translated",
+    "title_vi": "Chương 89: Cố chấp"
+  },
+  {
+    "index": 89,
+    "folder": "ch_089",
+    "title": "第90章    新据点",
+    "paragraphs": 75,
+    "chars": 2952,
+    "status": "translated",
+    "title_vi": "Chương 90: Căn cứ mới"
+  },
+  {
+    "index": 90,
+    "folder": "ch_090",
+    "title": "第91章    想听你说话",
+    "paragraphs": 80,
+    "chars": 3081,
+    "status": "translated",
+    "title_vi": "Chương 91: Muốn nghe cậu nói"
+  },
+  {
+    "index": 91,
+    "folder": "ch_091",
+    "title": "第92章    心虚",
+    "paragraphs": 90,
+    "chars": 3146,
+    "status": "translated",
+    "title_vi": "Chương 92: Chột dạ"
+  },
+  {
+    "index": 92,
+    "folder": "ch_092",
+    "title": "第93章    做得真棒",
+    "paragraphs": 77,
+    "chars": 3242,
+    "status": "translated",
+    "title_vi": "Chương 93: Làm tốt lắm"
+  },
+  {
+    "index": 93,
+    "folder": "ch_093",
+    "title": "第94章    拨乱反正",
+    "paragraphs": 78,
+    "chars": 3098,
+    "status": "translated",
+    "title_vi": "Chương 94: Lập lại trật tự"
+  },
+  {
+    "index": 94,
+    "folder": "ch_094",
+    "title": "第95章    咬我",
+    "paragraphs": 76,
+    "chars": 3302,
+    "status": "translated",
+    "title_vi": "Chương 95: Cắn tôi đi"
+  },
+  {
+    "index": 95,
+    "folder": "ch_095",
+    "title": "第96章    身体诚实",
+    "paragraphs": 75,
+    "chars": 3324,
+    "status": "translated",
+    "title_vi": "Chương 96: Cơ thể thành thật"
+  },
+  {
+    "index": 96,
+    "folder": "ch_096",
+    "title": "第97章    得意忘形",
+    "paragraphs": 73,
+    "chars": 3058,
+    "status": "translated",
+    "title_vi": "Chương 97: Đắc ý quên mình"
+  },
+  {
+    "index": 97,
+    "folder": "ch_097",
+    "title": "第98章    偷亲",
+    "paragraphs": 83,
+    "chars": 3002,
+    "status": "translated",
+    "title_vi": "Chương 98: Hôn trộm"
+  },
+  {
+    "index": 98,
+    "folder": "ch_098",
+    "title": "第99章    我不甘心",
+    "paragraphs": 87,
+    "chars": 3111,
+    "status": "translated",
+    "title_vi": "Chương 99: Tôi không cam lòng"
+  },
+  {
+    "index": 99,
+    "folder": "ch_099",
+    "title": "第100章    真相大白",
+    "paragraphs": 71,
+    "chars": 3194,
+    "status": "translated",
+    "title_vi": "Chương 100: Chân tướng phơi bày"
+  },
+  {
+    "index": 100,
+    "folder": "ch_100",
+    "title": "第101章    手铐",
+    "paragraphs": 64,
+    "chars": 3036,
+    "status": "translated",
+    "title_vi": "Chương 101: Còng tay"
+  },
+  {
+    "index": 101,
+    "folder": "ch_101",
+    "title": "第102章    惊喜",
+    "paragraphs": 77,
+    "chars": 3121,
+    "status": "translated",
+    "title_vi": "Chương 102: Bất ngờ"
+  },
+  {
+    "index": 102,
+    "folder": "ch_102",
+    "title": "第103章    正文完结",
+    "paragraphs": 113,
+    "chars": 4537,
+    "status": "translated",
+    "title_vi": "Chương 103: Chính văn hoàn kết"
+  },
+  {
+    "index": 103,
+    "folder": "ch_103",
+    "title": "第104章    后记",
+    "paragraphs": 44,
+    "chars": 1929,
+    "status": "translated",
+    "title_vi": "Chương 104: Hậu ký"
+  }
+]
