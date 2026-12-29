@@ -6,11 +6,11 @@ Bộ dạng này vừa xa lạ lại mới mẻ, đến mức khiến Phương B
 
 Phương Bạch Tuần chỉ thấy ngứa tay, muốn chỉnh lại cổ áo cho Tu Ân ngay ngắn.
 
-Anh lại dời tầm mắt sang đôi môi đang khép mở của Tu Ân; hắn thấy Phương Bạch Tuần không đáp lời, giữa mày nhíu càng khổ não hơn: “Chẳng lẽ lời tôi nói là thật sao? Nhưng cậu đã hôn tôi rồi.”
+Cậu lại dời tầm mắt sang đôi môi đang khép mở của Tu Ân; hắn thấy Phương Bạch Tuần không đáp lời, giữa mày nhíu càng khổ não hơn: “Chẳng lẽ lời tôi nói là thật sao? Nhưng cậu đã hôn tôi rồi.”
 
 Còn hứa sau này sẽ luôn ở bên mình nữa!
 
-Phương Bạch Tuần lên tiếng, trong giọng nói mang theo ý cười dịu dàng mà ngay cả chính anh cũng không nhận ra: “Cậu không thích Tạp Lạc Tư à? Tại sao.”
+Phương Bạch Tuần lên tiếng, trong giọng nói mang theo ý cười dịu dàng mà ngay cả chính cậu cũng không nhận ra: “Anh không thích Tạp Lạc Tư à? Tại sao.”
 
 Sự chú ý của Tu Ân bị dời đi.
 
@@ -44,15 +44,15 @@ Tu Ân gần như rên rỉ, gập lưng ngã xuống cuối giường, nhìn v�
 
 Nỗi đau tim chạm tới tận linh hồn, cùng cơn đau nhói đâm xuyên chân thực trong đại não.
 
-Ý cười bên môi Phương Bạch Tuần tắt ngấm, trầm giọng vỗ về: “Đừng nghĩ nữa, tôi không nên ép cậu, cậu đang ở đâu tôi qua ngay.”
+Ý cười bên môi Phương Bạch Tuần tắt ngấm, trầm giọng vỗ về: “Đừng nghĩ nữa, tôi không nên ép anh, anh đang ở đâu tôi qua ngay.”
 
-Anh dùng ánh mắt ngăn động tác tiến lại gần Tu Ân của Phi Lâm từ xa; hơi thở xa lạ có thể khiến Tu Ân mất kiểm soát mà tấn công.
+Cậu dùng ánh mắt ngăn động tác tiến lại gần Tu Ân của Phi Lâm từ xa; hơi thở xa lạ có thể khiến Tu Ân mất kiểm soát mà tấn công.
 
-Bước nhanh chạy tới, dọc đường anh không ngừng an ủi: “Bảo bối, nhắm mắt thả lỏng đầu óc đi, bất kể vừa nãy nghĩ tới gì cũng đừng nghĩ tiếp nữa, tôi tới ngay đây.”
+Bước nhanh chạy tới, dọc đường cậu không ngừng an ủi: “Bảo bối, nhắm mắt thả lỏng đầu óc đi, bất kể vừa nãy nghĩ tới gì cũng đừng nghĩ tiếp nữa, tôi tới ngay đây.”
 
-Lúc rời đi, anh gọi thẳng đội trưởng đội y tế vẫn đang ngơ ngác đi cùng, vừa đi vừa xoa dịu Tu Ân, không để ý Hàng Trác cũng lặng lẽ bám theo sau.
+Lúc rời đi, cậu gọi thẳng đội trưởng đội y tế vẫn đang ngơ ngác đi cùng, vừa đi vừa xoa dịu Tu Ân, không để ý Hàng Trác cũng lặng lẽ bám theo sau.
 
-Ánh mắt thỉnh thoảng liếc nhìn anh kỳ quái vô cùng.
+Ánh mắt thỉnh thoảng liếc nhìn cậu kỳ quái vô cùng.
 
 Hàng Trác nổi hết da gà xoa xoa cánh tay, chậm bước chân lại, lầm bầm lầu bầu: “Có cần lo lắng đến thế không…”
 
@@ -72,13 +72,13 @@ Hắn mấp máy môi, định than trách.
 
 Đội trưởng vất vả lắm mới bắt đầu chẩn đoán được, cũng vã mồ hôi lạnh đầy đầu, quệt vội trán nói: “Hình như bị kích thích, nhưng vô lý quá, ngài Kiểm sát trưởng gần đây chẳng phải đều đang tĩnh dưỡng sao, sao tự dưng lại xuất hiện dao động cảm xúc lớn đến thế.”
 
-Phương Bạch Tuần vòng tay ôm thật chặt Tu Ân đang cố rúc mình vào lòng anh, không chắc hiện tại Tu Ân còn nghe thấy không, từng nhịp từng nhịp vuốt dọc đốt sống lưng nhô lên của hắn: “Tôi đến muộn, ngủ đi… lần này đợi cậu tỉnh lại, tôi nhất định ở bên cạnh cậu.”
+Phương Bạch Tuần vòng tay ôm thật chặt Tu Ân đang cố rúc mình vào lòng cậu, không chắc hiện tại Tu Ân còn nghe thấy không, từng nhịp từng nhịp vuốt dọc đốt sống lưng nhô lên của hắn: “Tôi đến muộn, ngủ đi… lần này đợi anh tỉnh lại, tôi nhất định ở bên cạnh anh.”
 
-Chỉ là lúc ngẩng đầu lên, anh chẳng còn lấy nửa phần kiên nhẫn như khi dỗ dành Tu Ân.
+Chỉ là lúc ngẩng đầu lên, cậu chẳng còn lấy nửa phần kiên nhẫn như khi dỗ dành Tu Ân.
 
 Hiếm hoi lộ ra vẻ mặt khó chịu: “Vậy mau nghĩ cách đi, có cách nào giảm bớt đau đớn cho cậu ấy.”
 
-Từ lúc bước vào cửa anh vẫn luôn dùng tinh thần lực giúp Tu Ân ổn định, nhưng trước sau chẳng thấy hiệu quả.
+Từ lúc bước vào cửa cậu vẫn luôn dùng tinh thần lực giúp Tu Ân ổn định, nhưng trước sau chẳng thấy hiệu quả.
 
 Đội trưởng đội y tế mồ hôi lạnh đầm đìa, hiểu hơn ai hết tính nghiêm trọng của sự việc.
 
@@ -104,17 +104,17 @@ Phương Bạch Tuần không hiểu: “Trước đây cậu ấy chưa từng 
 
 Trong ký ức của cả hai kiếp đều không có.
 
-Thậm chí trước khi thực sự nhận ra chấp niệm của Tu Ân đối với mình, ở kiếp trước anh còn từng tò mò liệu giữa hai người có từng có quá khứ nào không, chỉ vì Tu Ân đặc biệt thích hoa linh lan trắng, mà Tạp Lạc Tư lại mang tin tức tố hương hoa linh lan trắng.
+Thậm chí trước khi thực sự nhận ra chấp niệm của Tu Ân đối với mình, ở kiếp trước cậu còn từng tò mò liệu giữa hai người có từng có quá khứ nào không, chỉ vì Tu Ân đặc biệt thích hoa linh lan trắng, mà Tạp Lạc Tư lại mang tin tức tố hương hoa linh lan trắng.
 
 Nhưng kể từ sau khi nhớ lại đoạn ký ức kia, Phương Bạch Tuần chẳng tự chuốc phiền phức đi nghi ngờ những chuyện ấy nữa.
 
 Nghĩ tới đây, trong đầu Phương Bạch Tuần có thứ gì đó vụt lóe lên.
 
-Nhưng tia sáng thoáng qua rồi tắt ngấm; Tu Ân vẫn đang run rẩy trong lòng anh, anh chẳng có cơ hội nghĩ kỹ xem mình vừa bỏ lỡ điều gì, việc cấp bách trước mắt là tìm cách kéo Tu Ân quay về.
+Nhưng tia sáng thoáng qua rồi tắt ngấm; Tu Ân vẫn đang run rẩy trong lòng cậu, cậu chẳng có cơ hội nghĩ kỹ xem mình vừa bỏ lỡ điều gì, việc cấp bách trước mắt là tìm cách kéo Tu Ân quay về.
 
 Tinh thần lực của Phương Bạch Tuần vẫn đang chải chuốt cho Tu Ân, nhưng hiệu quả nhỏ bé đến đáng thương.
 
-Anh chủ động đề cập: “Còn hành vi đánh dấu thì sao? Nếu bây giờ tôi đánh dấu cậu ấy, liên kết tầng sâu liệu có khả năng ổn định cậu ấy không.”
+Cậu chủ động đề cập: “Còn hành vi đánh dấu thì sao? Nếu bây giờ tôi đánh dấu cậu ấy, liên kết tầng sâu liệu có khả năng ổn định cậu ấy không.”
 
 Đội trưởng đội y tế vẫn lắc đầu: “Không được, chuyện này quá nguy hiểm, hiện tại ngài ấy không chịu nổi kích thích lớn đến vậy đâu.”
 
@@ -136,17 +136,17 @@ Nhìn chằm chằm vào vẻ mặt kỳ quái của đối phương, Phương B
 
 Nhưng mơ hồ nhớ ra bản thân dường như quả thực từng nghe thấy từ miệng Tu Ân một hai lần gì đó.
 
-Lúc bấy giờ mình mới quay lại cơ thể này, chẳng hay biết chút gì về những chuyện từng xảy ra trước đó; lời Tu Ân nói anh cũng nghe rồi quên, chẳng mấy để tâm.
+Lúc bấy giờ mình mới quay lại cơ thể này, chẳng hay biết chút gì về những chuyện từng xảy ra trước đó; lời Tu Ân nói cậu cũng nghe rồi quên, chẳng mấy để tâm.
 
 Bây giờ bỗng nhiên lại nghe người khác nhắc tới lần nữa…
 
-Anh ậm ờ cho qua: “Lúc đó loạn quá. Sao cậu ấy nhất định phải chia sẻ ký ức.”
+Cậu ậm ờ cho qua: “Lúc đó loạn quá. Sao cậu ấy nhất định phải chia sẻ ký ức.”
 
 “Chuyện này thì tôi không rõ,” đối phương lắc đầu, cay đắng đáp: “Mấy năm trước ngài Kiểm sát trưởng dường như nhận nhầm ngài thành một người nào khác, lại một mực khẳng định ngài đang diễn kịch; sau khi thấy ngài không chịu thừa nhận liền định dùng cách chia sẻ ký ức để vạch trần.
 
 Nhưng từ sau lần đó trở đi, ngài ấy không bao giờ nhắc lại chuyện này nữa; hai vị hồi ấy cũng suy sụp mất một khoảng thời gian; các hạ thật sự không nhớ chút nào sao?”
 
-Chẳng lẽ đầu óc của anh cũng bị tổn thương luôn rồi à! Đội trưởng đội y tế tối sầm mặt mũi.
+Chẳng lẽ đầu óc của cậu cũng bị tổn thương luôn rồi à! Đội trưởng đội y tế tối sầm mặt mũi.
 
 Tai nạn y khoa nhiều thế này, mình còn đường sống sao.
 
@@ -174,15 +174,15 @@ Phương Bạch Tuần không còn hơi thở sự sống, nằm gọn trong vò
 
 Những lời còn lại, hắn chẳng biết phải nói tiếp thế nào.
 
-Hoàng thất đã bị Phương Bạch Tuần giải quyết sạch sẽ, chỉ còn sót lại một mình Tạp Lạc Tư trốn chạy bên ngoài; Tu Ân phát hiện kế hoạch chuẩn bị truy sát Tạp Lạc Tư của Phương Bạch Tuần, liền nhân lúc Phương Bạch Tuần chưa từng đề phòng mình mà bắt cóc anh tới tinh cầu tư nhân của riêng hắn.
+Hoàng thất đã bị Phương Bạch Tuần giải quyết sạch sẽ, chỉ còn sót lại một mình Tạp Lạc Tư trốn chạy bên ngoài; Tu Ân phát hiện kế hoạch chuẩn bị truy sát Tạp Lạc Tư của Phương Bạch Tuần, liền nhân lúc Phương Bạch Tuần chưa từng đề phòng mình mà bắt cóc cậu tới tinh cầu tư nhân của riêng hắn.
 
-Hy vọng có thể nắm giữ chặt người trong lòng bàn tay, bảo vệ anh chu toàn. Đợi mình giải quyết ổn thỏa mọi thứ bên ngoài sẽ quay lại nói rõ với anh; tóm lại tuyệt đối không thể để Phương Bạch Tuần tiếp xúc bên ngoài nữa, làm ra chuyện gì không thể cứu vãn.
+Hy vọng có thể nắm giữ chặt người trong lòng bàn tay, bảo vệ cậu chu toàn. Đợi mình giải quyết ổn thỏa mọi thứ bên ngoài sẽ quay lại nói rõ với cậu; tóm lại tuyệt đối không thể để Phương Bạch Tuần tiếp xúc bên ngoài nữa, làm ra chuyện gì không thể cứu vãn.
 
 Nào ngờ Tạp Lạc Tư lại cam tâm chẳng đành mà đánh ngược trở lại; ngay tại tinh cầu tĩnh lặng này, nơi kể từ lần đầu tiên gặp mặt Tu Ân đã dùng mấy nụ hoa năm ấy trồng thành bạt ngàn hoa linh lan trắng, Phương Bạch Tuần không đường né tránh, cưỡng ép kích hoạt khe nứt tinh vân, quyết tâm đồng quy vu tận với Tạp Lạc Tư.
 
 “Xin lỗi, tôi chỉ không muốn cậu rời đi, không muốn cậu gặp nguy hiểm, không cố ý hại cậu…”
 
-Tu Ân ôm chặt Phương Bạch Tuần, liều mạng muốn lau sạch vết nước mắt của mình rơi trên mặt anh, nhưng vô ích; giọt lệ nguội lạnh trên gương mặt không còn hơi ấm của anh.
+Tu Ân ôm chặt Phương Bạch Tuần, liều mạng muốn lau sạch vết nước mắt của mình rơi trên mặt cậu, nhưng vô ích; giọt lệ nguội lạnh trên gương mặt không còn hơi ấm của cậu.
 
 Sau nỗi đau đớn tột cùng, chỉ còn lại băng giá và tê dại.
 

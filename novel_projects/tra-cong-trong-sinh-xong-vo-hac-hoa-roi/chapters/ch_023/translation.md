@@ -8,15 +8,15 @@ Trên đài cao vẫn đang nói những lời xã giao.
 
 Lúc Phương Bạch Tuần được Tu Ân đưa trở về, vừa khéo nghe thấy tin Gia Tây Á sợ tội tự sát.
 
-Bàn tay anh đang nắm tay Tu Ân khẽ siết chặt.
+Bàn tay cậu đang nắm tay Tu Ân khẽ siết chặt.
 
-Sau khi nhận ra ánh mắt lạnh lẽo của Tu Ân liếc sang, anh nở nụ cười rạng rỡ nhìn lại; nụ cười tươi tắn khác thường cùng đôi mắt cong cong đã che giấu đi nét hờ hững bẩm sinh cuối cùng của chàng thanh niên.
+Sau khi nhận ra ánh mắt lạnh lẽo của Tu Ân liếc sang, cậu nở nụ cười rạng rỡ nhìn lại; nụ cười tươi tắn khác thường cùng đôi mắt cong cong đã che giấu đi nét hờ hững bẩm sinh cuối cùng của chàng thanh niên.
 
-“Vất vả cho bảo bối tới tìm tôi,” anh buông tay đẩy nhẹ Tu Ân bước lên trước, “tới lượt cậu rồi, tôi ở đây đợi cậu.”
+“Vất vả cho bảo bối tới tìm tôi,” cậu buông tay đẩy nhẹ Tu Ân bước lên trước, “tới lượt anh rồi, tôi ở đây đợi anh.”
 
 “Lần này sẽ không lạc đường nữa đâu.”
 
-Anh ra sức tìm cách che đậy bầu không khí ngượng ngùng, tiện tay vuốt phẳng phần đuôi tóc của Tu Ân bị xổ ra ít nhiều suốt dọc đường đi.
+Cậu ra sức tìm cách che đậy bầu không khí ngượng ngùng, tiện tay vuốt phẳng phần đuôi tóc của Tu Ân bị xổ ra ít nhiều suốt dọc đường đi.
 
 Sắc vàng thuần khiết phủ lên bộ quân phục đen gần như lạnh khốc; Tu Ân lúc này từ đầu tới chân chỉ toát ra vẻ người lạ chớ gần.
 
@@ -30,21 +30,21 @@ Phương Bạch Tuần khẽ cười một tiếng, biết làn da hắn nhạy 
 
 Nhìn Tu Ân không nói một lời bước lên đài, Phương Bạch Tuần thầm thở phào một hơi dài, hy vọng mình đã trót lọt lừa qua được cửa ải này.
 
-Bộ dạng im lặng ngầm giận dỗi của Tu Ân đã dần trượt từ vẻ đáng yêu xuống tận đáy vực sâu không thấy đáy; anh dần nhìn không thấu, nhưng trực giác mách bảo có nguy hiểm cận kề.
+Bộ dạng im lặng ngầm giận dỗi của Tu Ân đã dần trượt từ vẻ đáng yêu xuống tận đáy vực sâu không thấy đáy; cậu dần nhìn không thấu, nhưng trực giác mách bảo có nguy hiểm cận kề.
 
 May mà ban ngày hôm nay đủ bận rộn, hắn hẳn không có cơ hội tìm mình gây phiền phức.
 
 Không còn mối đe dọa bên cạnh, Phương Bạch Tuần chán nản vùi mình vào một góc; lọt vào tầm mắt toàn là các sĩ quan quan chức biên cảnh chỉnh tề nghiêm trang cùng đám quan chức từ Chủ tinh theo hoàng tử đổ bộ xuống.
 
-Anh thấy mình cứ như một món linh vật lạc quẻ. Một món đồ treo trang trí trên người Tu Ân.
+Cậu thấy mình cứ như một món linh vật lạc quẻ. Một món đồ treo trang trí trên người Tu Ân.
 
-Lúc này bên tai vang lên giọng nói trong trẻo lễ độ của vị thiếu niên Ca Lạc Tư, anh bắt đầu suy ngẫm về tin tức mình vừa nghe được.
+Lúc này bên tai vang lên giọng nói trong trẻo lễ độ của vị thiếu niên Ca Lạc Tư, cậu bắt đầu suy ngẫm về tin tức mình vừa nghe được.
 
 Gia Tây Á. Nếu nhớ không lầm thì gã chỉ là một tên công tử bột vô dụng nương nhờ bóng râm gia tộc.
 
 Kiếp trước bình thường chẳng có gì nổi bật, sống qua nhiệm kỳ xong xuôi liền quay về Chủ tinh thuận buồm xuôi gió — một công tử quý tộc tầm thường hết sức; xét theo những lần tiếp xúc ngắn ngủi của Phương Bạch Tuần với gã thì gã hoàn toàn không có can đảm tự sát.
 
-Anh thấy Phi Lâm đứng hầu ở phía sau, mặt căng cứng như một bức tượng đá, bèn ngả lưng ra ghế ngửa mặt nhìn ngược về phía sau: “Ngài phó quan?”
+Cậu thấy Phi Lâm đứng hầu ở phía sau, mặt căng cứng như một bức tượng đá, bèn ngả lưng ra ghế ngửa mặt nhìn ngược về phía sau: “Ngài phó quan?”
 
 Phi Lâm đến mí mắt cũng chẳng buồn nhúc nhích.
 
@@ -80,33 +80,33 @@ Phương Bạch Tuần bảo: “Tôi đói.”
 
 Phương Bạch Tuần nhìn anh ta bằng ánh mắt vô cùng thất vọng: “Vậy thì anh chẳng làm được tích sự gì cả.”
 
-Anh lắc đầu, thở dài một tiếng rõ to, lúc đứng dậy rời đi không quên báo cáo hành tung của mình: “Nhà vệ sinh.”
+Cậu lắc đầu, thở dài một tiếng rõ to, lúc đứng dậy rời đi không quên báo cáo hành tung của mình: “Nhà vệ sinh.”
 
 Phía sau là mấy luồng ánh nhìn ngưng tụ thành thực chất; đám vệ binh bao gồm cả Phi Lâm sẽ không bám theo, nhưng Phương Bạch Tuần biết rõ ngay khoảnh khắc mình đứng dậy, dọc đường đi cũng như khu vực bên ngoài tương ứng đều đã nằm trong tầm giám sát.
 
-Lúc đi ngang qua cuối hành lang, anh chạm mặt một viên sĩ quan quen mặt vừa đi tới; sắc mặt vốn bình thản của đối phương vừa nhìn thấy Phương Bạch Tuần liền giật nhẹ mí mắt.
+Lúc đi ngang qua cuối hành lang, cậu chạm mặt một viên sĩ quan quen mặt vừa đi tới; sắc mặt vốn bình thản của đối phương vừa nhìn thấy Phương Bạch Tuần liền giật nhẹ mí mắt.
 
 “Chào các hạ.”
 
 Phương Bạch Tuần coi như không thấy sự đề phòng của đối phương, cong môi đáp lại: “Trưởng quan đi tuần vất vả quá.”
 
-Lúc lướt qua anh còn vỗ nhẹ lên vai vị đại úy kia; cách lớp cầu vai, anh cảm nhận rõ cơ thể đối phương cứng đờ.
+Lúc lướt qua cậu còn vỗ nhẹ lên vai vị đại úy kia; cách lớp cầu vai, cậu cảm nhận rõ cơ thể đối phương cứng đờ.
 
-Anh hài lòng trả lại cảm giác kinh hãi mà Tu Ân mang tới cho mình cho chính thuộc hạ của hắn; tâm trạng càng thêm phấn chấn lách qua viên đại úy, hai tay đút túi quần dùng mũi chân khép cửa lại.
+Cậu hài lòng trả lại cảm giác kinh hãi mà Tu Ân mang tới cho mình cho chính thuộc hạ của hắn; tâm trạng càng thêm phấn chấn lách qua viên đại úy, hai tay đút túi quần dùng mũi chân khép cửa lại.
 
-Đến khi rút tay ra, trong lòng bàn tay anh lộ ra một chiếc máy liên lạc quân dụng đang nhấp nháy ánh sáng mờ; thiết bị đã chuyển sang chế độ ngủ, ngoan ngoãn xoay chuyển giữa những đầu ngón tay mặc cho Phương Bạch Tuần tùy ý thao tác.
+Đến khi rút tay ra, trong lòng bàn tay cậu lộ ra một chiếc máy liên lạc quân dụng đang nhấp nháy ánh sáng mờ; thiết bị đã chuyển sang chế độ ngủ, ngoan ngoãn xoay chuyển giữa những đầu ngón tay mặc cho Phương Bạch Tuần tùy ý thao tác.
 
-Xung quanh không một bóng người, nụ cười bất cần đời của anh biến mất sạch sẽ.
+Xung quanh không một bóng người, nụ cười bất cần đời của cậu biến mất sạch sẽ.
 
-Anh nhíu mày thao tác cực nhanh trên máy liên lạc; thời gian của anh không nhiều, đồ quân dụng bị giới hạn quá lớn, hơi sơ sẩy một chút sẽ bị phát giác.
+Cậu nhíu mày thao tác cực nhanh trên máy liên lạc; thời gian của cậu không nhiều, đồ quân dụng bị giới hạn quá lớn, hơi sơ sẩy một chút sẽ bị phát giác.
 
-“Nếu để Tu Ân biết được,” anh khẽ trêu đùa, “hôm nay thứ gặp nguy hiểm chẳng chỉ dừng lại ở một cái chân đâu.”
+“Nếu để Tu Ân biết được,” cậu khẽ trêu đùa, “hôm nay thứ gặp nguy hiểm chẳng chỉ dừng lại ở một cái chân đâu.”
 
-Viên đại úy đi tuần kia anh đã quan sát kỹ, anh ta sẽ nán lại bên ngoài khoảng mười lăm phút; từ lúc vào cho tới hiện tại đã tiêu tốn hết ba phút… nhất định phải trả lại càng nhanh càng tốt.
+Viên đại úy đi tuần kia cậu đã quan sát kỹ, anh ta sẽ nán lại bên ngoài khoảng mười lăm phút; từ lúc vào cho tới hiện tại đã tiêu tốn hết ba phút… nhất định phải trả lại càng nhanh càng tốt.
 
-Các thông số trong máy liên lạc nhảy liên tục, may mà anh đủ quen thuộc; vừa cẩn thận lắng nghe động tĩnh bên ngoài, nhịp tim vẫn ổn định khi đầu ngón tay lướt nhanh, chỉ là tốc độ ngày càng gấp gáp.
+Các thông số trong máy liên lạc nhảy liên tục, may mà cậu đủ quen thuộc; vừa cẩn thận lắng nghe động tĩnh bên ngoài, nhịp tim vẫn ổn định khi đầu ngón tay lướt nhanh, chỉ là tốc độ ngày càng gấp gáp.
 
-Cuối cùng, lòng anh khẽ reo vui, bất giác thở phào một hơi.
+Cuối cùng, lòng cậu khẽ reo vui, bất giác thở phào một hơi.
 
 “Tiểu chủ nhân?!”
 
@@ -124,19 +124,19 @@ Phương Bạch Tuần không nói nhảm, ngắt lời đối phương ngay l�
 
 …Đây là vấn đề quan trọng lắm hay sao. Phương Bạch Tuần chẳng hiểu nổi.
 
-Anh nhíu mày “ừ” một tiếng, truyền toàn bộ những thứ mình cần tra kèm theo manh mối trước kia lấy được từ chỗ Tinh Châu sang cho Cách Lâm Lạc Trạch.
+Cậu nhíu mày “ừ” một tiếng, truyền toàn bộ những thứ mình cần tra kèm theo manh mối trước kia lấy được từ chỗ Tinh Châu sang cho Cách Lâm Lạc Trạch.
 
-Anh căn dặn: “Tra những biến động tại Quân khu 6 kể từ khi Gia Tây Á nhậm chức, nguyên nhân cái chết của gã cùng phản ứng từ Chủ tinh. Chẳng bao lâu nữa sẽ có Quân khu trưởng mới lên thay, cũng tra rõ gốc gác luôn.”
+Cậu căn dặn: “Tra những biến động tại Quân khu 6 kể từ khi Gia Tây Á nhậm chức, nguyên nhân cái chết của gã cùng phản ứng từ Chủ tinh. Chẳng bao lâu nữa sẽ có Quân khu trưởng mới lên thay, cũng tra rõ gốc gác luôn.”
 
 Còn về manh mối từ chỗ Tinh Châu…
 
 Phương Bạch Tuần phân tích chớp nhoáng trong đầu: “Trước kia ông từng nói phụ thân từng liên hệ với thợ săn tiền thưởng nơi biên cảnh, tôi đã tìm được ngôi làng có đông đảo thợ săn tiền thưởng lui tới, có cơ hội cũng đi điều tra thử xem.”
 
-Anh dứt lời, đầu dây bên kia ngẩn người dừng lại vài giây mới nghiêm túc đáp một tiếng “Rõ”.
+Cậu dứt lời, đầu dây bên kia ngẩn người dừng lại vài giây mới nghiêm túc đáp một tiếng “Rõ”.
 
 “Phần còn lại ông tự liệu mà làm, tạm thời tôi không thể liên lạc với mọi người.”
 
-Phương Bạch Tuần liếc xem giờ, năm phút nữa lại trôi qua; anh phải tranh thủ thời gian, tạo ra chút tiếng động trong nhà vệ sinh xong liền chuẩn bị ngắt liên lạc.
+Phương Bạch Tuần liếc xem giờ, năm phút nữa lại trôi qua; cậu phải tranh thủ thời gian, tạo ra chút tiếng động trong nhà vệ sinh xong liền chuẩn bị ngắt liên lạc.
 
 “Khoan đã! Tiểu chủ nhân.”
 
@@ -146,9 +146,9 @@ Phương Bạch Tuần liếc xem giờ, năm phút nữa lại trôi qua; anh p
 
 “Rốt cuộc ông định nói cái gì.” Phương Bạch Tuần lại định cúp ngang màn lải nhải của ông ta.
 
-Anh liếc về phía cửa ra vào, cử động các đầu ngón tay để giải tỏa cảm giác cấp bách, cúi mắt định xóa tin nhắn.
+Cậu liếc về phía cửa ra vào, cử động các đầu ngón tay để giải tỏa cảm giác cấp bách, cúi mắt định xóa tin nhắn.
 
-Nhưng khi nhìn thấy dòng chữ hiện lên bên trên, anh khựng lại một thoáng.
+Nhưng khi nhìn thấy dòng chữ hiện lên bên trên, cậu khựng lại một thoáng.
 
 “Đây là một bản cẩm nang sinh tồn, tôi sưu tầm mấy mẹo nhỏ để sống sót khi cấp trên nổi giận; tuy hơi khác biệt với hoàn cảnh của ngài nhưng hẳn đủ để tham khảo.”
 
@@ -172,7 +172,7 @@ Câu chữ trông rất chuyên nghiệp, trình bày rành mạch từ tốn.
 
 Phương Bạch Tuần: ? Cái quái gì sai sai thế này.
 
-Anh quét mắt qua một lượt các bước kia, năng lực ghi nhớ siêu phàm liền khắc in vào trong não, nhưng chỉ cảm thấy như bị bỏ độc thẳng vào đầu óc.
+Cậu quét mắt qua một lượt các bước kia, năng lực ghi nhớ siêu phàm liền khắc in vào trong não, nhưng chỉ cảm thấy như bị bỏ độc thẳng vào đầu óc.
 
 Ô nhiễm tinh thần.
 
@@ -188,7 +188,7 @@ Viên đại úy đi tuần quay lại vừa cung kính vừa dè chừng khẽ 
 
 Khoảnh khắc hai người lướt ngang qua nhau, chẳng ai trông thấy chiếc máy liên lạc kẹp giữa các ngón tay Phương Bạch Tuần thoáng lướt qua trong chớp mắt.
 
-Anh cười tủm tỉm phủi nhẹ hai cái lên ống tay áo đính lông của viên đại úy; đối phương lúc này mới phát hiện trên người mình chẳng biết từ bao giờ dính phải một sợi lông tơ mảnh mai đang rơi xuống từ đầu ngón tay thon dài của Phương Bạch Tuần.
+Cậu cười tủm tỉm phủi nhẹ hai cái lên ống tay áo đính lông của viên đại úy; đối phương lúc này mới phát hiện trên người mình chẳng biết từ bao giờ dính phải một sợi lông tơ mảnh mai đang rơi xuống từ đầu ngón tay thon dài của Phương Bạch Tuần.
 
 Bước chân anh ta khựng lại, gương mặt nghiêm túc trịnh trọng nói lời cảm ơn xong mới sải bước trên tấm thảm dày rời đi.
 

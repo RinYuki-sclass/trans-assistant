@@ -28,9 +28,9 @@ Nhìn gương mặt nghiêm túc của viên nghiên cứu.
 
 Phương Bạch Tuần tin rằng anh ta thật lòng khen ngợi, thật lòng hiếu kỳ, không có ác ý, cũng chẳng phải mỉa mai.
 
-Thế nên anh mỉm cười đáp: “Tìm một bạn đời có tính chiếm hữu mạnh là được.”
+Thế nên cậu mỉm cười đáp: “Tìm một bạn đời có tính chiếm hữu mạnh là được.”
 
-Anh sắp bị Tu Ân nuôi phế tới nơi.
+Cậu sắp bị Tu Ân nuôi phế tới nơi.
 
 “Hả?” Viên nghiên cứu gãi đầu.
 
@@ -38,7 +38,7 @@ Anh sắp bị Tu Ân nuôi phế tới nơi.
 
 Lúc đi ngang qua phòng xét nghiệm, cách lớp kính trong suốt nhìn thấy mấy ống máu bên trong, ánh mắt Phương Bạch Tuần nhanh chóng mà kín đáo quét qua xung quanh một lượt.
 
-Anh buột miệng hỏi: “Mỗi lần tôi lấy máu đều xét nghiệm ở đây sao?”
+Cậu buột miệng hỏi: “Mỗi lần tôi lấy máu đều xét nghiệm ở đây sao?”
 
 Trong đó còn lưu giữ đủ loại chỉ số.
 
@@ -54,9 +54,9 @@ Viên nghiên cứu đáp: “Giáo sư hướng dẫn có việc đột xuất 
 
 Quy trình thì Phương Bạch Tuần đã nắm rõ.
 
-Chỉ là một khi quy trình quen thuộc bị phơi bày, anh mới giật mình nhận ra chỗ nào cũng đáng nghi; riêng mỗi khâu lấy máu này đã đủ để Phương Bạch Tuần tự khinh bỉ sự lơ là của bản thân.
+Chỉ là một khi quy trình quen thuộc bị phơi bày, cậu mới giật mình nhận ra chỗ nào cũng đáng nghi; riêng mỗi khâu lấy máu này đã đủ để Phương Bạch Tuần tự khinh bỉ sự lơ là của bản thân.
 
-Trong quân đội có hàng loạt khoang y tế và máy quét độ chính xác cao, phương thức lấy máu thô sơ này mang tính nhắm thẳng quá rõ ràng, gần như phơi bày việc Tu Ân chẳng qua chỉ muốn quan sát trực quan tình trạng hấp thụ trong máu của anh.
+Trong quân đội có hàng loạt khoang y tế và máy quét độ chính xác cao, phương thức lấy máu thô sơ này mang tính nhắm thẳng quá rõ ràng, gần như phơi bày việc Tu Ân chẳng qua chỉ muốn quan sát trực quan tình trạng hấp thụ trong máu của cậu.
 
 “Bây giờ bắt đầu nhé, Các hạ.”
 
@@ -98,13 +98,13 @@ Anh ta không nỡ nhìn bộ dạng cô đơn hiu quạnh của Phương Bạch
 
 Phương Bạch Tuần mở to đôi mắt vừa thấu hiểu vừa ảm đạm, đưa mắt tiễn viên nghiên cứu rời đi.
 
-Lúc thu lại tầm mắt, khóe mắt anh liếc thấy cánh cửa kín dẫn sang phòng bên cạnh, tiện cho nhân viên nghiên cứu qua lại ra vào, ở giữa có một khu vực khử bụi nhỏ, bước thêm một bước nữa chính là phòng vô trùng lưu trữ mẫu máu của mấy lần trước.
+Lúc thu lại tầm mắt, khóe mắt cậu liếc thấy cánh cửa kín dẫn sang phòng bên cạnh, tiện cho nhân viên nghiên cứu qua lại ra vào, ở giữa có một khu vực khử bụi nhỏ, bước thêm một bước nữa chính là phòng vô trùng lưu trữ mẫu máu của mấy lần trước.
 
-Anh vô tình thu hồi ánh nhìn, hiếu kỳ tiếp tục đánh giá xung quanh; khi nhìn thấy camera giám sát đang nhấp nháy đèn đỏ, anh hướng về phía ống kính khẽ mỉm cười.
+Cậu vô tình thu hồi ánh nhìn, hiếu kỳ tiếp tục đánh giá xung quanh; khi nhìn thấy camera giám sát đang nhấp nháy đèn đỏ, cậu hướng về phía ống kính khẽ mỉm cười.
 
 Trong đoạn ghi hình giám sát tiếp theo, Phương Bạch Tuần luôn giữ nguyên trạng thái như vậy, ngồi cực kỳ chừng mực ở vị trí mép ngoài cách xa thiết bị máy móc.
 
-Thỉnh thoảng anh lại ngóng về hướng viên nghiên cứu rời đi, hàng mi cụp xuống, đủ để người xem tự suy diễn ra tâm trạng bơ vơ khi chờ đợi trong bất lực.
+Thỉnh thoảng cậu lại ngóng về hướng viên nghiên cứu rời đi, hàng mi cụp xuống, đủ để người xem tự suy diễn ra tâm trạng bơ vơ khi chờ đợi trong bất lực.
 
 Tu Ân tới rất nhanh, lúc viên nghiên cứu đi theo sau lưng Tu Ân xuất hiện, anh ta rõ ràng thở phào một hơi.
 
@@ -116,7 +116,7 @@ Trên đường đi Tu Ân vẫn đang xử lý công vụ, chỉ liếc sơ hai
 
 Thoáng nhìn thấy Phương Bạch Tuần ngồi cô độc một mình trong phòng thí nghiệm, hắn lập tức đau lòng sầm mặt xuống, đám quan chức đang họp trực tuyến sợ đến mức bỗng thấy nhiệt độ sau lưng giảm liền mấy độ.
 
-Hắn căng mặt đẩy cửa bước vào, Phương Bạch Tuần đợi đến phát chán, ngơ ngác ngẩng đầu nhìn sang, vừa nhìn rõ Tu Ân liền theo phản xạ có điều kiện nhếch khóe môi: “Cậu tới rồi.”
+Hắn căng mặt đẩy cửa bước vào, Phương Bạch Tuần đợi đến phát chán, ngơ ngác ngẩng đầu nhìn sang, vừa nhìn rõ Tu Ân liền theo phản xạ có điều kiện nhếch khóe môi: “Anh tới rồi.”
 
 Tiếp đó thuận lợi lấy máu, mang đi xét nghiệm; viên nghiên cứu bị ánh mắt mang cảm giác tồn tại cực mạnh của Tu Ân nhìn chằm chằm, không dám nán lại phòng thí nghiệm thêm một bước, trốn vào phòng xét nghiệm, mãi đến khi thấy bóng lưng hai người rời đi mới thở phào nhẹ nhõm.
 
@@ -126,23 +126,23 @@ Bảo sao trưởng quan cưng chiều nhường ấy, cũng hợp tình hợp l
 
 Sau buổi kiểm tra, kết quả sơ bộ được gửi về ngay trên đường, hiển thị dược hiệu tiếp tục phát huy tác dụng, chủ thể khỏe mạnh, mọi thứ bình thường.
 
-“Thấy gì vậy? Tôi cảm giác tâm trạng cậu bỗng dưng tốt hẳn lên.”
+“Thấy gì vậy? Tôi cảm giác tâm trạng anh bỗng dưng tốt hẳn lên.”
 
 Tu Ân cất máy tính bảng, không tỏ rõ thái độ.
 
 Hắn hài lòng nói với Phương Bạch Tuần: “Hôm nay để cậu đợi lâu, muốn đền bù gì nào?”
 
-Phương Bạch Tuần: “Tối nay về sớm chút được không, trò chơi hai người của chúng ta.” Anh móc đầu ngón tay Tu Ân ám chỉ.
+Phương Bạch Tuần: “Tối nay về sớm chút được không, trò chơi hai người của chúng ta.” Cậu móc đầu ngón tay Tu Ân ám chỉ.
 
 Tu Ân: “Chuyện đó vốn đã nợ cậu, không tính.”
 
 Phương Bạch Tuần hơi khó xử.
 
-Anh nghĩ ngợi một lát: “Vậy chỉ riêng một yêu cầu về sớm thôi.”
+Cậu nghĩ ngợi một lát: “Vậy chỉ riêng một yêu cầu về sớm thôi.”
 
 “Đơn giản vậy sao?”
 
-“Thứ gì tôi muốn cậu cũng cho, duy chỉ có việc thường xuyên thất hẹn, không thể về sớm ở bên tôi. Yêu cầu này có thể đồng ý với tôi không?”
+“Thứ gì tôi muốn anh cũng cho, duy chỉ có việc thường xuyên thất hẹn, không thể về sớm ở bên tôi. Yêu cầu này có thể đồng ý với tôi không?”
 
 Tu Ân siết chặt xương quai hàm, khẽ chớp mắt: “Xin lỗi, luôn để cậu phải đợi tôi.”
 
@@ -152,7 +152,7 @@ Tu Ân siết chặt xương quai hàm, khẽ chớp mắt: “Xin lỗi, luôn 
 
 Vài ngày thoáng chốc trôi qua, lúc nhận được tin tức từ biên cảnh gửi về, Phương Bạch Tuần thật sự thở phào một hơi.
 
-Cứ tiếp tục thế này, anh thực sự không biết phải qua loa đối phó thế nào nữa.
+Cứ tiếp tục thế này, cậu thực sự không biết phải qua loa đối phó thế nào nữa.
 
 “Bọn chúng ra ngoài rồi.”
 
@@ -164,13 +164,13 @@ Lúc Tu Ân nhận được tin đang cùng Phương Bạch Tuần ngồi khoanh
 
 Phương Bạch Tuần nhận lấy thông tin liếc sơ một lượt.
 
-“Người của cậu không bám theo vào biên cảnh, chỉ đành mặc kệ bọn chúng tự tung tự tác bên trong sao?”
+“Người của anh không bám theo vào biên cảnh, chỉ đành mặc kệ bọn chúng tự tung tự tác bên trong sao?”
 
 Tu Ân “ừ” một tiếng: “Có biện pháp phục nguyên, theo sát hay không chẳng quan trọng.”
 
 Tuy không thể giám sát trực tiếp chuyện gì đã xảy ra bên trong, nhưng toàn bộ công tác chuẩn bị trước khi vào của những kẻ đến từ Quân khu sáu… hay nói chính xác hơn là đám người nghe lệnh Các Lạc Tư, cùng toàn bộ tình hình sau khi đi ra, đều nằm dưới sự theo dõi nghiêm ngặt của Tu Ân.
 
-Phương Bạch Tuần đọc lướt mười dòng một lượt, tin tức gửi về vô cùng toàn diện, hình ảnh lẫn văn bản đầy đủ, anh trầm ngâm nói: “Lúc vào mang theo lượng lớn trang bị tác chiến, khi rời đi rõ ràng bị thương trên diện rộng… thậm chí có hao hụt nhân số, vậy mà trong hoàn cảnh nhân lực còn khó tự bảo toàn, bọn chúng lại khiêng ra rất nhiều hòm kín không hề xuất hiện lúc đi vào.”
+Phương Bạch Tuần đọc lướt mười dòng một lượt, tin tức gửi về vô cùng toàn diện, hình ảnh lẫn văn bản đầy đủ, cậu trầm ngâm nói: “Lúc vào mang theo lượng lớn trang bị tác chiến, khi rời đi rõ ràng bị thương trên diện rộng… thậm chí có hao hụt nhân số, vậy mà trong hoàn cảnh nhân lực còn khó tự bảo toàn, bọn chúng lại khiêng ra rất nhiều hòm kín không hề xuất hiện lúc đi vào.”
 
 “Phân tích hình ảnh cho thấy đó là hòm nén vật liệu phức hợp, chất liệu nhẹ, nhưng thêm chất xúc tác xong thì độ kín khít, độ cứng và độ dẻo dai đều rất tốt, cực kỳ thích hợp dùng cho chiến khu.” Tu Ân co chân đạp lên bắp chân Phương Bạch Tuần, nhạt giọng giải thích.
 
@@ -182,7 +182,7 @@ Thế nhưng chân hắn lại lười biếng trượt tới trượt lui, cố
 
 Chìm đắm trong chuỗi ngày lười nhác liên tiếp.
 
-Phương Bạch Tuần xem xong hỏi: “Tiếp theo cậu định làm gì?”
+Phương Bạch Tuần xem xong hỏi: “Tiếp theo anh định làm gì?”
 
 “Tiếp tục quan sát, Quân khu sáu đang ngầm sàng lọc tù nhân, người của chúng ta đã tiến vào biên cảnh bắt đầu phục nguyên, điều tra rõ xem bọn chúng đang làm gì trước đã.”
 
@@ -192,7 +192,7 @@ Tu Ân: “Những chuyện đó đều không quan trọng, bất kể kẻ gi�
 
 Một câu “chỉ cần cậu ở bên cạnh tôi, tôi sẽ bảo vệ tốt cho cậu” còn chưa nói hết.
 
-Phương Bạch Tuần thăm dò nhắc lại chủ đề từng nói trước kia: “Nếu vậy, tôi có thể đến biên cảnh một chuyến không? Cậu còn nhớ trước đó mình nợ tôi một lần đền bù chứ?”
+Phương Bạch Tuần thăm dò nhắc lại chủ đề từng nói trước kia: “Nếu vậy, tôi có thể đến biên cảnh một chuyến không? Anh còn nhớ trước đó mình nợ tôi một lần đền bù chứ?”
 
 Hơi thở dịu hòa vô hại quanh người Tu Ân lập tức biến sạch.
 
@@ -200,7 +200,7 @@ Hắn ngoắt mắt nhìn thẳng Phương Bạch Tuần hỏi: “Cậu muốn 
 
 “Chỉ vài ngày thôi, bảo bối.”
 
-Phương Bạch Tuần nắm lấy đầu ngón tay hắn, vuốt ve trấn an: “Tôi hy vọng có thể giúp cậu điều tra rõ ràng sớm nhất có thể, nếu cậu không muốn tôi đi, vậy tôi sẽ không ép buộc cậu điều gì, tôi sẽ không dùng phần đền bù vào chuyện cậu không muốn thấy.”
+Phương Bạch Tuần nắm lấy đầu ngón tay hắn, vuốt ve trấn an: “Tôi hy vọng có thể giúp anh điều tra rõ ràng sớm nhất có thể, nếu anh không muốn tôi đi, vậy tôi sẽ không ép buộc anh điều gì, tôi sẽ không dùng phần đền bù vào chuyện anh không muốn thấy.”
 
 -
 

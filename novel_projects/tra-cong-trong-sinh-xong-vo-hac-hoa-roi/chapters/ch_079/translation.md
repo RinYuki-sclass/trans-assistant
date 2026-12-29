@@ -2,45 +2,45 @@ Chương 80: Thế này cũng cãi nhau được sao?
 
 Thế giới giam cầm Tu Ân nứt vỡ triệt để.
 
-Phương Bạch Tuần kéo hắn đầu chẳng ngoảnh lại mà chạy ra ngoài; chẳng phân biệt được phương hướng, cứ thế men theo trực giác, không rõ đã chạy bao lâu trong mơ hồ, cuối cùng cũng tiến vào ký ức của chính anh.
+Phương Bạch Tuần kéo hắn đầu chẳng ngoảnh lại mà chạy ra ngoài; chẳng phân biệt được phương hướng, cứ thế men theo trực giác, không rõ đã chạy bao lâu trong mơ hồ, cuối cùng cũng tiến vào ký ức của chính cậu.
 
-Phương Bạch Tuần cũng chẳng còn tâm trí lo lắng ký ức của mình sẽ bị nhìn thấu sạch sẽ, trước mắt còn có chuyện khẩn cấp hơn bày ra; anh kinh hãi nhận ra — Tu Ân cũng giữ nguyên ký ức, thảo nào trước kia mới liều mạng tìm cho bằng được anh, thậm chí bất chấp chia sẻ ký ức cũng muốn chứng minh bản thân vẫn còn nhớ.
+Phương Bạch Tuần cũng chẳng còn tâm trí lo lắng ký ức của mình sẽ bị nhìn thấu sạch sẽ, trước mắt còn có chuyện khẩn cấp hơn bày ra; cậu kinh hãi nhận ra — Tu Ân cũng giữ nguyên ký ức, thảo nào trước kia mới liều mạng tìm cho bằng được cậu, thậm chí bất chấp chia sẻ ký ức cũng muốn chứng minh bản thân vẫn còn nhớ.
 
-Sở dĩ sau lần chia sẻ ký ức đầu tiên Tu Ân từng chán nản mất một thời gian, cũng là vì phát hiện bản thân anh lúc đó quả thật chẳng hề nhớ gì sao?
+Sở dĩ sau lần chia sẻ ký ức đầu tiên Tu Ân từng chán nản mất một thời gian, cũng là vì phát hiện bản thân cậu lúc đó quả thật chẳng hề nhớ gì sao?
 
-Vậy còn bây giờ thì sao; Tu Ân hiện tại hẳn phải biết rõ. Phương Bạch Tuần nhớ lại quãng thời gian hai người chung đụng trước đó, có dạo thái độ Tu Ân thay đổi rõ rệt, thậm chí còn từng ướm hỏi anh vài câu.
+Vậy còn bây giờ thì sao; Tu Ân hiện tại hẳn phải biết rõ. Phương Bạch Tuần nhớ lại quãng thời gian hai người chung đụng trước đó, có dạo thái độ Tu Ân thay đổi rõ rệt, thậm chí còn từng ướm hỏi cậu vài câu.
 
-Tu Ân cực kỳ nhạy bén, ngay lúc ấy đã nhìn thấu anh nhớ ra…… Phương Bạch Tuần bỗng thấy đau đầu; hóa ra mấy ngày qua đến lượt Tu Ân diễn kịch suốt.
+Tu Ân cực kỳ nhạy bén, ngay lúc ấy đã nhìn thấu cậu nhớ ra…… Phương Bạch Tuần bỗng thấy đau đầu; hóa ra mấy ngày qua đến lượt Tu Ân diễn kịch suốt.
 
 Và cả.
 
-Những hình ảnh vừa thấy rốt cuộc xảy ra vào lúc nào? Sau khi anh chết? Bao lâu sau đó?
+Những hình ảnh vừa thấy rốt cuộc xảy ra vào lúc nào? Sau khi cậu chết? Bao lâu sau đó?
 
-Phương Bạch Tuần không cách nào hay biết, song trạng thái của Tu Ân khi ấy, dẫu anh không nhìn thấy sắc mặt đối phương, cũng cảm nhận được đôi phần từ luồng tinh thần lực bùng nổ trong tuyệt vọng kia.
+Phương Bạch Tuần không cách nào hay biết, song trạng thái của Tu Ân khi ấy, dẫu cậu không nhìn thấy sắc mặt đối phương, cũng cảm nhận được đôi phần từ luồng tinh thần lực bùng nổ trong tuyệt vọng kia.
 
 Chỉ xét riêng mái tóc của Tu Ân, chắc cũng trôi qua không ít năm tháng.
 
 Hắn hận đến mức ấy, đến độ phải trả thù quật xác hành hạ thế này sao……?
 
-Phương Bạch Tuần tê rần da đầu, trong khoảnh khắc hàng loạt suy nghĩ lướt qua tâm trí; anh hơi cứng ngắc quay người nhìn Tu Ân, phát hiện hắn không biết từ lúc nào đã khôi phục lại dáng vẻ y hệt hiện tại.
+Phương Bạch Tuần tê rần da đầu, trong khoảnh khắc hàng loạt suy nghĩ lướt qua tâm trí; cậu hơi cứng ngắc quay người nhìn Tu Ân, phát hiện hắn không biết từ lúc nào đã khôi phục lại dáng vẻ y hệt hiện tại.
 
 Mái tóc vàng dài lỡ cỡ buông lơi sau lưng, ánh mắt…… trong trẻo; động tác nghiêng đầu trông hệt như một con thú nhỏ ngơ ngác: “Đây là đâu?”
 
 Chẳng đợi Phương Bạch Tuần trả lời, hắn rất nhanh lại nở nụ cười.
 
-Tu Ân vui vẻ siết chặt bàn tay hai người đang nắm lấy nhau; trong tầm mắt khắp nơi đều là ký ức của Phương Bạch Tuần, hắn chẳng cần cố tình nắm bắt cũng “đọc” được quá khứ của anh.
+Tu Ân vui vẻ siết chặt bàn tay hai người đang nắm lấy nhau; trong tầm mắt khắp nơi đều là ký ức của Phương Bạch Tuần, hắn chẳng cần cố tình nắm bắt cũng “đọc” được quá khứ của cậu.
 
-Hắn chăm chú nhìn những thước phim ấy, quả thực khác một trời một vực với kẻ mới cách đây không lâu còn ôm chặt anh cùng chết trong ký ức.
+Hắn chăm chú nhìn những thước phim ấy, quả thực khác một trời một vực với kẻ mới cách đây không lâu còn ôm chặt cậu cùng chết trong ký ức.
 
-“Cậu nhìn kìa.” Tu Ân bỗng giơ tay, ra hiệu cho Phương Bạch Tuần xem một khung cảnh: “Bông hoa cậu tặng tôi đấy; sau khi về nhà tôi nhờ viện nghiên cứu trên chủ tinh nhân bản hạt giống, rồi tích cóp tiền mua hẳn một tiểu hành tinh không thích hợp để ở, trồng kín hoa linh lan trắng.”
+“Em nhìn kìa.” Tu Ân bỗng giơ tay, ra hiệu cho Phương Bạch Tuần xem một khung cảnh: “Bông hoa em tặng anh đấy; sau khi về nhà anh nhờ viện nghiên cứu trên chủ tinh nhân bản hạt giống, rồi tích cóp tiền mua hẳn một tiểu hành tinh không thích hợp để ở, trồng kín hoa linh lan trắng.”
 
 Thứ hắn chỉ vào chính là lần đầu hai người gặp mặt khi chạy trốn, lúc Phương Bạch Tuần dùng mấy đóa hoa lừa Tu Ân đau lòng suốt bao nhiêu năm.
 
-“…Tôi biết.” Phương Bạch Tuần có chút tuyệt vọng: “Cậu từng đưa tôi tới đó.”
+“…Em biết.” Phương Bạch Tuần có chút tuyệt vọng: “Anh từng đưa em tới đó.”
 
 Ai mà chẳng khắc sâu ấn tượng với nơi chôn thân của chính mình.
 
-Báo hại hồi đó anh còn tò mò sao Tu Ân lại có một trang viên chẳng ăn nhập gì với khí chất của hắn như thế, lại còn ngỡ Tu Ân thầm mến Tạp Lạc Tư nên mới trồng loài hoa mang mùi tin tức tố giống y hệt Tạp Lạc Tư.
+Báo hại hồi đó cậu còn tò mò sao Tu Ân lại có một trang viên chẳng ăn nhập gì với khí chất của hắn như thế, lại còn ngỡ Tu Ân thầm mến Tạp Lạc Tư nên mới trồng loài hoa mang mùi tin tức tố giống y hệt Tạp Lạc Tư.
 
 Hiểu lầm nối tiếp hiểu lầm, Phương Bạch Tuần thậm chí chẳng biết nên bắt đầu suy nghĩ từ đâu.
 
@@ -52,7 +52,7 @@ Hắn vẫn tò mò đánh giá xung quanh; Phương Bạch Tuần mặc kệ ch
 
 Thứ sức mạnh đủ sức lay chuyển sinh tử kia, khi rơi vào ký ức cũng chẳng qua chỉ là một kỳ quan nở rộ rực rỡ, hóa thành gợn sóng nhỏ bé chẳng còn dấy lên nổi ba đào; Phương Bạch Tuần với tư cách một người đứng xem, tự nhận bản thân không thể cảm thông thấu đáo, cũng chẳng có quyền suy đoán trạng thái khi ấy của Tu Ân rốt cuộc ra sao, hay hắn mang theo quyết tâm nhường nào để kéo cả hai cùng chết.
 
-Ngoại trừ chút nhói lòng dày đặc bất chợt dâng lên nơi đáy lòng, phản ứng của Phương Bạch Tuần bình tĩnh hơn anh tưởng tượng nhiều.
+Ngoại trừ chút nhói lòng dày đặc bất chợt dâng lên nơi đáy lòng, phản ứng của Phương Bạch Tuần bình tĩnh hơn cậu tưởng tượng nhiều.
 
 “Bao giờ chúng ta mới quay về vậy?” Tu Ân ở phía sau hỏi, khẽ kéo tay áo Phương Bạch Tuần.
 
@@ -64,21 +64,21 @@ Tu Ân gật đầu rồi lại lắc đầu: “Hình như đều xem qua hết
 
 Phương Bạch Tuần: “……”
 
-Kỳ quặc thay anh lại nghe hiểu.
+Kỳ quặc thay cậu lại nghe hiểu.
 
-Ký ức của anh Tu Ân sớm đã xem sạch sành sanh, mọi chuyện xảy ra sau đó phần lớn hai người lại ở bên nhau; so với xem lại ký ức, hắn thích ra ngoài tạo dựng những kỷ niệm mới hơn.
+Ký ức của cậu Tu Ân sớm đã xem sạch sành sanh, mọi chuyện xảy ra sau đó phần lớn hai người lại ở bên nhau; so với xem lại ký ức, hắn thích ra ngoài tạo dựng những kỷ niệm mới hơn.
 
-Anh thu hồi tầm mắt, nhìn sâu vào Tu Ân một cái: “Đi theo tôi.”
+Cậu thu hồi tầm mắt, nhìn sâu vào Tu Ân một cái: “Đi theo em.”
 
 Tu Ân ngoan ngoãn bước theo, hồi lâu sau mới hỏi: “Đi đâu thế?”
 
-“Thử xem có trị liệu tinh thần lực cho cậu ở đây được không.”
+“Thử xem có trị liệu tinh thần lực cho anh ở đây được không.”
 
-Anh mặc kệ Tu Ân có nghe hiểu hay không, chỉ muốn mau chóng kiếm việc gì đó làm để bình ổn dư chấn bàng hoàng trong lòng, giải thích: “Tình trạng rối loạn vốn dĩ của cậu khá nan giải, nhưng đây là não vực, có thể trực tiếp liên kết sâu tinh thần lực, giúp thần trí cậu khôi phục bình thường chắc không khó.”
+Cậu mặc kệ Tu Ân có nghe hiểu hay không, chỉ muốn mau chóng kiếm việc gì đó làm để bình ổn dư chấn bàng hoàng trong lòng, giải thích: “Tình trạng rối loạn vốn dĩ của anh khá nan giải, nhưng đây là não vực, có thể trực tiếp liên kết sâu tinh thần lực, giúp thần trí anh khôi phục bình thường chắc không khó.”
 
 Trước khi tới đây Phương Bạch Tuần chưa từng định ở chỗ này mạo hiểm tổn hại bản thân để sửa chữa thần trí cho Tu Ân.
 
-Nhưng giờ anh lười bận tâm nhiều đến thế; sau khi tránh xa mớ ký ức hỗn loạn kia, anh trực tiếp kéo Tu Ân ngồi xuống tại chỗ, tinh thần lực khổng lồ bao vây lấy hắn, xâm chiếm ngũ quan tri giác của hắn, bọc lấy những luồng tinh thần lực rối bời chẳng thành hệ thống bên trong rồi kiên nhẫn dựng xây lại từ đầu.
+Nhưng giờ cậu lười bận tâm nhiều đến thế; sau khi tránh xa mớ ký ức hỗn loạn kia, cậu trực tiếp kéo Tu Ân ngồi xuống tại chỗ, tinh thần lực khổng lồ bao vây lấy hắn, xâm chiếm ngũ quan tri giác của hắn, bọc lấy những luồng tinh thần lực rối bời chẳng thành hệ thống bên trong rồi kiên nhẫn dựng xây lại từ đầu.
 
 Giống như đang tái tạo lại một con người, Phương Bạch Tuần chẳng hề biết tiếc mà tiêu hao tinh thần lực của bản thân, dồn toàn bộ rót vào cơ thể Tu Ân, giúp hắn từng chút một phục hồi.
 
@@ -102,27 +102,27 @@ Với trạng thái hiện tại của Tu Ân, căn bản không thể nào đi�
 
 Ông ta nhất thời chưa kịp phản ứng, ngẩn người giây lát, vẻ mặt kinh ngạc đến mất kiểm soát: “Chuyện gì thế này, ngài cuối cùng cũng tỉnh rồi sao? Tinh thần lực của Ngài Kiểm sát trưởng có dấu hiệu bạo động, tôi buộc phải tiêm thuốc ức chế để đề phòng mất kiểm soát.”
 
-So với trước lúc chia sẻ ký ức, trạng thái hiện tại của Phương Bạch Tuần mang thêm vài phần bực bội; anh giơ một tay giật phăng ống thuốc ức chế, lạnh lùng cảnh cáo: “Tôi chia một nửa tinh thần lực cho cậu ấy, sau khi tiêu hóa xong cậu ấy sẽ tự tỉnh lại, đến lúc đó đại khái thần trí cũng khôi phục bình thường.”
+So với trước lúc chia sẻ ký ức, trạng thái hiện tại của Phương Bạch Tuần mang thêm vài phần bực bội; cậu giơ một tay giật phăng ống thuốc ức chế, lạnh lùng cảnh cáo: “Tôi chia một nửa tinh thần lực cho cậu ấy, sau khi tiêu hóa xong cậu ấy sẽ tự tỉnh lại, đến lúc đó đại khái thần trí cũng khôi phục bình thường.”
 
 “Cái, cái gì……!”
 
-“Không khoa trương đến thế đâu, dưỡng lại là được.” Phương Bạch Tuần chẳng muốn đôi co dài dòng; anh giật phăng một lèo đống dây nhợ trên người xuống, chẳng thèm nhìn Tu Ân mà đứng dậy rời đi: “Đợi cậu ấy tỉnh lại sẽ tự động thu hồi quyền chỉ huy mẫu hạm, không cần báo cho tôi… cứ vậy đi.”
+“Không khoa trương đến thế đâu, dưỡng lại là được.” Phương Bạch Tuần chẳng muốn đôi co dài dòng; cậu giật phăng một lèo đống dây nhợ trên người xuống, chẳng thèm nhìn Tu Ân mà đứng dậy rời đi: “Đợi cậu ấy tỉnh lại sẽ tự động thu hồi quyền chỉ huy mẫu hạm, không cần báo cho tôi… cứ vậy đi.”
 
-Vừa đặt một chân xuống nền đất vững chắc, thân hình Phương Bạch Tuần khẽ lảo đảo, trước mắt tối sầm từng đợt; lúc này anh mới muộn màng cảm nhận được sự suy yếu của bản thân.
+Vừa đặt một chân xuống nền đất vững chắc, thân hình Phương Bạch Tuần khẽ lảo đảo, trước mắt tối sầm từng đợt; lúc này cậu mới muộn màng cảm nhận được sự suy yếu của bản thân.
 
 Để giúp Tu Ân sắp xếp lại luồng tinh thần lực vốn dĩ đã chẳng mấy ổn định kia.
 
-Anh không ngờ lại cần tiêu hao nhiều đến vậy.
+Cậu không ngờ lại cần tiêu hao nhiều đến vậy.
 
-Dồn một hơi chia đi gần phân nửa tinh thần lực, tuy đã dựng nên vòng tuần hoàn lành mạnh trong cơ thể Tu Ân để hắn khỏi chuyển biến xấu, nhưng bản thân anh khó tránh khỏi chịu vài tác dụng phụ.
+Dồn một hơi chia đi gần phân nửa tinh thần lực, tuy đã dựng nên vòng tuần hoàn lành mạnh trong cơ thể Tu Ân để hắn khỏi chuyển biến xấu, nhưng bản thân cậu khó tránh khỏi chịu vài tác dụng phụ.
 
-Chẳng hạn như lúc này, Phương Bạch Tuần thấy mình yếu ớt chưa từng có, ánh mắt đội trưởng y tế nhìn anh cũng hết sức kỳ quái, cứ như anh là một tay đại gia ngốc nghếch vung tay quá trán.
+Chẳng hạn như lúc này, Phương Bạch Tuần thấy mình yếu ớt chưa từng có, ánh mắt đội trưởng y tế nhìn cậu cũng hết sức kỳ quái, cứ như cậu là một tay đại gia ngốc nghếch vung tay quá trán.
 
-Anh lười giải thích; trước khi bước ra ngoài, anh nhìn lần cuối dáng vẻ bất tỉnh nhân sự của Tu Ân, đáy mắt lướt qua tia bực bội khó tả.
+Cậu lười giải thích; trước khi bước ra ngoài, cậu nhìn lần cuối dáng vẻ bất tỉnh nhân sự của Tu Ân, đáy mắt lướt qua tia bực bội khó tả.
 
 Sự tồn tại của Tu Ân, quá mức mất kiểm soát.
 
-Cùng với cảnh tượng nhìn thấy trong ký ức — Tu Ân từng giết hại những tộc nhân sống sót của anh, cuối cùng hủy diệt cùng anh.
+Cùng với cảnh tượng nhìn thấy trong ký ức — Tu Ân từng giết hại những tộc nhân sống sót của cậu, cuối cùng hủy diệt cùng cậu.
 
 Nghĩ đến điểm này, Phương Bạch Tuần nhíu mày, bước chân rời đi chẳng còn chút chần chừ.
 

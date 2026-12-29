@@ -6,21 +6,21 @@ Sau khi đi qua hàng vệ binh đứng nghiêm lặng thinh, Tu Ân dường nh
 
 Đây là lần đầu tiên Phương Bạch Tuần biết được, hóa ra một kẻ bình tĩnh tự chủ như Tu Ân cũng có sở thích ác độc đến thế.
 
-Tầm mắt lại tối sầm xuống, anh mất hết sức lực phản kháng mà quỵ ngã xuống đất; phía sau lại vang lên tiếng bước chân cộp cộp quen thuộc, giống như khúc gỗ nặng nề nện thẳng vào trái tim từng nhịp một, bốn bề tĩnh mịch đến mức không cảm nhận nổi sự tồn tại của bản thân, chỉ còn tiếng bước chân chiếm trọn toàn bộ giác quan.
+Tầm mắt lại tối sầm xuống, cậu mất hết sức lực phản kháng mà quỵ ngã xuống đất; phía sau lại vang lên tiếng bước chân cộp cộp quen thuộc, giống như khúc gỗ nặng nề nện thẳng vào trái tim từng nhịp một, bốn bề tĩnh mịch đến mức không cảm nhận nổi sự tồn tại của bản thân, chỉ còn tiếng bước chân chiếm trọn toàn bộ giác quan.
 
 Đi kèm với cơn đau thấu xương trong cơ thể, cảm giác kinh hoàng dâng lên tột độ, Phương Bạch Tuần theo bản năng chỉ muốn trốn chạy.
 
-Thế nhưng kỳ lạ ở chỗ, Tu Ân càng tới gần, con chip trên người Phương Bạch Tuần tựa như con quái vật được vỗ về, dần dịu tắt bên trong cơ thể anh.
+Thế nhưng kỳ lạ ở chỗ, Tu Ân càng tới gần, con chip trên người Phương Bạch Tuần tựa như con quái vật được vỗ về, dần dịu tắt bên trong cơ thể cậu.
 
 Con chip cũng ngừng hẳn.
 
 Phương Bạch Tuần vốn bài xích tất thảy chuyện này, đồng thời lại không kiềm chế nổi cảm giác may mắn vì cơn đau dịu đi khi Tu Ân tiến lại gần.
 
-Giác quan cơ thể đã phản bội anh, bắt đầu thấy yên tâm bởi sự xuất hiện của Tu Ân.
+Giác quan cơ thể đã phản bội cậu, bắt đầu thấy yên tâm bởi sự xuất hiện của Tu Ân.
 
 “Nhớ kỹ khoảng cách chưa?”
 
-Tu Ân nắm lấy cổ tay Phương Bạch Tuần, dẫn anh quay về hướng phòng ngủ, giọng điệu lạnh nhạt: “Sau này cứ lấy khoảng cách này làm phạm vi hoạt động của cậu đi, vừa khéo tôi có thể nhìn thấy cậu.”
+Tu Ân nắm lấy cổ tay Phương Bạch Tuần, dẫn cậu quay về hướng phòng ngủ, giọng điệu lạnh nhạt: “Sau này cứ lấy khoảng cách này làm phạm vi hoạt động của cậu đi, vừa khéo tôi có thể nhìn thấy cậu.”
 
 Con chip kia nằm ngay phía dưới cạnh xương quai xanh, sát bên nốt ruồi nhỏ trên người Phương Bạch Tuần.
 
@@ -30,13 +30,13 @@ Khoái cảm gần như ngược đãi khiến đồng tử Tu Ân co rụt lạ
 
 Phương Bạch Tuần bật ra một tiếng thở dốc khẽ khàng.
 
-Ngay sau đó anh hất phăng tay Tu Ân ra, trong động tác tràn ngập sự bài xích.
+Ngay sau đó cậu hất phăng tay Tu Ân ra, trong động tác tràn ngập sự bài xích.
 
-Anh lạnh giọng nói: “Đừng chạm vào tôi, giờ đến lượt cậu đóng vai kẻ cuồng bạo à?”
+Cậu lạnh giọng nói: “Đừng chạm vào tôi, giờ đến lượt anh đóng vai kẻ cuồng bạo à?”
 
-Trong lúc thở hổn hển, anh còn nhớ ra thêm một chuyện khác.
+Trong lúc thở hổn hển, cậu còn nhớ ra thêm một chuyện khác.
 
-Lúc nghênh đón Tạp Lạc Tư, Tu Ân đã tìm lại anh một cách chuẩn xác; hóa ra Tu Ân bắt đầu dùng con chip từ sớm như vậy, còn bản thân anh chẳng hề hay biết mãi tới tận bây giờ.
+Lúc nghênh đón Tạp Lạc Tư, Tu Ân đã tìm lại cậu một cách chuẩn xác; hóa ra Tu Ân bắt đầu dùng con chip từ sớm như vậy, còn bản thân cậu chẳng hề hay biết mãi tới tận bây giờ.
 
 Tu Ân bị hất ra liền khựng lại, đầu ngón tay vẫn lưu luyến làn da run rẩy vừa chạm qua.
 
@@ -98,7 +98,7 @@ Phi Lâm kinh hãi trong lòng, nhưng vẫn không chút do dự đáp: “Rõ!
 
 Quay về hiện tại, Tu Ân hồi tưởng lại biểu hiện của bản thân từ lúc gặp Phương Bạch Tuần hôm nay, giật mình nhận ra liều lượng thuốc ức chế vẫn chưa đủ.
 
-Hắn đã bắt đầu thấy phấn khích trước nỗi đau của Phương Bạch Tuần; chỉ cần nghĩ tới thôi, các đầu dây thần kinh đã không kiềm được mà rộn ràng nhảy nhót, muốn nhìn thấy anh đau đến cạn sức, phải ỷ lại vào mình…
+Hắn đã bắt đầu thấy phấn khích trước nỗi đau của Phương Bạch Tuần; chỉ cần nghĩ tới thôi, các đầu dây thần kinh đã không kiềm được mà rộn ràng nhảy nhót, muốn nhìn thấy cậu đau đến cạn sức, phải ỷ lại vào mình…
 
 Lại thêm một ống thuốc ức chế nữa.
 
@@ -116,19 +116,19 @@ Cực kỳ bình tĩnh, lại sôi sục cuộn trào, nghiến chặt răng g�
 
 Phương Bạch Tuần đã ra khỏi cửa thành công.
 
-Bước chân anh không vững, đôi môi mím chặt không nói nửa lời, đầu mày hơi nhíu lại tỏ vẻ không mấy hài lòng với thân thể này.
+Bước chân cậu không vững, đôi môi mím chặt không nói nửa lời, đầu mày hơi nhíu lại tỏ vẻ không mấy hài lòng với thân thể này.
 
 Quá yếu ớt; con chip của Tu Ân nhắm thẳng vào dây thần kinh cảm giác đau, tuy không gây tổn thương thực thể nhưng có thể hành hạ người ta đau đến ngất lịm, bị dày vò đến chết sống sờ sờ quả thực chẳng phải chuyện đùa.
 
-Đây là lần rời đi thứ ba trong ngày hôm nay; Phương Bạch Tuần đã quen đường quen nẻo, từ khoảnh khắc nhận ra Tu Ân xuất hiện phía sau nhìn chằm chằm mình, anh cứ thế lặng lẽ chờ con chip phát tác.
+Đây là lần rời đi thứ ba trong ngày hôm nay; Phương Bạch Tuần đã quen đường quen nẻo, từ khoảnh khắc nhận ra Tu Ân xuất hiện phía sau nhìn chằm chằm mình, cậu cứ thế lặng lẽ chờ con chip phát tác.
 
-Anh gồng mình khống chế cơ thể đang sợ hãi theo bản năng vì cơn đau sắp ập tới; nhìn từ bóng lưng, ngoài bước chân hơi lảo đảo ra thì chẳng có gì khác biệt, vẫn quyết tuyệt bước ra ngoài.
+Cậu gồng mình khống chế cơ thể đang sợ hãi theo bản năng vì cơn đau sắp ập tới; nhìn từ bóng lưng, ngoài bước chân hơi lảo đảo ra thì chẳng có gì khác biệt, vẫn quyết tuyệt bước ra ngoài.
 
 Hai người đều im lặng, cùng đếm chung một con số.
 
-Bắt đầu đếm từ lúc Tu Ân xuất hiện, cho đến khi con số cuối cùng rơi xuống, thân thể Phương Bạch Tuần như bị giáng một đòn nặng nề, tức thì kiệt sức; lúc quỵ xuống đất trông thế mà lại lộ ra vài phần mảnh khảnh. Vòng eo thon săn chắc đang run lên khe khẽ, vậy mà anh vẫn gập chân khó nhọc nhích tiếp về phía trước hai bước.
+Bắt đầu đếm từ lúc Tu Ân xuất hiện, cho đến khi con số cuối cùng rơi xuống, thân thể Phương Bạch Tuần như bị giáng một đòn nặng nề, tức thì kiệt sức; lúc quỵ xuống đất trông thế mà lại lộ ra vài phần mảnh khảnh. Vòng eo thon săn chắc đang run lên khe khẽ, vậy mà cậu vẫn gập chân khó nhọc nhích tiếp về phía trước hai bước.
 
-Cho tới khi tiếng bước chân càng lúc càng gần, cơn đau của anh được xoa dịu; cơ thể vừa khiếp sợ sự xuất hiện của Tu Ân, vừa nhanh chóng khắc ghi trong tuyệt cảnh rằng tiếng bước chân này đồng nghĩa với sự ân xá.
+Cho tới khi tiếng bước chân càng lúc càng gần, cơn đau của cậu được xoa dịu; cơ thể vừa khiếp sợ sự xuất hiện của Tu Ân, vừa nhanh chóng khắc ghi trong tuyệt cảnh rằng tiếng bước chân này đồng nghĩa với sự ân xá.
 
 Ký ức cơ bắp là thứ thành thật nhất, gom góp mọi lời đường mật cùng tháng ngày nương tựa bên nhau.
 
@@ -148,9 +148,9 @@ Hoảng loạn vì cục diện bỗng chốc rơi thẳng xuống đáy băng.
 
 Phương Bạch Tuần ôm cổ ho sặc sụa, giọng nói khàn đặc vỡ vụn.
 
-Anh chẳng tỏ thái độ gì trước việc mình lại sa lưới lẫn thủ đoạn bỗng dưng tàn bạo của Tu Ân.
+Cậu chẳng tỏ thái độ gì trước việc mình lại sa lưới lẫn thủ đoạn bỗng dưng tàn bạo của Tu Ân.
 
-Thấy anh thờ ơ dửng dưng, Tu Ân càng nổi cơn thịnh nộ; hai người cùng lúc rơi vào bước đường cùng của riêng mình.
+Thấy cậu thờ ơ dửng dưng, Tu Ân càng nổi cơn thịnh nộ; hai người cùng lúc rơi vào bước đường cùng của riêng mình.
 
 “Cậu đang giở trò gì!”
 
@@ -158,13 +158,13 @@ Tu Ân hạ thấp giọng kìm nén, áp sát vào khoảng không trước ng�
 
 Hắn quỳ một gối trước mặt Phương Bạch Tuần, một tay túm lấy cổ áo đối phương, cưỡng ép đánh thức Phương Bạch Tuần khỏi sự im lặng rã rời.
 
-Tu Ân chờ đợi lời chất vấn, cơn phẫn nộ, hoặc vẻ chán ghét căm hận của anh.
+Tu Ân chờ đợi lời chất vấn, cơn phẫn nộ, hoặc vẻ chán ghét căm hận của cậu.
 
 Thế nhưng im lặng chờ đợi hồi lâu, hắn lại cảm nhận được một bàn tay đặt lên người mình, khẽ khàng vô lực, vắt ngang bên hông hắn; tư thế của Phương Bạch Tuần gần như là dựa dẫm.
 
 Phương Bạch Tuần thuận theo lực kéo của Tu Ân rướn người áp sát lại; sự khao khát tiếp xúc của cơ thể thế mà lại lấn át cả nỗi bài xích tận sâu trong lòng.
 
-Anh cứ thế dùng chút sức lực cuối cùng tựa lên người Tu Ân, cằm gối nơi hõm cổ hắn, xương quai xanh áp sát lấy xương quai xanh.
+Cậu cứ thế dùng chút sức lực cuối cùng tựa lên người Tu Ân, cằm gối nơi hõm cổ hắn, xương quai xanh áp sát lấy xương quai xanh.
 
 Hai con chip cảm ứng lẫn nhau, dòng nhiệt ấm áp dễ chịu chảy tràn khắp tứ chi bách khiếu; thân thể căng cứng của Phương Bạch Tuần thỏa mãn thả lỏng xuống.
 
@@ -172,7 +172,7 @@ Tan chảy trong luồng hơi ấm tột cùng do Tu Ân mang lại.
 
 Khoái cảm khi con chip áp sát giống như viên kẹo ngọt sau trận đòn trừng phạt; Phương Bạch Tuần phát hiện bản thân phản kháng càng dữ dội, sau cơn đau thấu xương chỉ cần đợi Tu Ân lại gần, con chip ngược lại sẽ mang tới sự vỗ về, càng sát cạnh Tu Ân càng rõ rệt, khiến người ta gây nghiện.
 
-Giống như Tu Ân đang huấn luyện cảm nhận của anh.
+Giống như Tu Ân đang huấn luyện cảm nhận của cậu.
 
 Cơ thể một mặt sẽ bài xích sự tiếp cận của Tu Ân, nhưng không thể phủ nhận rằng sau khi hắn tới gần sẽ mang lại cảm giác êm dịu; tiếng bước chân nặng nề tựa khúc gỗ kia chẳng khác nào chiếc chuông lắc trong tay Tu Ân.
 
@@ -180,11 +180,11 @@ Vẫn chưa đủ.
 
 Phương Bạch Tuần nhắm mắt lại.
 
-Tu Ân cực đoan hơn anh tưởng; anh muốn đạt được thứ gì, chỉ có thể làm tàn nhẫn hơn cả Tu Ân.
+Tu Ân cực đoan hơn cậu tưởng; cậu muốn đạt được thứ gì, chỉ có thể làm tàn nhẫn hơn cả Tu Ân.
 
 “Về thôi.” Phương Bạch Tuần hít thở lại một hơi, dùng chút sức lực cuối cùng bám víu trên người Tu Ân, giọng khàn đặc nhỏ nhẹ nói: “Tôi mệt lắm, hôm nay tới đây thôi, đưa tôi về đi.”
 
-Dứt lời anh dựa hẳn vào người Tu Ân, yên tĩnh chỉ còn lại hơi thở khẽ khàng, cảm giác tồn tại yếu ớt tới mức gần như chẳng thể nắm bắt.
+Dứt lời cậu dựa hẳn vào người Tu Ân, yên tĩnh chỉ còn lại hơi thở khẽ khàng, cảm giác tồn tại yếu ớt tới mức gần như chẳng thể nắm bắt.
 
 Tu Ân trong thoáng chốc ngỡ ngàng như rơi vào tuyệt cảnh.
 

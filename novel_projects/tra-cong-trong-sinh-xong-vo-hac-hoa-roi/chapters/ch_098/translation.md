@@ -1,4 +1,4 @@
-Chương 99: Tôi không cam lòng
+Chương 99: Anh không cam lòng
 
 Chẳng ai biết suốt bao năm qua, đám quyền quý Tinh hệ Chính do Hoàng thất cầm đầu rốt cuộc đã ngấm ngầm tung ra bao nhiêu loại thuốc có hại cho cơ thể người, mang theo thành phần dị thú, trộn lẫn vào đủ thứ dược phẩm như thuốc ức chế chẳng hạn.
 
@@ -54,7 +54,7 @@ Chẳng lẽ trưởng quan chờ đợi lâu như vậy chẳng phải để th
 
 Tu Ân liếc mắt trầm ngâm, điểm dừng ánh nhìn là nhất cử nhất động của Phương Bạch Tuần mấy ngày gần đây.
 
-Sau khi Tu Ân tiếp quản quyền quản hạt Tinh hệ Chính, anh liền chẳng màng nhúng tay vào bất cứ chính sự nào nữa, chẳng chút lưu luyến, thậm chí có vài phần thờ ơ như việc không liên quan tới mình, chỉ dừng chân tại khu thu dung những binh lính phát cuồng ở khu vực Tinh hệ Chính, chuyên tâm tiến hành chữa trị.
+Sau khi Tu Ân tiếp quản quyền quản hạt Tinh hệ Chính, cậu liền chẳng màng nhúng tay vào bất cứ chính sự nào nữa, chẳng chút lưu luyến, thậm chí có vài phần thờ ơ như việc không liên quan tới mình, chỉ dừng chân tại khu thu dung những binh lính phát cuồng ở khu vực Tinh hệ Chính, chuyên tâm tiến hành chữa trị.
 
 Thế nhưng sức một người tiến triển quá chậm chạp, hiện tại đã có biện pháp tốt hơn.
 
@@ -104,55 +104,55 @@ Tu Ân dĩ nhiên không từ chối: “Cậu đi chuẩn bị đi.”
 
 Tin tức tới thăm không hề thông báo trước; lúc Tu Ân có mặt cũng chỉ mới hai tiếng đồng hồ sau đó; Phương Bạch Tuần bị gọi đi xử lý một binh lính có trạng thái khá tệ, không mấy ổn định, hiện tại người kia đã khôi phục bình thường.
 
-Còn Phương Bạch Tuần đang truyền thụ cho các trị liệu sư vốn giỏi dẫn dắt tinh thần lực cách dùng tin tức tố chiết xuất từ cơ thể anh để xóa bỏ phản ứng virus cho người bệnh nhẹ.
+Còn Phương Bạch Tuần đang truyền thụ cho các trị liệu sư vốn giỏi dẫn dắt tinh thần lực cách dùng tin tức tố chiết xuất từ cơ thể cậu để xóa bỏ phản ứng virus cho người bệnh nhẹ.
 
-Lúc này đám đông đã tản đi; anh bị chiết xuất tin tức tố suốt thời gian dài, cả người ỉu xìu rũ rượi, chẳng còn chút tinh thần nào.
+Lúc này đám đông đã tản đi; cậu bị chiết xuất tin tức tố suốt thời gian dài, cả người ỉu xìu rũ rượi, chẳng còn chút tinh thần nào.
 
-Ngay cả hơi thở của Tu Ân anh cũng chẳng kịp phát hiện ngay từ đầu, mãi tới khi trên đỉnh đầu xuất hiện một bóng đen, khí tức âm trầm cũng theo đó đè xuống.
+Ngay cả hơi thở của Tu Ân cậu cũng chẳng kịp phát hiện ngay từ đầu, mãi tới khi trên đỉnh đầu xuất hiện một bóng đen, khí tức âm trầm cũng theo đó đè xuống.
 
-“Chiết xuất tin tức tố quá mức như thế, cậu làm vậy chẳng qua chỉ chữa khỏi sớm hơn cho vài người, đối với cục diện lẫn cơ thể cậu đều chẳng có ích lợi gì.”
+“Chiết xuất tin tức tố quá mức như thế, em làm vậy chẳng qua chỉ chữa khỏi sớm hơn cho vài người, đối với cục diện lẫn cơ thể em đều chẳng có ích lợi gì.”
 
-Tâm trạng vốn chẳng mấy sáng sủa của Tu Ân càng thêm tệ hại; hắn bóp cằm anh nâng lên, đánh giá gương mặt Phương Bạch Tuần đã lộ rõ vẻ nhợt nhạt bệnh tật: “Từ bao giờ cậu lại có lòng tốt thế này?”
+Tâm trạng vốn chẳng mấy sáng sủa của Tu Ân càng thêm tệ hại; hắn bóp cằm cậu nâng lên, đánh giá gương mặt Phương Bạch Tuần đã lộ rõ vẻ nhợt nhạt bệnh tật: “Từ bao giờ em lại có lòng tốt thế này?”
 
-Phương Bạch Tuần thuận thế tựa vào lòng bàn tay hắn, rã rời gối đầu lên đó, cảm nhận lực đạo cánh tay đang cẩn thận căng cứng của Tu Ân, khóe môi khẽ cong: “Tôi bây giờ nói thế nào trên danh nghĩa cũng là người do trưởng quan phái tới, tất nhiên phải thể hiện cho tốt một chút.”
+Phương Bạch Tuần thuận thế tựa vào lòng bàn tay hắn, rã rời gối đầu lên đó, cảm nhận lực đạo cánh tay đang cẩn thận căng cứng của Tu Ân, khóe môi khẽ cong: “Em bây giờ nói thế nào trên danh nghĩa cũng là người do trưởng quan phái tới, tất nhiên phải thể hiện cho tốt một chút.”
 
-Độ rung khe khẽ lúc anh nói chuyện dường như truyền thẳng vào lòng bàn tay Tu Ân; đầu ngón tay hắn theo bản năng co lại, tựa như vô tình gãi nhẹ lên cằm Phương Bạch Tuần.
+Độ rung khe khẽ lúc cậu nói chuyện dường như truyền thẳng vào lòng bàn tay Tu Ân; đầu ngón tay hắn theo bản năng co lại, tựa như vô tình gãi nhẹ lên cằm Phương Bạch Tuần.
 
 Phương Bạch Tuần bất mãn mở mắt ra: “Đây là căn cứ, đừng có táy máy tay chân, trưởng quan.”
 
-“Không cho tôi chạm, còn định để ai chạm?”
+“Không cho anh chạm, còn định để ai chạm?”
 
-Tu Ân dứt khoát chẳng buồn che giấu, hằn học xoa xoa đôi môi mỏng trêu ngươi của anh, ngang ngược nói: “Ngày mai đừng tới nữa, số người còn lại giao cho người của cậu xử lý; người triệu chứng nhẹ trong thời gian ngắn cũng chẳng có nguy cơ phát cuồng.”
+Tu Ân dứt khoát chẳng buồn che giấu, hằn học xoa xoa đôi môi mỏng trêu ngươi của cậu, ngang ngược nói: “Ngày mai đừng tới nữa, số người còn lại giao cho người của em xử lý; người triệu chứng nhẹ trong thời gian ngắn cũng chẳng có nguy cơ phát cuồng.”
 
-“Tùy cậu sắp xếp.”
+“Tùy anh sắp xếp.”
 
 Phương Bạch Tuần chẳng bận tâm.
 
-Đã không cần mình phải đứng ra làm màu trước mặt đám binh lính nơm nớp lo sợ này giúp Tu Ân, anh cũng chẳng cưỡng cầu, ngả người lười biếng ra sau, thả mình rơi phịch vào tấm chăn lông cừu mềm mại không nhúc nhích nữa.
+Đã không cần mình phải đứng ra làm màu trước mặt đám binh lính nơm nớp lo sợ này giúp Tu Ân, cậu cũng chẳng cưỡng cầu, ngả người lười biếng ra sau, thả mình rơi phịch vào tấm chăn lông cừu mềm mại không nhúc nhích nữa.
 
-Mấy ngày nay để cứu chữa thêm nhiều người, anh chiết xuất tin tức tố pha lẫn tinh thần lực của mình ra ngoài, dạy người khác cách tận dụng tin tức tố của anh để rút virus trong cơ thể binh lính ra.
+Mấy ngày nay để cứu chữa thêm nhiều người, cậu chiết xuất tin tức tố pha lẫn tinh thần lực của mình ra ngoài, dạy người khác cách tận dụng tin tức tố của cậu để rút virus trong cơ thể binh lính ra.
 
 Tiện lợi nhanh chóng, mặt trái duy nhất có lẽ là sự tiêu hao đối với bản thân Phương Bạch Tuần càng lớn hơn.
 
-Anh giơ tay kéo góc chăn trùm kín đầu, mệt mỏi đến mức tinh thần có phần sa sút.
+Cậu giơ tay kéo góc chăn trùm kín đầu, mệt mỏi đến mức tinh thần có phần sa sút.
 
 Trông thấy cảnh ấy khiến Tu Ân xót xa vô cùng, lập tức quên béng chuyện mình tới đây để ‘hỏi tội’; gương mặt lạnh lùng cố tình trưng ra ban nãy cũng sớm ném thẳng ra sau đầu.
 
-Tu Ân cúi người vỗ nhẹ an ủi, chẳng hề phá hỏng cái ổ anh tự quấn quanh mình, bế bổng cả người lẫn chăn ngang lưng.
+Tu Ân cúi người vỗ nhẹ an ủi, chẳng hề phá hỏng cái ổ cậu tự quấn quanh mình, bế bổng cả người lẫn chăn ngang lưng.
 
-Men theo lối đi không người quấy rầy rời khỏi căn cứ chữa trị, hắn giải thích: “Tôi đưa cậu về nghỉ ngơi mấy ngày, tặng cậu một bất ngờ.”
+Men theo lối đi không người quấy rầy rời khỏi căn cứ chữa trị, hắn giải thích: “Anh đưa em về nghỉ ngơi mấy ngày, tặng em một bất ngờ.”
 
 Từ trong bọc chăn bông xù xì truyền ra một tiếng “ừm” khẽ mang đầy ẩn ý.
 
-Tu Ân coi như anh đã ngầm đồng ý.
+Tu Ân coi như cậu đã ngầm đồng ý.
 
-Đợi đến khi Phương Bạch Tuần tỉnh táo lại lần nữa, anh chẳng thể cảm nhận ngay được thời gian rốt cuộc đã trôi qua bao lâu; nhưng nhìn từ chú gấu bông nhét trong lòng cùng bộ đồ ngủ đã được thay sẵn, giấc ngủ này hẳn không hề ngắn.
+Đợi đến khi Phương Bạch Tuần tỉnh táo lại lần nữa, cậu chẳng thể cảm nhận ngay được thời gian rốt cuộc đã trôi qua bao lâu; nhưng nhìn từ chú gấu bông nhét trong lòng cùng bộ đồ ngủ đã được thay sẵn, giấc ngủ này hẳn không hề ngắn.
 
-Anh nhắm mắt, khàn giọng gọi: “Bảo bối?”
+Cậu nhắm mắt, khàn giọng gọi: “Bảo bối?”
 
 Tiếng đáp lời vang lên từ phía sau.
 
-“Ngủ ba tiếng đồng hồ, dậy ăn chút gì nhé?” Tu Ân tựa ngồi một bên giường, đặt công vụ đang xử lý xuống: “Lần sau đừng làm bất cứ hành động nào tự tổn hại bản thân nữa, cậu không cần phải làm nhiều đến thế vì tôi, thế là đảo lộn ngọn nguồn.”
+“Ngủ ba tiếng đồng hồ, dậy ăn chút gì nhé?” Tu Ân tựa ngồi một bên giường, đặt công vụ đang xử lý xuống: “Lần sau đừng làm bất cứ hành động nào tự tổn hại bản thân nữa, em không cần phải làm nhiều đến thế vì anh, thế là đảo lộn ngọn nguồn.”
 
 Hồi lâu sau, Phương Bạch Tuần mới phản ứng chậm chạp rầu rĩ hỏi ngược lại: “Đảo cái gì?”
 
@@ -164,10 +164,10 @@ Chỉ là ánh mắt dừng trên người Phương Bạch Tuần càng lúc cà
 
 Hắn muốn Phương Bạch Tuần được nhiều người nhìn thấy hơn, hòa nhập vào thế giới này, hòa nhập bên cạnh hắn, ràng buộc càng sâu càng tốt.
 
-“Tôi đang xem tài liệu tuyệt mật tìm thấy trong hoàng cung,” Tu Ân đột ngột chuyển đề tài, nói: “Ở đây có một bản đầu đuôi sự kiện Ai Tư Lam Nhân diệt vong… Xin lỗi, chuyện này từ đầu đến cuối đều là âm mưu diệt khẩu khi Thân vương phát hiện ý đồ của Hoàng thất và đang truy tìm chứng cứ.”
+“Anh đang xem tài liệu tuyệt mật tìm thấy trong hoàng cung,” Tu Ân đột ngột chuyển đề tài, nói: “Ở đây có một bản đầu đuôi sự kiện Ai Tư Lam Nhân diệt vong… Xin lỗi, chuyện này từ đầu đến cuối đều là âm mưu diệt khẩu khi Thân vương phát hiện ý đồ của Hoàng thất và đang truy tìm chứng cứ.”
 
 “Tự dưng nhắc chuyện này làm gì?”
 
-Anh sớm chẳng còn bận lòng, khựng lại giây lát rồi xoay người đánh giá Tu Ân: “Đang nghĩ gì đấy?”
+Cậu sớm chẳng còn bận lòng, khựng lại giây lát rồi xoay người đánh giá Tu Ân: “Đang nghĩ gì đấy?”
 
-Tu Ân thoáng chốc né tránh, dời mắt đi nơi khác, khó nhọc nói: “Vốn dĩ cậu phải có một cuộc đời tốt đẹp hơn, tôi không cam lòng.”
+Tu Ân thoáng chốc né tránh, dời mắt đi nơi khác, khó nhọc nói: “Vốn dĩ em phải có một cuộc đời tốt đẹp hơn, anh không cam lòng.”

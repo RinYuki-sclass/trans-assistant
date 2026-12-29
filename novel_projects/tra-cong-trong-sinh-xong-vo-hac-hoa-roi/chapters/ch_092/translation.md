@@ -22,21 +22,21 @@ Lô thứ nhất dùng cho thiểu số binh sĩ, lô thứ hai dùng để phá
 
 Hắn và Phương Bạch Tuần thông tin liên thông với nhau.
 
-Có lẽ vì tâm lý chột dạ, dạo gần đây Tu Ân chẳng mấy muốn liên lạc với Phương Bạch Tuần, nhất là khi nhìn thấy nụ cười trước sau như một của anh, trong lòng lại thấy rờn rợn.
+Có lẽ vì tâm lý chột dạ, dạo gần đây Tu Ân chẳng mấy muốn liên lạc với Phương Bạch Tuần, nhất là khi nhìn thấy nụ cười trước sau như một của cậu, trong lòng lại thấy rờn rợn.
 
-Phương Bạch Tuần tựa như chẳng hề hay biết bất kỳ điều gì bất thường, đối với Tu Ân lại càng hòa nhã hơn, mỗi ngày đều đặn chủ động liên lạc không sót buổi nào: “Tôi nhận được thành phần thuốc lô thứ ba cậu gửi sang rồi, trùng khớp hoàn toàn với người bên chỗ tôi; hiện đang tìm biện pháp chữa trị quy mô lớn, tiến triển rất nhanh, đừng lo.”
+Phương Bạch Tuần tựa như chẳng hề hay biết bất kỳ điều gì bất thường, đối với Tu Ân lại càng hòa nhã hơn, mỗi ngày đều đặn chủ động liên lạc không sót buổi nào: “Em nhận được thành phần thuốc lô thứ ba anh gửi sang rồi, trùng khớp hoàn toàn với người bên chỗ em; hiện đang tìm biện pháp chữa trị quy mô lớn, tiến triển rất nhanh, đừng lo.”
 
-“Ừ,” giọng Tu Ân khựng lại một nhịp, “Lần trước cậu nói chắc còn khoảng bao lâu nữa thì về tới nơi?”
+“Ừ,” giọng Tu Ân khựng lại một nhịp, “Lần trước em nói chắc còn khoảng bao lâu nữa thì về tới nơi?”
 
 Khóe mắt đuôi mày thanh niên ánh lên vẻ mong chờ: “Mô hình số của Hồ Huỳnh đã vượt qua nhiều lượt thử nghiệm, bản thu nhỏ cũng chữa khỏi thành công cùng lúc cho ba người, hiện tại không có di chứng.
 
-Còn bản hoàn chỉnh thì dựng lên rất nhanh, nhiều nhất ba ngày nữa là hoàn công; tôi tận mắt thấy lần thí nghiệm đầu tiên thông qua là xuất phát ngay… tranh thủ thời gian chút thì mười ngày nữa sẽ tới khu Chủ tinh.”
+Còn bản hoàn chỉnh thì dựng lên rất nhanh, nhiều nhất ba ngày nữa là hoàn công; em tận mắt thấy lần thí nghiệm đầu tiên thông qua là xuất phát ngay… tranh thủ thời gian chút thì mười ngày nữa sẽ tới khu Chủ tinh.”
 
-Anh chống khuỷu tay lên mặt bàn, thân trên hơi rướn tới gần Tu Ân: “Sao thế, bảo bối, trông cậu có vẻ không mong chờ lắm nhỉ?”
+Cậu chống khuỷu tay lên mặt bàn, thân trên hơi rướn tới gần Tu Ân: “Sao thế, bảo bối, trông anh có vẻ không mong chờ lắm nhỉ?”
 
 Khóe môi sắc nét của thanh niên nhếch lên ý cười, hạt môi nho nhỏ trông rõ hơn hẳn; Tu Ân dán mắt vào điểm gồ lên tinh tế kia, bỗng dưng khô rát cổ họng, tới lúc kịp phản ứng thì chẳng biết tự bao giờ bản thân đã áp sát vào hình chiếu toàn ảnh.
 
-Để che giấu, hắn vội trầm giọng đáp: “Tôi rất mong chờ, nhưng tôi càng hy vọng cậu lấy cẩn trọng làm đầu, dọc đường chú ý an toàn, đừng mạo hiểm; chỗ tôi mọi thứ đều ổn, không cần cậu phải cố ép rút ngắn thời gian đâu.”
+Để che giấu, hắn vội trầm giọng đáp: “Anh rất mong chờ, nhưng anh càng hy vọng em lấy cẩn trọng làm đầu, dọc đường chú ý an toàn, đừng mạo hiểm; chỗ anh mọi thứ đều ổn, không cần em phải cố ép rút ngắn thời gian đâu.”
 
 Đầu ngón tay hắn ngoài tầm ống kính đang lật đi lật lại ống tin tức tố Phương Bạch Tuần để lại, chỉ còn năm ống.
 
@@ -48,21 +48,21 @@ Tu Ân giờ mới muộn màng cảm thấy nguy hiểm; khoảng thời gian q
 
 Chưa tới giây phút cuối cùng, hắn chẳng mấy muốn thẳng thắn với Phương Bạch Tuần.
 
-Hắn muốn trì hoãn điều gì đó, hắng giọng một tiếng, ra vẻ trầm ổn đáng tin: “Tin tức bạo loạn ở Chủ tinh đã đủ nhiều rồi; để tránh quân đội kiếm cớ, tôi sẽ tạo ra bước ngoặt trước khi dân chúng trở nên chai lì. Đám con cháu quý tộc kia xa hoa dâm dật, sớm đắm chìm lâng lâng trong chất gây ảo giác; bước tiếp theo tôi sẽ phanh phui bê bối của đám người này.”
+Hắn muốn trì hoãn điều gì đó, hắng giọng một tiếng, ra vẻ trầm ổn đáng tin: “Tin tức bạo loạn ở Chủ tinh đã đủ nhiều rồi; để tránh quân đội kiếm cớ, anh sẽ tạo ra bước ngoặt trước khi dân chúng trở nên chai lì. Đám con cháu quý tộc kia xa hoa dâm dật, sớm đắm chìm lâng lâng trong chất gây ảo giác; bước tiếp theo anh sẽ phanh phui bê bối của đám người này.”
 
 “Làm tốt lắm,” Phương Bạch Tuần cười tủm tỉm: “Vất vả cho bảo bối một mình làm những chuyện này.”
 
-Tu Ân cảm thấy anh dường như chẳng mấy để tâm.
+Tu Ân cảm thấy cậu dường như chẳng mấy để tâm.
 
-Hắn nhíu mày, rụt tay đang mân mê ống thủy tinh tin tức tố lại, ngồi ngay ngắn trong khung hình, quai hàm căng chặt: “Cũng nhờ người đồng hành kia của cậu, Hàng Trác. Gã cung cấp danh sách những kẻ từng dùng chất gây ảo giác, giúp tôi rút ngắn được thời gian điều tra.”
+Hắn nhíu mày, rụt tay đang mân mê ống thủy tinh tin tức tố lại, ngồi ngay ngắn trong khung hình, quai hàm căng chặt: “Cũng nhờ người đồng hành kia của em, Hàng Trác. Gã cung cấp danh sách những kẻ từng dùng chất gây ảo giác, giúp anh rút ngắn được thời gian điều tra.”
 
 Phương Bạch Tuần lặng lẽ thốt ra hai chữ đáng yêu.
 
-Rồi tiếp tục dùng giọng điệu dỗ dành mà tán dương: “Là gã phải cảm ơn cậu mới đúng; gã cung cấp chất gây ảo giác cho quý tộc vốn dĩ để có ngày hủy hoại đám người đó, cậu giúp gã đẩy nhanh tiến độ, lại khiến đám người kia thân bại danh liệt, vượt xa những gì vốn dĩ gã tự mình làm được.”
+Rồi tiếp tục dùng giọng điệu dỗ dành mà tán dương: “Là gã phải cảm ơn anh mới đúng; gã cung cấp chất gây ảo giác cho quý tộc vốn dĩ để có ngày hủy hoại đám người đó, anh giúp gã đẩy nhanh tiến độ, lại khiến đám người kia thân bại danh liệt, vượt xa những gì vốn dĩ gã tự mình làm được.”
 
 Cảm giác quái dị lại càng nồng đậm hơn.
 
-Tu Ân vội vàng kết thúc cuộc gọi; Phương Bạch Tuần đứng dậy dạo quanh tùy ý, người gặp anh dọc đường đều lấy làm lạ khi tâm trạng Tiểu chủ nhân dường như ngày càng tốt, chỉ là chẳng hiểu sao mọi người nhìn nụ cười ôn hòa ấy lại cảm thấy như lưỡi dao băng lóe sáng dưới ánh đèn lạnh, chẳng ai dám lại gần.
+Tu Ân vội vàng kết thúc cuộc gọi; Phương Bạch Tuần đứng dậy dạo quanh tùy ý, người gặp cậu dọc đường đều lấy làm lạ khi tâm trạng Tiểu chủ nhân dường như ngày càng tốt, chỉ là chẳng hiểu sao mọi người nhìn nụ cười ôn hòa ấy lại cảm thấy như lưỡi dao băng lóe sáng dưới ánh đèn lạnh, chẳng ai dám lại gần.
 
 Vừa trông thấy là sởn cả da gà, vội vàng tránh đi.
 
@@ -70,7 +70,7 @@ Phương Bạch Tuần chỉ cười không nói.
 
 Tu Ân hiện tại vẫn chưa nổ tung, miệng cứng đến mức làm được cả xà chịu lực cho Hồ Huỳnh; ngoài ánh mắt ngày càng lảng tránh và thời gian cúp máy ngày một nhanh hơn thì mọi thứ khác đều ổn.
 
-Huống hồ hễ nghĩ tới chẳng bao lâu nữa là biết rốt cuộc Tu Ân đã bày trò quỷ gì, tâm trạng anh lập tức tốt hẳn lên.
+Huống hồ hễ nghĩ tới chẳng bao lâu nữa là biết rốt cuộc Tu Ân đã bày trò quỷ gì, tâm trạng cậu lập tức tốt hẳn lên.
 
 Căn cứ Ai Tư Lam Nhân hôm nay nắng vẫn chan hòa rực rỡ, thế nhưng lúc Phương Bạch Tuần đi ngang qua, mọi người lại xoa xoa cánh tay, cảm khái sao hôm nay lạnh thế, lạnh đến dựng cả tóc gáy, sống lưng bỗng dưng lạnh toát.
 
@@ -146,7 +146,7 @@ Chưa dứt lời đã ăn trọn một cú cốc lên đỉnh đầu; Cách Lâ
 
 Phương Bạch Tuần đứng ở phía xa, không quấy rầy đám người đang hưng phấn, nội tâm bình tĩnh chưa từng thấy.
 
-Anh chỉ lặng lẽ chụp một tấm ảnh, gửi cho Tu Ân xong liền bắt đầu đếm ngược thời gian vì Tu Ân: “Nếu không có gì ngoài ý muốn, tối nay tôi sẽ xuất phát, một tuần nữa gặp.”
+Cậu chỉ lặng lẽ chụp một tấm ảnh, gửi cho Tu Ân xong liền bắt đầu đếm ngược thời gian vì Tu Ân: “Nếu không có gì ngoài ý muốn, tối nay em sẽ xuất phát, một tuần nữa gặp.”
 
 [Lời tác giả]
 

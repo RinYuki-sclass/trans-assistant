@@ -18,11 +18,11 @@ Tu Ân tựa ngoài cửa, nhướng mày nhìn Phương Bạch Tuần: “Do d�
 
 Nhưng vẫn phối hợp thay bộ đồ ra ngoài.
 
-Thực ra cũng chỉ là tùy tiện khoác thêm một chiếc áo măng tô, vạt áo măng tô dài màu đen xẻ tà tôn lên dáng người cao ráo thanh nhã, đứng đó đầy khí chất cao quý, ai ngờ được dưới vạt áo khép hờ ấy thậm chí chỉ là chiếc áo sơ mi của Tu Ân mà anh tiện tay tròng vào.
+Thực ra cũng chỉ là tùy tiện khoác thêm một chiếc áo măng tô, vạt áo măng tô dài màu đen xẻ tà tôn lên dáng người cao ráo thanh nhã, đứng đó đầy khí chất cao quý, ai ngờ được dưới vạt áo khép hờ ấy thậm chí chỉ là chiếc áo sơ mi của Tu Ân mà cậu tiện tay tròng vào.
 
-Anh liếc nhìn sắc trời tiêu điều bên ngoài, đưa tay bẻ cao cổ áo dựng lên, nửa khuôn mặt sắc bén phía dưới bị che khuất hoàn toàn.
+Cậu liếc nhìn sắc trời tiêu điều bên ngoài, đưa tay bẻ cao cổ áo dựng lên, nửa khuôn mặt sắc bén phía dưới bị che khuất hoàn toàn.
 
-Một mặt, Tu Ân hài lòng với từng cử chỉ của anh; chỉ riêng việc nghĩ tới bên trong Phương Bạch Tuần đang bọc lấy quần áo của mình đã khiến dục vọng trong hắn nhảy nhót điên cuồng vì hưng phấn, chân răng ngứa ngáy.
+Một mặt, Tu Ân hài lòng với từng cử chỉ của cậu; chỉ riêng việc nghĩ tới bên trong Phương Bạch Tuần đang bọc lấy quần áo của mình đã khiến dục vọng trong hắn nhảy nhót điên cuồng vì hưng phấn, chân răng ngứa ngáy.
 
 Điều không hài lòng nằm ở chỗ…
 
@@ -34,13 +34,13 @@ Thế nên ngay khi Phương Bạch Tuần báo mình đã chuẩn bị xong, h�
 
 Chiếc khăn quàng cổ chính là mẫu đồ đôi lần trước Phương Bạch Tuần mua để lừa hắn nhằm giảm bớt sự cảnh giác của Tu Ân.
 
-Mí mắt Phương Bạch Tuần giật nhẹ, do dự một lát mới hỏi: “Tôi nhớ chiếc khăn của cậu ban đầu đã không dùng được nữa mà.”
+Mí mắt Phương Bạch Tuần giật nhẹ, do dự một lát mới hỏi: “Tôi nhớ chiếc khăn của anh ban đầu đã không dùng được nữa mà.”
 
 Vậy mà giờ lại lành lặn như mới.
 
 Tu Ân giả ngơ coi như không nghe thấy, lực tay nặng thêm chút, siết đến mức Phương Bạch Tuần loạng choạng một bước, ngoan ngoãn ngậm miệng lại.
 
-Che kín mặt xong, Tu Ân hài lòng dắt anh xuất phát: “Đi thôi, tới thư viện đặt sách trước, sau đó chúng ta đi tham quan bảo tàng, xong xuôi rồi dạo quanh một vòng nhé?”
+Che kín mặt xong, Tu Ân hài lòng dắt cậu xuất phát: “Đi thôi, tới thư viện đặt sách trước, sau đó chúng ta đi tham quan bảo tàng, xong xuôi rồi dạo quanh một vòng nhé?”
 
 “Nhiều lịch trình vậy à?”
 
@@ -50,13 +50,13 @@ Tu Ân: “Ở cạnh tôi không thú vị bằng chơi game à?”
 
 Nhạy cảm quá mức rồi đấy…
 
-Phương Bạch Tuần thầm thở dài, giọng vẫn ỉu xìu như cũ: “Game hai người chơi. Tôi… dạo này không được có tinh thần cho lắm, không phải cố ý không muốn đi dạo cùng cậu.”
+Phương Bạch Tuần thầm thở dài, giọng vẫn ỉu xìu như cũ: “Game hai người chơi. Tôi… dạo này không được có tinh thần cho lắm, không phải cố ý không muốn đi dạo cùng anh.”
 
-Nghe được câu trả lời vừa ý, Tu Ân không còn khăng khăng bắt anh uống bổ sung thuốc hôm nay nữa.
+Nghe được câu trả lời vừa ý, Tu Ân không còn khăng khăng bắt cậu uống bổ sung thuốc hôm nay nữa.
 
 Bước ra khỏi trung tâm quân đoàn, ngay khoảnh khắc phi hành khí lao ra khỏi trung tâm chỉ huy, Phương Bạch Tuần ngỡ như cách biệt một đời.
 
-Ngay bên cạnh là ánh mắt chẳng hề che giấu của Tu Ân, hắn đang dò xét phản ứng của anh. Thấy Phương Bạch Tuần nhìn ra ngoài, hắn khẽ hỏi: “Quen thuộc không? Ban đầu cậu chỉ thiếu một bước nữa là ra ngoài được rồi.”
+Ngay bên cạnh là ánh mắt chẳng hề che giấu của Tu Ân, hắn đang dò xét phản ứng của cậu. Thấy Phương Bạch Tuần nhìn ra ngoài, hắn khẽ hỏi: “Quen thuộc không? Ban đầu cậu chỉ thiếu một bước nữa là ra ngoài được rồi.”
 
 “Là chỗ này à?” Phương Bạch Tuần lộ vẻ suy tư, hồi tưởng trong đầu một lát mới bừng tỉnh: “Xin lỗi, lối ra vào của trung tâm chỉ huy chỗ nào cũng giống hệt nhau.”
 
@@ -68,11 +68,11 @@ Hắn chỉ vào lối vào cầu hành lang vừa lướt qua, ánh mắt lóe 
 
 Con chip lập tức nóng lên. Kính râm của Phương Bạch Tuần gác trên sống mũi, đôi mắt hơi cong lên, không chắc Tu Ân có nhìn thấy được không.
 
-Nhưng anh vẫn tận tụy duy trì nụ cười ngoan ngoãn, nhếch khóe môi, giọng điệu khoan thai: “Chuyện qua lâu quá, tôi cũng chẳng nhớ nổi tâm trạng lúc đó nữa. Nhưng khoảng thời gian ấy gây cho cậu không ít phiền phức, giờ nghĩ lại thậm chí thấy hơi xa lạ, chẳng hình dung nổi đó lại là hành động do mình làm ra.”
+Nhưng cậu vẫn tận tụy duy trì nụ cười ngoan ngoãn, nhếch khóe môi, giọng điệu khoan thai: “Chuyện qua lâu quá, tôi cũng chẳng nhớ nổi tâm trạng lúc đó nữa. Nhưng khoảng thời gian ấy gây cho anh không ít phiền phức, giờ nghĩ lại thậm chí thấy hơi xa lạ, chẳng hình dung nổi đó lại là hành động do mình làm ra.”
 
-Anh giữ đúng hình tượng, nói những lời hợp lòng Tu Ân, nào ngờ trong khoảnh khắc vô tình ngẩng đầu lên, lại bắt gặp thần sắc sững sờ của Tu Ân.
+Cậu giữ đúng hình tượng, nói những lời hợp lòng Tu Ân, nào ngờ trong khoảnh khắc vô tình ngẩng đầu lên, lại bắt gặp thần sắc sững sờ của Tu Ân.
 
-Không hề có sự hài lòng của Tu Ân như anh tưởng tượng.
+Không hề có sự hài lòng của Tu Ân như cậu tưởng tượng.
 
 Phương Bạch Tuần nhìn thêm hai lượt, hỏi: “Sao thế, có chỗ nào không ổn à?”
 
@@ -80,21 +80,21 @@ Phương Bạch Tuần nhìn thêm hai lượt, hỏi: “Sao thế, có chỗ n
 
 Nghe lại giọng nói ngoan ngoãn trôi tuột qua tai của Phương Bạch Tuần, trong lòng hắn chẳng còn chút tự mãn và dục vọng chiếm hữu nào như ban đầu, cả người hệt như bị giáng một gậy tỉnh mộng.
 
-Anh nói…… thấy xa lạ.
+Cậu nói…… thấy xa lạ.
 
-Bởi đó mới là Phương Bạch Tuần thật sự, lạnh tình đến mức khiến người ta tuyệt vọng. Lúc anh muốn đi nhất định sẽ đi bằng mọi giá, bất chấp thủ đoạn, chứ không phải như hiện tại…… ngoan ngoãn ở cạnh mình, hẹn giờ chơi game, ôm mình cho đỡ đau đầu, chán tới mức nửa tháng lật xem cả trăm cuốn sách, thường xuyên rơi vào trạng thái ngẩn người vô cớ, ánh mắt vô hồn nhìn mặt trời lặn ngoài cửa sổ.
+Bởi đó mới là Phương Bạch Tuần thật sự, lạnh tình đến mức khiến người ta tuyệt vọng. Lúc cậu muốn đi nhất định sẽ đi bằng mọi giá, bất chấp thủ đoạn, chứ không phải như hiện tại…… ngoan ngoãn ở cạnh mình, hẹn giờ chơi game, ôm mình cho đỡ đau đầu, chán tới mức nửa tháng lật xem cả trăm cuốn sách, thường xuyên rơi vào trạng thái ngẩn người vô cớ, ánh mắt vô hồn nhìn mặt trời lặn ngoài cửa sổ.
 
-Trong đôi mắt đen tối tăm như một vũng nước tù, tựa hồ chỉ cần không có ai gọi anh tỉnh lại, Phương Bạch Tuần sẽ chìm luôn vào bóng tối, đánh mất sức sống tồn tại.
+Trong đôi mắt đen tối tăm như một vũng nước tù, tựa hồ chỉ cần không có ai gọi cậu tỉnh lại, Phương Bạch Tuần sẽ chìm luôn vào bóng tối, đánh mất sức sống tồn tại.
 
-Chính thứ thuốc khiến người ta mất đi lòng cảnh giác ấy đã biến anh thành một con rối biết tiếp nhận thuần hóa.
+Chính thứ thuốc khiến người ta mất đi lòng cảnh giác ấy đã biến cậu thành một con rối biết tiếp nhận thuần hóa.
 
-Vậy đây còn là anh ấy nữa sao, người từng đối đầu với Tu Ân kiên quyết không hé răng, kẻ có khát vọng sống và quyết tâm khó lòng khống chế đến mức khiến Tu Ân căm hận, rồi lại dùng cách bi tráng nhất để từ biệt hắn.
+Vậy đây còn là cậu ấy nữa sao, người từng đối đầu với Tu Ân kiên quyết không hé răng, kẻ có khát vọng sống và quyết tâm khó lòng khống chế đến mức khiến Tu Ân căm hận, rồi lại dùng cách bi tráng nhất để từ biệt hắn.
 
 “Đừng nhìn nữa!”
 
 Tu Ân đột ngột bật chế độ che chắn cửa kính, ánh sáng bầu trời trong vắt ban nãy phút chốc tối đen như mực.
 
-Hắn siết chặt lấy cánh tay Phương Bạch Tuần, không cho phép phản kháng mà xoay gương mặt đang ngơ ngác của anh lại, lặp lại lần nữa: “Đừng nhìn nữa.”
+Hắn siết chặt lấy cánh tay Phương Bạch Tuần, không cho phép phản kháng mà xoay gương mặt đang ngơ ngác của cậu lại, lặp lại lần nữa: “Đừng nhìn nữa.”
 
 Trong lòng tự răn đe bản thân: đừng nghĩ nữa.
 
@@ -104,7 +104,7 @@ Trong khoang xe chỉ còn lại ánh sáng nhân tạo yếu ớt, mấy ngọn
 
 Hơi thở bị đè nén của Tu Ân ẩn ẩn run rẩy.
 
-Một tay hắn giữ chặt cánh tay Phương Bạch Tuần, một tay nâng lấy khuôn mặt anh, dốc hết sức kiềm chế dục vọng muốn siết chặt hơn nữa.
+Một tay hắn giữ chặt cánh tay Phương Bạch Tuần, một tay nâng lấy khuôn mặt cậu, dốc hết sức kiềm chế dục vọng muốn siết chặt hơn nữa.
 
 Sau lưng lạnh lẽo trống trải, trước mặt giả dối hư ảo, hơi ấm cơ thể của Phương Bạch Tuần như có như không, mềm mại mà giả tạo, hệt như hoàng hôn hoang vu miễn cưỡng níu giữ, tựa giấc mơ đẹp sâu thẳm.
 
@@ -114,7 +114,7 @@ Ngay trước khoảnh khắc giấc mộng đẹp bừng tỉnh, một bàn tay
 
 “Được, tôi không nhìn nữa.”
 
-Nỗi bi thương tràn ra từ Tu Ân trong khoảnh khắc này khiến Phương Bạch Tuần giật mình kinh hãi, nhất thời quên mất việc che giấu ngữ khí, khẽ thở dài: “Tôi không nhìn nữa, cậu đừng buồn.”
+Nỗi bi thương tràn ra từ Tu Ân trong khoảnh khắc này khiến Phương Bạch Tuần giật mình kinh hãi, nhất thời quên mất việc che giấu ngữ khí, khẽ thở dài: “Tôi không nhìn nữa, anh đừng buồn.”
 
 -
 
@@ -130,7 +130,7 @@ Quán trưởng tỏ ra khá “tiếc rèn sắt không thành thép”, bàn l
 
 Phương Bạch Tuần giữ im lặng suốt dọc đường, không làm phiền vị quán trưởng đang tự cho mình tìm được tri âm.
 
-Chẳng qua vì Tu Ân không cho phép anh lên mạng.
+Chẳng qua vì Tu Ân không cho phép cậu lên mạng.
 
 Khu vực dị thú chiếm gần quá nửa thư viện.
 
@@ -148,7 +148,7 @@ Dùng vật chứa cổ xưa, dày nặng nhưng lại mong manh để chuyên c
 
 Ánh mắt Phương Bạch Tuần dừng lại ở mục “Nghiên cứu tính liên kết giữa tuyến thể dị thú và tin tức tố của nhân loại”.
 
-Thần sắc anh khẽ ngưng, dòng suy nghĩ thu lại, hỏi: “Tôi chưa từng biết dị thú cũng có tuyến thể.”
+Thần sắc cậu khẽ ngưng, dòng suy nghĩ thu lại, hỏi: “Tôi chưa từng biết dị thú cũng có tuyến thể.”
 
 Bao gồm cả kiếp trước ở Chủ Tinh, giới thượng lưu cao nhất cũng chưa từng có bất kỳ lời đồn nào liên quan.
 
@@ -184,7 +184,7 @@ Bất luận là thái độ hoàng thất do Các Lạc Tư mang tới, hay man
 
 Phương Bạch Tuần cụp mắt im lặng.
 
-Đó là vận may anh vô tình đụng phải.
+Đó là vận may cậu vô tình đụng phải.
 
 Nhận được lệnh của Tu Ân, đội vệ binh đi cùng phối hợp với thư viện khuân vác sổ tay, từng giá sách nguyên vẹn bị kéo đi thẳng, Phương Bạch Tuần nhìn một lát rồi thu hồi ánh mắt.
 
@@ -196,6 +196,6 @@ Tu Ân: “Sao tự dưng lại có hứng thú với nghiên cứu kén ngườ
 
 Tu Ân liếc nhìn nét chữ nguệch ngoạc thoáng qua, chợt nhíu mày nhớ ra điều gì: “Có hứng thú với nghiên cứu là được, đừng vì thế mà bắt đầu tò mò về người đứng sau, tôi sẽ ghen.” Người chết đã khuất cũng không ngoại lệ.
 
-Hắn nắm chặt tay Phương Bạch Tuần, nhanh chóng đưa anh rời khỏi thư viện: “Đi thôi, việc chính hôm nay xong xuôi, chúng ta vẫn còn rất nhiều thời gian riêng tư.”
+Hắn nắm chặt tay Phương Bạch Tuần, nhanh chóng đưa cậu rời khỏi thư viện: “Đi thôi, việc chính hôm nay xong xuôi, chúng ta vẫn còn rất nhiều thời gian riêng tư.”
 
 “Có thấy giống hẹn hò không?”

@@ -4,7 +4,7 @@ Buổi dạ tiệc sau khi kết thúc nghi lễ nhằm phô bày sự thân dâ
 
 Bóng người đan xen, ánh đèn lấp loáng; lúc vô tình trông thấy bóng dáng Hàng Trác, Phương Bạch Tuần vô cùng kinh ngạc.
 
-Đối phương ăn mặc chỉnh tề bảnh bao, xem ra chẳng hề bị liên lụy gì từ phía anh.
+Đối phương ăn mặc chỉnh tề bảnh bao, xem ra chẳng hề bị liên lụy gì từ phía cậu.
 
 Sau khi trông thấy Phương Bạch Tuần và Tu Ân, gã thoáng sững sờ trong chớp mắt, rồi treo lên nụ cười nhàn nhạt đúng mực bước tới.
 
@@ -16,11 +16,11 @@ Tu Ân lạnh nhạt xa cách, khi đứng cùng một chỗ với cậu ta tự
 
 Phương Bạch Tuần chẳng mảy may bận tâm, tiếp tục đóng tròn vai trợ lý của mình, trà trộn vào đội ngũ riêng của Tu Ân với gương mặt tầm thường hết mức.
 
-Anh làm ngơ trước ánh mắt ra hiệu kín đáo mà Hàng Trác liếc sang.
+Cậu làm ngơ trước ánh mắt ra hiệu kín đáo mà Hàng Trác liếc sang.
 
-Đám sĩ quan xung quanh anh bề ngoài tưởng như đang theo chân Tu Ân cùng tiếp đón Ca Lạc Tư, thực chất phân nửa ánh mắt đều phải thỉnh thoảng liếc canh chừng anh; hôm nay tuyệt đối không thể tự chuốc thêm rắc rối.
+Đám sĩ quan xung quanh cậu bề ngoài tưởng như đang theo chân Tu Ân cùng tiếp đón Ca Lạc Tư, thực chất phân nửa ánh mắt đều phải thỉnh thoảng liếc canh chừng cậu; hôm nay tuyệt đối không thể tự chuốc thêm rắc rối.
 
-Thế là anh ngoan ngoãn bước theo sau lưng Tu Ân, tiện tay đón lấy một ly rượu do người phục vụ đưa tới.
+Thế là cậu ngoan ngoãn bước theo sau lưng Tu Ân, tiện tay đón lấy một ly rượu do người phục vụ đưa tới.
 
 Vừa ngắm bóng lưng Tu Ân thẫn thờ, vừa chẳng buồn nhìn mà nhấp thử một ngụm; đôi mắt uể oải bỗng mở to hơn hẳn một cách vi diệu.
 
@@ -48,21 +48,21 @@ Giờ thấy trong đội ngũ tùy tùng của Tu Ân thế mà lại có ngư�
 
 “Ừm…” Đúng là chuyện Tu Ân sẽ làm.
 
-Tấm thẻ được Phương Bạch Tuần cất vào người, anh lại ngửi thử hương thơm rượu trái cây tỏa ra rồi góp ý: “Ngài ấy không thích những thứ có mùi vị nồng gắt; lần sau có thể bỏ ít quả và nụ hoa lại một chút, thêm nhiều chất trung hòa để dung hòa hương vị, có lẽ Ngài Kiểm sát sẽ thích hơn.”
+Tấm thẻ được Phương Bạch Tuần cất vào người, cậu lại ngửi thử hương thơm rượu trái cây tỏa ra rồi góp ý: “Ngài ấy không thích những thứ có mùi vị nồng gắt; lần sau có thể bỏ ít quả và nụ hoa lại một chút, thêm nhiều chất trung hòa để dung hòa hương vị, có lẽ Ngài Kiểm sát sẽ thích hơn.”
 
 “Thật… thật thế ạ, tôi ghi chép lại ngay để chuyển lời tới ngài bếp trưởng!” Cuối cùng cũng có cơ hội lấy lòng vị Ngài Kiểm sát kén chọn về mặt khẩu vị.
 
 Hai người dần tụt lại phía sau đám đông.
 
-Người phục vụ cảm kích trước lời khuyên của Phương Bạch Tuần, nhiệt tình chạy đi lấy thêm rượu mới ủ cùng bánh ngọt trong bếp mời anh nếm thử, tỏ ra rất thân thiết với vị trưởng quan ôn hòa này.
+Người phục vụ cảm kích trước lời khuyên của Phương Bạch Tuần, nhiệt tình chạy đi lấy thêm rượu mới ủ cùng bánh ngọt trong bếp mời cậu nếm thử, tỏ ra rất thân thiết với vị trưởng quan ôn hòa này.
 
-Phương Bạch Tuần cũng vui vẻ tìm được một chỗ tạm thời không cần đi theo sau Tu Ân ngẩn người, đôi bên hợp ý ngay lập tức; anh cong mắt nhớ lại khẩu vị của Tu Ân để đối phương đem về cho bếp trưởng.
+Phương Bạch Tuần cũng vui vẻ tìm được một chỗ tạm thời không cần đi theo sau Tu Ân ngẩn người, đôi bên hợp ý ngay lập tức; cậu cong mắt nhớ lại khẩu vị của Tu Ân để đối phương đem về cho bếp trưởng.
 
-Đối phương khó chiều thế nào chính là kinh nghiệm nhiều năm từ kiếp trước của anh.
+Đối phương khó chiều thế nào chính là kinh nghiệm nhiều năm từ kiếp trước của cậu.
 
-Hiện tại có người tình nguyện san sẻ, lại còn hăng hái không biết mệt, anh bất giác tách khỏi đội ngũ, cuối cùng dứt khoát tìm một chỗ ngồi xuống nghỉ ngơi.
+Hiện tại có người tình nguyện san sẻ, lại còn hăng hái không biết mệt, cậu bất giác tách khỏi đội ngũ, cuối cùng dứt khoát tìm một chỗ ngồi xuống nghỉ ngơi.
 
-Anh không hề nhận ra những ánh mắt thỉnh thoảng bay tới từ phía sau.
+Cậu không hề nhận ra những ánh mắt thỉnh thoảng bay tới từ phía sau.
 
 “Các hạ đang nhìn gì vậy?” Ca Lạc Tư men theo tầm mắt Tu Ân nhìn sang, thấy nơi cuối tầm nhìn là một thanh niên không rõ chức tước.
 
@@ -80,13 +80,13 @@ Ca Lạc Tư khẽ nhíu mày, không hiểu tại sao Tu Ân cứ liên tục n
 
 Bên này vừa dứt lời, bên kia Phương Bạch Tuần bỗng thấy sống lưng lạnh toát.
 
-Vô cùng bất thường, cứ như thể có thứ gì đó trong nháy mắt khóa chặt lấy bản thân, làm nhiệt độ xung quanh anh tụt giảm hẳn xuống.
+Vô cùng bất thường, cứ như thể có thứ gì đó trong nháy mắt khóa chặt lấy bản thân, làm nhiệt độ xung quanh cậu tụt giảm hẳn xuống.
 
-Đang lúc anh nghi hoặc, người phục vụ mở miệng hỏi: “Trưởng quan thấy vị này thế nào ạ? Có thêm bạc hà và quế, thanh mát mà không mất đi độ êm dịu.”
+Đang lúc cậu nghi hoặc, người phục vụ mở miệng hỏi: “Trưởng quan thấy vị này thế nào ạ? Có thêm bạc hà và quế, thanh mát mà không mất đi độ êm dịu.”
 
-“Vậy sao.” Anh bị ép hoàn hồn, nhấp thử thêm một ngụm nữa, cảm giác cái lạnh trên người càng nặng nề hơn.
+“Vậy sao.” Cậu bị ép hoàn hồn, nhấp thử thêm một ngụm nữa, cảm giác cái lạnh trên người càng nặng nề hơn.
 
-Anh dứt khoát đặt ly xuống không dám uống tiếp, cứ cảm thấy trong thứ rượu này ẩn chứa sát khí.
+Cậu dứt khoát đặt ly xuống không dám uống tiếp, cứ cảm thấy trong thứ rượu này ẩn chứa sát khí.
 
 “Thế ạ…” Người phục vụ thất vọng gạch bỏ món rượu mới này khỏi thực đơn.
 
@@ -166,17 +166,17 @@ Cậu ta thậm chí còn dám nói thích gì cũng làm được…
 
 “…” Phương Bạch Tuần ngơ ngác, dò xét đầy chần chừ: “Bảo bối?”
 
-Anh nhíu mày liếc nhìn cậu phục vụ đang bị dọa cho mặt cắt không còn giọt máu, đứng ngây ra tại chỗ.
+Cậu nhíu mày liếc nhìn cậu phục vụ đang bị dọa cho mặt cắt không còn giọt máu, đứng ngây ra tại chỗ.
 
-Cuối cùng anh cũng sực nhớ mình còn chưa biết tên đối phương, bèn đứng dậy chắn ngang ánh nhìn lạnh băng của Tu Ân, lén nắm lấy tay hắn để xoa dịu.
+Cuối cùng cậu cũng sực nhớ mình còn chưa biết tên đối phương, bèn đứng dậy chắn ngang ánh nhìn lạnh băng của Tu Ân, lén nắm lấy tay hắn để xoa dịu.
 
-Bản thân anh thì liếc qua bảng tên trước ngực cậu phục vụ, rồi ôn hòa nói:
+Bản thân cậu thì liếc qua bảng tên trước ngực cậu phục vụ, rồi ôn hòa nói:
 
 “Hi Nhĩ đúng không? Xin lỗi đã làm phiền cậu, Ngài Kiểm sát đột nhiên có việc, chúng tôi phải quay về xử lý công vụ, cảm ơn sự tiếp đãi của cậu.”
 
-Thấy đối phương vẫn chưa hoàn hồn, anh lặng lẽ thở dài, bổ sung thêm một câu: “Cậu làm tốt lắm, đừng lo.”
+Thấy đối phương vẫn chưa hoàn hồn, cậu lặng lẽ thở dài, bổ sung thêm một câu: “Cậu làm tốt lắm, đừng lo.”
 
-Ngay sau đó, dưới sự che chắn của một đám sĩ quan, anh một đường nắm tay Tu Ân kéo hắn tạm thời rời khỏi dạ tiệc.
+Ngay sau đó, dưới sự che chắn của một đám sĩ quan, cậu một đường nắm tay Tu Ân kéo hắn tạm thời rời khỏi dạ tiệc.
 
 Đám đông dự tiệc chỉ nhìn thấy một đoàn người vội vã rời đi, trong lòng đầy thắc mắc nhưng chẳng dám quấy rầy, đưa mắt tiễn bóng lưng u ám khác thường kia khuất dạng.
 
@@ -186,17 +186,17 @@ Phương Bạch Tuần cho lui Phi Lâm cùng đám sĩ quan đang ngập ngừn
 
 “Chẳng lẽ là tinh thần lực, hay là tin tức tố?”
 
-Suốt dọc đường anh nắm tay Tu Ân để giữ ổn định cho đối phương, giờ mới buông tay ra tìm kiếm nguyên nhân khiến Tu Ân bỗng dưng bất thường: “Là của cậu…”
+Suốt dọc đường cậu nắm tay Tu Ân để giữ ổn định cho đối phương, giờ mới buông tay ra tìm kiếm nguyên nhân khiến Tu Ân bỗng dưng bất thường: “Là của anh…”
 
 “Ư hự…” Phương Bạch Tuần khẽ rên một tiếng.
 
-Anh bị một bàn tay cứng như thép bóp chặt lấy cổ, cả người bị đẩy đập mạnh lên cánh cửa.
+Cậu bị một bàn tay cứng như thép bóp chặt lấy cổ, cả người bị đẩy đập mạnh lên cánh cửa.
 
-Đôi găng tay da đen lạnh buốt phản sáng ép sát lên da thịt khiến anh nổi một lớp da gà, nhưng chẳng thấm tháp gì so với cảm giác khó thở ập tới.
+Đôi găng tay da đen lạnh buốt phản sáng ép sát lên da thịt khiến cậu nổi một lớp da gà, nhưng chẳng thấm tháp gì so với cảm giác khó thở ập tới.
 
-Phương Bạch Tuần bị ép ngửa đầu lên, sắc môi lập tức tụ máu đỏ thẫm, anh hé miệng thở dốc khó nhọc, giữa hàng lông mày nhíu chặt nét đau đớn.
+Phương Bạch Tuần bị ép ngửa đầu lên, sắc môi lập tức tụ máu đỏ thẫm, cậu hé miệng thở dốc khó nhọc, giữa hàng lông mày nhíu chặt nét đau đớn.
 
-Một tay anh đặt lên cánh tay đang vươn tới giam cầm mình của Tu Ân, khó khăn hỏi: “Bảo bối, cậu còn tỉnh táo không? Đã xảy ra chuyện gì thế?”
+Một tay cậu đặt lên cánh tay đang vươn tới giam cầm mình của Tu Ân, khó khăn hỏi: “Bảo bối, anh còn tỉnh táo không? Đã xảy ra chuyện gì thế?”
 
 “Tôi rất tỉnh táo biết mình đang làm gì,” Tu Ân hoàn toàn chiếm trọn khoảng không gian trước người Phương Bạch Tuần, giọng nói âm trầm chậm rãi, đôi mắt ngập tràn vẻ cố chấp điên cuồng, gằn từng chữ một đe dọa lạnh băng:
 
@@ -208,15 +208,15 @@ Phương Bạch Tuần bỗng ngộ ra.
 
 Ý là chuyện bỏ trốn ban ngày sao?
 
-Anh cứ tưởng chuyện này đã cho qua! Sao Tu Ân lại phản xạ chậm tới mức giờ mới lôi ra tính sổ.
+Cậu cứ tưởng chuyện này đã cho qua! Sao Tu Ân lại phản xạ chậm tới mức giờ mới lôi ra tính sổ.
 
 Giữa lúc nội tâm sụp đổ tuyệt vọng, Phương Bạch Tuần chật vật suy nghĩ đối sách.
 
-Trong đầu anh, cách ứng phó duy nhất tìm thấy chỉ có bản 《Làm sao câu giờ tự bảo vệ mình khi cấp trên nổi giận》 do Cách Lâm Lạc Trạch gửi tới.
+Trong đầu cậu, cách ứng phó duy nhất tìm thấy chỉ có bản 《Làm sao câu giờ tự bảo vệ mình khi cấp trên nổi giận》 do Cách Lâm Lạc Trạch gửi tới.
 
 • Môi trường an toàn.
 
-Anh đảo mắt nhìn quanh một vòng, thấy phòng nghỉ cũng tạm được.
+Cậu đảo mắt nhìn quanh một vòng, thấy phòng nghỉ cũng tạm được.
 
 • Vuốt ve âu yếm.
 
@@ -228,6 +228,6 @@ Tuy không biết có tác dụng gì không, nhưng miễn cưỡng khả thi.
 
 Giữa lúc Tu Ân tỏa ra khí thế uy hiếp bức người, hơi lạnh âm u không ngừng lan tỏa, phủ kín cả căn phòng bằng áp lực khiến người ta run rẩy không dám ngẩng đầu.
 
-Phương Bạch Tuần nắm lấy cổ tay Tu Ân, đối diện thẳng với lực bóp đang siết trên cổ mình; giữa đôi mày nhíu chặt vì đau đớn, anh vẫn từng bước chật vật tiến sát lại gần Tu Ân.
+Phương Bạch Tuần nắm lấy cổ tay Tu Ân, đối diện thẳng với lực bóp đang siết trên cổ mình; giữa đôi mày nhíu chặt vì đau đớn, cậu vẫn từng bước chật vật tiến sát lại gần Tu Ân.
 
-Anh giơ tay ôm chặt lấy Tu Ân — kẻ cả người bỗng nhiên cứng đờ lại.
+Cậu giơ tay ôm chặt lấy Tu Ân — kẻ cả người bỗng nhiên cứng đờ lại.

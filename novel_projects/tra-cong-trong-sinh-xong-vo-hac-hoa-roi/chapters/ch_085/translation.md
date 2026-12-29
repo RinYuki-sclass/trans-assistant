@@ -10,7 +10,7 @@ La Thụy Nhĩ ôm mặt khóc nức nở, áy náy tột cùng.
 
 Ngẫm nghĩ một lát, Phương Bạch Tuần cũng chỉ có thể nói một câu: “Đây không phải lỗi của cô.”
 
-Anh đoán tình trạng của Lỵ Á có liên quan tới thứ thuốc kia, nhưng chưa nắm chắc mười phần nên không thể hứa hẹn điều gì.
+Cậu đoán tình trạng của Lỵ Á có liên quan tới thứ thuốc kia, nhưng chưa nắm chắc mười phần nên không thể hứa hẹn điều gì.
 
 “Phòng vô trùng đã chuẩn bị xong, Tiểu chủ nhân, ngài… hay là để chúng tôi tiến hành khai thông giúp?” Cách Lâm Lạc Trạch lo lắng khôn nguôi, đứng ngoài cửa kính nhìn cô bé đang nhắm nghiền hai mắt, “Tinh thần lực của ngài vẫn chưa hồi phục, không thể mạo hiểm tiếp xúc quá sâu với người khác, nhỡ gặp phải phản kháng thì sao?”
 
@@ -18,7 +18,7 @@ Hắn hạ thấp giọng, né tránh ánh nhìn đầy cảm giác tồn tại 
 
 Phương Bạch Tuần lại phản ứng hết sức lạnh nhạt.
 
-Anh bình tĩnh nói: “Các người không có kinh nghiệm, con bé còn chưa trải qua phân hóa, đặc trưng tinh thần lực quá nông nên các người không tìm nổi điểm kết nối đâu, để tôi làm sẽ ổn thỏa hơn.”
+Cậu bình tĩnh nói: “Các người không có kinh nghiệm, con bé còn chưa trải qua phân hóa, đặc trưng tinh thần lực quá nông nên các người không tìm nổi điểm kết nối đâu, để tôi làm sẽ ổn thỏa hơn.”
 
 “Nhưng ngài cũng không thể tự mình mạo hiểm được.”
 
@@ -26,17 +26,17 @@ Anh bình tĩnh nói: “Các người không có kinh nghiệm, con bé còn ch
 
 Mặc cho Cách Lâm Lạc Trạch khuyên can thế nào, Phương Bạch Tuần đã hạ quyết tâm, bước thẳng tới trước giường bệnh.
 
-Trạng thái tinh thần lực của anh và cơ thể Lỵ Á đều được giám sát theo thời gian thực; có Cách Lâm Lạc Trạch canh chừng, ít ra Phương Bạch Tuần không cần lo mình sẽ lạc lối hoặc mất chừng mực.
+Trạng thái tinh thần lực của cậu và cơ thể Lỵ Á đều được giám sát theo thời gian thực; có Cách Lâm Lạc Trạch canh chừng, ít ra Phương Bạch Tuần không cần lo mình sẽ lạc lối hoặc mất chừng mực.
 
-Rất nhanh, tâm thần chìm sâu vào trong thức hải, anh khẽ khàng nhắm mắt lại, ‘nhìn’ thấy bên trong cơ thể Lỵ Á tràn ngập thứ khí tức bạo ngược, hỗn độn, lạnh lẽo lại nhớp nháp.
+Rất nhanh, tâm thần chìm sâu vào trong thức hải, cậu khẽ khàng nhắm mắt lại, ‘nhìn’ thấy bên trong cơ thể Lỵ Á tràn ngập thứ khí tức bạo ngược, hỗn độn, lạnh lẽo lại nhớp nháp.
 
 Hệt như máu của dị thú ngưng tụ thành răng nanh, mùi tanh tưởi khiến người buồn nôn, gắt gao trừng mắt nhìn kẻ đột nhập là Phương Bạch Tuần, hoàn toàn chẳng còn nét ngoan ngoãn mềm mại trước kia của cô bé.
 
 Đồng thời, Phương Bạch Tuần cũng xác nhận được nguyên nhân khiến Lỵ Á rơi vào tình trạng hiện tại chính là luồng khí tức âm u trong cơ thể con bé, mà nguồn gốc của nó dĩ nhiên không thoát khỏi mối liên hệ với thứ thuốc ban đầu.
 
-Anh thử tiến lại gần luồng khí tức âm u kia, nếu tách lấy được một phần mẫu vật thì quá tốt.
+Cậu thử tiến lại gần luồng khí tức âm u kia, nếu tách lấy được một phần mẫu vật thì quá tốt.
 
-Thế là anh tiếp tục kiên trì, vươn ra sợi tinh thần lực mỏng manh như tơ tằm, từng bước áp sát luồng khí tức xa lạ ấy với sự nhẫn nại mười phần.
+Thế là cậu tiếp tục kiên trì, vươn ra sợi tinh thần lực mỏng manh như tơ tằm, từng bước áp sát luồng khí tức xa lạ ấy với sự nhẫn nại mười phần.
 
 Nhưng vừa mới chạm vào, biến cố bất ngờ xảy ra.
 
@@ -52,17 +52,17 @@ Phương Bạch Tuần phân tâm trong thoáng chốc, vô thức nhíu chặt 
 
 Nguồn gốc âm thanh…… hình như phát ra từ hướng hầm trú ẩn.
 
-Nhưng không đợi Phương Bạch Tuần kịp nắm rõ tình hình, luồng khí tức kia tựa như phát giác ra anh đang lơ đễnh, thế mà lại vô cùng có linh tính mà nhào thẳng tới, đòn tấn công cận kề ngay trước mắt, đánh thẳng vào tinh thần lực của Phương Bạch Tuần!
+Nhưng không đợi Phương Bạch Tuần kịp nắm rõ tình hình, luồng khí tức kia tựa như phát giác ra cậu đang lơ đễnh, thế mà lại vô cùng có linh tính mà nhào thẳng tới, đòn tấn công cận kề ngay trước mắt, đánh thẳng vào tinh thần lực của Phương Bạch Tuần!
 
-“Ưm…” Anh khẽ rên một tiếng, khóe môi rỉ máu, sắc mặt lập tức tái nhợt không còn giọt máu, dốc toàn bộ một nửa tinh thần lực còn lại trên người ra chống đỡ.
+“Ưm…” Cậu khẽ rên một tiếng, khóe môi rỉ máu, sắc mặt lập tức tái nhợt không còn giọt máu, dốc toàn bộ một nửa tinh thần lực còn lại trên người ra chống đỡ.
 
-Lẽ dĩ nhiên anh chẳng còn tâm trí đâu mà để ý tới bên ngoài, hoàn toàn không thấy kênh liên lạc đã bị Tu Ân gọi đến cháy máy.
+Lẽ dĩ nhiên cậu chẳng còn tâm trí đâu mà để ý tới bên ngoài, hoàn toàn không thấy kênh liên lạc đã bị Tu Ân gọi đến cháy máy.
 
 -
 
 Bên chỗ Tu Ân có thể theo dõi dấu hiệu sinh tồn của Phương Bạch Tuần theo thời gian thực.
 
-Tiếng báo động “tít tít tít” dồn dập vang lên ngay khoảnh khắc tinh thần lực của Phương Bạch Tuần bị tấn công; sắc mặt Tu Ân trầm xuống, lập tức tìm cách liên lạc với anh.
+Tiếng báo động “tít tít tít” dồn dập vang lên ngay khoảnh khắc tinh thần lực của Phương Bạch Tuần bị tấn công; sắc mặt Tu Ân trầm xuống, lập tức tìm cách liên lạc với cậu.
 
 Tu Ân siết chặt lòng bàn tay, càng lo lắng bao nhiêu, sắc mặt lại càng lạnh lẽo như băng sương bấy nhiêu, lập tức gọi Phi Lâm tới: “Chuẩn bị chiến cơ tốc độ nhanh nhất, quay lại mặt đất ngay lập tức, bằng mọi giá phải tìm thấy cậu ấy——”
 
@@ -108,11 +108,11 @@ Phi Lâm không dám chậm trễ nửa phần, đè nén nỗi kinh hãi thầm
 
 Ý thức của Phương Bạch Tuần vô cùng tỉnh táo.
 
-Ngoài lúc đầu bất ngờ bị tập kích do sơ ý, anh rất nhanh tiến vào trạng thái tập trung cao độ, thông qua bàn tay Lỵ Á, nửa xua đuổi nửa cưỡng ép mà trấn áp mạnh mẽ luồng khí tức âm u trong cơ thể cô bé, hơn nữa còn thuận lợi một cách khác thường.
+Ngoài lúc đầu bất ngờ bị tập kích do sơ ý, cậu rất nhanh tiến vào trạng thái tập trung cao độ, thông qua bàn tay Lỵ Á, nửa xua đuổi nửa cưỡng ép mà trấn áp mạnh mẽ luồng khí tức âm u trong cơ thể cô bé, hơn nữa còn thuận lợi một cách khác thường.
 
-Thuận lợi đến mức anh có thể cảm nhận rõ ràng sau khi tiến lại gần, luồng khí tức âm u thuộc về dị thú kia thế mà lại mang ý đồ thoái lui mãnh liệt, cứ như trong cơ thể anh có thứ gì khiến dị thú phải kiêng dè.
+Thuận lợi đến mức cậu có thể cảm nhận rõ ràng sau khi tiến lại gần, luồng khí tức âm u thuộc về dị thú kia thế mà lại mang ý đồ thoái lui mãnh liệt, cứ như trong cơ thể cậu có thứ gì khiến dị thú phải kiêng dè.
 
-Anh nhớ tới năng lượng tinh thể sót lại trong cơ thể do lần trước mang tinh thể dị thú con biến dị ra ngoài mà vô tình lưu lại.
+Cậu nhớ tới năng lượng tinh thể sót lại trong cơ thể do lần trước mang tinh thể dị thú con biến dị ra ngoài mà vô tình lưu lại.
 
 Nhận thức được điểm này, Phương Bạch Tuần đẩy nhanh tiến độ, rất nhanh đã mở mắt; cảm nhận được vị tanh rỉ sắt trong miệng mới phát hiện mình đã bị thương từ lúc nào không hay.
 
@@ -130,7 +130,7 @@ Trước khi bước vào phòng, để tránh bị quấy nhiễu, Phương B�
 
 Chỉ còn năm phút nữa là tới hạn chót của ngài Kiểm sát trưởng.
 
-Phương Bạch Tuần nghi hoặc nhìn xuống cổ tay, đèn báo nhạt màu trên quang não đang nhấp nháy liên hồi; anh tiện tay bấm mở, vừa đẩy cửa phòng vừa hỏi: “Nguồn gốc tiếng nổ lớn lúc trước điều tra rõ chưa? Báo cáo hiện trạng hầm trú ẩn cho tôi.”
+Phương Bạch Tuần nghi hoặc nhìn xuống cổ tay, đèn báo nhạt màu trên quang não đang nhấp nháy liên hồi; cậu tiện tay bấm mở, vừa đẩy cửa phòng vừa hỏi: “Nguồn gốc tiếng nổ lớn lúc trước điều tra rõ chưa? Báo cáo hiện trạng hầm trú ẩn cho tôi.”
 
 “Phải rồi, còn hầm trú ẩn nữa!” Cách Lâm Lạc Trạch vỗ trán một cái, mọi chuyện sao cứ dồn dập ập tới cùng lúc thế này.
 
@@ -174,14 +174,14 @@ Cách Lâm Lạc Trạch đúng là không có mắt nhìn.
 
 Tu Ân có lúc nào không dễ nói chuyện đâu cơ chứ.
 
-Anh hờ hững thu hồi ánh mắt, thấy Tu Ân vẫn chưa nhắn lại bèn gọi thẳng một cuộc gọi hình ảnh sang; Tu Ân bắt máy ngay tức khắc, ngồi trong phòng họp có vẻ đang bận rộn, rõ ràng đang mỉm cười với anh, nhưng Phương Bạch Tuần nheo mắt lại, sau lưng bất chợt dâng lên một luồng khí lạnh.
+Cậu hờ hững thu hồi ánh mắt, thấy Tu Ân vẫn chưa nhắn lại bèn gọi thẳng một cuộc gọi hình ảnh sang; Tu Ân bắt máy ngay tức khắc, ngồi trong phòng họp có vẻ đang bận rộn, rõ ràng đang mỉm cười với cậu, nhưng Phương Bạch Tuần nheo mắt lại, sau lưng bất chợt dâng lên một luồng khí lạnh.
 
 Chà……
 
-Sống lưng Phương Bạch Tuần lạnh toát, khóe môi cứng đờ trong giây lát, rồi lại cong môi cười tự nhiên như không: “Bảo bối, nếu cậu đang bận thì lần sau tôi tìm cậu——”
+Sống lưng Phương Bạch Tuần lạnh toát, khóe môi cứng đờ trong giây lát, rồi lại cong môi cười tự nhiên như không: “Bảo bối, nếu anh đang bận thì lần sau em tìm anh——”
 
 “Bị thương.”
 
-Nụ cười nguy hiểm của Tu Ân trong chớp mắt trở nên trầm lạnh, ánh mắt găm chặt vào vệt máu nơi khóe môi chưa lau sạch của Phương Bạch Tuần, hắn cười lạnh một tiếng chậm rãi nói: “Mất liên lạc ba mươi phút, lúc xuất hiện lại đã mang đầy thương tích trên người; cậu nói xem, có kẻ lúc nào cũng khiến người ta lo lắng nhưng lại định lấp liếm cho qua chuyện với tôi.”
+Nụ cười nguy hiểm của Tu Ân trong chớp mắt trở nên trầm lạnh, ánh mắt găm chặt vào vệt máu nơi khóe môi chưa lau sạch của Phương Bạch Tuần, hắn cười lạnh một tiếng chậm rãi nói: “Mất liên lạc ba mươi phút, lúc xuất hiện lại đã mang đầy thương tích trên người; em nói xem, có kẻ lúc nào cũng khiến người ta lo lắng nhưng lại định lấp liếm cho qua chuyện với anh.”
 
-Hắn áp sát màn hình, hình chiếu toàn ảnh gần như chồng khít lên Phương Bạch Tuần, bóng dáng nặng nề đè xuống: “Tôi dễ nói chuyện lắm sao?”
+Hắn áp sát màn hình, hình chiếu toàn ảnh gần như chồng khít lên Phương Bạch Tuần, bóng dáng nặng nề đè xuống: “Anh dễ nói chuyện lắm sao?”

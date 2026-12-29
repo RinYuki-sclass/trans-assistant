@@ -10,7 +10,7 @@ Hỏi ra mới biết, Tu Ân vô cùng lo lắng hỏi lại: “Cậu có đau
 
 “Không.”
 
-Phương Bạch Tuần ấn tay hắn xuống, tinh thần lực trôi chảy lặn vào cơ thể Tu Ân: “Chỉ cần cậu đừng lãng phí tinh thần lực của bản thân, việc chải chuốt bình thường sẽ không gây ảnh hưởng đến tôi.”
+Phương Bạch Tuần ấn tay hắn xuống, tinh thần lực trôi chảy lặn vào cơ thể Tu Ân: “Chỉ cần anh đừng lãng phí tinh thần lực của bản thân, việc chải chuốt bình thường sẽ không gây ảnh hưởng đến tôi.”
 
 “Ưm…”
 
@@ -22,13 +22,13 @@ Hắn rã rời cả người, mềm nhũn tựa vào lòng Phương Bạch Tu�
 
 Tu Ân mở đôi mắt mơ màng ra, nắm lấy Phương Bạch Tuần, im lặng hỏi: Đi đâu.
 
-“Về mẫu hạm, thuộc hạ của cậu đang chờ cậu, bác sĩ cũng chuẩn bị xong xuôi, giải quyết hết chuyện bên này chúng ta quay về chủ tinh chữa bệnh cho cậu.”
+“Về mẫu hạm, thuộc hạ của anh đang chờ anh, bác sĩ cũng chuẩn bị xong xuôi, giải quyết hết chuyện bên này chúng ta quay về chủ tinh chữa bệnh cho anh.”
 
 Thuộc hạ, bác sĩ, về chủ tinh…
 
 Nghe có vẻ rất đông người.
 
-Tu Ân níu chặt tay Phương Bạch Tuần không chịu buông, cũng chẳng chịu đứng dậy, giả vờ như không nghe thấy mà vùi mặt trước xương quai xanh anh, hai tay vòng qua eo Phương Bạch Tuần ôm rất chặt.
+Tu Ân níu chặt tay Phương Bạch Tuần không chịu buông, cũng chẳng chịu đứng dậy, giả vờ như không nghe thấy mà vùi mặt trước xương quai xanh cậu, hai tay vòng qua eo Phương Bạch Tuần ôm rất chặt.
 
 Mấy hôm nay hắn ăn mặc tùy ý.
 
@@ -40,7 +40,7 @@ Tu Ân im lặng một lát, thấy Phương Bạch Tuần hồi lâu chẳng l�
 
 Thấy Phương Bạch Tuần cụp mắt, gần như không biểu cảm, thần sắc giấu sâu trong bóng tối ánh đèn, ánh nhìn tối tăm khó rõ.
 
-Nhìn thoáng qua vừa xa cách lại lạnh nhạt, với bàn tay ân cần đặt bên eo hắn tựa hồ chẳng phải xuất phát từ cùng một người, lại khiến người ta có trực giác đây mới là bộ mặt thật của anh.
+Nhìn thoáng qua vừa xa cách lại lạnh nhạt, với bàn tay ân cần đặt bên eo hắn tựa hồ chẳng phải xuất phát từ cùng một người, lại khiến người ta có trực giác đây mới là bộ mặt thật của cậu.
 
 Tu Ân bỗng dưng hoảng hốt vô cớ.
 
@@ -48,9 +48,9 @@ Hai tay bám lên vai Phương Bạch Tuần, trong cơn hoảng loạn hàng mi
 
 Tại sao chứ.
 
-Tâm trí hỗn loạn của Tu Ân không xử lý nổi ánh nhìn phức tạp mà Phương Bạch Tuần rọi lên người mình, chỉ đơn thuần nhận ra hiện tại dường như anh không vui.
+Tâm trí hỗn loạn của Tu Ân không xử lý nổi ánh nhìn phức tạp mà Phương Bạch Tuần rọi lên người mình, chỉ đơn thuần nhận ra hiện tại dường như cậu không vui.
 
-Thế nên hắn vội vã muốn đứng dậy, đồng ý với anh bây giờ ra ngoài ngay, đi gặp thuộc hạ, bác sĩ và quay về chủ tinh.
+Thế nên hắn vội vã muốn đứng dậy, đồng ý với cậu bây giờ ra ngoài ngay, đi gặp thuộc hạ, bác sĩ và quay về chủ tinh.
 
 Chia sẻ mùi hương của Phương Bạch Tuần với rất nhiều người.
 
@@ -68,13 +68,13 @@ Phương Bạch Tuần càng thêm khó hiểu.
 
 Tuy nói lựa chọn phóng thích tinh thần lực là tự Tu Ân quyết định.
 
-Nhưng chẳng thể trốn tránh là việc Tu Ân ra nông nỗi này không thoát khỏi liên quan tới anh.
+Nhưng chẳng thể trốn tránh là việc Tu Ân ra nông nỗi này không thoát khỏi liên quan tới cậu.
 
-Điều gì khiến hắn trong tình trạng đầu óc chẳng còn tỉnh táo, phản ứng nguyên thủy nhất không phải nỗi sợ hãi suýt mất đi tinh thần lực và tính mạng, cũng chẳng phải sự căm hận dành cho anh.
+Điều gì khiến hắn trong tình trạng đầu óc chẳng còn tỉnh táo, phản ứng nguyên thủy nhất không phải nỗi sợ hãi suýt mất đi tinh thần lực và tính mạng, cũng chẳng phải sự căm hận dành cho cậu.
 
 Mà lại là biểu hiện như thế này?
 
-Anh dồn ánh mắt dò xét lên người Tu Ân, khí tức càng thêm khó đoán, Tu Ân cũng càng thêm hoảng loạn.
+Cậu dồn ánh mắt dò xét lên người Tu Ân, khí tức càng thêm khó đoán, Tu Ân cũng càng thêm hoảng loạn.
 
 Có phải yêu cầu của mình quá đáng lắm không?
 
@@ -82,21 +82,21 @@ Tu Ân cố nén lưu luyến, gỡ tay Phương Bạch Tuần ra, tự mình ch
 
 Nhưng nước mắt từng giọt từng giọt rơi xuống, đập vào lòng bàn tay Phương Bạch Tuần, hệt như hạt mưa nóng hổi, nặng trĩu khiến lòng bàn tay Phương Bạch Tuần khẽ run.
 
-Anh khẽ thở dài không tiếng động, đưa tay vuốt lên gò má Tu Ân lau sạch vệt nước; Tu Ân sững người xong liền nhào mạnh tới.
+Cậu khẽ thở dài không tiếng động, đưa tay vuốt lên gò má Tu Ân lau sạch vệt nước; Tu Ân sững người xong liền nhào mạnh tới.
 
-Đôi mắt nhìn chằm chằm anh không chớp, tựa vào lòng bàn tay Phương Bạch Tuần nói khẽ: “Tôi tưởng cậu không thèm để ý tới tôi nữa.”
+Đôi mắt nhìn chằm chằm cậu không chớp, tựa vào lòng bàn tay Phương Bạch Tuần nói khẽ: “Tôi tưởng cậu không thèm để ý tới tôi nữa.”
 
 Phương Bạch Tuần càng không hiểu nổi.
 
 “Tại sao?”
 
-Anh hỏi đầy mông lung, giọng rất nhẹ; đúng lúc đó Tu Ân đang khẽ hôn lòng bàn tay Phương Bạch Tuần.
+Cậu hỏi đầy mông lung, giọng rất nhẹ; đúng lúc đó Tu Ân đang khẽ hôn lòng bàn tay Phương Bạch Tuần.
 
 Giọt nước mắt kia lại bị Tu Ân hôn khô.
 
-Phương Bạch Tuần hoàn hồn, không để mình nghĩ ngợi những chuyện vô nghĩa này nữa, rút tay về đứng dậy nói: “Phải về thôi, chữa khỏi đầu óc cho cậu càng sớm càng tốt.”
+Phương Bạch Tuần hoàn hồn, không để mình nghĩ ngợi những chuyện vô nghĩa này nữa, rút tay về đứng dậy nói: “Phải về thôi, chữa khỏi đầu óc cho anh càng sớm càng tốt.”
 
-Ở cùng một Tu Ân như thế này thêm nữa, chẳng mấy chốc anh cũng sắp mụ mị theo.
+Ở cùng một Tu Ân như thế này thêm nữa, chẳng mấy chốc cậu cũng sắp mụ mị theo.
 
 “Ồ…”
 
@@ -112,7 +112,7 @@ Lũ dị thú ấy vốn xuất hiện đầy đường đột.
 
 Các sĩ quan ở lại trực chiến sớm đã nhận chỉ thị; Tạp Lạc Tư và Nghiêm Sí vẫn đang bị khống chế, một kẻ lấy lý do “bảo vệ” không thể bắt bẻ để tạm thời cách ly, một kẻ vẫn đang hôn mê, bị nắm giữ dưới sự canh chừng của mẫu hạm.
 
-Nhóm Cách Lâm Lạc Trạch cũng đều quay về cùng Phương Bạch Tuần từ lúc anh quay đầu trở lại.
+Nhóm Cách Lâm Lạc Trạch cũng đều quay về cùng Phương Bạch Tuần từ lúc cậu quay đầu trở lại.
 
 Ít ai biết Tu Ân từng đối mặt với nguy cơ sinh tử, chỉ ngỡ là chuyến hồi trình bình thường, sớm xếp hàng chỉnh tề chờ sẵn trên boong tàu; đội hình vẫn như mọi khi, cung kính đón bóng dáng cao thẳng đủ sức khiến người ta an lòng trong tâm trí họ.
 
@@ -134,7 +134,7 @@ Bước chân Tu Ân không ngừng, đi thẳng qua boong tàu.
 
 Đúng khoảnh khắc cửa khoang đóng sầm lại, hắn đột ngột dừng bước, ngoảnh mắt nhìn về phía Phương Bạch Tuần đang cách mình cả mấy bước chân, đi phía sau cùng nhóm Phi Lâm.
 
-Anh không chịu đi cùng hắn.
+Cậu không chịu đi cùng hắn.
 
 Còn đổi cả gương mặt khác!
 
@@ -148,15 +148,15 @@ Tu Ân nhíu chặt mày xoay người lại, kinh ngạc phát hiện hóa ra m
 
 Cảm giác nguy cơ trong Tu Ân bỗng chốc trào dâng.
 
-Hắn chẳng màng nổi giận nữa, sải bước đi nhanh tới bên Phương Bạch Tuần, túm chặt cẳng tay anh, hạ giọng hỏi: “Cậu còn ở bên tôi chứ?”
+Hắn chẳng màng nổi giận nữa, sải bước đi nhanh tới bên Phương Bạch Tuần, túm chặt cẳng tay cậu, hạ giọng hỏi: “Cậu còn ở bên tôi chứ?”
 
 Người xuất hiện nhiều hơn hẳn so với tưởng tượng của hắn; cảm nhận trực quan nhất của Tu Ân là mùi hương thuộc về Phương Bạch Tuần trên người mình nhạt đi nhiều, bức thiết cần được an ủi.
 
-Phương Bạch Tuần lật tay nắm lấy bàn tay Tu Ân: “Trên đường quay về tôi sẽ luôn ở bên điều trị cho cậu, nhưng cần sự phối hợp của cậu.”
+Phương Bạch Tuần lật tay nắm lấy bàn tay Tu Ân: “Trên đường quay về tôi sẽ luôn ở bên điều trị cho anh, nhưng cần sự phối hợp của anh.”
 
 Tu Ân vội gật đầu, không quên sửa lại lỗ hổng trong lời Phương Bạch Tuần: “Cậu sẽ luôn ở bên tôi.”
 
-Phương Bạch Tuần liếc hắn một cái, Tu Ân nghiêm túc quay đầu đi; ánh mắt anh khẽ động, thu hồi tầm nhìn, dắt Tu Ân bước lên một bước.
+Phương Bạch Tuần liếc hắn một cái, Tu Ân nghiêm túc quay đầu đi; ánh mắt cậu khẽ động, thu hồi tầm nhìn, dắt Tu Ân bước lên một bước.
 
 Đội ngũ y tế im lặng xoay người, dẫn đường phía trước.
 
@@ -192,7 +192,7 @@ Chẳng còn chút dáng vẻ vô hại nào như khi ở cạnh Phương Bạch
 
 Trong tầm mắt chỉ thấy Tu Ân hơi cúi đầu, trước trán rủ xuống vài sợi tóc lòa xòa.
 
-Sau khi ngước lên, Tu Ân dùng khóe mắt hơi đỏ nhìn anh: “Đau đầu.”
+Sau khi ngước lên, Tu Ân dùng khóe mắt hơi đỏ nhìn cậu: “Đau đầu.”
 
 Phương Bạch Tuần lập tức nghiêm mặt, không nhìn Phi Lâm nữa, cổ tay khẽ phẩy ra hiệu Phi Lâm có thể lui xuống, còn bản thân một tay đỡ sau eo Tu Ân, bước nhanh rời đi: “Kiểm tra vùng não trước đã, mau chóng tìm cách ổn định tinh thần lực.”
 

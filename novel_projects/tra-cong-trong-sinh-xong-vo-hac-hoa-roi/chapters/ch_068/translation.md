@@ -4,13 +4,13 @@ Phương Bạch Tuần vẫn ở trong nhà an toàn không ra được.
 
 Bầu không khí tưởng chừng đã hòa hoãn, nhưng lòng đề phòng của Tu Ân cũng tăng lên không ít, chẳng đổi lại được nửa phần lợi lộc, trái lại còn…
 
-Anh nghiêng đầu nhìn sợi xiềng xích được gia cố và con chip đang vận hành.
+Cậu nghiêng đầu nhìn sợi xiềng xích được gia cố và con chip đang vận hành.
 
-Tốt lắm, trước khi ra ngoài Tu Ân đã bật chế độ phòng hộ khoảng cách, con chip thức tỉnh; theo thiết lập, một khi anh rời khỏi phạm vi quy định bên ngoài nhà an toàn, kết cục e rằng sẽ rất thảm.
+Tốt lắm, trước khi ra ngoài Tu Ân đã bật chế độ phòng hộ khoảng cách, con chip thức tỉnh; theo thiết lập, một khi cậu rời khỏi phạm vi quy định bên ngoài nhà an toàn, kết cục e rằng sẽ rất thảm.
 
 Phương Bạch Tuần không chắc khi ra tay Tu Ân sẽ tàn bạo đến mức nào.
 
-Nhưng anh nhớ trước lúc rời đi, Tu Ân vừa nhẹ nhàng vuốt ve gò má anh, vừa dùng giọng điệu bình thản thốt ra lời nói rợn người: “Cậu phải biết rằng, nếu đã định sẵn không giữ được, cùng chết cũng chẳng phải một lựa chọn tồi; cậu đưa ra lựa chọn nào, tôi đều sẽ đi cùng cậu.”
+Nhưng cậu nhớ trước lúc rời đi, Tu Ân vừa nhẹ nhàng vuốt ve gò má cậu, vừa dùng giọng điệu bình thản thốt ra lời nói rợn người: “Cậu phải biết rằng, nếu đã định sẵn không giữ được, cùng chết cũng chẳng phải một lựa chọn tồi; cậu đưa ra lựa chọn nào, tôi đều sẽ đi cùng cậu.”
 
 Đang hồi tưởng, giọng Tu Ân bỗng vang lên: “Tôi đi mấy ngày, sẽ cố gắng về sớm.”
 
@@ -30,7 +30,7 @@ Ngưng trệ một lát sau, Phương Bạch Tuần dường như nghe thấy đ
 
 “Được, gặp tình huống gì thì ở yên trong trung tâm chỉ huy, đừng để bản thân lộ diện giữa nguy hiểm.” Phương Bạch Tuần đổi tư thế, sức nặng của sợi xích trên cổ chân khá lạc lõng.
 
-Anh đoán hiện tại có lẽ Tu Ân vẫn chưa bận.
+Cậu đoán hiện tại có lẽ Tu Ân vẫn chưa bận.
 
 Dù sao đầu dây bên kia rất yên tĩnh, chẳng giống sự thảnh thơi giữa chiến cuộc.
 
@@ -42,7 +42,7 @@ Lúc rời đi, hắn chẳng mang theo vẻ áp bức trang nghiêm kia; khí t
 
 Ôn tồn đáp: “Tôi biết rồi, cậu có thể liên lạc với tôi bất cứ lúc nào để kiểm tra.”
 
-Hắn nghe thấy Phương Bạch Tuần cười khẽ hai tiếng: “Được, chỉ cần cậu không thấy phiền, tôi sẽ gọi.”
+Hắn nghe thấy Phương Bạch Tuần cười khẽ hai tiếng: “Được, chỉ cần anh không thấy phiền, tôi sẽ gọi.”
 
 Tu Ân khẽ nhấc tay phất nhẹ ra sau, gạt tọa độ Phi Lâm mang tới đi, lặng lẽ quét mắt nhìn các sĩ quan đang ngồi trước bàn họp dài.
 
@@ -52,7 +52,7 @@ Cậu ta bắt đầu phát tọa độ cho nhiệm vụ giải cứu lần này
 
 Không truyền tới tai Phương Bạch Tuần được.
 
-Anh vô định nhìn vào khoảng không, bật cười một tiếng vì cách chung đụng kỳ quặc hiện tại: “Còn dặn dò gì nữa không? Cậu bận trước đi?”
+Cậu vô định nhìn vào khoảng không, bật cười một tiếng vì cách chung đụng kỳ quặc hiện tại: “Còn dặn dò gì nữa không? Anh bận trước đi?”
 
 Tu Ân “ừm” một tiếng.
 
@@ -82,7 +82,7 @@ Cuộc họp vẫn tiếp tục.
 
 Phương Bạch Tuần chẳng biết khi nào họ xuất phát giải cứu.
 
-Ngoài việc đếm thời gian giữ tỉnh táo, thỉnh thoảng anh lại liên lạc với Tu Ân một lần, đứt quãng nghe kể tình hình bên ngoài, biết được Tu Ân đã tiếp ứng được người của Quân đoàn 6; những nhân vật cốt cán bao gồm Nghiêm Sí và Tạp Lạc Tư sẽ được hộ tống trước về cụm chiến hạm nơi anh đang ở.
+Ngoài việc đếm thời gian giữ tỉnh táo, thỉnh thoảng cậu lại liên lạc với Tu Ân một lần, đứt quãng nghe kể tình hình bên ngoài, biết được Tu Ân đã tiếp ứng được người của Quân đoàn 6; những nhân vật cốt cán bao gồm Nghiêm Sí và Tạp Lạc Tư sẽ được hộ tống trước về cụm chiến hạm nơi cậu đang ở.
 
 Còn Tu Ân thì buộc phải ở lại chỉ huy khâu tiếp theo, ổn định cục diện.
 
@@ -148,7 +148,7 @@ Cuối cùng hắn lại bổ sung thêm một câu cho sự thất hẹn của 
 
 Thế nhưng chờ mãi chẳng thấy hồi âm.
 
-Trong lòng hắn dấy lên nghi hoặc; mấy ngày tới Quân khu 6 đến nay, giờ giấc sinh hoạt của Phương Bạch Tuần bên kia coi như khá quy củ, Tu Ân cũng vui vẻ thấy anh như vậy nên luôn phối hợp, thời gian liên lạc đều được tính toán kỹ, hiện tại không phải giờ đi ngủ của Phương Bạch Tuần.
+Trong lòng hắn dấy lên nghi hoặc; mấy ngày tới Quân khu 6 đến nay, giờ giấc sinh hoạt của Phương Bạch Tuần bên kia coi như khá quy củ, Tu Ân cũng vui vẻ thấy cậu như vậy nên luôn phối hợp, thời gian liên lạc đều được tính toán kỹ, hiện tại không phải giờ đi ngủ của Phương Bạch Tuần.
 
 “Trưởng quan, phía nam quân khu lại có dị thú tiến hóa quy mô lớn, sắp chọc thủng phòng tuyến rồi, chúng ta sắp rơi vào triều thú!”
 

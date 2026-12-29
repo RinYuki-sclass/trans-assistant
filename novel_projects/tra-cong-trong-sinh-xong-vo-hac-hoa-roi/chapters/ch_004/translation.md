@@ -72,7 +72,7 @@ Mức độ tinh thần lực mất kiểm soát thế này dù bị đè xuốn
 
 Thật sự quay về!
 
-Kỳ lạ nhưng đáng ăn mừng, hẳn là sau lưng anh đã thấy được tấm lòng khổ tâm của trưởng quan.
+Kỳ lạ nhưng đáng ăn mừng, hẳn là sau lưng cậu đã thấy được tấm lòng khổ tâm của trưởng quan.
 
 Phía bên kia, nhóm Cách Lâm Lạc Trạch “giao trả” Phương Bạch Tuần.
 
@@ -128,11 +128,11 @@ Nơi đây là hang động không rõ tên, trước sau trống trải như m�
 
 Vừa ra hang hổ lại vào ổ sói, Phương Bạch Tuần thở dài, dứt khoát nhắm mắt mượn đầu óc còn choáng váng nhớ lại chuyện vừa qua.
 
-Anh vạn lần không ngờ kết luận và cách bảo vệ anh của nhóm Cách Lâm Lạc Trạch lại là trả anh về cho Tu Ân.
+Cậu vạn lần không ngờ kết luận và cách bảo vệ cậu của nhóm Cách Lâm Lạc Trạch lại là trả cậu về cho Tu Ân.
 
-Thế là nhân lúc nhóm Cách Lâm Lạc Trạch dừng nghỉ dọc đường, anh dùng đúng cách đó trốn khỏi phi thuyền của họ.
+Thế là nhân lúc nhóm Cách Lâm Lạc Trạch dừng nghỉ dọc đường, cậu dùng đúng cách đó trốn khỏi phi thuyền của họ.
 
-Anh nhớ lại tin tức nghe được trước khi rời đi.
+Cậu nhớ lại tin tức nghe được trước khi rời đi.
 
 “Những năm qua chúng thuộc hạ luôn điều tra nguyên nhân Ai Tư Lam Nhân đột ngột diệt vong. Gần đây tra được trước khi xảy ra chuyện, thân vương từng bí mật liên lạc với thợ săn tiền thưởng vùng biên cảnh, lại qua lại nhiều lần.”
 
@@ -142,13 +142,13 @@ Quyết sách chiến tranh có thể liên quan đến hoàng thất thậm ch�
 
 “……”
 
-Kiếp trước Phương Bạch Tuần đúng là điều tra theo hướng hoàng thất và nội bộ Đế quốc. Anh vẫn luôn suy đoán Ai Tư Lam Nhân — hành tinh cuối cùng thiện chiến này — khiến Đế quốc thấy bị mạo phạm nên bị thanh trừng.
+Kiếp trước Phương Bạch Tuần đúng là điều tra theo hướng hoàng thất và nội bộ Đế quốc. Cậu vẫn luôn suy đoán Ai Tư Lam Nhân — hành tinh cuối cùng thiện chiến này — khiến Đế quốc thấy bị mạo phạm nên bị thanh trừng.
 
-Thế nên anh mới tiếp cận Tu Ân; địa vị vượt trội của hắn đủ để anh thừa cơ đi lại giữa tầng lớp cao tinh cầu chính, cuối cùng lật đổ hoàng thất.
+Thế nên cậu mới tiếp cận Tu Ân; địa vị vượt trội của hắn đủ để cậu thừa cơ đi lại giữa tầng lớp cao tinh cầu chính, cuối cùng lật đổ hoàng thất.
 
 Nhưng giờ có manh mối mới chưa từng biết ở kiếp trước, dù thế nào cũng phải đi xem thử.
 
-Cộng thêm…… anh không thể quay về chỗ Tu Ân nữa.
+Cộng thêm…… cậu không thể quay về chỗ Tu Ân nữa.
 
 Thái độ quái dị của tộc nhân đối với Tu Ân khiến Phương Bạch Tuần không có ký ức cảm thấy bài xích.
 
@@ -158,15 +158,15 @@ Hôm nay là ngày thứ hai.
 
 Vốn định trốn ở hành tinh hẻo lánh này một thời gian tránh tai mắt, nhưng giờ xem ra hơi bất tiện để thực hiện.
 
-“Chủ quan quá.” Anh mỏi mệt tựa vào tường.
+“Chủ quan quá.” Cậu mỏi mệt tựa vào tường.
 
 Mấy năm cuối kiếp trước ở bên Tu Ân quá nhàn hạ, đến cả cảnh giác cũng bị nuôi mòn đi.
 
 Quên mất hành tinh hẻo lánh dân phong thuần phác nhất, không chọc nổi.
 
-Anh đang âm thầm quan sát thì có người bước tới kiểm tra thu hoạch lần này, lúc đi ngang qua Phương Bạch Tuần liền sững lại.
+Cậu đang âm thầm quan sát thì có người bước tới kiểm tra thu hoạch lần này, lúc đi ngang qua Phương Bạch Tuần liền sững lại.
 
-Nhìn xương quai xanh buông lơi cùng dáng người xuất sắc, lại thêm gương mặt không lộ vẻ hoảng loạn của anh, gã chợt nở nụ cười đầy hứng thú.
+Nhìn xương quai xanh buông lơi cùng dáng người xuất sắc, lại thêm gương mặt không lộ vẻ hoảng loạn của cậu, gã chợt nở nụ cười đầy hứng thú.
 
 “Chuyến này thu hoạch khá đấy, Tổng đốc đại nhân đang giục hàng mới, lấy thằng này đi.”
 
@@ -180,7 +180,7 @@ Không gian chật hẹp yên lặng trong chớp mắt, kế đó bùng lên ti
 
 Cánh tay gã bị Phương Bạch Tuần dùng một tay bẻ gãy, nửa cánh tay mềm nhũn rũ xuống bên người, gã ôm tay giãy giụa lùi lại.
 
-Nhưng Phương Bạch Tuần chán ghét tột độ, ra tay tàn nhẫn mà ghê tởm thu tay thật nhanh. Khi gã quay người định chạy, anh tung một cú đá vào khoeo chân gã, từ trên cao lạnh lùng nhìn xuống: “Dẫn tôi đi gặp Tổng đốc.”
+Nhưng Phương Bạch Tuần chán ghét tột độ, ra tay tàn nhẫn mà ghê tởm thu tay thật nhanh. Khi gã quay người định chạy, cậu tung một cú đá vào khoeo chân gã, từ trên cao lạnh lùng nhìn xuống: “Dẫn tôi đi gặp Tổng đốc.”
 
 Gã nhìn Phương Bạch Tuần như nghe chuyện hoang đường lại đầy âm hiểm, bắt gặp khuôn mặt vô cảm ấy bỗng nín bặt tiếng rên rỉ.
 
@@ -188,13 +188,13 @@ Gã cười lạnh một tiếng, ánh mắt càng dâm tà: “Đã cầu xin �
 
 “Tổng đốc đại nhân thích nhất kiểu dạy dỗ những Alpha coi trời bằng vung.” Nói xong gã nén mồ hôi lạnh lùi lại, đứng sau mấy tên tay sai diễu võ giương oai.
 
-Vừa dè chừng vừa nhục nhã nhìn gương mặt bình thản tới mức ngạo mạn của Phương Bạch Tuần, thấy anh mặt không đổi sắc phối hợp nhận hai mũi tiêm, vẻ mặt gã lại càng vặn vẹo.
+Vừa dè chừng vừa nhục nhã nhìn gương mặt bình thản tới mức ngạo mạn của Phương Bạch Tuần, thấy cậu mặt không đổi sắc phối hợp nhận hai mũi tiêm, vẻ mặt gã lại càng vặn vẹo.
 
 Trước khi xác nhận Phương Bạch Tuần đã trúng thuốc, gã không dám bước tới gần.
 
 Sau khi thuốc tiêm vào cơ thể, Phương Bạch Tuần thuận thế phân biệt cường độ dược tính, cụp mắt âm thầm ước tính thời gian.
 
-Anh không phải bốc đồng ra tay.
+Cậu không phải bốc đồng ra tay.
 
 Mà vì nhìn thấy cổ áo quân phục lộ ra dưới áo khoác gã kia. Lúc động thủ, cơ thể xoay chuyển đã thuận tiện nhìn huy hiệu cổ áo xác nhận vị trí hiện tại, nhanh chóng liên kết với chữ Tổng đốc trong miệng gã để suy ra mình rơi vào tay ai.
 
@@ -210,12 +210,12 @@ Hắn ta thích đùa giỡn các Alpha trẻ tuổi khỏe mạnh.
 
 Phương Bạch Tuần nhìn hai mũi thuốc tiêm vào người mình, liều lượng này đủ quật ngã một con dị thú nơi biên cảnh, bèn phối hợp để ý thức chìm dần vào hôn mê.
 
-Gã kia chờ đến lúc Phương Bạch Tuần ngất lịm mới dám cố gượng bước tới, nâng cằm anh tiếc nuối ngắm nhìn gương mặt này.
+Gã kia chờ đến lúc Phương Bạch Tuần ngất lịm mới dám cố gượng bước tới, nâng cằm cậu tiếc nuối ngắm nhìn gương mặt này.
 
 Tiếc thật, hôm nay vừa khéo Tổng đốc thúc giục, nếu không chính gã cũng chấm trúng người này với mái tóc đen mắt đen thuần khiết hiếm thấy, cùng thân hình thon dài rắn rỏi mang rõ đặc trưng Alpha.
 
 “Người mang huyết mạch thế này giờ chẳng còn mấy, Tổng đốc đại nhân chắc chắn sẽ thích.”
 
-Gã lưu luyến mà dương dương tự đắc, ánh mắt quét qua cơ bắp đẹp đẽ dưới lớp sơ mi mỏng của Phương Bạch Tuần, đặc biệt hài lòng trước cảnh anh gục đầu mặc người xẻ thịt:
+Gã lưu luyến mà dương dương tự đắc, ánh mắt quét qua cơ bắp đẹp đẽ dưới lớp sơ mi mỏng của Phương Bạch Tuần, đặc biệt hài lòng trước cảnh cậu gục đầu mặc người xẻ thịt:
 
 “Đem đi, dâng cho Tổng đốc nếm thử. Hy vọng lần sau gặp lại vẫn giữ được chút kiêu ngạo.”

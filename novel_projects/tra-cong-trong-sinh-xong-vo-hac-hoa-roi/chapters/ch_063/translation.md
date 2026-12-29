@@ -46,15 +46,15 @@ Căn phòng tĩnh lặng đến cực độ, ngay cả tiếng thở cũng trở
 
 Lửa núi gầm rít, tuyết đổ cuối trời, trên mặt đất bỏng rát băng và tuyết hòa vào nhau, nơi ranh giới giao tranh rít lên ken két trong cuộc đối đầu không tiếng động.
 
-Anh khó chịu vùng vẫy, cảm giác đau trên cánh tay lại càng lúc càng nhạt dần; ánh mắt nóng rực xuyên qua Tu Ân, nhìn thấy ống thuốc tiêm trống không.
+Cậu khó chịu vùng vẫy, cảm giác đau trên cánh tay lại càng lúc càng nhạt dần; ánh mắt nóng rực xuyên qua Tu Ân, nhìn thấy ống thuốc tiêm trống không.
 
-Phương Bạch Tuần thở hổn hển nhìn Tu Ân, giọng điệu mỉa mai: “Cậu hạ thuốc tôi, cậu lại sa sút đến mức phải dùng cách này để tự lừa dối bản thân sao.”
+Phương Bạch Tuần thở hổn hển nhìn Tu Ân, giọng điệu mỉa mai: “Anh hạ thuốc tôi, anh lại sa sút đến mức phải dùng cách này để tự lừa dối bản thân sao.”
 
-Anh lấy lại hơi thở, ý thức mơ màng; một nửa do mất máu khiến thân nhiệt tụt giảm, một nửa do dược lực kéo đầu óc chìm vào hỗn độn, thế nhưng nhiệt độ ngoài da lại đang tăng vọt, anh cảm thấy ngọn núi lửa sắp sửa bùng cháy ngùn ngụt.
+Cậu lấy lại hơi thở, ý thức mơ màng; một nửa do mất máu khiến thân nhiệt tụt giảm, một nửa do dược lực kéo đầu óc chìm vào hỗn độn, thế nhưng nhiệt độ ngoài da lại đang tăng vọt, cậu cảm thấy ngọn núi lửa sắp sửa bùng cháy ngùn ngụt.
 
-Tu Ân ra tay tàn nhẫn, nút thắt chết buộc trong cơn nóng nảy e rằng đến chính hắn cũng chẳng gỡ nổi; giữa lúc Phương Bạch Tuần giãy giụa, tiếng xào xạc bên tai càng thêm nặng nề, lớp tuyết vô hình vùi lấp lấy anh, sắp sửa tan chảy trong dòng chảy ngầm nóng lạnh đan xen.
+Tu Ân ra tay tàn nhẫn, nút thắt chết buộc trong cơn nóng nảy e rằng đến chính hắn cũng chẳng gỡ nổi; giữa lúc Phương Bạch Tuần giãy giụa, tiếng xào xạc bên tai càng thêm nặng nề, lớp tuyết vô hình vùi lấp lấy cậu, sắp sửa tan chảy trong dòng chảy ngầm nóng lạnh đan xen.
 
-Sau mấy nhịp thở nặng nề đầy bức bối, anh bất ngờ cắn mạnh vào bàn tay Tu Ân đang định bịt miệng mình, ngoảnh mặt đi chán ghét nói: “Cậu như thế này thật khiến người ta buồn nôn!”
+Sau mấy nhịp thở nặng nề đầy bức bối, cậu bất ngờ cắn mạnh vào bàn tay Tu Ân đang định bịt miệng mình, ngoảnh mặt đi chán ghét nói: “Anh như thế này thật khiến người ta buồn nôn!”
 
 Đầy khoang miệng toàn mùi máu tanh.
 
@@ -62,35 +62,35 @@ Tu Ân không kịp đề phòng bị cắn trúng một phát thật đau, hít
 
 Lúc động thủ lại, hắn càng không chút kiêng dè.
 
-Hắn bóp lấy cằm Phương Bạch Tuần, hổ khẩu trượt xuống càng lúc càng siết chặt, ánh mắt lạnh băng nhìn anh vì ngạt thở mà phải hé miệng hớp từng ngụm khí nhọc nhằn, khóe môi nhếch lên cười lạnh: “Buồn nôn à, tiếc là không tới lượt cậu chọn; cậu chẳng thèm để tâm cảm nhận của tôi, việc gì tôi phải quan tâm cậu có buồn nôn hay không.”
+Hắn bóp lấy cằm Phương Bạch Tuần, hổ khẩu trượt xuống càng lúc càng siết chặt, ánh mắt lạnh băng nhìn cậu vì ngạt thở mà phải hé miệng hớp từng ngụm khí nhọc nhằn, khóe môi nhếch lên cười lạnh: “Buồn nôn à, tiếc là không tới lượt cậu chọn; cậu chẳng thèm để tâm cảm nhận của tôi, việc gì tôi phải quan tâm cậu có buồn nôn hay không.”
 
 Ánh nhìn của Tu Ân vừa xâm chiếm vừa tê dại vô tình, dửng dưng nhìn Phương Bạch Tuần đang nhíu mày đau đớn, hé miệng tìm kiếm dưỡng khí, hắn cúi xuống hôn lên: “Tôi ngược lại với cậu, tôi thấy như bây giờ tuyệt lắm.”
 
-Cùng lúc với nụ hôn hung bạo nóng rực phủ lên hơi thở của Phương Bạch Tuần là luồng dưỡng khí đột ngột tràn vào; Tu Ân hơi nới lỏng tay, hài lòng dùng đầu ngón tay vuốt ve mang tai và vùng cổ anh.
+Cùng lúc với nụ hôn hung bạo nóng rực phủ lên hơi thở của Phương Bạch Tuần là luồng dưỡng khí đột ngột tràn vào; Tu Ân hơi nới lỏng tay, hài lòng dùng đầu ngón tay vuốt ve mang tai và vùng cổ cậu.
 
-Mặc kệ Phương Bạch Tuần ho sặc sụa, chẳng cần cạy mở môi lưỡi cũng dễ dàng tiến thẳng vào trong; những động tác chống cự xen lẫn trong cơn ho của anh trông hệt như nửa đẩy nửa đưa, trái lại càng khiến Tu Ân thêm phần hưng phấn.
+Mặc kệ Phương Bạch Tuần ho sặc sụa, chẳng cần cạy mở môi lưỡi cũng dễ dàng tiến thẳng vào trong; những động tác chống cự xen lẫn trong cơn ho của cậu trông hệt như nửa đẩy nửa đưa, trái lại càng khiến Tu Ân thêm phần hưng phấn.
 
-Phương Bạch Tuần cắn tay hắn, thế là hắn trả thù lại trên đôi môi anh, thu lấy từng tia vị tanh ngọt giữa cánh môi mềm mại, tựa con dã thú bị đánh thức bản tính tham ăn, cắn xé đôi môi đang áp sát thân mật vào nhau.
+Phương Bạch Tuần cắn tay hắn, thế là hắn trả thù lại trên đôi môi cậu, thu lấy từng tia vị tanh ngọt giữa cánh môi mềm mại, tựa con dã thú bị đánh thức bản tính tham ăn, cắn xé đôi môi đang áp sát thân mật vào nhau.
 
-Tiếng thở dốc hết đợt này đến đợt khác tràn ra, lòng bàn tay Tu Ân đã lần mò bên eo anh, vừa định tiến sâu hơn liền bị Phương Bạch Tuần đột ngột co gối thúc trúng đầu gối.
+Tiếng thở dốc hết đợt này đến đợt khác tràn ra, lòng bàn tay Tu Ân đã lần mò bên eo cậu, vừa định tiến sâu hơn liền bị Phương Bạch Tuần đột ngột co gối thúc trúng đầu gối.
 
-Hắn rên khẽ một tiếng, cuối cùng chịu ngẩng đầu lên, trong mắt ngập tràn vẻ xâm lược nguy hiểm, cúi nhìn đôi chân chẳng chịu an phận của anh.
+Hắn rên khẽ một tiếng, cuối cùng chịu ngẩng đầu lên, trong mắt ngập tràn vẻ xâm lược nguy hiểm, cúi nhìn đôi chân chẳng chịu an phận của cậu.
 
 Tu Ân cười lạnh một tiếng, quay mắt nhìn thẳng Phương Bạch Tuần mà đe dọa trắng trợn: “Cậu nên thấy may mắn vì tôi không thích người tàn tật.”
 
-Nói xong liền đứng dậy ngồi vắt ngang lên người anh, gốc bàn tay ấn mạnh vào xương quai xanh của Phương Bạch Tuần, khống chế khiến nửa thân trên của anh không cách nào vùng thoát, giơ tay giật phăng chiếc áo sơ mi vốn đã xộc xệch của mình xuống.
+Nói xong liền đứng dậy ngồi vắt ngang lên người cậu, gốc bàn tay ấn mạnh vào xương quai xanh của Phương Bạch Tuần, khống chế khiến nửa thân trên của cậu không cách nào vùng thoát, giơ tay giật phăng chiếc áo sơ mi vốn đã xộc xệch của mình xuống.
 
 Ngọn núi lửa bị phủ hết lớp tuyết này đến lớp tuyết khác, nguồn nhiệt trong cơ thể tuôn ra ngoài; mỗi khi áp sát hơi mát lạnh đầy mê hoặc từ Tu Ân, dòng nham thạch nóng bỏng tích tụ nơi sâu thẳm cơ thể lập tức bốc hơi thành làn khói, đổi lấy chút xoa dịu mỏng manh.
 
-Nhưng càng áp sát lại càng không thể tách rời, anh cần ngày càng nhiều tuyết lạnh để dập tắt ngọn núi lửa ấy; hơi thở từ nặng nề dần nhuốm sắc trầm đục khó nói thành lời, tựa dòng nước quánh đặc, uyển chuyển hành hạ người ta.
+Nhưng càng áp sát lại càng không thể tách rời, cậu cần ngày càng nhiều tuyết lạnh để dập tắt ngọn núi lửa ấy; hơi thở từ nặng nề dần nhuốm sắc trầm đục khó nói thành lời, tựa dòng nước quánh đặc, uyển chuyển hành hạ người ta.
 
 Tuyết rơi lắng xuống, nguồn nhiệt trong cơ thể không còn nữa, trên người chỉ sót lại cái lạnh vô tận, toàn thân rịn ra một lớp mồ hôi lạnh.
 
-Phương Bạch Tuần mơ màng trông thấy một khung cửa sổ; ngoảnh đầu lại, anh phát hiện cơ thể nặng nề bỗng nhẹ bẫng, bản thân đang đứng bên cửa sổ, men theo vệt sáng dịu nhẹ trải dài, thấy Tu Ân ngồi trên thảm, nửa tựa vào ghế sofa, yên tĩnh đọc một cuốn sách tối nghĩa khó hiểu.
+Phương Bạch Tuần mơ màng trông thấy một khung cửa sổ; ngoảnh đầu lại, cậu phát hiện cơ thể nặng nề bỗng nhẹ bẫng, bản thân đang đứng bên cửa sổ, men theo vệt sáng dịu nhẹ trải dài, thấy Tu Ân ngồi trên thảm, nửa tựa vào ghế sofa, yên tĩnh đọc một cuốn sách tối nghĩa khó hiểu.
 
 Chủ tinh bốn mùa quanh năm đều dễ chịu.
 
-Anh đưa tay đẩy mở nửa cánh cửa sổ, hơi thở khô ráo của lá cây ngoài sân bay vào trong; Tu Ân chẳng buồn ngẩng đầu đã cằn nhằn: “Đóng cửa vào.”
+Cậu đưa tay đẩy mở nửa cánh cửa sổ, hơi thở khô ráo của lá cây ngoài sân bay vào trong; Tu Ân chẳng buồn ngẩng đầu đã cằn nhằn: “Đóng cửa vào.”
 
 Hắn không thích mùi khô héo, luôn cảm thấy thứ mùi này chỉ giây sau sẽ biến thành mùi mục nát ẩm ướt.
 
@@ -100,7 +100,7 @@ Thế là hắn rốt cuộc rời mắt khỏi trang sách, ngước lên trác
 
 Phương Bạch Tuần cúi người rút cuốn sách trên tay hắn ra, chẳng thèm nhìn lấy một cái mà vung tay ném thẳng vào đống thú bông gấu nhỏ phía sau, nhấc chân tách hai chân Tu Ân ra, bàn chân không dùng sức mà chỉ giẫm nhẹ lên chân hắn đầy ám chỉ.
 
-Anh cúi xuống nhưng vẫn giữ tư thế bề trên, giữ cằm Tu Ân hôn sâu: “Cậu định dùng việc đọc sách để giết thời gian kỳ nghỉ đấy à? Còn tôi thì sao.”
+Cậu cúi xuống nhưng vẫn giữ tư thế bề trên, giữ cằm Tu Ân hôn sâu: “Anh định dùng việc đọc sách để giết thời gian kỳ nghỉ đấy à? Còn tôi thì sao.”
 
 “Cậu á?” Tu Ân thở hắt một hơi, sắc môi ướt át diễm lệ, mấy ngón tay túm vạt áo Phương Bạch Tuần siết chặt, nhưng vẫn cứng miệng nói: “Ai bảo chỉ là kỳ nghỉ bình thường, không cần bày vẽ rườm rà chứ.”
 
@@ -108,29 +108,29 @@ Vào mùa lá rụng, Đế quốc có kỳ nghỉ lễ sinh thần Hoàng thấ
 
 Lại nhớ tới lý do khiến Tu Ân giận dỗi…
 
-Anh bật cười: “Tôi chưa từng nói câu nào kiểu không cần bày vẽ rườm rà cả, đừng bóp méo lời tôi.
+Cậu bật cười: “Tôi chưa từng nói câu nào kiểu không cần bày vẽ rườm rà cả, đừng bóp méo lời tôi.
 
-Tới đón cậu tan làm muộn hai phút là vì xếp hàng mua chiếc bánh kem nhỏ cậu thích;
+Tới đón anh tan làm muộn hai phút là vì xếp hàng mua chiếc bánh kem nhỏ anh thích;
 
 Không mua được chiếc bánh tươi mới nhất là vì chưa đặt lịch trước;
 
-Không đặt lịch trước mà phải xếp hàng mua là vì tối qua cậu giận dỗi, giấu tôi hủy mất đơn đặt;
+Không đặt lịch trước mà phải xếp hàng mua là vì tối qua anh giận dỗi, giấu tôi hủy mất đơn đặt;
 
-Còn tôi không kịp xác nhận lại đơn đặt lần hai là vì lúc đi ngủ cậu bắt tôi nhất định phải ôm lấy cậu, khiến tôi không thể phân tâm, chỉ muốn hôn cậu chứ chẳng nhớ nổi chuyện đặt bánh nữa.”
+Còn tôi không kịp xác nhận lại đơn đặt lần hai là vì lúc đi ngủ anh bắt tôi nhất định phải ôm lấy anh, khiến tôi không thể phân tâm, chỉ muốn hôn anh chứ chẳng nhớ nổi chuyện đặt bánh nữa.”
 
-Phương Bạch Tuần nâng cằm Tu Ân lên, rủ mắt chậm rãi nói: “Nếu thế này mà gọi là qua loa, không bày vẽ… bảo bối à, vậy tôi nghĩ chỉ có thể trách cậu thôi.”
+Phương Bạch Tuần nâng cằm Tu Ân lên, rủ mắt chậm rãi nói: “Nếu thế này mà gọi là qua loa, không bày vẽ… bảo bối à, vậy tôi nghĩ chỉ có thể trách anh thôi.”
 
 Tu Ân lập tức quẳng cả tràng dài phía trước ra sau đầu, chỉ nhớ mỗi câu trách móc cuối cùng; hắn trợn to hai mắt kéo vạt áo Phương Bạch Tuần, không chịu nhận cái nồi oan ức này: “Sao lại tính là lỗi của tôi được?”
 
-“Sao lại không tính,” Phương Bạch Tuần thong thả đáp: “Nguyên nhân cậu giận dỗi là vì tôi không nghe lời cầu xin của cậu mà làm quá tay, hại cậu khóc nấc lên, lúc bôi thuốc cũng thấy khó chịu… ồ, còn cắn rách cả mắt cá chân cậu nữa.”
+“Sao lại không tính,” Phương Bạch Tuần thong thả đáp: “Nguyên nhân anh giận dỗi là vì tôi không nghe lời cầu xin của anh mà làm quá tay, hại anh khóc nấc lên, lúc bôi thuốc cũng thấy khó chịu… ồ, còn cắn rách cả mắt cá chân anh nữa.”
 
 Vẻ buộc tội của Tu Ân càng đậm hơn: “Nói tới nói lui vẫn là tại cậu!”
 
-“Không, tại cậu.”
+“Không, tại anh.”
 
-Anh giữ cằm Tu Ân vuốt ve, cúi xuống hôn mổ nhẹ nhàng, đầu ngón tay khều vạt áo bên hông hắn luồn vào dò xét, giọng hờ hững nói:
+Cậu giữ cằm Tu Ân vuốt ve, cúi xuống hôn mổ nhẹ nhàng, đầu ngón tay khều vạt áo bên hông hắn luồn vào dò xét, giọng hờ hững nói:
 
-“Tại cậu quá mức mê người, tôi muốn thơm cậu, lại muốn hôn cậu, còn muốn ăn sạch cậu. Vừa muốn nghe cậu khóc, vừa muốn nhìn lại cảnh cậu ôm chân để tôi hôn lên bắp chân cậu; có khi tôi vẫn chẳng nhịn được mà cắn mắt cá chân cậu nữa đấy, sao lại không tại cậu cho được?”
+“Tại anh quá mức mê người, tôi muốn thơm anh, lại muốn hôn anh, còn muốn ăn sạch anh. Vừa muốn nghe anh khóc, vừa muốn nhìn lại cảnh anh ôm chân để tôi hôn lên bắp chân anh; có khi tôi vẫn chẳng nhịn được mà cắn mắt cá chân anh nữa đấy, sao lại không tại anh cho được?”
 
 Lúc Phương Bạch Tuần nói chuyện âm cuối khẽ nhướng lên, chất giọng thanh nhuận khi nhuốm đầy tình ý dịu dàng nghe vừa lười biếng cợt nhả lại vừa mê hoặc lòng người lạ thường.
 
@@ -144,7 +144,7 @@ Hai người ôm hôn, bước chân quấn quýt, quần áo trút rơi đầy 
 
 Giữa lúc triền miên, Phương Bạch Tuần ấn Tu Ân vào bên cửa sổ.
 
-Đôi môi cùng giọng nói khàn đặc nhuốm màu dục vọng lướt qua mang tai Tu Ân, anh ngậm lấy phần thịt mềm sau tai hắn day cọ, thanh âm rung động sâu trong màng nhĩ hắn: “Tự đóng đi, nhỏ tiếng thôi kẻo khóc thành tiếng đấy, nếu không robot quản gia sẽ bị đánh thức.”
+Đôi môi cùng giọng nói khàn đặc nhuốm màu dục vọng lướt qua mang tai Tu Ân, cậu ngậm lấy phần thịt mềm sau tai hắn day cọ, thanh âm rung động sâu trong màng nhĩ hắn: “Tự đóng đi, nhỏ tiếng thôi kẻo khóc thành tiếng đấy, nếu không robot quản gia sẽ bị đánh thức.”
 
 “Ưm ừm…”
 
@@ -154,7 +154,7 @@ Tu Ân giơ tay giãy giụa muốn đóng nửa cánh cửa sổ trước mặt
 
 Cánh tay định đóng cửa sổ kia bủn rủn mất lực, chuyển sang chống lên bậu cửa sổ, run rẩy theo từng nhịp động tác của Phương Bạch Tuần.
 
-“Ngoan lắm,” Phương Bạch Tuần lại khẽ cười trầm thấp: “Không nhịn nổi cũng chẳng sao, tôi thích cậu như thế này.”
+“Ngoan lắm,” Phương Bạch Tuần lại khẽ cười trầm thấp: “Không nhịn nổi cũng chẳng sao, tôi thích anh như thế này.”
 
 Tu Ân tức tối nấc nghẹn mấy tiếng: “Đồ khốn…”
 

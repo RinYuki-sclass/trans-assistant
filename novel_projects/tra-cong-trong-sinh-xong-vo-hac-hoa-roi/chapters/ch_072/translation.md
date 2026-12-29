@@ -28,7 +28,7 @@ Nội dung rất gọn ghẽ, chẳng qua chỉ ghi chép một số lịch trì
 
 Nhìn thấy đoạn này, vẻ mặt lạnh nhạt của Phương Bạch Tuần chợt khựng lại.
 
-Anh chưa từng biết Tu Ân còn ghi chép lại những câu nói vu vơ của mình.
+Cậu chưa từng biết Tu Ân còn ghi chép lại những câu nói vu vơ của mình.
 
 Đôi khi có lẽ chỉ là một câu than phiền hoặc trêu chọc buột miệng nói ra, Tu Ân sẽ nghiêm túc ghi lại, thậm chí thật sự cân nhắc những điều như “Phương Bạch Tuần ăn ít hơn hôm qua một nửa cháo cá, cho bếp trưởng thêm cơ hội một bữa cơm nữa.” Hàng loạt quy điều vô lý hết sức được liệt kê kín đặc.
 
@@ -36,13 +36,13 @@ Chiếm quá nửa thời gian ngoài công vụ mỗi ngày của hắn… khô
 
 Trong từng kẽ hở thời gian, đều mang dấu vết của Phương Bạch Tuần.
 
-Anh nhất thời cứng họng, thoát khỏi phần ghi chú tiếp tục lục tìm, cuối cùng phát hiện không gian mã hóa; điểm này Phi Lâm chưa từng nhắc tới.
+Cậu nhất thời cứng họng, thoát khỏi phần ghi chú tiếp tục lục tìm, cuối cùng phát hiện không gian mã hóa; điểm này Phi Lâm chưa từng nhắc tới.
 
 Phương Bạch Tuần cúi đầu nhìn sườn mặt yên tĩnh của Tu Ân, do dự giây lát, không chần chừ nữa mà nhập vào một dãy số.
 
 Là mốc thời gian lần đầu tiên họ gặp nhau ở kiếp này mà trước kia Tu Ân từng tiết lộ.
 
-“Đơn giản thế này, mật khẩu đặt như không.” Anh khẽ chấm lên môi dưới thiếu huyết sắc của Tu Ân: “Chút lòng phòng bị cũng không có sao?”
+“Đơn giản thế này, mật khẩu đặt như không.” Cậu khẽ chấm lên môi dưới thiếu huyết sắc của Tu Ân: “Chút lòng phòng bị cũng không có sao?”
 
 Ngửi thấy mùi hương yêu thích.
 
@@ -58,9 +58,9 @@ Khác hẳn về bản chất so với những tập tin có mã hiệu rõ ràn
 
 Tim Phương Bạch Tuần đập hụt một nhịp.
 
-Gần như theo bản năng, anh gắn liền tập tin chẳng nhìn ra thông tin này với tinh thần lực của Tu Ân; nhíu mày bấm mở ra, anh bị những số liệu chi tiết mà tuyệt vọng, lạnh lẽo bên trong làm cho chấn động hồi lâu chưa hoàn hồn.
+Gần như theo bản năng, cậu gắn liền tập tin chẳng nhìn ra thông tin này với tinh thần lực của Tu Ân; nhíu mày bấm mở ra, cậu bị những số liệu chi tiết mà tuyệt vọng, lạnh lẽo bên trong làm cho chấn động hồi lâu chưa hoàn hồn.
 
-Trước kia Tu Ân từng lừa gạt anh một lần.
+Trước kia Tu Ân từng lừa gạt cậu một lần.
 
 Bảo rằng sự bất thường của tin tức tố là bẩm sinh, Phương Bạch Tuần vốn chẳng tin.
 
@@ -68,11 +68,11 @@ Và giờ đây, chứng cứ đầy mắt càng phơi bày hoàn toàn lời n�
 
 Sự bất thường rõ ràng bắt đầu từ đúng dãy số Phương Bạch Tuần vừa nhập vào.
 
-Trước khi Tu Ân gặp anh, tinh thần lực của hắn rành rành luôn rất ổn định.
+Trước khi Tu Ân gặp cậu, tinh thần lực của hắn rành rành luôn rất ổn định.
 
-Khác với kiếp trước, ngoại trừ lần Phương Bạch Tuần mất trí nhớ kia, lần đầu tiên họ gặp nhau ở kiếp trước là sau khi Phương Bạch Tuần đã một thân một mình đứng vững gót chân ở chủ tinh, lúc đó mới vô tình chạm mặt Tu Ân nhận ra anh, cùng nhau đi tới biên cảnh, về sau thuận theo tự nhiên ở bên nhau.
+Khác với kiếp trước, ngoại trừ lần Phương Bạch Tuần mất trí nhớ kia, lần đầu tiên họ gặp nhau ở kiếp trước là sau khi Phương Bạch Tuần đã một thân một mình đứng vững gót chân ở chủ tinh, lúc đó mới vô tình chạm mặt Tu Ân nhận ra cậu, cùng nhau đi tới biên cảnh, về sau thuận theo tự nhiên ở bên nhau.
 
-Lần này… là Tu Ân chủ động tìm anh, hơn nữa thời gian đẩy sớm hơn rất lâu, thậm chí sớm hơn rất nhiều so với lần gặp đầu tiên bị lãng quên ở kiếp trước của họ.
+Lần này… là Tu Ân chủ động tìm cậu, hơn nữa thời gian đẩy sớm hơn rất lâu, thậm chí sớm hơn rất nhiều so với lần gặp đầu tiên bị lãng quên ở kiếp trước của họ.
 
 Và kể từ đó trở đi, tinh thần lực vốn luôn bình thường của Tu Ân ở lần kiểm tra kế tiếp bỗng nhiên xuất hiện trạng thái rối loạn cực kỳ hung hiểm.
 
@@ -96,11 +96,11 @@ Cùng với tên của tập tin.
 
 “Không thể nghịch chuyển.”
 
-Anh tắt quang não, mọi thông tin chưa từng lộ ra trước mặt người ngoài một lần nữa bị niêm phong; Phương Bạch Tuần cúi đầu lặng lẽ chất vấn Tu Ân: “…Cậu đã đạt được thứ gì? Tinh thần lực là cái giá không thể nghịch chuyển? Hay đã dùng nó để trao đổi lấy thứ gì?”
+Cậu tắt quang não, mọi thông tin chưa từng lộ ra trước mặt người ngoài một lần nữa bị niêm phong; Phương Bạch Tuần cúi đầu lặng lẽ chất vấn Tu Ân: “…Anh đã đạt được thứ gì? Tinh thần lực là cái giá không thể nghịch chuyển? Hay đã dùng nó để trao đổi lấy thứ gì?”
 
 Rốt cuộc cần làm những gì mới khiến tinh thần lực của một người rối loạn triệt để đến thế chỉ trong thời gian ngắn, cố tình nhìn Tu Ân thậm chí còn có thể nói là… cam tâm tình nguyện?
 
-Anh vắt óc suy nghĩ cũng chẳng sao hiểu nổi, từng tấc một vuốt qua mái tóc dài mềm mại.
+Cậu vắt óc suy nghĩ cũng chẳng sao hiểu nổi, từng tấc một vuốt qua mái tóc dài mềm mại.
 
 Tu Ân lộ ra vẻ yếu ớt chưa từng có, dáng vẻ hoàn toàn không chút phòng bị.
 
@@ -130,15 +130,15 @@ Phương Bạch Tuần bèn giơ tay kéo Tu Ân lại, tiện thể nhẹ nhàn
 
 “…Ưm.”
 
-Tu Ân tha thiết nhìn Phương Bạch Tuần, tinh thần lực như đang đi tuần tra quanh người anh hết vòng này đến vòng khác; Phương Bạch Tuần chẳng hề lay động, giúp Tu Ân thu hồi vào cơ thể: “Khi ở bên ngoài không được phóng thích tinh thần lực và tin tức tố, hiểu chưa?”
+Tu Ân tha thiết nhìn Phương Bạch Tuần, tinh thần lực như đang đi tuần tra quanh người cậu hết vòng này đến vòng khác; Phương Bạch Tuần chẳng hề lay động, giúp Tu Ân thu hồi vào cơ thể: “Khi ở bên ngoài không được phóng thích tinh thần lực và tin tức tố, hiểu chưa?”
 
-Tu Ân chớp chớp mắt, nhìn chằm chằm đôi môi đang khép mở của anh.
+Tu Ân chớp chớp mắt, nhìn chằm chằm đôi môi đang khép mở của cậu.
 
 Không nghe hiểu, muốn hôn, nghĩ là làm.
 
 Hắn nhích lại gần một bước, khoảng cách vốn đã tay trong tay lại càng sát hơn, cánh tay cọ vào cánh tay, Tu Ân nghiêng đầu chăm chú hôn lên.
 
-Nhưng chẳng kịp nếm lấy một miếng nào đã bị Phương Bạch Tuần né tránh, môi Tu Ân vừa khéo sượt qua đường quai hàm nhẵn nhụi của anh.
+Nhưng chẳng kịp nếm lấy một miếng nào đã bị Phương Bạch Tuần né tránh, môi Tu Ân vừa khéo sượt qua đường quai hàm nhẵn nhụi của cậu.
 
 Tu Ân bĩu môi, thốt ra câu đầu tiên sau khi tỉnh lại, trông vô cùng ấm ức: “Cậu không yêu tôi nữa.”
 
@@ -150,9 +150,9 @@ Sắc mặt hắn thoáng chốc trắng bệch, lộ vẻ đau đớn, trán t�
 
 “…Đau đầu”
 
-Phương Bạch Tuần vội vã dùng tinh thần lực xoa dịu Tu Ân thêm lần nữa; hơi thở khiến người ta yên tâm bao bọc lấy mình, cơ thể căng cứng của Tu Ân mềm nhũn xuống, kiệt sức tựa vào lòng Phương Bạch Tuần, hai tay chẳng biết tự lúc nào vòng ra sau lưng anh, ôm chặt lấy eo Phương Bạch Tuần.
+Phương Bạch Tuần vội vã dùng tinh thần lực xoa dịu Tu Ân thêm lần nữa; hơi thở khiến người ta yên tâm bao bọc lấy mình, cơ thể căng cứng của Tu Ân mềm nhũn xuống, kiệt sức tựa vào lòng Phương Bạch Tuần, hai tay chẳng biết tự lúc nào vòng ra sau lưng cậu, ôm chặt lấy eo Phương Bạch Tuần.
 
-Mềm nhũn dán chặt vào ngực Phương Bạch Tuần xong, Tu Ân rên ư ử hai tiếng, cố thu hút sự chú ý của anh: “Tôi thu lại hết rồi, cậu đừng ghét tôi.”
+Mềm nhũn dán chặt vào ngực Phương Bạch Tuần xong, Tu Ân rên ư ử hai tiếng, cố thu hút sự chú ý của cậu: “Tôi thu lại hết rồi, cậu đừng ghét tôi.”
 
 Tia tinh thần lực cuối cùng chưa kịp thu về vẫn ngoan ngoãn quấn trên đầu ngón tay Phương Bạch Tuần, mùi hương thoang thoảng như làn gió nhẹ thoáng qua liền tan.
 
@@ -162,13 +162,13 @@ Nhưng vẫn dựa hẳn lên người Phương Bạch Tuần không chịu đ�
 
 Phương Bạch Tuần kỳ lạ thay lại nhìn thấu ẩn ý trong lời Tu Ân.
 
-Anh nâng cằm Tu Ân lên, phát hiện hắn đã cắn môi dưới của mình đỏ bừng, gần như rướm máu, bất đắc dĩ ấn mở khớp hàm Tu Ân ra, ngậm lấy môi dưới hắn tỉ mỉ mút hôn: “Bù lại cho cậu đấy, còn đau không?”
+Cậu nâng cằm Tu Ân lên, phát hiện hắn đã cắn môi dưới của mình đỏ bừng, gần như rướm máu, bất đắc dĩ ấn mở khớp hàm Tu Ân ra, ngậm lấy môi dưới hắn tỉ mỉ mút hôn: “Bù lại cho anh đấy, còn đau không?”
 
 Ánh mắt Tu Ân gợn sóng long lanh.
 
-Yết hầu khẽ lăn, vô thức đuổi theo Phương Bạch Tuần, lần này gối lên hõm cổ anh nói: “Hết đau.”
+Yết hầu khẽ lăn, vô thức đuổi theo Phương Bạch Tuần, lần này gối lên hõm cổ cậu nói: “Hết đau.”
 
-“Ừ, những điều tôi dặn cậu đã nhớ chưa?”
+“Ừ, những điều tôi dặn anh đã nhớ chưa?”
 
 Tu Ân chẳng tình nguyện chút nào, hồi lâu sau mới khẽ đáp: “Không được không thích người khác, không được ngăn người khác lại gần cậu.”
 
@@ -186,18 +186,18 @@ Giận sẽ đẩy hắn ra, sẽ né tránh cái hôn của hắn giống vừa
 
 Tu Ân càng nghĩ càng tủi thân.
 
-“Cậu học thói ăn vạ này ở đâu thế?” Phương Bạch Tuần nhìn xoáy tóc trên đỉnh đầu Tu Ân, phiên bản Tu Ân này đúng là chưa từng thấy qua bao giờ.
+“Anh học thói ăn vạ này ở đâu thế?” Phương Bạch Tuần nhìn xoáy tóc trên đỉnh đầu Tu Ân, phiên bản Tu Ân này đúng là chưa từng thấy qua bao giờ.
 
 Đầu óc thoái hóa không biết bao nhiêu lần, chuyện duy nhất vẫn phản ứng nhanh nhạy lại còn ngang ngược quấy nhiễu, chỉ có khoản này là hăng hái nhất.
 
 Tu Ân muốn hỏi: Không đúng sao?
 
-Chỉ nghe Phương Bạch Tuần lại nâng mặt hắn lên, trịnh trọng căn dặn: “Chẳng ai tùy tiện phô bày tính công kích của mình ở bên ngoài cả, nhất là cậu, trong tình trạng đổ bệnh tinh thần lực quá yếu ớt, mạo muội sử dụng tinh thần lực hậu quả sẽ giống vừa rồi là bị đau đầu.”
+Chỉ nghe Phương Bạch Tuần lại nâng mặt hắn lên, trịnh trọng căn dặn: “Chẳng ai tùy tiện phô bày tính công kích của mình ở bên ngoài cả, nhất là anh, trong tình trạng đổ bệnh tinh thần lực quá yếu ớt, mạo muội sử dụng tinh thần lực hậu quả sẽ giống vừa rồi là bị đau đầu.”
 
 Chỉ đau đầu mà thôi, nếu đuổi được đám người lại gần Phương Bạch Tuần, làm thêm lần nữa Tu Ân cũng đương nhiên chẳng thấy có gì to tát.
 
 “Hơn nữa.”
 
-Phương Bạch Tuần thấy hắn chẳng để tâm, nhướng mày bồi thêm một câu: “Lúc cậu đau đầu là ai giúp cậu xoa dịu, là tinh thần lực của tôi; nếu cậu đau đầu quá nhiều lần, tôi cũng bị tổn hao, tôi cũng sẽ đau đầu.”
+Phương Bạch Tuần thấy hắn chẳng để tâm, nhướng mày bồi thêm một câu: “Lúc anh đau đầu là ai giúp anh xoa dịu, là tinh thần lực của tôi; nếu anh đau đầu quá nhiều lần, tôi cũng bị tổn hao, tôi cũng sẽ đau đầu.”
 
 Đồng tử Tu Ân co rút mạnh, nắm chặt lấy vạt áo Phương Bạch Tuần.

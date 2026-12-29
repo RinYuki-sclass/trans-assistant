@@ -4,9 +4,9 @@ Sau khi xoa dịu xong xuôi, động tác đứng dậy rời đi của Phươn
 
 Tu Ân im lặng dừng mấy nhịp thở, mới thản nhiên như chẳng có chuyện gì nhắc nhở: “Không có màn dạo đầu thì thôi đi, còn sau khi xong việc thì sao.”
 
-Phương Bạch Tuần đáp: “Chỉ là cắn một cái thôi, với cậu chỉ có tác dụng chữa bệnh.”
+Phương Bạch Tuần đáp: “Chỉ là cắn một cái thôi, với anh chỉ có tác dụng chữa bệnh.”
 
-Ngay sau đó anh gạt tay Tu Ân đang níu mình ra, nhắc lại lần nữa: “Chỉ là giao dịch, sau này mấy khâu mập mờ không cần thiết bớt được bao nhiêu hay bấy nhiêu.”
+Ngay sau đó cậu gạt tay Tu Ân đang níu mình ra, nhắc lại lần nữa: “Chỉ là giao dịch, sau này mấy khâu mập mờ không cần thiết bớt được bao nhiêu hay bấy nhiêu.”
 
 “Sao lại gọi là không cần thiết!” Tu Ân hạ giọng nghiến răng nói: “Việc tôi bị cậu cắn là sự thật, giờ chân vẫn còn mềm nhũn đây này; trước khi làm cậu đã không hôn tôi, sau khi xong cũng không định hôn tôi một cái à!”
 
@@ -20,13 +20,13 @@ Không sờ trúng đùi, mà lại rơi thẳng vào giữa hai chân; Phương
 
 “Hôn môi sẽ rất phiền phức, phần còn lại trưởng quan tự giải quyết đi.”
 
-Dứt lời anh xoay người rời đi, góc nghiêng gương mặt chuẩn xác tựa mô hình dựng hoàn hảo nhất, điềm tĩnh y hệt giọng nói của anh; đối với Phương Bạch Tuần mà nói, sau khi chấn chỉnh lại quan hệ thì nhẹ nhõm hơn nhiều — chẳng qua chỉ là làm một cuộc trao đổi nhu cầu, giờ anh không cần phải giả vờ ngọt nhạt lấy lòng Tu Ân nữa.
+Dứt lời cậu xoay người rời đi, góc nghiêng gương mặt chuẩn xác tựa mô hình dựng hoàn hảo nhất, điềm tĩnh y hệt giọng nói của cậu; đối với Phương Bạch Tuần mà nói, sau khi chấn chỉnh lại quan hệ thì nhẹ nhõm hơn nhiều — chẳng qua chỉ là làm một cuộc trao đổi nhu cầu, giờ cậu không cần phải giả vờ ngọt nhạt lấy lòng Tu Ân nữa.
 
 Đây là một bước tiến.
 
-Trước khi rời đi anh không hề nhìn thấy nỗi bất mãn vì dục cầu không được đáp ứng đang dồn nén nơi Tu Ân.
+Trước khi rời đi cậu không hề nhìn thấy nỗi bất mãn vì dục cầu không được đáp ứng đang dồn nén nơi Tu Ân.
 
-Tu Ân bấu chặt đùi kìm nén hồi lâu, hít sâu một hơi, như con rắn độc ẩn mình trong đêm tối đưa mắt tiễn Phương Bạch Tuần rời đi, gần như muốn nhìn thủng một lỗ sau lưng anh.
+Tu Ân bấu chặt đùi kìm nén hồi lâu, hít sâu một hơi, như con rắn độc ẩn mình trong đêm tối đưa mắt tiễn Phương Bạch Tuần rời đi, gần như muốn nhìn thủng một lỗ sau lưng cậu.
 
 Qua một lúc lâu, mãi đến khi cơn xao động khác thường trên người tan biến, cơn giận lẫn nỗi bi phẫn của Tu Ân toàn bộ trút ra từ lòng bàn tay, dùng tay không bóp nát chiếc mặt bàn làm từ vật liệu tổng hợp có thể chắn được hầu hết các loại súng năng lượng trên thị trường.
 
@@ -46,7 +46,7 @@ Cách cưỡng ép giữ người bên cạnh đã không còn hiệu quả, h�
 
 “Làm sao cậu ta có thể vạch rõ ranh giới với tôi.”
 
-Tu Ân nhắm mắt lại, thu liễm vẻ âm u nơi hàng mày sắc bén, nâng niu trân trọng dùng đầu ngón tay chạm vào chỗ ẩm ướt anh vừa để lại sau gáy mình.
+Tu Ân nhắm mắt lại, thu liễm vẻ âm u nơi hàng mày sắc bén, nâng niu trân trọng dùng đầu ngón tay chạm vào chỗ ẩm ướt cậu vừa để lại sau gáy mình.
 
 Nơi đó dường như vẫn còn đọng lại cảm giác mềm mại.
 
@@ -60,13 +60,13 @@ Nói đến câu cuối, Tu Ân khẽ bật cười trầm thấp, vui sướng 
 
 Nếm được một tia hương rượu thoang thoảng vi diệu — đó là bằng chứng Phương Bạch Tuần đã mềm lòng.
 
-Anh hoàn toàn có thể nhẫn tâm mặc kệ sống chết của hắn, tiếp tục lấy cái mạng ấy ra uy hiếp hắn.
+Cậu hoàn toàn có thể nhẫn tâm mặc kệ sống chết của hắn, tiếp tục lấy cái mạng ấy ra uy hiếp hắn.
 
 -
 
 Lần này sau khi trở về nơi ở, bầu không khí giữa hai người có phần quái dị.
 
-Những người khác giữ gương mặt nghiêm nghị sát khí nhìn chằm chằm xung quanh cùng Phương Bạch Tuần, từng giây từng phút đề phòng anh bỏ trốn lần nữa; mấy ngày nay Phương Bạch Tuần đã hành hạ đám vệ binh của Tu Ân đến mức thần kinh căng thẳng, chỉ cần có chút gió thổi cỏ lay đều ngỡ Phương Bạch Tuần sắp chạy.
+Những người khác giữ gương mặt nghiêm nghị sát khí nhìn chằm chằm xung quanh cùng Phương Bạch Tuần, từng giây từng phút đề phòng cậu bỏ trốn lần nữa; mấy ngày nay Phương Bạch Tuần đã hành hạ đám vệ binh của Tu Ân đến mức thần kinh căng thẳng, chỉ cần có chút gió thổi cỏ lay đều ngỡ Phương Bạch Tuần sắp chạy.
 
 Chạy lại chẳng thoát nổi, cuối cùng mang đầy thương tích giằng co với ngài Kiểm sát trưởng, kẻ duy nhất phải hứng chịu cơn giận âm trầm của Kiểm sát trưởng lại là bọn họ…
 
@@ -80,13 +80,13 @@ Khác thường tới mức thấy sự tồn tại của bản thân có phần
 
 Tu Ân hỏi: “Vết thương ở chân thế nào rồi?”
 
-Phương Bạch Tuần đáp: “Đang hồi phục, đa tạ cậu đã băng bó giúp tôi.”
+Phương Bạch Tuần đáp: “Đang hồi phục, đa tạ anh đã băng bó giúp tôi.”
 
 “Nên làm thế,” giọng Tu Ân trầm thấp, bình tĩnh tựa như đang bàn chuyện thời tiết: “Là tôi làm cậu bị thương, không cần cảm ơn.”
 
 “……Ừm.”
 
-“Là lúc bỏ trốn tôi không cẩn thận, không trách cậu.”
+“Là lúc bỏ trốn tôi không cẩn thận, không trách anh.”
 
 Lại một khoảng im lặng kéo dài, Tu Ân lần nữa mở miệng: “Tối nay dùng bữa cùng nhau chứ, cậu đã nhịn ăn lâu lắm rồi.”
 
@@ -98,15 +98,15 @@ Phi Lâm mặt không biểu cảm, trong lòng đang gào thét: Rốt cuộc n
 
 “Cậu…” Tu Ân bấm nhẹ lòng bàn tay, ngoảnh đầu đi không để Phương Bạch Tuần trông thấy mặt mình, hỏi ra câu hỏi hắn muốn biết nhất: “Vậy sau này còn nấu cơm cho tôi nữa không, có đợi tôi về dùng bữa cùng không.”
 
-“Không đâu.” Phương Bạch Tuần từ chối dứt khoát gọn lẹ: “Cậu không thích đồ ăn, tôi cũng không cần diễn tiếp, mấy chuyện dư thừa này có thể dừng lại.”
+“Không đâu.” Phương Bạch Tuần từ chối dứt khoát gọn lẹ: “Anh không thích đồ ăn, tôi cũng không cần diễn tiếp, mấy chuyện dư thừa này có thể dừng lại.”
 
-“Tuy nhiên tôi vẫn thích đồ ăn tươi mới hơn, sau này thỉnh thoảng sẽ tự nấu, nếu cậu muốn thì có thể báo trước, tôi sẽ chừa cho cậu một phần.”
+“Tuy nhiên tôi vẫn thích đồ ăn tươi mới hơn, sau này thỉnh thoảng sẽ tự nấu, nếu anh muốn thì có thể báo trước, tôi sẽ chừa cho anh một phần.”
 
 Tốt lắm.
 
 Đã chẳng thèm để tâm tới mức từ bỏ luôn nghi thức chờ đợi mình.
 
-Tu Ân nhắm mắt cắn chặt răng hàm, lặp đi lặp lại tự răn đe bản thân không được để anh tiếp tục ghét mình vào lúc này.
+Tu Ân nhắm mắt cắn chặt răng hàm, lặp đi lặp lại tự răn đe bản thân không được để cậu tiếp tục ghét mình vào lúc này.
 
 Lúc mở mắt ra lần nữa hắn thản nhiên gật đầu, tỏ vẻ: “Tôi hiểu rồi, quả thực tôi không thích lắm, nhưng khi có nhu cầu sẽ liên hệ trước với cậu.”
 
@@ -138,9 +138,9 @@ Nếu thế này mà cũng chia tay được, anh ta thề không bao giờ tin 
 
 Trở về phòng, Tu Ân cởi áo khoác ngoài bước vào phòng ngủ, lại phát hiện Phương Bạch Tuần không đi theo.
 
-Trái lại anh đang dặn dò đám vệ binh: “Sau này tôi ngủ phòng khác, lúc đổi gác nhớ nhẹ chân chút đừng làm ồn tới tôi, đừng để lại bất kỳ dấu vết nào trong phòng tôi; máy giám sát không được chĩa thẳng vào giường, phòng tắm và phòng thay đồ chỉ cho phép nghe lén không hình ảnh.”
+Trái lại cậu đang dặn dò đám vệ binh: “Sau này tôi ngủ phòng khác, lúc đổi gác nhớ nhẹ chân chút đừng làm ồn tới tôi, đừng để lại bất kỳ dấu vết nào trong phòng tôi; máy giám sát không được chĩa thẳng vào giường, phòng tắm và phòng thay đồ chỉ cho phép nghe lén không hình ảnh.”
 
-Anh liếc nhìn đồng hồ, suy nghĩ mấy nhịp thở rồi nói: “Cho các người một tiếng đồng hồ để thu xếp.”
+Cậu liếc nhìn đồng hồ, suy nghĩ mấy nhịp thở rồi nói: “Cho các người một tiếng đồng hồ để thu xếp.”
 
 Dù sao Tu Ân vẫn chưa tin tưởng mình, hẳn cần vệ binh lắp đặt trước máy giám sát, thiết bị chống nhiễu, máy chắn tín hiệu, nâng cấp hệ thống cảnh báo nguy hiểm trong phòng…
 
@@ -150,7 +150,7 @@ Dù sao Tu Ân vẫn chưa tin tưởng mình, hẳn cần vệ binh lắp đặ
 
 Ký ức cơ bắp của Phương Bạch Tuần bất giác run lên một cái, xương quai xanh nhói đau ảo giác.
 
-Anh vô tình tránh đi bước tiến lại gần của Tu Ân, xoay người đứng đợi ở đằng xa, giải thích: “Có con chip và giao dịch ở đây, cậu không cần lo tôi bỏ trốn; còn hiện tại tôi không cần xoa dịu dư thừa cho cậu, cái hành vi ôm nhau ngủ chung ấy rất thừa thãi.”
+Cậu vô tình tránh đi bước tiến lại gần của Tu Ân, xoay người đứng đợi ở đằng xa, giải thích: “Có con chip và giao dịch ở đây, anh không cần lo tôi bỏ trốn; còn hiện tại tôi không cần xoa dịu dư thừa cho anh, cái hành vi ôm nhau ngủ chung ấy rất thừa thãi.”
 
 Tốt lắm… Tu Ân nghiến răng hàm kêu ken két.
 
@@ -162,7 +162,7 @@ Tu Ân gật đầu, khen ngợi sự biết điều của Phương Bạch Tuầ
 
 Phương Bạch Tuần đầy đầu dấu hỏi chấm, dường như nghe ra một tia công kích, nhưng vẻ mặt Tu Ân trông lại rất chân thành.
 
-Anh bèn gật đầu nói: “Được, cảm ơn đã nhắc nhở. Lúc ngủ cậu thích ôm khư khư đồ vật bên cạnh không buông, để tránh hiểu lầm, tôi cũng không kiến nghị cậu ngủ chung giường với người khác.”
+Cậu bèn gật đầu nói: “Được, cảm ơn đã nhắc nhở. Lúc ngủ anh thích ôm khư khư đồ vật bên cạnh không buông, để tránh hiểu lầm, tôi cũng không kiến nghị anh ngủ chung giường với người khác.”
 
 Kẻo ngủ tới nửa đêm phát hiện trong lòng mình tự dưng lòi ra một người đẩy không ra hất không bỏ, lại còn thích vừa sán lại vừa rên rỉ khe khẽ, sẽ khiến người ta hiểu nhầm rằng Tu Ân cần được xoa dịu nên mới hôn hít sờ mó, ai dè sau khi xong việc hắn trông lại có vẻ không cam tâm tình nguyện.
 
@@ -174,7 +174,7 @@ Kẻo ngủ tới nửa đêm phát hiện trong lòng mình tự dưng lòi ra 
 
 Đáp lại Phương Bạch Tuần chỉ có tiếng đóng sập cửa vang dội rung trời.
 
-Anh chẳng bận tâm thu hồi tầm mắt, ra hiệu cho đám vệ binh đang nhìn nhau ngơ ngác: “Có thể bắt đầu rồi.”
+Cậu chẳng bận tâm thu hồi tầm mắt, ra hiệu cho đám vệ binh đang nhìn nhau ngơ ngác: “Có thể bắt đầu rồi.”
 
 Lúc này Tu Ân đột ngột kéo tung cửa phòng, lạnh mắt quét qua đám vệ binh mà ra lệnh: “Nghe lời cậu ta đi, sau này cậu ta ngủ căn này.”
 
@@ -192,20 +192,20 @@ Hắn đã điều chỉnh xong tâm trạng; lúc xoay người rời đi còn 
 
 Đêm xuống, câu “bị người ta lẻn vào” khiến Phương Bạch Tuần thắc mắc rốt cuộc cũng có lời giải đáp.
 
-Anh cảnh giác nhìn về phía một mảng tường; ngay vừa nãy, nơi đó truyền tới âm thanh vi diệu — tiếng lạch cạch tựa như phát ra từ bên trong vách tường; ngay sau đó bức tường phẳng lì tách sang hai bên, cánh cửa ngầm mở ra, để lộ một bóng dáng cao ráo phía sau.
+Cậu cảnh giác nhìn về phía một mảng tường; ngay vừa nãy, nơi đó truyền tới âm thanh vi diệu — tiếng lạch cạch tựa như phát ra từ bên trong vách tường; ngay sau đó bức tường phẳng lì tách sang hai bên, cánh cửa ngầm mở ra, để lộ một bóng dáng cao ráo phía sau.
 
 … Phòng bên cạnh là phòng của Tu Ân.
 
 Phương Bạch Tuần rơi vào im lặng.
 
-Bóng dáng tựa ma mị gần như chẳng phát ra tiếng động; độ sáng phía sau cánh cửa ngầm gần như tương đồng với bên phía anh — nếu không phải bản thân vốn cảnh giác thì căn bản sẽ chẳng tỉnh giấc.
+Bóng dáng tựa ma mị gần như chẳng phát ra tiếng động; độ sáng phía sau cánh cửa ngầm gần như tương đồng với bên phía cậu — nếu không phải bản thân vốn cảnh giác thì căn bản sẽ chẳng tỉnh giấc.
 
-Giờ đã tỉnh, anh chỉ đành trơ mắt nhìn Tu Ân đi chân trần, trong tay ôm một cục đen sì không rõ hình thù, đang chậm rãi tiến về phía mình.
+Giờ đã tỉnh, cậu chỉ đành trơ mắt nhìn Tu Ân đi chân trần, trong tay ôm một cục đen sì không rõ hình thù, đang chậm rãi tiến về phía mình.
 
 Không còn bộ quân phục đầy áp lực, vòng eo thon săn chắc đầy sức mạnh cùng đôi chân dài của hắn phơi bày trần trụi trước mặt Phương Bạch Tuần — vai rộng eo hẹp, cơ bắp căng thả nhịp nhàng; lúc bước đi còn thấy thớ cơ bên hông như đang phập phồng hít thở, khung xương trời sinh ưu việt cùng thân hình hoàn mỹ có được từ rèn luyện.
 
 Lại phối thêm một gương mặt lạnh diễm âm u rợn người, khiến Phương Bạch Tuần dịu hơi thở lại, không hề lên tiếng quấy rầy.
 
-Anh cũng đã nhìn rõ hình dáng thứ trong lòng Tu Ân.
+Cậu cũng đã nhìn rõ hình dáng thứ trong lòng Tu Ân.
 
 Một chú gấu bông nhỏ được phóng đại lên chẳng biết bao nhiêu lần, bị Tu Ân lạnh mặt ôm trọn vào lòng; một người một gấu ngoan ngoãn tới mức lạ thường.

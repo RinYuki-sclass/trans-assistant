@@ -1,17 +1,31 @@
 [
   {
     "pair": "Phương Bạch Tuần → Tu Ân",
-    "stage": "Giai đoạn 1 (ch_001+): Trọng sinh bị giam giữ trên chiến hạm",
+    "stage": "Giai đoạn 1 (ch_001–ch_078)",
     "self": "tôi",
-    "address": "trưởng quan Tu Ân / cậu (trêu chọc: bảo bối, vợ)",
-    "notes": "Phương Bạch Tuần tưởng Tu Ân chưa hắc hóa hoàn toàn hoặc chưa rõ vì sao bị truy sát; khi tỉnh táo xưng tôi–cậu/trưởng quan, thỉnh thoảng buột miệng gọi bảo bối/vợ theo thói quen kiếp trước."
+    "address": "anh / trưởng quan Tu Ân (trêu chọc: bảo bối, vợ)",
+    "notes": "Phương Bạch Tuần (công, 20 tuổi) xưng tôi, gọi Tu Ân là anh; đại từ trần thuật là cậu."
   },
   {
     "pair": "Tu Ân → Phương Bạch Tuần",
-    "stage": "Giai đoạn 1 (ch_001+): Trọng sinh bị giam giữ trên chiến hạm",
+    "stage": "Giai đoạn 1 (ch_001–ch_078)",
     "self": "tôi",
     "address": "cậu",
-    "notes": "Lạnh lùng, công vụ, hay đe dọa nhưng hành động thực tế luôn quan tâm quá mức (lên thực đơn dinh dưỡng, chữa vết thương, giấu khóa mềm)."
+    "notes": "Tu Ân (thụ, 21 tuổi) xưng tôi, gọi Phương Bạch Tuần là cậu; đại từ trần thuật là hắn."
+  },
+  {
+    "pair": "Phương Bạch Tuần → Tu Ân",
+    "stage": "Giai đoạn 2 (ch_079–ch_103 — theo tuổi)",
+    "self": "em",
+    "address": "anh",
+    "notes": "Công nhỏ hơn thụ 1 tuổi (20 < 21), xác nhận yêu đương chuyển sang em – anh."
+  },
+  {
+    "pair": "Tu Ân → Phương Bạch Tuần",
+    "stage": "Giai đoạn 2 (ch_079–ch_103 — theo tuổi)",
+    "self": "anh",
+    "address": "em",
+    "notes": "Thụ lớn hơn công 1 tuổi (21 > 20), xác nhận yêu đương chuyển sang anh – em."
   },
   {
     "pair": "Thuộc hạ Ai Tư Lam Nhân → Phương Bạch Tuần",

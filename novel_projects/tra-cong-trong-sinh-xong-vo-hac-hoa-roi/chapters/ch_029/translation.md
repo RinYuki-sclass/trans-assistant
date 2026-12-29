@@ -2,13 +2,13 @@ Chương 30: Kỳ mẫn cảm
 
 Những hình ảnh chớp tắt trong giấc mơ vừa quen thuộc lại vừa xa lạ.
 
-Ý thức của Phương Bạch Tuần tỉnh táo đến kỳ lạ; anh đứng ở một góc nhìn siêu thoát bao quát toàn cục, trông thấy những thước ký ức mà bấy lâu nay mình vẫn chôn sâu nơi đáy lòng.
+Ý thức của Phương Bạch Tuần tỉnh táo đến kỳ lạ; cậu đứng ở một góc nhìn siêu thoát bao quát toàn cục, trông thấy những thước ký ức mà bấy lâu nay mình vẫn chôn sâu nơi đáy lòng.
 
-Sau khi nhận ra năm tháng trong giấc mơ, nhiệt độ máu trong người anh cũng theo đó hạ xuống, quai hàm khẽ siết chặt.
+Sau khi nhận ra năm tháng trong giấc mơ, nhiệt độ máu trong người cậu cũng theo đó hạ xuống, quai hàm khẽ siết chặt.
 
 Theo bản năng liền nảy sinh chút kháng cự.
 
-Chiếu theo dòng thời gian vốn phải diễn ra, năm năm trước anh trà trộn vào học viện quý tộc tại Chủ tinh, kế hoạch tiến triển hết sức suôn sẻ, sau khi tốt nghiệp là có thể bước chân vào Viện Nghiên cứu Thông tin để dần tiếp cận bí mật.
+Chiếu theo dòng thời gian vốn phải diễn ra, năm năm trước cậu trà trộn vào học viện quý tộc tại Chủ tinh, kế hoạch tiến triển hết sức suôn sẻ, sau khi tốt nghiệp là có thể bước chân vào Viện Nghiên cứu Thông tin để dần tiếp cận bí mật.
 
 Trước khi vào học viện, Phương Bạch Tuần đã vạch sẵn lộ trình ít nhất năm năm tới của mình, lại có đủ nắm chắc để đi tiếp đến cùng, thực tế thử nghiệm quả đúng như vậy.
 
@@ -18,11 +18,11 @@ Học viên xuất sắc của các học viện tụ hội đông đủ, danh n
 
 Tất thảy đều là những học viên trẻ tuổi xuất thân ưu tú, cấp bậc lẫn dung mạo đều xuất chúng, cực kỳ được săn đón trên chợ đen.
 
-Nhờ từ nhỏ khi lưu lạc Phương Bạch Tuần đã tự ra tay tàn nhẫn với chính mình, anh muốn giảm thiểu tối đa cơ hội mất kiểm soát nên từng uống lượng lớn thuốc giải mẫn cảm.
+Nhờ từ nhỏ khi lưu lạc Phương Bạch Tuần đã tự ra tay tàn nhẫn với chính mình, cậu muốn giảm thiểu tối đa cơ hội mất kiểm soát nên từng uống lượng lớn thuốc giải mẫn cảm.
 
-Thành thử anh không hề hôn mê suốt dọc đường.
+Thành thử cậu không hề hôn mê suốt dọc đường.
 
-Mà tỉnh táo tận mắt nhìn đám học viên bị bắt cóc chẳng chút sức phản kháng bị chia chác mua bán, riêng anh vì chưa phân hóa nên giá trị bất định, cuối cùng lưu lạc tới một tinh cầu trung chuyển……
+Mà tỉnh táo tận mắt nhìn đám học viên bị bắt cóc chẳng chút sức phản kháng bị chia chác mua bán, riêng cậu vì chưa phân hóa nên giá trị bất định, cuối cùng lưu lạc tới một tinh cầu trung chuyển……
 
 Tinh cầu trung chuyển của Tổng đốc Hải Nhân Lý Hy; trước khi Tu Ân nhậm chức, nằm giữa vùng biên cảnh nghiêm cẩn và khu bức xạ đại diện cho trật tự của Chủ tinh, những tinh cầu trung chuyển kiểu này chính là nơi cá rồng lẫn lộn, tội ác sinh sôi.
 
@@ -32,25 +32,25 @@ Ban ngày bị tiêm thuốc đưa lên đấu trường mua vui cho đám quý 
 
 Ban đêm lại bị tiêm một thứ thuốc khác làm nhũn cơ bắp, nhốt chung trong cái lồng sắt chen chúc chật ních người.
 
-Ký ức quãng thời gian ấy của Phương Bạch Tuần đứt quãng từng khúc; sau khi rời đi anh chẳng tài nào nhớ nổi chi tiết cụ thể, huống hồ là nhiều năm sau của hiện tại.
+Ký ức quãng thời gian ấy của Phương Bạch Tuần đứt quãng từng khúc; sau khi rời đi cậu chẳng tài nào nhớ nổi chi tiết cụ thể, huống hồ là nhiều năm sau của hiện tại.
 
-Anh nhớ một cô gái Alpha đi tìm em trai; kiếp này anh từng gặp cậu em trai ấy, chính là thiếu niên phối hợp cùng mình giết Hải Nhân Lý Hy năm nào.
+Cậu nhớ một cô gái Alpha đi tìm em trai; kiếp này cậu từng gặp cậu em trai ấy, chính là thiếu niên phối hợp cùng mình giết Hải Nhân Lý Hy năm nào.
 
 Còn nhớ mình vô cùng xui xẻo phân hóa ngay tại chốn đó.
 
-Quá trình phân hóa hiểm nguy trùng trùng, là thời điểm tinh thần lẫn thể xác con người yếu ớt nhất, huống chi hồi ấy ngày nào anh cũng bị tiêm thuốc; giờ ngẫm lại…… “Mình đã sống sót bằng cách nào?”
+Quá trình phân hóa hiểm nguy trùng trùng, là thời điểm tinh thần lẫn thể xác con người yếu ớt nhất, huống chi hồi ấy ngày nào cậu cũng bị tiêm thuốc; giờ ngẫm lại…… “Mình đã sống sót bằng cách nào?”
 
 Nhiều năm sau Phương Bạch Tuần mới muộn màng nhận ra, bất giác ngờ vực soi xét lại giấc mơ, xem kỹ lại con đường mình từng đi qua thêm một lượt.
 
 Vậy mà nghĩ nát óc vẫn không tài nào nhớ nổi mình đã vượt qua kỳ phân hóa thập tử nhất sinh ấy ra sao, lại trốn thoát khỏi lồng giam trên tinh cầu trung chuyển bằng cách nào.
 
-Giấc mơ liên kết chặt chẽ với dòng suy nghĩ của Phương Bạch Tuần; anh càng sốt ruột, khung cảnh trước mắt trái lại càng chao đảo, tàn ảnh lướt nhanh, từng mảnh vỡ tua ngược lại; giữa màn hỗn loạn thân quen ấy, bỗng thoáng lướt qua một làn hương hoa lan.
+Giấc mơ liên kết chặt chẽ với dòng suy nghĩ của Phương Bạch Tuần; cậu càng sốt ruột, khung cảnh trước mắt trái lại càng chao đảo, tàn ảnh lướt nhanh, từng mảnh vỡ tua ngược lại; giữa màn hỗn loạn thân quen ấy, bỗng thoáng lướt qua một làn hương hoa lan.
 
 Một bóng người bám sát không rời, tựa như nương tựa vào nhau mà sống.
 
-Dẫu đã quên sạch ký ức, hiệu ứng cầu treo phát huy đến cực hạn vẫn còn đọng lại tận trong xương tủy, khiến anh sau bao năm phong kín chợt bắt gặp lại liền như bị giáng một đòn thức tỉnh.
+Dẫu đã quên sạch ký ức, hiệu ứng cầu treo phát huy đến cực hạn vẫn còn đọng lại tận trong xương tủy, khiến cậu sau bao năm phong kín chợt bắt gặp lại liền như bị giáng một đòn thức tỉnh.
 
-Hương tuyết lan thanh ngọt hơi đăng đắng tỏa ra từ bóng người ấy tức khắc xoa dịu tất thảy; cả biển hồi ức tan biến sạch sẽ, anh được bao bọc trong thứ mùi hương tràn ngập cảm giác an tâm, xúc cảm lạnh mượt như tơ lụa lấp đầy lấy Phương Bạch Tuần.
+Hương tuyết lan thanh ngọt hơi đăng đắng tỏa ra từ bóng người ấy tức khắc xoa dịu tất thảy; cả biển hồi ức tan biến sạch sẽ, cậu được bao bọc trong thứ mùi hương tràn ngập cảm giác an tâm, xúc cảm lạnh mượt như tơ lụa lấp đầy lấy Phương Bạch Tuần.
 
 Tựa như dòng nước, trước tiên rót đầy vị giác, rồi dịu dàng phủ xuống trước mắt.
 
@@ -60,15 +60,15 @@ Hóa ra là Tu Ân đang nhẹ tay tháo khuy măng-sét, áo khoác ngoài vắ
 
 Giọng Phương Bạch Tuần hơi khàn.
 
-Anh chẳng biết mình đã ngủ quên bên bàn ăn từ lúc nào, tâm trí còn chưa kịp hoàn hồn đã đưa tay ôm chầm lấy Tu Ân, vùi mặt vào hõm cổ hắn khẽ cọ.
+Cậu chẳng biết mình đã ngủ quên bên bàn ăn từ lúc nào, tâm trí còn chưa kịp hoàn hồn đã đưa tay ôm chầm lấy Tu Ân, vùi mặt vào hõm cổ hắn khẽ cọ.
 
 Ngửi thấy mùi hương tuyết lan cực nhạt.
 
-Thế mà có thể xuyên thấu thẳng vào tận giấc mơ của anh.
+Thế mà có thể xuyên thấu thẳng vào tận giấc mơ của cậu.
 
-Phương Bạch Tuần bất giác bật cười, nén xuống ý nghĩ hoang đường vừa lóe qua đầu ban nãy; làm sao Tu Ân có thể xuất hiện ở mốc thời gian trong ký ức của anh được.
+Phương Bạch Tuần bất giác bật cười, nén xuống ý nghĩ hoang đường vừa lóe qua đầu ban nãy; làm sao Tu Ân có thể xuất hiện ở mốc thời gian trong ký ức của cậu được.
 
-Anh lắc đầu; sau khi tỉnh táo hoàn toàn, thói quen lười biếng lại chẳng thu lại nổi, tiếp tục đẩy eo Tu Ân lùi từng bước áp sát vào tường, cúi đầu hít sâu bên cổ hắn.
+Cậu lắc đầu; sau khi tỉnh táo hoàn toàn, thói quen lười biếng lại chẳng thu lại nổi, tiếp tục đẩy eo Tu Ân lùi từng bước áp sát vào tường, cúi đầu hít sâu bên cổ hắn.
 
 “Sao thế?” Tu Ân nhận ra điều bất thường.
 
@@ -82,7 +82,7 @@ Phương Bạch Tuần: “Tôi đến cơ hội nói chuyện với người kh
 
 Nỗi bâng khuâng khi chìm sâu trong giấc mơ của Phương Bạch Tuần hoàn toàn tan biến.
 
-Anh thở dài, dứt người rời khỏi trước ngực Tu Ân, chẳng hề hay biết đầu ngón tay Tu Ân theo bản năng khẽ níu lại.
+Cậu thở dài, dứt người rời khỏi trước ngực Tu Ân, chẳng hề hay biết đầu ngón tay Tu Ân theo bản năng khẽ níu lại.
 
 “Chỉ là mơ thấy mấy chuyện viển vông không thực tế.”
 
@@ -98,7 +98,7 @@ Hắn đã cố rút ngắn thời gian hết mức có thể, ấy vậy mà v�
 
 Phương Bạch Tuần không tỏ thái độ.
 
-Anh rẽ bước vào phòng ngủ, nhưng chẳng đóng cửa lại mà trái lại lấy xuống một chiếc khăn choàng đặt ở vị trí dễ thấy nhất, lạnh nhạt ném sang cho Tu Ân: “Vốn định để lúc trưởng quan giữ lời về sớm thì quàng đi dạo cùng nhau, nhưng chắc trưởng quan chẳng có thời gian đâu.”
+Cậu rẽ bước vào phòng ngủ, nhưng chẳng đóng cửa lại mà trái lại lấy xuống một chiếc khăn choàng đặt ở vị trí dễ thấy nhất, lạnh nhạt ném sang cho Tu Ân: “Vốn định để lúc trưởng quan giữ lời về sớm thì quàng đi dạo cùng nhau, nhưng chắc trưởng quan chẳng có thời gian đâu.”
 
 Chiếc khăn len kẻ ô vuông lớn màu xám, thoạt nhìn liền thấy ấm áp; cầm trong tay lập tức đánh tan vẻ lạnh lẽo quanh người Tu Ân, nhưng tông màu lại rất hợp với áo khoác quân phục đen của hắn, chất vải mềm mại kết hợp cùng từng mảng ô vuông rạch ròi khiến chiếc khăn không bị trông quá yếu ớt vô hại.
 
@@ -154,7 +154,7 @@ Theo bản năng hắn lại toan lấy thuốc, bỏ ngoài tai lời khuyên c
 
 Tu Ân dứt khoát từ chối thẳng thừng.
 
-Đối phương chỉ làm rất nông, hắn cũng không cho phép Phương Bạch Tuần nhìn thấy nhiều hơn; giờ gọi anh tới chẳng khác nào phơi bày toàn bộ tình trạng của bản thân.
+Đối phương chỉ làm rất nông, hắn cũng không cho phép Phương Bạch Tuần nhìn thấy nhiều hơn; giờ gọi cậu tới chẳng khác nào phơi bày toàn bộ tình trạng của bản thân.
 
 Tu Ân cảnh cáo Phi Lâm, giọng nói chẳng hay từ lúc nào đã khàn đặc u tối: “Nói với cậu ta tôi phải đi công tác, hai ngày nữa mới về.”
 
@@ -176,7 +176,7 @@ Sự thỏa mãn khổng lồ, song vẫn còn xa mới đủ; chỉ thiếu m�
 
 Hắn loạng choạng đứng dậy; đánh mất lý trí xong chỉ còn sót lại bản năng, tiếng thở dốc nặng nề ngày càng thô dày tựa dã thú đâm sầm sập khắp gian phòng.
 
-Cuối cùng hắn tìm thấy chiếc khăn choàng vứt ở góc phòng, cắn chặt trong miệng cố sức mút mát mùi hương mình mong muốn; nhưng chiếc khăn chẳng qua chỉ ở bên cạnh Phương Bạch Tuần một khoảng thời gian ngắn, được anh chạm qua vài lần.
+Cuối cùng hắn tìm thấy chiếc khăn choàng vứt ở góc phòng, cắn chặt trong miệng cố sức mút mát mùi hương mình mong muốn; nhưng chiếc khăn chẳng qua chỉ ở bên cạnh Phương Bạch Tuần một khoảng thời gian ngắn, được cậu chạm qua vài lần.
 
 Chẳng lưu lại được bao nhiêu hơi thở.
 

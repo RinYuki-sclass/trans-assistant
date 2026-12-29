@@ -20,7 +20,7 @@ Kẻ sống trong cuộc vốn nhạy bén trực quan nhất, bằng không ôn
 
 Nghe được tin tức như thế không hẳn nằm ngoài dự liệu của Phương Bạch Tuần.
 
-Anh không tỏ thái độ, xoay người rời đi: “Đi thôi, tranh thủ thời gian, lấy được đồ liền rút.”
+Cậu không tỏ thái độ, xoay người rời đi: “Đi thôi, tranh thủ thời gian, lấy được đồ liền rút.”
 
 -
 
@@ -62,7 +62,7 @@ Thấy Phương Bạch Tuần làm bộ sắp bước vào trong, Cách Lâm L�
 
 Hắn nghiêng người chắn ngang lối đi, thái độ trang trọng mà cung kính, khiến Phương Bạch Tuần dễ dàng gạt hắn sang một bên, đi thẳng vào trong và nói: “Không sao thì vào đi, tự bảo vệ an toàn cho bản thân, có bất thường thì rút ra.”
 
-Nói dứt câu, anh tự mình bước vào trước tiên; từ lúc vào biên cảnh tới giờ, anh luôn bước thẳng về phía mục tiêu không chút dừng lại, khiến người khác không tài nào đoán nổi cảm xúc. Thái độ của Phương Bạch Tuần không cho phép bàn cãi thêm, hai người chỉ đành nặng nề bám theo sau.
+Nói dứt câu, cậu tự mình bước vào trước tiên; từ lúc vào biên cảnh tới giờ, cậu luôn bước thẳng về phía mục tiêu không chút dừng lại, khiến người khác không tài nào đoán nổi cảm xúc. Thái độ của Phương Bạch Tuần không cho phép bàn cãi thêm, hai người chỉ đành nặng nề bám theo sau.
 
 Sau khi vào bên trong, cảnh tượng thảm khốc hiện ra trước mắt.
 
@@ -92,15 +92,15 @@ Bao quanh lấy hang ổ hình trụ là những ổ ấu thú chằng chịt nh
 
 Cơ thể yếu ớt phần lớn bị vết cắt phẳng lì xẻ thành nhiều mảnh, máu đang men theo mạng nhện nhỏ giọt tí tách xuống dưới.
 
-Phương Bạch Tuần đứng trên một tảng đá nhô cao, tránh khỏi vũng máu dưới đất; trước mặt sau lưng anh vô số sợi máu rủ xuống đan thành rèm châu, ngăn cách cứng nhắc anh với Cách Lâm Lạc Trạch thành hai khoảng không gian.
+Phương Bạch Tuần đứng trên một tảng đá nhô cao, tránh khỏi vũng máu dưới đất; trước mặt sau lưng cậu vô số sợi máu rủ xuống đan thành rèm châu, ngăn cách cứng nhắc cậu với Cách Lâm Lạc Trạch thành hai khoảng không gian.
 
-Cái chết tận cùng trải dài trước mắt, Phương Bạch Tuần vẫn điềm nhiên ngẩng đầu quan sát bốn phía; ánh mắt lạnh sắc quét qua từng con ấu thú dị thú vỡ nát như thịt vụn, mùi máu tanh bao trùm lấy anh nhưng đồng tử đen thẫm chẳng nhuốm lấy một tia sắc thái khác thường.
+Cái chết tận cùng trải dài trước mắt, Phương Bạch Tuần vẫn điềm nhiên ngẩng đầu quan sát bốn phía; ánh mắt lạnh sắc quét qua từng con ấu thú dị thú vỡ nát như thịt vụn, mùi máu tanh bao trùm lấy cậu nhưng đồng tử đen thẫm chẳng nhuốm lấy một tia sắc thái khác thường.
 
 Cách Lâm Lạc Trạch thoáng hoảng hốt trong giây lát.
 
 Tiểu chủ nhân gặp lại lần này có trạng thái khác hẳn trước kia, không có nỗi bi thương lộ rõ qua mắt thường, cũng chẳng còn vẻ nồng nhiệt cùng yêu hận rõ rệt ập tới mỗi lần gặp vội như xưa; cảm xúc bỗng nhiên nhạt đi rất nhiều, khiến hắn nhìn không thấu nữa.
 
-Anh cũng chẳng từng nhắc tới ngài Kiểm sát trưởng, thái độ muốn tránh né càng xa càng tốt mãnh liệt như trước kia biến mất, nhưng Cách Lâm Lạc Trạch không nhìn ra dấu hiệu quan hệ giữa anh và ngài Kiểm sát trưởng có chuyển biến tốt.
+Cậu cũng chẳng từng nhắc tới ngài Kiểm sát trưởng, thái độ muốn tránh né càng xa càng tốt mãnh liệt như trước kia biến mất, nhưng Cách Lâm Lạc Trạch không nhìn ra dấu hiệu quan hệ giữa cậu và ngài Kiểm sát trưởng có chuyển biến tốt.
 
 Đây là giai đoạn gì vậy…… qua tuổi nổi loạn? Bước tiếp theo là gì, năm nay Tiểu chủ nhân bao nhiêu tuổi?
 
@@ -126,23 +126,23 @@ Vẻ mặt ngạc nhiên của Lư Đạt biến sắc: “Cậu phân biệt đ
 
 “Ông không phân biệt được?” Phương Bạch Tuần cũng thấy khó hiểu.
 
-Anh thấy biểu cảm Lư Đạt nứt toác, bèn ngoảnh lại nhìn hai người còn lại; cả hai đều lắc đầu, sắc mặt bình thản bấy lâu của anh rốt cuộc có chút dao động, rũ mắt khẽ nhíu mày: “Từ lúc mới vào đây, tôi đã cảm nhận được luồng cảm xúc dị thường ở nơi này, càng lại gần càng rõ rệt, trong máu cũng mang theo cảm xúc.”
+Cậu thấy biểu cảm Lư Đạt nứt toác, bèn ngoảnh lại nhìn hai người còn lại; cả hai đều lắc đầu, sắc mặt bình thản bấy lâu của cậu rốt cuộc có chút dao động, rũ mắt khẽ nhíu mày: “Từ lúc mới vào đây, tôi đã cảm nhận được luồng cảm xúc dị thường ở nơi này, càng lại gần càng rõ rệt, trong máu cũng mang theo cảm xúc.”
 
 “Đặc biệt là sau khi tới gần đây, trong đám ấu thú có vài con vẫn chưa chết hẳn, dòng máu tươi ấm nóng khiến tôi cảm nhận được thứ cảm xúc cận kề cái chết.”
 
 Bởi vậy mới dám chắc có thể thu thập máu ở ngay tại đây.
 
-Ba người nhìn nhau ngơ ngác; anh không nói thêm nữa, đã có sẵn mục tiêu nhắm trúng, sai bảo Lư Đạt: “Vào góc sâu nhất kia, ở đó có một con vẫn đang hấp hối, thu đủ liền rút.”
+Ba người nhìn nhau ngơ ngác; cậu không nói thêm nữa, đã có sẵn mục tiêu nhắm trúng, sai bảo Lư Đạt: “Vào góc sâu nhất kia, ở đó có một con vẫn đang hấp hối, thu đủ liền rút.”
 
-Thời gian đã trôi qua hai mươi tiếng, bốn mươi tám tiếng sau phải quay lại điểm xuất phát, anh tự chừa cho mình khoảng mười hai tiếng để quay về, sau đó…… vẫn chưa nghĩ ra cách giải quyết đống thuốc sắp phải đối mặt.
+Thời gian đã trôi qua hai mươi tiếng, bốn mươi tám tiếng sau phải quay lại điểm xuất phát, cậu tự chừa cho mình khoảng mười hai tiếng để quay về, sau đó…… vẫn chưa nghĩ ra cách giải quyết đống thuốc sắp phải đối mặt.
 
-Cứ nghĩ tới việc quay về lại phải vắt óc tìm trăm phương nghìn kế nôn thuốc, anh chẳng còn tâm trí nghĩ chuyện khác, khí chất cũng càng thêm lạnh lẽo nghiêm nghị.
+Cứ nghĩ tới việc quay về lại phải vắt óc tìm trăm phương nghìn kế nôn thuốc, cậu chẳng còn tâm trí nghĩ chuyện khác, khí chất cũng càng thêm lạnh lẽo nghiêm nghị.
 
 Tu Ân bao giờ mới dễ nói chuyện?
 
 Nhưng dường như dù có dễ nói chuyện hơn nữa, cũng chẳng ảnh hưởng việc mạch não hiện tại của hắn không được bình thường lắm.
 
-Lần trước khiến Tu Ân nhượng bộ là nhờ cái gì? Anh hồi tưởng giây lát——vì mình lấy việc nhảy lầu tự sát ra uy hiếp; dùng lại chiêu nữa à? Không hợp lắm nhỉ……
+Lần trước khiến Tu Ân nhượng bộ là nhờ cái gì? Cậu hồi tưởng giây lát——vì mình lấy việc nhảy lầu tự sát ra uy hiếp; dùng lại chiêu nữa à? Không hợp lắm nhỉ……
 
 Phương Bạch Tuần mặt không cảm xúc suy tính, một món quà kỷ niệm liệu có hơi ít không, hay là mang thêm vài món nữa?
 

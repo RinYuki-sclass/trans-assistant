@@ -6,9 +6,9 @@ Kể từ khi hoàng thất bỏ trốn ra biên cảnh rồi bị bắt giữ, 
 
 Nhưng điều khiến người ta chấn động nhất vẫn là người đứng đầu Liên bang không phải bất kỳ gia tộc nào ở chủ tinh, mà lại là Ai Tư Lam Nhân.
 
-Vị trí đứng đầu tạm thời rơi vào tay Phương Bạch Tuần, nhưng chưa đầy nửa năm đã bị anh lấy cớ sức khỏe không tốt, cần dưỡng bệnh mà từ chối, sau đó cùng Tu Ân biến mất khỏi tầm mắt công chúng.
+Vị trí đứng đầu tạm thời rơi vào tay Phương Bạch Tuần, nhưng chưa đầy nửa năm đã bị cậu lấy cớ sức khỏe không tốt, cần dưỡng bệnh mà từ chối, sau đó cùng Tu Ân biến mất khỏi tầm mắt công chúng.
 
-Với lý do này, cư dân mạng tự khắc suy diễn đủ kiểu. Dù sao ai mà chẳng biết hồi trước loại thuốc khiến người ta phát cuồng kia chính là do Phương Bạch Tuần tìm ra cách hóa giải; giờ anh vì thế mà cáo bệnh nghỉ ngơi, mọi người lập tức càng thêm biết ơn. Thi thoảng nhắc tới vị trưởng quan Kiểm sát cùng cựu thủ lĩnh đã biệt tăm bấy lâu, ai nấy đều bày tỏ sự cảm khái và kính trọng.
+Với lý do này, cư dân mạng tự khắc suy diễn đủ kiểu. Dù sao ai mà chẳng biết hồi trước loại thuốc khiến người ta phát cuồng kia chính là do Phương Bạch Tuần tìm ra cách hóa giải; giờ cậu vì thế mà cáo bệnh nghỉ ngơi, mọi người lập tức càng thêm biết ơn. Thi thoảng nhắc tới vị trưởng quan Kiểm sát cùng cựu thủ lĩnh đã biệt tăm bấy lâu, ai nấy đều bày tỏ sự cảm khái và kính trọng.
 
 Chỉ có bầu không khí trong nội bộ chủ tinh là hơi khác.
 
@@ -30,7 +30,7 @@ Nhân vật trong câu chuyện của hai người từ lâu đã rời xa chủ
 
 “Bảo bối.”
 
-Cạn lời hồi lâu, Phương Bạch Tuần đẩy nhẹ kính râm, bật cười: “Không phải cậu bảo tìm một nơi yên tĩnh nghỉ dưỡng à?”
+Cạn lời hồi lâu, Phương Bạch Tuần đẩy nhẹ kính râm, bật cười: “Không phải anh bảo tìm một nơi yên tĩnh nghỉ dưỡng à?”
 
 Hai người lén đi chơi riêng, chỉ muốn trốn sạch vệ binh và cấp dưới. Tu Ân thì hay lắm, định vị thẳng hai người tới khu du lịch, nhìn dáng vẻ còn là điểm check-in siêu hot nữa.
 
@@ -38,7 +38,7 @@ Sắc mặt Tu Ân cực kỳ khó coi, nghiến răng không chịu nhích thê
 
 Cả hai tiến không được lùi không xong, lại thêm một đoàn du khách ùa tới. Phương Bạch Tuần tóm lấy Tu Ân nhìn quanh một vòng, ấn hắn đang hậm hực ngồi xuống ghế bãi biển, thở hắt ra một hơi.
 
-Anh nghiêm túc bàn bạc với Tu Ân: “…Có lẽ chúng ta không hợp chạy theo trào lưu đâu. Lần sau đừng tự xem cẩm nang nữa.”
+Cậu nghiêm túc bàn bạc với Tu Ân: “…Có lẽ chúng ta không hợp chạy theo trào lưu đâu. Lần sau đừng tự xem cẩm nang nữa.”
 
 Cả hai đều chưa từng có kinh nghiệm đi chơi dài ngày, Tu Ân lại cứ khăng khăng nhất định phải trải qua tuần trăng mật lãng mạn nhất. Thế là dưới sự chọn lọc kỹ càng của hắn, hai người đâm thẳng vào làn sóng #ĐiểmDuLịchÍtNgườiBiết #BáuVật #CặpĐôiToànLiênBangĐềuLàm #MườiThánhĐịaLãngMạnNhấtĐịnhPhảiĐưaBạnLữTới… không thể cứu vãn nổi, trơ mắt nhìn khắp bờ biển toàn các cặp tình nhân sóng đôi.
 
@@ -46,13 +46,13 @@ Nước cam ướp lạnh chua ngọt sảng khoái. Phương Bạch Tuần tho�
 
 Tu Ân hơi nheo mắt, ánh nhìn trầm xuống, quét qua bờ biển từng tấc một, dường như đang nghiêm túc cân nhắc có nên dọn sạch bãi biển luôn không, tiện tay tiễn luôn cái cẩm nang lừa mình.
 
-“Bảo bối, nói đúng ra nhiệm kỳ của tôi vẫn còn bốn năm rưỡi, bây giờ chỉ là cáo bệnh nghỉ ngơi.”
+“Bảo bối, nói đúng ra nhiệm kỳ của em vẫn còn bốn năm rưỡi, bây giờ chỉ là cáo bệnh nghỉ ngơi.”
 
 “Cho nên?” Giọng Tu Ân lạnh băng.
 
-“Bất kỳ bạo loạn nào xảy ra trong nhiệm kỳ của tôi đều sẽ trở thành vết nhơ.” Phương Bạch Tuần cong khóe môi, nhắm mắt nói chậm rãi: “Lợi dụng chức quyền mưu lợi riêng cũng tính. Bảo bối, vì tôi mà nhịn chút đi. Nếu ngày mai chủ tinh nhận được bài báo ‘Trưởng quan Kiểm sát cùng Thủ lĩnh Liên bang công khai lạm quyền mưu lợi riêng’, kỳ nghỉ của chúng ta e rằng chẳng suôn sẻ nổi đâu.”
+“Bất kỳ bạo loạn nào xảy ra trong nhiệm kỳ của em đều sẽ trở thành vết nhơ.” Phương Bạch Tuần cong khóe môi, nhắm mắt nói chậm rãi: “Lợi dụng chức quyền mưu lợi riêng cũng tính. Bảo bối, vì em mà nhịn chút đi. Nếu ngày mai chủ tinh nhận được bài báo ‘Trưởng quan Kiểm sát cùng Thủ lĩnh Liên bang công khai lạm quyền mưu lợi riêng’, kỳ nghỉ của chúng ta e rằng chẳng suôn sẻ nổi đâu.”
 
-“Lỡ bị ép kết thúc kỳ nghỉ thì biết làm sao? Bảo bối, cậu hứa với tôi sau này không cần làm việc nữa mà.” Phương Bạch Tuần tỏ vẻ ủ rũ.
+“Lỡ bị ép kết thúc kỳ nghỉ thì biết làm sao? Bảo bối, anh hứa với em sau này không cần làm việc nữa mà.” Phương Bạch Tuần tỏ vẻ ủ rũ.
 
 “Sẽ không có bài báo nào như thế được đăng đâu.” Giọng Tu Ân càng lạnh lẽo hơn, phảng phất sát khí.
 
@@ -60,9 +60,9 @@ Tu Ân hơi nheo mắt, ánh nhìn trầm xuống, quét qua bờ biển từng 
 
 Bạn lữ luôn có ham muốn bảo vệ quá mạnh mẽ, cũng chẳng đáng yêu như trước nữa, ngày càng bạo lực.
 
-Phương Bạch Tuần đã quá quen, nhấc kính râm lên khen ngợi: “Ít nhất chứng minh cậu rất có mắt nhìn. Bảo bối làm cẩm nang vất vả quá, tại mắt thẩm mỹ của cậu tốt quá nên chọn trúng ngay chỗ được yêu thích nhất.”
+Phương Bạch Tuần đã quá quen, nhấc kính râm lên khen ngợi: “Ít nhất chứng minh anh rất có mắt nhìn. Bảo bối làm cẩm nang vất vả quá, tại mắt thẩm mỹ của anh tốt quá nên chọn trúng ngay chỗ được yêu thích nhất.”
 
-Anh khéo léo thêm chút bâng khuâng, lại hút một ngụm nước cam: “Nếu không nhờ bảo bối đưa tôi tới đây, có khi cả đời tôi cũng chẳng có cơ hội thấy bờ biển đông đúc… thu hút đến thế này.”
+Cậu khéo léo thêm chút bâng khuâng, lại hút một ngụm nước cam: “Nếu không nhờ bảo bối đưa em tới đây, có khi cả đời em cũng chẳng có cơ hội thấy bờ biển đông đúc… thu hút đến thế này.”
 
 Bỏ qua chuyện quá đông người thì hành tinh du lịch này phong cảnh hữu tình, khí hậu dễ chịu, quả đúng là khu nghỉ dưỡng “ít người biết” có tiếng trong Liên bang.
 
@@ -70,7 +70,7 @@ Bỏ qua chuyện quá đông người thì hành tinh du lịch này phong cả
 
 Phương Bạch Tuần phối hợp với hắn, bày ra dáng vẻ quyết ở lì đây không đi: “Cảm ơn bảo bối. Nhìn kìa, đằng xa có đàn cá.”
 
-Nhân lúc Tu Ân ngoan ngoãn quay đầu nhìn theo, anh tiện tay giật phăng chiếc mũ của hắn xuống. Mái tóc vàng mềm mại xõa ra, dưới làn tóc rực rỡ còn ẩn giấu một chấm sáng xanh biếc nhỏ xíu lấp lánh.
+Nhân lúc Tu Ân ngoan ngoãn quay đầu nhìn theo, cậu tiện tay giật phăng chiếc mũ của hắn xuống. Mái tóc vàng mềm mại xõa ra, dưới làn tóc rực rỡ còn ẩn giấu một chấm sáng xanh biếc nhỏ xíu lấp lánh.
 
 Viên đá xanh ấy rốt cuộc vẫn không bị Tu Ân giấu kín vĩnh viễn — hắn không muốn một phần thuộc về Phương Bạch Tuần chỉ nằm trong chiếc hộp tối tăm không thấy ánh mặt trời.
 
@@ -78,10 +78,10 @@ Thế nên hắn đi bấm lỗ tai, phô trương đeo lên người. Lúc này
 
 Phương Bạch Tuần cũng yêu thích không rời tay, lại không nhịn được bóp nhẹ vành tai mềm mại của hắn, chưa bao giờ tán thành mắt thẩm mỹ của Tu Ân đến thế.
 
-“Đẹp thật,” anh khẽ nói: “Bảo bối, hợp với cậu lắm, tôi nên đưa nó cho cậu sớm hơn.” Viên đá quý càng làm nổi bật dung mạo sắc sảo lộng lẫy của Tu Ân.
+“Đẹp thật,” cậu khẽ nói: “Bảo bối, hợp với anh lắm, em nên đưa nó cho anh sớm hơn.” Viên đá quý càng làm nổi bật dung mạo sắc sảo lộng lẫy của Tu Ân.
 
 Dòng hơi ấm nơi vành tai khiến lòng người mềm nhũn. Tâm trí Tu Ân xao xuyến, bị một câu dỗ dành là nguôi ngoai ngay, bỗng thấy biển người đông đúc cũng chẳng còn chướng mắt nữa.
 
-Không còn mũ che khuất, gương mặt dù đã chỉnh sửa đôi chút nhưng vẫn rạng rỡ đầy sắc sảo của Tu Ân thu hút vô số ánh nhìn kinh diễm. Hắn chẳng hề bài xích, ngược lại thuận thế ngả lên người Phương Bạch Tuần, để lộ chiếc khuyên tai ấy, giống như bất kỳ cặp đôi quấn quýt nào khác mà thân mật hôn lên quai hàm anh, tuyên bố chủ quyền.
+Không còn mũ che khuất, gương mặt dù đã chỉnh sửa đôi chút nhưng vẫn rạng rỡ đầy sắc sảo của Tu Ân thu hút vô số ánh nhìn kinh diễm. Hắn chẳng hề bài xích, ngược lại thuận thế ngả lên người Phương Bạch Tuần, để lộ chiếc khuyên tai ấy, giống như bất kỳ cặp đôi quấn quýt nào khác mà thân mật hôn lên quai hàm cậu, tuyên bố chủ quyền.
 
 Nhiều người như thế đều có thể nhìn thấy: Phương Bạch Tuần hoàn toàn thuộc về hắn.

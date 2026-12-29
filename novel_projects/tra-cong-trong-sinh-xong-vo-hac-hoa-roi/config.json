@@ -26,7 +26,7 @@
     "jjwxc": "https://www.jjwxc.net/onebook.php?novelid=9237305"
   },
   "cover_url": "https://pic1.imgdb.cn/item/67e815f00ba3d5a1d7e68975.png",
-  "style_guide": "Chủ công, tinh tế ABO, song A (Alpha × Alpha), song trọng sinh, cường cường, hỗ sủng, cứu rỗi, HE.\nPhương Bạch Tuần (công) × Tu Ân (thụ, hắc hóa, ngoài lạnh trong si tình cố chấp).\n1. Khoảng cách đoạn văn chuẩn \\n\\n, khớp 1:1 với bản gốc.\n2. Lời thoại ngoặc kép cong “...”.\n3. Trần thuật ngôi 3: Phương Bạch Tuần (công) xưng 'anh', Tu Ân (thụ) xưng 'hắn' (hoặc chốt lại theo AGENTS.md).\n4. Cấm đệm đuôi cảm thán thừa trong tự sự (Mục 13).",
+  "style_guide": "Chủ công, tinh tế ABO, song A (Alpha × Alpha), song trọng sinh, cường cường, hỗ sủng, cứu rỗi, HE.\nPhương Bạch Tuần (công, 20 tuổi) × Tu Ân (thụ, 21 tuổi — niên hạ nhẹ tính theo công).\n1. Khoảng cách đoạn văn chuẩn \\n\\n, khớp 1:1 với bản gốc.\n2. Lời thoại ngoặc kép cong “...”.\n3. Trần thuật ngôi 3: Phương Bạch Tuần (công) dùng 'cậu', Tu Ân (thụ) dùng 'hắn'.\n4. Đối thoại: ch_001–ch_078 (Tu Ân: tôi–cậu; Phương Bạch Tuần: tôi–anh); ch_079–ch_103 theo tuổi (Tu Ân: anh–em; Phương Bạch Tuần: em–anh).\n5. Cấm đệm đuôi cảm thán thừa trong tự sự (Mục 13).",
   "confidence_threshold": 0.8,
   "chunk_size": 20,
   "created_at": "2026-12-29T18:01:35+07:00",

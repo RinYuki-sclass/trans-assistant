@@ -10,15 +10,15 @@ Mọi lời phản đối đều vô hiệu.
 
 Thậm chí về sau vì sao bỗng dưng quyết tâm dồn hết tâm sức công lược Tu Ân, và rốt cuộc đã lừa người vào tròng bằng cách nào, Phương Bạch Tuần thử nhớ lại sơ qua một lượt.
 
-Anh nhận ra có lật lại chuyện cũ cũng vô nghĩa.
+Cậu nhận ra có lật lại chuyện cũ cũng vô nghĩa.
 
 Tầm mắt cuối cùng vẫn vô thức rơi trở lại trên người Tu Ân.
 
 Việc dõi theo một người suốt thời gian dài sẽ mang lại ảo giác mãnh liệt về chuyện yêu và được yêu.
 
-Huống hồ anh từng phải lấy vỏ bọc tình yêu, đặt ánh nhìn lên người Tu Ân rồi tự thôi miên bản thân suốt nhiều năm trời.
+Huống hồ cậu từng phải lấy vỏ bọc tình yêu, đặt ánh nhìn lên người Tu Ân rồi tự thôi miên bản thân suốt nhiều năm trời.
 
-Thói quen trong ánh mắt nhất thời khó lòng thay đổi; cái nhìn chứa chan hình bóng đối phương của anh cứ thế nhẹ nhàng lướt qua, đến khi tự mình chưa kịp nhận ra thì trong mắt đã ngập tràn sự chuyên chú khiến người ta mê đắm.
+Thói quen trong ánh mắt nhất thời khó lòng thay đổi; cái nhìn chứa chan hình bóng đối phương của cậu cứ thế nhẹ nhàng lướt qua, đến khi tự mình chưa kịp nhận ra thì trong mắt đã ngập tràn sự chuyên chú khiến người ta mê đắm.
 
 Tu Ân cố tình kéo dài cuộc họp gấp đôi thời gian.
 
@@ -36,9 +36,9 @@ Cuối cùng mới nhận được một câu như ban lệnh đại xá: “Đ�
 
 Hắn đứng dậy rời đi, bước chậm lại tiến về phía nguồn gốc của ánh nhìn mãnh liệt kia; đối phương đã ngủ thiếp đi trong lúc chờ đợi nhàm chán.
 
-Sau khi tinh thần thả lỏng, giữa hai hàng lông mày anh vô thức nhíu chặt, vẫn đang đau đầu vì tinh thần lực rối loạn, bớt đi vẻ hờ hững điềm nhiên thường thấy khi tỉnh táo.
+Sau khi tinh thần thả lỏng, giữa hai hàng lông mày cậu vô thức nhíu chặt, vẫn đang đau đầu vì tinh thần lực rối loạn, bớt đi vẻ hờ hững điềm nhiên thường thấy khi tỉnh táo.
 
-Thuận mắt hơn hẳn. Tu Ân rũ mắt nhìn anh không biểu cảm, giơ tay ấn nhẹ lên khóe môi mím thẳng của đối phương.
+Thuận mắt hơn hẳn. Tu Ân rũ mắt nhìn cậu không biểu cảm, giơ tay ấn nhẹ lên khóe môi mím thẳng của đối phương.
 
 Đội ngũ y tế đã lặng lẽ tiến vào.
 
@@ -76,7 +76,7 @@ Hai bên đều chẳng coi đối phương là người tốt lành gì.
 
 “Cậu vẫn luôn tưởng đó là lần đầu tiên, nên mới có chỗ dựa mà chẳng kiêng nể gì sao?”
 
-Tu Ân thả lỏng toàn thân mặc cho anh cọ tới cọ lui, dứt khoát kề mũi kim thuốc mê lên sau gáy Phương Bạch Tuần; rũ mắt xuống là có thể thấy ống kim loại áp sát làn da hoàn toàn không phòng bị của anh.
+Tu Ân thả lỏng toàn thân mặc cho cậu cọ tới cọ lui, dứt khoát kề mũi kim thuốc mê lên sau gáy Phương Bạch Tuần; rũ mắt xuống là có thể thấy ống kim loại áp sát làn da hoàn toàn không phòng bị của cậu.
 
 Cậy đối phương đang chìm sâu trong tinh thần lực rối loạn chưa tỉnh táo, giọng điệu Tu Ân ôn hòa.
 
@@ -86,21 +86,21 @@ Có luồng sáng chói mắt lướt qua trước tầm nhìn.
 
 Mơ hồ nghe thấy tiếng “tăng liều gây mê”.
 
-Một bàn tay mang cảm giác quen thuộc vẫn luôn nắm chặt lấy tay mình, khiến lòng người an tâm đôi chút, rồi anh lại chìm vào giấc ngủ sâu.
+Một bàn tay mang cảm giác quen thuộc vẫn luôn nắm chặt lấy tay mình, khiến lòng người an tâm đôi chút, rồi cậu lại chìm vào giấc ngủ sâu.
 
-Lúc tỉnh lại lần nữa, anh chỉ thấy cả người chỗ nào cũng là lạ.
+Lúc tỉnh lại lần nữa, cậu chỉ thấy cả người chỗ nào cũng là lạ.
 
 Bên cạnh không có ai, Phương Bạch Tuần xem giờ mới phát hiện mình ngủ một giấc trưa tới tận hoàng hôn, hiện tại đã tới lúc mặt trời lặn.
 
-Anh cảm nhận thử xem cơ thể rốt cuộc khác thường ở chỗ nào, nhưng phát hiện thay đổi duy nhất chỉ là tinh thần lực dường như ổn định hơn.
+Cậu cảm nhận thử xem cơ thể rốt cuộc khác thường ở chỗ nào, nhưng phát hiện thay đổi duy nhất chỉ là tinh thần lực dường như ổn định hơn.
 
 Chẳng có duyên ngắm hoàng hôn.
 
-Tu Ân không có ở bên, bản thân anh cũng mất luôn quyền hóng gió bên cửa sổ, rèm cửa đã kéo kín mít, còn giọng nói của Tu Ân vang lên đúng giờ ngay sau khi Phương Bạch Tuần thức dậy.
+Tu Ân không có ở bên, bản thân cậu cũng mất luôn quyền hóng gió bên cửa sổ, rèm cửa đã kéo kín mít, còn giọng nói của Tu Ân vang lên đúng giờ ngay sau khi Phương Bạch Tuần thức dậy.
 
 “Tôi đang ở trong bếp, qua đây ăn cơm.”
 
-Anh lần theo chỉ dẫn tìm tới, phát hiện vệ binh trong nhà thế mà lại biến mất; âm thầm quan sát hệ thống phòng thủ trong nhà một lượt, anh thất vọng nhận ra hệ thống phòng vệ vẫn đang bật.
+Cậu lần theo chỉ dẫn tìm tới, phát hiện vệ binh trong nhà thế mà lại biến mất; âm thầm quan sát hệ thống phòng thủ trong nhà một lượt, cậu thất vọng nhận ra hệ thống phòng vệ vẫn đang bật.
 
 Tự mình xông ra ngoài sẽ kích hoạt cảnh báo.
 
@@ -112,13 +112,13 @@ Vẻ mặt nghiêm túc của Tu Ân lúc này còn khó xử hơn cả lúc đi
 
 Cả gương mặt cố tỏ ra nghiêm nghị để trông mình có vẻ thành thạo ung dung.
 
-Phương Bạch Tuần hỏi: “Cậu đang làm gì thế?”
+Phương Bạch Tuần hỏi: “Anh đang làm gì thế?”
 
-Nhận ra sự căng thẳng của hắn, anh lại kéo dài âm cuối bổ sung thêm một câu: “Bảo bối đang làm gì thế?”
+Nhận ra sự căng thẳng của hắn, cậu lại kéo dài âm cuối bổ sung thêm một câu: “Bảo bối đang làm gì thế?”
 
 “Câm miệng!” Tu Ân nghe xong lại càng cảm thấy mình bị chế giễu, nghiến răng chẳng thèm ngoảnh đầu mà xua đuổi: “Cậu ra ngoài trước đi, làm xong tôi sẽ gọi cậu.”
 
-Lẽ ra hắn không nên thấy anh vừa làm phẫu thuật xong mà bỗng dưng muốn bù đắp chút gì đó, để rồi chọn phải cái cách mất mặt thế này.
+Lẽ ra hắn không nên thấy cậu vừa làm phẫu thuật xong mà bỗng dưng muốn bù đắp chút gì đó, để rồi chọn phải cái cách mất mặt thế này.
 
 Tên món ăn ghi trên công thức hắn còn nhận chẳng ra mặt chữ! Lượng vừa đủ với canh lửa rốt cuộc là có ý nghĩa gì, thuốc dinh dưỡng rõ ràng đã phổ biến tới mức này… Ngày mai hạ lệnh cấm tiệt thứ gọi là đồ ăn tồn tại ở biên cảnh luôn!
 
@@ -126,9 +126,9 @@ Tận hưởng cuộc sống toàn là dối trá, xuống bếp đích thị l�
 
 Phương Bạch Tuần chẳng nhúc nhích bước chân: “Tôi đâu có ngại bảo bối hạ độc mình ngay trước mặt đâu.”
 
-Chọc cho người ta xù lông thành công, anh cong môi cười tủm tỉm đón nhận cái lườm cảnh cáo từ Tu Ân.
+Chọc cho người ta xù lông thành công, cậu cong môi cười tủm tỉm đón nhận cái lườm cảnh cáo từ Tu Ân.
 
-Lúc này anh mới phát hiện Tu Ân thế mà vẫn để nguyên cái cổ bị mình cắn ra dấu răng đi qua đi lại, nhịn không được liếc nhìn thêm một cái, lần nữa chọc cho kẻ vốn đang bực bội chuyển sang thẹn quá hóa giận.
+Lúc này cậu mới phát hiện Tu Ân thế mà vẫn để nguyên cái cổ bị mình cắn ra dấu răng đi qua đi lại, nhịn không được liếc nhìn thêm một cái, lần nữa chọc cho kẻ vốn đang bực bội chuyển sang thẹn quá hóa giận.
 
 Tu Ân hậm hực giật phăng mái tóc vàng dài ngang lưng đang buông xõa lơi lỏng sau gáy, đến cả đuôi tóc cũng mang theo khí thế phô trương thanh thế, vung đánh tách một tiếng ra sau lưng, lắc mạnh đầy hậm hực.
 
@@ -136,7 +136,7 @@ Hắn tiếp tục trút giận bằng cách đổ thêm nguyên liệu vào khu
 
 Thứ đó lập tức hòa quyện cùng đống bầy nhầy bên trong, khiến Phương Bạch Tuần nhíu chặt mày.
 
-“Khoan đã,” Phương Bạch Tuần nhìn đống bột sền sệt nóng rực bỗng phồng to trong chớp mắt trên bếp lửa, sải bước tiến tới kéo giật Tu Ân lùi lại, “cậu bỏ thứ gì vào trong đấy thế?”
+“Khoan đã,” Phương Bạch Tuần nhìn đống bột sền sệt nóng rực bỗng phồng to trong chớp mắt trên bếp lửa, sải bước tiến tới kéo giật Tu Ân lùi lại, “anh bỏ thứ gì vào trong đấy thế?”
 
 Đống bột nhão kia đã phun trào như núi lửa phủ kín cả mặt bếp, tỏa ra mùi khét lẹt quyện lẫn vị ngọt không ngừng.
 
@@ -146,7 +146,7 @@ Sau khi kéo Tu Ân lùi lại, Phương Bạch Tuần vội vàng tắt bếp, 
 
 Động tác vừa dịu dàng vừa cứng rắn: “Có bị thương chỗ nào không? Có bị bắn bẩn lên người không?”
 
-Anh nắn mặt Tu Ân kiểm tra đi kiểm tra lại, phát hiện quả thực chỉ còn nét bực dọc chưa kịp tan đi cùng vẻ ngỡ ngàng nhiều hơn thế, bèn dở khóc dở cười vừa giúp Tu Ân buộc lại mái tóc.
+Cậu nắn mặt Tu Ân kiểm tra đi kiểm tra lại, phát hiện quả thực chỉ còn nét bực dọc chưa kịp tan đi cùng vẻ ngỡ ngàng nhiều hơn thế, bèn dở khóc dở cười vừa giúp Tu Ân buộc lại mái tóc.
 
 Đầu ngón tay thành thạo hất nhẹ từng lọn tóc, ánh vàng rực rỡ tựa như chảy trôi qua kẽ tay, thuần thục tết thành một bím tóc buông lỏng vừa gọn gàng ở nhà lại vừa tinh tế sau lưng hắn.
 
@@ -158,7 +158,7 @@ Người này mất hết nanh vuốt, đôi tay không được phép tiếp x�
 
 Phương Bạch Tuần đáp: “Ừ, hiểu rồi.”
 
-Anh trực tiếp ấn giữ vai Tu Ân, vươn tay bấm mở công thức nấu ăn hắn vừa xem ban nãy, vẫn thấy tò mò không hiểu sao Tu Ân có thể nấu ra cảnh tượng núi lửa phun trào.
+Cậu trực tiếp ấn giữ vai Tu Ân, vươn tay bấm mở công thức nấu ăn hắn vừa xem ban nãy, vẫn thấy tò mò không hiểu sao Tu Ân có thể nấu ra cảnh tượng núi lửa phun trào.
 
 “Không được xem! Cậu không có tư cách tiếp xúc với thứ kết nối mạng Tinh tế.” Máy chiếu lập tức bị tắt phụp.
 
@@ -166,7 +166,7 @@ Tu Ân không muốn thừa nhận bản thân chỉ định làm món tráng mi
 
 Hắn sầm mặt tức tối nói: “Sau này cậu cấm được ăn cơm.”
 
-“Độc tài quá đấy bảo bối, việc cậu không biết nấu ăn với việc tôi có được ăn cơm hay không sao lại gộp chung vào làm một thế?”
+“Độc tài quá đấy bảo bối, việc anh không biết nấu ăn với việc tôi có được ăn cơm hay không sao lại gộp chung vào làm một thế?”
 
 Tu Ân chẳng nói chẳng rằng, đã bước những bước nặng nề xuống tầng hầm lấy thuốc dinh dưỡng.
 
@@ -182,10 +182,10 @@ Hắn đang tự tức bản thân vì không hoàn thành nổi sự bù đắp
 
 Tuy không rõ tại sao đối phương bỗng dưng nổi hứng muốn nấu ăn.
 
-Nhưng nhìn dáng vẻ ăn quả đắng lại xù lông của hắn, anh vẫn thấy thú vị; trong mắt anh phủ sẵn lớp kính lọc vô hại dành cho Tu Ân, nhìn hắn nhe nanh múa vuốt tuyên bố chủ quyền, dẫu Tu Ân có lạnh mặt sát khí đằng đằng thì anh vẫn chẳng có cảm giác nguy hiểm.
+Nhưng nhìn dáng vẻ ăn quả đắng lại xù lông của hắn, cậu vẫn thấy thú vị; trong mắt cậu phủ sẵn lớp kính lọc vô hại dành cho Tu Ân, nhìn hắn nhe nanh múa vuốt tuyên bố chủ quyền, dẫu Tu Ân có lạnh mặt sát khí đằng đằng thì cậu vẫn chẳng có cảm giác nguy hiểm.
 
-Đáy mắt lóe lên tia cười, anh cố gắng phân biệt mục đích của Tu Ân: “Bảo bối, bộ dạng bây giờ của cậu chẳng giống đang đối xử với tù nhân chút nào, đang định tự tay nuôi tôi đấy à?”
+Đáy mắt lóe lên tia cười, cậu cố gắng phân biệt mục đích của Tu Ân: “Bảo bối, bộ dạng bây giờ của anh chẳng giống đang đối xử với tù nhân chút nào, đang định tự tay nuôi tôi đấy à?”
 
-Anh nghiêng đầu quan sát dấu răng trên cổ Tu Ân, nheo mắt hồi tưởng lại thái độ của hắn sau khi mình bị bắt về.
+Cậu nghiêng đầu quan sát dấu răng trên cổ Tu Ân, nheo mắt hồi tưởng lại thái độ của hắn sau khi mình bị bắt về.
 
-Chợt nhớ tới một chủ đề từng bị bản thân lảng tránh cho qua: “Dùng tinh thần lực xoa dịu cho tôi, tại sao lại cần cậu dâng tuyến thể lên?”
+Chợt nhớ tới một chủ đề từng bị bản thân lảng tránh cho qua: “Dùng tinh thần lực xoa dịu cho tôi, tại sao lại cần anh dâng tuyến thể lên?”

@@ -2,7 +2,7 @@ Chương 75: Thói xấu thâm căn cố đế
 
 Đang tiến hành kiểm tra, Phương Bạch Tuần vừa cúi đầu liền chạm phải ánh mắt chẳng mấy vui vẻ của Tu Ân.
 
-Thấy Phương Bạch Tuần nhìn sang, sắc mặt hắn thoáng chốc rạng rỡ hẳn, đôi mắt dâng lên tầng sương xanh đầy hân hoan, lặng lẽ ngắm nhìn anh.
+Thấy Phương Bạch Tuần nhìn sang, sắc mặt hắn thoáng chốc rạng rỡ hẳn, đôi mắt dâng lên tầng sương xanh đầy hân hoan, lặng lẽ ngắm nhìn cậu.
 
 Phương Bạch Tuần khẽ nhíu mày đến mức khó nhận ra, nhắc nhở: “Nhắm mắt.”
 
@@ -12,7 +12,7 @@ Tu Ân nhắm mắt lại mở ra: “Cậu đã hứa với tôi sẽ luôn ở
 
 Nhận được câu trả lời khẳng định, Tu Ân thả lỏng cơ thể, vẫn mang chút bất an mặc cho thuốc trợ ngủ len vào khoang mũi mình, chìm sâu vào giấc ngủ.
 
-Phương Bạch Tuần bèn dõi theo tiến trình kiểm tra của Tu Ân; phần lớn số liệu anh đều đọc hiểu được, nhưng chính vì hiểu rõ trạng thái hiện tại của Tu Ân, Phương Bạch Tuần trái lại càng thêm trầm mặc.
+Phương Bạch Tuần bèn dõi theo tiến trình kiểm tra của Tu Ân; phần lớn số liệu cậu đều đọc hiểu được, nhưng chính vì hiểu rõ trạng thái hiện tại của Tu Ân, Phương Bạch Tuần trái lại càng thêm trầm mặc.
 
 Không ổn.
 
@@ -76,7 +76,7 @@ Mang theo cơn buồn ngủ, giọng mũi nghèn nghẹt: “Mấy giờ rồi?�
 
 Phương Bạch Tuần nhìn động tác thuần thục tự nhiên của hắn, trong lòng chợt khựng lại một nhịp, lúc này mới đáp: “Ngủ được hai tiếng, dược hiệu vẫn còn dư lại, ngủ thêm lát nữa nhé?”
 
-Trong lúc nói chuyện, anh cúi người đặt Tu Ân lên giường, đưa tay gỡ cánh tay hắn xuống.
+Trong lúc nói chuyện, cậu cúi người đặt Tu Ân lên giường, đưa tay gỡ cánh tay hắn xuống.
 
 “Thuốc gì cơ…”
 
@@ -86,7 +86,7 @@ Lực tay lại chẳng hề nới lỏng theo động tác của Phương Bạc
 
 Hai người lún sâu vào tấm đệm mềm mại, độ cong của chiếc giường tự động biến đổi thành hình dáng thích hợp cho giấc ngủ, ánh đèn trong phòng cũng tự động chuyển sang sắc màu dịu êm ám muội.
 
-Tu Ân hơi nheo mắt, lười biếng rúc bên cạnh Phương Bạch Tuần; lúc xoay người gác chân lên cẳng chân Phương Bạch Tuần, một bàn tay khác lại tự nhiên như nước chảy luồn vào dưới vạt áo anh; giữa làn da không còn khoảng cách ngăn trở, Tu Ân hài lòng khẽ hừ hai tiếng, ôm lấy Phương Bạch Tuần cọ cọ, treo hẳn cả người lên anh.
+Tu Ân hơi nheo mắt, lười biếng rúc bên cạnh Phương Bạch Tuần; lúc xoay người gác chân lên cẳng chân Phương Bạch Tuần, một bàn tay khác lại tự nhiên như nước chảy luồn vào dưới vạt áo cậu; giữa làn da không còn khoảng cách ngăn trở, Tu Ân hài lòng khẽ hừ hai tiếng, ôm lấy Phương Bạch Tuần cọ cọ, treo hẳn cả người lên cậu.
 
 Một loạt động tác trôi chảy như mây bay nước chảy, Tu Ân quen thói thành tự nhiên, thoải mái tựa đang ngâm mình trong nước ấm, uể oải cất tiếng: “Ôm tôi đi.”
 
@@ -100,7 +100,7 @@ Tới lúc này, Tu Ân mới hài lòng.
 
 Bộ dạng hùng hồn đương nhiên tới mức có vài phần kiêu căng được nuông chiều ấy, quả thực là… khiến Phương Bạch Tuần thấy quen thuộc hơn nữa.
 
-Anh đè nén cảm giác quen thuộc mãnh liệt xuống, vẻ mặt kỳ quái nhìn đỉnh đầu đang cựa quậy của Tu Ân, nhất thời cạn lời không biết nói sao.
+Cậu đè nén cảm giác quen thuộc mãnh liệt xuống, vẻ mặt kỳ quái nhìn đỉnh đầu đang cựa quậy của Tu Ân, nhất thời cạn lời không biết nói sao.
 
 Tư duy thoái hóa, bản tính không còn che giấu.
 
@@ -108,7 +108,7 @@ Ngay cả những tật xấu nhỏ đặt ở kiếp trước phải kết hôn
 
 Bước tiếp theo, có phải Tu Ân sắp sửa—
 
-Dòng suy nghĩ trong đầu Phương Bạch Tuần đứt phựt, vô cảm nhìn Tu Ân quả nhiên không ngoài dự đoán bắt đầu cắn người, dùng đầu răng tì lên xương quai xanh anh như đang mài răng, mút hôn đầy vu vơ.
+Dòng suy nghĩ trong đầu Phương Bạch Tuần đứt phựt, vô cảm nhìn Tu Ân quả nhiên không ngoài dự đoán bắt đầu cắn người, dùng đầu răng tì lên xương quai xanh cậu như đang mài răng, mút hôn đầy vu vơ.
 
 Y hệt sự bá đạo chẳng nói đạo lý ở kiếp trước.
 
@@ -118,11 +118,11 @@ Nào ngờ là bẩm sinh sẵn có?
 
 Thấy Tu Ân mắt còn lười mở mà đã gặm một mảng xương quai xanh của mình ướt nhẹp, lại còn có xu hướng lần xuống dưới, mi tâm Phương Bạch Tuần giật thót.
 
-Anh vươn tay túm Tu Ân ra, một bàn tay giữ lấy cằm hắn, ép hắn ngẩng đầu lên: “Không ngủ thì dậy đi, bên ngoài còn đang đợi cậu chủ trì đại cục đấy.”
+Cậu vươn tay túm Tu Ân ra, một bàn tay giữ lấy cằm hắn, ép hắn ngẩng đầu lên: “Không ngủ thì dậy đi, bên ngoài còn đang đợi anh chủ trì đại cục đấy.”
 
 “Không muốn.”
 
-Tu Ân từ chối thẳng thừng, cuối cùng cũng chịu hé nửa mí mắt; đôi đồng tử tựa làn khói sương núi non ươn ướt nhìn Phương Bạch Tuần, rồi lại nhìn chằm chằm đôi môi anh.
+Tu Ân từ chối thẳng thừng, cuối cùng cũng chịu hé nửa mí mắt; đôi đồng tử tựa làn khói sương núi non ươn ướt nhìn Phương Bạch Tuần, rồi lại nhìn chằm chằm đôi môi cậu.
 
 Hắn ngáp một cái chẳng mấy thật tâm: “Không đi đâu, tôi muốn đi ngủ.”
 
@@ -138,7 +138,7 @@ Giống hệt kiếp trước, hễ có chút cơ hội là lập tức theo b�
 
 Sắc mặt Phương Bạch Tuần tối sầm, bóp cằm ấn Tu Ân xuống, cho tới khi đôi môi sượt qua tai Tu Ân.
 
-Anh cắn nhẹ lên dái tai Tu Ân chỉ nếm qua rồi thôi, một tay ấn giữ vòng eo đang vô thức run rẩy của hắn: “Bảo bối muốn gì mới chịu ngoan ngoãn đi ngủ đây?”
+Cậu cắn nhẹ lên dái tai Tu Ân chỉ nếm qua rồi thôi, một tay ấn giữ vòng eo đang vô thức run rẩy của hắn: “Bảo bối muốn gì mới chịu ngoan ngoãn đi ngủ đây?”
 
 Yết hầu Tu Ân nuốt khan một cái đầy nóng bỏng, nóng lòng nhích lại gần, nhắm thẳng vào đôi môi đang khép mở của Phương Bạch Tuần.
 
@@ -152,17 +152,17 @@ Tu Ân vừa bất mãn vừa kinh ngạc, ngẩng lên nhìn Phương Bạch Tu
 
 Thấy nhiều thành ra miễn dịch, Phương Bạch Tuần nhướng mày đầy xấu tính nhìn hắn, không định để Tu Ân đắc thủ dễ dàng như vậy, giả vờ khó hiểu hỏi: “Sao thế? Bảo bối rốt cuộc muốn cái gì, nói tôi nghe xem.”
 
-Đây đâu phải cô vợ nhỏ có thói hư được anh tự tay chiều chuộng ở kiếp trước.
+Đây đâu phải cô vợ nhỏ có thói hư được cậu tự tay chiều chuộng ở kiếp trước.
 
 Tật xấu của chính Tu Ân, chẳng việc gì phải chiều theo mọi lúc mọi nơi.
 
 Bị từ chối, Tu Ân ngơ ngác chớp chớp mắt, vẫn cố tìm cách qua loa cho xong.
 
-Hai tay áp trở lại người Phương Bạch Tuần, muốn trèo lên bám dính vào anh lần nữa: “Tôi bảo tôi buồn ngủ.”
+Hai tay áp trở lại người Phương Bạch Tuần, muốn trèo lên bám dính vào cậu lần nữa: “Tôi bảo tôi buồn ngủ.”
 
 “Ồ, vậy bảo bối ngủ trước đi, tôi không làm phiền.” Phương Bạch Tuần buông tay, làm bộ đứng dậy rời đi.
 
-Tu Ân hoàn toàn cuống lên, cơn buồn ngủ do thuốc mang lại chẳng còn sót bao nhiêu, kéo giật Phương Bạch Tuần lại rồi ngồi vắt ngang lên đùi anh, trông hệt như kẻ đi đòi nợ: “Không hôn à.”
+Tu Ân hoàn toàn cuống lên, cơn buồn ngủ do thuốc mang lại chẳng còn sót bao nhiêu, kéo giật Phương Bạch Tuần lại rồi ngồi vắt ngang lên đùi cậu, trông hệt như kẻ đi đòi nợ: “Không hôn à.”
 
 Hôn chúc ngủ ngon đâu!
 
@@ -172,11 +172,11 @@ Phương Bạch Tuần lại nhướng mày: “Muốn hôn sao? Bảo bối kh�
 
 Quả nhiên ngang ngược vô lý.
 
-Phương Bạch Tuần nhạt giọng hỏi lại: “Tôi hứa hẹn với cậu chuyện hôn hít bao giờ?”
+Phương Bạch Tuần nhạt giọng hỏi lại: “Tôi hứa hẹn với anh chuyện hôn hít bao giờ?”
 
 Sau khi sống chung, kết hôn ngần ấy năm, lần nào chẳng có!
 
-Tu Ân không sao hiểu nổi tại sao Phương Bạch Tuần bỗng dưng trở mặt không nhận người, anh thậm chí đến cả tiếng bảo bối cũng chẳng thèm gọi nữa!
+Tu Ân không sao hiểu nổi tại sao Phương Bạch Tuần bỗng dưng trở mặt không nhận người, cậu thậm chí đến cả tiếng bảo bối cũng chẳng thèm gọi nữa!
 
 Hắn tức tối không chịu nổi, chút trí lực ít ỏi còn sót lại chẳng đủ để phân tích tình hình hiện tại, bèn dứt khoát nhân lúc Phương Bạch Tuần không phòng bị, hung hăng cúi xuống hôn tới.
 
@@ -188,7 +188,7 @@ Cảm xúc bực bội cũng bị tình ý cuồn cuộn phủ lấp; hắn th�
 
 Chính là như vậy, không chỉ phải hôn, mà còn phải hôn mạnh bạo hơn chút nữa.
 
-Sẽ mềm nhũn cả người, rồi gối lên cánh tay anh chìm vào giấc ngủ, bên cạnh chỉ còn lại hơi thở của một mình Phương Bạch Tuần, thế giới theo đó lùi xa, chỉ cần yên tâm bước vào mộng đẹp, ngày hôm sau lại có nụ hôn chào buổi sáng mới.
+Sẽ mềm nhũn cả người, rồi gối lên cánh tay cậu chìm vào giấc ngủ, bên cạnh chỉ còn lại hơi thở của một mình Phương Bạch Tuần, thế giới theo đó lùi xa, chỉ cần yên tâm bước vào mộng đẹp, ngày hôm sau lại có nụ hôn chào buổi sáng mới.
 
 Mãi mãi như thế, đừng tỉnh lại, sau khi tỉnh dậy Phương Bạch Tuần nhất định sẽ lại không cần hắn nữa….
 
@@ -200,21 +200,21 @@ Không có cái gọi là tỉnh lại.
 
 Như hiện tại mới là bình thường.
 
-Tu Ân bị hôn đến thở hổn hển, ngoan ngoãn vòng tay ôm lấy eo Phương Bạch Tuần, đầu càng lúc càng vùi sâu hơn, cuối cùng rúc hẳn vào lòng anh.
+Tu Ân bị hôn đến thở hổn hển, ngoan ngoãn vòng tay ôm lấy eo Phương Bạch Tuần, đầu càng lúc càng vùi sâu hơn, cuối cùng rúc hẳn vào lòng cậu.
 
 Trước khi ngủ say, hắn nói mớ khe khẽ: “Vậy giờ cậu đã hứa với tôi rồi đấy, sau này không được nuốt lời.”
 
-Đầu ngón tay Phương Bạch Tuần vuốt qua đuôi tóc Tu Ân, hồi lâu sau mới lên tiếng: “Cậu có thể tới lấy bất cứ lúc nào, tôi sẽ ở bên cậu.”
+Đầu ngón tay Phương Bạch Tuần vuốt qua đuôi tóc Tu Ân, hồi lâu sau mới lên tiếng: “Anh có thể tới lấy bất cứ lúc nào, tôi sẽ ở bên anh.”
 
 Dẫu sao Tu Ân quả thực bẩm sinh rất biết tự đòi phúc lợi cho mình.
 
 Hễ dỗ một lần, để hắn thăm dò ra giới hạn nhượng bộ, Tu Ân lập tức được đằng chân lân đằng đầu; thứ hắn muốn, dẫu có gào thét điên cuồng, bất chấp hình tượng làm ầm lên cũng phải đoạt cho bằng được.
 
-Giống như kiếp trước cố chấp giam cầm anh là đang làm ầm, giống như hiện tại giả vờ đáng thương, chẳng qua là cùng một thủ đoạn, đổi sang cách thức khác để diễn lại.
+Giống như kiếp trước cố chấp giam cầm cậu là đang làm ầm, giống như hiện tại giả vờ đáng thương, chẳng qua là cùng một thủ đoạn, đổi sang cách thức khác để diễn lại.
 
 Nhưng thủ đoạn này Phương Bạch Tuần lại quen thuộc hơn.
 
-Thế nên theo vô thức, cùng lúc đại não nhắc nhở bản thân vẫn cần cảnh giác, anh đã đi trước một bước thuận theo.
+Thế nên theo vô thức, cùng lúc đại não nhắc nhở bản thân vẫn cần cảnh giác, cậu đã đi trước một bước thuận theo.
 
 Có thích không? Phương Bạch Tuần tự hỏi lòng.
 

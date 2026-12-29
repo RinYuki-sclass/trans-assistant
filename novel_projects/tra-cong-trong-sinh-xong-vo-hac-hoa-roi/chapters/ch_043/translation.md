@@ -1,12 +1,12 @@
 Chương 44: Cắn lại
 
-Nước ấm vừa miệng, nằm trong lòng bàn tay Phương Bạch Tuần. Sau khi ngâm quá lâu trong làn nước nguội dần, vừa chạm vào thành cốc, đầu ngón tay anh theo bản năng siết chặt.
+Nước ấm vừa miệng, nằm trong lòng bàn tay Phương Bạch Tuần. Sau khi ngâm quá lâu trong làn nước nguội dần, vừa chạm vào thành cốc, đầu ngón tay cậu theo bản năng siết chặt.
 
 Ngoan ngoãn uống một hơi cạn sạch.
 
 Yết hầu khẽ động, giọt nước trượt xuống từ khóe môi hòa lẫn vào dòng nước.
 
-Khóe mắt Tu Ân liếc qua chiếc cốc pha lê trống rỗng, ánh mắt tối tăm, dứt ánh nhìn khỏi đường hàm khẽ cử động của anh.
+Khóe mắt Tu Ân liếc qua chiếc cốc pha lê trống rỗng, ánh mắt tối tăm, dứt ánh nhìn khỏi đường hàm khẽ cử động của cậu.
 
 Vừa kéo Phương Bạch Tuần đứng dậy, hắn vừa điềm nhiên trầm giọng hỏi đầy bất mãn: “Ngủ trưa mà làm bản thân ra nông nỗi này, cậu mang bộ dạng thế này bảo tôi làm sao yên tâm cho cậu rời đi?”
 
@@ -18,7 +18,7 @@ Phương Bạch Tuần đứng chẳng ra dáng, ngả nghiêng tựa lên ngư�
 
 “Bình thường.” Hắn nhàn nhạt đáp: “Nếu không yên tâm thì hôm khác kiểm tra tổng quát lại một lần.”
 
-“Thôi bỏ đi, cậu nói bình thường là được.”
+“Thôi bỏ đi, anh nói bình thường là được.”
 
 Đang nói chuyện, hai người đã đứng hẳn dậy.
 
@@ -26,11 +26,11 @@ Phương Bạch Tuần tựa nửa người vào Tu Ân, khoác một chiếc á
 
 Cứ thế ướt nhẹp làm lây sang người Tu Ân rất nhanh, nước từ mái tóc càng thấm hết vào cổ và vai hắn.
 
-Trên người chẳng thoải mái chút nào, Tu Ân lùi lại một bước, bàn tay luồn vào chân tóc Phương Bạch Tuần định nâng đầu anh lên: “Thay bộ đồ khô ráo trước rồi ngủ tiếp.”
+Trên người chẳng thoải mái chút nào, Tu Ân lùi lại một bước, bàn tay luồn vào chân tóc Phương Bạch Tuần định nâng đầu cậu lên: “Thay bộ đồ khô ráo trước rồi ngủ tiếp.”
 
 Dược hiệu sẽ khiến suy nghĩ trì trệ, ý chí vận động suy giảm dẫn đến mệt mỏi buồn ngủ quả thực là bình thường.
 
-Nhìn anh ngủ yên ổn vẫn hơn là lúc nào cũng chăm chăm nghĩ chuyện rời đi.
+Nhìn cậu ngủ yên ổn vẫn hơn là lúc nào cũng chăm chăm nghĩ chuyện rời đi.
 
 Nào ngờ Phương Bạch Tuần chỉ ậm ừ “ưm” một tiếng coi như đáp lại.
 
@@ -40,7 +40,7 @@ Lập tức, một màn mưa từ trên đỉnh đầu đổ ập xuống.
 
 Bàn tay Phương Bạch Tuần nắm lấy tay Tu Ân khẽ siết chặt.
 
-Nhờ cúi đầu và màn nước che chắn, anh nhổ ngụm nước vừa uống vào trước ngực Tu Ân, hòa làm một với dải tia nước đều đặn từ trên đỉnh đầu, Tu Ân không hề phát hiện bất cứ điều gì bất thường.
+Nhờ cúi đầu và màn nước che chắn, cậu nhổ ngụm nước vừa uống vào trước ngực Tu Ân, hòa làm một với dải tia nước đều đặn từ trên đỉnh đầu, Tu Ân không hề phát hiện bất cứ điều gì bất thường.
 
 Lúc ngẩng đầu lên lần nữa, đuôi mắt Phương Bạch Tuần lại đỏ hoe.
 
@@ -50,7 +50,7 @@ Tu Ân sinh nghi trong lòng, nhíu mày đưa tay chạm lên: “Mắt khó ch
 
 “Ừm.” Phương Bạch Tuần cọ nhẹ vào lòng bàn tay hắn, lại mệt mỏi dán lên người Tu Ân.
 
-Giọng nói mang theo hơi nước ẩm ướt, phải nói là mềm mại đến lạ: “Đau đầu, ôm cậu thấy dễ chịu lắm, trưởng quan ở bên tôi một lát được không?”
+Giọng nói mang theo hơi nước ẩm ướt, phải nói là mềm mại đến lạ: “Đau đầu, ôm anh thấy dễ chịu lắm, trưởng quan ở bên tôi một lát được không?”
 
 Chút cảnh giác mỏng manh trong lòng Tu Ân lập tức tan thành mây khói.
 
@@ -62,7 +62,7 @@ Hắn đặt tay ở chân tóc Phương Bạch Tuần, động tác dịu dàng
 
 Ánh mắt cụp xuống lại âm u lan tỏa, đầy xâm lược xuyên qua chiếc áo choàng tắm ướt đẫm của Phương Bạch Tuần.
 
-Dùng ánh mắt gặm nhấm từng tấc đường nét sau lưng ẩn hiện dưới lớp vải, tia nhìn gần như ăn sâu vào tận xương tủy, hận không thể càn quét vào từng ngóc ngách trên cơ thể anh, nhưng lực tay đặt lên người Phương Bạch Tuần lại kiềm chế ôn hòa.
+Dùng ánh mắt gặm nhấm từng tấc đường nét sau lưng ẩn hiện dưới lớp vải, tia nhìn gần như ăn sâu vào tận xương tủy, hận không thể càn quét vào từng ngóc ngách trên cơ thể cậu, nhưng lực tay đặt lên người Phương Bạch Tuần lại kiềm chế ôn hòa.
 
 Lúc tham luyến nhất cũng chỉ để lại một nụ hôn khẽ lạnh lẽo, cánh môi chạm vào sâu nơi mang tai Phương Bạch Tuần, hít sâu dấu vết dòng máu đang chảy.
 
@@ -76,29 +76,29 @@ Hắn khẽ thì thầm: “Cứ mãi như thế này đi, đây chính là ý n
 
 -
 
-Sau khi Phương Bạch Tuần tỉnh lại, đầu óc anh tỉnh táo hơn bao giờ hết.
+Sau khi Phương Bạch Tuần tỉnh lại, đầu óc cậu tỉnh táo hơn bao giờ hết.
 
-Anh đã nhổ ra cốc nước trái cây thứ hai cùng chỗ nước Tu Ân mang tới sau đó; bộ não bị sương mù bao phủ suốt mấy ngày liền bỗng quang đãng như vén mây thấy trời, ngoảnh nhìn lại sự hỗn độn những ngày qua cứ như một giấc mộng.
+Cậu đã nhổ ra cốc nước trái cây thứ hai cùng chỗ nước Tu Ân mang tới sau đó; bộ não bị sương mù bao phủ suốt mấy ngày liền bỗng quang đãng như vén mây thấy trời, ngoảnh nhìn lại sự hỗn độn những ngày qua cứ như một giấc mộng.
 
-Dùng thái độ bình tĩnh hồi tưởng lại, anh kinh hồn bạt vía trước dáng vẻ bản thân bị thuần hóa trong vô hình, thậm chí không nói rõ được lớp sương mù bao trùm đầu óc này bắt đầu từ lúc nào, giữa chốn vô tung vô tích ấy, anh đã đánh mất cảnh giác với Tu Ân.
+Dùng thái độ bình tĩnh hồi tưởng lại, cậu kinh hồn bạt vía trước dáng vẻ bản thân bị thuần hóa trong vô hình, thậm chí không nói rõ được lớp sương mù bao trùm đầu óc này bắt đầu từ lúc nào, giữa chốn vô tung vô tích ấy, cậu đã đánh mất cảnh giác với Tu Ân.
 
 Vết nứt thoáng hiện trên chiếc cốc pha lê hệt như hồi chuông cảnh báo nổ tung, kéo lý trí quay về trong chớp mắt, xé toạc thứ thuốc mê hồn Tu Ân rót cho mình.
 
 Tu Ân điên thật, có con chip vẫn chưa đủ, vậy mà lại sớm bỏ thuốc mình từ lúc nào không hay.
 
-Phương Bạch Tuần chưa có cơ hội làm rõ thứ mình uống là gì, anh nhắm mắt tiếp tục định thần.
+Phương Bạch Tuần chưa có cơ hội làm rõ thứ mình uống là gì, cậu nhắm mắt tiếp tục định thần.
 
-Trong dịch dinh dưỡng chắc chắn cũng có thuốc, có lẽ đã được chuẩn bị ngay từ lúc Tu Ân khám sức khỏe cho mình. Đồ ăn, nước uống, không đâu không lọt, dù bây giờ phát hiện ra cũng không thể tránh hoàn toàn, ít nhất anh vẫn phải dựa vào dịch dinh dưỡng để duy trì thể lực.
+Trong dịch dinh dưỡng chắc chắn cũng có thuốc, có lẽ đã được chuẩn bị ngay từ lúc Tu Ân khám sức khỏe cho mình. Đồ ăn, nước uống, không đâu không lọt, dù bây giờ phát hiện ra cũng không thể tránh hoàn toàn, ít nhất cậu vẫn phải dựa vào dịch dinh dưỡng để duy trì thể lực.
 
-Hôm nay hiện tại mới uống một ống dịch dinh dưỡng, dược lực trong cơ thể không mạnh, vả lại nghe ý Tu Ân thì sau này thuốc chủ yếu sẽ bỏ vào thức ăn, hẳn là chưa đủ để khiến anh duy trì trạng thái u mê. Phương Bạch Tuần phán đoán mình ngủ chưa lâu.
+Hôm nay hiện tại mới uống một ống dịch dinh dưỡng, dược lực trong cơ thể không mạnh, vả lại nghe ý Tu Ân thì sau này thuốc chủ yếu sẽ bỏ vào thức ăn, hẳn là chưa đủ để khiến cậu duy trì trạng thái u mê. Phương Bạch Tuần phán đoán mình ngủ chưa lâu.
 
 Còn Tu Ân vẫn chưa đi.
 
 Từ lúc tỉnh táo lại, điều đầu tiên Phương Bạch Tuần cảm nhận được chính là sức nặng trên cơ thể.
 
-Một bàn tay gác ngang eo anh, cánh tay bị Tu Ân gối dưới đầu, Tu Ân dùng tư thế chiếm hữu tuyệt đối chiếm trọn toàn bộ không gian trước ngực Phương Bạch Tuần, cả tay lẫn chân đều quấn lấy anh.
+Một bàn tay gác ngang eo cậu, cánh tay bị Tu Ân gối dưới đầu, Tu Ân dùng tư thế chiếm hữu tuyệt đối chiếm trọn toàn bộ không gian trước ngực Phương Bạch Tuần, cả tay lẫn chân đều quấn lấy cậu.
 
-Nhưng nhịp thở cố tình thả chậm lại nói cho Phương Bạch Tuần biết Tu Ân vẫn luôn tỉnh táo, ánh mắt sáng rực dán chặt lên mặt anh, từ lúc Phương Bạch Tuần tỉnh lại đến giờ hầu như chưa từng dịch chuyển.
+Nhưng nhịp thở cố tình thả chậm lại nói cho Phương Bạch Tuần biết Tu Ân vẫn luôn tỉnh táo, ánh mắt sáng rực dán chặt lên mặt cậu, từ lúc Phương Bạch Tuần tỉnh lại đến giờ hầu như chưa từng dịch chuyển.
 
 Bàn tay trước ngực đang chậm rãi di chuyển.
 
@@ -106,7 +106,7 @@ Liên tục nghịch ngợm trên xương quai xanh, con chip dường như cả
 
 Tu Ân hẳn là thích mê mệt, đầu ngón tay day miết qua lại giữa vị trí con chip và nốt ruồi nhỏ, lực tay cũng ngày càng nặng, Phương Bạch Tuần thậm chí cảm thấy đau rát.
 
-……Không tỉnh dậy nữa, mảng da này sẽ rách toạc hẳn, e là Tu Ân coi anh như đồ chơi mà hành hạ.
+……Không tỉnh dậy nữa, mảng da này sẽ rách toạc hẳn, e là Tu Ân coi cậu như đồ chơi mà hành hạ.
 
 Phương Bạch Tuần thả chậm dòng suy nghĩ, đưa bản thân quay về trạng thái mơ hồ, vừa mở mắt ra đã thấy Tu Ân kề sát bên xương quai xanh mà liếm mút.
 
@@ -118,7 +118,7 @@ Rồi hắn lại ngẩng đầu lên đầy lý lẽ, đuôi mắt xinh đẹp 
 
 Kẻ đầu sỏ mang vẻ mặt vô tội, trên xương quai xanh nhô cao vỡ một mảng mao mạch, xung quanh còn có những vết đỏ loang lổ do hắn vừa mút ra.
 
-Tu Ân nhướng mí mắt, bình tĩnh nhìn anh, cúi đầu làm bộ định liếm thêm miếng nữa.
+Tu Ân nhướng mí mắt, bình tĩnh nhìn cậu, cúi đầu làm bộ định liếm thêm miếng nữa.
 
 Nhưng bị Phương Bạch Tuần xoay người ôm lấy hắn để né tránh.
 
@@ -126,7 +126,7 @@ Nhưng bị Phương Bạch Tuần xoay người ôm lấy hắn để né trán
 
 Giọng Phương Bạch Tuần mang theo âm mũi dính đặc lúc mới tỉnh ngủ.
 
-Anh ấn Tu Ân vào trong lòng mình, trạng thái còn thân mật hơn vài phần so với lúc ý thức mơ hồ trước kia, không hề tỏ ra chút nghi hoặc nào trước cảnh tượng khăng khít trước mắt.
+Cậu ấn Tu Ân vào trong lòng mình, trạng thái còn thân mật hơn vài phần so với lúc ý thức mơ hồ trước kia, không hề tỏ ra chút nghi hoặc nào trước cảnh tượng khăng khít trước mắt.
 
 Thuận theo tự nhiên lại như lẽ đương nhiên, xem Tu Ân như một mắt xích quan trọng vốn dĩ của bản thân.
 
@@ -134,7 +134,7 @@ Thứ thuốc kia hẳn đang cố gắng kiểm soát lòng cảnh giác của 
 
 Giờ đây dược lực càng tăng mạnh.
 
-Anh giữ lấy eo Tu Ân, thuận thế lật người, lúc khống chế cổ tay Tu Ân liền cúi người đè xuống, cơn buồn ngủ chưa tan mà cọ cọ vào hắn: “Sao lại lén cắn tôi thế, bảo bối?”
+Cậu giữ lấy eo Tu Ân, thuận thế lật người, lúc khống chế cổ tay Tu Ân liền cúi người đè xuống, cơn buồn ngủ chưa tan mà cọ cọ vào hắn: “Sao lại lén cắn tôi thế, bảo bối?”
 
 Cơ thể Tu Ân cứng đờ, ánh mắt lóe lên mấy lần, ngước mắt quan sát trạng thái của Phương Bạch Tuần.
 
@@ -144,17 +144,17 @@ Cổ tay Tu Ân trống hơ trống hoác, hắn bèn lật người tới trư�
 
 “Ừm…”
 
-Nhưng anh không có động tác tiếp theo, nhắm mắt lại rồi chậm rãi nhíu chặt đầu mày, sắc mặt hơi tái đi.
+Nhưng cậu không có động tác tiếp theo, nhắm mắt lại rồi chậm rãi nhíu chặt đầu mày, sắc mặt hơi tái đi.
 
 “Lại đau đầu à?” Tu Ân lập tức mất sạch tâm tư thăm dò.
 
 Hắn nhớ thuốc có tác dụng phụ, chỉ là trước đây Phương Bạch Tuần chưa từng biểu hiện khó chịu, giờ bỗng dưng phát tác, nhất định là do chính mình tăng liều lượng gây ra.
 
-Tu Ân lúng túng tay chân, không dám đè nặng lên người anh nữa, nâng gương mặt Phương Bạch Tuần khẽ nén nhịn nói: “Ráng chịu một chút, sắp hết ngay, đừng sợ… chỉ là chút thuốc bổ thôi, sẽ không có nguy hiểm đâu.”
+Tu Ân lúng túng tay chân, không dám đè nặng lên người cậu nữa, nâng gương mặt Phương Bạch Tuần khẽ nén nhịn nói: “Ráng chịu một chút, sắp hết ngay, đừng sợ… chỉ là chút thuốc bổ thôi, sẽ không có nguy hiểm đâu.”
 
 “Sẽ không có nguy hiểm.”
 
-Hắn thề thốt chắc nịch, tựa trán lên trán Phương Bạch Tuần nhắm hai mắt lại, không dám nhìn dáng vẻ đau đớn của anh, càng không dám để lộ chút bất nhẫn nào của bản thân.
+Hắn thề thốt chắc nịch, tựa trán lên trán Phương Bạch Tuần nhắm hai mắt lại, không dám nhìn dáng vẻ đau đớn của cậu, càng không dám để lộ chút bất nhẫn nào của bản thân.
 
 Đến buổi tối.
 
@@ -174,19 +174,19 @@ Sau tiếng nước chảy, lúc quay người lại mọi thứ như thường,
 
 Phương Bạch Tuần suýt nữa không giữ nổi vẻ mặt bình thường.
 
-Anh ôn hòa gật đầu đáp: “Được, tùy cậu.”
+Cậu ôn hòa gật đầu đáp: “Được, tùy anh.”
 
 ……
 
 “Sao ăn ít thế này?”
 
-“Hôm nay tôi ngủ cả ngày, không thấy ngon miệng.” Phương Bạch Tuần gẩy gẩy nếm hai miếng cơm canh, trông ỉu xìu chẳng có sức sống: “Ở cạnh cậu hình như đúng là đỡ đau đầu hơn thật, tối nay cậu tiện ở lại với tôi tiếp không?”
+“Hôm nay tôi ngủ cả ngày, không thấy ngon miệng.” Phương Bạch Tuần gẩy gẩy nếm hai miếng cơm canh, trông ỉu xìu chẳng có sức sống: “Ở cạnh anh hình như đúng là đỡ đau đầu hơn thật, tối nay anh tiện ở lại với tôi tiếp không?”
 
-Anh không chắc trong phòng tắm có máy giám sát hay không.
+Cậu không chắc trong phòng tắm có máy giám sát hay không.
 
 Nghĩ kỹ thì chắc chắn là có.
 
-Nhổ nước miễn cưỡng còn che giấu được, nhưng đồ ăn thì không, những thứ này anh đành ngậm bồ hòn làm ngọt, tỏ ra ngoan ngoãn một chút ít nhất có thể ngăn hắn tiếp tục tăng liều thuốc.
+Nhổ nước miễn cưỡng còn che giấu được, nhưng đồ ăn thì không, những thứ này cậu đành ngậm bồ hòn làm ngọt, tỏ ra ngoan ngoãn một chút ít nhất có thể ngăn hắn tiếp tục tăng liều thuốc.
 
 Đáy mắt Tu Ân lóe lên tia mừng rỡ.
 
@@ -202,17 +202,17 @@ Lòng bàn tay Tu Ân siết chặt.
 
 Tu Ân thở phào nhẹ nhõm, hắn lại hỏi: “Ở cạnh tôi có thấy chán không?”
 
-Phương Bạch Tuần nghiêm túc suy nghĩ giây lát, hồi lâu sau mới hờ hững nói: “Cũng bình thường, mùi hương trên người cậu rất dễ chịu.”
+Phương Bạch Tuần nghiêm túc suy nghĩ giây lát, hồi lâu sau mới hờ hững nói: “Cũng bình thường, mùi hương trên người anh rất dễ chịu.”
 
 Đó là nguồn lệ thuộc được cài đặt sẵn của thuốc an thần.
 
-Bàn tay căng thẳng của Tu Ân thả lỏng, vô cùng hài lòng với tiến triển hiện tại. Thế này rất tốt, anh mất hứng thú với mọi thứ, còn bản thân mình là tồn tại duy nhất khiến anh bằng lòng nương tựa. Nếu có thể duy trì trạng thái này lâu dài, chỉ cần giữ được hứng thú độc nhất vô nhị của anh dành cho mình.
+Bàn tay căng thẳng của Tu Ân thả lỏng, vô cùng hài lòng với tiến triển hiện tại. Thế này rất tốt, cậu mất hứng thú với mọi thứ, còn bản thân mình là tồn tại duy nhất khiến cậu bằng lòng nương tựa. Nếu có thể duy trì trạng thái này lâu dài, chỉ cần giữ được hứng thú độc nhất vô nhị của cậu dành cho mình.
 
-Cho anh rời đi chốc lát cũng không phải là không thể cân nhắc.
+Cho cậu rời đi chốc lát cũng không phải là không thể cân nhắc.
 
 Bỗng nhiên, Tu Ân nheo mắt lại, đầy hứng thú nhìn bóng lưng tản mạn của Phương Bạch Tuần.
 
-Uống thuốc nửa tháng, hắn vẫn chưa thử nghiệm thành quả khi anh tiếp xúc với thế giới bên ngoài.
+Uống thuốc nửa tháng, hắn vẫn chưa thử nghiệm thành quả khi cậu tiếp xúc với thế giới bên ngoài.
 
 Tu Ân đứng dậy, nắm lấy bàn tay hơi lạnh của Phương Bạch Tuần, lúc về phòng ngủ liền hỏi: “Nghe lính gác nói sách của cậu hầu như đã đọc xong hết, trong thư viện còn rất nhiều tư liệu lịch sử, cậu có hứng thú không?”
 

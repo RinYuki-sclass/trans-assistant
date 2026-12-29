@@ -1,26 +1,26 @@
 Chương 98: Hôn trộm
 
-“Lần trước cậu đâu có như vậy.”
+“Lần trước em đâu có như vậy.”
 
-Tu Ân chặn anh lại, nhất quyết không chịu buông tay, rầu rĩ nói.
+Tu Ân chặn cậu lại, nhất quyết không chịu buông tay, rầu rĩ nói.
 
 Ngay sau đó hắn cảm nhận được cơ thể trong lòng dường như khẽ bật cười một tiếng, độ rung rất nhỏ nơi lồng ngực truyền tới xúc giác của hắn; tâm trạng Phương Bạch Tuần dường như khá hơn đôi chút?
 
-Hắn không chắc lắm, ngẩng đầu lên liền chạm phải ánh mắt mang ý cười trêu chọc: “Cậu chắc chắn muốn nhắc tôi nhớ lại chuyện lần trước?”
+Hắn không chắc lắm, ngẩng đầu lên liền chạm phải ánh mắt mang ý cười trêu chọc: “Anh chắc chắn muốn nhắc em nhớ lại chuyện lần trước?”
 
 Thấy rõ bằng mắt thường, thần sắc Tu Ân dường như cứng đờ, chậm rãi dời tầm mắt đi: “Lần trước đã lật qua trang mới rồi.”
 
 Hắn chỉ nhắc nhở Phương Bạch Tuần không thể đối xử bất công.
 
-“Nhưng lần trước, tôi không thèm chấp với kẻ ngốc,” Phương Bạch Tuần đặt tay lên trán Tu Ân, gạt mấy sợi tóc lòa xòa đang cố giấu chủ nhân ra: “Lần này, cậu chỉ bị thương chứ đâu có hóa ngốc; đầu óc tỉnh táo, quyết định lý trí, thì phải gánh chịu cái giá tương xứng.”
+“Nhưng lần trước, em không thèm chấp với kẻ ngốc,” Phương Bạch Tuần đặt tay lên trán Tu Ân, gạt mấy sợi tóc lòa xòa đang cố giấu chủ nhân ra: “Lần này, anh chỉ bị thương chứ đâu có hóa ngốc; đầu óc tỉnh táo, quyết định lý trí, thì phải gánh chịu cái giá tương xứng.”
 
 Cho nên…
 
 Tu Ân âm thầm chờ mong, lần này cũng đừng tính toán.
 
-Phương Bạch Tuần chậm rãi cất lời: “Cho nên, lần này vừa khéo, chúng ta cũng nên lật lại nợ cũ, tính luôn món nợ lần trước cậu làm càn đi thôi.”
+Phương Bạch Tuần chậm rãi cất lời: “Cho nên, lần này vừa khéo, chúng ta cũng nên lật lại nợ cũ, tính luôn món nợ lần trước anh làm càn đi thôi.”
 
-Đầu ngón tay lơ đãng của anh đã men theo đường nét gương mặt, trượt tới bên tai Tu Ân, vén lọn tóc ra sau vành tai.
+Đầu ngón tay lơ đãng của cậu đã men theo đường nét gương mặt, trượt tới bên tai Tu Ân, vén lọn tóc ra sau vành tai.
 
 Lộ ra trọn vẹn gương mặt, Tu Ân chẳng còn đường né tránh.
 
@@ -34,7 +34,7 @@ Lúc này cả gương mặt chột dạ phơi bày trần trụi trong không k
 
 Hắn phối hợp vô cùng, nhưng Phương Bạch Tuần chẳng tỏ ra hài lòng là bao, rũ mắt nhàn nhạt nhìn xuống sau gáy Tu Ân; ánh nhìn tựa lông vũ, như có như không lại khiến lòng người ngứa ngáy.
 
-Đầu ngón tay chạm tới nguồn nhiệt, anh kiềm chế phóng thích ra một tia tin tức tố mỏng manh; Tu Ân cứ như được ban ân cho phép, hương hoa tuyết lan chẳng giữ lại chút nào lập tức ùa lên quấn quýt lấy anh.
+Đầu ngón tay chạm tới nguồn nhiệt, cậu kiềm chế phóng thích ra một tia tin tức tố mỏng manh; Tu Ân cứ như được ban ân cho phép, hương hoa tuyết lan chẳng giữ lại chút nào lập tức ùa lên quấn quýt lấy cậu.
 
 Rồi lại bị Phương Bạch Tuần không chút nể nang đẩy ra, gạt bỏ mùi hoa tuyết lan ra ngoài phạm vi của mình; Tu Ân bất an cựa quậy, ngày càng khát cầu, muốn hấp thụ luồng hương quen thuộc, nhưng ngay cả chạm vào cũng thành công dã tràng, chỉ đành cọ cọ bên người Phương Bạch Tuần, mất hết phép tắc hòng đòi hỏi sự cho phép được lại gần.
 
@@ -60,7 +60,7 @@ Phương Bạch Tuần mau chạm vào hắn thêm chút nữa.
 
 Phương Bạch Tuần vẫn còn đang giận, lần này không thể qua loa lấp liếm được nữa.
 
-Chiêu thức bám dính nhõng nhẽo trước kia vô dụng với anh.
+Chiêu thức bám dính nhõng nhẽo trước kia vô dụng với cậu.
 
 Nhưng hắn chỉ biết mỗi chiêu đó; sau khi thua trận, đành bực dọc cúi gằm đầu, mái tóc vàng mềm mại buông xõa uốn lượn dọc theo đường cong thanh nhã của cần cổ, bày ra tư thế thuần phục, ngoan ngoãn để lộ phần gáy sau, sống lưng cũng cong lên đường nét tuyệt đẹp.
 
@@ -82,11 +82,11 @@ Tu Ân chỉ đành siết chặt đầu ngón tay hơn nữa để kìm nén c�
 
 Cho đến khi Phương Bạch Tuần rụt tay về.
 
-Phương Bạch Tuần khẽ bật cười một tiếng đầy ẩn ý, khống chế Tu Ân quay đầu nhìn về phía máy ghi hình đang nhấp nháy ánh đèn đỏ cách đó không xa: “Còn thủ đoạn nào nữa không, tôi sẽ ghi chép lại từng cái một, làm chứng cứ trước tòa của ngài Kiểm sát quan.”
+Phương Bạch Tuần khẽ bật cười một tiếng đầy ẩn ý, khống chế Tu Ân quay đầu nhìn về phía máy ghi hình đang nhấp nháy ánh đèn đỏ cách đó không xa: “Còn thủ đoạn nào nữa không, em sẽ ghi chép lại từng cái một, làm chứng cứ trước tòa của ngài Kiểm sát quan.”
 
 ……
 
-Tu Ân mỏi nhừ cả miệng, sau khi dùng hết mọi chiêu trò để anh thu thập đủ bằng chứng phạm tội, hắn liếm liếm môi, cử động đầu lưỡi và đôi môi tê dại, ngước mắt lén dò xét sắc mặt Phương Bạch Tuần.
+Tu Ân mỏi nhừ cả miệng, sau khi dùng hết mọi chiêu trò để cậu thu thập đủ bằng chứng phạm tội, hắn liếm liếm môi, cử động đầu lưỡi và đôi môi tê dại, ngước mắt lén dò xét sắc mặt Phương Bạch Tuần.
 
 Hết giận chưa.
 
@@ -104,13 +104,13 @@ Phương Bạch Tuần rốt cuộc cũng như ban đại xá mà cúi người 
 
 Bất ngờ bị cắn trúng sau gáy, toàn thân hắn căng cứng, cơ thể hoàn toàn mất hết sức chống đỡ, mềm nhũn eo trượt xuống dưới, ngửa đầu hớp từng ngụm không khí như sắp nghẹt thở, thanh âm khàn đặc run rẩy, đứt quãng chẳng thành câu.
 
-Phương Bạch Tuần ấn tay lên bụng dưới hắn, đầu ngón tay dò xuống sâu hơn, chạm phải mảng ướt át liền hứng thú trêu chọc: “Cái này là tự cậu làm đấy nhé, tôi còn chưa chạm vào cậu đâu. Mơ tưởng dâm ô bác sĩ điều trị chính, chứng cứ rành rành, ngài Kiểm sát quan còn điều gì muốn biện hộ không?”
+Phương Bạch Tuần ấn tay lên bụng dưới hắn, đầu ngón tay dò xuống sâu hơn, chạm phải mảng ướt át liền hứng thú trêu chọc: “Cái này là tự anh làm đấy nhé, em còn chưa chạm vào anh đâu. Mơ tưởng dâm ô bác sĩ điều trị chính, chứng cứ rành rành, ngài Kiểm sát quan còn điều gì muốn biện hộ không?”
 
-Tu Ân nắm chặt lấy cổ tay anh, rên khẽ vài câu gì đó, Phương Bạch Tuần nghe không rõ.
+Tu Ân nắm chặt lấy cổ tay cậu, rên khẽ vài câu gì đó, Phương Bạch Tuần nghe không rõ.
 
-Anh rộng lượng cúi đầu ghé sát bên môi Tu Ân; Tu Ân khó nhọc mở mắt ra, đuôi mắt đỏ rực như muốn bùng cháy.
+Cậu rộng lượng cúi đầu ghé sát bên môi Tu Ân; Tu Ân khó nhọc mở mắt ra, đuôi mắt đỏ rực như muốn bùng cháy.
 
-Cố gắng gượng dậy chút khí thế cuối cùng, nghiến răng run giọng nói: “Tôi không phục… bản án, làm lại.”
+Cố gắng gượng dậy chút khí thế cuối cùng, nghiến răng run giọng nói: “Anh không phục… bản án, làm lại.”
 
 -
 
@@ -130,9 +130,9 @@ Mấy ngày ‘chữa bệnh’ vừa qua, bọn họ không quá bận tâm chu
 
 Song tiền tuyến đã truy ra manh mối đào tẩu của Quốc vương, hắn buộc phải sớm quay lại tiền tuyến để san sẻ bớt áp lực cho Phương Bạch Tuần.
 
-Vả lại… còn một chuyện khác nữa, có lẽ Phương Bạch Tuần chẳng để tâm, nhưng chính hắn nhất định phải làm cho anh.
+Vả lại… còn một chuyện khác nữa, có lẽ Phương Bạch Tuần chẳng để tâm, nhưng chính hắn nhất định phải làm cho cậu.
 
-Vừa nghĩ đến đây, nỗi lưu luyến của Tu Ân cũng vơi đi vài phần; hắn nghiêng người đặt một nụ hôn nhẹ lên trán Phương Bạch Tuần, xác nhận đã đánh thức người dậy xong liền tiếp tục lặng lẽ nhìn chằm chằm vào anh.
+Vừa nghĩ đến đây, nỗi lưu luyến của Tu Ân cũng vơi đi vài phần; hắn nghiêng người đặt một nụ hôn nhẹ lên trán Phương Bạch Tuần, xác nhận đã đánh thức người dậy xong liền tiếp tục lặng lẽ nhìn chằm chằm vào cậu.
 
 Phương Bạch Tuần lười biếng mở mắt, lại nhắm vào, giơ tay ôm lấy Tu Ân vùi mặt vào ngực hắn hít mạnh một hơi: “Cổ họng còn đau không?”
 
@@ -140,26 +140,26 @@ Tu Ân im lặng gật đầu, vẫn chưa muốn mở miệng nói chuyện.
 
 Hắn lại hôn lên trán Phương Bạch Tuần thêm một cái nữa, lần này cố ý dùng lực, mang theo ám hiệu mười phần nhắc nhở Phương Bạch Tuần chớ giả vờ quên.
 
-“Tôi không cho thì cậu không biết tự tới lấy à?” Phương Bạch Tuần chẳng mảy may lay động, chê bộ quân phục trên người Tu Ân lạnh ngắt nên rụt tay lùi ra sau: “Không tranh không giành? Đây đâu phải phong cách của bảo bối đâu chứ.”
+“Em không cho thì anh không biết tự tới lấy à?” Phương Bạch Tuần chẳng mảy may lay động, chê bộ quân phục trên người Tu Ân lạnh ngắt nên rụt tay lùi ra sau: “Không tranh không giành? Đây đâu phải phong cách của bảo bối đâu chứ.”
 
-Đuôi giọng mang ý cười của anh còn chưa dứt, Tu Ân đã nhào người áp tới, đáy mắt tối sầm tràn ngập tính xâm lược ngoạm mạnh một cái lên khóe môi Phương Bạch Tuần; sau mấy lượt dò tìm qua lại, tự hành hạ đôi môi mình bóng lưỡng nước xong, hắn rốt cuộc cũng thỏa nguyện cạy mở hàm răng Phương Bạch Tuần; ngay khoảnh khắc tiếp theo lại bị Phương Bạch Tuần giữ chặt sau gáy đoạt lại thế chủ động, chỉ biết há miệng hớp lấy dưỡng khí, sợi chỉ bạc trượt dài xuống cằm, lạnh buốt.
+Đuôi giọng mang ý cười của cậu còn chưa dứt, Tu Ân đã nhào người áp tới, đáy mắt tối sầm tràn ngập tính xâm lược ngoạm mạnh một cái lên khóe môi Phương Bạch Tuần; sau mấy lượt dò tìm qua lại, tự hành hạ đôi môi mình bóng lưỡng nước xong, hắn rốt cuộc cũng thỏa nguyện cạy mở hàm răng Phương Bạch Tuần; ngay khoảnh khắc tiếp theo lại bị Phương Bạch Tuần giữ chặt sau gáy đoạt lại thế chủ động, chỉ biết há miệng hớp lấy dưỡng khí, sợi chỉ bạc trượt dài xuống cằm, lạnh buốt.
 
 Nụ hôn chào buổi sáng.
 
 Rốt cuộc vẫn cướp về được.
 
-Kết thúc nụ hôn, Phương Bạch Tuần lau đi vệt nước nơi khóe môi Tu Ân; hai người trán chạm trán, anh khẽ hỏi: “Xảy ra chuyện gì?”
+Kết thúc nụ hôn, Phương Bạch Tuần lau đi vệt nước nơi khóe môi Tu Ân; hai người trán chạm trán, cậu khẽ hỏi: “Xảy ra chuyện gì?”
 
-“Sáng nay nhận được tin, biên cảnh xuất hiện tần số chiến cơ của Hoàng thất, chúng tôi nghi Quốc vương đã trốn tới biên cảnh,” Tu Ân lưu luyến không rời, dùng chất giọng khàn đục nói: “Ông ta có thể lợi dụng dị thú chế tạo thuốc nhắm vào cơ thể người, tôi không yên tâm; sớm quay về trung tâm chỉ huy sẽ tốt cho tất cả mọi người.”
+“Sáng nay nhận được tin, biên cảnh xuất hiện tần số chiến cơ của Hoàng thất, chúng tôi nghi Quốc vương đã trốn tới biên cảnh,” Tu Ân lưu luyến không rời, dùng chất giọng khàn đục nói: “Ông ta có thể lợi dụng dị thú chế tạo thuốc nhắm vào cơ thể người, anh không yên tâm; sớm quay về trung tâm chỉ huy sẽ tốt cho tất cả mọi người.”
 
 Ít nhất phải ổn định quân tâm và lòng dân; khu vực Tinh hệ Chính trong mắt người đời đã đổi chủ, vậy thì bản thân hắn với tư cách ‘tân chủ nhân’ này cần mang lại cho dân chúng một cảm giác chắc chắn rất quan trọng.
 
 Về phần tư tâm, hắn cũng muốn nhanh chóng kết thúc mọi chuyện để có toàn bộ thời gian thong thả bên cạnh Phương Bạch Tuần.
 
-Phương Bạch Tuần “ừm” một tiếng, vừa khéo phủi tay mặc kệ không làm nữa, nhắm mắt nằm ngửa lại xuống giường: “Cần gì có thể liên hệ Cách Lâm Lạc Trạch, ông ta sẽ phối hợp với cậu.”
+Phương Bạch Tuần “ừm” một tiếng, vừa khéo phủi tay mặc kệ không làm nữa, nhắm mắt nằm ngửa lại xuống giường: “Cần gì có thể liên hệ Cách Lâm Lạc Trạch, ông ta sẽ phối hợp với anh.”
 
-“Tôi sẽ liên hệ.”
+“Anh sẽ liên hệ.”
 
 Đáy mắt Tu Ân khẽ động, ngoài mặt vẫn bất động thanh sắc, lại hôn nhẹ lên đuôi mắt Phương Bạch Tuần: “Chúng tôi sẽ hợp tác rất ăn ý.”
 
-Hắn đã không thể chờ đợi thêm được nữa để trả lại cho Phương Bạch Tuần tất cả những gì xứng đáng thuộc về anh.
+Hắn đã không thể chờ đợi thêm được nữa để trả lại cho Phương Bạch Tuần tất cả những gì xứng đáng thuộc về cậu.

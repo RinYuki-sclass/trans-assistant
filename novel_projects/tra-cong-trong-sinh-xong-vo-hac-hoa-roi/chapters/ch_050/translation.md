@@ -28,11 +28,11 @@ Sườn mặt
 
 Gã pha chế làm chân sai vặt chẳng biết từ lúc nào đã lặng lẽ mở cửa phòng tối, đứng ở ngưỡng cửa như bóng ma, thân hình chìm vào bóng râm phòng tối, đôi mắt lạnh lẽo dõi chặt lấy Phương Bạch Tuần.
 
-Dáng người anh không đổi, nhấc gối đá thẳng về phía tên kia, một cước đá văng cây chông nhọn mà tên mặt đồ đằng rút ra từ bao giờ.
+Dáng người cậu không đổi, nhấc gối đá thẳng về phía tên kia, một cước đá văng cây chông nhọn mà tên mặt đồ đằng rút ra từ bao giờ.
 
-Ngay lập tức anh nghiêng người khom lưng, né khỏi luồng kình phong phía sau.
+Ngay lập tức cậu nghiêng người khom lưng, né khỏi luồng kình phong phía sau.
 
-Định thần nhìn lại, chính là tên bị rạch đầu ngón tay kia đã rút dao găm của Phương Bạch Tuần, đâm ngược lại anh.
+Định thần nhìn lại, chính là tên bị rạch đầu ngón tay kia đã rút dao găm của Phương Bạch Tuần, đâm ngược lại cậu.
 
 Ánh lạnh lướt qua, lưỡi dao đen tuyền lì mờ không phản sáng, như vực thẳm không đáy hút trọn sát khí im lìm trong quán rượu.
 
@@ -82,17 +82,17 @@ Mấy kẻ có được vũ khí, ánh nhìn hướng về Phương Bạch Tuầ
 
 Mấy tên cẩn trọng áp sát lại, súng năng lượng nạp năng lượng hoàn tất, Phương Bạch Tuần không lùi mà tiến, chuẩn xác khóa chặt ánh nhìn lên kẻ mở miệng đầu tiên.
 
-Ngay khoảnh khắc ngắt quãng khi tên kia bóp cò, anh ra tay chớp nhoáng đánh mạnh vào quai hàm gã, hổ khẩu thô bạo kẹp chặt sau gáy tên đó; tên kia giãy giụa kịch liệt, bàn tay Phương Bạch Tuần tiếp tục dùng sức, hổ khẩu siết đến mức nứt toác, rỉ ra từng tia máu tươi, anh vẫn mặt không đổi sắc tiếp tục bóp chặt kẻ đang không ngừng vùng vẫy kia.
+Ngay khoảnh khắc ngắt quãng khi tên kia bóp cò, cậu ra tay chớp nhoáng đánh mạnh vào quai hàm gã, hổ khẩu thô bạo kẹp chặt sau gáy tên đó; tên kia giãy giụa kịch liệt, bàn tay Phương Bạch Tuần tiếp tục dùng sức, hổ khẩu siết đến mức nứt toác, rỉ ra từng tia máu tươi, cậu vẫn mặt không đổi sắc tiếp tục bóp chặt kẻ đang không ngừng vùng vẫy kia.
 
 Cuối cùng, mạch máu của tên kia bị chèn ép hoàn toàn, dòng máu bị chặn đứng, gã trợn trắng hai mắt rơi vào hôn mê, Phương Bạch Tuần đoạt lấy khẩu súng năng lượng trong tay gã.
 
 Nhưng ngay khoảnh khắc đứng thẳng dậy, kính bảo hộ và khẩu trang bất ngờ rơi xuống.
 
-Hóa ra vừa nãy lúc anh áp sát tiến công, sườn mặt bị dư chấn đạn dược sượt qua, khẩu trang và kính bảo hộ bị rạch đứt.
+Hóa ra vừa nãy lúc cậu áp sát tiến công, sườn mặt bị dư chấn đạn dược sượt qua, khẩu trang và kính bảo hộ bị rạch đứt.
 
 Đợi đến khi Phương Bạch Tuần đoạt lấy vũ khí trong tay tên kia đứng thẳng người, lần nữa đối mặt với đám đông, kính bảo hộ và khẩu trang đã lẻ loi rơi trên mặt đất, để lộ ra một gương mặt thanh lạnh sạch sẽ, hoàn toàn lạc quẻ với nơi này.
 
-Bầu không khí vẩn đục của quán rượu tựa như một sự vấy bẩn, thanh niên tựa làn gió núi vô tình xông vào, đôi mắt lãnh đạm quét qua đám đông, riêng quanh người anh, bụi bặm ngừng xôn xao.
+Bầu không khí vẩn đục của quán rượu tựa như một sự vấy bẩn, thanh niên tựa làn gió núi vô tình xông vào, đôi mắt lãnh đạm quét qua đám đông, riêng quanh người cậu, bụi bặm ngừng xôn xao.
 
 Tên bị tháo khớp cánh tay nãy giờ chẳng tham gia được mấy nhìn mà nghiến răng ngứa ngáy.
 
@@ -110,7 +110,7 @@ Tên nổ súng giận dữ quay đầu lại, lại đối diện với một �
 
 Người đàn ông bên chiếc bàn nhỏ chẳng biết đã đứng dậy tự lúc nào, ánh mắt lướt qua chiếc khẩu trang trên mặt đất, quỹ đạo dừng lại trên gương mặt Phương Bạch Tuần.
 
-Chính xác mà nói, là đang nhìn đôi đồng tử đen sâu thẳm và mái tóc đen đặc trưng của anh.
+Chính xác mà nói, là đang nhìn đôi đồng tử đen sâu thẳm và mái tóc đen đặc trưng của cậu.
 
 Đáy mắt Lư Đạt lóe lên một tia bất mãn, phất tay nói: “Tản ra hết đi.”
 
@@ -124,7 +124,7 @@ Phương Bạch Tuần bước qua chiếc kính bảo hộ bị gãy mất mộ
 
 Khóe môi mím thẳng, sắc mặt càng thêm lạnh lẽo.
 
-Lúc đi ngang qua tên nổ súng vào mình, làm hại anh tổn thất mất chiếc kính bảo hộ, bước chân Phương Bạch Tuần khẽ khựng lại, vô tình giẫm ngang qua lòng bàn tay gã.
+Lúc đi ngang qua tên nổ súng vào mình, làm hại cậu tổn thất mất chiếc kính bảo hộ, bước chân Phương Bạch Tuần khẽ khựng lại, vô tình giẫm ngang qua lòng bàn tay gã.
 
 Kẻ đang hôn mê bất tỉnh co giật thân mình một cái.
 
@@ -138,7 +138,7 @@ Tên đầu sỏ húc đổ ly rượu vẫn còn ôm cánh tay đau đớn như
 
 Chủ nhân đôi chân dài khom lưng xuống, khuỵu gối ngồi xổm nửa người trước mặt gã, áo khoác dài che khuất phần lớn tầm nhìn của gã, trước mắt chỉ còn lại đôi mắt lạnh nhạt rũ xuống của Phương Bạch Tuần.
 
-Ánh đèn trần ép hàng mày anh xuống càng thêm thâm thúy, lạnh lẽo tàn nhẫn.
+Ánh đèn trần ép hàng mày cậu xuống càng thêm thâm thúy, lạnh lẽo tàn nhẫn.
 
 “Mày, mày định làm gì——”
 
@@ -148,7 +148,7 @@ Gã căng thẳng tột độ, hai tay buông lỏng, con dao găm tuột khỏi
 
 Trước khi con dao găm đen tuyền không ánh sáng chạm mặt đất, nó đã bị cây chông nhọn đỡ lấy vững vàng; Phương Bạch Tuần hất con dao găm thu về trong tay, cụp mắt xuống, bất mãn nhìn thấy vết máu dính trên lưỡi dao.
 
-Sau khi đứng dậy, anh nhướng mày nhìn tên kia vẫn đang ngẩn người.
+Sau khi đứng dậy, cậu nhướng mày nhìn tên kia vẫn đang ngẩn người.
 
 Dục vọng sinh tồn mãnh liệt bỗng thông suốt cái đầu óc phế vật chậm chạp của tên kia; gã lóe lên linh quang, chẳng màng cánh tay đau nhức dữ dội, sờ soạng khắp nơi, cuối cùng cũng móc ra được một chiếc khăn tay sạch sẽ từ người một tên đồng bọn gần đó vẫn đang rên rỉ.
 
@@ -156,7 +156,7 @@ Còn bản thân gã thì nhanh nhẹn lăn thẳng đi chỗ khác.
 
 Phương Bạch Tuần chẳng khách khí ngồi xuống đối diện Lư Đạt.
 
-Một người lau mặt bàn như mắc chứng ám ảnh cưỡng chế, một người chăm chú lau dao găm, mãi đến khi khôi phục sạch sẽ không tì vết, đầu mày hơi nhíu mới giãn ra thoáng chốc, hàn ý khiến người ta mềm nhũn chân tay trên người anh cũng lặng lẽ dịu bớt vài phần.
+Một người lau mặt bàn như mắc chứng ám ảnh cưỡng chế, một người chăm chú lau dao găm, mãi đến khi khôi phục sạch sẽ không tì vết, đầu mày hơi nhíu mới giãn ra thoáng chốc, hàn ý khiến người ta mềm nhũn chân tay trên người cậu cũng lặng lẽ dịu bớt vài phần.
 
 Loại vật liệu siêu chính xác thuộc diện kiểm soát cùng kiểu chế tác đặc thù này, nói nghiêm ngặt ra… khắp vùng biên cảnh rộng lớn, chỉ có món trong tay Tu Ân mới là hàng chính phẩm.
 
@@ -164,9 +164,9 @@ Loại vật liệu siêu chính xác thuộc diện kiểm soát cùng kiểu c
 
 Phải mang về nguyên vẹn.
 
-Lúc đi Tu Ân đã chẳng chịu lộ mặt, chỉ sợ mấy hôm nay giận dỗi trong lòng lại tự ủ thành biến thái, lúc quay về người gặp phiền phức chính là anh.
+Lúc đi Tu Ân đã chẳng chịu lộ mặt, chỉ sợ mấy hôm nay giận dỗi trong lòng lại tự ủ thành biến thái, lúc quay về người gặp phiền phức chính là cậu.
 
-Anh thở dài một hơi không tiếng động, cất giữ con dao găm cực kỳ trân trọng, giữa bao ánh mắt ngấm ngầm lẫn công khai dò xét đầy căng thẳng của đám đông, thầm nghĩ: bốc đồng quá, suýt chút nữa làm bẩn con dao của vợ, trách đám người này chẳng có mắt nhìn gì cả.
+Cậu thở dài một hơi không tiếng động, cất giữ con dao găm cực kỳ trân trọng, giữa bao ánh mắt ngấm ngầm lẫn công khai dò xét đầy căng thẳng của đám đông, thầm nghĩ: bốc đồng quá, suýt chút nữa làm bẩn con dao của vợ, trách đám người này chẳng có mắt nhìn gì cả.
 
 Mới vào đã đánh đánh giết giết.
 
@@ -194,7 +194,7 @@ Lư Đạt: “?”
 
 Gã tiếp tục nhìn trộm.
 
-“Đã tìm thấy điểm đến, băng đảng địa phương chẳng lịch sự chút nào. Hở một chút là động thủ, không trả lời câu hỏi của tôi, cướp con dao cậu đưa tôi, còn làm hỏng kính bảo hộ với khẩu trang, bên ngoài gió tuyết lớn quá, quất đến đau cả mắt, bọn họ hội đồng một mình tôi, bị thương rồi.”
+“Đã tìm thấy điểm đến, băng đảng địa phương chẳng lịch sự chút nào. Hở một chút là động thủ, không trả lời câu hỏi của tôi, cướp con dao anh đưa tôi, còn làm hỏng kính bảo hộ với khẩu trang, bên ngoài gió tuyết lớn quá, quất đến đau cả mắt, bọn họ hội đồng một mình tôi, bị thương rồi.”
 
 Lư Đạt: “?” Cậu bị thương chỗ nào?
 

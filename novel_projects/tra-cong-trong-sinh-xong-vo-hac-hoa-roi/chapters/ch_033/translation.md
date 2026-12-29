@@ -28,21 +28,21 @@ Tu Ân đang bôi thuốc cho Phương Bạch Tuần, lần nữa thực hành �
 
 Trên bắp chân có một vết rách dài bằng bàn tay, vết máu đã được lau sạch sẽ; lúc thay thuốc Tu Ân xuống tay chẳng biết nặng nhẹ, suýt chút nữa lại ấn tới mức vết thương rỉ tia máu.
 
-Mặc dù ý cảnh cáo của Tu Ân rõ ràng đến thế, mang hiềm nghi cố ý để lại vết thương trên người anh nhằm khiến Phương Bạch Tuần chẳng còn sức vùng vẫy nữa.
+Mặc dù ý cảnh cáo của Tu Ân rõ ràng đến thế, mang hiềm nghi cố ý để lại vết thương trên người cậu nhằm khiến Phương Bạch Tuần chẳng còn sức vùng vẫy nữa.
 
 Lần này thái độ của Phương Bạch Tuần lại không có sự chống đối rõ rệt.
 
-Anh rũ mắt, chậm rãi liếc nhìn vết thương của mình, chẳng mấy dao động mà dời mắt đi.
+Cậu rũ mắt, chậm rãi liếc nhìn vết thương của mình, chẳng mấy dao động mà dời mắt đi.
 
 Đây là vết thương vô tình để lại trong lần thử bỏ trốn cuối cùng cách đây vài ngày; sau lần đó Tu Ân cũng nổi trận lôi đình chưa từng có, sau vài lần cảnh cáo, tính đến hôm nay là ngày thứ ba, Phương Bạch Tuần vẫn không có dấu hiệu phản kháng.
 
-Gương mặt bình tĩnh cùng động tác thấm đẫm dục vọng của Tu Ân ngỡ như thuộc về hai thế giới khác biệt; anh vươn tay về phía Tu Ân, đối phương thuận theo lực kéo của Phương Bạch Tuần mà bị kéo lại gần, theo thói quen đòi hỏi sự xoa dịu từ con chip khi hai cơ thể áp sát.
+Gương mặt bình tĩnh cùng động tác thấm đẫm dục vọng của Tu Ân ngỡ như thuộc về hai thế giới khác biệt; cậu vươn tay về phía Tu Ân, đối phương thuận theo lực kéo của Phương Bạch Tuần mà bị kéo lại gần, theo thói quen đòi hỏi sự xoa dịu từ con chip khi hai cơ thể áp sát.
 
 Dù trong tiềm thức vẫn cố tránh né, nhưng Phương Bạch Tuần làm việc này ngày càng thuần thục hơn.
 
 Tu Ân ghé sát tới, một đôi tay lỗ mãng sờ soạng qua lớp vạt áo; thủ pháp chẳng có chút kỹ xảo nào, thay vì gọi là trêu ghẹo chẳng thà bảo là vò nắn nhào nặn. Đầu mày Phương Bạch Tuần bất giác nhíu lại — bản thân cứ như cỏ bạc hà bị đè ra hít lấy hít để; đợi bàn tay kia vất vả lắm mới luồn được vào trong áo, Phương Bạch Tuần thậm chí còn thở phào nhẹ nhõm.
 
-Đồng thời càng thấy khó chịu hơn, anh kháng cự đẩy Tu Ân ra, khàn giọng nói: “Lạnh quá.” Tu Ân vẫn đang đeo găng tay.
+Đồng thời càng thấy khó chịu hơn, cậu kháng cự đẩy Tu Ân ra, khàn giọng nói: “Lạnh quá.” Tu Ân vẫn đang đeo găng tay.
 
 Vào những lúc thế này Tu Ân rất sẵn lòng nhượng bộ một chút, chủ yếu vì không muốn lãng phí thời gian tranh cãi; thời gian cãi lý giữ lại đôi găng tay đủ để hắn để lại thêm mấy dấu tay nữa.
 
@@ -62,7 +62,7 @@ Cơn khát cầu kìm nén bấy lâu của Tu Ân cuối cùng cũng có cơ h�
 
 Giam giữ người trước mặt mình, găng tay sớm chẳng biết văng đi xó nào; thực chất dù không tháo ra thì cũng rất nhanh bị thân nhiệt tăng cao của hai người sưởi ấm.
 
-Phương Bạch Tuần không đường tránh né, lọn tóc của Tu Ân thỉnh thoảng quệt qua mặt anh; anh nhíu mày dùng lòng bàn tay gạt gọn tóc vụn sau gáy Tu Ân, cắn nhẹ một cái, tin tức tố của hai người vừa mới bắt đầu hòa quyện thì Tu Ân càng thêm phấn khích.
+Phương Bạch Tuần không đường tránh né, lọn tóc của Tu Ân thỉnh thoảng quệt qua mặt cậu; cậu nhíu mày dùng lòng bàn tay gạt gọn tóc vụn sau gáy Tu Ân, cắn nhẹ một cái, tin tức tố của hai người vừa mới bắt đầu hòa quyện thì Tu Ân càng thêm phấn khích.
 
 Một phần đến từ sự thỏa mãn truyền tới từ sau gáy, phần khác là hơi thở của Phương Bạch Tuần cũng đang trở nên nặng nề; hắn nhận ra cơ thể Phương Bạch Tuần đã có biến hóa.
 
@@ -72,7 +72,7 @@ Cả người hắn lộ rõ vẻ hưng phấn, đầu ngón tay như được c
 
 “Ưm…” Phương Bạch Tuần khẽ rên một tiếng.
 
-Chắc là do trước đó anh từng phản đối tay Tu Ân quá lạnh, nên hắn đã xoa nóng lòng bàn tay; vừa mới chạm vào vừa ấm áp lại bao bọc, dễ chịu đến mức khiến người ta run rẩy, Phương Bạch Tuần vô thức tăng thêm lực cắn trên người Tu Ân.
+Chắc là do trước đó cậu từng phản đối tay Tu Ân quá lạnh, nên hắn đã xoa nóng lòng bàn tay; vừa mới chạm vào vừa ấm áp lại bao bọc, dễ chịu đến mức khiến người ta run rẩy, Phương Bạch Tuần vô thức tăng thêm lực cắn trên người Tu Ân.
 
 Cơn đau nhói mãnh liệt lại chân thực ấy kích thích từng dây thần kinh đang nhảy nhót của Tu Ân.
 
@@ -86,11 +86,11 @@ Hơi nóng tràn ra lúc nói chuyện phả trọn lên sau gáy Tu Ân, chỉ 
 
 Thế là hắn dứt khoát đẩy Phương Bạch Tuần ngã xuống giường, tự mình vội vã đuổi theo, hai đầu gối quỳ hai bên hông Phương Bạch Tuần.
 
-Ngay sau đó hắn cúi người xuống, một tay vòng ra sau xoa dịu cho Phương Bạch Tuần, đè lên người anh đòi hôn càng lúc càng lấn tới.
+Ngay sau đó hắn cúi người xuống, một tay vòng ra sau xoa dịu cho Phương Bạch Tuần, đè lên người cậu đòi hôn càng lúc càng lấn tới.
 
 Dẫu cho sự ngoan ngoãn này chỉ vì vết thương ở chân và thân thể suy yếu, vẫn khiến Tu Ân phấn khích đến đỏ mắt.
 
-Để rồi sau khi nhìn thấy anh mệt lả ngủ thiếp đi thì buông lỏng cảnh giác.
+Để rồi sau khi nhìn thấy cậu mệt lả ngủ thiếp đi thì buông lỏng cảnh giác.
 
 Ngay cả việc Phương Bạch Tuần tỉnh lại từ lúc nào, lặng lẽ tiến tới bên cửa sổ cũng không hay biết.
 
@@ -102,17 +102,17 @@ Tu Ân vô tình liếc thấy một cái, tim hẫng đi một nhịp, cơn mê
 
 Hắn bật dậy ngay lập tức, nhìn bóng người mảnh khảnh đã che kín dấu hôn đang ngồi bên cửa sổ, trong lòng dâng lên dự cảm chẳng lành.
 
-Giọng nói của anh gần như bị nhấn chìm giữa tầng mây treo lơ lửng trên cao, nhàn nhạt vọng lại: “Tại sao không giết thẳng bầy dị thú đi, Đế quốc không có thực lực như vậy sao?”
+Giọng nói của cậu gần như bị nhấn chìm giữa tầng mây treo lơ lửng trên cao, nhàn nhạt vọng lại: “Tại sao không giết thẳng bầy dị thú đi, Đế quốc không có thực lực như vậy sao?”
 
 Phía sau chàng thanh niên là khoảng không cao vạn trượng sâu không thấy đáy.
 
-Anh nghiêng người nhìn ra ngoài cửa sổ, gương mặt bị sống mũi cao thẳng chia tách làm hai nửa.
+Cậu nghiêng người nhìn ra ngoài cửa sổ, gương mặt bị sống mũi cao thẳng chia tách làm hai nửa.
 
 Một nửa là ánh sáng rực rỡ tươi đẹp ngoài cửa sổ, rọi lên mái tóc đen sạch sẽ của chàng thanh niên một tầng sáng dịu dàng; hàng mày đôi mắt mềm mại chăm chú, cúi đầu tò mò nhìn về phía xa.
 
-Thế nhưng điều Tu Ân nhìn thấy nhiều hơn lại là một nửa hướng về phía mình; ánh sáng lạnh lẽo trong phòng khiến anh càng thêm trắng bệch, yếu ớt hơn; trên hàng mi không còn ánh nắng chiếu rọi, rũ mắt khiến người ta không nhìn rõ thần sắc, trông cô độc lại mong manh.
+Thế nhưng điều Tu Ân nhìn thấy nhiều hơn lại là một nửa hướng về phía mình; ánh sáng lạnh lẽo trong phòng khiến cậu càng thêm trắng bệch, yếu ớt hơn; trên hàng mi không còn ánh nắng chiếu rọi, rũ mắt khiến người ta không nhìn rõ thần sắc, trông cô độc lại mong manh.
 
-Cửa kính trong suốt tới mức ấy, nếu không nhờ ánh sáng phản chiếu thỉnh thoảng lướt qua mặt kính, anh cứ như đang đứng ngay bên rìa tầng mây, bất cứ lúc nào cũng có thể thuận theo gió mà nhảy xuống.
+Cửa kính trong suốt tới mức ấy, nếu không nhờ ánh sáng phản chiếu thỉnh thoảng lướt qua mặt kính, cậu cứ như đang đứng ngay bên rìa tầng mây, bất cứ lúc nào cũng có thể thuận theo gió mà nhảy xuống.
 
 Ham muốn sống sót của Phương Bạch Tuần vốn luôn rất mãnh liệt.
 
@@ -120,7 +120,7 @@ Lấy điều này làm nhận thức cơ bản, Tu Ân mới có chỗ dựa m�
 
 Nhưng ngay lúc này, Tu Ân bị ý nghĩ bất chợt của chính mình làm cho kinh hãi.
 
-Hắn bỗng dưng thấy Phương Bạch Tuần trông mệt mỏi đến mức chẳng nặng hơn chiếc lông vũ ngoài kia là bao; dẫu có nhảy xuống thật, cũng chẳng qua là hòa vào không gian không gò bó mà anh mong muốn — chẳng khác nào mây cô tịch, tà dương lạnh buốt, hay ngọn gió cuộn thổi tùy ý, vừa không có hơi ấm, cũng chẳng cần đến mình.
+Hắn bỗng dưng thấy Phương Bạch Tuần trông mệt mỏi đến mức chẳng nặng hơn chiếc lông vũ ngoài kia là bao; dẫu có nhảy xuống thật, cũng chẳng qua là hòa vào không gian không gò bó mà cậu mong muốn — chẳng khác nào mây cô tịch, tà dương lạnh buốt, hay ngọn gió cuộn thổi tùy ý, vừa không có hơi ấm, cũng chẳng cần đến mình.
 
 Khung cảnh trước mắt dần biến thành khoảnh khắc Phương Bạch Tuần biến mất hoàn toàn.
 
@@ -132,7 +132,7 @@ Trên gương mặt lạnh tựa băng sương chỉ còn mệnh lệnh lạnh l
 
 Ngồi thêm nữa hắn sẽ phát hoảng.
 
-“Cậu vẫn chưa trả lời câu hỏi của tôi đâu,” giọng Phương Bạch Tuần thong dong, thậm chí một tay chống lên trước tấm kính cửa sổ, dáng người như sắp tung cánh bay lên, vô cùng tò mò: “Lúc mới vây khốn dị thú, Đế quốc quả thực không có đủ năng lực tiêu diệt chúng, nhưng hiện tại vẫn không làm được à?”
+“Anh vẫn chưa trả lời câu hỏi của tôi đâu,” giọng Phương Bạch Tuần thong dong, thậm chí một tay chống lên trước tấm kính cửa sổ, dáng người như sắp tung cánh bay lên, vô cùng tò mò: “Lúc mới vây khốn dị thú, Đế quốc quả thực không có đủ năng lực tiêu diệt chúng, nhưng hiện tại vẫn không làm được à?”
 
 Tu Ân trả lời mơ hồ: “Đây là quyết định nhất trí của khu Chủ tinh.”
 
@@ -150,15 +150,15 @@ Hắn càng thấy mọi thứ đang diễn ra trước mắt quá đỗi bình 
 
 Phương Bạch Tuần lên tiếng, không ngoái đầu lại mà chặn đứng động tác của Tu Ân.
 
-Thân hình anh khẽ lắc lư; lần này Tu Ân có thể nhận ra Phương Bạch Tuần quả thực đang cười — vừa cười vừa dùng lực ở lòng bàn tay, thân thể đột ngột lao về phía trước; một cánh cửa kính cường lực có thể chống chọi được dị thú cứ thế bị tháo xuống, lúc rơi xuống không hề phát ra chút âm thanh nào.
+Thân hình cậu khẽ lắc lư; lần này Tu Ân có thể nhận ra Phương Bạch Tuần quả thực đang cười — vừa cười vừa dùng lực ở lòng bàn tay, thân thể đột ngột lao về phía trước; một cánh cửa kính cường lực có thể chống chọi được dị thú cứ thế bị tháo xuống, lúc rơi xuống không hề phát ra chút âm thanh nào.
 
 Tất cả đều bị tiếng gió gào rít ập thẳng vào phòng che lấp trọn vẹn.
 
-Phương Bạch Tuần làm như chẳng hề nhận ra nguy hiểm, thò nửa người ra ngoài nhìn xuống dưới, cảm thán: “Cao thật đấy, ngày nào cậu cũng làm việc ở đây à?”
+Phương Bạch Tuần làm như chẳng hề nhận ra nguy hiểm, thò nửa người ra ngoài nhìn xuống dưới, cảm thán: “Cao thật đấy, ngày nào anh cũng làm việc ở đây à?”
 
 Chẳng qua chỉ là một câu buột miệng, Phương Bạch Tuần liếc nhìn một cái liền thu nửa người lại, đồng thời chuyển đề tài.
 
-Anh nói tiếp câu ban nãy còn dang dở: “Ý tại ngôn ngoại của cậu là đang nói, khu Chủ tinh có năng lực hủy diệt triệt để dị thú biên cảnh, nhưng lại nhất trí quyết định giữ chúng lại sao?”
+Cậu nói tiếp câu ban nãy còn dang dở: “Ý tại ngôn ngoại của anh là đang nói, khu Chủ tinh có năng lực hủy diệt triệt để dị thú biên cảnh, nhưng lại nhất trí quyết định giữ chúng lại sao?”
 
 “Cậu xuống đây trước đã,” Tu Ân kiên quyết nói: “Bất luận cậu định làm gì, ngay lập tức xuống đây ngay, từ bỏ ý nghĩ nguy hiểm của cậu đi.”
 
@@ -170,7 +170,7 @@ Hắn không dám đánh cược, chỉ đành thuận theo ý Phương Bạch T
 
 Suốt nửa tháng qua, Phương Bạch Tuần gần như đã thử mọi cách bỏ trốn, không một ngoại lệ đều bị bắt về; hai người như hình với bóng, mấy ngày nay Tu Ân luôn giữ Phương Bạch Tuần bên người suốt cả ngày.
 
-Hai hôm nay thấy anh ngày càng trầm mặc như tro tàn nguội lạnh, tâm trạng Tu Ân cũng bứt rứt khó chịu; nào ngờ anh thế mà lại âm thầm tháo cả cửa sổ của hắn.
+Hai hôm nay thấy cậu ngày càng trầm mặc như tro tàn nguội lạnh, tâm trạng Tu Ân cũng bứt rứt khó chịu; nào ngờ cậu thế mà lại âm thầm tháo cả cửa sổ của hắn.
 
 Âm thầm phản kháng lại “bạo chính” của Tu Ân.
 
@@ -178,19 +178,19 @@ Hai hôm nay thấy anh ngày càng trầm mặc như tro tàn nguội lạnh, t
 
 Triệt để khiến Tu Ân không thể tiến lên bước nào; hắn mang đầy sát khí đứng chôn chân tại chỗ, âm trầm nhìn chằm chằm Phương Bạch Tuần: “Nghĩ cho kỹ cậu đang làm gì đi.”
 
-“Đừng lo, tôi không nhảy xuống đâu,” Phương Bạch Tuần hạ giọng nói, “Tôi hy vọng có thể trò chuyện với cậu, trong trường hợp cậu không quá ngạo mạn với tôi.”
+“Đừng lo, tôi không nhảy xuống đâu,” Phương Bạch Tuần hạ giọng nói, “Tôi hy vọng có thể trò chuyện với anh, trong trường hợp anh không quá ngạo mạn với tôi.”
 
 Điều duy nhất có lợi cho Phương Bạch Tuần chính là tình huống ngay lúc này.
 
-Những ngày qua Phương Bạch Tuần thử vô số cách muốn bỏ trốn, khiến Tu Ân tin rằng anh thực sự thà mạo hiểm chịu cơn đau thấu xương và nguy hiểm tính mạng cũng phải rời đi; giờ đây anh đã có được cơ hội tự tranh thủ cho mình.
+Những ngày qua Phương Bạch Tuần thử vô số cách muốn bỏ trốn, khiến Tu Ân tin rằng cậu thực sự thà mạo hiểm chịu cơn đau thấu xương và nguy hiểm tính mạng cũng phải rời đi; giờ đây cậu đã có được cơ hội tự tranh thủ cho mình.
 
-Anh hoàn toàn mất đi thủ đoạn khống chế Tu Ân, chỉ có thể dùng một mạng mà hiện tại Tu Ân trông có vẻ vẫn còn để tâm này để bàn điều kiện với hắn.
+Cậu hoàn toàn mất đi thủ đoạn khống chế Tu Ân, chỉ có thể dùng một mạng mà hiện tại Tu Ân trông có vẻ vẫn còn để tâm này để bàn điều kiện với hắn.
 
 Giờ là lúc thích hợp.
 
-Thế nên anh nhẹ bẫng lên tiếng: “Chỉ hy vọng cậu có thể nghiêm túc nghe tôi nói chuyện.”
+Thế nên cậu nhẹ bẫng lên tiếng: “Chỉ hy vọng anh có thể nghiêm túc nghe tôi nói chuyện.”
 
-Anh phơi bày bản thân không chút che chắn trước khoảng không cao vời vợi, tiếp tục nhắc nhở Tu Ân: “Càng đừng dùng thuốc gây mê; nếu mất tri giác mà rơi xuống, tôi sẽ thấy rất tiếc nuối.”
+Cậu phơi bày bản thân không chút che chắn trước khoảng không cao vời vợi, tiếp tục nhắc nhở Tu Ân: “Càng đừng dùng thuốc gây mê; nếu mất tri giác mà rơi xuống, tôi sẽ thấy rất tiếc nuối.”
 
 “Cậu sẽ không nhảy.”
 

@@ -6,11 +6,11 @@ Chương 67: Nguồn gốc
 
 Phương Bạch Tuần ngoái đầu nhìn lại, sẽ nói đây chính là bản tính xấu xa của mình.
 
-Dẫu thần trí không tỉnh táo, chẳng thể nhìn thấy dáng vẻ của Tu Ân, anh vẫn tuân theo bản năng, dùng sự nhạy bén gần như trực giác loài thú để nhận ra cách lấy lòng đối phương.
+Dẫu thần trí không tỉnh táo, chẳng thể nhìn thấy dáng vẻ của Tu Ân, cậu vẫn tuân theo bản năng, dùng sự nhạy bén gần như trực giác loài thú để nhận ra cách lấy lòng đối phương.
 
-Sự phán xét anh dành cho chính mình sắc bén như dao, mổ xẻ con người Phương Bạch Tuần trước kia.
+Sự phán xét cậu dành cho chính mình sắc bén như dao, mổ xẻ con người Phương Bạch Tuần trước kia.
 
-Những suy nghĩ lạnh lẽo mà sắc nhọn bình tĩnh phân tích, hóa thành lưỡi dao phẫu thuật nắm trong tay anh, tàn nhẫn xé toạc bức tranh tươi đẹp.
+Những suy nghĩ lạnh lẽo mà sắc nhọn bình tĩnh phân tích, hóa thành lưỡi dao phẫu thuật nắm trong tay cậu, tàn nhẫn xé toạc bức tranh tươi đẹp.
 
 Không chịu chừa cho bản thân lấy một phần thể diện.
 
@@ -36,7 +36,7 @@ Phương Bạch Tuần vẫn gối đầu phía sau tai hắn, hồi lâu sau m�
 
 Phương Bạch Tuần không đáp lời nữa, khẽ cọ vào làn da sau tai hắn.
 
-Trên đó đã chẳng còn tìm thấy bất kỳ mùi hương nào có thể xoa dịu anh, chỉ còn nồng đậm mùi vị thuộc về chính mình, khiến Phương Bạch Tuần vô cùng bứt rứt; cánh tay lại siết chặt thêm vài phần, chóp mũi hết lần này đến lần khác lướt qua chân tóc, vùi sâu vào một cách vô vọng.
+Trên đó đã chẳng còn tìm thấy bất kỳ mùi hương nào có thể xoa dịu cậu, chỉ còn nồng đậm mùi vị thuộc về chính mình, khiến Phương Bạch Tuần vô cùng bứt rứt; cánh tay lại siết chặt thêm vài phần, chóp mũi hết lần này đến lần khác lướt qua chân tóc, vùi sâu vào một cách vô vọng.
 
 Cuối cùng cũng ngửi thấy từng tia mùi máu tanh nhàn nhạt, không mấy rõ ràng.
 
@@ -46,11 +46,11 @@ Phía sau tai Tu Ân có hai vết máu nhỏ khả nghi.
 
 Phương Bạch Tuần nhắm mắt, dùng đầu ngón tay tìm kiếm vị trí hai chấm đỏ sẫm.
 
-Khi anh ấn xuống, cảm giác đau nhói nhẹ khiến Tu Ân nghiến chặt quai hàm.
+Khi cậu ấn xuống, cảm giác đau nhói nhẹ khiến Tu Ân nghiến chặt quai hàm.
 
 Chẳng bao lâu hắn đã tự dỗ dành xong bản thân, lặng lẽ cất kỹ nụ hoa: bỏ đi, cậu ta còn chẳng nhìn thấy…
 
-Lời giải thích muộn màng của Phương Bạch Tuần vang lên: “Không nhìn thấy, lúc đi ngang qua vô tình chạm phải, thấy nên tặng cho cậu.”
+Lời giải thích muộn màng của Phương Bạch Tuần vang lên: “Không nhìn thấy, lúc đi ngang qua vô tình chạm phải, thấy nên tặng cho anh.”
 
 Tu Ân ngoái đầu nhìn về phía chân trời đang giao chiến dữ dội; cánh tay vắt ngang trước người rõ ràng đến thế, Phương Bạch Tuần dùng sức quá mạnh, khiến hắn cảm thấy hơi thở mình không thông.
 
@@ -62,19 +62,19 @@ Hỏi xong, hắn lập tức hối hận.
 
 Lần này Phương Bạch Tuần không ngập ngừng quá lâu, bàn tay đang ấn trên vết răng dời lên, khẽ chấm vào dái tai lành lạnh của Tu Ân: “Cảm giác chạm vào rất giống.”
 
-Sau đó anh không có ý định giải thích tiếp, bàn tay ấy lại dạo chơi bên gò má, vô tình lướt qua khóe môi; nhận ra mình vừa chạm vào vị trí không nên chạm, anh tự nhiên né tránh, tiếp tục không mang sắc thái tình dục mà rất nghiêm túc nâng lấy khuôn mặt Tu Ân, tỉ mỉ phác họa đường nét.
+Sau đó cậu không có ý định giải thích tiếp, bàn tay ấy lại dạo chơi bên gò má, vô tình lướt qua khóe môi; nhận ra mình vừa chạm vào vị trí không nên chạm, cậu tự nhiên né tránh, tiếp tục không mang sắc thái tình dục mà rất nghiêm túc nâng lấy khuôn mặt Tu Ân, tỉ mỉ phác họa đường nét.
 
 “Tay còn đau không?” Phương Bạch Tuần bỗng hỏi.
 
-Tu Ân đã nhận ra anh đang làm gì, sắc mặt cứng đờ mất tự nhiên, nghe vậy hàng mi khẽ run, nhẹ giọng nói: “Hết đau rồi.”
+Tu Ân đã nhận ra cậu đang làm gì, sắc mặt cứng đờ mất tự nhiên, nghe vậy hàng mi khẽ run, nhẹ giọng nói: “Hết đau rồi.”
 
-Phương Bạch Tuần ngừng tay, nghiêng đầu trầm tư: “Vậy phiền cậu chút, tôi muốn nhìn rõ đôi mắt của cậu.”
+Phương Bạch Tuần ngừng tay, nghiêng đầu trầm tư: “Vậy phiền anh chút, tôi muốn nhìn rõ đôi mắt của anh.”
 
-Đường nét có thể dùng từng nét vẽ để phác họa; anh đã “nhìn rõ” nửa khuôn mặt Tu Ân, sau khi in lại bức tranh sơ sài trong đầu, xuất phát từ bản năng, anh muốn bổ sung cho trọn vẹn, lấp đầy những đường nét mơ hồ.
+Đường nét có thể dùng từng nét vẽ để phác họa; cậu đã “nhìn rõ” nửa khuôn mặt Tu Ân, sau khi in lại bức tranh sơ sài trong đầu, xuất phát từ bản năng, cậu muốn bổ sung cho trọn vẹn, lấp đầy những đường nét mơ hồ.
 
-Yêu cầu này đột ngột chẳng rõ nguyên cớ, anh dừng động tác, chờ đợi câu trả lời của Tu Ân, sẵn sàng rút lui bất cứ lúc nào.
+Yêu cầu này đột ngột chẳng rõ nguyên cớ, cậu dừng động tác, chờ đợi câu trả lời của Tu Ân, sẵn sàng rút lui bất cứ lúc nào.
 
-Lại im lặng hồi lâu, ngay khoảnh khắc Phương Bạch Tuần sắp thu tay về, một bàn tay khẽ vòng lấy cổ tay anh, dẫn dắt Phương Bạch Tuần đặt hờ trước mắt mình, hàng mi dài run rẩy lúc chạm lúc không quét qua lòng bàn tay.
+Lại im lặng hồi lâu, ngay khoảnh khắc Phương Bạch Tuần sắp thu tay về, một bàn tay khẽ vòng lấy cổ tay cậu, dẫn dắt Phương Bạch Tuần đặt hờ trước mắt mình, hàng mi dài run rẩy lúc chạm lúc không quét qua lòng bàn tay.
 
 Chỉ còn lại hơi thở yếu ớt ngày càng căng thẳng, thế giới đóng băng thành một lớp vỏ, hay nói đúng hơn bàn tay che phủ trước mắt kia đã che khuất cả thế giới; bàn tay Tu Ân nắm trên cổ tay Phương Bạch Tuần cũng chẳng biết từ lúc nào siết chặt.
 
@@ -86,11 +86,11 @@ Cả thế giới… môi giới duy nhất để cảm nhận bên ngoài, ch�
 
 Gò má Tu Ân bỗng nóng bừng.
 
-Hễ nghĩ đến mấy ngày nay bản thân trong mắt anh cũng mang lại cảm giác tương tự, Tu Ân vừa xấu hổ vừa gượng gạo, tần suất run rẩy của hàng mi tăng nhanh, Phương Bạch Tuần bèn tinh ý rút tay về.
+Hễ nghĩ đến mấy ngày nay bản thân trong mắt cậu cũng mang lại cảm giác tương tự, Tu Ân vừa xấu hổ vừa gượng gạo, tần suất run rẩy của hàng mi tăng nhanh, Phương Bạch Tuần bèn tinh ý rút tay về.
 
 Trong lòng bàn tay vẫn còn lưu lại dấu vết hàng mi chao động.
 
-Anh lại khẽ gẩy lọn tóc rơi bên má Tu Ân, quấn một vòng trên đầu ngón tay rồi vén ra sau tai hắn, đầu ngón tay trượt xuống từ đuôi tóc, ghi nhớ lấy độ dài.
+Cậu lại khẽ gẩy lọn tóc rơi bên má Tu Ân, quấn một vòng trên đầu ngón tay rồi vén ra sau tai hắn, đầu ngón tay trượt xuống từ đuôi tóc, ghi nhớ lấy độ dài.
 
 Sau khi vẽ ra trong đầu hình dáng một thiếu niên để tóc ngắn mềm mại ngang cổ, Phương Bạch Tuần hỏi câu cuối cùng: “Màu gì vậy?”
 
@@ -100,23 +100,23 @@ Phương Bạch Tuần buông tay, đẩy Tu Ân ra trước khi một đợt cu
 
 “Nhỡ đâu không giống thì sao?” Dưới bầu không khí ôn hòa thế này, chính Tu Ân cũng chẳng hiểu sao mình lại kiêu kỳ cố tình phá vỡ bầu không khí ấy: “Thứ cậu ghi nhớ, chỉ là thứ cậu tự tưởng tượng ra, nếu không giống có thấy thất vọng không?”
 
-Chắc chắn vì hiện tại anh trông quá dễ nói chuyện, mê hoặc lòng người một cách kỳ lạ, khiến đối phương buông lỏng cảnh giác.
+Chắc chắn vì hiện tại cậu trông quá dễ nói chuyện, mê hoặc lòng người một cách kỳ lạ, khiến đối phương buông lỏng cảnh giác.
 
 “Không đâu—”
 
 Lời Phương Bạch Tuần chưa dứt, ngữ khí bỗng khựng lại.
 
-Ngay sau đó anh đau đớn cúi đầu, lòng bàn tay siết chặt, thở dốc khe khẽ: “Tôi đi trước đây, cậu cứ ở lại đây chờ cứu viện là được, đừng ra ngoài nữa.”
+Ngay sau đó cậu đau đớn cúi đầu, lòng bàn tay siết chặt, thở dốc khe khẽ: “Tôi đi trước đây, anh cứ ở lại đây chờ cứu viện là được, đừng ra ngoài nữa.”
 
 Thuộc hạ của Hải Nhân Lý Hi vừa liều mạng phản kháng, vừa truy tìm Tu Ân — kẻ đầu sỏ gây ra phiền phức này — hòng bắt giữ hắn để dùng làm con bài đàm phán.
 
 Mà mấy ngày nay, lẽ ra họ có thể tìm thấy rất nhiều nơi ẩn náu an toàn.
 
-Sở dĩ mấy ngày qua phải liên tục chạy trốn, đều bởi vì bản thân anh đang trong kỳ phân hóa, không thể khống chế tin tức tố, mùi hương luôn thu hút truy binh; điều này chẳng có nửa điểm lợi ích với Tu Ân, trái lại, anh chính là gánh nặng của hắn.
+Sở dĩ mấy ngày qua phải liên tục chạy trốn, đều bởi vì bản thân cậu đang trong kỳ phân hóa, không thể khống chế tin tức tố, mùi hương luôn thu hút truy binh; điều này chẳng có nửa điểm lợi ích với Tu Ân, trái lại, cậu chính là gánh nặng của hắn.
 
 Hiện tại trạng thái của bản thân đã khá hơn mấy ngày trước, Phương Bạch Tuần chống tay vào tường đứng dậy cáo biệt: “Bảo vệ tốt bản thân, giữ kỹ hoa, nếu bất tiện thì bỏ đi cũng được.”
 
-Tu Ân lập tức nắm chặt lấy cổ tay anh: “Không được, bên ngoài sắp kết thúc rồi, tôi đã nói người nhà tôi đang tìm tôi rồi mà, cậu định tự mình đi nộp mạng sao!”
+Tu Ân lập tức nắm chặt lấy cổ tay cậu: “Không được, bên ngoài sắp kết thúc rồi, tôi đã nói người nhà tôi đang tìm tôi rồi mà, cậu định tự mình đi nộp mạng sao!”
 
 Hắn căng thẳng nhìn ra bên ngoài.
 
@@ -124,31 +124,31 @@ Bầu không khí trôi chậm rãi tan biến sạch sẽ, lại hóa thành m�
 
 Không xa phía trước vang lên tiếng truy binh quen thuộc, Tu Ân hoảng loạn khôn cùng, vội vàng đứng dậy làm bộ kéo Phương Bạch Tuần chạy trốn tiếp: “Tôi dẫn cậu trốn được mấy lần trước, thì cũng dẫn cậu trụ vững được đến lúc kết thúc.”
 
-Tương tự, anh cũng không định đi theo Tu Ân để gặp người nhà của hắn.
+Tương tự, cậu cũng không định đi theo Tu Ân để gặp người nhà của hắn.
 
-Mấy lần trước vì lý do cơ thể, buộc phải đi theo Tu Ân chạy trốn vốn đã vô cùng nguy hiểm; thân phận này không thể dùng được nữa, anh phải mau chóng tiêu hủy.
+Mấy lần trước vì lý do cơ thể, buộc phải đi theo Tu Ân chạy trốn vốn đã vô cùng nguy hiểm; thân phận này không thể dùng được nữa, cậu phải mau chóng tiêu hủy.
 
 Nhân lúc vẫn còn tỉnh táo, Phương Bạch Tuần cũng nghe thấy tiếng truy bắt bên ngoài.
 
-Anh khẽ thở dài, giữ lấy cổ tay Tu Ân, sau khi gỡ bàn tay cố chấp của hắn xuống.
+Cậu khẽ thở dài, giữ lấy cổ tay Tu Ân, sau khi gỡ bàn tay cố chấp của hắn xuống.
 
-Liền sau đó bất ngờ ra tay, dứt khoát bẻ quặt hai tay Tu Ân ra sau lưng; lúc này tin tức tố của anh một lần nữa sắp sửa bùng phát.
+Liền sau đó bất ngờ ra tay, dứt khoát bẻ quặt hai tay Tu Ân ra sau lưng; lúc này tin tức tố của cậu một lần nữa sắp sửa bùng phát.
 
 Phương Bạch Tuần tăng nhanh động tác, mặc kệ sự phản kháng của Tu Ân, trói chặt hai tay hắn ra sau lưng: “Đừng vùng vẫy, càng vùng vẫy càng siết chặt đấy. Kiên nhẫn chút, lát nữa sẽ tự cởi được.”
 
-Anh không nhìn thấy đôi mắt chẳng lâu trước còn ngoan ngoãn nằm dưới lòng bàn tay mình kia, lúc này đang đỏ ngầu, tràn ngập lời đe dọa hung dữ: “Cậu định làm gì? Tôi dẫn cậu trốn bao nhiêu lần, mạng cậu là do tôi cứu về, tôi cảnh cáo cậu không được phép đi!”
+Cậu không nhìn thấy đôi mắt chẳng lâu trước còn ngoan ngoãn nằm dưới lòng bàn tay mình kia, lúc này đang đỏ ngầu, tràn ngập lời đe dọa hung dữ: “Cậu định làm gì? Tôi dẫn cậu trốn bao nhiêu lần, mạng cậu là do tôi cứu về, tôi cảnh cáo cậu không được phép đi!”
 
 “An nguy của cậu do tôi quyết định!” Hắn định đứng dậy, lại bị Phương Bạch Tuần ấn vào huyệt đạo trên chân.
 
 Trong chớp mắt toàn thân rã rời, hai chân từng cơn đau nhói rút gân, Tu Ân buộc phải ở lại tại chỗ, nhìn Phương Bạch Tuần đứng dậy; đầu ngón tay mang theo ý vị dỗ dành đặt lên phía sau tai Tu Ân, lần cuối cùng vuốt ve thân mật.
 
-Anh cũng lần đầu tiên lộ ra chút ý cười, đầu ngón tay rời khỏi đuôi tóc hắn, nói nốt câu trước đó từng bị ngắt lời: “Tôi sẽ không thất vọng đâu, cậu chắc chắn còn đẹp hơn cả trong tưởng tượng của tôi; sống thật tốt nhé, để chúng ở bên cạnh cậu.” Phương Bạch Tuần chỉ về phía bó hoa trên người Tu Ân.
+Cậu cũng lần đầu tiên lộ ra chút ý cười, đầu ngón tay rời khỏi đuôi tóc hắn, nói nốt câu trước đó từng bị ngắt lời: “Tôi sẽ không thất vọng đâu, anh chắc chắn còn đẹp hơn cả trong tưởng tượng của tôi; sống thật tốt nhé, để chúng ở bên cạnh anh.” Phương Bạch Tuần chỉ về phía bó hoa trên người Tu Ân.
 
 Bóng lưng bước đi loạng choạng biến mất khỏi tầm mắt Tu Ân.
 
 Tu Ân không ngửi thấy tin tức tố, nhưng cơ thể lại có trực giác bản năng đối với sự tồn tại của đối phương.
 
-Khi làn da bắt đầu run rẩy, hắn liền biết anh đang cố tình phơi bày mùi hương bên ngoài để dụ truy binh đi hướng khác… về sau nữa, xung quanh hắn tĩnh lặng như chết.
+Khi làn da bắt đầu run rẩy, hắn liền biết cậu đang cố tình phơi bày mùi hương bên ngoài để dụ truy binh đi hướng khác… về sau nữa, xung quanh hắn tĩnh lặng như chết.
 
 Tiếng chiến hỏa ầm ầm, tiếng huyên náo bụi trần, tất cả đều quy về hư vô nơi góc tối âm u; mắt Tu Ân khô rát, đại não lần đầu tiên kinh hãi tột độ trước chấn động hiểm nguy thực sự của chiến tranh, đến mức trống rỗng hoàn toàn.
 
@@ -158,11 +158,11 @@ Từ trong khe xương hắn rỉ ra cái lạnh thấu tim bám riết như hì
 
 -
 
-Trong ký ức của Phương Bạch Tuần, không thể nhìn thấy phản ứng của Tu Ân sau khi anh rời đi.
+Trong ký ức của Phương Bạch Tuần, không thể nhìn thấy phản ứng của Tu Ân sau khi cậu rời đi.
 
-Không còn sự hiện diện của Tu Ân, anh chẳng còn sót lại bao nhiêu kiên nhẫn để lật xem ký ức của chính mình, chỉ lướt qua như cưỡi ngựa xem hoa, đại khái cũng giống như anh suy đoán.
+Không còn sự hiện diện của Tu Ân, cậu chẳng còn sót lại bao nhiêu kiên nhẫn để lật xem ký ức của chính mình, chỉ lướt qua như cưỡi ngựa xem hoa, đại khái cũng giống như cậu suy đoán.
 
-Tiếng nổ lớn kia là anh bày bẫy dọn sạch truy binh, đồng thời cũng là cơ hội để bản thân ve sầu thoát xác.
+Tiếng nổ lớn kia là cậu bày bẫy dọn sạch truy binh, đồng thời cũng là cơ hội để bản thân ve sầu thoát xác.
 
 Phương Bạch Tuần nhìn chính mình bình tĩnh mạo hiểm tự tổn thương bản thân, chỉ dựa vào cảm nhận của tinh thần lực đối với thế giới bên ngoài để giải quyết toàn bộ truy binh, lại ngụy tạo dấu tích tử vong của mình, chẳng ngoái đầu quay lại mà rời đi theo hướng ngược lại; trong tầm mắt tối đen thỉnh thoảng lóe lên màn sương đặc tựa máu tươi.
 
@@ -172,15 +172,15 @@ Thực chất chẳng hề nghe thấy gì, tất cả chẳng qua là ảo giá
 
 Phương Bạch Tuần tự nhủ như vậy, nhưng vẫn dừng bước, ngẩng đầu tìm kiếm nguồn sáng theo hướng ấm áp.
 
-Trước mắt vẫn một mảnh tối đen, màn sương đặc dày đặc chiếm trọn tầm nhìn của Phương Bạch Tuần; dưới ánh sáng, một sắc đỏ tựa máu, hoàn toàn không xuất hiện vệt sáng vàng kim mềm mại như anh tưởng tượng.
+Trước mắt vẫn một mảnh tối đen, màn sương đặc dày đặc chiếm trọn tầm nhìn của Phương Bạch Tuần; dưới ánh sáng, một sắc đỏ tựa máu, hoàn toàn không xuất hiện vệt sáng vàng kim mềm mại như cậu tưởng tượng.
 
-Anh lắc đầu, cười tự giễu một tiếng, tiếp tục bước sâu vào màn sương đen.
+Cậu lắc đầu, cười tự giễu một tiếng, tiếp tục bước sâu vào màn sương đen.
 
 Ký ức khôi phục đột ngột đứt đoạn.
 
 Về sau nữa, là những lần Phương Bạch Tuần liên tiếp bôn ba chạy trốn, thủy chung chỉ có một thân một mình.
 
-Kỳ phân hóa kết thúc, cuộc kháng cự ở hành tinh trung chuyển cũng kết thúc; anh mở mắt ra trong màn sương đen tựa hang ổ, ký ức nối liền lại, khớp với ký ức trước khi gặp Tu Ân, chỉ còn lại những tháng ngày bị giam cầm hỗn loạn không nỡ nhìn lại, hoàn toàn không nhận ra bên trong đã đánh mất quãng thời gian nương tựa ngắn ngủi nhường nào.
+Kỳ phân hóa kết thúc, cuộc kháng cự ở hành tinh trung chuyển cũng kết thúc; cậu mở mắt ra trong màn sương đen tựa hang ổ, ký ức nối liền lại, khớp với ký ức trước khi gặp Tu Ân, chỉ còn lại những tháng ngày bị giam cầm hỗn loạn không nỡ nhìn lại, hoàn toàn không nhận ra bên trong đã đánh mất quãng thời gian nương tựa ngắn ngủi nhường nào.
 
 Chôn vùi cả Tu Ân lẫn hoa linh lan trắng xuống màn sương đen, suốt bao nhiêu năm sau đó, chưa từng nhớ lại thêm một lần.
 
@@ -192,6 +192,6 @@ Nhận ra Tu Ân trước cả đại não một bước, nhưng chẳng có quy
 
 Cố chấp dùng bản năng cơ thể nhắc nhở Phương Bạch Tuần rằng vạn vật đều có nguồn gốc, cây có cội mới nảy chồi.
 
-Phương Bạch Tuần mở mắt, đập vào mắt anh là Tu Ân đang gối đầu trên cánh tay mình với tư thế ngủ chẳng hề thả lỏng.
+Phương Bạch Tuần mở mắt, đập vào mắt cậu là Tu Ân đang gối đầu trên cánh tay mình với tư thế ngủ chẳng hề thả lỏng.
 
 Tu Ân giật mình mở mắt như chim sợ cành cong; Phương Bạch Tuần bắt gặp ánh nhìn cảnh giác của hắn, trước cả khi đại não kịp phản ứng đã buột miệng: “Bảo bối?”

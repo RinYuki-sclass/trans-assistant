@@ -16,7 +16,7 @@ Hạ Phần và Lư Đạt kẻ tung người hứng.
 
 Cách Lâm Lạc Trạch túm lấy Hạ Phần kéo giật mạnh ra sau, ấn đầu cậu ta bắt nhìn rõ bản thân: “Chẳng phải chúng ta cũng là con người sao?”
 
-Hắn cũng có nghi hoặc, nhưng việc cấp bách trước mắt là bảo vệ tốt Phương Bạch Tuần, bèn cùng Hạ Phần vừa hoàn hồn kiên quyết chắn trước mặt anh, đưa anh tìm cách rút khỏi hang ổ.
+Hắn cũng có nghi hoặc, nhưng việc cấp bách trước mắt là bảo vệ tốt Phương Bạch Tuần, bèn cùng Hạ Phần vừa hoàn hồn kiên quyết chắn trước mặt cậu, đưa cậu tìm cách rút khỏi hang ổ.
 
 Đầu của con nữ hoàng đã lộ diện, nhãn cầu lạnh lẽo đảo chậm một vòng; khi bị ánh nhìn ấy quét qua, cả nhóm đồng loạt dâng lên cảm giác lạnh buốt sắc lẹm như bị khóa chặt mục tiêu.
 
@@ -24,7 +24,7 @@ Thế nhưng nó không có thêm động tác nào nhắm vào cả nhóm, trá
 
 Phương Bạch Tuần chợt sực tỉnh.
 
-Anh gạt hai người ra, lao về phía Lư Đạt; quãng đường chỉ vài bước chân nhưng hầu như bước nào cũng giẫm qua vũng máu, thoáng chốc bắn lên người anh lấm tấm những vệt máu loang lổ. Phương Bạch Tuần không dừng bước, đón lấy ống máu trong tay Lư Đạt: “Nó quay lại để cứu ấu thú!”
+Cậu gạt hai người ra, lao về phía Lư Đạt; quãng đường chỉ vài bước chân nhưng hầu như bước nào cũng giẫm qua vũng máu, thoáng chốc bắn lên người cậu lấm tấm những vệt máu loang lổ. Phương Bạch Tuần không dừng bước, đón lấy ống máu trong tay Lư Đạt: “Nó quay lại để cứu ấu thú!”
 
 Mùi máu quá lộ liễu, Phương Bạch Tuần hỏi Lư Đạt: “Có thứ gì ngăn cách mùi hương không?”
 
@@ -38,7 +38,7 @@ Chuyện này e rằng về phải nhờ Tu Ân điều tra mới rõ.
 
 Điều cấp bách hiện giờ là làm sao thoát ra ngoài.
 
-Anh nắm chặt ống máu, luôn dõi theo nhất cử nhất động của dị thú nữ hoàng, giảm tốc độ khi lùi lại và thấp giọng nói: “Bên ngoài còn có động tĩnh khác, e là dị thú ở các hang ổ lân cận đã đuổi tới, thử xem có ra ngoài được không đã.”
+Cậu nắm chặt ống máu, luôn dõi theo nhất cử nhất động của dị thú nữ hoàng, giảm tốc độ khi lùi lại và thấp giọng nói: “Bên ngoài còn có động tĩnh khác, e là dị thú ở các hang ổ lân cận đã đuổi tới, thử xem có ra ngoài được không đã.”
 
 Hang ổ cao vút đã bị con dị thú cưỡng ép chen nát không ít, phần đỉnh chóp lung lay chực sập, đá vụn rơi rào rào; theo động tác bò xuống của nó, cặp vuốt màng khổng lồ cùng thân hình đồ sộ cũng không ngừng phá hủy hang ổ, chỉ trong chớp mắt, hang ổ hình trụ đã sụp đổ hơn một nửa.
 
@@ -48,7 +48,7 @@ Phía dưới càng lúc càng rộng mở, tốc độ của con dị thú nhan
 
 Cách Lâm Lạc Trạch nghiến răng xoay người, nén chặt luồng khí tức rợn tóc gáy truyền tới từ sau lưng, cùng Hạ Phần kẻ trước người sau.
 
-Phương Bạch Tuần được bảo vệ kẹp giữa hai người; khóe mắt vội lướt qua, khi trông thấy một mảng sắc trắng mềm mại chen giữa khe nứt vách đá, ánh mắt anh chợt sắc bén hẳn lên, chăm chú nhìn về phía loài thực vật mọc ra từ khe nứt hang ổ.
+Phương Bạch Tuần được bảo vệ kẹp giữa hai người; khóe mắt vội lướt qua, khi trông thấy một mảng sắc trắng mềm mại chen giữa khe nứt vách đá, ánh mắt cậu chợt sắc bén hẳn lên, chăm chú nhìn về phía loài thực vật mọc ra từ khe nứt hang ổ.
 
 Hoa tuyết lan.
 
@@ -58,9 +58,9 @@ Lá xanh hoa trắng, sắc màu thanh khiết non mơn mởn; trong khe nứt c
 
 Vật chất nơi biên cảnh phần lớn đều cứng rắn, hầu như chẳng có chút dinh dưỡng nào thích hợp cho sự sinh trưởng, huống chi vách hang ổ dị thú khi xây đắp lại càng kiên cố bội phần, đá tảng lộ thiên sắc lẹm như đao……
 
-Sau khi nhận ra loài cây ấy, ánh mắt anh tối sầm lại, vẻ nghiêm trọng trên mặt càng thêm đậm nét.
+Sau khi nhận ra loài cây ấy, ánh mắt cậu tối sầm lại, vẻ nghiêm trọng trên mặt càng thêm đậm nét.
 
-Phía sau đá rơi lăn lóc; Hạ Phần thấy Phương Bạch Tuần thế mà lại chậm bước bèn kéo anh một cái, cả nhóm nhanh chóng lướt qua khe nứt mọc khóm hoa kia.
+Phía sau đá rơi lăn lóc; Hạ Phần thấy Phương Bạch Tuần thế mà lại chậm bước bèn kéo cậu một cái, cả nhóm nhanh chóng lướt qua khe nứt mọc khóm hoa kia.
 
 Sắc màu lạc lõng biến mất khỏi tầm mắt.
 
@@ -76,7 +76,7 @@ Một chiếc xúc tu da dày thịt thô mọc đầy gai ngược bất ngờ 
 
 Bản thân hắn lại bất cẩn phơi mình trong tầm đánh, đã chẳng kịp né tránh nữa.
 
-Phương Bạch Tuần trở tay nắm lấy bàn tay Cách Lâm Lạc Trạch vừa đẩy mình; anh ngã ngửa về sau, kéo theo Cách Lâm Lạc Trạch cùng đập vào vách đá; vai trái va trúng một tảng đá nhô ra có độ cứng cực cao, phần đỉnh mang một vết cắt sắc lẹm như dao, Phương Bạch Tuần sượt qua mép đá đứng vững bên vách tường, hai người cùng thoát khỏi đòn xúc tu.
+Phương Bạch Tuần trở tay nắm lấy bàn tay Cách Lâm Lạc Trạch vừa đẩy mình; cậu ngã ngửa về sau, kéo theo Cách Lâm Lạc Trạch cùng đập vào vách đá; vai trái va trúng một tảng đá nhô ra có độ cứng cực cao, phần đỉnh mang một vết cắt sắc lẹm như dao, Phương Bạch Tuần sượt qua mép đá đứng vững bên vách tường, hai người cùng thoát khỏi đòn xúc tu.
 
 “Xoẹt——”
 
@@ -108,9 +108,9 @@ Huống hồ Cách Lâm Lạc Trạch và Hạ Phần đang nóng lòng quay l�
 
 Lúc đi ngang qua khóm hoa mọc lẫn trong khe nứt vách đá kia lần nữa, Phương Bạch Tuần dừng bước.
 
-Vết thương đã cầm máu, anh không bận tâm tới nữa, liếc nhìn qua các chỉ số đang dao động ổn định cùng chức năng lọc vẫn đang vận hành bình thường rồi giơ cho hai người đang lo âu xem: “Không sao, tự động phục hồi xong xuôi rồi, đừng lo.”
+Vết thương đã cầm máu, cậu không bận tâm tới nữa, liếc nhìn qua các chỉ số đang dao động ổn định cùng chức năng lọc vẫn đang vận hành bình thường rồi giơ cho hai người đang lo âu xem: “Không sao, tự động phục hồi xong xuôi rồi, đừng lo.”
 
-Hai người xác nhận kỹ một lượt, cuối cùng lại quan sát trạng thái của Phương Bạch Tuần; thấy anh quả thực không có bất kỳ dấu hiệu bị ảnh hưởng nào mới thở phào nhẹ nhõm.
+Hai người xác nhận kỹ một lượt, cuối cùng lại quan sát trạng thái của Phương Bạch Tuần; thấy cậu quả thực không có bất kỳ dấu hiệu bị ảnh hưởng nào mới thở phào nhẹ nhõm.
 
 Cách Lâm Lạc Trạch vô cùng tự trách, áy náy nói: “Nếu không phải tại thuộc hạ phản ứng chậm, đã không hại Tiểu chủ nhân bị thương.”
 
@@ -122,7 +122,7 @@ Hắn kiên quyết lắc đầu, gương mặt vốn đoan chính lạnh lùng 
 
 Phương Bạch Tuần không nói thêm gì nữa: “Nghĩ cách thoát ra trước đã.”
 
-Anh nhìn qua khe đá quan sát bên trong hang ổ: “Chúng ta không mang theo đủ vũ khí, phương án tốt nhất hiện tại là vòng qua chỗ con nữ hoàng, men theo hang ổ hình trụ bị nó phá sập mà thoát ra; nếu gặp may không đụng độ với nó thì tốt nhất.”
+Cậu nhìn qua khe đá quan sát bên trong hang ổ: “Chúng ta không mang theo đủ vũ khí, phương án tốt nhất hiện tại là vòng qua chỗ con nữ hoàng, men theo hang ổ hình trụ bị nó phá sập mà thoát ra; nếu gặp may không đụng độ với nó thì tốt nhất.”
 
 Con nữ hoàng kia đã bò tới bên cạnh con ấu thú duy nhất còn sót lại, ngậm lấy ấu thú quay về cái tổ trên vách tường; luồng khí tức kỳ dị trong hang ổ càng trở nên rõ rệt, Phương Bạch Tuần nghi hoặc nhìn về phía cái tổ chật chội chẳng rõ bên trong.
 
@@ -132,17 +132,17 @@ Cả nhóm nghiêm túc đề phòng, Lư Đạt cũng hiểu rõ chẳng còn l
 
 “Biết rồi! Để tôi đi dò đường.” Hạ Phần xắn tay xoa nắm đấm.
 
-Cậu ta bị Phương Bạch Tuần kéo ngược lại, anh lắc đầu: “Tôi từng qua huấn luyện mô phỏng, để tôi đi.”
+Cậu ta bị Phương Bạch Tuần kéo ngược lại, cậu lắc đầu: “Tôi từng qua huấn luyện mô phỏng, để tôi đi.”
 
 Thấy hai người kia lại định ngăn cản, Phương Bạch Tuần dứt khoát khoát tay, trực tiếp bước ra trước một bước.
 
-Trên người đằng nào cũng đã bẩn một lần, lần này anh lười cố ý né tránh vũng máu, đi thẳng về phía vị trí mình vừa quan sát kỹ càng ban nãy.
+Trên người đằng nào cũng đã bẩn một lần, lần này cậu lười cố ý né tránh vũng máu, đi thẳng về phía vị trí mình vừa quan sát kỹ càng ban nãy.
 
 Trên vách đá có một gờ nhô ra rất rõ; men theo đây trèo lên trên có thể tránh được tầm mắt của dị thú, khuyết điểm duy nhất là khoảng cách tới tổ dị thú quá sát, khi bọn họ trèo tới lưng chừng giữa không trung sẽ có một đoạn đường lọt thẳng vào phạm vi công kích của dị thú.
 
 Điểm này không thể tránh khỏi.
 
-Sau khi chọn xong phương hướng, anh chẳng hề do dự, giẫm lên những mỏm đá nhô ra trên vách tường, vừa trèo lên vừa ước lượng khoảng cách; mãi tới khi sắp tiến sát phạm vi công kích của dị thú mới dừng lại, ra hiệu bằng tay cho mấy người phía dưới.
+Sau khi chọn xong phương hướng, cậu chẳng hề do dự, giẫm lên những mỏm đá nhô ra trên vách tường, vừa trèo lên vừa ước lượng khoảng cách; mãi tới khi sắp tiến sát phạm vi công kích của dị thú mới dừng lại, ra hiệu bằng tay cho mấy người phía dưới.
 
 Có thể lên được.
 
@@ -164,6 +164,6 @@ Con dị thú kia chẳng hề rơi xuống dưới, trái lại há miệng c�
 
 Con dị thú bị Hạ Phần khống chế đau đớn tột cùng, đột ngột gào lên một tiếng rít chói tai.
 
-Âm thanh của đồng loại khác tộc ngay lập tức đánh thức sự cảnh giác của dị thú nữ hoàng trong hang ổ; Phương Bạch Tuần ngước đầu nhìn lên, thân hình khổng lồ trong tổ đang chuyển động, bóng tối khổng lồ bao trùm thẳng xuống đỉnh đầu anh.
+Âm thanh của đồng loại khác tộc ngay lập tức đánh thức sự cảnh giác của dị thú nữ hoàng trong hang ổ; Phương Bạch Tuần ngước đầu nhìn lên, thân hình khổng lồ trong tổ đang chuyển động, bóng tối khổng lồ bao trùm thẳng xuống đỉnh đầu cậu.
 
-Chiếc gai nhọn ở đuôi con nữ hoàng cắm phập xuống nền đất, hất tung đá vụn, bước qua nham thạch nhanh như đi bộ, chớp mắt đã xuất hiện ngay trước mặt Phương Bạch Tuần, tựa như mọc thêm mắt, đâm thẳng chính xác về phía anh.
+Chiếc gai nhọn ở đuôi con nữ hoàng cắm phập xuống nền đất, hất tung đá vụn, bước qua nham thạch nhanh như đi bộ, chớp mắt đã xuất hiện ngay trước mặt Phương Bạch Tuần, tựa như mọc thêm mắt, đâm thẳng chính xác về phía cậu.

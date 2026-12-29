@@ -4,43 +4,43 @@ Không cam lòng?
 
 Phương Bạch Tuần có chút kinh ngạc trước nỗi phẫn uất bất chợt của Tu Ân.
 
-Chính bản thân anh còn chẳng bận tâm chuyện này.
+Chính bản thân cậu còn chẳng bận tâm chuyện này.
 
-Anh khép hờ hai mắt, giọng nói bình thản: “Chẳng ai quy định thứ gì xứng đáng thuộc về tôi, cũng chẳng ai quy định điều gì không nên giáng lên đầu ai; lần này đã rất tốt, cậu cũng không cần thay người khác nghĩ cách bù đắp cho tôi làm gì.”
+Cậu khép hờ hai mắt, giọng nói bình thản: “Chẳng ai quy định thứ gì xứng đáng thuộc về em, cũng chẳng ai quy định điều gì không nên giáng lên đầu ai; lần này đã rất tốt, anh cũng không cần thay người khác nghĩ cách bù đắp cho em làm gì.”
 
-Tu Ân nghe vậy, khẽ lắc đầu: “Tôi không làm được.”
+Tu Ân nghe vậy, khẽ lắc đầu: “Anh không làm được.”
 
-Hắn tựa ngồi bên cạnh Phương Bạch Tuần, cúi đầu, lòng bàn tay vuốt ve xương quai hàm mịn màng của anh — nơi ấy vẫn còn vương hơi ấm nồng nàn của giấc ngủ.
+Hắn tựa ngồi bên cạnh Phương Bạch Tuần, cúi đầu, lòng bàn tay vuốt ve xương quai hàm mịn màng của cậu — nơi ấy vẫn còn vương hơi ấm nồng nàn của giấc ngủ.
 
 Giọng điệu nhẹ bẫng nhưng hiển nhiên đã nghiền ngẫm từ rất lâu; từng tia cảm xúc tinh tế như từng đêm trằn trọc không yên, nặng trĩu, thấm qua đầu ngón tay đang căng cứng của Tu Ân truyền ra từng chút một,
 
-“Tôi từng nói sẽ chứng minh cho cậu thấy; đã cưỡng ép giữ cậu ở lại bên mình, tôi sẽ dốc hết khả năng mang đến cho cậu những gì tốt đẹp nhất.”
+“Anh từng nói sẽ chứng minh cho em thấy; đã cưỡng ép giữ em ở lại bên mình, anh sẽ dốc hết khả năng mang đến cho em những gì tốt đẹp nhất.”
 
-Phương Bạch Tuần nhíu mày, chẳng ưa cái giọng điệu cứ như đang trả tiền bồi thường tổn thất tinh thần của hắn, hất luôn bàn tay Tu Ân ra: “Tôi muốn đi thì lúc nào cũng có thể đi; đã ở lại đây thì không cần cậu bù đắp.”
+Phương Bạch Tuần nhíu mày, chẳng ưa cái giọng điệu cứ như đang trả tiền bồi thường tổn thất tinh thần của hắn, hất luôn bàn tay Tu Ân ra: “Em muốn đi thì lúc nào cũng có thể đi; đã ở lại đây thì không cần anh bù đắp.”
 
 Chẳng rõ có phải mới tỉnh ngủ nên đầu óc chưa tỉnh táo hẳn hay không, vẻ hờn dỗi của Phương Bạch Tuần lộ rõ mồn một.
 
-Hiếm khi anh bộc lộ chút tâm trạng trẻ con rõ ràng đến thế.
+Hiếm khi cậu bộc lộ chút tâm trạng trẻ con rõ ràng đến thế.
 
-Tu Ân thấy có phần mới lạ, nhìn thêm một cái để khắc ghi khung cảnh này vào tâm trí, bỏ lỡ mất khoảnh khắc vàng để giải thích; chỉ trong tích tắc ngẩn người ngắn ngủi, Phương Bạch Tuần đã trùm kín chăn lên người: “Hai tiếng nữa hẵng gọi tôi.”
+Tu Ân thấy có phần mới lạ, nhìn thêm một cái để khắc ghi khung cảnh này vào tâm trí, bỏ lỡ mất khoảnh khắc vàng để giải thích; chỉ trong tích tắc ngẩn người ngắn ngủi, Phương Bạch Tuần đã trùm kín chăn lên người: “Hai tiếng nữa hẵng gọi em.”
 
 “……” Ngay cả tiếng bảo bối cũng chẳng thèm gọi, điều này với Tu Ân quả thực vô cùng xa lạ.
 
-Hắn mím môi khựng lại giây lát, khẽ chọc chọc Phương Bạch Tuần: “Ý tôi không phải vậy, giữa chúng ta tuyệt đối không có chuyện trao đổi.”
+Hắn mím môi khựng lại giây lát, khẽ chọc chọc Phương Bạch Tuần: “Ý anh không phải vậy, giữa chúng ta tuyệt đối không có chuyện trao đổi.”
 
 Không có tiếng đáp lại; Tu Ân do dự chốc lát, nhẹ tay nhẹ chân đứng dậy khỏi giường, lặng lẽ rời đi.
 
 Chắc cũng coi như cãi nhau. Hắn thầm nghĩ.
 
-Thế nhưng ngoài sức tưởng tượng, khác hẳn với những lần tranh cãi trước đây, lần này Phương Bạch Tuần không vui, hắn lại chỉ thấy mừng rỡ khôn xiết: cuối cùng cũng có thể tiến thêm một bước, vượt qua lằn ranh mà Phương Bạch Tuần dùng để ngăn cách mình ở ngoài, đồng thời nhận được phản hồi lay động cảm xúc từ anh.
+Thế nhưng ngoài sức tưởng tượng, khác hẳn với những lần tranh cãi trước đây, lần này Phương Bạch Tuần không vui, hắn lại chỉ thấy mừng rỡ khôn xiết: cuối cùng cũng có thể tiến thêm một bước, vượt qua lằn ranh mà Phương Bạch Tuần dùng để ngăn cách mình ở ngoài, đồng thời nhận được phản hồi lay động cảm xúc từ cậu.
 
 Chẳng còn là cuộc chia tay trong hậm hực do sự cưỡng ép của hắn gây ra.
 
 Trái lại, hắn nếm trải được một tia ngọt ngào len lỏi, nhận ra đây chính là lời hồi đáp Phương Bạch Tuần dành cho mình.
 
-Hai tiếng sau, Phương Bạch Tuần lần nữa được nhẹ giọng đánh thức; cơn bực bội trước lúc ngủ vẫn chưa kịp nhớ lại, cơn cáu ngủ đã trỗi dậy trước tiên; ánh mắt chẳng chút cảm xúc của anh dừng hờ hững trên người Tu Ân, rồi lại nhắm nghiền mắt.
+Hai tiếng sau, Phương Bạch Tuần lần nữa được nhẹ giọng đánh thức; cơn bực bội trước lúc ngủ vẫn chưa kịp nhớ lại, cơn cáu ngủ đã trỗi dậy trước tiên; ánh mắt chẳng chút cảm xúc của cậu dừng hờ hững trên người Tu Ân, rồi lại nhắm nghiền mắt.
 
-Anh ngã nhào vào lòng Tu Ân: “Có chuyện gì?”
+Cậu ngã nhào vào lòng Tu Ân: “Có chuyện gì?”
 
 Tu Ân bị va trúng lùi lại nửa bước liền đứng vững ngay; sợi dây tua rua lạnh buốt trên vai áo cũng khẽ đung đưa theo, tua vàng phát ra tiếng leng keng khe khẽ; bộ quân phục phẳng phiu chỉn chu bị ép thành những nếp nhăn mềm mại, Tu Ân coi như không có chuyện gì, thần sắc cũng trở nên dịu dàng hẳn.
 
@@ -48,21 +48,21 @@ Hắn cúi đầu giải thích: “Đợt binh lính đầu tiên có nguy cơ 
 
 Phương Bạch Tuần “ừm” một tiếng.
 
-Định thần lại một lát, đợi cơn uể oải rã rời trôi qua, anh chợt nhớ tới chuyện trước đó: “Cách Lâm Lạc Trạch bảo cậu luôn giữ liên lạc với ông ta, yêu cầu truyền trực tiếp hình ảnh lúc thanh tẩy?”
+Định thần lại một lát, đợi cơn uể oải rã rời trôi qua, cậu chợt nhớ tới chuyện trước đó: “Cách Lâm Lạc Trạch bảo anh luôn giữ liên lạc với ông ta, yêu cầu truyền trực tiếp hình ảnh lúc thanh tẩy?”
 
-Anh đại khái đã đoán ra Tu Ân định làm gì.
+Cậu đại khái đã đoán ra Tu Ân định làm gì.
 
-Tu Ân không phủ nhận, vuốt phẳng mấy lọn tóc vểnh lên của anh: “Tôi sẽ phát sóng trực tiếp toàn bộ quá trình trong Đế quốc, đồng thời công bố thân phận của cậu, được không?”
+Tu Ân không phủ nhận, vuốt phẳng mấy lọn tóc vểnh lên của cậu: “Anh sẽ phát sóng trực tiếp toàn bộ quá trình trong Đế quốc, đồng thời công bố thân phận của em, được không?”
 
-“Tôi đã muốn làm điều này từ rất lâu, trước kia chưa từng có cơ hội,” trước khi Phương Bạch Tuần kịp mở lời, cánh tay hắn đã siết chặt, nỗi mất mát hụt hẫng truyền qua lòng bàn tay cứng đờ vào cảm nhận của Phương Bạch Tuần: “Đây không phải phần thưởng dành cho cậu, mà là tôi quá khao khát được bước vào cuộc đời cậu; ít nhất hãy để tôi làm chút gì đó cho cậu, đừng đẩy tôi ra.”
+“Anh đã muốn làm điều này từ rất lâu, trước kia chưa từng có cơ hội,” trước khi Phương Bạch Tuần kịp mở lời, cánh tay hắn đã siết chặt, nỗi mất mát hụt hẫng truyền qua lòng bàn tay cứng đờ vào cảm nhận của Phương Bạch Tuần: “Đây không phải phần thưởng dành cho em, mà là anh quá khao khát được bước vào cuộc đời em; ít nhất hãy để anh làm chút gì đó cho em, đừng đẩy anh ra.”
 
 Kiếp này hắn vẫn tới muộn.
 
-Thế nhưng những khổ đau vốn không đáng giáng xuống người anh, dẫu bản thân Phương Bạch Tuần sớm đã bình thản chấp nhận mọi vết sẹo và vực sâu thương tổn, Tu Ân vẫn cảm thấy dẫu bù đắp gấp nghìn gấp vạn lần cũng chẳng bao giờ đủ.
+Thế nhưng những khổ đau vốn không đáng giáng xuống người cậu, dẫu bản thân Phương Bạch Tuần sớm đã bình thản chấp nhận mọi vết sẹo và vực sâu thương tổn, Tu Ân vẫn cảm thấy dẫu bù đắp gấp nghìn gấp vạn lần cũng chẳng bao giờ đủ.
 
-Hắn gần như chẳng khống chế nổi sức lực nơi cánh tay, cứng nhắc vòng quanh người Phương Bạch Tuần, chiếc cằm hết lần này tới lần khác cọ khẽ lên đỉnh đầu anh hòng xoa dịu nỗi cố chấp cùng bất an cuộn trào trong lồng ngực.
+Hắn gần như chẳng khống chế nổi sức lực nơi cánh tay, cứng nhắc vòng quanh người Phương Bạch Tuần, chiếc cằm hết lần này tới lần khác cọ khẽ lên đỉnh đầu cậu hòng xoa dịu nỗi cố chấp cùng bất an cuộn trào trong lồng ngực.
 
-Hồi lâu sau, một bàn tay đặt lên sau lưng Tu Ân; Phương Bạch Tuần vỗ nhẹ vài cái coi như trấn an: “Tùy cậu.”
+Hồi lâu sau, một bàn tay đặt lên sau lưng Tu Ân; Phương Bạch Tuần vỗ nhẹ vài cái coi như trấn an: “Tùy anh.”
 
 Đường truyền liên lạc với Ai Tư Lam Nhân vốn đã chuẩn bị sẵn sàng từ lâu; chỉ đợi Tu Ân gật đầu, một buổi phát sóng trực tiếp tựa cơn mưa rào đủ sức dập tắt tức thì nỗi kinh hoàng bao trùm toàn Đế quốc chính thức bắt đầu.
 
@@ -120,9 +120,9 @@ Lời nói của Tu Ân làm chấn động bốn phương; giữa cơn sóng tr
 
 Mà tựa như gom góp cả mười mấy năm thương xót lẫn tiếc nuối, như đang phục chế một bức tranh sơn dầu phủ bụi thời gian, mang theo lòng thành kính vô thượng kiên nhẫn tô từng nét vẽ, dõi theo Phương Bạch Tuần tái hiện rạng rỡ dưới ánh mặt trời, sắc màu rực rỡ khiến người ta chẳng thể rời mắt.
 
-Phương Bạch Tuần từ đầu chí cuối chẳng lộ ra vẻ vui mừng hay bi thương nào, tựa hồ mọi chuyện đều chẳng liên quan tới anh, ngay cả khi Tu Ân đang bày mưu đẩy anh lên tận thần đàn.
+Phương Bạch Tuần từ đầu chí cuối chẳng lộ ra vẻ vui mừng hay bi thương nào, tựa hồ mọi chuyện đều chẳng liên quan tới cậu, ngay cả khi Tu Ân đang bày mưu đẩy cậu lên tận thần đàn.
 
-Nhưng khi chạm phải đôi mắt ấy của Tu Ân, anh rốt cuộc vẫn chẳng thể dửng dưng vô cảm; hai người lặng lẽ nhìn nhau hồi lâu, lâu đến mức bầu không khí như đông đặc lại, anh cuối cùng mới khẽ cử động, lặng lẽ gật đầu: “Làm điều cậu muốn đi.”
+Nhưng khi chạm phải đôi mắt ấy của Tu Ân, cậu rốt cuộc vẫn chẳng thể dửng dưng vô cảm; hai người lặng lẽ nhìn nhau hồi lâu, lâu đến mức bầu không khí như đông đặc lại, cậu cuối cùng mới khẽ cử động, lặng lẽ gật đầu: “Làm điều anh muốn đi.”
 
 Tu Ân thở phào nhẹ nhõm, tiếp tục triển khai kế hoạch đâu ra đấy theo đúng trình tự.
 
@@ -130,12 +130,12 @@ Hôm nay trước tiên công bố tin tức người phát cuồng có thể đ
 
 Trong chốc lát, thiện cảm dành cho Ai Tư Lam Nhân vọt lên hàng đầu bảng xếp hạng toàn Đế quốc; công lao của họ không thể chối cãi, việc công bố thân phận Phương Bạch Tuần giờ chỉ còn thiếu một nghi thức chính thức.
 
-Chuyện này với Phương Bạch Tuần chẳng lấy gì làm quan trọng, nhưng bất luận là Tu Ân hay nhóm Cách Lâm Lạc Trạch hiển nhiên đều vô cùng mong đợi, anh cũng mặc kệ bọn họ xoay sở; dù sao Ai Tư Lam Nhân cũng đang tái thiết, các tộc nhân suy cho cùng vẫn cần một thân phận được thế nhân kính trọng.
+Chuyện này với Phương Bạch Tuần chẳng lấy gì làm quan trọng, nhưng bất luận là Tu Ân hay nhóm Cách Lâm Lạc Trạch hiển nhiên đều vô cùng mong đợi, cậu cũng mặc kệ bọn họ xoay sở; dù sao Ai Tư Lam Nhân cũng đang tái thiết, các tộc nhân suy cho cùng vẫn cần một thân phận được thế nhân kính trọng.
 
 Những việc còn lại càng đơn giản hơn.
 
 Tu Ân cố tình giữ mạng Hoàng thất bấy lâu, mặc kệ chúng gieo rắc tâm lý hoảng loạn khắp nơi, chính là để dọn đường cho màn ra mắt đầu tiên của Phương Bạch Tuần ngày hôm nay; tiếp đó, nội dung bài diễn thuyết chuyển sang kế hoạch tác chiến sắp tới, vô số binh đoàn vốn đã triển khai sẵn đồng loạt xuất kích; nghe đồn các binh sĩ ra trận trên người đều mang theo lời chúc phúc từ Ai Tư Lam Nhân, không còn lo bị thuốc của Hoàng thất làm rối loạn tâm trí.
 
-Lực lượng tuyến sau thì liên tục được đưa tới Ai Tư Lam Nhân chữa trị; mãi đến khi Phương Bạch Tuần nhận ra danh tiếng mình đang nổi như cồn quá đà, vậy mà Tu Ân vẫn chẳng hề hô dừng, thậm chí còn dốc sức thổi bùng thanh thế cho Ai Tư Lam Nhân, khiến sự chú ý của cả Đế quốc đổ dồn về phía anh còn vượt mặt cả Tu Ân — nhân vật cốt lõi thực sự.
+Lực lượng tuyến sau thì liên tục được đưa tới Ai Tư Lam Nhân chữa trị; mãi đến khi Phương Bạch Tuần nhận ra danh tiếng mình đang nổi như cồn quá đà, vậy mà Tu Ân vẫn chẳng hề hô dừng, thậm chí còn dốc sức thổi bùng thanh thế cho Ai Tư Lam Nhân, khiến sự chú ý của cả Đế quốc đổ dồn về phía cậu còn vượt mặt cả Tu Ân — nhân vật cốt lõi thực sự.
 
-Thậm chí khi những lời đồn đại rằng Ai Tư Lam Nhân mới là chính thống của Đế quốc ngày càng lan rộng dữ dội, anh mới xác thực một điều: anh lại một lần nữa đánh giá thấp quyết tâm của Tu Ân.
+Thậm chí khi những lời đồn đại rằng Ai Tư Lam Nhân mới là chính thống của Đế quốc ngày càng lan rộng dữ dội, cậu mới xác thực một điều: cậu lại một lần nữa đánh giá thấp quyết tâm của Tu Ân.

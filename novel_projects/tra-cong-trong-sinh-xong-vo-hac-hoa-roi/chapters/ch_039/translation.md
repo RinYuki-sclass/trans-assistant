@@ -28,9 +28,9 @@ Tu Ân nhận ra cách dùng từ đầy mập mờ của cậu ta, nhạt giọ
 
 Sau khi giải thích đầy ẩn ý xong, lúc cụp mắt xuống, khóe mắt Tu Ân liếc qua hướng Phương Bạch Tuần.
 
-Đối phương đã khoác thêm áo gió, vạt áo mở rộng, một tay đút túi, dáng vẻ cúi đầu trông như tách biệt khỏi cả thế giới; cổ áo bay nhẹ theo gió thỉnh thoảng chạm lên mặt Phương Bạch Tuần, khiến đường quai hàm vốn sắc bén của anh càng thêm xa cách.
+Đối phương đã khoác thêm áo gió, vạt áo mở rộng, một tay đút túi, dáng vẻ cúi đầu trông như tách biệt khỏi cả thế giới; cổ áo bay nhẹ theo gió thỉnh thoảng chạm lên mặt Phương Bạch Tuần, khiến đường quai hàm vốn sắc bén của cậu càng thêm xa cách.
 
-Nhìn từ vẻ bề ngoài, chẳng thấy anh có biểu hiện gì trước mấy câu nói ban nãy.
+Nhìn từ vẻ bề ngoài, chẳng thấy cậu có biểu hiện gì trước mấy câu nói ban nãy.
 
 Trong lúc Tu Ân quan sát Phương Bạch Tuần, Ca Lạc Tư cũng đang lén liếc nhìn Tu Ân.
 
@@ -62,15 +62,15 @@ Tu Ân không tỏ thái độ, rút một bàn tay đang giấu đi của Phư�
 
 Hắn vừa nắm lấy hổ khẩu Phương Bạch Tuần ngắm nghía lỗ máu, vừa hỏi: “Tự tin về bản thân đến thế cơ à?”
 
-Phương Bạch Tuần tựa vào lưng ghế, cụp mắt nhìn dáng vẻ tập trung của Tu Ân, thấy đầu mày hắn nhíu càng lúc càng sâu liền nói: “Sao thế, người há miệng cắn chẳng phải là cậu à?”
+Phương Bạch Tuần tựa vào lưng ghế, cụp mắt nhìn dáng vẻ tập trung của Tu Ân, thấy đầu mày hắn nhíu càng lúc càng sâu liền nói: “Sao thế, người há miệng cắn chẳng phải là anh à?”
 
 “Đừng nhúc nhích.”
 
-Tu Ân bực bội ngăn lại động tác rụt tay của anh, tiêm thuốc cầm máu làm lành vết thương xong còn chọc nhẹ vào lòng bàn tay anh.
+Tu Ân bực bội ngăn lại động tác rụt tay của cậu, tiêm thuốc cầm máu làm lành vết thương xong còn chọc nhẹ vào lòng bàn tay cậu.
 
 Chợt bật cười thành tiếng: “Đáng lẽ tôi nên để lại dấu răng này mới phải, sau này cậu có chạy nữa thì phát lệnh truy nã bằng dấu răng là đủ.”
 
-Đỡ phải e dè sự tồn tại của Phương Bạch Tuần bị người ngoài nhìn thấy rình rập; chỗ đông người lắm mắt, bất lợi cho sự an toàn của anh.
+Đỡ phải e dè sự tồn tại của Phương Bạch Tuần bị người ngoài nhìn thấy rình rập; chỗ đông người lắm mắt, bất lợi cho sự an toàn của cậu.
 
 Khi vết thương khép miệng, lòng bàn tay có cảm giác ngưa ngứa ấm nóng, hòa cùng động tác chọc nhẹ của Tu Ân càng khiến cảm giác ấy trở nên rõ rệt.
 
@@ -80,13 +80,13 @@ Lời vừa dứt, hai người bất giác đồng loạt im lặng.
 
 Một lúc lâu sau Tu Ân mới gật đầu, giọng điệu lạnh nhạt: “Ừ, có một thứ khiến cậu phải kiêng dè cũng rất tốt; một khi rời xa tôi, thứ duy nhất cậu nghĩ tới chỉ có đồng hồ đếm ngược cái chết của chính mình.”
 
-Có thể đánh đồng với sinh mạng của anh, Tu Ân tự tìm niềm vui trong cái khổ mà cảm thấy mình lãi to.
+Có thể đánh đồng với sinh mạng của cậu, Tu Ân tự tìm niềm vui trong cái khổ mà cảm thấy mình lãi to.
 
-Sự việc đến nước này, lãi thì cứ lãi đi, đằng nào anh cũng chẳng thể ghét bỏ mình hơn được nữa.
+Sự việc đến nước này, lãi thì cứ lãi đi, đằng nào cậu cũng chẳng thể ghét bỏ mình hơn được nữa.
 
 Tu Ân nhắm mắt dưỡng thần; ngoài miệng không thừa nhận, nhưng có một điểm Phương Bạch Tuần nói rất đúng.
 
-Khi chủ động rút lui sớm và âm thầm sai người rút toàn bộ nhân viên giám sát đối với Quân khu 6, Ca Lạc Tư cùng Nghiêm Sí, sự thật đúng như lời Phương Bạch Tuần nói: Tu Ân đã ngầm chấp thuận đề nghị của anh.
+Khi chủ động rút lui sớm và âm thầm sai người rút toàn bộ nhân viên giám sát đối với Quân khu 6, Ca Lạc Tư cùng Nghiêm Sí, sự thật đúng như lời Phương Bạch Tuần nói: Tu Ân đã ngầm chấp thuận đề nghị của cậu.
 
 Thu hồi một phần sự hiện diện có thể khiến Ca Lạc Tư cảnh giác; đợi tới khi cậu ta phát hiện Tu Ân đã từ bỏ việc ngầm khảo sát mình, Ca Lạc Tư cùng tên Nghiêm Sí kia ắt sẽ bắt đầu bước tiếp theo.
 
@@ -100,7 +100,7 @@ Khai thác, nghiên cứu phát triển…… thậm chí nghe qua ý tứ giữ
 
 “Ừm.”
 
-“Tinh thần lực của cậu.”
+“Tinh thần lực của anh.”
 
 “…” Tu Ân thế mà lại chẳng muốn nói chuyện nữa.
 
@@ -108,13 +108,13 @@ Yên lặng một lát không đợi được câu trả lời, Phương Bạch 
 
 Cổ họng Tu Ân thắt lại, siết chặt lòng bàn tay nói: “Vì chẳng có gì đáng nói, tinh thần lực của tôi rất tốt, cậu muốn hỏi gì.”
 
-Phương Bạch Tuần: “Tôi không hy vọng lần nào mình cũng phải giải quyết rắc rối cho cậu trong tình trạng chẳng hiểu đầu cua tai nheo gì; nếu cậu cho rằng trạng thái bản thân rất tốt, vậy sau này đừng lấy cái cớ đó tới tìm tôi nữa.”
+Phương Bạch Tuần: “Tôi không hy vọng lần nào mình cũng phải giải quyết rắc rối cho anh trong tình trạng chẳng hiểu đầu cua tai nheo gì; nếu anh cho rằng trạng thái bản thân rất tốt, vậy sau này đừng lấy cái cớ đó tới tìm tôi nữa.”
 
-Khóe mắt anh liếc thấy Tu Ân đã quay mặt đi chỗ khác, vành mũ hạ thấp phủ bóng sâu thẳm lên gương mặt, cánh môi mím chặt, đang dùng hành động để bày tỏ sự bất hợp tác của mình.
+Khóe mắt cậu liếc thấy Tu Ân đã quay mặt đi chỗ khác, vành mũ hạ thấp phủ bóng sâu thẳm lên gương mặt, cánh môi mím chặt, đang dùng hành động để bày tỏ sự bất hợp tác của mình.
 
 “Đừng trẻ con như thế,” Phương Bạch Tuần nhạt giọng nói: “Tôi không nhất thiết phải biết.”
 
-Nhưng nếu không nói cho anh biết, sau này anh sẽ từ chối phối hợp cung cấp tin tức tố cho Tu Ân.
+Nhưng nếu không nói cho cậu biết, sau này cậu sẽ từ chối phối hợp cung cấp tin tức tố cho Tu Ân.
 
 Bàn tay ở phía xa Phương Bạch Tuần của Tu Ân đã tự bấm ra dấu móng tay lên da thịt; dưới sự quan sát ngầm của phó quan, hắn bỗng mở miệng: “Bảo đội ngũ y tế đợi tôi ở Trung tâm Chỉ huy.”
 
@@ -144,21 +144,21 @@ Lợi ích của việc lấy máu là sẽ không làm lộ tin tức tố củ
 
 Khoan nói tới việc đội ngũ y tế đã thất vọng tràn trề mà rời đi như thế nào.
 
-Bên này, Tu Ân nhân cơ hội đứng canh chừng Phương Bạch Tuần kiểm tra sức khỏe; khi tận mắt nhìn thấy anh bị đẩy vào khoang y tế khép kín, trái tim hắn bỗng đập loạn nhịp mất kiểm soát.
+Bên này, Tu Ân nhân cơ hội đứng canh chừng Phương Bạch Tuần kiểm tra sức khỏe; khi tận mắt nhìn thấy cậu bị đẩy vào khoang y tế khép kín, trái tim hắn bỗng đập loạn nhịp mất kiểm soát.
 
 Nhắm mắt mở mắt đều là hình ảnh trong phòng thí nghiệm; cảnh tượng trước mắt trùng khớp đến mức triệt để khiến Tu Ân thấy khó thở đến nghẹt lồng ngực, từ lòng bàn chân dâng lên từng trận tuyệt vọng lạnh buốt thấu xương.
 
-Phương Bạch Tuần không biết Tu Ân im lặng dẫn mình tới đây làm gì, nhưng vẫn phối hợp giao ra mẫu tin tức tố của bản thân; sau khi quét kiểm tra sơ bộ tình trạng cơ thể, anh mở mắt ra, đúng lúc thấy mình đang trượt khỏi khoang y tế khép kín.
+Phương Bạch Tuần không biết Tu Ân im lặng dẫn mình tới đây làm gì, nhưng vẫn phối hợp giao ra mẫu tin tức tố của bản thân; sau khi quét kiểm tra sơ bộ tình trạng cơ thể, cậu mở mắt ra, đúng lúc thấy mình đang trượt khỏi khoang y tế khép kín.
 
 Người xung quanh gần như đã bị dọn sạch, chỉ còn lại hai nghiên cứu viên im lặng phối hợp kiểm tra theo đúng quy trình.
 
-Trung tâm y tế trắng muốt nhìn thấu suốt từ trên xuống dưới, mái vòm cao và nhẵn bóng hắt ra ánh phản quang thánh khiết; anh nhìn thấy bóng phản chiếu của Tu Ân đang chống hai tay lên mặt bàn.
+Trung tâm y tế trắng muốt nhìn thấu suốt từ trên xuống dưới, mái vòm cao và nhẵn bóng hắt ra ánh phản quang thánh khiết; cậu nhìn thấy bóng phản chiếu của Tu Ân đang chống hai tay lên mặt bàn.
 
 Tu Ân cúi gằm đầu, bóng phản chiếu chẳng nhìn rõ cảm xúc trên mặt, nhưng không hiểu sao Phương Bạch Tuần lại nhíu mày, cảm thấy trạng thái hiện tại của hắn có phần đau buồn quá độ.
 
 Trông cô độc lại ẩm ướt, sao có thể lạc lõng đến nhường ấy.
 
-Trước đây anh chưa từng thấy Tu Ân đa sầu đa cảm bao giờ.
+Trước đây cậu chưa từng thấy Tu Ân đa sầu đa cảm bao giờ.
 
 “Các hạ, xin mời đi theo tôi lấy mẫu máu.”
 

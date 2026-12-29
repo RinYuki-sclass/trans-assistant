@@ -3,7 +3,7 @@
     "name_zh": "方白巡",
     "name_vi": "Phương Bạch Tuần",
     "role": "Công (Main Character)",
-    "narration_pronoun": "anh",
+    "narration_pronoun": "cậu",
     "gender": "Alpha",
     "age": "27 tuổi (trọng sinh về năm 20 tuổi)",
     "identity": "Hậu duệ thân vương cuối cùng của tinh cầu Ai Tư Lam Nhân",
@@ -16,7 +16,7 @@
     "role": "Thụ (Love Interest)",
     "narration_pronoun": "hắn",
     "gender": "Alpha",
-    "age": "20 tuổi (trọng sinh)",
+    "age": "21 tuổi (trọng sinh, lớn hơn Phương Bạch Tuần 1 tuổi — kiếp trước 28 tuổi; xác nhận tại ch_054)",
     "identity": "Trưởng quan Kiểm sát trưởng biên cảnh, Chấp chính quan trẻ tuổi nhất Đế quốc",
     "personality": "Tóc vàng mắt xám xanh, lạnh lùng uy nghiêm, trong lòng âm trầm cố chấp, chiếm hữu cực mạnh và dễ mất kiểm soát vì Phương Bạch Tuần.",
     "first_seen": "ch_001"

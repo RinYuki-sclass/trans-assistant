@@ -18,13 +18,13 @@ Lần đó trạng thái cả hai đều tạm coi là bình thường, lần n�
 
 “Cho nên đành để các hạ tự mình dò dẫm thôi, tiền lệ dạng này quá ít, tôi gần như chẳng tìm được kinh nghiệm nào.”
 
-Phương Bạch Tuần không lãng phí thêm thời gian; trước lúc nhắm mắt, anh nhìn về phía Tu Ân.
+Phương Bạch Tuần không lãng phí thêm thời gian; trước lúc nhắm mắt, cậu nhìn về phía Tu Ân.
 
 Hắn chẳng còn chút phản ứng nào, sắc mặt tái nhợt, giữa mày nhíu chặt, đôi môi đỏ sẫm đến mức bệnh hoạn — là tự Tu Ân cắn chính mình thành ra như vậy.
 
 Tầm mắt ngay sau đó chìm vào bóng tối triệt để, chỉ còn lại khoảng hư vô hệt như mù lòa.
 
-Từ đằng xa vang lên tiếng “tích tắc”, tựa những giọt nước bắn tung từng chuỗi gõ vào tâm trí cả hai; Phương Bạch Tuần không chắc Tu Ân có nghe thấy hay không, anh chỉ có thể men theo trực giác tìm về nơi phát ra âm thanh.
+Từ đằng xa vang lên tiếng “tích tắc”, tựa những giọt nước bắn tung từng chuỗi gõ vào tâm trí cả hai; Phương Bạch Tuần không chắc Tu Ân có nghe thấy hay không, cậu chỉ có thể men theo trực giác tìm về nơi phát ra âm thanh.
 
 -
 
@@ -36,7 +36,7 @@ Hắn nhìn Phương Bạch Tuần trong lòng; đối phương chẳng thể đ
 
 Trong mục này hiển nhiên chẳng có tên hắn.
 
-Nhưng chẳng sao cả, hắn có đủ tinh thần lực chống đỡ cho Phương Bạch Tuần, giữ cơ thể anh ở nguyên trạng thái trước khi chết; bởi vậy Tu Ân cũng có đủ kiên nhẫn.
+Nhưng chẳng sao cả, hắn có đủ tinh thần lực chống đỡ cho Phương Bạch Tuần, giữ cơ thể cậu ở nguyên trạng thái trước khi chết; bởi vậy Tu Ân cũng có đủ kiên nhẫn.
 
 Hắn một lần nữa rời đi, đầu chẳng ngoảnh lại mà phân phó thị vệ: “Bắt hết đám người này lại, tin tức hôm nay không cho phép thêm bất kỳ ai biết được.”
 
@@ -44,7 +44,7 @@ Và cả……
 
 “Người đâu,” hắn khẽ cong khóe môi, nhìn chằm chằm Phương Bạch Tuần với vẻ nắm chắc phần thắng: “Truy tìm trên toàn quốc tàn dư, di dân, toàn bộ những người sống sót của Ai Tư Lam Nhân, cùng tất cả những ai trước kia từng qua lại mật thiết với cậu ấy, đưa hết tới đây cho tôi.”
 
-Hắn nhẹ nhàng đặt Phương Bạch Tuần trở về phòng ngủ; trước lúc rời đi còn gấp một chú gấu nhỏ đặt nằm cạnh gối cùng anh: “Tạm để nó bầu bạn với cậu, tôi sẽ về ngay.”
+Hắn nhẹ nhàng đặt Phương Bạch Tuần trở về phòng ngủ; trước lúc rời đi còn gấp một chú gấu nhỏ đặt nằm cạnh gối cùng cậu: “Tạm để nó bầu bạn với cậu, tôi sẽ về ngay.”
 
 Khoảnh khắc khép cửa lại, dường như nghe thấy từ phương xa vọng tới tiếng tích tắc yếu ớt.
 
@@ -72,7 +72,7 @@ Người đàn ông trung niên bị gọi tới cách đây không lâu vẫn c
 
 Tu Ân gật đầu.
 
-Hắn dịu dàng đỡ Phương Bạch Tuần dậy tựa một người yêu hết sức bình thường, để anh tựa vào lòng mình rồi cụp mắt hỏi: “Đây là Á Đương Tư, tộc nhân trước kia của cậu, có ấn tượng gì không?”
+Hắn dịu dàng đỡ Phương Bạch Tuần dậy tựa một người yêu hết sức bình thường, để cậu tựa vào lòng mình rồi cụp mắt hỏi: “Đây là Á Đương Tư, tộc nhân trước kia của cậu, có ấn tượng gì không?”
 
 Không hề có phản ứng.
 
@@ -80,7 +80,7 @@ Nụ cười trên môi Tu Ân cứng đờ trong chớp mắt, rất nhanh lạ
 
 Chưa kịp để Gia Lý thở phào nhẹ nhõm, ông ta đã chết sững trước lời kế tiếp của Tu Ân.
 
-Tu Ân đang kiên nhẫn chỉnh lại cổ áo Phương Bạch Tuần, che đi nốt ruồi nhỏ chói mắt nơi xương quai xanh của anh, nhạt giọng ra lệnh: “Giết đi, người tiếp theo.”
+Tu Ân đang kiên nhẫn chỉnh lại cổ áo Phương Bạch Tuần, che đi nốt ruồi nhỏ chói mắt nơi xương quai xanh của cậu, nhạt giọng ra lệnh: “Giết đi, người tiếp theo.”
 
 Thị vệ chẳng hề chần chừ, giương súng chĩa thẳng vào Á Đương Tư · Gia Lý — kẻ vừa đột ngột bị lôi vào hoàng cung, rồi lại mất mạng dưới họng súng năng lượng giảm thanh.
 
@@ -104,27 +104,27 @@ Thế nhưng chẳng giống vẻ thanh thúy có trật tự lúc Phương Bạ
 
 Âm thanh lúc này dồn dập, căng thẳng, lọt vào tai khiến lòng bất giác nảy sinh bực bội; Phương Bạch Tuần bước đi giữa màn sương trắng xóa, điều chỉnh nhịp hít thở, cố gắng không để tiếng động ấy chi phối.
 
-Phía anh mọi thứ đều bình thường; âm thanh bỗng trở nên bất ổn, chắc chắn bên phía Tu Ân xảy ra biến cố, tình trạng lạc lối của hắn đang trầm trọng thêm.
+Phía cậu mọi thứ đều bình thường; âm thanh bỗng trở nên bất ổn, chắc chắn bên phía Tu Ân xảy ra biến cố, tình trạng lạc lối của hắn đang trầm trọng thêm.
 
 Nếu còn không kéo người ra, Tu Ân sẽ sa vào mê loạn triệt để.
 
-Anh không biết Tu Ân bị mắc kẹt trong đoạn ký ức nào, mãi chẳng đi tới cuối nguồn âm thanh; cuối cùng hạ quyết tâm, đột ngột giải phóng tinh thần lực dò tìm về phía nơi phát ra tiếng động.
+Cậu không biết Tu Ân bị mắc kẹt trong đoạn ký ức nào, mãi chẳng đi tới cuối nguồn âm thanh; cuối cùng hạ quyết tâm, đột ngột giải phóng tinh thần lực dò tìm về phía nơi phát ra tiếng động.
 
-Bản thân anh bám sát ngay phía sau.
+Bản thân cậu bám sát ngay phía sau.
 
-Không biết qua bao lâu, trước mắt anh hiện ra một vùng phế tích.
+Không biết qua bao lâu, trước mắt cậu hiện ra một vùng phế tích.
 
-Chủ tinh xuất hiện trước mặt anh.
+Chủ tinh xuất hiện trước mặt cậu.
 
 Hoàng cung tráng lệ huy hoàng, nhưng ấn tượng đầu tiên ập tới chỉ có tiêu điều, trống lạnh, vẻ thê lương trải dài vô tận, lan tỏa mùi máu tanh đặc quánh ngột ngạt đến không tan nổi, chẳng thấy lấy một bóng người.
 
 Càng chẳng có nét xa hoa lộng lẫy như trong ấn tượng của Phương Bạch Tuần.
 
-“Chuyện gì vậy?” Anh nảy sinh nghi hoặc.
+“Chuyện gì vậy?” Cậu nảy sinh nghi hoặc.
 
-Tuy những mặt khác bản thân chẳng tử tế gì, nhưng trước khi chết rốt cuộc anh vẫn để lại cho Tu Ân chút lợi ích; rốt cuộc hắn làm kiểu gì mà…… tự nuôi bản thân thảm hại thế này, đến cả hoàng cung cũng mang bộ dạng sắp sụp đổ, Tu Ân rõ ràng chẳng hề đàng hoàng nắm quyền.
+Tuy những mặt khác bản thân chẳng tử tế gì, nhưng trước khi chết rốt cuộc cậu vẫn để lại cho Tu Ân chút lợi ích; rốt cuộc hắn làm kiểu gì mà…… tự nuôi bản thân thảm hại thế này, đến cả hoàng cung cũng mang bộ dạng sắp sụp đổ, Tu Ân rõ ràng chẳng hề đàng hoàng nắm quyền.
 
-Anh tiếp tục bước tới, tiến vào tẩm cung.
+Cậu tiếp tục bước tới, tiến vào tẩm cung.
 
 Bóng lưng vừa quen thuộc vừa xa lạ của Tu Ân đang quỳ ngồi trên mặt đất, cúi gằm đầu không thấy rõ thần sắc.
 
@@ -132,17 +132,17 @@ Tu Ân dường như đã sống ở đây rất lâu, chỉ nhìn từ bóng l�
 
 Quan trọng nhất là mái đầu bạc trắng đến rợn người kia, tựa như trải ra trước mắt Phương Bạch Tuần cả một cánh đồng tuyết.
 
-Phương Bạch Tuần khựng bước đột ngột; dẫu trước mắt là cơn chấn động không sao diễn tả thành lời, anh vẫn khắc cốt ghi tâm lời khuyên của đội trưởng, không thể tùy tiện đánh động Tu Ân.
+Phương Bạch Tuần khựng bước đột ngột; dẫu trước mắt là cơn chấn động không sao diễn tả thành lời, cậu vẫn khắc cốt ghi tâm lời khuyên của đội trưởng, không thể tùy tiện đánh động Tu Ân.
 
-Anh chỉ dùng tinh thần lực thận trọng áp sát Tu Ân, cố gắng không kinh động hắn, tìm cách kéo hắn trở về.
+Cậu chỉ dùng tinh thần lực thận trọng áp sát Tu Ân, cố gắng không kinh động hắn, tìm cách kéo hắn trở về.
 
-Trong tầm nhìn, anh không thấy được chính diện của Tu Ân; sau khi nhận ra trong lòng hắn dường như còn ôm thứ gì đó, Phương Bạch Tuần rốt cuộc có cơ hội nhìn kỹ người trong vòng tay hắn; vừa định thần nhìn rõ, anh lập tức chết sững tại chỗ, thậm chí nghi ngờ đây chẳng phải hồi ức mà là cơn ác mộng của chính mình.
+Trong tầm nhìn, cậu không thấy được chính diện của Tu Ân; sau khi nhận ra trong lòng hắn dường như còn ôm thứ gì đó, Phương Bạch Tuần rốt cuộc có cơ hội nhìn kỹ người trong vòng tay hắn; vừa định thần nhìn rõ, cậu lập tức chết sững tại chỗ, thậm chí nghi ngờ đây chẳng phải hồi ức mà là cơn ác mộng của chính mình.
 
 Sao bản thân mình lại xuất hiện trong lòng Tu Ân.
 
-Dẫu chỉ thấy được nửa thân người, gương mặt bị Tu Ân che khuất, anh vẫn nhận ra ngay từ cái nhìn đầu tiên — đó chính là bản thân mình.
+Dẫu chỉ thấy được nửa thân người, gương mặt bị Tu Ân che khuất, cậu vẫn nhận ra ngay từ cái nhìn đầu tiên — đó chính là bản thân mình.
 
-Trong lúc Phương Bạch Tuần còn đang ngẩn người, tinh thần lực đã đi trước một bước áp sát bên cạnh Tu Ân; âm thanh nghe qua tinh thần lực chưa đủ rõ ràng, song có thể dễ dàng cảm nhận được bản thân anh trong lòng Tu Ân lúc này chẳng có dấu hiệu sự sống.
+Trong lúc Phương Bạch Tuần còn đang ngẩn người, tinh thần lực đã đi trước một bước áp sát bên cạnh Tu Ân; âm thanh nghe qua tinh thần lực chưa đủ rõ ràng, song có thể dễ dàng cảm nhận được bản thân cậu trong lòng Tu Ân lúc này chẳng có dấu hiệu sự sống.
 
 Còn xung quanh Tu Ân, khắp nơi hoang vu; một cơn gió thổi qua, Phương Bạch Tuần men theo tiếng gió nghe thấy lời thì thầm đứt quãng của Tu Ân:
 
@@ -150,7 +150,7 @@ Còn xung quanh Tu Ân, khắp nơi hoang vu; một cơn gió thổi qua, Phươ
 
 Tâm thần vốn đang kinh ngạc của Phương Bạch Tuần một lần nữa dậy lên sóng to gió lớn.
 
-Tu Ân đã hận anh đến mức tru di tộc nhân rồi quật xác hành hạ thế này sao……?
+Tu Ân đã hận cậu đến mức tru di tộc nhân rồi quật xác hành hạ thế này sao……?
 
 Tinh thần lực vô thức chạm tới Tu Ân, đối phương không hề hay biết; còn Phương Bạch Tuần vì quá đỗi kinh ngạc nên đứng sững tại chỗ, chưa lập tức ra tay đánh thức hắn.
 
@@ -176,7 +176,7 @@ Lần này Tu Ân không còn sức để lau sạch cho Phương Bạch Tuần 
 
 “Hóa ra…… là cảm giác thế này.”
 
-Tu Ân ôm lấy Phương Bạch Tuần, đầu gục xuống vô lực bên hõm cổ anh, giọng nói yếu dần: “Lạnh quá, tôi đợi không nổi nữa rồi, cậu ôm tôi một cái được không.”
+Tu Ân ôm lấy Phương Bạch Tuần, đầu gục xuống vô lực bên hõm cổ cậu, giọng nói yếu dần: “Lạnh quá, tôi đợi không nổi nữa rồi, cậu ôm tôi một cái được không.”
 
 Hơi ấm cơ thể bị dòng máu tuôn ra từ lồng ngực cuốn trôi.
 
@@ -194,13 +194,13 @@ Tầm mắt Tu Ân chìm vào bóng tối.
 
 Phương Bạch Tuần chợt bừng tỉnh; bất kể đã xảy ra chuyện gì, tuyệt đối không thể để Tu Ân ‘chết’ trong hồi ức, nếu vậy hắn sẽ lạc lối vĩnh viễn!
 
-Anh chẳng còn hơi sức bận tâm chuyện không được kinh động Tu Ân nữa, tinh thần lực lập tức thọc sâu vào; khoảnh khắc chạm tới Tu Ân, vạn vật xung quanh bắt đầu sụp đổ, tiếng tích tắc dồn dập tới cực hạn, gần như nối liền thành chuỗi âm thanh chói tai sắc lẹm——
+Cậu chẳng còn hơi sức bận tâm chuyện không được kinh động Tu Ân nữa, tinh thần lực lập tức thọc sâu vào; khoảnh khắc chạm tới Tu Ân, vạn vật xung quanh bắt đầu sụp đổ, tiếng tích tắc dồn dập tới cực hạn, gần như nối liền thành chuỗi âm thanh chói tai sắc lẹm——
 
 Thế giới phai màu, hồi ức tan biến tựa thủy triều rút, tòa hoàng cung từng tấc từng tấc vỡ vụn.
 
 “Đi!” Phương Bạch Tuần kéo Tu Ân đang sững sờ, không ngoái nhìn tàn ảnh hai người ôm chặt lấy nhau vẫn đang đóng băng tại chỗ.
 
-Anh không dám ngoảnh đầu, kéo Tu Ân chạy thục mạng về hướng đường cũ, thoát khỏi giấc mộng mê đắm này, lôi hắn về hiện thực trước khi ký ức sụp đổ hoàn toàn!
+Cậu không dám ngoảnh đầu, kéo Tu Ân chạy thục mạng về hướng đường cũ, thoát khỏi giấc mộng mê đắm này, lôi hắn về hiện thực trước khi ký ức sụp đổ hoàn toàn!
 
 Không một ai nhìn thấy, bên trong chiếc kén kết thành từ tinh thần lực kia, cơ thể im lìm suốt nhiều năm bị Tu Ân ôm chặt trong lòng bỗng bùng phát luồng tinh thần lực cường hãn; chiếc kén phình to vô hạn, cuối cùng thậm chí bao phủ cả tòa hoàng cung…… và vẫn tiếp tục lan rộng ra ngoài!
 
@@ -212,8 +212,8 @@ Nguồn tinh thần lực Tu Ân liên tục truyền vào cơ thể Phương B�
 
 ‘Phương Bạch Tuần’ nhấc cánh tay đã chết nhiều năm, mềm nhũn kiệt sức, đáp lại đôi tay đang siết quá chặt của ‘Tu Ân’, khẽ đặt lên bên eo hắn, ôm hắn vào lòng.
 
-Anh thâm trầm nhìn về phía dải tinh hà đang xoay ngược, chuẩn xác điều động một tia tinh thần lực trong đó bọc lấy bên người Tu Ân, kết thành một lớp bình phong mềm mại nhưng kiên cố chẳng thể phá hủy.
+Cậu thâm trầm nhìn về phía dải tinh hà đang xoay ngược, chuẩn xác điều động một tia tinh thần lực trong đó bọc lấy bên người Tu Ân, kết thành một lớp bình phong mềm mại nhưng kiên cố chẳng thể phá hủy.
 
-Thời gian nghịch chuyển trên diện rộng, anh lựa chọn bảo vệ ký ức của Tu Ân.
+Thời gian nghịch chuyển trên diện rộng, cậu lựa chọn bảo vệ ký ức của Tu Ân.
 
-Làm xong tất cả những điều này, Phương Bạch Tuần cạn sạch sức lực, bắt chước động tác của Tu Ân mà thân mật tựa đầu lên vai hắn, giọng nói yếu ớt tan theo làn gió: “Lần này, đến lượt cậu chọn.”
+Làm xong tất cả những điều này, Phương Bạch Tuần cạn sạch sức lực, bắt chước động tác của Tu Ân mà thân mật tựa đầu lên vai hắn, giọng nói yếu ớt tan theo làn gió: “Lần này, đến lượt anh chọn.”

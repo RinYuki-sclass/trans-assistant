@@ -12,7 +12,7 @@ Tu Ân cúi đầu ôm lấy cơ thể đang dần mất đi hơi ấm, hết l�
 
 Gương mặt vốn luôn treo nụ cười giả tạo ấy, một khi thực sự tĩnh lặng lại, cuối cùng mới để lộ diện mạo chân thực.
 
-Trong mắt không còn gợn sóng ôn hòa giả vờ, khóe môi quá đỗi sắc bén phẳng lặng khi không cười càng khiến cả con người trở nên xa cách và bạc tình; Tu Ân ôm anh, chỉ thấy xa lạ.
+Trong mắt không còn gợn sóng ôn hòa giả vờ, khóe môi quá đỗi sắc bén phẳng lặng khi không cười càng khiến cả con người trở nên xa cách và bạc tình; Tu Ân ôm cậu, chỉ thấy xa lạ.
 
 Tu Ân vén lọn tóc rũ trước trán Phương Bạch Tuần, tiếp tục thành kính giải phóng tinh thần lực: “Tôi nhìn ra được sự áy náy của cậu, vậy giờ coi như chúng ta hòa nhau.”
 
@@ -56,7 +56,7 @@ Thời gian lấy Tu Ân làm trung tâm chậm rãi chảy ngược……
 
 “Tôi đã thiêu đốt đủ nhiều năng lượng, cả hành tinh đều khôi phục bình thường, ngay cả thi thể của Tạp Lạc Tư cũng từng thoáng xuất hiện, vậy tại sao cậu ấy mãi vẫn chưa tỉnh lại!”
 
-Tu Ân ôm một thi thể hoàn toàn vô tri vô giác trở về chủ tinh, mấy ngày liền chẳng dám chợp mắt, chẳng dám để Phương Bạch Tuần rời khỏi tầm mắt nửa bước, ôm chặt anh một khắc không buông, mái đầu bạc trắng khiến người nhìn kinh hãi.
+Tu Ân ôm một thi thể hoàn toàn vô tri vô giác trở về chủ tinh, mấy ngày liền chẳng dám chợp mắt, chẳng dám để Phương Bạch Tuần rời khỏi tầm mắt nửa bước, ôm chặt cậu một khắc không buông, mái đầu bạc trắng khiến người nhìn kinh hãi.
 
 Hắn như kẻ điên xông thẳng vào hoàng cung trước bao ánh nhìn, mặc kệ mọi hệ lụy tiêu cực, triệu tập toàn bộ chuyên gia nghiên cứu tinh thần lực có tên tuổi của Đế quốc.
 
@@ -66,7 +66,7 @@ Hắn có thực lực và danh vọng khiến giới quý tộc không thể la
 
 Là vị Thống soái tối cao đầu tiên được bầu cử lên nắm quyền sau hàng trăm năm hoàng thất độc chiếm ngôi vị tối cao.
 
-Thế nhưng đại điển còn chưa kịp cử hành, lần đầu tiên Tu Ân thực thi quyền lực tối cao lại là tiều tụy và bất an ôm chặt Phương Bạch Tuần, bệnh hoạn ép buộc các chuyên gia kiểm tra cơ thể cho anh.
+Thế nhưng đại điển còn chưa kịp cử hành, lần đầu tiên Tu Ân thực thi quyền lực tối cao lại là tiều tụy và bất an ôm chặt Phương Bạch Tuần, bệnh hoạn ép buộc các chuyên gia kiểm tra cơ thể cho cậu.
 
 “Cậu ấy chắc chắn đã tỉnh, sao vẫn chưa có nhịp tim, nhất định có chỗ nào sai sót…… không đúng, có phải cậu ấy vẫn còn giận tôi?”
 
@@ -96,9 +96,9 @@ Dùng tinh thần lực xoay chuyển thời gian chẳng qua là lời đồn c
 
 Thế nhưng nhìn lại trạng thái thất thường cùng mái tóc bạc của Tu Ân, họ không có bất kỳ lý do nào để không tin.
 
-Tu Ân cực kỳ nôn nóng, chẳng chịu giao Phương Bạch Tuần qua tay người khác; mãi mới chịu đặt anh xuống phòng thí nghiệm để kiểm tra, mọi người lúc này mới phát hiện Tu Ân vẫn luôn dùng tinh thần lực của bản thân duy trì trạng thái cho Phương Bạch Tuần.
+Tu Ân cực kỳ nôn nóng, chẳng chịu giao Phương Bạch Tuần qua tay người khác; mãi mới chịu đặt cậu xuống phòng thí nghiệm để kiểm tra, mọi người lúc này mới phát hiện Tu Ân vẫn luôn dùng tinh thần lực của bản thân duy trì trạng thái cho Phương Bạch Tuần.
 
-Bảo quản anh vô cùng nguyên vẹn.
+Bảo quản cậu vô cùng nguyên vẹn.
 
 Tất cả mọi người đều kinh hãi trước sự cố chấp của Tu Ân.
 
@@ -170,7 +170,7 @@ Vị giáo sư cứng đờ toàn thân, vắt kiệt vốn kiến thức tích 
 
 “Có lẽ?” Tu Ân cạn sạch kiên nhẫn: “Có lẽ tôi nên giết sạch lũ lang băm dám mò vào hoàng cung lừa gạt để làm gương.”
 
-Hắn xoay người trở lại bên cạnh Phương Bạch Tuần, dịu dàng vuốt ve dấu vết máy móc kiểm tra trên người anh, cúi xuống cẩn thận bế anh lên, khẽ giọng an ủi: “Đừng nghe bọn họ nói bậy, lang băm của Đế quốc ngày càng nhiều, vậy mà lại dám bảo cậu không muốn quay về?”
+Hắn xoay người trở lại bên cạnh Phương Bạch Tuần, dịu dàng vuốt ve dấu vết máy móc kiểm tra trên người cậu, cúi xuống cẩn thận bế cậu lên, khẽ giọng an ủi: “Đừng nghe bọn họ nói bậy, lang băm của Đế quốc ngày càng nhiều, vậy mà lại dám bảo cậu không muốn quay về?”
 
 Hắn chạm phải cơ thể lạnh lẽo của Phương Bạch Tuần, vòng tay ôm càng thêm chặt: “Tôi đưa cậu về, phòng thí nghiệm lạnh quá.”
 
