@@ -4941,22 +4941,28 @@ def na_get_project_summary_stats(slug: str) -> dict:
     ch_list = na_list_chapters(slug)
     n_ch = len(ch_list)
     
+    n_raw_crawled = 0
     n_trans = 0
     n_qc = 0
     p_dir = na_project_dir(slug)
     for ch in ch_list:
         ch_p = os.path.join(p_dir, 'chapters', ch)
+        if os.path.exists(os.path.join(ch_p, 'source.md')):
+            n_raw_crawled += 1
         if os.path.exists(os.path.join(ch_p, 'translation.md')):
             n_trans += 1
         if os.path.exists(os.path.join(ch_p, 'review_report.json')) or os.path.exists(os.path.join(ch_p, 'qc_report.md')):
             n_qc += 1
-            
+
+    raw_total_val = cfg.get('total_chapters')
+    n_raw_total = int(raw_total_val) if isinstance(raw_total_val, (int, float)) and raw_total_val > 0 else 0
+
     mem = na_load_memory(slug)
     n_chars = len(mem.get('characters', []))
     n_terms = len(mem.get('glossary', []))
     n_rels = len(mem.get('relationships', []))
-    
-    pct = int((n_trans / n_ch) * 100) if n_ch > 0 else 0
+
+    pct = int((n_trans / n_raw_crawled) * 100) if n_raw_crawled > 0 else (int((n_trans / n_ch) * 100) if n_ch > 0 else 0)
     
     raw_author = (cfg.get('author') or '').strip()
     author_disp = raw_author if raw_author else "Web Novel / Rin Translation"
@@ -5002,6 +5008,8 @@ def na_get_project_summary_stats(slug: str) -> dict:
         'style_guide': cfg.get('style_guide') or '',
         'raw_links': cfg.get('raw_links', {}),
         'n_chapters': n_ch,
+        'n_raw_total': n_raw_total,
+        'n_raw_crawled': n_raw_crawled,
         'n_translated': n_trans,
         'n_qc': n_qc,
         'progress_pct': pct,
@@ -5055,9 +5063,12 @@ def na_show_synopsis_dialog(p: dict):
     src_lang = p.get('source_lang', '')
     tgt_lang = p.get('target_lang', 'Vietnamese')
     desc = (p.get('description') or '').strip()
+    n_raw_total = p.get('n_raw_total', 0)
+    n_raw_crawled = p.get('n_raw_crawled', p.get('n_chapters', 0))
     n_trans = p.get('n_translated', 0)
     n_ch = p.get('n_chapters', 0)
     prog_pct = p.get('progress_pct', 0)
+    raw_total_disp = str(n_raw_total) if n_raw_total > 0 else '—'
     slug = p.get('slug', '')
 
     # Header Info
@@ -5073,7 +5084,7 @@ def na_show_synopsis_dialog(p: dict):
         info_badges.append(f"<b>Nguyên tác:</b> {_html.escape(orig_title)}")
     info_badges.append(f"✍️ <b>Tác giả:</b> <span style='color:#0D9488;font-weight:600;'>{_html.escape(author)}</span>")
     info_badges.append(f"🌐 <b>Ngôn ngữ:</b> {src_lang} → {tgt_lang}")
-    info_badges.append(f"📊 <b>Tiến độ:</b> {n_trans}/{n_ch} chương ({prog_pct}%)")
+    info_badges.append(f"📊 <b>Raw gốc:</b> {raw_total_disp} · <b>Đã cào:</b> {n_raw_crawled} · <b>Đã dịch:</b> {n_trans} ({prog_pct}%)")
     pub_date = _na_fmt_date_vn(p.get('published_date') or '')
     comp_date = _na_fmt_date_vn(p.get('completed_date') or '')
     if pub_date:
@@ -5847,12 +5858,15 @@ if tabs.is_active(11):
             total_active_cnt = len(active_summaries)
             total_completed_cnt = len(completed_summaries)
             total_dropped_cnt = len(dropped_summaries)
-            total_chapters_cnt = sum(p['n_chapters'] for p in active_summaries)
+            total_chapters_cnt = sum(p['n_raw_crawled'] for p in active_summaries)
+            total_raw_orig_cnt = sum(p['n_raw_total'] for p in active_summaries if p['n_raw_total'] > 0)
+            total_raw_known_projects = sum(1 for p in active_summaries if p['n_raw_total'] > 0)
             total_trans_cnt = sum(p['n_translated'] for p in active_summaries)
             total_authors_cnt = len(unique_authors)
 
             # --- TOP KPI STRIP (Warm Editorial Studio) ---
             _pct_all = int(total_trans_cnt / total_chapters_cnt * 100) if total_chapters_cnt > 0 else 0
+            _raw_orig_kpi = f" · Raw gốc: {total_raw_orig_cnt:,} ({total_raw_known_projects} bộ)" if total_raw_orig_cnt > 0 else ""
             _kr_cnt = sum(1 for _p in active_summaries if 'korean' in _p.get('source_lang', '').lower())
             _cn_cnt = sum(1 for _p in active_summaries if 'chinese' in _p.get('source_lang', '').lower())
             curr_act = st.session_state.get('na_project')
@@ -5860,9 +5874,9 @@ if tabs.is_active(11):
             st.markdown(f"""
             <div class="wes-kpi-grid">
               <div class="wes-kpi-card">
-                <div class="wes-kpi-label">📖 Chương Đã Dịch</div>
+                <div class="wes-kpi-label">📖 Đã Dịch / Đã Cào</div>
                 <div class="wes-kpi-val">{total_trans_cnt:,} <span style="font-size:0.95rem;font-weight:500;color:#6E675F;">/ {total_chapters_cnt:,}</span></div>
-                <span class="wes-pill wes-pill-teal">{_pct_all}% hoàn thành</span>
+                <span class="wes-pill wes-pill-teal">{_pct_all}% đã dịch{_raw_orig_kpi}</span>
               </div>
               <div class="wes-kpi-card">
                 <div class="wes-kpi-label">📚 Dự Án Đang Theo Dõi</div>
@@ -6207,7 +6221,9 @@ if tabs.is_active(11):
                             row_data["Lý do drop"] = p.get('drop_reason', '') or '-'
                         row_data.update({
                             "Ngôn ngữ": f"{p['source_lang']} → {p['target_lang']}",
-                            "Chương đã dịch": f"{p['n_translated']} / {p['n_chapters']}",
+                            "Raw gốc": p['n_raw_total'] if p['n_raw_total'] > 0 else "—",
+                            "Raw đã cào": p['n_raw_crawled'],
+                            "Đã dịch": p['n_translated'],
                             "Tiến độ": f"{p['progress_pct']}%",
                             "Cập nhật": p.get('last_updated', ''),
                             "Nhân vật": p['n_chars'],
@@ -6367,12 +6383,13 @@ if tabs.is_active(11):
                                         + "".join(f"<span>{dp}</span>" for dp in date_parts)
                                         + "</div>"
                                     ) if date_parts else ""
+                                    raw_total_disp = str(p['n_raw_total']) if p['n_raw_total'] > 0 else "—"
                                     card_html = (
                                         f"<div class='wes-book-card' style='{card_border_style}'>"
                                         f"<div class='wes-book-cover-wrap'>{cover_inner}{badge_top}<span class='{lang_cls}'>{lang_code}</span>{pov_badge_html}</div>"
                                         f"<div class='wes-book-prog-track'><div style='width:{prog_pct}%;background:{prog_bar_color};height:100%;border-radius:999px;'></div></div>"
                                         f"<div class='wes-book-title' title='{safe_title}'>{safe_title}</div>"
-                                        f"<div class='wes-book-meta'><span>Ch. <b>{p['n_translated']}</b> / {p['n_chapters']}</span><span style='font-weight:700;color:{prog_bar_color};'>{prog_pct}%</span></div>"
+                                        f"<div class='wes-book-meta'><span>Gốc: <b>{raw_total_disp}</b> · Cào: <b>{p['n_raw_crawled']}</b> · Dịch: <b>{p['n_translated']}</b></span><span style='font-weight:700;color:{prog_bar_color};'>{prog_pct}%</span></div>"
                                         f"<div style='font-size:0.73rem;color:#6E675F;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;'>✍️ {safe_author}</div>"
                                         f"{pub_date_html}"
                                         f"{drop_reason_html}"
@@ -6545,6 +6562,12 @@ if tabs.is_active(11):
                             _langs_t = ["Vietnamese", "English"]
                             tgt_idx = _langs_t.index(apcfg.get('target_lang')) if apcfg.get('target_lang') in _langs_t else 0
                             edit_tgt = st.selectbox("Ngôn ngữ dịch:", _langs_t, index=tgt_idx)
+                        edit_total_chapters = st.number_input(
+                            "Tổng chương raw gốc (total_chapters — để 0 nếu chưa rõ):",
+                            min_value=0,
+                            step=1,
+                            value=int(apcfg.get('total_chapters') or 0)
+                        )
                         edit_style = st.text_area("Style Guide:", value=apcfg.get('style_guide', ''), height=80)
                         edit_raw_links_str = st.text_area(
                             "Liên kết nguồn / Raw (JSON dạng key: url):",
@@ -6568,6 +6591,10 @@ if tabs.is_active(11):
                             apcfg['description'] = edit_desc.strip()
                             apcfg['source_lang'] = edit_src
                             apcfg['target_lang'] = edit_tgt
+                            if int(edit_total_chapters) > 0:
+                                apcfg['total_chapters'] = int(edit_total_chapters)
+                            else:
+                                apcfg.pop('total_chapters', None)
                             apcfg['style_guide'] = edit_style.strip()
                             apcfg['is_completed'] = edit_completed
                             apcfg['is_dropped'] = edit_dropped
