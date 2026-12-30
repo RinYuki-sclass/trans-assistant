@@ -494,7 +494,8 @@ const VUNG_TAU_PLACES = [
   { id:'p14', stt:13, name:'Công viên Vũng Tàu (Công viên Thùy Vân)', address:'Dọc đường Thùy Vân, Bãi Sau, Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Cong+vien+Thuy+Van+Vung+Tau', price:'Miễn phí', type:'Dạo biển / Công viên', rating:'', fatigue:1, costRating:1, tiktokUrl:'', schedule:'08/01/2027 (T6) - Tối', dayKey:'day1', priority:'Tùy chọn', coords:[10.3398,107.0932], note:'Dạo biển mát mẻ buổi tối, nối liền Tháp Tam Thắng (đã hạ xuống Tùy chọn)' },
   { id:'p15', stt:14, name:'Moco Coffee (Long Hải)', address:'445 Nguyễn Tất Thành, Long Hải, Bà Rịa - Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=The+Moco+Coffee+445+Nguyen+Tat+Thanh+Long+Hai', price:'', type:'Check-in / Cà phê', rating:'', fatigue:2, costRating:2, tiktokUrl:'', schedule:'-', dayKey:'', priority:'Tùy chọn', coords:[10.3981,107.2348], note:'Giờ mở 07:00–22:00 · sát Dinh Cô (~1,3 km), để tùy chọn do Ngày 2 đi trọn Hồ Mây' },
   { id:'p16', stt:15, name:'Tượng Chúa Kitô Vua', address:'02 Hạ Long, đỉnh Núi Nhỏ (Tao Phùng), Phường 2, TP. Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Tuong+Chua+Kito+Vua+Vung+Tau', price:'Miễn phí', type:'Di tích / Tâm linh', rating:'', fatigue:5, costRating:1, tiktokUrl:'', schedule:'10/01/2027 (CN) - 07:30–09:30 (sáng mát)', dayKey:'day3', priority:'Đi chính', coords:[10.3264,107.0844], note:'Giờ mở 07:00–17:00 (nghỉ trưa ~11:30–13:30) · đi sáng sớm sau ăn sáng, né trọn giờ nắng & nghỉ trưa; nhớ mặc đồ kín đáo khi vào tượng' },
-  { id:'p17', stt:16, name:'Hòn Bà (Miếu Hòn Bà)', address:'Bãi Sau, cách Mũi Nghinh Phong ~200m, Phường 2, TP. Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Hon+Ba+Vung+Tau', price:'Miễn phí', type:'Di tích / Tâm linh', rating:'', fatigue:2, costRating:1, tiktokUrl:'', schedule:'09/01/2027 (T7) - 07:00–09:00 (sau ăn sáng)', dayKey:'day2', priority:'Đi chính', coords:[10.3167,107.0833], note:'Cách Mũi Nghinh Phong ~200m, ưu tiên đi sáng Ngày 2 sau ăn sáng & đúng giờ nước rút (không đi buổi chiều). Check lại giờ thủy triều tháng 1/2027 & mang giày/dép bám tốt (đá trơn, vỏ hàu).' }
+  { id:'p17', stt:16, name:'Hòn Bà (Miếu Hòn Bà)', address:'Bãi Sau, cách Mũi Nghinh Phong ~200m, Phường 2, TP. Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Hon+Ba+Vung+Tau', price:'Miễn phí', type:'Di tích / Tâm linh', rating:'', fatigue:2, costRating:1, tiktokUrl:'', schedule:'09/01/2027 (T7) - 07:00–09:00 (sau ăn sáng)', dayKey:'day2', priority:'Đi chính', coords:[10.3167,107.0833], note:'Cách Mũi Nghinh Phong ~200m, ưu tiên đi sáng Ngày 2 sau ăn sáng & đúng giờ nước rút (không đi buổi chiều). Check lại giờ thủy triều tháng 1/2027 & mang giày/dép bám tốt (đá trơn, vỏ hàu).' },
+  { id:'p18', stt:17, name:'Trận địa pháo cổ & hầm thủy lôi Núi Lớn', address:'Hẻm 444 Trần Phú, sườn Núi Lớn, Phường 5, TP. Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Tran+dia+phao+co+Nui+Lon+444+Tran+Phu+Vung+Tau', price:'Miễn phí', type:'Di tích lịch sử', rating:'', fatigue:3, costRating:1, tiktokUrl:'', schedule:'10/01/2027 (CN) - 13:15–15:00', dayKey:'day3', priority:'Đi chính', coords:[10.3568,107.0636], note:'Giờ mở 08:00–17:00 · Di tích quốc gia (6 khẩu pháo cổ Pháp & hầm thủy lôi Nhật). Đường lên dốc sườn núi ~1,5 km từ hẻm 444 Trần Phú; đi chiều Ngày 3 trước khi lên xe khách 16:00 về.' }
 ];
 
 const ACCOMMODATION_SUGGESTIONS = [
@@ -655,7 +656,7 @@ function getVungTauDefaultData() {
         { id: uid('to'), confirmed: false, date: '2027-01-09', time: '12:00', event: 'Hồ Mây Park & Hồ Mây đêm (3 người)', duration: '12:00–20:45', place: '1A Trần Phú, P.1, Vũng Tàu', contact: '', bookedBy: 'Cả nhóm', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Ho+May+Park+1A+Tran+Phu+Vung+Tau', note: '~500k/người (check lịch show tối T7)' }
       ]
     },
-    itineraryVersion: 13,
+    itineraryVersion: 14,
     itinerary: {
       0: {
         location: 'Bến Bạch Đằng → Bạch Dinh → Moana → Bãi Sau',
@@ -696,22 +697,23 @@ function getVungTauDefaultData() {
         ]
       },
       2: {
-        location: 'Tượng Chúa Kitô Vua (Sáng mát) → Check-out 10:00–11:30 → Bến Hồ Mây',
+        location: 'Tượng Chúa Kitô Vua → Check-out 10:00–11:30 → Trận địa pháo cổ Núi Lớn → Xe khách 16:00',
         stay: 'Trả phòng 90 phút (10:00–11:30) & về TP.HCM',
-        transport: '1 xe thuê (2 nữ) + xe riêng (Nghiêng) + Tàu về',
-        note: 'Ăn sáng trước khi đi chơi (06:45) → Tượng Chúa Kitô Vua (07:30–09:30, né trọn giờ nắng & nghỉ trưa) → Check-out KS 90 phút (10:00–11:30) → ăn trưa/cafe thong thả & 14:30 trả xe.',
+        transport: '1 xe thuê (2 nữ) + xe riêng (Nghiêng) + Xe khách về (16:00)',
+        note: 'Ăn sáng trước khi đi chơi (06:45) → Tượng Chúa Kitô Vua (07:30–09:30) → Check-out KS 90 phút (10:00–11:30) → ăn trưa → Trận địa pháo cổ & hầm thủy lôi Núi Lớn (13:15–15:00) → 15:30 trả xe & 16:00 lên xe khách về.',
         events: [
           { id: 'd3_wake', done: false, time: '06:15', tag: 'Khác', activity: 'Thức dậy & chuẩn bị đồ kín đáo leo Tượng Chúa Kitô', mapsUrl: '' },
           { id: 'd3_bf', done: false, time: '06:45', tag: 'Ăn uống', activity: 'Ăn sáng trước khi đi chơi (06:45–07:30) — gợi ý: Quán mì mực 130 Hạ Long', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=130+Ha+Long+Phuong+2+Vung+Tau' },
           { id: 'e9b', done: false, time: '07:30', tag: 'Tham quan', activity: 'Tượng Chúa Kitô Vua — ở ~2 tiếng sáng mát (07:30–09:30 · leo trong vai tượng thoải mái, không dính giờ nghỉ trưa)', mapsUrl: VUNG_TAU_PLACES[14].mapsUrl },
           { id: 'd3_back', done: false, time: '09:30', tag: 'Di chuyển', activity: 'Về KS chuẩn bị check-out', mapsUrl: '' },
           { id: 'e11b', done: false, time: '10:00', tag: 'Lưu trú', activity: 'Trả phòng KS (check-out 90 phút: 10:00–11:30) · dọn vali, tắm thay đồ, kiểm đồ & gửi hành lý', mapsUrl: '' },
-          { id: 'd3_lu', done: false, time: '11:30', tag: 'Ăn uống', activity: 'Ăn trưa thong thả & ngồi cafe máy lạnh (gợi ý: SOHO / Katinat 64–66 Hạ Long)', mapsUrl: '' },
-          { id: 'd3_gift', done: false, time: '13:45', tag: 'Khác', activity: 'Ghé mua đặc sản / quà (gợi ý: Nguyễn Hoàng Bakery — CN 148 Hạ Long)', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Nguyen+Hoang+Bakery+148+Ha+Long+Vung+Tau' },
-          { id: 'e13', done: false, time: '14:30', tag: 'Di chuyển', activity: '2 nữ trả 1 xe thuê tại Bến Hồ Mây & làm thủ tục lên tàu (~10–15 phút)', mapsUrl: FERRY_TERMINALS[1].mapsUrl },
-          { id: 'e14', done: false, time: '15:00', tag: 'Di chuyển', activity: '2 nữ tàu cao tốc về · Nghiêng chạy xe riêng về TP.HCM', mapsUrl: FERRY_TERMINALS[0].mapsUrl },
-          { id: 'd3_arr', done: false, time: '17:00', tag: 'Di chuyển', activity: 'Tàu cập bến Bạch Đằng (TP.HCM) & gọi xe về nhà', mapsUrl: FERRY_TERMINALS[0].mapsUrl },
-          { id: 'd3_dn', done: false, time: '18:30', tag: 'Ăn uống', activity: 'Ăn tối (chưa chọn quán)', mapsUrl: '' }
+          { id: 'd3_lu', done: false, time: '11:30', tag: 'Ăn uống', activity: 'Ăn trưa thong thả (ưu tiên khu Đồ Chiểu / Lê Lai / Trương Công Định / Hoàng Văn Thụ — tránh Bãi Sau, Hoàng Hoa Thám, Võ Thị Sáu)', mapsUrl: '' },
+          { id: 'e12b', done: false, time: '13:15', tag: 'Tham quan', activity: 'Trận địa pháo cổ & hầm thủy lôi Núi Lớn — hẻm 444 Trần Phú (~1h45: 13:15–15:00)', mapsUrl: VUNG_TAU_PLACES[16].mapsUrl },
+          { id: 'd3_gift', done: false, time: '15:00', tag: 'Khác', activity: 'Lấy hành lý & mua quà (gợi ý: Nguyễn Hoàng Bakery — CN 67 Nam Kỳ Khởi Nghĩa hoặc 148 Hạ Long, tránh 08 Hoàng Hoa Thám)', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Nguyen+Hoang+Bakery+67+Nam+Ky+Khoi+Nghia+Vung+Tau' },
+          { id: 'e13', done: false, time: '15:30', tag: 'Di chuyển', activity: '2 nữ trả 1 xe thuê & ra điểm đón xe khách về TP.HCM', mapsUrl: '' },
+          { id: 'e14', done: false, time: '16:00', tag: 'Di chuyển', activity: '2 nữ lên xe khách về TP.HCM · Nghiêng chạy xe riêng về TP.HCM', mapsUrl: BUS_VEXERE_ALL_URL },
+          { id: 'd3_arr', done: false, time: '18:30', tag: 'Di chuyển', activity: 'Về tới TP.HCM & gọi xe về nhà', mapsUrl: '' },
+          { id: 'd3_dn', done: false, time: '19:30', tag: 'Ăn uống', activity: 'Ăn tối (chưa chọn quán)', mapsUrl: '' }
         ]
       }
     },
@@ -891,7 +893,7 @@ function ensureExtraPackingItems(data){
   return changed;
 }
 
-const LATEST_ITINERARY_VERSION = 13;
+const LATEST_ITINERARY_VERSION = 14;
 function ensureLatestItinerary(data){
   if (!data || typeof data !== 'object') return false;
   if ((Number(data.itineraryVersion) || 0) >= LATEST_ITINERARY_VERSION) return false;

@@ -1301,6 +1301,7 @@ if is_rin_mode:
         "🤖 Novel Agent",
         "💰 Monetize Novel",
         "🎨 Truyện Tranh",
+        "🧩 PSD Diff Updater",
         "✂️ Cắt Ảnh",
         "🎧 Audio Converter",
         "🔓 Ridi Decryptor",
@@ -1331,7 +1332,8 @@ if is_rin_mode:
         17: "📤 Nộp File Lên Drive",
         18: "🧹 Xóa Raw",
         19: "💰 Monetize Novel",
-        20: "🔓 Ridi Decryptor"
+        20: "🔓 Ridi Decryptor",
+        21: "🧩 PSD Diff Updater"
     }
 else:
     MENU_ITEMS = [
@@ -13421,6 +13423,15 @@ if tabs.is_active(20):
         except ImportError:
             from scripts.ridi_decrypt_helper import render_ridi_decryptor_hub
         render_ridi_decryptor_hub()
+
+# =================== TAB 21: PSD DIFF UPDATER ===================
+if tabs.is_active(21):
+    with tabs[21]:
+        try:
+            from psd_diff_helper import render_psd_diff_hub
+        except ImportError:
+            from scripts.psd_diff_helper import render_psd_diff_hub
+        render_psd_diff_hub()
 
 
 
