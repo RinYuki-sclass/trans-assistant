@@ -18,27 +18,27 @@ Tiểu đội sắp sửa tiến vào khe nứt biên cảnh.
 
 Bộ của Phương Bạch Tuần thì khác.
 
-Đồ của anh do Tu Ân đặt làm riêng, sáng sớm mới lấy về, tính năng lọc trường khí dị thú thuộc hàng thượng hạng, chỉ có điều trên người chẳng có tấc vũ khí nào để tự vệ.
+Đồ của cậu do Tu Ân đặt làm riêng, sáng sớm mới lấy về, tính năng lọc trường khí dị thú thuộc hàng thượng hạng, chỉ có điều trên người chẳng có tấc vũ khí nào để tự vệ.
 
-Anh chống cằm ngắm các thành viên tiểu đội đang giúp nhau mặc đồ bảo hộ; đây đều là tinh nhuệ dưới trướng Tu Ân, người nào người nấy trang bị chỉnh tề sẵn sàng xuất phát, nghiêm túc, toàn thân toát lên vẻ khỏe mạnh vững vàng của những người có tinh thần lực ổn định và đáng tin cậy.
+Cậu chống cằm ngắm các thành viên tiểu đội đang giúp nhau mặc đồ bảo hộ; đây đều là tinh nhuệ dưới trướng Tu Ân, người nào người nấy trang bị chỉnh tề sẵn sàng xuất phát, nghiêm túc, toàn thân toát lên vẻ khỏe mạnh vững vàng của những người có tinh thần lực ổn định và đáng tin cậy.
 
-Anh cảm thấy mình chẳng khác nào kẻ tham quan ngây ngô trà trộn vào giữa đội hình, thuần túy chỉ để đục nước béo cò.
+Cậu cảm thấy mình chẳng khác nào kẻ tham quan ngây ngô trà trộn vào giữa đội hình, thuần túy chỉ để đục nước béo cò.
 
-Thở dài một hơi, anh bất đắc dĩ vén vạt áo sau lưng lên, định tự dán miếng bảo hộ có cơ chế tự động bám vào da.
+Thở dài một hơi, cậu bất đắc dĩ vén vạt áo sau lưng lên, định tự dán miếng bảo hộ có cơ chế tự động bám vào da.
 
-Thế nhưng tay vừa mới vén lên, làn da còn chưa kịp cảm nhận luồng khí lạnh bên ngoài, một lực cản bất ngờ liền dứt khoát chặn đứng động tác của Phương Bạch Tuần; chính Tu Ân đã kéo tay anh xuống, không nói một lời lôi thẳng người sang kho tạp vật bên cạnh.
+Thế nhưng tay vừa mới vén lên, làn da còn chưa kịp cảm nhận luồng khí lạnh bên ngoài, một lực cản bất ngờ liền dứt khoát chặn đứng động tác của Phương Bạch Tuần; chính Tu Ân đã kéo tay cậu xuống, không nói một lời lôi thẳng người sang kho tạp vật bên cạnh.
 
 Phương Bạch Tuần thuận theo lực kéo của hắn lùi lại, lảo đảo hai bước, bất đắc dĩ giơ hai tay đi giật lùi, mặc cho Tu Ân chẳng chút dịu dàng lôi mình vào khoang chứa đồ bừa bộn.
 
-Mãi đến khi bị ấn chặt lên tường, bàn tay kia mới mang theo chút hậm hực, “bộp” một tiếng dán miếng bảo hộ lên thắt lưng sau của anh.
+Mãi đến khi bị ấn chặt lên tường, bàn tay kia mới mang theo chút hậm hực, “bộp” một tiếng dán miếng bảo hộ lên thắt lưng sau của cậu.
 
 “Xì… đâu đến mức đó, có gì mà không thể để người khác thấy chứ.”
 
-Tu Ân mặc kệ lời oán trách của Phương Bạch Tuần, lại dán thêm miếng bảo hộ tăng cường bảo vệ tuyến thể lên sau gáy anh; khóe mắt liếc thấy vết hằn đỏ được Phương Bạch Tuần giấu dưới cổ áo thì động tác khựng lại, khí tức càng thêm khó chịu, đeo xong đồ bảo hộ liền xoay người không nói một lời.
+Tu Ân mặc kệ lời oán trách của Phương Bạch Tuần, lại dán thêm miếng bảo hộ tăng cường bảo vệ tuyến thể lên sau gáy cậu; khóe mắt liếc thấy vết hằn đỏ được Phương Bạch Tuần giấu dưới cổ áo thì động tác khựng lại, khí tức càng thêm khó chịu, đeo xong đồ bảo hộ liền xoay người không nói một lời.
 
-“Trưởng quan, với tù nhân của mình mà cậu cũng có tính chiếm hữu mạnh thế à?” Giọng nói vang lên qua lớp đồ bảo hộ như bị phủ thêm một tầng làm dịu.
+“Trưởng quan, với tù nhân của mình mà anh cũng có tính chiếm hữu mạnh thế à?” Giọng nói vang lên qua lớp đồ bảo hộ như bị phủ thêm một tầng làm dịu.
 
-Nó nhuộm lên chất giọng trêu chọc lả lơi của anh vài phần mập mờ.
+Nó nhuộm lên chất giọng trêu chọc lả lơi của cậu vài phần mập mờ.
 
 Tu Ân không cho rằng mình có tính chiếm hữu mạnh.
 
@@ -46,11 +46,11 @@ Hắn đã sớm tìm sẵn cái cớ cho cơn khó chịu ở chi tiết nhỏ 
 
 Bao gồm cả ánh nhìn đặt lên cơ thể đối phương.
 
-“Cậu nói chuyện với ai cũng không biết chừng mực thế này sao?” Tu Ân dùng ánh mắt cảnh cáo ra hiệu cho anh: “Cậu có thể ra ngoài, đợi tôi ở bên ngoài…”
+“Cậu nói chuyện với ai cũng không biết chừng mực thế này sao?” Tu Ân dùng ánh mắt cảnh cáo ra hiệu cho cậu: “Cậu có thể ra ngoài, đợi tôi ở bên ngoài…”
 
 “Biết mà, không giao lưu gì với bất kỳ ai, kể cả giao tiếp bằng ánh mắt.”
 
-Trước khi lùi ra ngoài, khóe mắt anh thoáng thấy Tu Ân đã một tay vén gấu áo, tay kia luồn ra sau thắt lưng bó gọn; đường nét vai lưng trôi chảy, cẳng tay thon chắc đầy lực, lúc nghiêng người phơi bày trọn vẹn vòng eo, qua khe hở mép áo lộ ra vài mảng vết bầm xanh tím.
+Trước khi lùi ra ngoài, khóe mắt cậu thoáng thấy Tu Ân đã một tay vén gấu áo, tay kia luồn ra sau thắt lưng bó gọn; đường nét vai lưng trôi chảy, cẳng tay thon chắc đầy lực, lúc nghiêng người phơi bày trọn vẹn vòng eo, qua khe hở mép áo lộ ra vài mảng vết bầm xanh tím.
 
 Phương Bạch Tuần thầm thở dài, vừa bước ra khỏi cửa liền làm trái ngay lời cảnh cáo của Tu Ân, đi thẳng tới tìm phó quan.
 
@@ -58,15 +58,15 @@ Chỉ hai phút sau đã thấy bóng dáng xuất hiện trở lại; Tu Ân th
 
 Lúc này hắn mới phát hiện Phương Bạch Tuần đã tự tìm một thùng hàng nửa tựa vào đó, lộ ra nửa người, còn thứ ném cho hắn chính là một ống thuốc phục hồi.
 
-“Đừng lo, họ không biết là cậu dùng đâu.”
+“Đừng lo, họ không biết là anh dùng đâu.”
 
-“Tôi bảo cậu say rượu đánh người, tôi thua trong gang tấc, trưởng quan Tu Ân thẹn quá hóa giận không chịu đưa thuốc cho tôi, lý do này hẳn là đủ sức thuyết phục.”
+“Tôi bảo anh say rượu đánh người, tôi thua trong gang tấc, trưởng quan Tu Ân thẹn quá hóa giận không chịu đưa thuốc cho tôi, lý do này hẳn là đủ sức thuyết phục.”
 
-Phía sau không có tiếng đáp lời, Phương Bạch Tuần nhắm mắt lại; đằng sau truyền đến tiếng sột soạt khe khẽ, rơi vào vành tai thật tĩnh lặng, thanh mảnh nhẹ nhàng, tựa như trông thấy cảnh tượng tinh khôi của cánh hoa trượt xuống nền tuyết trắng, khiến anh thầm phân biệt xem Tu Ân đang tự bôi thuốc hay đang tỉ mỉ mặc đồ bảo hộ.
+Phía sau không có tiếng đáp lời, Phương Bạch Tuần nhắm mắt lại; đằng sau truyền đến tiếng sột soạt khe khẽ, rơi vào vành tai thật tĩnh lặng, thanh mảnh nhẹ nhàng, tựa như trông thấy cảnh tượng tinh khôi của cánh hoa trượt xuống nền tuyết trắng, khiến cậu thầm phân biệt xem Tu Ân đang tự bôi thuốc hay đang tỉ mỉ mặc đồ bảo hộ.
 
-Lòng bàn tay dường như cũng theo đó mà nóng lên, ký ức nhức mắt đêm qua gợi lên một nỗi quyến luyến khó dứt, khiến chân răng anh ngứa ngáy.
+Lòng bàn tay dường như cũng theo đó mà nóng lên, ký ức nhức mắt đêm qua gợi lên một nỗi quyến luyến khó dứt, khiến chân răng cậu ngứa ngáy.
 
-Anh vẫn chưa nghĩ thông tại sao hắn lại cố chấp đến vậy với việc hạ miệng nếm thử.
+Cậu vẫn chưa nghĩ thông tại sao hắn lại cố chấp đến vậy với việc hạ miệng nếm thử.
 
 ……
 
@@ -74,7 +74,7 @@ Anh vẫn chưa nghĩ thông tại sao hắn lại cố chấp đến vậy vớ
 
 Trước khi bước qua khe nứt, Phương Bạch Tuần chỉ kịp nghe thấy lời dặn dò trịnh trọng của Tu Ân; hai người áp lòng bàn tay vào nhau xuyên qua khe nứt, phía sau là hơn mười thành viên tiểu đội.
 
-Trước khi tới đây anh đã xem qua tư liệu, hồ sơ ghi chép nơi này chỉ là một biên cảnh cấp D bình thường.
+Trước khi tới đây cậu đã xem qua tư liệu, hồ sơ ghi chép nơi này chỉ là một biên cảnh cấp D bình thường.
 
 Tác động của từ trường lên cơ thể người có hạn, dị thú cũng chẳng có sức sát thương nào đáng gờm; khe nứt này vốn hoàn toàn không đáng chú ý, đó cũng là lý do mãi đến nửa năm sau mới được báo cáo lên.
 
@@ -82,7 +82,7 @@ Khe nứt vốn có khả năng tự phục hồi, quân khu trưởng ở đây
 
 Thế nhưng sau khi tiến vào khe nứt, Phương Bạch Tuần đưa mắt nhìn quanh, sắc mặt liền trở nên khác lạ.
 
-“Trưởng quan, tư liệu cậu đưa tôi xem là tin tức lỗi thời từ bao nhiêu năm trước thế?”
+“Trưởng quan, tư liệu anh đưa tôi xem là tin tức lỗi thời từ bao nhiêu năm trước thế?”
 
 Từ trường cuồng bạo hóa thành cuồng phong; ngay khoảnh khắc bước vào, Phương Bạch Tuần gần như cảm nhận rõ luồng xao động của dị thú phả thẳng vào mặt, khắp bên trong biên cảnh tràn ngập điện từ hỗn loạn ngưng tụ thành thực chất, những dải từ trường đủ màu không ngừng nổ tung trước mắt, rực rỡ mà quỷ dị.
 
@@ -90,7 +90,7 @@ Nếu không mặc đồ bảo hộ, ngay khoảnh khắc chạm phải thứ t�
 
 Có từ trường hiện hình thành thực chất như vậy, đặt ở biên cảnh cấp A trở lên là chuyện rất bình thường.
 
-“Cậu bảo tôi đây là cấp D?” Phương Bạch Tuần trêu chọc Tu Ân đang sầm mặt: “Có cần phải giữ bí mật với tôi đến mức này không?”
+“Anh bảo tôi đây là cấp D?” Phương Bạch Tuần trêu chọc Tu Ân đang sầm mặt: “Có cần phải giữ bí mật với tôi đến mức này không?”
 
 Tu Ân đã cảm nhận được luồng trường khí cuồng bạo đang chực chờ len lỏi vào cơ thể mình, tinh thần giật lên từng hồi xao động; hắn khẽ nhắm mắt giấu đi vẻ khác thường, quay sang hỏi phó quan:
 
@@ -122,21 +122,21 @@ Phi Lâm giữ thái độ nghiêm nghị không nói thêm lời nào, ánh m�
 
 Phương Bạch Tuần vẫn như đang đi dạo ngoại ô, vu vơ quan sát xung quanh, chẳng hề hay biết đoạn đối thoại ngắn ngủi vừa qua.
 
-Nhận ra Tu Ân đang nhìn mình với vẻ mặt khó dò, anh phối hợp bước lên trước: “Tôi hiểu mà, tôi đi cùng trưởng quan, bảo đảm không chạy lung tung; nơi thế này đi theo ngài là an toàn nhất, tôi biết chừng mực.”
+Nhận ra Tu Ân đang nhìn mình với vẻ mặt khó dò, cậu phối hợp bước lên trước: “Tôi hiểu mà, tôi đi cùng trưởng quan, bảo đảm không chạy lung tung; nơi thế này đi theo ngài là an toàn nhất, tôi biết chừng mực.”
 
 Giọng điệu mang theo ý cười như thường lệ; Tu Ân dò xét nhìn thêm hai lần, không phát hiện bất kỳ dấu hiệu bất thường nào mới thầm thở phào nhẹ nhõm.
 
 “Ừ, bám sát tôi.”
 
-“Vậy là chúng ta bị vị quân khu trưởng Quân khu 6 mà cậu nhắc tới chơi xỏ, hay là rơi vào tình huống tệ hơn?” Phương Bạch Tuần cười tủm tỉm theo sau Tu Ân, tò mò ngắm sau gáy hắn, đáy mắt lóe lên tia sáng tối.
+“Vậy là chúng ta bị vị quân khu trưởng Quân khu 6 mà anh nhắc tới chơi xỏ, hay là rơi vào tình huống tệ hơn?” Phương Bạch Tuần cười tủm tỉm theo sau Tu Ân, tò mò ngắm sau gáy hắn, đáy mắt lóe lên tia sáng tối.
 
 Quả nhiên, câu trả lời nhận lại vẫn rập khuôn như cũ: “Chuyện không nên hỏi thì đừng hỏi.”
 
-Phương Bạch Tuần làm động tác khóa miệng: “Vâng, trưởng quan.” Anh luôn đi chậm hơn một bước, nhìn những dải từ trường không ngừng nổ tung trước mặt lao thẳng vào hai người.
+Phương Bạch Tuần làm động tác khóa miệng: “Vâng, trưởng quan.” Cậu luôn đi chậm hơn một bước, nhìn những dải từ trường không ngừng nổ tung trước mặt lao thẳng vào hai người.
 
-Bộ bảo hộ của anh quả thực rất xịn; nếu đổi sang loại quân dụng, giờ này hẳn đã cảm nhận được đôi chút dao động bên ngoài, tuy chưa đến mức ảnh hưởng tới bản thân nhưng hiệu quả không thể tốt đến mức giúp Phương Bạch Tuần thấy chẳng khác gì đang ở bên ngoài như hiện tại.
+Bộ bảo hộ của cậu quả thực rất xịn; nếu đổi sang loại quân dụng, giờ này hẳn đã cảm nhận được đôi chút dao động bên ngoài, tuy chưa đến mức ảnh hưởng tới bản thân nhưng hiệu quả không thể tốt đến mức giúp Phương Bạch Tuần thấy chẳng khác gì đang ở bên ngoài như hiện tại.
 
-Nhờ thế anh dư dả sức lực quan sát Tu Ân từ phía sau, ánh mắt đầy tán thưởng ngoái nhìn về hướng phó quan vừa rời đi.
+Nhờ thế cậu dư dả sức lực quan sát Tu Ân từ phía sau, ánh mắt đầy tán thưởng ngoái nhìn về hướng phó quan vừa rời đi.
 
 ……
 
@@ -144,7 +144,7 @@ Càng tiến gần về phía khe nứt, các đợt bạo động từ trườn
 
 Phương Bạch Tuần đi phía sau vu vơ đếm bước chân của Tu Ân, thấy tần suất bước đi của hắn từ một phẩy hai bước mỗi giây âm thầm giảm xuống một nấc.
 
-Anh lại giơ cổ tay xem giờ, thầm nhướng mày, ý cười trêu chọc trong mắt càng đậm hơn, đối với Tu Ân lại càng thêm tò mò.
+Cậu lại giơ cổ tay xem giờ, thầm nhướng mày, ý cười trêu chọc trong mắt càng đậm hơn, đối với Tu Ân lại càng thêm tò mò.
 
 Hai tiếng đồng hồ chưa đến mức làm thay đổi thể chất của Tu Ân nhanh như vậy, đủ để chứng minh sau khi tiến vào biên cảnh, phương diện nào đó của hắn đã chịu tác động.
 

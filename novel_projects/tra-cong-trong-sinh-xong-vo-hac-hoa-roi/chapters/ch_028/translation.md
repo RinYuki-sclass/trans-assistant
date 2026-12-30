@@ -8,7 +8,7 @@ Quân đoàn biên cảnh khác biệt hoàn toàn với các quân khu lớn, �
 
 Phương Bạch Tuần mặc cho Tu Ân dịu dàng bôi thuốc giúp mình, nghiêng đầu, giọng điệu khẽ khàng: “Trông tôi giống con chim hoàng yến của ngài lắm à.”
 
-Từ góc nhìn của Tu Ân, hắn chỉ thấy hàng mi rũ xuống của anh phủ một tầng bóng mờ lên sống mũi, trông có phần cô đơn lạc lõng.
+Từ góc nhìn của Tu Ân, hắn chỉ thấy hàng mi rũ xuống của cậu phủ một tầng bóng mờ lên sống mũi, trông có phần cô đơn lạc lõng.
 
 Xui khiến thế nào, Tu Ân lại chẳng thốt ra nổi lời phản bác cứng miệng.
 
@@ -20,9 +20,9 @@ Lúc này hắn mới cất giọng khó lường hỏi: “Sao lại có ảo g
 
 Chặn đứng đường nói của Phương Bạch Tuần.
 
-Anh không dám nói nhiều, bản thân căn bản chẳng nhớ những năm trước của kiếp này đã chung sống với Tu Ân ra sao, nói nhiều ắt lộ tẩy.
+Cậu không dám nói nhiều, bản thân căn bản chẳng nhớ những năm trước của kiếp này đã chung sống với Tu Ân ra sao, nói nhiều ắt lộ tẩy.
 
-Anh định lấp liếm cho qua chuyện, thầm cân nhắc màn tỏ lòng trung thành hôm nay có đủ khiến Tu Ân tin tưởng mình mà nới lỏng chút tự do thích hợp hay không.
+Cậu định lấp liếm cho qua chuyện, thầm cân nhắc màn tỏ lòng trung thành hôm nay có đủ khiến Tu Ân tin tưởng mình mà nới lỏng chút tự do thích hợp hay không.
 
 Nào ngờ Tu Ân trái lại như vừa khơi đúng chủ đề hứng thú.
 
@@ -30,7 +30,7 @@ Gốc lòng bàn tay liên tục truyền tới cảm giác lành lạnh; Phươ
 
 Tu Ân của kiếp này xét ở một vài khía cạnh có thể xưng là dịu dàng.
 
-Anh nghe thấy Tu Ân dùng giọng điệu chẳng rõ tâm trạng nói: “Lần đầu tiên tôi tìm thấy cậu là vào năm năm trước, còn nhớ thời tiết hôm đó thế nào không?”
+Cậu nghe thấy Tu Ân dùng giọng điệu chẳng rõ tâm trạng nói: “Lần đầu tiên tôi tìm thấy cậu là vào năm năm trước, còn nhớ thời tiết hôm đó thế nào không?”
 
 Hắn nhận ra bàn tay Phương Bạch Tuần khẽ siết lại một cách mất tự nhiên; phản ứng tuy thoáng qua trong chớp mắt nhưng vẫn đạt được mục đích của Tu Ân.
 
@@ -66,11 +66,11 @@ Hắn thất lễ đến mức như phát điên mà tông cửa lao ra khỏi y
 
 Nhìn thấy vẻ mặt bình thản an nhiên của Phương Bạch Tuần, hắn chẳng kìm nổi cơn thịnh nộ lẫn tủi thân, liền lao vào đánh nhau một trận.
 
-Sau đó lấy danh nghĩa đối phương tập kích quý tộc để khởi tố, luôn mang anh theo bên mình; hai năm sau nhậm chức Kiểm sát quan biên cảnh trước thời hạn, thuận lý thành chương đưa Phương Bạch Tuần tới đây.
+Sau đó lấy danh nghĩa đối phương tập kích quý tộc để khởi tố, luôn mang cậu theo bên mình; hai năm sau nhậm chức Kiểm sát quan biên cảnh trước thời hạn, thuận lý thành chương đưa Phương Bạch Tuần tới đây.
 
 Trong quãng thời gian ấy vô số lần thử thách và dò xét, phát hiện đối phương hóa ra thật sự mất sạch ký ức; hắn từng mất kiểm soát, từng oán hận, sau năm năm chấp nhận mọi thứ cuối cùng cũng khó khăn đối diện với hiện thực.
 
-Nào ngờ Phương Bạch Tuần hóa ra chỉ là đến muộn. Tu Ân mang theo chút trả thù, lúc bôi thuốc cho Phương Bạch Tuần cố tình dùng thêm chút lực, mặt không biểu cảm chọc nhẹ vào vết thương của anh.
+Nào ngờ Phương Bạch Tuần hóa ra chỉ là đến muộn. Tu Ân mang theo chút trả thù, lúc bôi thuốc cho Phương Bạch Tuần cố tình dùng thêm chút lực, mặt không biểu cảm chọc nhẹ vào vết thương của cậu.
 
 Đoạn vẫn mặt không đổi sắc, tim chẳng đập lệch nhịp mà nói: “Được, Đế quốc sẽ khoan hồng cho kẻ có thành ý hối cải.”
 
@@ -78,7 +78,7 @@ Nói xong liền mãn nguyện cất ống thuốc đi.
 
 Phương Bạch Tuần kiếp này đi theo hắn coi như được sống trong nhung lụa, thân thủ lẫn thể chất quả thực không cường tráng bằng người trong ký ức của hắn, thậm chí mất cả phản xạ kháng cự theo bản năng khi bị người khác chạm vào.
 
-Nhưng bù lại rất khỏe mạnh, lành lặn nguyên vẹn, dọc đường tránh được bao nhiêu cay đắng; Tu Ân lặng lẽ thay anh gạt bỏ mọi kiếp nạn vốn dĩ phải trải qua, đưa thẳng người tới điểm cuối.
+Nhưng bù lại rất khỏe mạnh, lành lặn nguyên vẹn, dọc đường tránh được bao nhiêu cay đắng; Tu Ân lặng lẽ thay cậu gạt bỏ mọi kiếp nạn vốn dĩ phải trải qua, đưa thẳng người tới điểm cuối.
 
 Đã là điểm cuối kiếp trước thuộc về mình, vậy mình chẳng làm sai điều gì.
 
@@ -92,9 +92,9 @@ Phương Bạch Tuần chưa kịp thốt ra câu “đa tạ trưởng quan” 
 
 Dường như màn bày tỏ lòng trung thành hôm ấy đã có hiệu quả.
 
-Thế nhưng nhìn khu quân đội phòng bị nghiêm ngặt như tường đồng vách sắt, anh lại thấy mình mừng hụt quá sớm.
+Thế nhưng nhìn khu quân đội phòng bị nghiêm ngặt như tường đồng vách sắt, cậu lại thấy mình mừng hụt quá sớm.
 
-Sau lưng anh là những lính gác xa lạ.
+Sau lưng cậu là những lính gác xa lạ.
 
 Đám người từng cùng Phương Bạch Tuần đối phó thích khách lần trước đã bị thay sạch toàn bộ, không xuất hiện thêm lần nào; nghe Phi Lâm bảo bọn họ đều được thăng chức.
 
@@ -102,7 +102,7 @@ Lúc Phương Bạch Tuần tò mò hỏi tới, Tu Ân chẳng thèm che giấu
 
 Rất hợp lý, Phương Bạch Tuần cứng họng chẳng cãi nổi.
 
-Anh chậm rãi tản bộ; cái lợi khi ở trong quân khu là nơi này hoàn toàn thuộc về địa bàn của Tu Ân, anh thỉnh thoảng có thể xuống lầu xem binh lính huấn luyện, đi ngang khu nhà giam còn tiện đường ghé thăm “người quen cũ” năm xưa.
+Cậu chậm rãi tản bộ; cái lợi khi ở trong quân khu là nơi này hoàn toàn thuộc về địa bàn của Tu Ân, cậu thỉnh thoảng có thể xuống lầu xem binh lính huấn luyện, đi ngang khu nhà giam còn tiện đường ghé thăm “người quen cũ” năm xưa.
 
 Gần đây Phương Bạch Tuần mới biết tên của gã tù nhân đầu trọc từng bị giam chung trên chiến hạm hồi trước, nghe nói còn có thù oán với mình.
 
@@ -116,7 +116,7 @@ Nếu chẳng phải hồi đó Phương Bạch Tuần chỉ cho gã điểm y�
 
 Phương Bạch Tuần lùi lại hai bước, thấm thía cảm thấy từng năm tù của gã này đều là do gã tự dựa vào thực lực mà giành lấy.
 
-Anh bóc một viên kẹo bỏ vào miệng rồi ra hiệu cho Khâu Kỳ nhìn ra phía sau: “Tính công kích của ông mạnh quá đấy, bộ dạng thế này sao được chọn chuyển sang Quân khu 6.”
+Cậu bóc một viên kẹo bỏ vào miệng rồi ra hiệu cho Khâu Kỳ nhìn ra phía sau: “Tính công kích của ông mạnh quá đấy, bộ dạng thế này sao được chọn chuyển sang Quân khu 6.”
 
 “Tao ở lại Trung tâm Chỉ huy chính là để tìm cơ hội báo thù!” Khâu Kỳ cứng miệng chẳng chịu yếu thế.
 
@@ -134,7 +134,7 @@ Mọi tù nhân đều hiểu rõ, bất kể kẻ xin họ về là ai, lính c
 
 Phương Bạch Tuần ra vẻ tiếc nuối nhưng thực chất đang giễu cợt: “Tiếc thật đấy, vốn dĩ ông có cơ hội nhìn thấy mặt trời bên ngoài một lát; tuy phi thuyền áp giải khép kín hoàn toàn, nhưng chiến hạm của quân khu khác không được phép đặt chân vào Trung tâm Chỉ huy, ở giữa có một khu vực chuyển tiếp khá dài.”
 
-Anh đánh giá Khâu Kỳ từ trên xuống dưới; sau mấy ngày liên tiếp khiêu khích theo thông lệ, anh bèn vẫy tay quay người bỏ đi: “Nhà giam của ngài kiểm sát quan chưa bao giờ giảm án, tôi đành chúc ông dưỡng lão vui vẻ vậy.”
+Cậu đánh giá Khâu Kỳ từ trên xuống dưới; sau mấy ngày liên tiếp khiêu khích theo thông lệ, cậu bèn vẫy tay quay người bỏ đi: “Nhà giam của ngài kiểm sát quan chưa bao giờ giảm án, tôi đành chúc ông dưỡng lão vui vẻ vậy.”
 
 “Rầm——”
 
@@ -152,15 +152,15 @@ Thật sự cảm thấy mình sa sút quá đỗi.
 
 Giờ lại rơi vào bước đường phải đi dụ dỗ tù nhân gây rối hòng thừa cơ quan sát tìm thời cơ.
 
-Với mức độ đề phòng hiện tại của Tu Ân, lần này mà không rời đi trót lọt, sau này anh có lẽ sẽ bị giam cầm cách ly hoàn toàn khỏi nhân thế cho tới tận lúc Tu Ân chán ngán.
+Với mức độ đề phòng hiện tại của Tu Ân, lần này mà không rời đi trót lọt, sau này cậu có lẽ sẽ bị giam cầm cách ly hoàn toàn khỏi nhân thế cho tới tận lúc Tu Ân chán ngán.
 
-Anh đi theo lộ trình quen thuộc mấy hôm nay, rời khỏi nhà giam rồi men theo con đường nhỏ vắng vẻ tản bộ ra rìa khu quân đội; cách đó không xa có thể trông thấy đoàn xe đang chuyển giao phạm nhân.
+Cậu đi theo lộ trình quen thuộc mấy hôm nay, rời khỏi nhà giam rồi men theo con đường nhỏ vắng vẻ tản bộ ra rìa khu quân đội; cách đó không xa có thể trông thấy đoàn xe đang chuyển giao phạm nhân.
 
 Thế nhưng hôm nay đoàn xe bỗng rẽ ngoặt một vòng, từ ngoài khu quân đội tiến vào một đoàn gồm hơn chục phi thuyền chở hàng cỡ nhỏ, trông cấp độ an ninh cao hơn hẳn mức vận chuyển thiết bị thông thường.
 
 Phương Bạch Tuần thầm nhướng mày.
 
-Chỉ trong khoảnh khắc ghi nhớ xong đặc điểm mẫu mã của phi thuyền, anh quay sang hỏi hai tên lính gác: “Thuộc diện bảo mật à? Nếu tôi không được phép xem thì hôm nay không đi dạo tiếp nữa, giờ quay về cũng được.”
+Chỉ trong khoảnh khắc ghi nhớ xong đặc điểm mẫu mã của phi thuyền, cậu quay sang hỏi hai tên lính gác: “Thuộc diện bảo mật à? Nếu tôi không được phép xem thì hôm nay không đi dạo tiếp nữa, giờ quay về cũng được.”
 
 Rất biết điều mà chẳng dò hỏi quá giới hạn.
 
@@ -174,13 +174,13 @@ Nếu nhớ không lầm, kiếp trước là mỗi tháng một lần, lần n�
 
 Lính gác không trả lời nữa, câu hỏi này không nằm trong danh mục bắt buộc phải giải đáp.
 
-“Được thôi.” Phương Bạch Tuần chẳng bận tâm, anh đã quen với việc mỗi ngày bị hai bức tượng đá xa lạ bám đuôi.
+“Được thôi.” Phương Bạch Tuần chẳng bận tâm, cậu đã quen với việc mỗi ngày bị hai bức tượng đá xa lạ bám đuôi.
 
-Anh kín đáo liếc nhìn về phía khoang hàng; để ý thấy trên vách khoang thế mà không hề có dấu hiệu từ Chủ tinh, còn lô thuốc ức chế số lượng lớn kia đều bị phủ một lớp vải đen bên trên, anh bèn khẽ tặc lưỡi không thành tiếng.
+Cậu kín đáo liếc nhìn về phía khoang hàng; để ý thấy trên vách khoang thế mà không hề có dấu hiệu từ Chủ tinh, còn lô thuốc ức chế số lượng lớn kia đều bị phủ một lớp vải đen bên trên, cậu bèn khẽ tặc lưỡi không thành tiếng.
 
 Ngoài mặt vẫn bình thản như không: “Về thôi.”
 
-Anh bước đi phía trước, tiện miệng hỏi: “Hôm nay trưởng quan có về sớm không?”
+Cậu bước đi phía trước, tiện miệng hỏi: “Hôm nay trưởng quan có về sớm không?”
 
 Phía sau im ắng hơn chục giây, lại đợi đầu dây bên kia phát lệnh rồi mới rập khuôn trả lời: “Ngài kiểm sát quan nói sẽ cố gắng.”
 

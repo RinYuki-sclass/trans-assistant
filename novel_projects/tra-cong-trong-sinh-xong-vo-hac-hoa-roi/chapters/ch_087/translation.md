@@ -26,7 +26,7 @@ Mấy chục giọng nói trong trẻo đến chói tai cùng lúc bùng nổ b�
 
 Chỉ vừa đi ngang qua mấy phút ngắn ngủi, Phương Bạch Tuần cảm thấy màng nhĩ mình như sắp rung chấn tới nơi.
 
-Đội viên nhà anh đúng là chịu tai nạn lao động nặng nề.
+Đội viên nhà cậu đúng là chịu tai nạn lao động nặng nề.
 
 Chỉ trong chớp mắt, Tác Qua Na lại bị mấy đứa nhóc nghịch ngợm bám riết lấy, ôm chặt chân bà gọi rối rít “Cô Tác Qua Na ơi, cô Tác Qua Na”, chất giọng non nớt khiến người ta chẳng nỡ từ chối.
 
@@ -38,7 +38,7 @@ Tác Qua Na đứng nghiêm chỉnh báo cáo: “Thuộc hạ sẽ phụ trách
 
 Phương Bạch Tuần luồn qua đám trẻ đang ngước nhìn đầy tò mò, nghe vậy liền nhíu mày: “Vật tư trên phi thuyền khan hiếm, trái cây cứ để lại cho bọn trẻ đi, chỗ tôi không cần lãng phí số lượng lớn như vậy.”
 
-Anh không ngờ mình đã rời xa Tu Ân tới nửa tinh vực của Đế quốc mà vẫn chẳng thoát khỏi đãi ngộ bị theo dõi từng bữa ăn giấc ngủ, thậm chí đám người này còn không có giới hạn hơn cả Tu Ân.
+Cậu không ngờ mình đã rời xa Tu Ân tới nửa tinh vực của Đế quốc mà vẫn chẳng thoát khỏi đãi ngộ bị theo dõi từng bữa ăn giấc ngủ, thậm chí đám người này còn không có giới hạn hơn cả Tu Ân.
 
 Tu Ân ít ra cũng chỉ không cho người ta kén ăn!
 
@@ -46,15 +46,15 @@ Còn nhóm Tác Qua Na thì sao……
 
 Bà cau mày tỏ vẻ cực kỳ bất đồng, nói với giọng đương nhiên: “Chính bởi tài nguyên trên phi thuyền có hạn, những việc chúng tôi có thể làm cho Tiểu chủ nhân quá đỗi ít ỏi; bữa ăn là một trong số ít cách thức chúng tôi bày tỏ lòng tôn kính với ngài, đây tuyệt đối không phải lãng phí, chuẩn bị đủ món để ngài lựa chọn cũng là quy trình tất yếu.”
 
-Phương Bạch Tuần nhắm mắt lại định phản bác điều gì đó, thì trong chiếc tai nghe tàng hình chỉ mình anh nghe được vang lên giọng nói rõ mồn một truyền thẳng vào đầu.
+Phương Bạch Tuần nhắm mắt lại định phản bác điều gì đó, thì trong chiếc tai nghe tàng hình chỉ mình cậu nghe được vang lên giọng nói rõ mồn một truyền thẳng vào đầu.
 
-“Bà ấy nói đúng đấy,” Tu Ân vừa gặp tri kỷ, điềm nhiên gật đầu phụ họa, “Môi trường khép kín dài ngày dễ khiến tâm lý bất ổn; cậu đi đường dài trong phi thuyền càng cần bổ sung dinh dưỡng, giữ gìn sức khỏe rất quan trọng.”
+“Bà ấy nói đúng đấy,” Tu Ân vừa gặp tri kỷ, điềm nhiên gật đầu phụ họa, “Môi trường khép kín dài ngày dễ khiến tâm lý bất ổn; em đi đường dài trong phi thuyền càng cần bổ sung dinh dưỡng, giữ gìn sức khỏe rất quan trọng.”
 
-“Tôi đâu phải đi du lịch?”
+“Em đâu phải đi du lịch?”
 
 Phương Bạch Tuần cạn lời, cảm thấy hai người này chẳng thể giao tiếp nổi, chi bằng độc đoán một chút cho xong việc: “Đây là mệnh lệnh của tôi, tôi không hy vọng sau khi nhắc lại một lần vẫn chẳng có ai thực hiện.”
 
-Nụ cười nhạt còn sót lại nơi khóe môi anh biến mất hoàn toàn, xương mày khẽ hạ xuống, trầm mặc nhìn thẳng Tác Qua Na.
+Nụ cười nhạt còn sót lại nơi khóe môi cậu biến mất hoàn toàn, xương mày khẽ hạ xuống, trầm mặc nhìn thẳng Tác Qua Na.
 
 Sắc mặt Tác Qua Na lập tức nghiêm lại, vẻ khổ tâm khuyên nhủ thoáng chốc chuyển thành nét trang nghiêm chuẩn mực của quân nhân: “Thuộc hạ tuyệt đối không dám có ý đó, tất cả xin tuân theo sắp xếp của Tiểu chủ nhân; Ai Tư Lam Nhân nhất định sẽ phồn vinh trở lại nhờ lòng bác ái của ngài.”
 
@@ -80,23 +80,23 @@ Cảm giác tồn tại của đối phương quá đỗi mãnh liệt.
 
 Mỗi thời mỗi khắc đều có thể bất thình lình cất tiếng ngay bên tai, không chút báo trước, tự nhiên như hơi thở, hệt như chưa từng rời xa.
 
-Cứ như lời từ biệt giữa anh và Tu Ân trước đó hoàn toàn vô nghĩa.
+Cứ như lời từ biệt giữa cậu và Tu Ân trước đó hoàn toàn vô nghĩa.
 
-Phương Bạch Tuần thở dài không thành tiếng: “Bảo bối, chỗ cậu bây giờ là mấy giờ rồi? Bao giờ tới Chủ tinh?”
+Phương Bạch Tuần thở dài không thành tiếng: “Bảo bối, chỗ anh bây giờ là mấy giờ rồi? Bao giờ tới Chủ tinh?”
 
-Giọng nói trầm thấp đáp lại không chút do dự: “Chiều tà; hoàng hôn ở Chủ tinh ngắn ngủi quá, tôi chưa kịp chụp ảnh thì khoảnh khắc đẹp nhất đã trôi qua, không kịp cho cậu ngắm.”
+Giọng nói trầm thấp đáp lại không chút do dự: “Chiều tà; hoàng hôn ở Chủ tinh ngắn ngủi quá, anh chưa kịp chụp ảnh thì khoảnh khắc đẹp nhất đã trôi qua, không kịp cho em ngắm.”
 
 Tu Ân ngồi trước cửa sổ, một tay đặt trên đầu gối, bộ quân phục phẳng phiu mặc ngay ngắn trên người; cả con người hắn sắc bén tựa một thanh kiếm, giữa sống lưng thẳng tắp và chiếc gối tựa vạch ra một ranh giới phân minh rạch ròi.
 
 Chiếc sofa êm ái không hề làm giảm sự cảnh giác của hắn, trái lại càng khiến Tu Ân đề cao cảnh giác, đảm bảo bản thân luôn duy trì trạng thái sắc bén sẵn sàng xuất kích bất cứ lúc nào.
 
-Tự chủ mà lạnh lùng, nét mặt hờ hững nhìn ra ngoài cửa sổ, nhưng miệng lại thốt ra những lời đầy tiếc nuối: “Tôi tới Chủ tinh từ ba tiếng trước; dữ liệu theo dõi cho thấy cậu vẫn đang ngủ… tính theo múi giờ, vị trí hiện tại của cậu hẳn đang là buổi trưa, nghĩa là lúc đó ít nhất cũng đã chín giờ sáng.”
+Tự chủ mà lạnh lùng, nét mặt hờ hững nhìn ra ngoài cửa sổ, nhưng miệng lại thốt ra những lời đầy tiếc nuối: “Anh tới Chủ tinh từ ba tiếng trước; dữ liệu theo dõi cho thấy em vẫn đang ngủ… tính theo múi giờ, vị trí hiện tại của em hẳn đang là buổi trưa, nghĩa là lúc đó ít nhất cũng đã chín giờ sáng.”
 
 Tu Ân cụp mắt, nghiêm túc gật đầu: “Ừm, trên đường trốn chạy mà cũng ngủ nướng à?”
 
-“Tôi chỉ là tối qua ngủ muộn một chút,” mặt Phương Bạch Tuần tối sầm lại, “Nguyên nhân ngủ muộn cậu tự biết rõ; sau này tôi sẽ không để cậu nửa đêm gọi dậy chỉ để cùng cậu ngắm trăng nữa đâu.”
+“Em chỉ là tối qua ngủ muộn một chút,” mặt Phương Bạch Tuần tối sầm lại, “Nguyên nhân ngủ muộn anh tự biết rõ; sau này em sẽ không để anh nửa đêm gọi dậy chỉ để cùng anh ngắm trăng nữa đâu.”
 
-“Hôm qua Chủ tinh trăng tròn, tôi muốn cho cậu nhìn cảnh tượng quen thuộc, biết đâu cậu sẽ nôn nóng muốn về nhà hơn chút.”
+“Hôm qua Chủ tinh trăng tròn, anh muốn cho em nhìn cảnh tượng quen thuộc, biết đâu em sẽ nôn nóng muốn về nhà hơn chút.”
 
 Tu Ân nghiêm chỉnh phản bác: “Nhìn thấy trăng có dấy lên thôi thúc muốn về nhà không?”
 
@@ -104,23 +104,23 @@ Phương Bạch Tuần từ chối hùa theo trò làm mình làm mẩy vô lý 
 
 Ví dụ như lúc này.
 
-Phương Bạch Tuần nhìn qua ô cửa sổ mạn tàu ra khoảng không sâu thẳm, tiện tay đặt khay cơm sang một bên, vừa nhai chiếc bánh quy nhỏ mới nướng còn ấm nóng vừa chụp cho Tu Ân một tấm ảnh: “Nhìn đi, nếu cậu thích thì tối nay đợi cậu ngủ say tôi cũng có thể gọi cậu dậy ngắm.”
+Phương Bạch Tuần nhìn qua ô cửa sổ mạn tàu ra khoảng không sâu thẳm, tiện tay đặt khay cơm sang một bên, vừa nhai chiếc bánh quy nhỏ mới nướng còn ấm nóng vừa chụp cho Tu Ân một tấm ảnh: “Nhìn đi, nếu anh thích thì tối nay đợi anh ngủ say em cũng có thể gọi anh dậy ngắm.”
 
-“Tôi không phiền đâu.” Tu Ân bật cười khẽ, một tiếng cười vui vẻ ngắn ngủi, chất giọng nghe hơi khàn; Phương Bạch Tuần thậm chí tưởng tượng được chắc hẳn giờ phút này mày mắt Tu Ân đang dịu lại, cụp hàng mi xuống một cách ôn hòa, bày ra bộ dạng ngoan ngoãn nghe lời.
+“Anh không phiền đâu.” Tu Ân bật cười khẽ, một tiếng cười vui vẻ ngắn ngủi, chất giọng nghe hơi khàn; Phương Bạch Tuần thậm chí tưởng tượng được chắc hẳn giờ phút này mày mắt Tu Ân đang dịu lại, cụp hàng mi xuống một cách ôn hòa, bày ra bộ dạng ngoan ngoãn nghe lời.
 
 Giả bộ ngoan ngoãn.
 
 Phương Bạch Tuần thầm thấy bất lực.
 
-Anh có thể cảm nhận được dạo gần đây Tu Ân ngày càng thả lỏng, ngữ điệu ngay cả khi chính hắn không nhận ra cũng tự nhiên ôn hòa hơn nhiều: “Vậy là cậu về tới Chủ tinh rồi à? Tình hình thế nào?”
+Cậu có thể cảm nhận được dạo gần đây Tu Ân ngày càng thả lỏng, ngữ điệu ngay cả khi chính hắn không nhận ra cũng tự nhiên ôn hòa hơn nhiều: “Vậy là anh về tới Chủ tinh rồi à? Tình hình thế nào?”
 
-“Đã về tới gia tộc, tối nay sẽ tổ chức tiệc tẩy trần. Trước lúc quay về, tôi đã trao đổi trước với gia chủ về vấn đề thối nát của hoàng thất, ông ấy sẽ không cản trở việc tôi muốn làm.”
+“Đã về tới gia tộc, tối nay sẽ tổ chức tiệc tẩy trần. Trước lúc quay về, anh đã trao đổi trước với gia chủ về vấn đề thối nát của hoàng thất, ông ấy sẽ không cản trở việc anh muốn làm.”
 
-“Cậu chắc chứ?” Phương Bạch Tuần bán tín bán nghi hồi tưởng lại vị gia chủ cổ hủ bảo thủ trong ký ức, giọng ngưng trọng, “Đừng cố quá sức, mọi chuyện có thể làm từng bước, không nhất thiết phải vội vã trong một sớm một chiều để giành lấy sự ủng hộ của tất cả mọi người.”
+“Anh chắc chứ?” Phương Bạch Tuần bán tín bán nghi hồi tưởng lại vị gia chủ cổ hủ bảo thủ trong ký ức, giọng ngưng trọng, “Đừng cố quá sức, mọi chuyện có thể làm từng bước, không nhất thiết phải vội vã trong một sớm một chiều để giành lấy sự ủng hộ của tất cả mọi người.”
 
 Dẫu gia tộc Ngải Nhĩ Tư Lai Đặc từng là những chiến binh, nhưng qua bao năm phong sương và đấu đá quyền lực, mấy trăm năm trôi qua, Phương Bạch Tuần chẳng hề lấy làm lạ trước thái độ bảo thủ mềm yếu của gia chủ đương nhiệm.
 
-“Đừng lo, tôi không sao.” Tu Ân nhìn sang chiếc bàn thấp đặt cạnh ghế sofa.
+“Đừng lo, anh không sao.” Tu Ân nhìn sang chiếc bàn thấp đặt cạnh ghế sofa.
 
 Phong cách bài trí cả căn phòng đều toát lên vẻ lạnh lẽo sắc nhọn, sàn nhà trơn bóng không trải thảm khiến mọi tiếng động rơi xuống đều bị khuếch đại vô hạn; chiếc bàn thấp màu trắng bạc thuôn dài quanh năm trống không——ở đây vốn không bao giờ bày bất kỳ vật dụng dư thừa nào.
 

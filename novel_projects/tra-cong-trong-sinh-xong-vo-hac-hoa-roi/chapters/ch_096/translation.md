@@ -50,7 +50,7 @@ Giấu giấu giếm giếm, mục đích phía sau chẳng cần nói cũng rõ
 
 Cùng lúc đó, Phương Bạch Tuần cũng tung ra bằng chứng khi thời cơ chín muồi, chứng minh thứ thuốc khiến nhiều binh lính phát điên có thành phần trọng yếu đều chiết xuất từ dị thú.
 
-Khoảng thời gian này, tuy anh và Tu Ân mỗi người một phương, nhưng chuyện cả hai âm thầm điều tra vẫn luôn là một việc duy nhất: ngọn nguồn quá trình Hoàng thất chiết xuất loại thuốc kia.
+Khoảng thời gian này, tuy cậu và Tu Ân mỗi người một phương, nhưng chuyện cả hai âm thầm điều tra vẫn luôn là một việc duy nhất: ngọn nguồn quá trình Hoàng thất chiết xuất loại thuốc kia.
 
 Đồng thời cũng tra ra được nguyên nhân dị thú nơi biên cảnh đột biến bất thường chính là do Hoàng thất nhiều lần xâm nhập, phá vỡ cân bằng nội tại trong biên cảnh, còn lũ dị thú sau nhiều lần chứng kiến đồng loại bị móc lấy tinh thể đã bất ngờ bộc phát tiềm năng sinh vật, tiến hóa thêm một bậc.
 
@@ -84,7 +84,7 @@ Chỉ là có lẽ chẳng ai ngờ tới, một hạt cát trong số đó đã
 
 Từng xấp tình báo tiền tuyến bay như tuyết rơi về chỗ Phương Bạch Tuần.
 
-Anh tiếp nhận nhưng không hồi âm, lạnh lùng dõi theo cục diện phát triển; chỉ cần Tinh hệ Chính vẫn nằm trong tay Tu Ân, việc đám người này tháo chạy ra ngoài ngược lại giúp họ đỡ phiền phức, đóng đinh tội danh phản đào, đỡ mất công sau này còn phải lo thu xếp chỗ ở cho đám quý tộc này.
+Cậu tiếp nhận nhưng không hồi âm, lạnh lùng dõi theo cục diện phát triển; chỉ cần Tinh hệ Chính vẫn nằm trong tay Tu Ân, việc đám người này tháo chạy ra ngoài ngược lại giúp họ đỡ phiền phức, đóng đinh tội danh phản đào, đỡ mất công sau này còn phải lo thu xếp chỗ ở cho đám quý tộc này.
 
 Quét sạch một mẻ vừa đơn giản vừa thô bạo.
 
@@ -102,7 +102,7 @@ Ngủ mê man mấy ngày liền, hôm nay sau khi tỉnh táo lại, Tu Ân n�
 
 Xung quanh chẳng nghe thấy bất kỳ âm thanh nào, bên cạnh dường như không một bóng người; nỗi hụt hẫng chỉ thoáng qua trong chớp mắt, lập tức bị niềm may mắn thay thế; hắn khẽ thở phào không thành tiếng, chống tấm thân cứng nhắc như rỉ sét ngồi dậy.
 
-Chiếc chăn mỏng nhẹ ngoan ngoãn trượt xuống; hắn ngước mắt lên, ánh nhìn bỗng khựng lại khi trông thấy bóng dáng Phương Bạch Tuần đứng cách đó không xa, quay lưng về phía hắn như đang trao đổi với ai đó; động tác của anh cố tình giữ thật nhẹ, đầu ngón tay trắng muốt như ngọc cổ thi thoảng lướt qua bảng điều khiển, ánh sáng yếu ớt xuyên qua kẽ tay hắt ra một vòng sáng nhạt, làn da mỏng gần như trong suốt, thấp thoáng nhìn thấy cả đường gân mạch máu.
+Chiếc chăn mỏng nhẹ ngoan ngoãn trượt xuống; hắn ngước mắt lên, ánh nhìn bỗng khựng lại khi trông thấy bóng dáng Phương Bạch Tuần đứng cách đó không xa, quay lưng về phía hắn như đang trao đổi với ai đó; động tác của cậu cố tình giữ thật nhẹ, đầu ngón tay trắng muốt như ngọc cổ thi thoảng lướt qua bảng điều khiển, ánh sáng yếu ớt xuyên qua kẽ tay hắt ra một vòng sáng nhạt, làn da mỏng gần như trong suốt, thấp thoáng nhìn thấy cả đường gân mạch máu.
 
 Đôi mắt rũ xuống vừa lạnh lẽo vừa hờ hững, chỉ có hàng mi cong dài thi thoảng khẽ khàng nhếch lên một tấc đầy sống động, lộ vẻ chẳng mấy bận tâm.
 
@@ -118,7 +118,7 @@ Mở mắt ra, liền chạm phải đôi mắt đen sâu thẳm đang nhìn xu�
 
 Hắn rất muốn nói chưa, nhưng lúc này nhắm mắt lại liệu có hơi cố ý quá không? Ý nghĩ ấy lướt nhanh qua đầu Tu Ân, đầu ngón tay hắn khẽ móc hờ vào xương cổ tay Phương Bạch Tuần: “Đau đầu…”
 
-Sau đó mới cất giọng khàn đặc nói: “Cậu vẫn đang giận sao? Là tôi tự ý hành động, không màng an nguy bản thân, cậu giận cũng hợp tình hợp lý; thành ra thế này là tôi đáng phải chịu.”
+Sau đó mới cất giọng khàn đặc nói: “Em vẫn đang giận sao? Là anh tự ý hành động, không màng an nguy bản thân, em giận cũng hợp tình hợp lý; thành ra thế này là anh đáng phải chịu.”
 
 Đầu mày phối hợp nhíu nhẹ, tôn lên gương mặt trắng bệch không chút huyết sắc kia khiến vẻ đẹp sắc sảo thường ngày như bị dập cho héo úa, cũng chẳng quên ho khẽ hai tiếng đầy đau đớn.
 
@@ -126,20 +126,20 @@ Nếu đám sĩ quan ngoài kia đang chinh chiến khắp Tinh hệ Chính dẹ
 
 Phương Bạch Tuần chỉ nghĩ ngay tới bốn chữ “đắc ý quên mình”.
 
-“Đau đầu?” Anh vỗ vỗ hất tay Tu Ân ra, tiện tay vuốt gom lại mấy lọn tóc rối bù của hắn, nhàn nhạt hỏi: “Cần trị liệu thế nào? Có dự cảm tin tức tố bất ổn không, tôi đi lấy thuốc ức chế cho cậu?”
+“Đau đầu?” Cậu vỗ vỗ hất tay Tu Ân ra, tiện tay vuốt gom lại mấy lọn tóc rối bù của hắn, nhàn nhạt hỏi: “Cần trị liệu thế nào? Có dự cảm tin tức tố bất ổn không, em đi lấy thuốc ức chế cho anh?”
 
-“Hay là mời bác sĩ của cậu qua đây, không thì dứt khoát kiểm tra lại thêm lần nữa nhé, tôi không làm phiền.”
+“Hay là mời bác sĩ của anh qua đây, không thì dứt khoát kiểm tra lại thêm lần nữa nhé, em không làm phiền.”
 
-Càng nói, giọng điệu càng bình tĩnh; sau cùng anh đặt bàn tay Tu Ân về chỗ cũ ngay ngắn, xoay người định bước đi.
+Càng nói, giọng điệu càng bình tĩnh; sau cùng cậu đặt bàn tay Tu Ân về chỗ cũ ngay ngắn, xoay người định bước đi.
 
 Thân hình mới vừa lướt qua, đã bị Tu Ân vươn cánh tay chặn ngang; trong cơn cuống quýt vành mắt hắn đỏ ửng một vòng, thế nhưng lực đạo trên tay lại chẳng hề yếu ớt như vẻ ngoài đang thể hiện, cứng rắn chặn đứng bước chân Phương Bạch Tuần.
 
-Sau đó mạnh mẽ chen vào bên hông Phương Bạch Tuần, vòng tay ôm chặt lấy eo anh ngẩng đầu lên: “Cậu lại định đi đâu? Đi đâu, bao lâu mới về, về xong còn giận nữa không?”
+Sau đó mạnh mẽ chen vào bên hông Phương Bạch Tuần, vòng tay ôm chặt lấy eo cậu ngẩng đầu lên: “Em lại định đi đâu? Đi đâu, bao lâu mới về, về xong còn giận nữa không?”
 
-“Cậu bị thương, tôi ở lại đây có tác dụng gì?” Phương Bạch Tuần bình tĩnh liếc nhìn đôi tay hắn, giơ tay gỡ xuống: “Đã biết là tự mình chuốc lấy thì ngoan ngoãn dưỡng thương đi, tôi không rảnh mà giận, có chuyện gì đợi cậu bình phục hẳn nói.”
+“Anh bị thương, em ở lại đây có tác dụng gì?” Phương Bạch Tuần bình tĩnh liếc nhìn đôi tay hắn, giơ tay gỡ xuống: “Đã biết là tự mình chuốc lấy thì ngoan ngoãn dưỡng thương đi, em không rảnh mà giận, có chuyện gì đợi anh bình phục hẳn nói.”
 
-Tu Ân cuống lên, âm lượng và tốc độ nói đều tăng vọt: “Không có cậu thì tôi bình phục thế nào được!”
+Tu Ân cuống lên, âm lượng và tốc độ nói đều tăng vọt: “Không có em thì anh bình phục thế nào được!”
 
 “Hửm?”
 
-Một tiếng nghi vấn mang đầy ẩn ý; cánh tay Tu Ân siết chặt, âm thầm cắn nhẹ phần thịt mềm bên má ỉu xìu giây lát, dứt khoát nhắm tịt mắt, căng mặt tự bỏ mặc chính mình, giọng điệu lạnh cứng nói: “Tôi vẫn đang khó chịu, cần cậu hôn tôi, âu yếm tôi, giúp tôi giải trừ tác dụng phụ của thuốc; lần trước trên mẫu hạm lúc thần trí tôi tổn thương, rõ ràng cậu đâu có như vậy.”
+Một tiếng nghi vấn mang đầy ẩn ý; cánh tay Tu Ân siết chặt, âm thầm cắn nhẹ phần thịt mềm bên má ỉu xìu giây lát, dứt khoát nhắm tịt mắt, căng mặt tự bỏ mặc chính mình, giọng điệu lạnh cứng nói: “Anh vẫn đang khó chịu, cần em hôn anh, âu yếm anh, giúp anh giải trừ tác dụng phụ của thuốc; lần trước trên mẫu hạm lúc thần trí anh tổn thương, rõ ràng em đâu có như vậy.”

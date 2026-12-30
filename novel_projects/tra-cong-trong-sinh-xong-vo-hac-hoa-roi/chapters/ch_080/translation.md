@@ -8,7 +8,7 @@ Chỉ có điều căn cứ trước đây e rằng không dùng được nữa,
 
 Phương Bạch Tuần đang thao tác trên bảng quyền hạn của phi thuyền chở khách, nghe vậy liền “ừm” một tiếng chẳng tỏ thái độ: “Tùy các người.”
 
-Anh chuyển sang hỏi: “Có ai biết lái phi thuyền chở khách không?”
+Cậu chuyển sang hỏi: “Có ai biết lái phi thuyền chở khách không?”
 
 “Tôi biết, tôi biết!” Hạ Phần vội vàng nhảy ra: “Hồi nhỏ phụ thân đại nhân từng dạy tôi rồi, ngài ấy bảo thiên phú tác chiến trên cao của tôi đặc biệt cao, thứ gì cũng bắt nhịp học được ngay, phi thuyền chở khách chỉ là chuyện nhỏ!”
 
@@ -54,7 +54,7 @@ Cậu ta vội vàng vá víu thêm câu: “Không tính Tiểu chủ nhân.”
 
 Phương Bạch Tuần dừng chân do dự giây lát, đang định dặn dò gì đó thì bỗng nhận được tin nhắn từ trung tâm chỉ huy.
 
-Anh nhìn rõ người gửi là Phi Lâm, khẽ giơ tay ra hiệu ngăn Hạ Phần hỏi dồn: “Giữ yên lặng.”
+Cậu nhìn rõ người gửi là Phi Lâm, khẽ giơ tay ra hiệu ngăn Hạ Phần hỏi dồn: “Giữ yên lặng.”
 
 “Cậu ấy tỉnh chưa?” Phương Bạch Tuần hỏi.
 
@@ -78,7 +78,7 @@ Phương Bạch Tuần nhớ tới đoạn ký ức chẳng mấy tốt đẹp k
 
 Cách Lâm Lạc Trạch đứng phía sau cũng buồn bực lén gật đầu.
 
-Anh đến cả quyền hạn phi thuyền cũng nhường ra ngoài, lộ rõ bộ dạng buông xuôi mặc kệ, hoàn toàn khác hẳn dáng vẻ hận không thể mau chóng thoát khỏi bên cạnh Ngài Kiểm sát trưởng trước đây.
+Cậu đến cả quyền hạn phi thuyền cũng nhường ra ngoài, lộ rõ bộ dạng buông xuôi mặc kệ, hoàn toàn khác hẳn dáng vẻ hận không thể mau chóng thoát khỏi bên cạnh Ngài Kiểm sát trưởng trước đây.
 
 Cứ như đang giận dỗi vậy.
 
@@ -92,19 +92,19 @@ Phi Lâm đang túc trực ngay ngoài cửa phòng Tu Ân, liếc qua ô cửa 
 
 Kể từ khi tỉnh lại, Phương Bạch Tuần vẫn luôn bứt rứt không yên.
 
-Anh và Tu Ân từng chung sống rất lâu.
+Cậu và Tu Ân từng chung sống rất lâu.
 
-Đã từng giả vờ qua loa với nhau, cũng từng bất đồng gay gắt, nhưng chưa bao giờ giống như lúc này — Tu Ân biết rõ chân tướng của anh, còn anh cũng nhìn thấu toàn bộ con người Tu Ân.
+Đã từng giả vờ qua loa với nhau, cũng từng bất đồng gay gắt, nhưng chưa bao giờ giống như lúc này — Tu Ân biết rõ chân tướng của cậu, còn cậu cũng nhìn thấu toàn bộ con người Tu Ân.
 
 Quá quen thuộc đối phương, lại nhìn thấu quá rõ ràng, ấy vậy mà trước sau vẫn chưa từng có cuộc trò chuyện thực sự nào về chuyện này, tựa như hai kẻ bị ép đứng trần trụi đối diện nhau, chỉ còn lại sự lúng túng chẳng biết phải làm sao.
 
-Phương Bạch Tuần vô thức miết đầu ngón tay, dứt khoát bấm mở tệp đính kèm Phi Lâm gửi tới; vừa nhìn thấy Tu Ân trong khung hình với trạng thái tệ hại tới mức chạm nhẹ là vỡ tan tành, anh bất giác nhíu chặt mày.
+Phương Bạch Tuần vô thức miết đầu ngón tay, dứt khoát bấm mở tệp đính kèm Phi Lâm gửi tới; vừa nhìn thấy Tu Ân trong khung hình với trạng thái tệ hại tới mức chạm nhẹ là vỡ tan tành, cậu bất giác nhíu chặt mày.
 
 Tu Ân ủ rũ cụp đầu, bẩn thỉu lem luốc.
 
-Anh nghe thấy Tu Ân nghẹn ngào lên tiếng.
+Cậu nghe thấy Tu Ân nghẹn ngào lên tiếng.
 
-Nghe hắn kể về lần đầu quen biết mà chính anh nhớ ra; qua đôi mắt tràn ngập hơi nước của Tu Ân, trong chớp mắt, anh tựa hồ bước theo từng chặng tâm tư của hắn.
+Nghe hắn kể về lần đầu quen biết mà chính cậu nhớ ra; qua đôi mắt tràn ngập hơi nước của Tu Ân, trong chớp mắt, cậu tựa hồ bước theo từng chặng tâm tư của hắn.
 
 Trơ mắt nhìn Tu Ân tự mổ xẻ bản thân một cách tàn nhẫn, đáy lòng Phương Bạch Tuần dâng lên nỗi chua xót chẳng rõ tên, càng thêm bứt rứt.
 
@@ -120,9 +120,9 @@ Hắn thoạt nhìn như đang khóc lóc kể lể, kỳ thực vẫn chẳng c
 
 Thế nhưng Tu Ân cho dù có lý lẽ yếu thế mà vẫn hăng hái đòi công đạo, Phương Bạch Tuần cũng khó lòng nảy sinh phản cảm; nỗi bứt rứt âm ỉ trong lòng lại vơi đi ít nhiều.
 
-Lúc này Phương Bạch Tuần chỉ cảm thấy lại là tự mình chọc người ta khóc, mà dáng vẻ Tu Ân khi khóc lại mang đến cảm giác xù lông mềm mại, khiến lòng bàn tay anh ngứa ngáy.
+Lúc này Phương Bạch Tuần chỉ cảm thấy lại là tự mình chọc người ta khóc, mà dáng vẻ Tu Ân khi khóc lại mang đến cảm giác xù lông mềm mại, khiến lòng bàn tay cậu ngứa ngáy.
 
-Cuối cùng, anh nghe thấy Tu Ân trầm giọng oán trách: “Tôi chỉ muốn cậu bận tâm đến tôi thêm một chút, đừng đến lúc rời đi cũng chẳng mang theo chút gánh nặng nào.”
+Cuối cùng, cậu nghe thấy Tu Ân trầm giọng oán trách: “Tôi chỉ muốn cậu bận tâm đến tôi thêm một chút, đừng đến lúc rời đi cũng chẳng mang theo chút gánh nặng nào.”
 
 Ngay sau đó, màn hình tối sầm lại.
 
@@ -166,7 +166,7 @@ Phương Bạch Tuần nhịn hết nổi, sai bảo Cách Lâm Lạc Trạch: �
 
 Thế mà chờ một mạch tròn một tuần lễ, thời gian vượt xa dự tính tâm lý của Phương Bạch Tuần.
 
-Đến cuối cùng, tần suất anh chủ động liên lạc với Phi Lâm tăng lên rõ rệt; hôm nay lại như thường lệ gọi Phi Lâm tới: “Còn bản kiểm tra không khí nữa, chính là bản sao lưu lúc đoàn người Quân đoàn 6 lên mẫu hạm ấy, tài liệu đó cậu vẫn chưa gửi cho tôi.”
+Đến cuối cùng, tần suất cậu chủ động liên lạc với Phi Lâm tăng lên rõ rệt; hôm nay lại như thường lệ gọi Phi Lâm tới: “Còn bản kiểm tra không khí nữa, chính là bản sao lưu lúc đoàn người Quân đoàn 6 lên mẫu hạm ấy, tài liệu đó cậu vẫn chưa gửi cho tôi.”
 
 Phi Lâm từ chỗ ngạc nhiên ban đầu nay đã hóa tê dại: “Các hạ cứ tổng hợp một lượt gửi cho tôi là được, không cần đích thân giám sát từng bản một đâu ạ; tôi đang ở chỗ Ngài Kiểm sát trưởng, xin đợi một lát tôi gửi ngay cho ngài.”
 

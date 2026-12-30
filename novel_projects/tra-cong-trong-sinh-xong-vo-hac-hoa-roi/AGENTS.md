@@ -28,21 +28,23 @@ Phát hiện ra Tu Ân vốn bị mình tệ bạc thê thảm ở kiếp trư�
 ## 3. Nhân vật & Ngôi kể thứ 3 (Narration Pronouns)
 | Tên tiếng Trung | Tên chuẩn Việt | Vai trò | Ngôi kể thứ 3 |
 |---|---|---|---|
-| 方白巡 | **Phương Bạch Tuần** | **Công** — Hậu duệ thân vương tinh cầu Ai Tư Lam Nhân, 27 tuổi trọng sinh về năm 20 tuổi (năm 8230 lịch Đế quốc). Điềm tĩnh, khéo léo, miệng hơi cà khịa nhưng cực kỳ tỉnh táo. | **anh** |
-| 修恩 | **Tu Ân** | **Thụ** — Trưởng quan kiểm sát trưởng biên cảnh / Chấp chính quan trẻ tuổi nhất Đế quốc, Alpha tóc vàng mắt xám xanh. Ngoài lạnh lùng tàn nhẫn, trong điên cuồng cố chấp và si tình. | **hắn** |
+| 方白巡 | **Phương Bạch Tuần** | **Công** — Hậu duệ thân vương tinh cầu Ai Tư Lam Nhân, 27 tuổi trọng sinh về năm 20 tuổi (năm 8230 lịch Đế quốc). Điềm tĩnh, khéo léo, miệng hơi cà khịa nhưng cực kỳ tỉnh táo. | **cậu** |
+| 修恩 | **Tu Ân** | **Thụ** — Trưởng quan kiểm sát trưởng biên cảnh / Chấp chính quan trẻ tuổi nhất Đế quốc, Alpha tóc vàng mắt xám xanh, 21 tuổi trọng sinh (lớn hơn Phương Bạch Tuần 1 tuổi — **niên hạ nhẹ / gần như đồng niên** tính theo công, xác nhận tại `ch_054`). Ngoài lạnh lùng tàn nhẫn, trong điên cuồng cố chấp và si tình. | **hắn** |
 | 格林洛泽 | **Cách Lâm Lạc Trạch** | Thuộc hạ cũ thuộc Sư đoàn 3 Ai Tư Lam Nhân, thủ lĩnh nhóm người sống sót. | ông ta / hắn |
 | 科萨里里 | **Khoa Tát Lý Lý** | Cựu Trưởng vệ binh Quân đoàn Hoàng gia thứ nhất, thuộc hạ trung thành Ai Tư Lam Nhân. | hắn |
 | 夏汾 | **Hạ Phần** | Con trai thứ ba của Kiểm sát trưởng Nội các, trẻ tuổi nhất, tính bộc trực. | cậu ta |
 | 副官 | **Phó quan** | Phụ tá bên cạnh Tu Ân trên chiến hạm. | anh ta |
 
 ## 4. Ma trận Xưng hô Đối thoại (Đơn Tôn - Đơn Nghĩa — Mục 6)
-- **Giai đoạn 1 (`ch_001` trở đi — mới trọng sinh, bị giam giữ trên chiến hạm, chưa lộ rõ song trọng sinh):**
-  - **Phương Bạch Tuần → Tu Ân:** tự xưng **`tôi`**, gọi **`trưởng quan Tu Ân`** / **`cậu`** (riêng khi cố tình trêu chọc/theo thói quen kiếp trước gọi **`bảo bối`**, **`vợ`**).
-  - **Tu Ân → Phương Bạch Tuần:** tự xưng **`tôi`**, gọi **`cậu`** (lạnh lùng, công vụ hoặc đe dọa).
+- **Giai đoạn 1 (`ch_001` – `ch_078` — trước khi lộ ký ức song trọng sinh & xác nhận tình cảm):**
+  - **Tu Ân (thụ) → Phương Bạch Tuần (công):** tự xưng **`tôi`**, gọi **`cậu`** (lạnh lùng, công vụ hoặc đe dọa).
+  - **Phương Bạch Tuần (công) → Tu Ân (thụ):** tự xưng **`tôi`**, gọi **`anh`** (hoặc **`trưởng quan Tu Ân`**; riêng khi cố tình trêu chọc/theo thói quen kiếp trước gọi **`bảo bối`**, **`vợ`**).
   - **Thuộc hạ Ai Tư Lam Nhân → Phương Bạch Tuần:** tự xưng **`thuộc hạ`**, gọi **`Tiểu chủ nhân`** / **`ngài`**.
   - **Phó quan → Tu Ân:** tự xưng **`thuộc hạ`** / **`tôi`**, gọi **`đại nhân`**.
   - **Tù nhân thù địch → Phương Bạch Tuần:** tự xưng **`tao`**, gọi **`mày`** (tuân thủ nghiêm Mục 7, không lai tạp `tao - anh/cậu`).
-- **Mốc chuyển xưng hô:** Khi hai người xác nhận rõ song trọng sinh / chuyển sang giai đoạn tình cảm thân mật chính thức, sẽ cập nhật lại trong bảng này và `memory/relationships.json` (không tự ý đổi rải rác giữa chừng).
+- **Giai đoạn 2 (`ch_079` – `ch_103` — sau khi lộ ký ức song trọng sinh ở `ch_078`, theo tuổi: Tu Ân 21 > Phương Bạch Tuần 20):**
+  - **Tu Ân (thụ, 21 tuổi) → Phương Bạch Tuần (công, 20 tuổi):** tự xưng **`anh`**, gọi **`em`**.
+  - **Phương Bạch Tuần (công, 20 tuổi) → Tu Ân (thụ, 21 tuổi):** tự xưng **`em`**, gọi **`anh`**.
 
 ## 5. Thuật ngữ & Danh từ riêng
 - `埃斯蓝茵` → **Ai Tư Lam Nhân** (tinh cầu quê hương của Phương Bạch Tuần, đã bị hủy diệt 10 năm trước).
@@ -62,5 +64,5 @@ Phát hiện ra Tu Ân vốn bị mình tệ bạc thê thảm ở kiếp trư�
 2. **Khoảng cách đoạn:** Mọi đoạn văn ngăn cách bằng đúng 1 dòng trống (`\n\n`).
 3. **Ngoặc kép:** Lời thoại dùng ngoặc kép cong `“...”`, suy nghĩ nội tâm ngắn dùng ngoặc đơn `‘...’` khi cần.
 4. **Chống spam trợ từ cuối câu (Mục 13):** Tuyệt đối lược bỏ các đuôi thừa như *“...mà thôi.”*, *“...rồi.”*, *“...thôi.”*, *“...mất rồi.”*, *“...mất.”* trong câu trần thuật tự sự.
-5. **Đồng bộ ngôi kể & xưng hô:** Phương Bạch Tuần = `anh`, Tu Ân = `hắn`; không nhảy đại từ tự xưng trong cùng một giai đoạn.
+5. **Đồng bộ ngôi kể & xưng hô:** Phương Bạch Tuần = `cậu`, Tu Ân = `hắn`; không nhảy đại từ tự xưng trong cùng một giai đoạn.
 6. **Xóa nhãn biên tập rác:** Các hậu tố tiêu đề raw như `【已修】` được lược bỏ tự nhiên khi dịch tiêu đề chương (ví dụ: `Chương 1: Quay về bảy năm trước`).

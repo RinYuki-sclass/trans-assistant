@@ -32,7 +32,7 @@ Nơi cuối đám đông là Tu Ân và Phương Bạch Tuần cùng nhau lộ d
 
 Tu Ân dùng sự phớt lờ để bày tỏ thái độ kiên quyết của mình.
 
-Anh đã thay đổi dung mạo, hiện tại chỉ là một gương mặt bình thường hết mức, ném vào giữa đám đông liếc mắt một cái có thể đếm ra cả chục nét tương đồng.
+Cậu đã thay đổi dung mạo, hiện tại chỉ là một gương mặt bình thường hết mức, ném vào giữa đám đông liếc mắt một cái có thể đếm ra cả chục nét tương đồng.
 
 Chỉ riêng đặc ân được đi cạnh Tu Ân với dáng vẻ không kiêu ngạo cũng chẳng tự ti kia đã đủ phô bày sự khác thường.
 
@@ -46,19 +46,19 @@ Trái lại hắn thuận nước đẩy thuyền thừa nhận, rồi giữ gư
 
 Phương Bạch Tuần: “…?”
 
-Anh xác nhận lại lần nữa: “Cậu vừa nói gì cơ?”
+Cậu xác nhận lại lần nữa: “Anh vừa nói gì cơ?”
 
 Tu Ân đáp: “Cậu định quỵt nợ à?”
 
 Chuyện này chẳng liên quan gì tới việc quỵt nợ hay không. Phương Bạch Tuần kéo thẳng Tu Ân ngồi xổm xuống kiểm tra tuyến thể của hắn; lúc đầu ngón tay chạm vào dấu răng trên cổ Tu Ân liền khéo léo lướt qua làn da mỏng manh nơi tuyến thể.
 
-Khoảng cách gần tới mức anh có thể cảm nhận làn da Tu Ân khẽ run rẩy trong thoáng chốc.
+Khoảng cách gần tới mức cậu có thể cảm nhận làn da Tu Ân khẽ run rẩy trong thoáng chốc.
 
-Sau khi thăm dò phóng thích ra một tia tin tức tố, anh kinh ngạc phát hiện tin tức tố của Tu Ân quả thực không ổn định, mà bản thân anh cũng thực sự có thể hòa quyện hài hòa với hắn.
+Sau khi thăm dò phóng thích ra một tia tin tức tố, cậu kinh ngạc phát hiện tin tức tố của Tu Ân quả thực không ổn định, mà bản thân cậu cũng thực sự có thể hòa quyện hài hòa với hắn.
 
-“Tại sao?” Anh khó hiểu; chưa từng trải qua quá trình mài giũa lâu dài, bản thân anh chẳng có lý do gì bỗng dưng không còn bài xích với Tu Ân nữa.
+“Tại sao?” Cậu khó hiểu; chưa từng trải qua quá trình mài giũa lâu dài, bản thân cậu chẳng có lý do gì bỗng dưng không còn bài xích với Tu Ân nữa.
 
-“Đã kiểm tra sức khỏe chưa, bác sĩ của cậu nói sao?” Phương Bạch Tuần hỏi.
+“Đã kiểm tra sức khỏe chưa, bác sĩ của anh nói sao?” Phương Bạch Tuần hỏi.
 
 Tu Ân thản nhiên mặc cho Phương Bạch Tuần chăm chú nhìn mình; lúc đối phương suy tư, đầu ngón tay vô thức mân mê qua vết răng khiến hắn tê ngứa râm ran.
 
@@ -70,7 +70,7 @@ Tu Ân chủ động vén phần đuôi tóc do chính Phương Bạch Tuần t�
 
 “Ngài Kiểm sát trưởng biên cảnh mà chỉ có ngần này cảnh giác thôi sao?” Phương Bạch Tuần nhíu mày kéo Tu Ân đứng dậy, gần như theo bản năng bóp cằm Tu Ân kiểm tra sắc mặt hắn.
 
-Nhận thấy đồng tử bình thường, nhịp thở ổn định, cuối cùng anh thậm chí còn dùng chút lực ở hổ khẩu ấn giữ quai hàm Tu Ân để kiểm tra khoang miệng…
+Nhận thấy đồng tử bình thường, nhịp thở ổn định, cuối cùng cậu thậm chí còn dùng chút lực ở hổ khẩu ấn giữ quai hàm Tu Ân để kiểm tra khoang miệng…
 
 Không hề có bất kỳ dấu hiệu khác thường nào.
 
@@ -82,7 +82,7 @@ Chỉ là vết thương sau gáy cứ nối tiếp nhau không dứt.
 
 “Đừng phân tâm.” Tu Ân không ngoảnh đầu lại, trầm giọng nhắc nhở Phương Bạch Tuần.
 
-“Tại tôi thật sự nghĩ mãi chẳng thông; dù có đóng giả làm trợ lý riêng của cậu cũng không nên cùng cậu xuất hiện ở nơi thế này.”
+“Tại tôi thật sự nghĩ mãi chẳng thông; dù có đóng giả làm trợ lý riêng của anh cũng không nên cùng anh xuất hiện ở nơi thế này.”
 
 Phía trước chính là tinh hạm hoàng gia sắp cập bến. Mà theo nhận thức của Phương Bạch Tuần, Tu Ân và Ca Lạc Tư vốn dĩ phải có chút dây dưa chứ nhỉ?
 
@@ -90,7 +90,7 @@ Vào thời khắc vạn người chú mục này, vốn cũng là sân khấu r
 
 Tu Ân chẳng bận tâm, thái độ không tỏ rõ đúng sai: “Cậu từng để ý tới trường hợp bao giờ sao?”
 
-Chỉ cần nắm chắc phần thắng, Phương Bạch Tuần thậm chí còn dám làm ra chuyện khuấy đảo nơi này để tẩu thoát. Tiếc rằng anh chẳng có cơ hội, đành ngoan ngoãn theo sau lưng hắn.
+Chỉ cần nắm chắc phần thắng, Phương Bạch Tuần thậm chí còn dám làm ra chuyện khuấy đảo nơi này để tẩu thoát. Tiếc rằng cậu chẳng có cơ hội, đành ngoan ngoãn theo sau lưng hắn.
 
 Quy trình tiếp đón hoàng tử đối với người trong cuộc chẳng lấy gì làm thú vị.
 
@@ -100,7 +100,7 @@ Sau một hồi chờ đợi dằng dặc, tinh hạm hoàng gia cuối cùng c�
 
 So với nét cứng nhắc trang nghiêm của biên cảnh, nơi này mang thêm vài phần hoa lệ chỉ có thể ngước nhìn.
 
-Anh âm thầm nhướng mày, xem ra Ca Lạc Tư thậm chí còn chẳng có ý định ra gặp dân chúng của mình.
+Cậu âm thầm nhướng mày, xem ra Ca Lạc Tư thậm chí còn chẳng có ý định ra gặp dân chúng của mình.
 
 Cùng lúc đó, bên trong tinh hạm hoàng gia.
 
@@ -136,7 +136,7 @@ Lúc này Phi Lâm vừa nhận được tin báo: “Thưa trưởng quan, ý c
 
 Phương Bạch Tuần nghe vậy liền thở phào nhẹ nhõm, tán thành sự biết điều của Ca Lạc Tư.
 
-Như vậy, bản thân anh rốt cuộc không cần phải theo Tu Ân đứng ra trước đài cao nữa.
+Như vậy, bản thân cậu rốt cuộc không cần phải theo Tu Ân đứng ra trước đài cao nữa.
 
 Nào ngờ Tu Ân chẳng buồn suy nghĩ, không vui liếc nhìn tinh hạm hoàng gia: “Chuyển lời tới Hoàng tử điện hạ, dân chúng đã chờ đợi hồi lâu, ngài ấy đến muộn.”
 
@@ -160,7 +160,7 @@ Anh ta cùng mấy vị quan chức khác vừa nghe thấy câu nói gây chấ
 
 Quả nhiên trước đây chỉ là thú vui tình thú đúng không.
 
-Phương Bạch Tuần nhận ra mình lỡ miệng, nhưng chẳng có gì đáng phải sửa lại, anh liếc nhìn bao quát xung quanh cho Tu Ân yên tâm: “Tôi còn có thuộc hạ của cậu canh chừng mà, cứ yên tâm đi đi.”
+Phương Bạch Tuần nhận ra mình lỡ miệng, nhưng chẳng có gì đáng phải sửa lại, cậu liếc nhìn bao quát xung quanh cho Tu Ân yên tâm: “Tôi còn có thuộc hạ của anh canh chừng mà, cứ yên tâm đi đi.”
 
 Ca Lạc Tư đã bị thuyết phục, bất đắc dĩ phải lộ diện trước để gặp gỡ dân chúng biên cảnh đang phất cờ hò reo.
 
@@ -168,13 +168,13 @@ Ca Lạc Tư đã bị thuyết phục, bất đắc dĩ phải lộ diện trư
 
 Trước khi đi, hắn nhìn sâu vào Phương Bạch Tuần một cái, rốt cuộc vẫn một mình bước ra ngoài.
 
-“Trưởng quan có thể cười một chút,” anh cười tủm tỉm dặn với theo sau lưng Tu Ân, “lên hình sẽ đẹp hơn đấy.”
+“Trưởng quan có thể cười một chút,” cậu cười tủm tỉm dặn với theo sau lưng Tu Ân, “lên hình sẽ đẹp hơn đấy.”
 
-Đợi đến khi bóng lưng Tu Ân hoàn toàn khuất khỏi tầm mắt, nụ cười của Phương Bạch Tuần liền tắt ngấm, anh khẽ thở hắt ra một hơi.
+Đợi đến khi bóng lưng Tu Ân hoàn toàn khuất khỏi tầm mắt, nụ cười của Phương Bạch Tuần liền tắt ngấm, cậu khẽ thở hắt ra một hơi.
 
 Ánh mắt u ám quét qua mấy người đang công khai lẫn ngấm ngầm theo dõi mình.
 
-Vốn dĩ anh đã bỏ ý định gây chuyện trong hôm nay vì xác suất thành công quá nhỏ.
+Vốn dĩ cậu đã bỏ ý định gây chuyện trong hôm nay vì xác suất thành công quá nhỏ.
 
 Nhưng Ca Lạc Tư thế mà lại cho tinh hạm hoàng gia ghép nối trực tiếp với chiến hạm của Tu Ân…
 
@@ -182,13 +182,13 @@ Cơ hội tuyệt vời để rời đi ngay dưới mí mắt Tu Ân.
 
 Phương Bạch Tuần ngứa ngáy tay chân muốn thử.
 
-Anh vừa hơi nhúc nhích, mấy tên quan chức liền ngồi thẳng tắp nghiêm trang.
+Cậu vừa hơi nhúc nhích, mấy tên quan chức liền ngồi thẳng tắp nghiêm trang.
 
 Kẻ đang nằm giữa tâm điểm cảnh giác lại làm như không hề hay biết.
 
-Anh chỉ đột nhiên ngẩng đầu, nhìn trúng một người trong số đó: “Trưởng quan Tu Ân chẳng phải từng dặn dò phải đáp ứng vô điều kiện mọi yêu cầu của tôi sao?”
+Cậu chỉ đột nhiên ngẩng đầu, nhìn trúng một người trong số đó: “Trưởng quan Tu Ân chẳng phải từng dặn dò phải đáp ứng vô điều kiện mọi yêu cầu của tôi sao?”
 
-Anh thế mà lại ngang nhiên đưa ra yêu cầu.
+Cậu thế mà lại ngang nhiên đưa ra yêu cầu.
 
 “Tại sao tiếp đãi tôi mà lại không có đồ ăn? Tôi muốn bánh ngọt, trái cây và trà.”
 
@@ -222,26 +222,26 @@ Lúc này Phương Bạch Tuần đang căng thẳng thò một chân bước ra
 
 Chỉ cần vượt qua cánh cửa này, bản thân sẽ sang tới địa bàn của hoàng tử, canh phòng tạm thời lỏng lẻo, lúc nào cũng có thể tìm cơ hội chuồn đi.
 
-Anh tạm thời che chắn tín hiệu của cửa khoang, vừa bước qua vừa dùng một tay khống chế bộ điều khiển bên ngoài, thỉnh thoảng phải bẻ khóa mật mã mới duy trì tắt được hệ thống cảm ứng của bộ điều khiển.
+Cậu tạm thời che chắn tín hiệu của cửa khoang, vừa bước qua vừa dùng một tay khống chế bộ điều khiển bên ngoài, thỉnh thoảng phải bẻ khóa mật mã mới duy trì tắt được hệ thống cảm ứng của bộ điều khiển.
 
 Để tránh phát ra cảnh báo có người lạ xâm nhập.
 
-Chỉ còn bước cuối cùng là xóa sạch dấu vết đóng mở của cửa khoang, anh liền có thể hoàn toàn biến mất bên trong tinh hạm hoàng gia của Ca Lạc Tư.
+Chỉ còn bước cuối cùng là xóa sạch dấu vết đóng mở của cửa khoang, cậu liền có thể hoàn toàn biến mất bên trong tinh hạm hoàng gia của Ca Lạc Tư.
 
 “Cộp, cộp, cộp…”
 
 Tiếng ủng da quân dụng nện lên mặt sàn bước tới vững vàng, thong thả dừng lại cách Phương Bạch Tuần không xa.
 
-Anh chỉ nhìn thấy một đôi chân dài thẳng tắp đầy uy lực cùng vạt áo lễ phục quân trang đung đưa theo từng bước chân.
+Cậu chỉ nhìn thấy một đôi chân dài thẳng tắp đầy uy lực cùng vạt áo lễ phục quân trang đung đưa theo từng bước chân.
 
 Tu Ân đứng yên ở vị trí không gần cũng chẳng xa, đôi găng tay đen đồng bộ với lễ phục đan chéo trước người, nhìn xuống đánh giá Phương Bạch Tuần từ trên xuống dưới.
 
-Cuối cùng ánh mắt hắn dừng trên chân anh vừa bước ra, bỗng nhiên nhắm mắt cười khẽ một tiếng: “Mấy ngày nay chúng ta sống vui vẻ quá nhỉ?”
+Cuối cùng ánh mắt hắn dừng trên chân cậu vừa bước ra, bỗng nhiên nhắm mắt cười khẽ một tiếng: “Mấy ngày nay chúng ta sống vui vẻ quá nhỉ?”
 
 Lúc ánh mắt quay trở lại trên người Phương Bạch Tuần, bên trong chỉ còn lại vẻ âm u lạnh lẽo; sắc mặt tốt đẹp có thể xem như ôn hòa ngoan ngoãn suốt mấy ngày qua đã tiêu tan sạch sẽ.
 
 Phương Bạch Tuần tê rần da đầu, lặng lẽ rụt chân về.
 
-Ngay trước mặt Tu Ân, anh đóng cửa khoang lại, bình tĩnh tiêu hủy bằng chứng mình từng xuất hiện; dữ liệu trên bộ điều khiển được khôi phục về nguyên trạng trước khi anh tới, tiện tay lau sạch cả dấu vân tay của mình.
+Ngay trước mặt Tu Ân, cậu đóng cửa khoang lại, bình tĩnh tiêu hủy bằng chứng mình từng xuất hiện; dữ liệu trên bộ điều khiển được khôi phục về nguyên trạng trước khi cậu tới, tiện tay lau sạch cả dấu vân tay của mình.
 
-Anh mỉm cười với Tu Ân, chủ động nắm lấy tay hắn: “May mà bảo bối qua đây kịp, hình như tôi bị lạc đường, nãy giờ vẫn luôn tìm cậu.”
+Cậu mỉm cười với Tu Ân, chủ động nắm lấy tay hắn: “May mà bảo bối qua đây kịp, hình như tôi bị lạc đường, nãy giờ vẫn luôn tìm anh.”

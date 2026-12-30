@@ -16,7 +16,7 @@ Thế nhưng tất cả đều đồng loạt lắc đầu, nói rằng ngay c�
 
 Bầu không khí quá đỗi căng thẳng, đám đông gần như chắc chắn sẽ sụp đổ trước tiên.
 
-Phương Bạch Tuần lạnh nhạt nhìn đám đông bị cảnh sát tuần tra giải tán, lần lượt bị đuổi về nhà, còn quán ca múa nhạc phía sau lưng anh — nơi Hàng Trác từng thề thốt chắc nịch sẽ tuyệt đối không bị khám xét — sớm đã bị cưỡng chế đóng cửa ngay từ đầu.
+Phương Bạch Tuần lạnh nhạt nhìn đám đông bị cảnh sát tuần tra giải tán, lần lượt bị đuổi về nhà, còn quán ca múa nhạc phía sau lưng cậu — nơi Hàng Trác từng thề thốt chắc nịch sẽ tuyệt đối không bị khám xét — sớm đã bị cưỡng chế đóng cửa ngay từ đầu.
 
 Khu thành thị hỗn loạn mang một vẻ yên tĩnh đến hoang đường.
 
@@ -24,7 +24,7 @@ Thứ đó không hề mang lại trật tự, trái lại giống như tử th�
 
 Đây không phải phong cách của Tu Ân.
 
-Anh khoanh tay tựa ngoài cửa, ven đường còn có những kẻ say rượu nằm ngổn ngang cùng mấy người bị lôi xềnh xệch ra khỏi đoàn ca múa mà vẫn chưa tỉnh táo, đám người này đang bị cảnh sát tuần tra gom lại, xem chừng là định giam giữ tập trung.
+Cậu khoanh tay tựa ngoài cửa, ven đường còn có những kẻ say rượu nằm ngổn ngang cùng mấy người bị lôi xềnh xệch ra khỏi đoàn ca múa mà vẫn chưa tỉnh táo, đám người này đang bị cảnh sát tuần tra gom lại, xem chừng là định giam giữ tập trung.
 
 “Oa...”
 
@@ -34,15 +34,15 @@ Tiếng khóc vang lên từ góc phố.
 
 Phương Bạch Tuần thuận theo tiếng khóc tùy ý liếc qua một cái, thấy một bé gái đứng trơ trọi một mình, tầm năm sáu tuổi, ăn mặc giản dị nhưng sạch sẽ gọn gàng.
 
-Ánh mắt anh lướt qua mũi giày và đôi tay sạch sẽ của cô bé, đáy mắt thoáng lóe lên một tia sáng, rồi phớt lờ tiếng khóc ấy, tiếp tục ngẩng đầu nhìn những lớp kết giới đang dần dựng lên cùng hạm đội tuần tra trên bầu trời.
+Ánh mắt cậu lướt qua mũi giày và đôi tay sạch sẽ của cô bé, đáy mắt thoáng lóe lên một tia sáng, rồi phớt lờ tiếng khóc ấy, tiếp tục ngẩng đầu nhìn những lớp kết giới đang dần dựng lên cùng hạm đội tuần tra trên bầu trời.
 
 Mức độ giới nghiêm sánh ngang tình trạng sẵn sàng chiến đấu.
 
 “Hu hu...! Mẹ ơi! Con muốn mẹ cơ, hu hu...”
 
-Dòng suy nghĩ của Phương Bạch Tuần khựng lại, anh nhìn thêm lần nữa, lần này thấy chiếc kẹp tóc hình vương miện trên đỉnh đầu cô bé, trông rất quen mắt.
+Dòng suy nghĩ của Phương Bạch Tuần khựng lại, cậu nhìn thêm lần nữa, lần này thấy chiếc kẹp tóc hình vương miện trên đỉnh đầu cô bé, trông rất quen mắt.
 
-Nghĩ hồi lâu anh mới nhớ ra, hình như đây là cô bé mà lúc mới trốn thoát, khi nhà ga hàng không bị phong tỏa anh suýt chút nữa đụng phải.
+Nghĩ hồi lâu cậu mới nhớ ra, hình như đây là cô bé mà lúc mới trốn thoát, khi nhà ga hàng không bị phong tỏa cậu suýt chút nữa đụng phải.
 
 Không đăng ký xin ra ngoài thành công sao?
 
@@ -68,7 +68,7 @@ Người thanh niên dường như lúc này mới trông thấy cảnh sát tu�
 
 Cô bé dụi mắt, được bế lên cũng không giãy giụa, giọng mềm mại non nớt hỏi.
 
-Phương Bạch Tuần thầm thở dài, đối diện với trẻ con vẫn giữ vẻ ôn hòa bao dung, anh chỉ vào sợi dây chuyền trên cổ cô bé: “Trên này có khắc ‘Tặng tiểu Lỵ Á’, không phải em thì là của ai?”
+Phương Bạch Tuần thầm thở dài, đối diện với trẻ con vẫn giữ vẻ ôn hòa bao dung, cậu chỉ vào sợi dây chuyền trên cổ cô bé: “Trên này có khắc ‘Tặng tiểu Lỵ Á’, không phải em thì là của ai?”
 
 “Là mẹ tặng cho em đấy!” Lỵ Á vui vẻ hẳn lên.
 
@@ -76,17 +76,17 @@ Phương Bạch Tuần bế cô bé đi vòng qua khu phố có cảnh sát tu�
 
 Cô bé cùng lắm chỉ khóc thêm năm phút nữa là người phụ nữ kia đã có thể lần theo định vị tìm tới. Cảnh sát tuần tra cũng chưa chắc sẽ bắt người đi.
 
-Anh đúng là vẽ chuyện.
+Cậu đúng là vẽ chuyện.
 
-Nhưng bước chân vẫn đợi đến khi hoàn toàn rời khỏi phạm vi tuần tra mới dừng lại, anh đặt Lỵ Á xuống đất rồi dặn dò: “Mẹ em rất nhanh sẽ tìm tới, nếu gặp lại cảnh sát tuần tra thì cứ trốn đi, hoặc nói cho họ biết tên mẹ em.”
+Nhưng bước chân vẫn đợi đến khi hoàn toàn rời khỏi phạm vi tuần tra mới dừng lại, cậu đặt Lỵ Á xuống đất rồi dặn dò: “Mẹ em rất nhanh sẽ tìm tới, nếu gặp lại cảnh sát tuần tra thì cứ trốn đi, hoặc nói cho họ biết tên mẹ em.”
 
 “Đứng ở đây đợi mẹ nhé.”
 
-Nói xong anh xoay người bước đi.
+Nói xong cậu xoay người bước đi.
 
 Nhưng vạt áo lại bị một lực kéo nhè nhẹ giữ lại.
 
-Anh cau mày ngẩng đầu nhìn bầu trời, hạm đội đang dàn đội hình.
+Cậu cau mày ngẩng đầu nhìn bầu trời, hạm đội đang dàn đội hình.
 
 “Em sợ.” Lỵ Á rụt rè nắm chặt vạt áo Phương Bạch Tuần, khuôn mặt bầu bĩnh, trên hàng mi vẫn còn đọng nước mắt, chẳng còn mấy sức lực.
 
@@ -100,11 +100,11 @@ Thật sự ung dung tự tại, vừa không có vẻ căng thẳng hoang vu n�
 
 “Anh làm ảo thuật cho em xem nhé.” Phương Bạch Tuần ngồi xổm xuống.
 
-Anh tiện tay rút chiếc khăn tay thò ra một góc của Lỵ Á, đầu ngón tay khéo léo lật xoay vài vòng, mảnh vải kẻ hoa xanh lam trong tay anh bỗng có chiều sâu sống động, lượn qua những ngón tay thon dài, rồi nắm gọn trong lòng bàn tay ra hiệu cho Lỵ Á,
+Cậu tiện tay rút chiếc khăn tay thò ra một góc của Lỵ Á, đầu ngón tay khéo léo lật xoay vài vòng, mảnh vải kẻ hoa xanh lam trong tay cậu bỗng có chiều sâu sống động, lượn qua những ngón tay thon dài, rồi nắm gọn trong lòng bàn tay ra hiệu cho Lỵ Á,
 
 “Thổi một hơi nào,” Phương Bạch Tuần cong khóe môi, “nếu nói thêm một câu ‘bé hay khóc muốn ăn kẹo’ thì càng tốt hơn nữa.”
 
-Lỵ Á nhìn anh, ngập ngừng thổi một hơi, rồi cất giọng trong trẻo lặp lại: “Vậy Lỵ Á không khóc có được ăn kẹo không ạ?”
+Lỵ Á nhìn cậu, ngập ngừng thổi một hơi, rồi cất giọng trong trẻo lặp lại: “Vậy Lỵ Á không khóc có được ăn kẹo không ạ?”
 
 “Oa! Có chứ!”
 
@@ -122,15 +122,15 @@ Dù rất thích nhưng cô bé vẫn chần chừ chưa dám cầm lấy, đang
 
 “Còn kẹo... trước khi em ăn hết hai viên kẹo này, mẹ sẽ xuất hiện.”
 
-Phương Bạch Tuần bật cười chân thành, ánh mắt bất giác trở nên dịu dàng, êm ả, anh chớp mắt trao kẹo và chú gấu nhỏ cho Lỵ Á.
+Phương Bạch Tuần bật cười chân thành, ánh mắt bất giác trở nên dịu dàng, êm ả, cậu chớp mắt trao kẹo và chú gấu nhỏ cho Lỵ Á.
 
-Anh ngẩn người đứng dậy, chẳng rõ là nhẹ nhõm hay nặng nề hơn, tâm trạng phức tạp xoa nhẹ đầu Lỵ Á, rồi xoay người rời đi dưới ánh nhìn ngây thơ tin tưởng của cô bé.
+Cậu ngẩn người đứng dậy, chẳng rõ là nhẹ nhõm hay nặng nề hơn, tâm trạng phức tạp xoa nhẹ đầu Lỵ Á, rồi xoay người rời đi dưới ánh nhìn ngây thơ tin tưởng của cô bé.
 
-Anh không chắc sau khi ăn hết kẹo thì người phụ nữ kia có kịp chạy tới hay không, nhưng anh không thể chờ thêm được nữa.
+Cậu không chắc sau khi ăn hết kẹo thì người phụ nữ kia có kịp chạy tới hay không, nhưng cậu không thể chờ thêm được nữa.
 
 Ở môi trường xa lạ, tốt nhất là cố gắng không tạo ra giao điểm lần thứ hai với người qua đường.
 
-Anh cũng không hề hay biết Lỵ Á đang chậm rãi liếm từng chút kẹo một cách cẩn thận, kéo dài thời gian kẹo tan.
+Cậu cũng không hề hay biết Lỵ Á đang chậm rãi liếm từng chút kẹo một cách cẩn thận, kéo dài thời gian kẹo tan.
 
 ...
 
@@ -162,27 +162,27 @@ Giữa tầng tầng lớp lớp kết giới dựng lên ở phía Đông, tron
 
 Từng bức tường cao dựng đứng giống hệt mái vòm nơi biên cảnh.
 
-Khoảnh khắc anh đóng cửa lại, tia nắng cuối cùng trong sân cũng bị che khuất hoàn toàn.
+Khoảnh khắc cậu đóng cửa lại, tia nắng cuối cùng trong sân cũng bị che khuất hoàn toàn.
 
 Rõ ràng trời còn chưa lặn, vậy mà hơi ấm đã chẳng thể chiếu vào trong.
 
-Anh vươn tay chạm vào những đốm sáng xanh lam lơ lửng trong không khí, phát hiện tinh thần lực trong cơ thể mình vậy mà cũng theo đó được đánh thức, có dấu hiệu bị thúc đẩy hồi phục.
+Cậu vươn tay chạm vào những đốm sáng xanh lam lơ lửng trong không khí, phát hiện tinh thần lực trong cơ thể mình vậy mà cũng theo đó được đánh thức, có dấu hiệu bị thúc đẩy hồi phục.
 
-“Rất tinh khiết.” Anh cau mày nhìn lên bầu trời bỗng nhiên giăng đầy thuốc ổn định tinh khiết.
+“Rất tinh khiết.” Cậu cau mày nhìn lên bầu trời bỗng nhiên giăng đầy thuốc ổn định tinh khiết.
 
-Sau đó anh phủi rơi đốm sáng trong lòng bàn tay.
+Sau đó cậu phủi rơi đốm sáng trong lòng bàn tay.
 
-Sắc mặt anh trở nên ngưng trọng, không rõ Tu Ân định làm gì.
+Sắc mặt cậu trở nên ngưng trọng, không rõ Tu Ân định làm gì.
 
-Tại sao vừa dựng kết giới cách ly tinh thần lực lại vừa rải lượng lớn thuốc ổn định tinh thần lực ra không khí, thứ thuốc ấy tinh khiết đến mức mắt thường cũng nhìn thấy, vung vãi chẳng màng chi phí, lại vô tình giúp anh phục hồi tinh thần lực.
+Tại sao vừa dựng kết giới cách ly tinh thần lực lại vừa rải lượng lớn thuốc ổn định tinh thần lực ra không khí, thứ thuốc ấy tinh khiết đến mức mắt thường cũng nhìn thấy, vung vãi chẳng màng chi phí, lại vô tình giúp cậu phục hồi tinh thần lực.
 
 “Cậu vớ bở rồi.” Hàng Trác cất giọng nhẹ bẫng trêu chọc.
 
 “Thuốc ổn định tinh thần lực đẳng cấp này ngay cả quân khu cũng chưa chắc trữ nhiều đâu, chắc chắn là hàng riêng trên hạm đội của ngài Trưởng quan Kiểm sát.”
 
-Thế nhưng Phương Bạch Tuần lại lắc đầu, né tránh thứ trôi nổi trong không khí như tránh tà, trực giác mách bảo anh tuyệt đối không được chạm vào.
+Thế nhưng Phương Bạch Tuần lại lắc đầu, né tránh thứ trôi nổi trong không khí như tránh tà, trực giác mách bảo cậu tuyệt đối không được chạm vào.
 
-Thậm chí anh còn đòi Hàng Trác một bộ đồ bảo hộ có thể cách ly khí.
+Thậm chí cậu còn đòi Hàng Trác một bộ đồ bảo hộ có thể cách ly khí.
 
 Bên tai vọng tới tiếng bước chân đều tăm tắp của quân đội khi tiến vào con phố cách đó không xa, dội vào màng nhĩ như tiếng sắt thép va đập.
 
@@ -196,9 +196,9 @@ Trên không trung, từng mảng lớn chiến hạm đen tuyền và tuần d�
 
 Chuyên cơ của Tu Ân.
 
-Thuốc ổn định tinh thần lực ngày một dày đặc, thậm chí còn tìm cách xuyên qua bộ đồ bảo hộ của Phương Bạch Tuần, chui thẳng vào từng khe hở trên cơ thể anh.
+Thuốc ổn định tinh thần lực ngày một dày đặc, thậm chí còn tìm cách xuyên qua bộ đồ bảo hộ của Phương Bạch Tuần, chui thẳng vào từng khe hở trên cơ thể cậu.
 
-“Không thể tiếp tục thế này được nữa.” Anh đột nhiên lên tiếng, giọng điệu điềm tĩnh đến lạ.
+“Không thể tiếp tục thế này được nữa.” Cậu đột nhiên lên tiếng, giọng điệu điềm tĩnh đến lạ.
 
 “Ừ, tinh thần lực của cậu suy kiệt quá mức, nhân cơ hội này khôi phục một chút đi, chẳng hiểu sao cậu cứ phải mặc đồ bảo hộ làm gì...”
 
@@ -208,7 +208,7 @@ Phương Bạch Tuần cởi đồ bảo hộ ra thật, nhưng không phải đ
 
 “Cậu điên rồi à?!”
 
-Hàng Trác nhìn anh bằng ánh mắt không thể hiểu nổi: “Còn rút thêm chỗ tinh thần lực vốn chẳng còn bao nhiêu của cậu nữa, cho dù không chết cũng có nguy cơ tổn thương suốt đời đấy.”
+Hàng Trác nhìn cậu bằng ánh mắt không thể hiểu nổi: “Còn rút thêm chỗ tinh thần lực vốn chẳng còn bao nhiêu của cậu nữa, cho dù không chết cũng có nguy cơ tổn thương suốt đời đấy.”
 
 “Vậy tức là có.”
 
@@ -218,9 +218,9 @@ Hàng Trác nhíu chặt hai hàng lông mày: “Rốt cuộc cậu định là
 
 “Tu Ân chưa bao giờ làm việc thừa thãi.”
 
-Anh xoay người lại, giữa thứ ánh sáng đang lụi tàn, xung quanh chỉ có những đốm sáng xanh lam bay lượn, nửa khuôn mặt anh chìm trong ánh phản chiếu từ kính màu chạm khắc và sắc xanh lấp lánh, sống mũi cao thẳng cắt đường nét gương mặt trở nên lạnh lẽo rắn rỏi.
+Cậu xoay người lại, giữa thứ ánh sáng đang lụi tàn, xung quanh chỉ có những đốm sáng xanh lam bay lượn, nửa khuôn mặt cậu chìm trong ánh phản chiếu từ kính màu chạm khắc và sắc xanh lấp lánh, sống mũi cao thẳng cắt đường nét gương mặt trở nên lạnh lẽo rắn rỏi.
 
-Cả người anh nghiêm túc chưa từng thấy: “Trước khi muốn nhận món quà của hắn, phải hỏi rõ điều kiện đi kèm.”
+Cả người cậu nghiêm túc chưa từng thấy: “Trước khi muốn nhận món quà của hắn, phải hỏi rõ điều kiện đi kèm.”
 
 ...
 
@@ -268,7 +268,7 @@ Tâm trạng hắn bỗng trở nên vui vẻ, ánh mắt đầy ẩn ý nhìn v
 
 Có lẽ, Phương Bạch Tuần đã nhịn không nổi mà làm gì đó.
 
-Phương Bạch Tuần chắc chắn không biết trong cơ thể hắn vẫn còn sót lại sợi tơ tinh thần mà anh từng để lại năm xưa, muốn cảm nhận sự tồn tại của anh dễ như trở bàn tay.
+Phương Bạch Tuần chắc chắn không biết trong cơ thể hắn vẫn còn sót lại sợi tơ tinh thần mà cậu từng để lại năm xưa, muốn cảm nhận sự tồn tại của cậu dễ như trở bàn tay.
 
 Người đàn ông cao ráo tuấn mỹ một lần nữa được hộ tống bước vào chuyên cơ.
 

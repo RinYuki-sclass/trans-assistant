@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "JobRadar Local Clipper",
+  "version": "1.0.0",
+  "description": "Gửi nhanh trang JD hiện tại về JobRadar Local (localhost:3000) để Gemini lọc",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["http://localhost:3000/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Lưu JD về JobRadar Local"
+  }
+}

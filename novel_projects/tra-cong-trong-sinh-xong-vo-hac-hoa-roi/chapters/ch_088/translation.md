@@ -158,9 +158,9 @@ Nhưng Phi Lâm quá hiểu hắn.
 
 Anh ta nghe ra được sự cố chấp thấm vào xương tủy khiến người ta rùng mình bên dưới vẻ bề ngoài bình tĩnh kia: “Đây là cách nhanh nhất. Thời gian của tôi rất quý giá, lãng phí vào hoàng thất… chúng không xứng.”
 
-Cùng lúc đó, Phương Bạch Tuần đã nhận được tin báo mừng của Tu Ân: “Gia tộc đã biết rõ đầu đuôi, cho rằng hoàng thất mục nát, thế lực gia tộc tùy tôi điều động để cùng nhau đối phó hoàng thất.”
+Cùng lúc đó, Phương Bạch Tuần đã nhận được tin báo mừng của Tu Ân: “Gia tộc đã biết rõ đầu đuôi, cho rằng hoàng thất mục nát, thế lực gia tộc tùy anh điều động để cùng nhau đối phó hoàng thất.”
 
-Anh không giấu nổi kinh ngạc, ngẫm nghĩ một lát vẫn không yên tâm hỏi lại: “Có chịu thiệt thòi hay bị phạt gì không? Gia chủ không dễ nói chuyện, giữa chừng có xảy ra xung đột gay gắt không thể điều hòa không đấy? Bảo vệ tốt bản thân là trên hết, cùng lắm tôi về báo thù giúp cậu.”
+Cậu không giấu nổi kinh ngạc, ngẫm nghĩ một lát vẫn không yên tâm hỏi lại: “Có chịu thiệt thòi hay bị phạt gì không? Gia chủ không dễ nói chuyện, giữa chừng có xảy ra xung đột gay gắt không thể điều hòa không đấy? Bảo vệ tốt bản thân là trên hết, cùng lắm em về báo thù giúp anh.”
 
 Xung đột gay gắt ư?
 
@@ -172,4 +172,4 @@ Phương Bạch Tuần nhận được một tấm ảnh: con dao găm màu đen
 
 Mối thù lớn nhiều năm rốt cuộc đã được báo!
 
-Phương Bạch Tuần sững người, bật cười nhắn lại: “Thế thì đúng là gay gắt thật, cẩn thận bẩn tay đấy. Tôi cam đoan sau này thật sự không nấu mứt hoa quả nữa.”
+Phương Bạch Tuần sững người, bật cười nhắn lại: “Thế thì đúng là gay gắt thật, cẩn thận bẩn tay đấy. Em cam đoan sau này thật sự không nấu mứt hoa quả nữa.”

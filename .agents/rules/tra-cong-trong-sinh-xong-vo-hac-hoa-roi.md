@@ -8,14 +8,17 @@ alwaysApply: false
 
 - **POV:** **Chủ công** — Tinh tế ABO, song A (Alpha × Alpha), song trọng sinh, cường cường, hỗ sủng, cứu rỗi, 1v1, HE.
 - **Ngôi kể thứ 3 cố định:**
-  - `方白巡` (**Phương Bạch Tuần**, công): **`anh`**
+  - `方白巡` (**Phương Bạch Tuần**, công): **`cậu`**
   - `修恩` (**Tu Ân**, thụ): **`hắn`**
   - `格林洛泽` (**Cách Lâm Lạc Trạch**): ông ta / hắn
   - `科萨里里` (**Khoa Tát Lý Lý**): hắn
   - `夏汾` (**Hạ Phần**): cậu ta
-- **Xưng hô đối thoại (Giai đoạn 1 — mở đầu `ch_001`+):**
-  - Phương Bạch Tuần → Tu Ân: tự xưng **`tôi`**, gọi **`trưởng quan Tu Ân`** / **`cậu`** (khi trêu chọc quen miệng gọi **`bảo bối`**, **`vợ`**).
-  - Tu Ân → Phương Bạch Tuần: tự xưng **`tôi`**, gọi **`cậu`**.
+- **Xưng hô đối thoại (Giai đoạn 1 — `ch_001`–`ch_078`):**
+  - Tu Ân (thụ) → Phương Bạch Tuần (công): tự xưng **`tôi`**, gọi **`cậu`**.
+  - Phương Bạch Tuần (công) → Tu Ân (thụ): tự xưng **`tôi`**, gọi **`anh`** / **`trưởng quan Tu Ân`** (khi trêu chọc quen miệng gọi **`bảo bối`**, **`vợ`**).
+- **Xưng hô đối thoại (Giai đoạn 2 — `ch_079`–`ch_103`, theo tuổi Tu Ân 21 > Phương Bạch Tuần 20):**
+  - Tu Ân (thụ, 21 tuổi) → Phương Bạch Tuần (công, 20 tuổi): tự xưng **`anh`**, gọi **`em`**.
+  - Phương Bạch Tuần (công, 20 tuổi) → Tu Ân (thụ, 21 tuổi): tự xưng **`em`**, gọi **`anh`**.
   - Thuộc hạ Ai Tư Lam Nhân → Phương Bạch Tuần: **`thuộc hạ` – `Tiểu chủ nhân` / `ngài`**.
   - Phó quan → Tu Ân: **`thuộc hạ` / `tôi` – `đại nhân`**.
   - Đối thoại thù địch hiện đại/tinh tế có dùng `tao`: **bắt buộc** ghép cặp `tao - mày`.

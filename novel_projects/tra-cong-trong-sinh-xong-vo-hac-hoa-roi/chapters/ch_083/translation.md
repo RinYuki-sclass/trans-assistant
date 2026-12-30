@@ -1,6 +1,6 @@
 Chương 84: Khó đối phó
 
-Ngắt liên lạc xong, Phương Bạch Tuần quay đầu lại, không biết Hạ Phần đã đứng sau lưng anh từ lúc nào, im lặng một cách hiếm thấy.
+Ngắt liên lạc xong, Phương Bạch Tuần quay đầu lại, không biết Hạ Phần đã đứng sau lưng cậu từ lúc nào, im lặng một cách hiếm thấy.
 
 Ánh mắt cậu ta trong veo đầy vẻ mơ màng: “Tiểu chủ nhân, ngài cười gì thế?”
 
@@ -24,17 +24,17 @@ Phía sau ồn ào náo nhiệt, Phương Bạch Tuần đợi mãi vẫn chưa 
 
 Trạng thái phía đối diện vẫn hiển thị đang nhập tin nhắn……
 
-Anh bất đắc dĩ bật cười, tự tưởng tượng ra dáng vẻ Tu Ân toàn thân tỏa sát khí, mặt mày căng thẳng giằng co nội tâm; nhìn nhiều cũng thấy đáng yêu, nhưng anh thừa biết lọt vào mắt người ngoài e rằng chẳng phải cảnh tượng này.
+Cậu bất đắc dĩ bật cười, tự tưởng tượng ra dáng vẻ Tu Ân toàn thân tỏa sát khí, mặt mày căng thẳng giằng co nội tâm; nhìn nhiều cũng thấy đáng yêu, nhưng cậu thừa biết lọt vào mắt người ngoài e rằng chẳng phải cảnh tượng này.
 
 ——Lạnh lẽo âm trầm nhìn chằm chằm nhà cổ sinh vật học, phái binh lính canh gác phòng thí nghiệm, không nghiên cứu thành công thì đừng hòng thả người, khiến nhà cổ sinh vật học ôm kén bướm run lẩy bẩy, giận mà không dám nói……
 
-Anh cảm thấy sâu sắc rằng đây chính là phong cách của Tu Ân.
+Cậu cảm thấy sâu sắc rằng đây chính là phong cách của Tu Ân.
 
 Hắn xưa nay vốn chẳng giảng đạo lý, ngay cả lúc làm chuyện xấu cũng có thể bày ra bộ dạng đương nhiên như không.
 
-Thế là ngay dưới dòng chữ đang nhập kéo dài mãi của Tu Ân, anh gửi thêm một câu: “Tôi e mấy con bướm bị cậu thúc ép nở ra sẽ mang oán khí với cậu đấy, vì trải nghiệm ngắm cảnh, vẫn là đừng làm khó nhà cổ sinh vật học và đàn bướm nữa, mùa lá rụng ở Chủ tinh cũng đẹp lắm.
+Thế là ngay dưới dòng chữ đang nhập kéo dài mãi của Tu Ân, cậu gửi thêm một câu: “Em e mấy con bướm bị anh thúc ép nở ra sẽ mang oán khí với anh đấy, vì trải nghiệm ngắm cảnh, vẫn là đừng làm khó nhà cổ sinh vật học và đàn bướm nữa, mùa lá rụng ở Chủ tinh cũng đẹp lắm.
 
-Nếu không có gì ngoài ý muốn, tôi có thể quay về trước lễ sinh thần của Quốc vương.”
+Nếu không có gì ngoài ý muốn, em có thể quay về trước lễ sinh thần của Quốc vương.”
 
 Chỉ khoảng một tháng, có thể nói là trở về Chủ tinh trước sau không cách nhau mấy bước với Tu Ân.
 
@@ -58,17 +58,17 @@ Thế nhưng con phố hỗn loạn cùng những tòa nhà thi thoảng bị h�
 
 Phương Bạch Tuần vẫn mặc chiếc áo khoác gió dáng dài màu đen bất biến quanh năm, vạt áo chất liệu đứng dáng rủ xuống tận bắp chân nhưng không hề dìm chiều cao, trái lại càng tôn lên vóc dáng cao ráo thẳng tắp; đôi mày mắt lạnh nhạt đảo quanh một lượt, tóc mái bị gió thổi tung, xương mày lặng lẽ hạ thấp với vẻ mặt ngưng trọng.
 
-Dưới chân là đôi ủng tác chiến tiêu chuẩn do Tu Ân đặt riêng, đôi tay bọc trong găng tay đen để lộ những đốt ngón tay thon gầy rắn rỏi; anh cụp mắt đánh dấu tọa độ trên quang não, ánh sáng yếu ớt hắt lên sườn mặt, thoáng nhìn liền thấy quanh thân toát ra vẻ lạnh lẽo cự tuyệt người ngoài ngàn dặm.
+Dưới chân là đôi ủng tác chiến tiêu chuẩn do Tu Ân đặt riêng, đôi tay bọc trong găng tay đen để lộ những đốt ngón tay thon gầy rắn rỏi; cậu cụp mắt đánh dấu tọa độ trên quang não, ánh sáng yếu ớt hắt lên sườn mặt, thoáng nhìn liền thấy quanh thân toát ra vẻ lạnh lẽo cự tuyệt người ngoài ngàn dặm.
 
 Khoảnh khắc tiếp theo, Tu Ân vừa nhận được tọa độ liền cất giọng bình tĩnh nhưng không cho phép từ chối dặn dò qua kênh riêng: “Khăn quàng đâu, bên ngoài gió lớn coi chừng nhiễm lạnh, đừng có làm màu.”
 
-Phương Bạch Tuần: “……Quên mang theo. Tôi không lạnh, cậu không cần lúc nào cũng dõi theo bên này đâu, đừng lãng phí tài nguyên kênh liên lạc.”
+Phương Bạch Tuần: “……Quên mang theo. Em không lạnh, anh không cần lúc nào cũng dõi theo bên này đâu, đừng lãng phí tài nguyên kênh liên lạc.”
 
-Kênh cơ mật dùng để liên lạc khẩn cấp với tàu mẹ của anh giờ sắp biến thành đường dây tán gẫu riêng của Tu Ân đến nơi.
+Kênh cơ mật dùng để liên lạc khẩn cấp với tàu mẹ của cậu giờ sắp biến thành đường dây tán gẫu riêng của Tu Ân đến nơi.
 
-“Cậu quả thực đã quên, nhưng sau đó lúc chuyển vật tư tôi đã gửi kèm sang cho cậu,” Tu Ân nhắc nhở, “Sau khi cậu rời đi tôi có phái một chiếc tàu hạng nhẹ chở vật tư, trong chiếc thùng đựng đồ cá nhân của cậu có chiếc khăn đó.
+“Em quả thực đã quên, nhưng sau đó lúc chuyển vật tư anh đã gửi kèm sang cho em,” Tu Ân nhắc nhở, “Sau khi em rời đi anh có phái một chiếc tàu hạng nhẹ chở vật tư, trong chiếc thùng đựng đồ cá nhân của em có chiếc khăn đó.
 
-Nó nằm ngay gần đôi ủng cậu đang đi lúc này, trước đó tôi đã nhắc cậu xuống phi thuyền nhớ mang theo, cậu cố tình đấy.”
+Nó nằm ngay gần đôi ủng em đang đi lúc này, trước đó anh đã nhắc em xuống phi thuyền nhớ mang theo, em cố tình đấy.”
 
 Tu Ân chẳng nể nang Phương Bạch Tuần chút nào mà vạch trần thẳng thừng.
 
@@ -76,7 +76,7 @@ Trong lúc nói chuyện, hắn còn tiện tay chụp màn hình; tấm ảnh c
 
 Phương Bạch Tuần khựng lại: “Tín hiệu kém quá, bảo bối vừa nói gì cơ?”
 
-Anh đơn phương tắt cuộc gọi hình ảnh, sải bước về phía nhóm Cách Lâm Lạc Trạch đang hiệu chỉnh thiết bị: “Tôi phải đi làm việc đây, xong xuôi sẽ về sớm, cậu chú ý an toàn.”
+Cậu đơn phương tắt cuộc gọi hình ảnh, sải bước về phía nhóm Cách Lâm Lạc Trạch đang hiệu chỉnh thiết bị: “Em phải đi làm việc đây, xong xuôi sẽ về sớm, anh chú ý an toàn.”
 
 Bên này, nhóm Cách Lâm Lạc Trạch đang quét môi trường xung quanh: “Có dấu vết dị thú sót lại nhưng rất nhạt, hiện chưa phát hiện cá thể sống, song khu vực lân cận không còn cư dân nào.”
 
@@ -94,7 +94,7 @@ Bởi thế, Hàng Trác may mắn sống sót mới chọn dùng chính phươn
 
 “Không chỉ nghi ngờ, chứng cứ sắp đầy đủ cả.”
 
-Phương Bạch Tuần đợi nhóm Cách Lâm Lạc Trạch dò tìm ảnh nhiệt, nhân lúc đó anh thản nhiên nói:
+Phương Bạch Tuần đợi nhóm Cách Lâm Lạc Trạch dò tìm ảnh nhiệt, nhân lúc đó cậu thản nhiên nói:
 
 “Quân khu 6 và hoàng thất sớm có âm mưu chế tạo một loại thuốc khiến con người tuyệt đối trung thành; chứng cứ cho thấy nguyên liệu chế thuốc của chúng bắt nguồn từ nội bộ biên cảnh, rất có khả năng liên quan tới dị thú.
 
@@ -120,7 +120,7 @@ Hàng Trác rốt cuộc cũng thở phào nhẹ nhõm được một hơi: “N
 
 “Đến lúc đó rồi tính,” Phương Bạch Tuần không tỏ rõ thái độ, quay sang hỏi Cách Lâm Lạc Trạch, “Tìm thấy ảnh người chưa?”
 
-Vừa mới bước lại gần, tai anh đã bị Hạ Phần làm cho ù lên.
+Vừa mới bước lại gần, tai cậu đã bị Hạ Phần làm cho ù lên.
 
 “Tại sao chứ, tại sao chứ, tại sao rõ ràng có dấu vết dị thú mà cũng không báo cáo lên trên vậy hả……”
 
@@ -158,19 +158,19 @@ Phương Bạch Tuần liếc nhìn sơ đồ phân bố đám đông hiển th�
 
 Nhóm người trên phố ai nấy tự chỉnh đốn trang bị, trên người mỗi người đều mang theo rất nhiều bộ thu mẫu cỡ nhỏ nhất; quân số chưa tới trăm người, Phương Bạch Tuần ước lượng sơ qua khu vực tiêu hao rồi tính ra ít nhất cũng thu về được dữ liệu của cả nghìn người. Thế là đủ.
 
-Anh không nhìn thấy vẻ muốn nói lại thôi suốt nãy giờ của Tu Ân.
+Cậu không nhìn thấy vẻ muốn nói lại thôi suốt nãy giờ của Tu Ân.
 
-Mãi tới phút cuối, Tu Ân thấy Phương Bạch Tuần hình như không có ý định xuất phát cùng, lúc này mới thở phào nhẹ nhõm, dò hỏi: “Cậu không đi sao?”
+Mãi tới phút cuối, Tu Ân thấy Phương Bạch Tuần hình như không có ý định xuất phát cùng, lúc này mới thở phào nhẹ nhõm, dò hỏi: “Em không đi sao?”
 
 Trong đầu hắn thoáng qua vô số lý do để giữ Phương Bạch Tuần ở lại gần phi thuyền; lỡ tình hình mặt đất có biến cố bất ngờ, nơi đây vẫn là chỗ an toàn nhất, thậm chí hắn đã nghĩ sẵn luôn phương án đối phó nếu Phương Bạch Tuần khăng khăng đòi đi thì hai người cãi nhau ra sao……
 
-Nào ngờ Phương Bạch Tuần đứng yên tại chỗ, nheo mắt tiễn mọi người rời đi: “Chỉ là thu thập mẫu vật thôi mà, đâu cần thiết phải đi, vả lại tôi mà đi thì cậu lại có ý kiến.”
+Nào ngờ Phương Bạch Tuần đứng yên tại chỗ, nheo mắt tiễn mọi người rời đi: “Chỉ là thu thập mẫu vật thôi mà, đâu cần thiết phải đi, vả lại em mà đi thì anh lại có ý kiến.”
 
 Sẽ nguy hiểm, quá bốc đồng, không được đi, nhỡ gặp phải dị thú thì sao…… Phương Bạch Tuần thậm chí có thể mường tượng ra Tu Ân sẽ nói những gì, suốt chặng đường này hắn đã không yên ổn nổi một khắc.
 
-Tu Ân thả lỏng lòng bàn tay đang căng chặt, khẽ cười nhẹ nhõm: “Ừ, tôi rất mừng vì cậu bắt đầu có ý thức cân nhắc ý kiến của tôi.”
+Tu Ân thả lỏng lòng bàn tay đang căng chặt, khẽ cười nhẹ nhõm: “Ừ, anh rất mừng vì em bắt đầu có ý thức cân nhắc ý kiến của anh.”
 
-Hắn dặn dò Phương Bạch Tuần: “Đợi một lát, tôi giải quyết chút việc riêng.” Cuối cùng cũng chịu ngắt kết nối.
+Hắn dặn dò Phương Bạch Tuần: “Đợi một lát, anh giải quyết chút việc riêng.” Cuối cùng cũng chịu ngắt kết nối.
 
 Chuyện riêng mà hắn nhắc tới chính là gia tộc của Tu Ân đã sớm liên lạc với hắn.
 

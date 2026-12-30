@@ -4,11 +4,11 @@ Mốc thời gian gặp mặt Tổng đốc ở kiếp này dường như đã b
 
 Dược hiệu bắt đầu phát tác, Phương Bạch Tuần chỉ đành cắn nhẹ vào má trong để giữ bản thân tỉnh táo, suy nghĩ mông lung:
 
-Kiếp trước lúc gặp Tổng đốc, anh vẫn chưa phân hóa, tính tình hung hãn hiếu chiến, từng mấy lần đả thương người khác nên bị nhốt lại, chứ không hề gặp thẳng mặt Tổng đốc ngay từ lần đầu.
+Kiếp trước lúc gặp Tổng đốc, cậu vẫn chưa phân hóa, tính tình hung hãn hiếu chiến, từng mấy lần đả thương người khác nên bị nhốt lại, chứ không hề gặp thẳng mặt Tổng đốc ngay từ lần đầu.
 
-Trong thời gian bị giam cầm anh mới bắt đầu phân hóa, tinh thần lực và tin tức tố trong cơ thể bạo loạn, kỳ thực suýt chút nữa mất mạng, ngay cả Phương Bạch Tuần cũng không rõ mình đã sống sót bằng cách nào.
+Trong thời gian bị giam cầm cậu mới bắt đầu phân hóa, tinh thần lực và tin tức tố trong cơ thể bạo loạn, kỳ thực suýt chút nữa mất mạng, ngay cả Phương Bạch Tuần cũng không rõ mình đã sống sót bằng cách nào.
 
-Khi ấy anh vẫn chưa gặp Tu Ân, hình như mới mười bảy tuổi… anh không nhớ rõ nữa.
+Khi ấy cậu vẫn chưa gặp Tu Ân, hình như mới mười bảy tuổi… cậu không nhớ rõ nữa.
 
 ***
 
@@ -30,23 +30,23 @@ Phương Bạch Tuần bắt được một câu mấu chốt.
 
 Kể từ khi Tu Ân nhậm chức ba năm trước, để chỉnh đốn biên cảnh, mỗi năm hắn dành nửa thời gian đi tuần tra, hết một vòng lại quay về đồn trú biên cảnh, tuần hoàn lặp lại.
 
-Xem ra lý do mình bị bắt là vì đụng trúng lúc Hải Nhân Lý Hy tiễn Tu Ân tuần tra xong xuôi, vừa mở cửa làm ăn trở lại, phấn khích quá đà nên động tĩnh hơi lớn, thành ra anh trở thành kẻ xui xẻo tự chui đầu vào rọ.
+Xem ra lý do mình bị bắt là vì đụng trúng lúc Hải Nhân Lý Hy tiễn Tu Ân tuần tra xong xuôi, vừa mở cửa làm ăn trở lại, phấn khích quá đà nên động tĩnh hơi lớn, thành ra cậu trở thành kẻ xui xẻo tự chui đầu vào rọ.
 
-Anh thầm ghi nhớ lộ trình, chợt nảy ra ý nghĩ có lẽ sau này không cần phải trốn tránh Tu Ân nữa.
+Cậu thầm ghi nhớ lộ trình, chợt nảy ra ý nghĩ có lẽ sau này không cần phải trốn tránh Tu Ân nữa.
 
 Dù thế nào đi nữa, cứ gặp Tổng đốc trước đã.
 
-Trong phòng phảng phất mùi hương trợ hứng cực kỳ nồng đậm, có lẽ được chiết xuất từ một loại tin tức tố nào đó, xộc thẳng vào sau gáy Phương Bạch Tuần, khiến tác dụng của thuốc trong người anh càng thêm nặng.
+Trong phòng phảng phất mùi hương trợ hứng cực kỳ nồng đậm, có lẽ được chiết xuất từ một loại tin tức tố nào đó, xộc thẳng vào sau gáy Phương Bạch Tuần, khiến tác dụng của thuốc trong người cậu càng thêm nặng.
 
 Ngoài ra, trong phòng còn có một thiếu niên đang quỳ rạp dưới đất cúi gằm mặt, chiếc cổ gầy mảnh thon dài để lộ hoàn toàn vị trí tuyến thể sau gáy, vóc dáng mỏng manh.
 
-Lúc Phương Bạch Tuần đi ngang qua, anh thấy mí mắt cậu ta khẽ run lên một thoáng.
+Lúc Phương Bạch Tuần đi ngang qua, cậu thấy mí mắt cậu ta khẽ run lên một thoáng.
 
 “Tổng đốc quay về mà thấy món quà này chắc chắn sẽ rất hài lòng.”
 
 Mấy tên kia coi thiếu niên như người vô hình, hiển nhiên đã quá quen với “món đồ trang trí” xinh đẹp này, bọn chúng cười cợt rồi đứng canh gác ngoài cửa.
 
-Thiếu niên kia thuần thục bò lại gần, lấy xiềng xích lặng lẽ buộc lên khung giường phía đầu Phương Bạch Tuần, rồi khóa đầu còn lại vào tay anh, động tác trôi chảy như một cỗ máy đã được lập trình sẵn, chỉ khi hàng mi dài mảnh khẽ run rẩy mới nhìn ra chút dấu hiệu của sự sống.
+Thiếu niên kia thuần thục bò lại gần, lấy xiềng xích lặng lẽ buộc lên khung giường phía đầu Phương Bạch Tuần, rồi khóa đầu còn lại vào tay cậu, động tác trôi chảy như một cỗ máy đã được lập trình sẵn, chỉ khi hàng mi dài mảnh khẽ run rẩy mới nhìn ra chút dấu hiệu của sự sống.
 
 Ngay trước khi sập khóa, thiếu niên cúi đầu xuống, bất chợt chạm phải một đôi mắt đen sáng tỏ.
 
@@ -72,13 +72,13 @@ Bước chân không dừng mà tiến thẳng đến bên giường, gã khẽ 
 
 “Hương rượu thật nồng nàn, lại mang theo hậu vị ngọt thanh của thảo mộc, tin tức tố có tầng hương thuần hậu thế này chẳng còn nhiều đâu, ta nhặt được bảo vật rồi.”
 
-Gã dùng gậy ba toong nâng cằm người trên giường, ấn nhẹ lên da ép anh nghiêng đầu sang bên, để lộ đường quai hàm có khung xương tuyệt mỹ cùng sống mũi thẳng tắp, hàng mi đen dài rủ xuống hốc mắt tạo thành bóng râm như mây đen, vị thanh đắng sạch sẽ của thảo mộc hòa cùng hương rượu trong trẻo càng thêm nồng đậm.
+Gã dùng gậy ba toong nâng cằm người trên giường, ấn nhẹ lên da ép cậu nghiêng đầu sang bên, để lộ đường quai hàm có khung xương tuyệt mỹ cùng sống mũi thẳng tắp, hàng mi đen dài rủ xuống hốc mắt tạo thành bóng râm như mây đen, vị thanh đắng sạch sẽ của thảo mộc hòa cùng hương rượu trong trẻo càng thêm nồng đậm.
 
 “Lại còn là một bảo vật rất hợp gu thẩm mỹ của ta.” Gã hài lòng ngồi xuống bên cạnh, vươn tay lấy thêm một ống thuốc khác.
 
-Hai mũi thuốc trong cơ thể Phương Bạch Tuần khiến anh phát tình, tinh thần lực suy kiệt và hôn mê bất tỉnh, thông thường làm tới bước này là đủ.
+Hai mũi thuốc trong cơ thể Phương Bạch Tuần khiến cậu phát tình, tinh thần lực suy kiệt và hôn mê bất tỉnh, thông thường làm tới bước này là đủ.
 
-Nhưng Hải Nhân Lý Hy nhìn người trước mặt, chợt thấy để anh tỉnh lại cũng khá thú vị, thế là hiếm hoi lấy ra một ống thuốc kích thích.
+Nhưng Hải Nhân Lý Hy nhìn người trước mặt, chợt thấy để cậu tỉnh lại cũng khá thú vị, thế là hiếm hoi lấy ra một ống thuốc kích thích.
 
 Thế nhưng ngay khoảnh khắc nhìn vào hộp kín đựng thuốc, gã bỗng khựng lại, đồng tử tím mê đắm lập tức tan biến vẻ vẩn đục, ánh mắt sắc bén quay phắt lại nhìn.
 
@@ -86,7 +86,7 @@ Trong tầm mắt gã chỉ kịp thoáng thấy một bóng đen, trên giườ
 
 Bóng đen bao trùm phía sau lưng, Phương Bạch Tuần quỳ một gối ngay sau Hải Nhân Lý Hy, một tay vòng qua cổ gã siết chặt động mạch chủ, tay kia luồn qua người gã, nhanh như chớp vượt qua bàn tay Hải Nhân Lý Hy, rút lấy một ống tiêm trong hộp kín.
 
-Chính là loại thuốc tiêm giống hệt thứ đã tiêm vào người anh, thứ khiến người ta mềm nhũn mất sạch sức phản kháng.
+Chính là loại thuốc tiêm giống hệt thứ đã tiêm vào người cậu, thứ khiến người ta mềm nhũn mất sạch sức phản kháng.
 
 “Ặc——!”
 
@@ -108,19 +108,19 @@ Thiếu niên gầy yếu đến mức bệnh hoạn, mỏng manh tưởng như 
 
 Bất ngờ một bàn tay nắm lấy cổ tay thiếu niên, Phương Bạch Tuần đã lấy lại bình tĩnh, giữ vững cổ tay cậu ta rồi đưa ngón tay lên trước.
 
-Chưa kịp bóp cò, một tiếng “đoàng” trầm đục vang lên, anh liếc nhìn thiếu niên đột ngột ra tay thêm một cái, nhướn mày thu lại vẻ ngạc nhiên.
+Chưa kịp bóp cò, một tiếng “đoàng” trầm đục vang lên, cậu liếc nhìn thiếu niên đột ngột ra tay thêm một cái, nhướn mày thu lại vẻ ngạc nhiên.
 
-Không ngờ lần thứ hai chứng kiến cái xác của Tổng đốc, kẻ ra tay lần này lại chẳng phải là anh.
+Không ngờ lần thứ hai chứng kiến cái xác của Tổng đốc, kẻ ra tay lần này lại chẳng phải là cậu.
 
-Kiếp trước khi anh gặp Tổng đốc… tạm tính là năm mười bảy tuổi.
+Kiếp trước khi cậu gặp Tổng đốc… tạm tính là năm mười bảy tuổi.
 
 Phân hóa trong lúc bị giam cầm, ở một nơi thế này tuyệt chẳng phải chỗ thích hợp để phân hóa.
 
 Nếu môi trường khi phân hóa quá mức bất ổn, việc mất trí nhớ gián đoạn do phản ứng căng thẳng là chuyện thường tình.
 
-Bên cạnh dường như còn có người kéo lấy anh, hình như đang thúc giục điều gì đó, anh nhớ không rõ lắm.
+Bên cạnh dường như còn có người kéo lấy cậu, hình như đang thúc giục điều gì đó, cậu nhớ không rõ lắm.
 
-Chỉ nhớ khi đó bị thu hút ánh nhìn bởi một đám người mặc quân phục đang tiến lại gần từ đằng xa, anh lập tức quyết định bỏ chạy, hình như còn tiện tay kéo người bên cạnh đi cùng, chỉ có điều sau đó chẳng hiểu sao lại lạc mất nhau.
+Chỉ nhớ khi đó bị thu hút ánh nhìn bởi một đám người mặc quân phục đang tiến lại gần từ đằng xa, cậu lập tức quyết định bỏ chạy, hình như còn tiện tay kéo người bên cạnh đi cùng, chỉ có điều sau đó chẳng hiểu sao lại lạc mất nhau.
 
 Lần này lại đổi thành một thiếu niên trông hoàn toàn vô hại ra tay.
 
@@ -128,7 +128,7 @@ Lần này lại đổi thành một thiếu niên trông hoàn toàn vô hại 
 
 Thái độ của Phương Bạch Tuần gần như lạnh lùng, thu tay về rồi thản nhiên nói: “Đúng, tôi biết xác chị cậu nằm ở đâu, ba năm trước tại đấu trường, cô ấy bị một con dị thú cắn chết.”
 
-Đây là cảnh tượng anh tận mắt chứng kiến ở kiếp trước.
+Đây là cảnh tượng cậu tận mắt chứng kiến ở kiếp trước.
 
 Cô gái xông vào đây tìm em trai là một Alpha, “vinh hạnh” bị tống lên đấu trường; trước giờ thi đấu, Phương Bạch Tuần từng thấy tấm ảnh trên người cô ấy, chính là thiếu niên trước mắt.
 
@@ -142,15 +142,15 @@ Dũng khí trong cậu ta gần như vụt tắt ngay lập tức, cậu ta lu�
 
 “Hai người có một tấm ảnh chụp chung,” Phương Bạch Tuần đưa tay chụp lấy khẩu súng giữa không trung, lục soát trên người Hải Nhân Lý Hy, vừa làm vừa nói: “Phía sau là lần đầu hai người đi kiểm tra phân hóa, sau khi cậu bị xác định là Omega thì bị bán cho Tổng đốc, chị cậu tới tìm cậu cũng bị bắt theo, chết trên đấu trường.”
 
-Nói xong, anh thản nhiên liếc nhìn cái xác của Hải Nhân Lý Hy một cái: “Cậu đã báo thù cho chị ấy rồi.”
+Nói xong, cậu thản nhiên liếc nhìn cái xác của Hải Nhân Lý Hy một cái: “Cậu đã báo thù cho chị ấy rồi.”
 
-Nếu không nhận ra người này, hôm nay có lẽ anh cũng không thuận lợi đến vậy.
+Nếu không nhận ra người này, hôm nay có lẽ cậu cũng không thuận lợi đến vậy.
 
-Vì thế Phương Bạch Tuần hiếm khi nổi lòng trách nhiệm làm cho trót, sau khi tìm thấy thứ mình cần, anh hít sâu một hơi giữ vững thân hình, âm thầm nén xuống luồng tinh thần lực bất ổn.
+Vì thế Phương Bạch Tuần hiếm khi nổi lòng trách nhiệm làm cho trót, sau khi tìm thấy thứ mình cần, cậu hít sâu một hơi giữ vững thân hình, âm thầm nén xuống luồng tinh thần lực bất ổn.
 
-Anh dẫn thiếu niên thoát ra ngoài qua đường ống thông gió trên trần nhà.
+Cậu dẫn thiếu niên thoát ra ngoài qua đường ống thông gió trên trần nhà.
 
-Hai người bò dọc theo không gian chật hẹp, lại tái hiện khung cảnh lúc anh trốn khỏi chiến hạm, chỉ khác là lần này không phải khoảng trống sơ hở của Tu Ân, họ buộc phải rời đi trước khi có người phát hiện ra cái chết của Hải Nhân Lý Hy.
+Hai người bò dọc theo không gian chật hẹp, lại tái hiện khung cảnh lúc cậu trốn khỏi chiến hạm, chỉ khác là lần này không phải khoảng trống sơ hở của Tu Ân, họ buộc phải rời đi trước khi có người phát hiện ra cái chết của Hải Nhân Lý Hy.
 
 Chẳng rõ qua bao lâu, ánh sáng đỏ bắt đầu hắt vào trong đường ống, còi báo động vang lên.
 
@@ -202,7 +202,7 @@ Mấy kẻ còn lại trơ mắt chứng kiến cảnh tượng này, tinh thầ
 
 “Không, không phải bọn tôi làm, là ngài Đội trưởng cận vệ trói về từ bãi hạ cánh khẩn cấp, bảo là chưa tra ra thân phận, có thể dâng lên cho ngài Tổng đốc làm quà.”
 
-“Bọn tôi không biết anh ấy là người của ngài, nhưng bọn tôi không hề động vào anh ấy, quần áo còn chưa thay, cái gì cũng chưa làm!”
+“Bọn tôi không biết cậu ấy là người của ngài, nhưng bọn tôi không hề động vào cậu ấy, quần áo còn chưa thay, cái gì cũng chưa làm!”
 
 “……”
 
@@ -222,7 +222,7 @@ Tu Ân im lặng hồi lâu, chợt ngẩng đầu nhìn về phía phủ Tổng
 
 Thiếu niên suốt dọc đường chật vật giữ vững cảm xúc, lắp bắp cam đoan.
 
-Hai người lẩn trốn suốt quãng đường, cuối cùng thấy Phương Bạch Tuần ngày càng chậm chạp, thiếu niên hiểu rõ thuốc trong người anh nhất định không kìm nổi nữa, bèn cắn răng đưa thẳng anh tới đây.
+Hai người lẩn trốn suốt quãng đường, cuối cùng thấy Phương Bạch Tuần ngày càng chậm chạp, thiếu niên hiểu rõ thuốc trong người cậu nhất định không kìm nổi nữa, bèn cắn răng đưa thẳng cậu tới đây.
 
 Thực chất chính cậu ta cũng chẳng dám chắc liệu còn ai khác biết chỗ này hay không.
 
@@ -246,11 +246,11 @@ Thế là hắn nghiến răng gặng hỏi liên hồi: “Thấy tôi tới n�
 
 Hắn ngoái đầu liếc nhìn bóng lưng thiếu niên vừa bị lôi đi, giọng điệu mỉa mai: “Cứ hễ thấy con cừu non yếu đuối là cậu lại nổi lòng muốn bảo vệ à? Hóa ra đổi thời gian và hoàn cảnh khác, cậu vẫn tìm được ngay một kẻ đáng thương cần che chở sao?”
 
-“Cậu rốt cuộc cũng tới rồi.” Phương Bạch Tuần thở phào một hơi dài, chật vật đứng dậy, giữ vững cơ thể mới đứng thẳng trước mặt Tu Ân.
+“Anh rốt cuộc cũng tới rồi.” Phương Bạch Tuần thở phào một hơi dài, chật vật đứng dậy, giữ vững cơ thể mới đứng thẳng trước mặt Tu Ân.
 
 Hai người mỗi kẻ chìm trong nỗi mừng thầm hoặc cơn phẫn nộ riêng, chẳng ai nghe lọt tai đối phương đang nói gì.
 
-Anh cảm thấy đau đầu, đại não mơ màng nặng trĩu, không tài nào tiếp thu nổi quá nhiều lời lẽ hỗn loạn.
+Cậu cảm thấy đau đầu, đại não mơ màng nặng trĩu, không tài nào tiếp thu nổi quá nhiều lời lẽ hỗn loạn.
 
 “Đừng diễn nữa, cậu rõ ràng đã xem qua ký ức của tôi.”
 
@@ -268,37 +268,37 @@ Tu Ân dường như phơi bày hết thảy bản thân trước mặt Phương
 
 Phương Bạch Tuần có trực giác rằng chỉ cần mình nói ra một câu nào đó độc nhất vô nhị, đại diện cho hồi ức hoặc cảm xúc thích hợp, chắc chắn sẽ tạo ra bước chuyển biến khác biệt, thậm chí có khả năng dò ra nguyên nhân khiến Tu Ân kiếp này biến thành bộ dạng như vậy.
 
-Nhưng anh không bắt kịp.
+Nhưng cậu không bắt kịp.
 
-Anh đứng trong góc tối, lặng lẽ chăm chú nhìn Tu Ân, đối với từng chuyện trong miệng hắn lại chẳng hề có chút ký ức nào.
+Cậu đứng trong góc tối, lặng lẽ chăm chú nhìn Tu Ân, đối với từng chuyện trong miệng hắn lại chẳng hề có chút ký ức nào.
 
-Tại sao ở đây cùng thiếu niên lại là sỉ nhục Tu Ân, ký ức mà hắn nhắc đến là gì… anh hoàn toàn không nhớ nổi.
+Tại sao ở đây cùng thiếu niên lại là sỉ nhục Tu Ân, ký ức mà hắn nhắc đến là gì… cậu hoàn toàn không nhớ nổi.
 
-Thế nên anh chỉ đành lạnh nhạt đến tột cùng, vô cảm đứng nguyên tại chỗ, tựa như bàn tay lớn tàn nhẫn sau bức màn đang bóp nghẹt trái tim Tu Ân, nhìn hắn lộ ra biểu cảm chịu thua, cam chịu, đắng chát mà vẫn dửng dưng không biết phải phản ứng ra sao, cứ thế bóp chặt tim hắn khiến hắn nghẹt thở hết lần này đến lần khác.
+Thế nên cậu chỉ đành lạnh nhạt đến tột cùng, vô cảm đứng nguyên tại chỗ, tựa như bàn tay lớn tàn nhẫn sau bức màn đang bóp nghẹt trái tim Tu Ân, nhìn hắn lộ ra biểu cảm chịu thua, cam chịu, đắng chát mà vẫn dửng dưng không biết phải phản ứng ra sao, cứ thế bóp chặt tim hắn khiến hắn nghẹt thở hết lần này đến lần khác.
 
 Kéo theo đó, ngay cả Phương Bạch Tuần cuối cùng cũng lộ vẻ không nỡ.
 
-Kiếp trước anh quả thực đã hủy hoại Tu Ân, trên mọi phương diện.
+Kiếp trước cậu quả thực đã hủy hoại Tu Ân, trên mọi phương diện.
 
 Tuy chưa đến mức lừa được trái tim, nhưng đã lừa thân xác, ăn sạch sành sanh lợi dụng đến tận cùng, từ đầu chí cuối toàn là dối trá.
 
 Con người khi phá hủy một thứ quá đỗi xinh đẹp luôn nảy sinh nỗi tiếc nuối xuất phát từ bản năng thẩm mỹ, và Tu Ân chính là sự tồn tại khơi dậy nỗi tiếc nuối bản năng ấy.
 
-Đến mức Phương Bạch Tuần vẫn luôn kìm nén, từ chối tự thừa nhận rằng kỳ thực anh cũng khá thích dáng vẻ Tu Ân rực rỡ ánh vàng, hiên ngang đắc ý đứng trước mặt mọi người.
+Đến mức Phương Bạch Tuần vẫn luôn kìm nén, từ chối tự thừa nhận rằng kỳ thực cậu cũng khá thích dáng vẻ Tu Ân rực rỡ ánh vàng, hiên ngang đắc ý đứng trước mặt mọi người.
 
-Tựa như một mũi tên sắc bén đầy kiêu hãnh, khiến anh nhớ tới ánh Hồ Huỳnh ở quê hương thuở nhỏ.
+Tựa như một mũi tên sắc bén đầy kiêu hãnh, khiến cậu nhớ tới ánh Hồ Huỳnh ở quê hương thuở nhỏ.
 
-Thế nhưng hôm nay anh chẳng thể kiềm chế nổi nữa.
+Thế nhưng hôm nay cậu chẳng thể kiềm chế nổi nữa.
 
 Nhờ thế mới gồng được hai mũi thuốc mà trụ vững tới tận lúc này.
 
-Giờ đây buông lỏng xuống, anh có chút không trụ nổi, dòng suy nghĩ rối loạn trôi ngược về sau, từ Hồ Huỳnh nơi cố hương cho đến biển hoa trắng ngập trời trước lúc chết; Tu Ân trông thật chật vật, con mèo vàng rơi xuống nước đại khái cũng chẳng khác hắn là bao.
+Giờ đây buông lỏng xuống, cậu có chút không trụ nổi, dòng suy nghĩ rối loạn trôi ngược về sau, từ Hồ Huỳnh nơi cố hương cho đến biển hoa trắng ngập trời trước lúc chết; Tu Ân trông thật chật vật, con mèo vàng rơi xuống nước đại khái cũng chẳng khác hắn là bao.
 
 “Vợ ơi……”
 
-Trước lúc chết, Phương Bạch Tuần từng nghĩ mình nên ôm lấy hắn: “Bảo bối đừng khóc nữa, tôi lấy được danh sách các quan chức từng tới chỗ Hải Nhân Lý Hy rồi, không cố ý làm cậu lo lắng đâu.”
+Trước lúc chết, Phương Bạch Tuần từng nghĩ mình nên ôm lấy hắn: “Bảo bối đừng khóc nữa, tôi lấy được danh sách các quan chức từng tới chỗ Hải Nhân Lý Hy rồi, không cố ý làm anh lo lắng đâu.”
 
-“Tôi đã gửi định vị cho cậu, nhưng hình như cậu không nhận được… may mà vợ tới cứu tôi. Vợ ơi, bảo bối. Tôi hình như phát tình rồi.” Thân nhiệt ngày một nóng rực, giọng nói càng lúc càng ẩm ướt, gấp gáp cọ vào cần cổ Tu Ân: “Tôi hơi muốn cắn vợ một cái, bảo bối sao người cậu chẳng có mùi gì thế?”
+“Tôi đã gửi định vị cho anh, nhưng hình như anh không nhận được… may mà vợ tới cứu tôi. Vợ ơi, bảo bối. Tôi hình như phát tình rồi.” Thân nhiệt ngày một nóng rực, giọng nói càng lúc càng ẩm ướt, gấp gáp cọ vào cần cổ Tu Ân: “Tôi hơi muốn cắn vợ một cái, bảo bối sao người anh chẳng có mùi gì thế?”
 
 Phương Bạch Tuần ôm chặt lấy Tu Ân cọ cọ, những sợi tóc lòa xòa châm vào cằm Tu Ân, ngứa ngáy khiến lòng người run lên, trống trải một khoảng mênh mông.
 

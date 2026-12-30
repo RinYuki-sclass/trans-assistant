@@ -6,13 +6,13 @@ Ngay từ lúc bọn họ toan giao trả mình lại cho Tu Ân, Phương Bạc
 
 Bởi vậy sau khi sai họ tra ra lai lịch của Hàng Trác, Phương Bạch Tuần dứt khoát bỏ mặc cả đám không ngoái đầu lại, lúc chuồn đi cũng chẳng thèm báo cho ai một tiếng.
 
-Anh phơi mình dưới ánh nắng nhạt, trong luồng sáng ấm áp, cả người như được dát lên một lớp ánh vàng dịu nhẹ không chói mắt.
+Cậu phơi mình dưới ánh nắng nhạt, trong luồng sáng ấm áp, cả người như được dát lên một lớp ánh vàng dịu nhẹ không chói mắt.
 
 Nửa tháng trôi qua, Quân khu 6 vẫn chưa hề gỡ bỏ lệnh phong tỏa; Hàng Trác cũng hoàn toàn từ bỏ ý định thoát ra ngoài trong thời gian ngắn, ngày ngày nhàn nhã tận hưởng cuộc sống.
 
-Hôm nay gã tranh thủ lúc Phương Bạch Tuần còn đang ngủ trưa để nằm trước ngoài sân, chiếm mất chỗ phơi nắng đắc địa của anh.
+Hôm nay gã tranh thủ lúc Phương Bạch Tuần còn đang ngủ trưa để nằm trước ngoài sân, chiếm mất chỗ phơi nắng đắc địa của cậu.
 
-Mới chiếm được chưa đầy nửa tiếng, gã đã bị Phương Bạch Tuần vừa tỉnh giấc túm vai quăng thẳng xuống đất, còn anh thì trải tấm chăn lên ghế tựa tiếp tục nằm hưởng; ánh nắng ngày một lạnh dần.
+Mới chiếm được chưa đầy nửa tiếng, gã đã bị Phương Bạch Tuần vừa tỉnh giấc túm vai quăng thẳng xuống đất, còn cậu thì trải tấm chăn lên ghế tựa tiếp tục nằm hưởng; ánh nắng ngày một lạnh dần.
 
 Khí hậu ở biên cảnh so với Chủ tinh quả thật khắc nghiệt hơn hẳn; thiếu đi nhân tố hoạt tính trong ánh nắng, tinh thần lực của Phương Bạch Tuần hồi phục được vô cùng ít ỏi.
 
@@ -28,7 +28,7 @@ Nếu ví tin tức tố là đặc trưng bộc lộ ra bên ngoài của một
 
 Kết quả có thể đoán trước: sau khi nghe xong lời giải thích của Hàng Trác, chính Phương Bạch Tuần là người ngã gục trước tiên.
 
-Anh ngủ li bì suốt ba ngày liền, sau đó bắt đầu chuỗi ngày chẳng khác nào ngủ đông, phần lớn thời gian đều lười biếng thiếp đi hết góc này đến góc khác.
+Cậu ngủ li bì suốt ba ngày liền, sau đó bắt đầu chuỗi ngày chẳng khác nào ngủ đông, phần lớn thời gian đều lười biếng thiếp đi hết góc này đến góc khác.
 
 Quân khu 6 vẫn chưa dỡ bỏ lệnh thiết quân luật.
 
@@ -66,7 +66,7 @@ Giờ lá bài tẩy của mình nằm trong tay Phương Bạch Tuần, gã v�
 
 Thấy Hàng Trác càng nói càng kích động, Phương Bạch Tuần dội ngay một gáo nước lạnh.
 
-Anh lật người nằm nghiêng ngủ tiếp: “Cũng chẳng có hứng thú. Hai tiếng nữa nhớ liên lạc với Tinh Châu bắt mối, lúc về nhớ mang cho tôi ít kẹo bạc hà.”
+Cậu lật người nằm nghiêng ngủ tiếp: “Cũng chẳng có hứng thú. Hai tiếng nữa nhớ liên lạc với Tinh Châu bắt mối, lúc về nhớ mang cho tôi ít kẹo bạc hà.”
 
 “Hử?” Hàng Trác theo phản xạ hỏi: “Không ăn sô-cô-la nữa à.”
 
@@ -76,7 +76,7 @@ Hỏi xong mới nhận ra mình đã bị Phương Bạch Tuần kéo lệch nh
 
 Với lại: “Nếu cậu kiếm được thuốc thì khỏi cần mang kẹo về.”
 
-Anh chỉ cần thứ gì không có tác dụng phụ mà lại giúp xoa dịu thần kinh, để bản thân bình ổn vượt qua giai đoạn suy yếu này.
+Cậu chỉ cần thứ gì không có tác dụng phụ mà lại giúp xoa dịu thần kinh, để bản thân bình ổn vượt qua giai đoạn suy yếu này.
 
 “Trước đây cậu hẳn phải là một quý tộc, vừa chẳng có sự khiêm nhường trước sinh tồn, cũng chẳng có chút tình thân ái đồng đội nào dành cho tôi — đúng là bệnh chung của đám quý tộc.”
 
@@ -182,15 +182,15 @@ Bọn họ quả thực bị bao vây kín không kẽ hở.
 
 Tin tức từ Tinh Châu trong tay gã cũng biến thành củ khoai nóng bỏng tay; gã chợt hiểu ra vì sao lúc tiếp ứng đối phương lại tỏ ra căng thẳng đến thế, từ chối gặp mặt, vội vã chuyển tin xong liền hoảng hốt bỏ chạy, dáng vẻ cực kỳ bất an.
 
-Về tới nơi, gã vội vàng đẩy ngay tập tin tức Phương Bạch Tuần cần sang cho anh, vừa chau mày hỏi:
+Về tới nơi, gã vội vàng đẩy ngay tập tin tức Phương Bạch Tuần cần sang cho cậu, vừa chau mày hỏi:
 
 “Rốt cuộc kẻ cậu bảo tôi đi gặp là hạng người gì thế, gã sẽ không bán đứng cậu đấy chứ.”
 
-“Có khả năng đấy, dù sao bản thân cũng là người của quân đội biên cảnh.” Phương Bạch Tuần ngậm trước một viên kẹo bạc hà; vị mát lạnh hòa cùng vị ngọt xộc thẳng lên huyệt thái dương, lúc này anh mới thấy dễ chịu hơn đôi chút.
+“Có khả năng đấy, dù sao bản thân cũng là người của quân đội biên cảnh.” Phương Bạch Tuần ngậm trước một viên kẹo bạc hà; vị mát lạnh hòa cùng vị ngọt xộc thẳng lên huyệt thái dương, lúc này cậu mới thấy dễ chịu hơn đôi chút.
 
-Đợt khảo nghiệm lần trước, đối phương không muốn đánh mất tỷ lệ toàn thắng nên Phương Bạch Tuần dứt khoát làm một vụ trao đổi với cậu ta: sau khi hai người hòa nhau, anh nhờ Tinh Châu thu thập ít tin tức ở quê nhà, chủ yếu tập trung vào những thay đổi của thợ săn biên cảnh và vùng biên cảnh suốt những năm qua.
+Đợt khảo nghiệm lần trước, đối phương không muốn đánh mất tỷ lệ toàn thắng nên Phương Bạch Tuần dứt khoát làm một vụ trao đổi với cậu ta: sau khi hai người hòa nhau, cậu nhờ Tinh Châu thu thập ít tin tức ở quê nhà, chủ yếu tập trung vào những thay đổi của thợ săn biên cảnh và vùng biên cảnh suốt những năm qua.
 
-Lúc đó anh đi theo Tu Ân, chuyện hỏi cũng không dính dáng tới cơ mật nên Tinh Châu nhận lời ngay tắp lự.
+Lúc đó cậu đi theo Tu Ân, chuyện hỏi cũng không dính dáng tới cơ mật nên Tinh Châu nhận lời ngay tắp lự.
 
 “Người cậu bảo tôi đi gặp là người của quân đội biên cảnh á?!”
 
@@ -202,7 +202,7 @@ Phương Bạch Tuần né người ra sau tránh giọng hét vỡ trận của
 
 Huống hồ… Phương Bạch Tuần khẽ nheo mắt.
 
-Cho đến tận lúc này anh vẫn bình chân như vại cho rằng có lẽ Tu Ân đột ngột thiết quân luật là để tìm nhân vật tầm cỡ như quân khu trưởng? Hắn chẳng có lý do gì lại đột nhiên lật tung cả quân khu lên chỉ để tìm mình.
+Cho đến tận lúc này cậu vẫn bình chân như vại cho rằng có lẽ Tu Ân đột ngột thiết quân luật là để tìm nhân vật tầm cỡ như quân khu trưởng? Hắn chẳng có lý do gì lại đột nhiên lật tung cả quân khu lên chỉ để tìm mình.
 
 “Thế nhỡ đâu người ta đoán ra được thì sao!”
 
@@ -216,7 +216,7 @@ Gã nhớ lại cảnh tượng trông thấy lúc vội vã quay về, rồi nh
 
 Phương Bạch Tuần đang xem tin tức biên cảnh do Tinh Châu gửi tới, chỉ hờ hững “ừm” một tiếng, hoàn toàn không để tâm.
 
-Anh bình thản nghĩ thầm, vợ mình tuyệt đối chẳng hung dữ như vẻ ngoài đâu.
+Cậu bình thản nghĩ thầm, vợ mình tuyệt đối chẳng hung dữ như vẻ ngoài đâu.
 
 【Lời tác giả】
 

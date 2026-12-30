@@ -40,7 +40,7 @@ Liên tiếp ba lần lặp lại, sau khi đánh thức cảnh giác của toà
 
 Phương Bạch Tuần căn thời gian chuẩn xác đến từng giây.
 
-Anh đi tản bộ như thường lệ; lúc đi ngang khu vực nhà giam phát hiện hôm nay Khâu Kỳ · Ốc Khắc thế mà không có mặt, ngay cả giáo quan và tiểu đội phụ trách Khâu Kỳ cũng mất tăm mất tích.
+Cậu đi tản bộ như thường lệ; lúc đi ngang khu vực nhà giam phát hiện hôm nay Khâu Kỳ · Ốc Khắc thế mà không có mặt, ngay cả giáo quan và tiểu đội phụ trách Khâu Kỳ cũng mất tăm mất tích.
 
 Mà đoàn xe áp giải phạm nhân thì vừa mới rời đi……
 
@@ -50,65 +50,65 @@ Lần này không còn là giọng điện tử đơn thuần, mà là mệnh l�
 
 Phương Bạch Tuần sải bước trốn sau dãy chiến cơ che chắn; lại có thêm một tốp sĩ quan chạy rầm rập ngang qua, nhìn hướng đi thì chính là lao về phía bãi đáp b27 nơi Khâu Kỳ liên thủ cùng đám phạm nhân gây rối.
 
-Ngay từ đầu anh đã chẳng định dính dáng vào vụ hỗn loạn do đám Khâu Kỳ tạo ra; Trung tâm Chỉ huy phản ứng rất nhanh, đây là quân đoàn dưới quyền kiểm soát trực tiếp của Tu Ân, một lũ ô hợp chẳng cầm cự nổi bao lâu.
+Ngay từ đầu cậu đã chẳng định dính dáng vào vụ hỗn loạn do đám Khâu Kỳ tạo ra; Trung tâm Chỉ huy phản ứng rất nhanh, đây là quân đoàn dưới quyền kiểm soát trực tiếp của Tu Ân, một lũ ô hợp chẳng cầm cự nổi bao lâu.
 
 Phương Bạch Tuần phải tranh thủ khoảng thời gian này mau chóng tìm đường thoát thân, thừa loạn chuồn ra ngoài.
 
-Bóng của cánh đuôi chiến cơ vạch ra ranh giới rạch ròi trên mặt đất; anh nín thở, khoảng cách đến chỗ bị phát hiện chỉ vỏn vẹn hai mét.
+Bóng của cánh đuôi chiến cơ vạch ra ranh giới rạch ròi trên mặt đất; cậu nín thở, khoảng cách đến chỗ bị phát hiện chỉ vỏn vẹn hai mét.
 
-Tiếng bước chân hành quân của binh lính gần như đồng nhịp với tiếng tim đập, chấn động khiến đầu óc Phương Bạch Tuần ong ong; anh điều chỉnh nhịp thở chậm lại hết mức, xòe lòng bàn tay đặt nhẹ lên cánh đuôi, nép sát vào vệt bóng hắt ra từ cánh đuôi đứng.
+Tiếng bước chân hành quân của binh lính gần như đồng nhịp với tiếng tim đập, chấn động khiến đầu óc Phương Bạch Tuần ong ong; cậu điều chỉnh nhịp thở chậm lại hết mức, xòe lòng bàn tay đặt nhẹ lên cánh đuôi, nép sát vào vệt bóng hắt ra từ cánh đuôi đứng.
 
 Động tác chậm rãi mà nhẹ nhàng, hệt như kẻ săn mồi cẩn trọng rình rập, ẩn mình trong bóng tối thận trọng tiến lên, cách đội quân truy bắt mình phía dưới chỉ đúng một bước chân.
 
-Cuối cùng anh cũng nhảy êm ru lên một chiếc chiến cơ khác.
+Cuối cùng cậu cũng nhảy êm ru lên một chiếc chiến cơ khác.
 
-Đôi chân dài thẳng tắp hữu lực chạm đất nhẹ bẫng tựa lông hồng; hôm nay Phương Bạch Tuần đã thay đôi bốt tác chiến bất tiện cho việc bỏ trốn, bộ trang phục gọn nhẹ đang mặc chính là đồ anh mới mua mấy hôm trước dưới sự cho phép của Tu Ân.
+Đôi chân dài thẳng tắp hữu lực chạm đất nhẹ bẫng tựa lông hồng; hôm nay Phương Bạch Tuần đã thay đôi bốt tác chiến bất tiện cho việc bỏ trốn, bộ trang phục gọn nhẹ đang mặc chính là đồ cậu mới mua mấy hôm trước dưới sự cho phép của Tu Ân.
 
 Thoát khỏi khu b27 đang bị canh phòng nghiêm ngặt nhất, Phương Bạch Tuần xác định rõ mục tiêu, lao thẳng về hướng ngược lại.
 
-Những ngày qua tản bộ trong quân khu, chỉ liếc sơ anh đã ghi nhớ không ít tuyến đường; nếu nhớ không lầm thì vào khung giờ này mỗi ngày sẽ có một lượt đổi gác và kiểm tu năng lượng, anh buộc phải tới kịp trước khi kết thúc, đoạn trà trộn vào nhóm nhân viên kiểm tu là có thể lập tức rời khỏi Trung tâm Chỉ huy.
+Những ngày qua tản bộ trong quân khu, chỉ liếc sơ cậu đã ghi nhớ không ít tuyến đường; nếu nhớ không lầm thì vào khung giờ này mỗi ngày sẽ có một lượt đổi gác và kiểm tu năng lượng, cậu buộc phải tới kịp trước khi kết thúc, đoạn trà trộn vào nhóm nhân viên kiểm tu là có thể lập tức rời khỏi Trung tâm Chỉ huy.
 
-May mắn lần này Tu Ân không còn giở trò trên người anh nữa, trên cổ tay chẳng còn chiếc xiềng xích tự động thức tỉnh khi rời xa một khoảng cách nhất định.
+May mắn lần này Tu Ân không còn giở trò trên người cậu nữa, trên cổ tay chẳng còn chiếc xiềng xích tự động thức tỉnh khi rời xa một khoảng cách nhất định.
 
 Suốt dọc đường đi tới điểm hẹn thế mà lại thuận lợi hơn tưởng tượng gấp bội.
 
 Thuận lợi quá mức đến độ không dám tin.
 
-Dọc đường anh chẳng gặp phải bất kỳ sự cản trở nào; rõ ràng khu b27 cách đó không xa đã bị trấn áp từ nửa tiếng trước, cuộc bạo loạn từ lúc phát sinh đến khi kết thúc cũng chỉ duy trì chưa đầy mười phút.
+Dọc đường cậu chẳng gặp phải bất kỳ sự cản trở nào; rõ ràng khu b27 cách đó không xa đã bị trấn áp từ nửa tiếng trước, cuộc bạo loạn từ lúc phát sinh đến khi kết thúc cũng chỉ duy trì chưa đầy mười phút.
 
 Thế nhưng hiện tại cả quân khu thậm chí yên tĩnh đến rợn người.
 
 Không có cuộc truy quét quy mô lớn như dự liệu, không có bóng dáng Tu Ân xuất hiện tại hiện trường ngay lập tức, thậm chí……
 
-Anh lại né qua một tốp binh sĩ đi ngang, ngước mắt nhìn lên cao liền phát hiện hệ thống phòng ngự cấp một của quân khu đã tắt, bây giờ chẳng qua chỉ ở trạng thái kiểm soát thường nhật.
+Cậu lại né qua một tốp binh sĩ đi ngang, ngước mắt nhìn lên cao liền phát hiện hệ thống phòng ngự cấp một của quân khu đã tắt, bây giờ chẳng qua chỉ ở trạng thái kiểm soát thường nhật.
 
 Không nâng lá chắn bảo vệ, cũng không đóng kín toàn bộ cửa ra.
 
 Cứ như thể ban nãy thực sự chỉ xảy ra một vụ bạo loạn phạm nhân chẳng đáng bận tâm.
 
-Cả Tu Ân lẫn quân khu đều không hề phát điên như chó dại lao vào cắn xé chỉ vì anh muốn bỏ trốn.
+Cả Tu Ân lẫn quân khu đều không hề phát điên như chó dại lao vào cắn xé chỉ vì cậu muốn bỏ trốn.
 
-Thuở trước khi anh và Hàng Trác bị ép kẹt lại Quân khu 6, anh chưa từng hoảng sợ.
+Thuở trước khi cậu và Hàng Trác bị ép kẹt lại Quân khu 6, cậu chưa từng hoảng sợ.
 
 Nhưng lúc này, Phương Bạch Tuần nhìn Trung tâm Chỉ huy mọi thứ vẫn bình thường, bản thân đi lại bên trong chẳng vấp phải chút cản trở nào thì trái lại lại thấy bất an.
 
-“Tu Ân không phải,” anh thì thầm kinh hãi: “Đang ủ mưu thủ đoạn mới gì đấy chứ.”
+“Tu Ân không phải,” cậu thì thầm kinh hãi: “Đang ủ mưu thủ đoạn mới gì đấy chứ.”
 
-Sau khi phát hiện giam cầm vô dụng, hắn nghĩ ra chiêu mới để hù dọa anh.
+Sau khi phát hiện giam cầm vô dụng, hắn nghĩ ra chiêu mới để hù dọa cậu.
 
-Cách đó không xa chính là tổ kiểm tu đang đổi ca đầy trật tự, đằng xa có một người đi lẻ; anh chỉ cần tùy tiện chọn một kẻ ra tay, mượn thân phận trà trộn ra ngoài là mọi thứ có thể trở lại quỹ đạo cũ.
+Cách đó không xa chính là tổ kiểm tu đang đổi ca đầy trật tự, đằng xa có một người đi lẻ; cậu chỉ cần tùy tiện chọn một kẻ ra tay, mượn thân phận trà trộn ra ngoài là mọi thứ có thể trở lại quỹ đạo cũ.
 
 Mục tiêu ngay trước mắt, Phương Bạch Tuần không cam lòng bỏ cuộc dễ dàng như thế.
 
-Anh bèn cắn răng ngoái đầu nhìn lại một cái, nửa thân người phủ trong bóng tối; khoảnh khắc hạ quyết tâm xoay người rời đi, anh trang trọng như thể tự xé toạc một phần cơ thể mình, vùi lấp hoàn toàn vào màn đêm.
+Cậu bèn cắn răng ngoái đầu nhìn lại một cái, nửa thân người phủ trong bóng tối; khoảnh khắc hạ quyết tâm xoay người rời đi, cậu trang trọng như thể tự xé toạc một phần cơ thể mình, vùi lấp hoàn toàn vào màn đêm.
 
-Anh bước về phía lối ra, nhưng lối ra ấy chẳng hề có ánh sáng quang minh; bóng tối ngày càng đặc quánh, cánh cổng thép mở rộng sừng sững đứng đó, vô cảm đón đưa hết thảy.
+Cậu bước về phía lối ra, nhưng lối ra ấy chẳng hề có ánh sáng quang minh; bóng tối ngày càng đặc quánh, cánh cổng thép mở rộng sừng sững đứng đó, vô cảm đón đưa hết thảy.
 
-Từ góc khuất vang lên một tiếng rên nghẹn ngắn ngủi; lát sau người bước ra là Phương Bạch Tuần đã cải trang gọn gàng, anh kéo tên nhân viên kiểm tu giấu kín đi rồi tự mình đóng giả thế chỗ gã.
+Từ góc khuất vang lên một tiếng rên nghẹn ngắn ngủi; lát sau người bước ra là Phương Bạch Tuần đã cải trang gọn gàng, cậu kéo tên nhân viên kiểm tu giấu kín đi rồi tự mình đóng giả thế chỗ gã.
 
-Anh lặng lẽ cúi đầu bước theo đội ngũ kiểm tu, trong lòng thở phào một hơi dài.
+Cậu lặng lẽ cúi đầu bước theo đội ngũ kiểm tu, trong lòng thở phào một hơi dài.
 
-Cho dù hôm nay thuận lợi đến kỳ quặc, nhưng chỉ cần bước qua cánh cửa này, từ nay về sau chẳng còn dây dưa gì với Tu Ân nữa, anh cũng chẳng cần truy cứu xem Trung tâm Chỉ huy hôm nay có chỗ nào bất thường.
+Cho dù hôm nay thuận lợi đến kỳ quặc, nhưng chỉ cần bước qua cánh cửa này, từ nay về sau chẳng còn dây dưa gì với Tu Ân nữa, cậu cũng chẳng cần truy cứu xem Trung tâm Chỉ huy hôm nay có chỗ nào bất thường.
 
 “Mọi thứ bình thường chứ?”
 
@@ -116,9 +116,9 @@ Cho dù hôm nay thuận lợi đến kỳ quặc, nhưng chỉ cần bước qu
 
 Mấy người đi ra ngoài, thuận lợi kiểm tra danh tính, nộp lại dụng cụ; lòng Phương Bạch Tuần cũng ngày càng thả lỏng, cuối cùng thậm chí còn nhếch môi, nhấc chân bước ra khỏi cổng.
 
-Bước chân chẳng hề lưu luyến, chỉ có vạt áo bay phất phơ cuối cùng khẽ sượt qua tòa kiến trúc lạnh lẽo của quân khu; khoảnh khắc bước ra ngoài, toàn thân anh nhẹ nhõm hẳn, thản nhiên tung hứng tấm thẻ ra vào của nhân viên kiểm tu.
+Bước chân chẳng hề lưu luyến, chỉ có vạt áo bay phất phơ cuối cùng khẽ sượt qua tòa kiến trúc lạnh lẽo của quân khu; khoảnh khắc bước ra ngoài, toàn thân cậu nhẹ nhõm hẳn, thản nhiên tung hứng tấm thẻ ra vào của nhân viên kiểm tu.
 
-Biết thế đơn giản vậy thì anh đã chẳng cần cẩn trọng xúi giục Khâu Kỳ suốt bao nhiêu ngày, nào ngờ khi bắt tay vào làm lại chẳng tốn chút công sức nào.
+Biết thế đơn giản vậy thì cậu đã chẳng cần cẩn trọng xúi giục Khâu Kỳ suốt bao nhiêu ngày, nào ngờ khi bắt tay vào làm lại chẳng tốn chút công sức nào.
 
 Phương Bạch Tuần là người đầu tiên quay trở ra, tiếp đó nóng lòng chứng kiến sự tự do của chính mình.
 
@@ -126,9 +126,9 @@ Cách khu quân đội bên ngoài không xa là khu dân cư.
 
 Phía sau xóm làng khu dân cư có thể nhìn thấy dải biên cảnh đang lấp lánh ánh sắc mơ màng, phô bày vẻ huy hoàng rực rỡ.
 
-Một cây cầu hành lang cấm đặt chân nằm ngay trước mặt; ra được ngoài này rồi, Phương Bạch Tuần phải liên hệ với Hàng Trác tìm cách đi gặp thợ săn tiền thưởng một chuyến, tốt nhất là có thể tự mình tiến vào sâu trong biên cảnh, tìm ra nội dung giao dịch năm xưa giữa cha anh và đám thợ săn tiền thưởng.
+Một cây cầu hành lang cấm đặt chân nằm ngay trước mặt; ra được ngoài này rồi, Phương Bạch Tuần phải liên hệ với Hàng Trác tìm cách đi gặp thợ săn tiền thưởng một chuyến, tốt nhất là có thể tự mình tiến vào sâu trong biên cảnh, tìm ra nội dung giao dịch năm xưa giữa cha cậu và đám thợ săn tiền thưởng.
 
-Sau đó…… anh còn đang sắp xếp tiếp kế hoạch phía sau, vô tình ngước mắt lên liền sững sờ đứng chôn chân tại chỗ.
+Sau đó…… cậu còn đang sắp xếp tiếp kế hoạch phía sau, vô tình ngước mắt lên liền sững sờ đứng chôn chân tại chỗ.
 
 Dường như chẳng còn “sau đó” nào nữa.
 
@@ -142,7 +142,7 @@ Chẳng nhìn rõ sắc mặt.
 
 Thế nhưng Phương Bạch Tuần theo bản năng bỗng thấy tim hơi run rẩy.
 
-Đồng thời trong lòng ngổn ngang nghĩ thầm: chiêu trò mới này là đang dắt anh đi dạo chơi đấy à?
+Đồng thời trong lòng ngổn ngang nghĩ thầm: chiêu trò mới này là đang dắt cậu đi dạo chơi đấy à?
 
 Tu Ân không hề nhìn về phía bất kỳ ai.
 
@@ -158,9 +158,9 @@ Phương Bạch Tuần nhanh chóng trấn tĩnh lại, tiếp tục giả bộ 
 
 Khung giờ này chỉ có chỗ này đổi gác, gần như là đường sống duy nhất.
 
-Tu Ân có lẽ chỉ dựa vào suy đoán mà đợi anh ở đây, chưa tới mức đã nhận ra thân phận thật của anh; bằng không với tính cách của Tu Ân thì chẳng thể bình tĩnh đến thế.
+Tu Ân có lẽ chỉ dựa vào suy đoán mà đợi cậu ở đây, chưa tới mức đã nhận ra thân phận thật của cậu; bằng không với tính cách của Tu Ân thì chẳng thể bình tĩnh đến thế.
 
-Anh quên mất trước cơn sóng thần nước biển thường rút cạn, ngay tâm bão trời lại quang mây tạnh.
+Cậu quên mất trước cơn sóng thần nước biển thường rút cạn, ngay tâm bão trời lại quang mây tạnh.
 
 Cái chết của hằng tinh rực rỡ nhưng lặng thinh.
 
@@ -192,7 +192,7 @@ Tiếng bước chân kia chẳng dừng lại, rời khỏi tầm mắt của T
 
 Tay hắn run lên, ánh hàn quang sắc bén của lưỡi dao găm rốt cuộc vẫn cứa rách bàn tay; vệt máu mảnh như sợi tơ, trên gốc lòng bàn tay tựa như vừa được khắc lên một dấu ấn yêu dị, bản thân hắn sắp sửa thuận thế rút cạn linh hồn, hiến tế cho vị thần minh cùng thánh điện chẳng biết chừng mực kia……
 
-Ai tới cũng được, miễn sao có thể khiến anh dừng bước.
+Ai tới cũng được, miễn sao có thể khiến cậu dừng bước.
 
 Từng sợi thần kinh của Tu Ân giật lên đau nhói từng hồi.
 

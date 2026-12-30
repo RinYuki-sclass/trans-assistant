@@ -6,11 +6,11 @@ Hắn cắn chặt phần thịt bên trong môi, cố kìm nén tiếng thở d
 
 Phương Bạch Tuần vẫn giữ vẻ mặt như chẳng hề hay biết gì.
 
-Anh không hiểu Tu Ân tự dưng áp sát lại làm gì, nhưng phản ứng cơ thể của Tu Ân thì anh vẫn nhận ra dễ dàng; lúc này thấy Tu Ân chịu thiệt nghẹn lời, Phương Bạch Tuần cảm thấy rất thú vị.
+Cậu không hiểu Tu Ân tự dưng áp sát lại làm gì, nhưng phản ứng cơ thể của Tu Ân thì cậu vẫn nhận ra dễ dàng; lúc này thấy Tu Ân chịu thiệt nghẹn lời, Phương Bạch Tuần cảm thấy rất thú vị.
 
-Thế nên anh cố tình trêu chọc, liên tục cọ qua đường eo và mạn đùi nhạy cảm của Tu Ân; sau khi đếm nhẩm xong một hiệp liền nhổm người dậy chứ không nằm xuống nữa, càng lúc càng áp sát Tu Ân hơn.
+Thế nên cậu cố tình trêu chọc, liên tục cọ qua đường eo và mạn đùi nhạy cảm của Tu Ân; sau khi đếm nhẩm xong một hiệp liền nhổm người dậy chứ không nằm xuống nữa, càng lúc càng áp sát Tu Ân hơn.
 
-Trong tầm mắt Tu Ân tràn ngập bóng dáng Phương Bạch Tuần, lại phủ kín cả cảm nhận lẫn khứu giác của hắn; Phương Bạch Tuần mỗi lúc một gần, gần đến mức Tu Ân chỉ cần cúi đầu là thấy rõ đường nét từng thớ cơ trên cơ thể anh, ngước mắt lên liền chạm ngay xương quai xanh đang phập phồng theo nhịp thở nhẹ.
+Trong tầm mắt Tu Ân tràn ngập bóng dáng Phương Bạch Tuần, lại phủ kín cả cảm nhận lẫn khứu giác của hắn; Phương Bạch Tuần mỗi lúc một gần, gần đến mức Tu Ân chỉ cần cúi đầu là thấy rõ đường nét từng thớ cơ trên cơ thể cậu, ngước mắt lên liền chạm ngay xương quai xanh đang phập phồng theo nhịp thở nhẹ.
 
 Tu Ân nuốt khan một ngụm nước bọt đầy khả nghi.
 
@@ -50,7 +50,7 @@ Tu Ân vừa khéo quay lại.
 
 Hắn cũng tham gia trao huân chương cho quân khu trưởng, nhưng tâm điểm chính vẫn là sân khấu của Ca Lạc Tư, thế nên hắn rút lui từ sớm để đi tìm Phương Bạch Tuần ngay lập tức.
 
-Đúng lúc nghe thấy lời bình phẩm mỉa mai của Phương Bạch Tuần, Tu Ân chẳng bận tâm tới sự vô lễ của anh, trái lại gật đầu giải thích: “Đúng là vậy, Nghiêm Sí xuất thân từ chi nhánh gia tộc, nhiều năm phục vụ trong Đoàn Kỵ sĩ, tình cảm dành cho Hoàng thất rất sâu đậm.”
+Đúng lúc nghe thấy lời bình phẩm mỉa mai của Phương Bạch Tuần, Tu Ân chẳng bận tâm tới sự vô lễ của cậu, trái lại gật đầu giải thích: “Đúng là vậy, Nghiêm Sí xuất thân từ chi nhánh gia tộc, nhiều năm phục vụ trong Đoàn Kỵ sĩ, tình cảm dành cho Hoàng thất rất sâu đậm.”
 
 Hắn không hề giấu giếm mà tiết lộ tin tức cho Phương Bạch Tuần: “Quân khu 6 vốn do gia tộc của Gia Tây Á thế tập nhiều đời, trước kia luôn chọn hậu bối được coi trọng nhất kế nhiệm chức quân khu trưởng vài năm, tiện cho việc thăng tiến sau khi trở về Chủ tinh.”
 
@@ -58,7 +58,7 @@ Phương Bạch Tuần: “Nhưng lần này chỉ là chi phụ?”
 
 Tu Ân nhấn mạnh: “Không chỉ thế, còn là chi phụ thuộc Đoàn Kỵ sĩ có quan hệ mật thiết với Hoàng thất.”
 
-Phương Bạch Tuần: “Cậu nghĩ nguyên nhân là gì.”
+Phương Bạch Tuần: “Anh nghĩ nguyên nhân là gì.”
 
 “Là cậu một lòng muốn điều tra,” Tu Ân không tỏ rõ thái độ, “Nguyên nhân phải để tự cậu đi tìm.”
 
@@ -76,7 +76,7 @@ Giờ đây có Tu Ân mang theo uy thế ngầm đứng chắn bên cạnh Phư
 
 Phương Bạch Tuần chẳng hề hay biết gì.
 
-Anh trầm ngâm giây lát rồi hỏi: “Hiện giờ thế lực của Nghiêm Sí trong quân khu có nhiều không, gia tộc của gã và Hoàng thất sau này sẽ chung sống ở đây thế nào.”
+Cậu trầm ngâm giây lát rồi hỏi: “Hiện giờ thế lực của Nghiêm Sí trong quân khu có nhiều không, gia tộc của gã và Hoàng thất sau này sẽ chung sống ở đây thế nào.”
 
 Ca Lạc Tư chẳng có dấu hiệu gì là định rời đi ngay lúc này.
 
@@ -88,33 +88,33 @@ Phương Bạch Tuần vô tình liếc sang, thấy người tới trông quen 
 
 Lần trước Tu Ân suýt nữa dọa người ta phát khóc.
 
-Phương Bạch Tuần: “Cậu nên thử khẩu vị mới xem, biết đâu lại thích.”
+Phương Bạch Tuần: “Anh nên thử khẩu vị mới xem, biết đâu lại thích.”
 
 Ánh mắt Tu Ân hơi ngưng lại.
 
-Ánh nhìn lạnh lẽo của hắn rơi xuống người Hy Nhĩ; hắn vẫn còn nhớ lần trước Phương Bạch Tuần trò chuyện cười nói vui vẻ với đối phương, vậy mà đến tận bây giờ anh vẫn còn nói đỡ cho kẻ này sao?
+Ánh nhìn lạnh lẽo của hắn rơi xuống người Hy Nhĩ; hắn vẫn còn nhớ lần trước Phương Bạch Tuần trò chuyện cười nói vui vẻ với đối phương, vậy mà đến tận bây giờ cậu vẫn còn nói đỡ cho kẻ này sao?
 
 “Không cần.” Tu Ân trầm giọng từ chối.
 
-Phương Bạch Tuần: “Tùy cậu.”
+Phương Bạch Tuần: “Tùy anh.”
 
 “Chỉ thế thôi à?” Tu Ân nhíu chặt đầu mày, chất vấn Phương Bạch Tuần.
 
-Anh thấy khó hiểu vô cùng, liếc nhìn sắc mặt thất thường bỗng dưng nổi cơn của Tu Ân, ngập ngừng hỏi: “Kỳ mẫn cảm của cậu lại đến nữa sao?”
+Cậu thấy khó hiểu vô cùng, liếc nhìn sắc mặt thất thường bỗng dưng nổi cơn của Tu Ân, ngập ngừng hỏi: “Kỳ mẫn cảm của anh lại đến nữa sao?”
 
 Sao hễ cứ tới những dịp thế này lại đụng trúng trạng thái bất ổn của hắn thế.
 
-Phương Bạch Tuần ra hiệu cho người phục vụ có thể rời đi, còn mình tự tìm một góc nghỉ ngơi; thấy Tu Ân im lặng không nói lời nào đi theo sát bên cạnh, anh hơi lấy làm lạ.
+Phương Bạch Tuần ra hiệu cho người phục vụ có thể rời đi, còn mình tự tìm một góc nghỉ ngơi; thấy Tu Ân im lặng không nói lời nào đi theo sát bên cạnh, cậu hơi lấy làm lạ.
 
-Anh hỏi: “Cậu không cần đi tiêm một mũi à.”
+Cậu hỏi: “Anh không cần đi tiêm một mũi à.”
 
 “Tôi rất khỏe.” Tu Ân nghiến răng hạ giọng nói: “Không phiền cậu phải bận tâm.”
 
-Phương Bạch Tuần: “Cậu biết chừng mực là được.” Quả thực chẳng cần anh phải bận tâm.
+Phương Bạch Tuần: “Anh biết chừng mực là được.” Quả thực chẳng cần cậu phải bận tâm.
 
 Tu Ân đợi mãi chẳng thấy bất kỳ lời giải thích nào.
 
-Hắn nhắm mắt hít sâu một hơi, ánh nhìn nặng nề khóa chặt lấy Phương Bạch Tuần; thấy anh dửng dưng không chút động lòng thì thôi đi, đến cả ý định giải thích trong thần sắc cũng chẳng hề có, cơn khó chịu vừa nén xuống lại bùng lên dữ dội.
+Hắn nhắm mắt hít sâu một hơi, ánh nhìn nặng nề khóa chặt lấy Phương Bạch Tuần; thấy cậu dửng dưng không chút động lòng thì thôi đi, đến cả ý định giải thích trong thần sắc cũng chẳng hề có, cơn khó chịu vừa nén xuống lại bùng lên dữ dội.
 
 “Phương Bạch Tuần.”
 
@@ -124,13 +124,13 @@ Mi mắt Tu Ân giật nhẹ, bất giác liếc nhanh về phía người phụ
 
 “Cái gì cơ?”
 
-Còn cái gì được nữa, đương nhiên là giải thích rõ ràng vì sao anh lại trò chuyện vui vẻ như thế với một tên phục vụ mặt mũi xinh đẹp, bây giờ ngay trước mặt hắn còn định câu dẫn người khác lần nữa.
+Còn cái gì được nữa, đương nhiên là giải thích rõ ràng vì sao cậu lại trò chuyện vui vẻ như thế với một tên phục vụ mặt mũi xinh đẹp, bây giờ ngay trước mặt hắn còn định câu dẫn người khác lần nữa.
 
-Tu Ân gần như ép hỏi, Phương Bạch Tuần bất lực hồi tưởng lại những gì đã xảy ra hôm nay, cuối cùng xác nhận chắc nịch: “Không có, hiện tại cậu thật sự không sao đấy chứ.”
+Tu Ân gần như ép hỏi, Phương Bạch Tuần bất lực hồi tưởng lại những gì đã xảy ra hôm nay, cuối cùng xác nhận chắc nịch: “Không có, hiện tại anh thật sự không sao đấy chứ.”
 
 “Rất tốt……”
 
-Tu Ân tự buông xuôi mà nhìn sâu vào vị trí con chip nơi xương quai xanh của anh, chợt đứng dậy từ trên cao nhìn xuống Phương Bạch Tuần, nói thẳng thừng: “Đúng vậy, kỳ mẫn cảm của tôi lại đến nữa, có cậu ở đây không cần phải tiêm thuốc.”
+Tu Ân tự buông xuôi mà nhìn sâu vào vị trí con chip nơi xương quai xanh của cậu, chợt đứng dậy từ trên cao nhìn xuống Phương Bạch Tuần, nói thẳng thừng: “Đúng vậy, kỳ mẫn cảm của tôi lại đến nữa, có cậu ở đây không cần phải tiêm thuốc.”
 
 Hắn dùng mũi chân gạt mở hai chân Phương Bạch Tuần, giẫm lên mép chiếc sofa đơn, dáng vẻ như mang theo mưa gió bão bùng đè ép xuống.
 
@@ -142,37 +142,37 @@ Cảm giác áp bức cực mạnh khiến người ta chẳng dám nảy sinh �
 
 “Ở đây?” Phương Bạch Tuần nhíu mày.
 
-Anh không tán thành, trượt người lùi về sau, tách khỏi cẳng chân Tu Ân đang bọc trong lớp vải cắt may vừa vặn.
+Cậu không tán thành, trượt người lùi về sau, tách khỏi cẳng chân Tu Ân đang bọc trong lớp vải cắt may vừa vặn.
 
-Anh đề nghị: “Kỳ mẫn cảm của cậu cũng dày đặc quá mức, cơ thể rốt cuộc bị làm sao thế? So với việc bị đánh dấu thì giờ cậu nên đi khám bác sĩ.”
+Cậu đề nghị: “Kỳ mẫn cảm của anh cũng dày đặc quá mức, cơ thể rốt cuộc bị làm sao thế? So với việc bị đánh dấu thì giờ anh nên đi khám bác sĩ.”
 
-“Cậu bình tĩnh chút đi.” Phương Bạch Tuần vừa nói vừa gõ nhẹ lên đầu gối Tu Ân đang không ngừng áp sát đè xuống, “Bỏ ra, đừng làm loạn ở đây.”
+“Anh bình tĩnh chút đi.” Phương Bạch Tuần vừa nói vừa gõ nhẹ lên đầu gối Tu Ân đang không ngừng áp sát đè xuống, “Bỏ ra, đừng làm loạn ở đây.”
 
-Tu Ân gần như chồm hẳn người tới ép đầu gối lên thân anh, Phương Bạch Tuần liên tục lùi lại cho đến khi lưng dán chặt vào thành ghế, còn Tu Ân toại nguyện chiếm trọn khoảng không trước mặt anh.
+Tu Ân gần như chồm hẳn người tới ép đầu gối lên thân cậu, Phương Bạch Tuần liên tục lùi lại cho đến khi lưng dán chặt vào thành ghế, còn Tu Ân toại nguyện chiếm trọn khoảng không trước mặt cậu.
 
 Cẳng chân đè ngang ngực Phương Bạch Tuần, đầu gối nghiến lên vị trí xương quai xanh; Tu Ân nâng cằm Phương Bạch Tuần lên cười lạnh: “Lần trước chẳng phải làm rất chủ động sao, tại sao lần này lại không chịu, vì lần này trông tôi dễ nói chuyện quá à?”
 
 “Có cần tôi dọa cho nhóc con cậu thích sợ thêm lần nữa không?”
 
-Phương Bạch Tuần: “Cậu đang nói cái gì vậy? Tôi thấy chúng ta không nên lãng phí thời gian vào những chuyện chẳng đâu vào đâu.”
+Phương Bạch Tuần: “Anh đang nói cái gì vậy? Tôi thấy chúng ta không nên lãng phí thời gian vào những chuyện chẳng đâu vào đâu.”
 
-Anh ngoảnh mặt đi, cảm thấy vẫn phải tìm cơ hội hỏi cho ra nhẽ tình trạng cơ thể của Tu Ân; Tu Ân bây giờ cực kỳ dễ kích động, trạng thái này bất ổn đến mức cực đoan, rất có thể là do ảnh hưởng từ tinh thần lực rối loạn.
+Cậu ngoảnh mặt đi, cảm thấy vẫn phải tìm cơ hội hỏi cho ra nhẽ tình trạng cơ thể của Tu Ân; Tu Ân bây giờ cực kỳ dễ kích động, trạng thái này bất ổn đến mức cực đoan, rất có thể là do ảnh hưởng từ tinh thần lực rối loạn.
 
 Vì một nguyên nhân nào đó, Phương Bạch Tuần vốn chẳng thích những người dễ bị cảm xúc chi phối.
 
 “Cậu thấy ở bên tôi là lãng phí thời gian?” Bàn tay đang bóp cằm Phương Bạch Tuần của Tu Ân siết chặt.
 
-Phương Bạch Tuần: “Cậu đang hiểu sai ý tôi.”
+Phương Bạch Tuần: “Anh đang hiểu sai ý tôi.”
 
-Anh bình thản cụp mắt, liếc nhìn bàn tay thon dài rõ đốt xương của Tu Ân, nhắc nhở: “Thu bớt lực lại, sẽ để lại dấu đấy.”
+Cậu bình thản cụp mắt, liếc nhìn bàn tay thon dài rõ đốt xương của Tu Ân, nhắc nhở: “Thu bớt lực lại, sẽ để lại dấu đấy.”
 
-Sau đó bất đắc dĩ nói: “Đi thôi, tìm một chỗ giải quyết vấn đề của cậu trước.”
+Sau đó bất đắc dĩ nói: “Đi thôi, tìm một chỗ giải quyết vấn đề của anh trước.”
 
-Anh gỡ tay Tu Ân ra, đầu ngón tay chạm nhẹ liền buông, cuối cùng đặt lên đường quai hàm sắc bén của hắn, dùng đầu ngón tay xoa nhẹ vỗ về: “Đừng cãi nhau, có nhu cầu không phải lỗi của cậu.”
+Cậu gỡ tay Tu Ân ra, đầu ngón tay chạm nhẹ liền buông, cuối cùng đặt lên đường quai hàm sắc bén của hắn, dùng đầu ngón tay xoa nhẹ vỗ về: “Đừng cãi nhau, có nhu cầu không phải lỗi của anh.”
 
-Quai hàm căng cứng của Tu Ân dần thả lỏng, được anh vuốt ve đến mức nheo mắt lại, ánh nhìn trở nên lười biếng.
+Quai hàm căng cứng của Tu Ân dần thả lỏng, được cậu vuốt ve đến mức nheo mắt lại, ánh nhìn trở nên lười biếng.
 
-Tâm trạng bực bội hung bạo dịu đi rất nhiều, hơi thở hắn kéo dài êm dịu, tựa như tan chảy trong sự vỗ về ấm áp ấy; chiếc chân đang đè ép Phương Bạch Tuần cũng thuận thế thu về, nắm tay anh kéo ra ngoài.
+Tâm trạng bực bội hung bạo dịu đi rất nhiều, hơi thở hắn kéo dài êm dịu, tựa như tan chảy trong sự vỗ về ấm áp ấy; chiếc chân đang đè ép Phương Bạch Tuần cũng thuận thế thu về, nắm tay cậu kéo ra ngoài.
 
 Nhưng đúng khoảnh khắc xoay người, sắc mặt Tu Ân lại tối sầm xuống.
 
@@ -186,7 +186,7 @@ Liên tiếp nhiều lần thấy Tu Ân và Phương Bạch Tuần đi cùng nh
 
 Phương Bạch Tuần mặc kệ cậu ta đánh giá gương mặt sau khi ngụy trang chẳng có chút điểm nhấn nào của mình.
 
-Anh giữ thái độ cung kính nhưng cứng nhắc đáp lời Ca Lạc Tư, lại chào hỏi Nghiêm Sí xong liền lặng lẽ đứng bên cạnh Tu Ân.
+Cậu giữ thái độ cung kính nhưng cứng nhắc đáp lời Ca Lạc Tư, lại chào hỏi Nghiêm Sí xong liền lặng lẽ đứng bên cạnh Tu Ân.
 
 Họ bắt đầu nhắc tới đám tù nhân kia.
 

@@ -16,7 +16,7 @@ Hệt như hai pho tượng giả.
 
 Môi trường xung quanh đại khái không khác biệt gì so với căn nhà an toàn từng giam giữ Phương Bạch Tuần trước kia; cũng là bọc đệm mềm toàn bộ, không có bất kỳ mối nguy hiểm an toàn nào.
 
-Nếu Phương Bạch Tuần có mặt ở đây, hẳn anh sẽ thấy may mắn vì trước kia Tu Ân đối với mình coi như vẫn còn nương tay, chưa bao giờ để xảy ra cảnh tượng như bị cỗ máy lạnh lẽo nhìn chằm chằm suốt thời gian dài thế này.
+Nếu Phương Bạch Tuần có mặt ở đây, hẳn cậu sẽ thấy may mắn vì trước kia Tu Ân đối với mình coi như vẫn còn nương tay, chưa bao giờ để xảy ra cảnh tượng như bị cỗ máy lạnh lẽo nhìn chằm chằm suốt thời gian dài thế này.
 
 Người có phòng tuyến tâm lý hơi yếu ớt một chút, ở lâu trong môi trường không có bất kỳ phản hồi nào như vậy, sẽ nảy sinh cảm giác tách rời khỏi thế giới.
 
@@ -82,7 +82,7 @@ Chẳng qua chỉ là một kẻ vô danh tiểu tốt xuất thân từ gia t�
 
 Phi Lâm hết sức kinh ngạc: “Sao ngài lại nghĩ như vậy, ngài Kiểm sát trưởng đang chủ trì công tác kiểm soát toàn diện mẫu hạm, đề phòng nghiêm ngặt dị thú làm tổ trên tàu, cũng là để đảm bảo an toàn cho ngài và ngài Quân khu trưởng.”
 
-Cùng lúc đó, ở ngoài góc nhìn hình chiếu, đôi tay không xuất hiện trong khung hình của Phi Lâm điên cuồng thao tác, liên lạc với Phương Bạch Tuần bảo anh mau chóng đưa Tu Ân tới giải vây.
+Cùng lúc đó, ở ngoài góc nhìn hình chiếu, đôi tay không xuất hiện trong khung hình của Phi Lâm điên cuồng thao tác, liên lạc với Phương Bạch Tuần bảo cậu mau chóng đưa Tu Ân tới giải vây.
 
 Nhưng mãi vẫn không có ai bắt máy.
 
@@ -96,9 +96,9 @@ Nhưng nếu giữ mặt lạnh không nói tiếng nào, chắc vẫn… dọa 
 
 Phương Bạch Tuần lúc đó đang trực tiếp quan sát tại phòng thí nghiệm.
 
-Bên cạnh anh là Hàng Trác vừa được thả ra từ đại lao, người từng bị Tu Ân giam giữ trước kia.
+Bên cạnh cậu là Hàng Trác vừa được thả ra từ đại lao, người từng bị Tu Ân giam giữ trước kia.
 
-Anh nhướng mày liếc nhìn gã đang đầy bụng oán khí, nhạt giọng nói: “May nhờ cậu ấy âm sai dương thác vớt ông lên sớm, ông mới khỏi phải ở bên dưới bị dị thú đuổi chạy trối chết, ngồi đó mà mừng thầm đi.”
+Cậu nhướng mày liếc nhìn gã đang đầy bụng oán khí, nhạt giọng nói: “May nhờ cậu ấy âm sai dương thác vớt ông lên sớm, ông mới khỏi phải ở bên dưới bị dị thú đuổi chạy trối chết, ngồi đó mà mừng thầm đi.”
 
 Hàng Trác há hốc miệng, khó tin nhìn Phương Bạch Tuần đang mở to mắt tẩy trắng cho Tu Ân: “Cậu có chút lương tâm nào không thế.”
 
@@ -108,9 +108,9 @@ Nếu không tự dưng yên lành làm sao mình lại bị khám nhà, đống
 
 Phương Bạch Tuần chẳng đời nào nói cho gã biết chuyện Tu Ân bắt người chẳng qua vì hai đứa cãi nhau.
 
-Tu Ân cần giữ thể diện. Anh cũng cần.
+Tu Ân cần giữ thể diện. Cậu cũng cần.
 
-Thế là anh gật đầu đầy bất cần, mặc kệ Hàng Trác đoán mò: “Chẳng phải đống thuốc gây ảo giác vi phạm quy định của ông chính là lý do bị bắt giam sao, kêu oan cái gì?”
+Thế là cậu gật đầu đầy bất cần, mặc kệ Hàng Trác đoán mò: “Chẳng phải đống thuốc gây ảo giác vi phạm quy định của ông chính là lý do bị bắt giam sao, kêu oan cái gì?”
 
 Hàng Trác nghẹn họng.
 
@@ -118,7 +118,7 @@ Hàng Trác nghẹn họng.
 
 Gã nhìn Phương Bạch Tuần đầy thất vọng, đau lòng khôn xiết: “Hai người các cậu thay phiên nhau vờn tôi đúng không? Thế tình nghĩa hoạn nạn có nhau lúc chạy trốn ban đầu của chúng ta đâu, chẳng lẽ cũng là trò vui tình thú của hai người à.”
 
-Sắc mặt gã khó coi nhìn chằm chằm Phương Bạch Tuần, đòi anh cho mình một lời giải thích.
+Sắc mặt gã khó coi nhìn chằm chằm Phương Bạch Tuần, đòi cậu cho mình một lời giải thích.
 
 Phương Bạch Tuần liếc gã một cái, lặng lẽ dời tầm mắt: “Nếu không muốn ra ngoài, bây giờ tôi có thể tiễn ông quay về.”
 
@@ -128,7 +128,7 @@ Ngồi tù, rồi chờ kiểm kê số chất gây nghiện gây ảo giác gã
 
 Còn hôm nay đưa Hàng Trác đi cùng là vì một chuyện khác Phương Bạch Tuần mới phát hiện ra, thấy cần thiết phải liên kết với nguyên nhân khiến Hàng Trác căm hận hoàng thất và giới quý tộc.
 
-Anh dường như đã biết lý do Tạp Lạc Tư tới biên cảnh, thậm chí sai người tiến vào ổ thú.
+Cậu dường như đã biết lý do Tạp Lạc Tư tới biên cảnh, thậm chí sai người tiến vào ổ thú.
 
 -
 
@@ -138,27 +138,27 @@ Thuốc gây ảo giác chỉ là chuyện nhỏ, thứ thuốc trộn lẫn bê
 
 Đồng thời, Hàng Trác cũng nghe ra ẩn ý trong lời Phương Bạch Tuần.
 
-Nghe giọng điệu hiện tại của anh, trước mắt dường như chưa có ý định truy cứu gã?
+Nghe giọng điệu hiện tại của cậu, trước mắt dường như chưa có ý định truy cứu gã?
 
 Ánh nhìn gã hướng về Phương Bạch Tuần trở nên phức tạp; đi theo sau lưng Phương Bạch Tuần, gã lẩm bẩm khẽ: “Biết ngay cậu cũng chẳng phải hạng tử tế gì.”
 
 Phòng thí nghiệm đang kiểm tra viên tinh thể ấu thú mà ban đầu Phương Bạch Tuần mang về.
 
-Trạng thái chờ tiến hóa chưa hoàn thiện, là mẫu vật nghiên cứu vô cùng tươi sống; dù Tu Ân từng nổi trận lôi đình, bản thân Phương Bạch Tuần cũng vì thế chịu chút ảnh hưởng, nhưng anh vẫn thấy may mắn vì mình đã chọn mang nó ra ngoài.
+Trạng thái chờ tiến hóa chưa hoàn thiện, là mẫu vật nghiên cứu vô cùng tươi sống; dù Tu Ân từng nổi trận lôi đình, bản thân Phương Bạch Tuần cũng vì thế chịu chút ảnh hưởng, nhưng cậu vẫn thấy may mắn vì mình đã chọn mang nó ra ngoài.
 
 Nghĩ tới đây, Phương Bạch Tuần chợt nhớ ra dường như mình vẫn luôn bỏ sót chuyện này.
 
-Anh tiện miệng hỏi đội trưởng đội y tế một câu: “Ban đầu lúc tôi từ bên trong biên cảnh quay về, trong cơ thể dường như có sót lại một phần năng lượng của tinh thể, giờ sao rồi?”
+Cậu tiện miệng hỏi đội trưởng đội y tế một câu: “Ban đầu lúc tôi từ bên trong biên cảnh quay về, trong cơ thể dường như có sót lại một phần năng lượng của tinh thể, giờ sao rồi?”
 
 Chuyện này trước nay vẫn do Tu Ân để tâm.
 
-Anh thì bị giam giữ, chính Phương Bạch Tuần cũng chẳng rõ Tu Ân đã để tâm tới bước nào.
+Cậu thì bị giam giữ, chính Phương Bạch Tuần cũng chẳng rõ Tu Ân đã để tâm tới bước nào.
 
 Đội trưởng đội y tế rơi vào thế giằng co.
 
 Xem ra các hạ vẫn chưa biết trong người mình vẫn còn lưu lại năng lượng tinh thể, lúc nào cũng có nguy cơ bị năng lượng dị thú làm rối loạn tin tức tố.
 
-Ngài Kiểm sát trưởng từng nghiêm lệnh cấm không được nói cho anh biết; vả lại trước đó đã dùng không ít thuốc, Phương Bạch Tuần trong thời gian gần cũng sẽ không tái phát… có lẽ có thể cầm cự tới lúc ngài Kiểm sát trưởng tỉnh táo lại, do chính Tu Ân đích thân nói cho anh.
+Ngài Kiểm sát trưởng từng nghiêm lệnh cấm không được nói cho cậu biết; vả lại trước đó đã dùng không ít thuốc, Phương Bạch Tuần trong thời gian gần cũng sẽ không tái phát… có lẽ có thể cầm cự tới lúc ngài Kiểm sát trưởng tỉnh táo lại, do chính Tu Ân đích thân nói cho cậu.
 
 Đội trưởng do dự hồi lâu, uy thế của Tu Ân chiếm thế thượng phong, ông ta vẫn lắc đầu đáp: “Không có ảnh hưởng gì lớn, tư liệu gốc nằm ở chỗ ngài Kiểm sát trưởng, ngài có thể tới kho dữ liệu của ngài ấy để tìm.”
 
@@ -166,7 +166,7 @@ Ngài Kiểm sát trưởng từng nghiêm lệnh cấm không được nói cho
 
 Việc cấp bách hiện tại là tập trung nguồn lực, một là dùng để mau chóng giúp Tu Ân khôi phục bình thường, hai là dùng để nghiên cứu suy đoán của bản thân.
 
-Anh dẫn Hàng Trác đi sâu vào trong hơn, cuối cùng giải thích một câu: “Tôi nhớ cha mẹ ông năm xưa là vì bị Đế quốc cưỡng ép tiêm thuốc khống chế, mới dẫn đến phát điên mà chết?”
+Cậu dẫn Hàng Trác đi sâu vào trong hơn, cuối cùng giải thích một câu: “Tôi nhớ cha mẹ ông năm xưa là vì bị Đế quốc cưỡng ép tiêm thuốc khống chế, mới dẫn đến phát điên mà chết?”
 
 Hàng Trác lạnh mặt xuống.
 
@@ -184,11 +184,11 @@ Gia tộc Ngải Nhĩ Tư Lai Đặc nắm giữ biên cảnh, cùng một Phư�
 
 Phương Bạch Tuần không quấy rầy sự lựa chọn khó khăn của gã.
 
-Anh nhận được yêu cầu liên lạc từ Tu Ân, thấy hơi đau đầu.
+Cậu nhận được yêu cầu liên lạc từ Tu Ân, thấy hơi đau đầu.
 
 Mới ra ngoài có hai tiếng, còn chưa kịp bắt tay vào làm gì, Tu Ân ngủ dậy đã đòi tìm người.
 
-Anh tránh khỏi Hàng Trác, nhìn thấy hình chiếu bán thân của Tu Ân: “Bảo bối, bây giờ tôi quay về tìm cậu nhé?”
+Cậu tránh khỏi Hàng Trác, nhìn thấy hình chiếu bán thân của Tu Ân: “Bảo bối, bây giờ tôi quay về tìm anh nhé?”
 
 Trong lòng chuẩn bị sẵn sàng cho màn lên án trước tiên của Tu Ân.
 

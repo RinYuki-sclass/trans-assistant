@@ -26,11 +26,11 @@ Những con sâu mọt bám rễ bên dưới Đế quốc hút máu rút tủy 
 
 Ít nhất Quân khu 6 cũng nằm dưới sự khống chế của hoàng thất, ngoài ra còn bao nhiêu nơi nữa?
 
-Anh lặng lẽ bước theo sau Lư Đạt.
+Cậu lặng lẽ bước theo sau Lư Đạt.
 
 Cánh cửa khép lại, bên trong tối đen như mực.
 
-Đột nhiên, một luồng hơi thở bất ngờ áp sát Phương Bạch Tuần, anh cảm nhận được sau lưng có vật gì đó đang dí sát, khẽ cười một tiếng: “Không giữ chữ tín thế à?”
+Đột nhiên, một luồng hơi thở bất ngờ áp sát Phương Bạch Tuần, cậu cảm nhận được sau lưng có vật gì đó đang dí sát, khẽ cười một tiếng: “Không giữ chữ tín thế à?”
 
 Mười phút trước.
 
@@ -44,7 +44,7 @@ Phương Bạch Tuần ậm ừ đáp lời: “Tự nhiên.”
 
 Lạch cạch hai tiếng kim loại rơi xuống đất, Phương Bạch Tuần buông vũ khí, giơ hai tay ngang tầm vai.
 
-Anh hỏi với giọng nhẹ bẫng: “Có lời gì mà ở bên ngoài không tiện hỏi sao?”
+Cậu hỏi với giọng nhẹ bẫng: “Có lời gì mà ở bên ngoài không tiện hỏi sao?”
 
 “Bớt nói nhảm!”
 
@@ -54,13 +54,13 @@ Mật thất là địa bàn của mình, Lư Đạt gằn giọng hung dữ: �
 
 Cách ngần ấy năm đột nhiên xuất hiện, lại còn tìm trúng phóc chỗ mình, mở miệng ra là đòi điều tra chuyện năm xưa.
 
-Lư Đạt đủ thận trọng, không hề tin ngay lời lẽ của Phương Bạch Tuần; một tay cầm lưỡi dao chắn ngang trước người anh, một tay nắm súng dí chặt sau thắt lưng anh.
+Lư Đạt đủ thận trọng, không hề tin ngay lời lẽ của Phương Bạch Tuần; một tay cầm lưỡi dao chắn ngang trước người cậu, một tay nắm súng dí chặt sau thắt lưng cậu.
 
-Trả lời sai một câu thôi cũng đủ lấy mạng anh.
+Trả lời sai một câu thôi cũng đủ lấy mạng cậu.
 
 “Ông không muốn giết tôi đâu.” Phương Bạch Tuần chậm rãi lên tiếng.
 
-Anh coi như không thấy lưỡi dao trước cổ, xoay người lại; dưới ánh sáng mờ tối chỉ nhìn rõ đường nét khuôn mặt, cùng tia hàn quang của lưỡi dao thoáng lướt qua dưới cằm.
+Cậu coi như không thấy lưỡi dao trước cổ, xoay người lại; dưới ánh sáng mờ tối chỉ nhìn rõ đường nét khuôn mặt, cùng tia hàn quang của lưỡi dao thoáng lướt qua dưới cằm.
 
 Phương Bạch Tuần giơ tay xé toạc một phần cổ áo, để lộ khối vuông nhỏ đang phát ánh sáng yếu ớt trước xương quai xanh: “Giết tôi thì sẽ có người biết; ông có ba ngày giúp tôi vào biên cảnh, giờ chỉ còn hai ngày rưỡi.”
 
@@ -70,7 +70,7 @@ Còn rốt cuộc nơi khác là thiên đường, địa ngục hay nhà tù, �
 
 Phương Bạch Tuần không đưa ra bất kỳ đảm bảo nào.
 
-Bởi vì nếu không thể trở về trong vòng ba ngày, chính anh có khi cũng là một mắt xích chịu vạ lây.
+Bởi vì nếu không thể trở về trong vòng ba ngày, chính cậu có khi cũng là một mắt xích chịu vạ lây.
 
 “Thứ gì thế.”
 
@@ -84,7 +84,7 @@ Người bình thường nhà nào lại đi cấy chip vào cơ thể chứ.
 
 Phương Bạch Tuần mặc kệ ông ta đoán mò, nghiêng người thoát khỏi sự khống chế của Lư Đạt, giục: “Chẳng phải ông bảo vào mật thất lấy đồ sao, giờ đi được chưa, tranh thủ thời gian, bốn mươi tám tiếng nữa tôi buộc phải rời đi.”
 
-Anh sờ soạng tìm thấy công tắc đèn trong mật thất.
+Cậu sờ soạng tìm thấy công tắc đèn trong mật thất.
 
 Ánh sáng dịu nhẹ từ trần nhà đổ xuống, phủ khắp căn phòng tối, để lộ đủ loại trang bị giấu kín đầy một gian; lúc giao thủ ban nãy, vũ khí của đám người kia chính là do gã cao gầy canh cửa lấy từ trong này ra.
 
@@ -94,7 +94,7 @@ Trên tường treo không ít chiến lợi phẩm mang chất liệu thô ráp
 
 Kể cả Lư Đạt lẫn đám người bên ngoài kia, tất cả đều là thợ săn tiền thưởng ẩn cư tại chốn này; dù Lư Đạt tự nhận mình đã giải nghệ, trong đám người ấy ông ta vẫn giữ địa vị nhất định.
 
-“Tôi chỉ cần một mình ông, bảo đám thuộc hạ của ông giữ mồm giữ miệng cho chặt.” Anh nhắc nhở Lư Đạt.
+“Tôi chỉ cần một mình ông, bảo đám thuộc hạ của ông giữ mồm giữ miệng cho chặt.” Cậu nhắc nhở Lư Đạt.
 
 Lư Đạt đang bực bội lấy đồ bảo hộ, nghe vậy liền đáp trả: “Ở chỗ tôi mỗi người ra nhiệm vụ đều tốn tiền cả đấy, cậu mơ đẹp ghê.”
 
@@ -104,9 +104,9 @@ Lư Đạt đang bực bội lấy đồ bảo hộ, nghe vậy liền đáp tr�
 
 Phương Bạch Tuần chẳng buồn chấp nhặt với ông ta, tiếp tục ngắm nghía đồ trang trí treo trên tường.
 
-Bỗng anh bắt gặp một khung ảnh nhỏ bằng lòng bàn tay, bên trong chẳng rõ chứa vật chất gì, vừa giống cát lại vừa tựa chất nhầy khô đặc, lấp lánh ánh vàng ẩn chứa tia sáng lưu chuyển; anh thử cầm lên tay, phát hiện bên trong là chất lỏng đặc sánh như thạch rau câu nấu quánh.
+Bỗng cậu bắt gặp một khung ảnh nhỏ bằng lòng bàn tay, bên trong chẳng rõ chứa vật chất gì, vừa giống cát lại vừa tựa chất nhầy khô đặc, lấp lánh ánh vàng ẩn chứa tia sáng lưu chuyển; cậu thử cầm lên tay, phát hiện bên trong là chất lỏng đặc sánh như thạch rau câu nấu quánh.
 
-“Đây là thứ gì?” Anh nổi hứng tò mò.
+“Đây là thứ gì?” Cậu nổi hứng tò mò.
 
 Trong khung ảnh tựa hồ cất giữ một dải ngân hà vàng óng lấp lánh, đang chậm rãi trôi chảy.
 
@@ -142,7 +142,7 @@ Vẫn đang bận sao?
 
 Vậy thì không làm phiền nữa.
 
-Thế là anh quay sang nhắn cho Phi Lâm, gửi tọa độ đại khái đã ẩn vị trí cụ thể cùng tin tức Quân đoàn 3 thu phí bảo kê trái phép trong dân gian sang đó.
+Thế là cậu quay sang nhắn cho Phi Lâm, gửi tọa độ đại khái đã ẩn vị trí cụ thể cùng tin tức Quân đoàn 3 thu phí bảo kê trái phép trong dân gian sang đó.
 
 Ngay khoảnh khắc gửi thành công, đầu bên kia lập tức tiếp nhận, nhưng mãi chẳng thấy hồi âm.
 
@@ -188,11 +188,11 @@ Hồi lâu sau, Tu Ân trầm giọng ra lệnh: “Làm theo lời cậu ta nó
 
 Dáng người Phi Lâm vững chãi, nhưng trạng thái căng cứng không chút sơ hở, kỳ thực sải bước dồn dập chạy biến như trốn nạn; để lại Tu Ân khép mắt, không thèm nhìn từng dòng tin nhắn lộ rõ ý đồ nịnh nọt lướt qua trước mặt nữa.
 
-Vậy thì đợi anh ba ngày.
+Vậy thì đợi cậu ba ngày.
 
 Còn nếu sau ba ngày vẫn chưa quay về… Tu Ân chĩa mũi kim vào cổ tay, chậm rãi đẩy vào một ống thuốc ức chế; cảm giác tê lạnh mơ hồ từ cẳng tay truyền khắp nửa thân người, hắn lấy lại bình tĩnh, đầu óc thanh tỉnh.
 
-Báo cáo xét nghiệm nước thải tại nơi ở chỉ rõ mười mươi, hóa ra ngay từ lúc điều chỉnh dược tính anh đã không hề uống thuốc, hẳn là Phương Bạch Tuần lúc này đầu óc cũng đang tỉnh táo lắm.
+Báo cáo xét nghiệm nước thải tại nơi ở chỉ rõ mười mươi, hóa ra ngay từ lúc điều chỉnh dược tính cậu đã không hề uống thuốc, hẳn là Phương Bạch Tuần lúc này đầu óc cũng đang tỉnh táo lắm.
 
 ……
 
@@ -202,9 +202,9 @@ Tinh Châu vừa khéo đang trong kỳ nghỉ phép, mượn cớ về thăm gi
 
 “Cậu tới đây làm gì?” Phương Bạch Tuần vốn có ý ít qua lại với cậu ta.
 
-Bản thân anh thì sao cũng được.
+Bản thân cậu thì sao cũng được.
 
-Tinh Châu đang ở trong quân đoàn của Tu Ân, bớt qua lại với anh sẽ an toàn hơn cho chính bản thân cậu ta.
+Tinh Châu đang ở trong quân đoàn của Tu Ân, bớt qua lại với cậu sẽ an toàn hơn cho chính bản thân cậu ta.
 
 “Tôi có việc chính sự,” hàng chân mày tuấn tú của Tinh Châu nhíu chặt, sắc mặt đầy vẻ nghiêm trọng: “Còn nhớ lúc trước khi anh trốn ra ngoài từng tìm tôi dò hỏi tin tức biên cảnh không, chỗ tôi có phát hiện mới.”
 

@@ -2,7 +2,7 @@ Chương 71: Bất công
 
 Nhóm Phương Bạch Tuần bị giam giữ chung một chỗ.
 
-Ý thức anh mơ màng, tất cả nhờ vào thứ thuốc mà chẳng lâu trước Cách Lâm Lạc Trạch định cưỡng ép đưa anh đi đã dùng lên người anh.
+Ý thức cậu mơ màng, tất cả nhờ vào thứ thuốc mà chẳng lâu trước Cách Lâm Lạc Trạch định cưỡng ép đưa cậu đi đã dùng lên người cậu.
 
 Cách Lâm Lạc Trạch chột dạ chưa từng thấy.
 
@@ -16,7 +16,7 @@ Mấy người không tính là đặc biệt lo lắng; Nghiêm Sí khinh đị
 
 Chỉ mong Tu Ân quay về muộn một chút, tốt nhất là tự mình quay về trước, chờ Tu Ân ở nhà an toàn.
 
-Anh nhìn khoảng cách đang dần lùi xa ngoài cửa sổ, luôn cảm thấy mình đã quên mất điều gì đó.
+Cậu nhìn khoảng cách đang dần lùi xa ngoài cửa sổ, luôn cảm thấy mình đã quên mất điều gì đó.
 
 Cho tới khi cơ thể bỗng co rút đau đớn.
 
@@ -24,15 +24,15 @@ Bắt đầu từ xương quai xanh, cơn đau nhói buốt như bị điện gi
 
 Mấy người hoảng hốt luống cuống trước biến cố bất ngờ của Phương Bạch Tuần; Phương Bạch Tuần mấp máy môi mấy lượt, cuối cùng gian nan thốt ra: “Quay về…”
 
-Anh chỉ về phía con chip ở vị trí xương quai xanh của mình.
+Cậu chỉ về phía con chip ở vị trí xương quai xanh của mình.
 
-Chẳng còn sức lực phát ra tiếng động nào nữa, cả người bị bóng tối tử thần nồng đậm bao trùm; trước khi đau đến mức muốn chết, anh khó tin nghĩ: Tu Ân còn… thực sự hạ thủ được cơ đấy.
+Chẳng còn sức lực phát ra tiếng động nào nữa, cả người bị bóng tối tử thần nồng đậm bao trùm; trước khi đau đến mức muốn chết, cậu khó tin nghĩ: Tu Ân còn… thực sự hạ thủ được cơ đấy.
 
 Chỉ sợ chậm một bước sẽ hỏng việc, Phương Bạch Tuần trông như bị siết mất nửa cái mạng.
 
 Thời gian trôi qua mỗi giây, đám đông lại càng sốt ruột; vội vã chạy hộc tốc quay về, lại thấy Phương Bạch Tuần bình yên vô sự tựa vào góc tường, ngoài sắc mặt hơi trắng ra, cảnh tượng vừa rồi cứ như ảo giác.
 
-Còn con chip ở vị trí xương quai xanh của anh, biến mất một cách kỳ lạ.
+Còn con chip ở vị trí xương quai xanh của cậu, biến mất một cách kỳ lạ.
 
 …Không có chuyện gì xảy ra.
 
@@ -42,17 +42,17 @@ Lời đe dọa tử vong là giả; con chip nằm trong cơ thể lâu đến 
 
 Hắn đã cho mình một khoảng thời gian răn đe.
 
-Sau khi kích hoạt giới hạn khoảng cách, bước đầu quả thực sẽ phát động thứ tương tự lời đe dọa cái chết, đau hơn những trò đùa nhỏ nhặt trước kia gấp mấy lần, lại càng ngày càng nghiêm trọng theo khoảng cách; nhìn qua tưởng là uy hiếp, kỳ thực là cơ hội để Tu Ân cho anh hối hận quay đầu.
+Sau khi kích hoạt giới hạn khoảng cách, bước đầu quả thực sẽ phát động thứ tương tự lời đe dọa cái chết, đau hơn những trò đùa nhỏ nhặt trước kia gấp mấy lần, lại càng ngày càng nghiêm trọng theo khoảng cách; nhìn qua tưởng là uy hiếp, kỳ thực là cơ hội để Tu Ân cho cậu hối hận quay đầu.
 
 Chỉ cần quay về trong khoảng thời gian này, con chip tự nhiên sẽ ngừng lại.
 
 Nhưng nếu cố chấp đòi đi… con chip sẽ biến mất ngay giây tiếp theo khi Phương Bạch Tuần tưởng mình sắp bị xóa sổ.
 
-Ban đầu anh chưa nghĩ thông, cho rằng do mình mạng lớn chịu đựng được năng lượng của con chip.
+Ban đầu cậu chưa nghĩ thông, cho rằng do mình mạng lớn chịu đựng được năng lượng của con chip.
 
 Nhưng rõ ràng đây chẳng phải phong cách của Tu Ân.
 
-Rõ ràng là, hắn vẫn chẳng qua chỉ đe dọa ngoài miệng; trên thực tế chỉ cần bản thân rời khỏi phạm vi thiết lập của Tu Ân một cách triệt để, con chip như thể đã chết lòng, trả tự do cho anh.
+Rõ ràng là, hắn vẫn chẳng qua chỉ đe dọa ngoài miệng; trên thực tế chỉ cần bản thân rời khỏi phạm vi thiết lập của Tu Ân một cách triệt để, con chip như thể đã chết lòng, trả tự do cho cậu.
 
 Còn về chuyện sau đó…
 

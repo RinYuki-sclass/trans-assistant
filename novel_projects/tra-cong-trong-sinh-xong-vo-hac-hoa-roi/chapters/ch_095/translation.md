@@ -132,11 +132,11 @@ Phương Bạch Tuần liếc qua một lượt, vẫn ung dung điềm tĩnh, c
 
 Phương Bạch Tuần: “Kết quả?”
 
-Lại thêm vài tiếng thông báo trong trẻo vang lên liên tiếp giữa không gian tĩnh lặng, anh cảm nhận được động tĩnh cựa mình rất khẽ phía sau lưng.
+Lại thêm vài tiếng thông báo trong trẻo vang lên liên tiếp giữa không gian tĩnh lặng, cậu cảm nhận được động tĩnh cựa mình rất khẽ phía sau lưng.
 
-Thế là anh lật tay với ra sau, chạm thấy Tu Ân liền đưa tay ôm lấy, lòng bàn tay thuận thế đặt lên bên tai hắn, khẽ khàng vuốt ve vành tai hơi lạnh của đối phương.
+Thế là cậu lật tay với ra sau, chạm thấy Tu Ân liền đưa tay ôm lấy, lòng bàn tay thuận thế đặt lên bên tai hắn, khẽ khàng vuốt ve vành tai hơi lạnh của đối phương.
 
-Lòng bàn tay áp nơi dái tai chẳng che chắn được bao nhiêu âm thanh, nhưng xúc cảm ấm áp mang theo cảm giác an toàn ập tới thay thế cho tiếng máy móc trống trải; hàng mi Tu Ân khẽ run vài lần, nghiêng mặt đuổi theo nguồn hơi ấm, áp nửa gương mặt vào lòng bàn tay anh, một lần nữa chìm vào giấc ngủ say.
+Lòng bàn tay áp nơi dái tai chẳng che chắn được bao nhiêu âm thanh, nhưng xúc cảm ấm áp mang theo cảm giác an toàn ập tới thay thế cho tiếng máy móc trống trải; hàng mi Tu Ân khẽ run vài lần, nghiêng mặt đuổi theo nguồn hơi ấm, áp nửa gương mặt vào lòng bàn tay cậu, một lần nữa chìm vào giấc ngủ say.
 
 Tựa như dã thú trở về chốn bình yên, thu hết nanh vuốt để lộ phần bụng mềm yếu, khẽ khàng gừ gừ làm nũng lấy lòng.
 

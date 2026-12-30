@@ -54,7 +54,7 @@ Ngài vốn dĩ phải được đón nhận lễ trưởng thành long trọng 
 
 Bởi vậy, bọn họ đều cảm kích Tu Ân.
 
-May mắn làm sao khi tìm thấy Phương Bạch Tuần, anh vẫn bình an vô sự, được bảo vệ rất tốt, toàn bộ tinh lực đều dồn vào việc đấu trí đấu dũng với Tu Ân hòng bỏ trốn.
+May mắn làm sao khi tìm thấy Phương Bạch Tuần, cậu vẫn bình an vô sự, được bảo vệ rất tốt, toàn bộ tinh lực đều dồn vào việc đấu trí đấu dũng với Tu Ân hòng bỏ trốn.
 
 “…”
 
@@ -66,11 +66,11 @@ Phương Bạch Tuần đứng từ xa nhìn mọi người ngó nghiêng bốn 
 
 “Nếu thành công, chẳng biết đã có bao nhiêu người biến thành con rối của hoàng thất. Ngoài dân thường, theo số liệu của chúng tôi còn có lượng lớn binh sĩ và tù nhân cũng bị tiêm loại dược phẩm ngụy trang thành thuốc ức chế, thực chất chỉ có tác dụng cuồng hóa này.”
 
-“Rất nhanh sẽ rước lấy phản phệ.” Phương Bạch Tuần hơi cúi đầu, nhìn ánh nắng dát lên lòng bàn tay; cảm giác vừa lạ lẫm vừa thân thuộc này khiến anh như ngửi thấy mùi hương khô ráo ấm áp đầy bình yên.
+“Rất nhanh sẽ rước lấy phản phệ.” Phương Bạch Tuần hơi cúi đầu, nhìn ánh nắng dát lên lòng bàn tay; cảm giác vừa lạ lẫm vừa thân thuộc này khiến cậu như ngửi thấy mùi hương khô ráo ấm áp đầy bình yên.
 
 Theo hiệu ứng Proust, ký ức gắn liền với khứu giác luôn sâu đậm nhất, thoắt cái kéo người ta trở về nhiều năm trước, hồi ức ùa về như thủy triều.
 
-Trong ký ức của anh, nơi này vốn không phải bộ dạng đất đóng băng phủ sương trắng như hiện tại.
+Trong ký ức của cậu, nơi này vốn không phải bộ dạng đất đóng băng phủ sương trắng như hiện tại.
 
 Đàn bồ câu trắng nơi thánh địa hết lượt cất cánh, hắt xuống mặt đất những mảng bóng râm lớn tương tự. Bên dưới bệ tháp kia, nhà hát ngoài trời cổ kính luôn có những người tới hành hương làm lễ rửa tội đứng trên bậc thềm, đón ánh sáng Hồ Huỳnh gột rửa cho sinh linh mới chào đời…
 
@@ -114,7 +114,7 @@ Bên kia có người tinh mắt, gọi giật lại một tiếng: “Vậy đ�
 
 Phương Bạch Tuần mặt không biểu cảm rảo bước nhanh hơn, quyết không bao giờ nhảy vào chiến cục, nghe có người gọi mình liền dứt khoát diễn bộ dáng đang liên lạc với người khác: “Alo? Tôi về ngay đây, ừm ừm đợi chút…”
 
-Cuối cùng cũng rẽ qua góc tường, anh thở phào không tiếng động, có được khoảng thời gian rảnh rỗi ngắn ngủi bỗng nhiên lại thấy trống trải chẳng biết làm gì.
+Cuối cùng cũng rẽ qua góc tường, cậu thở phào không tiếng động, có được khoảng thời gian rảnh rỗi ngắn ngủi bỗng nhiên lại thấy trống trải chẳng biết làm gì.
 
 Phía xa có người đang xem phát sóng trực tiếp.
 
@@ -124,7 +124,7 @@ Từng âm tiết đứt quãng truyền tới: 【Bạo loạn bất ngờ nổ
 
 Phương Bạch Tuần gần như phản ứng lại ngay tức khắc.
 
-Anh bước nhanh hai bước rời khỏi tầm mắt đám đông, chẳng cần cố công tìm kiếm, thông báo được cố ý đẩy tới liền bật cửa sổ nổi — đó là một đoạn video mờ nhòe, khung hình rung lắc liên hồi, giống như có người vừa chạy vừa quay.
+Cậu bước nhanh hai bước rời khỏi tầm mắt đám đông, chẳng cần cố công tìm kiếm, thông báo được cố ý đẩy tới liền bật cửa sổ nổi — đó là một đoạn video mờ nhòe, khung hình rung lắc liên hồi, giống như có người vừa chạy vừa quay.
 
 【Theo nguồn tin, kể từ khi các đại quân đoàn biên cảnh trở về khu Chủ tinh, ngoại trừ Trung tâm Chỉ huy Biên cảnh, tất cả các quân đoàn còn lại đều do hoàng thất thống nhất quản hạt, trong đó tù nhân được sáp nhập vào nhà tù thâm không khu Chủ tinh; tuy nhiên tù nhân và nhân viên áp giải bất ngờ nổ ra bạo loạn khi đi ngang qua trạm trung chuyển, gây nên thảm án.】
 

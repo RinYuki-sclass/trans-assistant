@@ -24,7 +24,7 @@
 - [ch_014] Chương 14: Biên cảnh cô độc (223 đoạn) — `needs_review`
 - [ch_015] Chương 16: Một lời thành sấm (112 đoạn) — `translated`
 - [ch_016] Chương 17: Điềm báo (143 đoạn) — `translated`
-- [ch_017] Chương 18: Cược lòng mềm yếu của anh (171 đoạn) — `translated`
+- [ch_017] Chương 18: Cược lòng mềm yếu của cậu (171 đoạn) — `translated`
 - [ch_018] Chương 19: Theo thông lệ (117 đoạn) — `translated`
 - [ch_019] Chương 20: Vẻ dịu dàng giả tạo (103 đoạn) — `translated`
 - [ch_020] Chương 21: Kẻ cuồng cắn người (105 đoạn) — `translated`
@@ -97,15 +97,15 @@
 - [ch_087] Chương 88: Giả bộ ngoan ngoãn (80 đoạn) — `translated`
 - [ch_088] Chương 89: Cố chấp (88 đoạn) — `translated`
 - [ch_089] Chương 90: Căn cứ mới (75 đoạn) — `translated`
-- [ch_090] Chương 91: Muốn nghe cậu nói (80 đoạn) — `translated`
+- [ch_090] Chương 91: Muốn nghe em nói (80 đoạn) — `translated`
 - [ch_091] Chương 92: Chột dạ (90 đoạn) — `translated`
 - [ch_092] Chương 93: Làm tốt lắm (77 đoạn) — `translated`
 - [ch_093] Chương 94: Lập lại trật tự (78 đoạn) — `translated`
-- [ch_094] Chương 95: Cắn tôi đi (76 đoạn) — `translated`
+- [ch_094] Chương 95: Cắn anh đi (76 đoạn) — `translated`
 - [ch_095] Chương 96: Cơ thể thành thật (75 đoạn) — `translated`
 - [ch_096] Chương 97: Đắc ý quên mình (73 đoạn) — `translated`
 - [ch_097] Chương 98: Hôn trộm (83 đoạn) — `translated`
-- [ch_098] Chương 99: Tôi không cam lòng (87 đoạn) — `translated`
+- [ch_098] Chương 99: Anh không cam lòng (87 đoạn) — `translated`
 - [ch_099] Chương 100: Chân tướng phơi bày (71 đoạn) — `translated`
 - [ch_100] Chương 101: Còng tay (64 đoạn) — `translated`
 - [ch_101] Chương 102: Bất ngờ (77 đoạn) — `translated`

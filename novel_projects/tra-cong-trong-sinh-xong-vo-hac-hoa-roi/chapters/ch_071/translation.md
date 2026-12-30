@@ -28,7 +28,7 @@ Hắn tủi thân vô cùng; bản thân sắp chết đến nơi, Phương Bạ
 
 -
 
-Phương Bạch Tuần tối sầm mặt, thêm một lần đẩy Tu Ân đang thần trí mơ hồ, bĩu môi cố sáp lại gần ra; lần đầu tiên anh bị Tu Ân chọc tức đến ngứa cả chân răng.
+Phương Bạch Tuần tối sầm mặt, thêm một lần đẩy Tu Ân đang thần trí mơ hồ, bĩu môi cố sáp lại gần ra; lần đầu tiên cậu bị Tu Ân chọc tức đến ngứa cả chân răng.
 
 Trong lòng từng cơn sợ hãi muộn màng dâng lên.
 
@@ -56,7 +56,7 @@ Tu Ân vừa chạm mắt thấy Phương Bạch Tuần lập tức hai mắt s�
 
 Sự xuất hiện của Phi Lâm khiến Phương Bạch Tuần thu hồi tinh thần lực.
 
-Tu Ân chớp lấy cơ hội, giơ tay kéo Phương Bạch Tuần xuống, cằm gối lên hõm cổ anh; nghe thấy động tĩnh liền đột ngột ngước mắt, đôi đồng tử đỏ ngầu tựa dã thú săn mồi, lạnh lẽo quét lên người Phi Lâm.
+Tu Ân chớp lấy cơ hội, giơ tay kéo Phương Bạch Tuần xuống, cằm gối lên hõm cổ cậu; nghe thấy động tĩnh liền đột ngột ngước mắt, đôi đồng tử đỏ ngầu tựa dã thú săn mồi, lạnh lẽo quét lên người Phi Lâm.
 
 Quá gần.
 
@@ -70,7 +70,7 @@ Phi Lâm cứng đờ cả người, cảm nhận tinh thần lực và tin tứ
 
 “Bảo bối.” Phương Bạch Tuần kịp thời ngăn lại.
 
-Ánh mắt anh nghiêm khắc, gỡ Tu Ân khỏi người mình: “Yên lặng, thu lại đi, tôi đưa cậu về được không?”
+Ánh mắt cậu nghiêm khắc, gỡ Tu Ân khỏi người mình: “Yên lặng, thu lại đi, tôi đưa anh về được không?”
 
 Tu Ân không lên tiếng, ánh nhìn chăm chú đuổi theo Phương Bạch Tuần, chớp chớp mắt đầy vô tội, vẻ hung dữ tàn bạo trong thần sắc tức thì rút lui.
 
@@ -94,7 +94,7 @@ Chỉ có điều càng thêm tủi thân.
 
 Lại quát tôi.
 
-Khóe mắt đỏ bừng mềm mại ngoan ngoãn, vẻ hụt hẫng trong mắt lộ rõ mồn một, mãi cho tới khi Phương Bạch Tuần khẽ thở dài không tiếng động, đưa tay vuốt lên má Tu Ân: “Tôi là của cậu, không ai cướp nổi đâu, tôi không rời đi, đừng sợ.”
+Khóe mắt đỏ bừng mềm mại ngoan ngoãn, vẻ hụt hẫng trong mắt lộ rõ mồn một, mãi cho tới khi Phương Bạch Tuần khẽ thở dài không tiếng động, đưa tay vuốt lên má Tu Ân: “Tôi là của anh, không ai cướp nổi đâu, tôi không rời đi, đừng sợ.”
 
 Tu Ân nghiêng đầu, ngoan ngoãn tựa vào lòng bàn tay Phương Bạch Tuần; giọng nói dịu dàng của đối phương khiến hắn tạm hài lòng.
 
@@ -120,7 +120,7 @@ Quá trình thu hồi tinh thần lực kết thúc, bên ngoài trống rỗng 
 
 Tu Ân được che chở rất kỹ trong vòng tay Phương Bạch Tuần.
 
-Hắn đã ngủ say, được quấn trong chiếc áo khoác ngoài Phương Bạch Tuần mặc lúc tới, gối lên cánh tay anh ngủ yên ổn, chỉ lộ ra đôi chân dài, bàn tay thò ra ngoài vẫn nắm chặt vạt áo Phương Bạch Tuần không buông.
+Hắn đã ngủ say, được quấn trong chiếc áo khoác ngoài Phương Bạch Tuần mặc lúc tới, gối lên cánh tay cậu ngủ yên ổn, chỉ lộ ra đôi chân dài, bàn tay thò ra ngoài vẫn nắm chặt vạt áo Phương Bạch Tuần không buông.
 
 Mọi người cúi đầu xuống, không ai dám nhìn thẳng.
 
@@ -136,9 +136,9 @@ Chỉ có thể chờ ngài Kiểm sát trưởng tỉnh lại… chí ít là k
 
 Phương Bạch Tuần đang kiểm tra tình trạng của Tu Ân.
 
-Càng xem kỹ, sắc mặt anh càng nặng nề; ánh mắt khó chịu dừng trên gương mặt Tu Ân chỉ còn lại đúng hai chữ “làm bậy”.
+Càng xem kỹ, sắc mặt cậu càng nặng nề; ánh mắt khó chịu dừng trên gương mặt Tu Ân chỉ còn lại đúng hai chữ “làm bậy”.
 
-Ngay cả khi nằm trên giường, hắn vẫn túm chặt lấy anh không buông; vừa cảm nhận động tác muốn đứng dậy của Phương Bạch Tuần liền ngủ chẳng yên giấc, sắc mặt trắng bệch, hàng mi rung liên hồi, trông như sắp bị đánh thức tới nơi.
+Ngay cả khi nằm trên giường, hắn vẫn túm chặt lấy cậu không buông; vừa cảm nhận động tác muốn đứng dậy của Phương Bạch Tuần liền ngủ chẳng yên giấc, sắc mặt trắng bệch, hàng mi rung liên hồi, trông như sắp bị đánh thức tới nơi.
 
 Phương Bạch Tuần liếc nhìn bước chân đang chần chừ ngoài khe cửa, dứt khoát bỏ cuộc, nói một tiếng “vào đi” xong liền tựa ngồi bên cạnh Tu Ân, tiện tay bịt lấy tai hắn: “Gây động tĩnh nhỏ thôi.”
 
@@ -146,7 +146,7 @@ Phi Lâm rón rén bước vào, thấy cảnh này vội cúi đầu: “Mẫu 
 
 Phương Bạch Tuần chẳng bận tâm những thứ này.
 
-Anh cúi đầu, tin tức tố vẫn từng sợi từng sợi xoa dịu Tu Ân, bỗng nhiên lên tiếng hỏi: “Hình như anh vẫn luôn đi theo cậu ấy?”
+Cậu cúi đầu, tin tức tố vẫn từng sợi từng sợi xoa dịu Tu Ân, bỗng nhiên lên tiếng hỏi: “Hình như anh vẫn luôn đi theo cậu ấy?”
 
 “…Vâng.”
 
@@ -160,21 +160,21 @@ Phương Bạch Tuần khẽ cười một tiếng: “Không thể nói? Hay c�
 
 Cả hai đều có.
 
-Chỉ là Tu Ân đối với Phương Bạch Tuần đặc biệt thận trọng, đề phòng anh chặt chẽ, một chút tin tiêu cực cũng không chịu để anh tiếp xúc.
+Chỉ là Tu Ân đối với Phương Bạch Tuần đặc biệt thận trọng, đề phòng cậu chặt chẽ, một chút tin tiêu cực cũng không chịu để cậu tiếp xúc.
 
 Phi Lâm hiển nhiên chẳng chỉ một lần nhận lời cảnh cáo nghiêm cấm từ Tu Ân.
 
 “Tôi đổi cách hỏi vậy.” Phương Bạch Tuần tiếp tục bịt tai Tu Ân.
 
-Đúng lúc hắn ngủ không yên, thế là đầu ngón tay anh lặp đi lặp lại vuốt ve vành tai Tu Ân, nhất thời ngừng lời, cụp mắt nhìn nửa gương mặt gần như mất hết huyết sắc của hắn.
+Đúng lúc hắn ngủ không yên, thế là đầu ngón tay cậu lặp đi lặp lại vuốt ve vành tai Tu Ân, nhất thời ngừng lời, cụp mắt nhìn nửa gương mặt gần như mất hết huyết sắc của hắn.
 
 “Ưm…”
 
-Trong giấc ngủ, Tu Ân cảm nhận hơi thở xa lạ mãi không chịu rời đi, liền sinh cảm giác nguy cơ, bàn tay nắm vạt áo Phương Bạch Tuần siết chặt hơn, rúc thẳng vào trong áo anh: “Không được đi.”
+Trong giấc ngủ, Tu Ân cảm nhận hơi thở xa lạ mãi không chịu rời đi, liền sinh cảm giác nguy cơ, bàn tay nắm vạt áo Phương Bạch Tuần siết chặt hơn, rúc thẳng vào trong áo cậu: “Không được đi.”
 
 “Ừ, không đi.”
 
-Phương Bạch Tuần kiên nhẫn dỗ dành, bên môi không còn nụ cười giả tạo thường ngày: “Ngoan một chút, tôi là của cậu, không chạy mất đâu.”
+Phương Bạch Tuần kiên nhẫn dỗ dành, bên môi không còn nụ cười giả tạo thường ngày: “Ngoan một chút, tôi là của anh, không chạy mất đâu.”
 
 Phi Lâm nhìn mà giật thót trong lòng, liếc thật nhanh cấp trên nhà mình đang vô tri vô giác.
 
@@ -182,7 +182,7 @@ Phương Bạch Tuần từ đầu chí cuối nét mặt lạnh nhạt, chẳng
 
 Chỉ là Phi Lâm tiếp xúc với đủ hạng người.
 
-Gã cảm nhận được anh càng bình tĩnh thì càng ấp ủ cảm xúc sâu nặng, ánh mắt nhìn Tu Ân cũng chẳng giống sự thờ ơ đơn thuần.
+Gã cảm nhận được cậu càng bình tĩnh thì càng ấp ủ cảm xúc sâu nặng, ánh mắt nhìn Tu Ân cũng chẳng giống sự thờ ơ đơn thuần.
 
 Gã cứ thấy rằng, hiện tại đối phương càng dịu dàng, sau khi ngài Kiểm sát trưởng tỉnh lại e là càng thê thảm.
 

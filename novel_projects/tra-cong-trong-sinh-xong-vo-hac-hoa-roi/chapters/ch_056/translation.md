@@ -2,17 +2,17 @@ Chương 57: Vợ tôi
 
 Độ cứng rắn của gai nhọn vượt xa cường độ của dị thú thông thường; sau khi tiến hóa, Nữ Vương đang bảo vệ đứa con non duy nhất còn sót lại, cả hai đều mang trọng thương, đối mặt với mấy luồng khí tức xa lạ bên ngoài, nó chẳng hề nương tay.
 
-Gai đuôi mang theo quyết tâm một đòn tất sát, trong chớp mắt xuất hiện ngay trước mặt Phương Bạch Tuần, anh không còn đường tránh né.
+Gai đuôi mang theo quyết tâm một đòn tất sát, trong chớp mắt xuất hiện ngay trước mặt Phương Bạch Tuần, cậu không còn đường tránh né.
 
-Càng nhiều gai đuôi từ trong sào huyệt vươn ra, giáng xuống khắp xung quanh Phương Bạch Tuần như một chiếc lồng giam; anh thuận thế dẫm lên một chiếc gai đuôi thô dài, lách mình vọt tới phần đầu mút của gai nhọn.
+Càng nhiều gai đuôi từ trong sào huyệt vươn ra, giáng xuống khắp xung quanh Phương Bạch Tuần như một chiếc lồng giam; cậu thuận thế dẫm lên một chiếc gai đuôi thô dài, lách mình vọt tới phần đầu mút của gai nhọn.
 
-Trong lúc né tránh đòn tấn công của gai đuôi, anh lại khiến bản thân lún sâu vào trong sào huyệt, đối mặt trực diện với phạm vi công kích của Nữ Vương.
+Trong lúc né tránh đòn tấn công của gai đuôi, cậu lại khiến bản thân lún sâu vào trong sào huyệt, đối mặt trực diện với phạm vi công kích của Nữ Vương.
 
-Sự việc đến nước này cũng chẳng cần cố tình ẩn giấu thân hình nữa, anh ứng phó với những chiếc gai đuôi càng thêm hung hãn trong sào huyệt, ngăn động tác định tiến tới giúp đỡ của Cách Lâm Lạc Trạch: “Xuống dưới cứu người trước đi.”
+Sự việc đến nước này cũng chẳng cần cố tình ẩn giấu thân hình nữa, cậu ứng phó với những chiếc gai đuôi càng thêm hung hãn trong sào huyệt, ngăn động tác định tiến tới giúp đỡ của Cách Lâm Lạc Trạch: “Xuống dưới cứu người trước đi.”
 
 Hạ Phần đã bị quấn chặt hoàn toàn.
 
-Nói xong, anh tự mình xoay người tiến sâu vào sào huyệt; đám gai đuôi lập tức vung vẩy càng thêm phẫn nộ, bám sát bước chân Phương Bạch Tuần mà thu hồi gai nhọn. Phương Bạch Tuần nhanh chóng biến mất trong khoảng không gian chật hẹp, cửa vào sào huyệt bị gai nhọn bịt kín.
+Nói xong, cậu tự mình xoay người tiến sâu vào sào huyệt; đám gai đuôi lập tức vung vẩy càng thêm phẫn nộ, bám sát bước chân Phương Bạch Tuần mà thu hồi gai nhọn. Phương Bạch Tuần nhanh chóng biến mất trong khoảng không gian chật hẹp, cửa vào sào huyệt bị gai nhọn bịt kín.
 
 Lư Đạt thấy Cách Lâm Lạc Trạch vẫn chưa xuống, nghiến răng nói: “Ông đi cứu người đi, tôi qua giúp cậu ta.”
 
@@ -20,21 +20,21 @@ Chuyến này lỗ to thật sự!
 
 Tình cảnh của Phương Bạch Tuần lúc này không hề gian nan như mấy người kia tưởng tượng.
 
-Nữ Vương tuy đã tiến hóa nhưng vốn dĩ đã trọng thương, anh càng tiến lại gần càng cảm nhận rõ sự phô trương thanh thế của đối phương, điểm bất tiện duy nhất chính là……
+Nữ Vương tuy đã tiến hóa nhưng vốn dĩ đã trọng thương, cậu càng tiến lại gần càng cảm nhận rõ sự phô trương thanh thế của đối phương, điểm bất tiện duy nhất chính là……
 
 【Cảnh báo, màng bảo vệ bị hư hại, xin hãy nhanh chóng rời khỏi hiện trường bạo loạn, phát hiện tinh thần lực của chủ thể đang bị xâm nhiễu…… Xin hãy nhanh chóng rời khỏi hiện trường bạo loạn, xin hãy nhanh chóng sửa chữa màng bảo vệ.】
 
-Từ lúc bước vào sào huyệt, bộ đồ bảo hộ đã bắt đầu phát tín hiệu cảnh báo, anh bị tiếng ồn làm cho phiền không chịu nổi, nhưng tay chân đều bị gai nhọn vướng víu nên không rảnh bận tâm, càng chẳng rảnh âm thầm điều chỉnh lại thông số của bộ bảo hộ để bản thân trông có vẻ hoàn toàn bình thường.
+Từ lúc bước vào sào huyệt, bộ đồ bảo hộ đã bắt đầu phát tín hiệu cảnh báo, cậu bị tiếng ồn làm cho phiền không chịu nổi, nhưng tay chân đều bị gai nhọn vướng víu nên không rảnh bận tâm, càng chẳng rảnh âm thầm điều chỉnh lại thông số của bộ bảo hộ để bản thân trông có vẻ hoàn toàn bình thường.
 
 Không gian chật hẹp bất lợi cho gai nhọn tấn công, Nữ Vương nổi giận khiến gai nhọn mất đi trật tự vốn có; Phương Bạch Tuần vừa tránh né chướng ngại vừa dùng tinh thần lực bảo vệ bản thân khỏi bị xâm nhiễu, từng bước tiếp cận Nữ Vương và con thú non.
 
-Một lần nữa sượt qua một chiếc gai nhọn, khoảng cách giữa thắt lưng sau và ngạnh ngược trên đuôi chỉ tính bằng sợi tóc; anh vặn người né khỏi luồng hàn quang sắc bén sau lưng, rốt cuộc bộ đồ bảo hộ cứ réo cảnh báo không ngừng cũng vừa khéo quệt qua chiếc gai đuôi.
+Một lần nữa sượt qua một chiếc gai nhọn, khoảng cách giữa thắt lưng sau và ngạnh ngược trên đuôi chỉ tính bằng sợi tóc; cậu vặn người né khỏi luồng hàn quang sắc bén sau lưng, rốt cuộc bộ đồ bảo hộ cứ réo cảnh báo không ngừng cũng vừa khéo quệt qua chiếc gai đuôi.
 
 Âm thanh đột ngột im bặt.
 
 Cuối cùng cũng yên tĩnh.
 
-Mà Phương Bạch Tuần cũng nhân cơ hội này rút dao găm ra; lưỡi dao sắc bén thuộc diện kiểm soát nghiêm ngặt bậc nhất của Đế quốc va chạm với gai đuôi. Sau khi đâm xuyên lớp vỏ cứng bên ngoài, ánh mắt Phương Bạch Tuần lạnh đi, nắm chặt dao găm dứt khoát rạch mạnh xuống dưới, chiếc gai đuôi trong tay anh run rẩy dữ dội.
+Mà Phương Bạch Tuần cũng nhân cơ hội này rút dao găm ra; lưỡi dao sắc bén thuộc diện kiểm soát nghiêm ngặt bậc nhất của Đế quốc va chạm với gai đuôi. Sau khi đâm xuyên lớp vỏ cứng bên ngoài, ánh mắt Phương Bạch Tuần lạnh đi, nắm chặt dao găm dứt khoát rạch mạnh xuống dưới, chiếc gai đuôi trong tay cậu run rẩy dữ dội.
 
 Máu tươi bắn tung tóe, chiếc gai đuôi thô dài nhất bị chém đứt ngang giữa không trung, chỉ còn sót lại một lớp da mỏng dính liền cuối cùng khiến nửa đoạn gai đuôi mềm oặt rũ xuống bên đuôi, mất hoàn toàn khả năng tiếp tục luồn lách.
 
@@ -42,7 +42,7 @@ Cơn đau khiến Nữ Vương vung vẩy gai nhọn quất loạn xạ, máu t�
 
 Mối đe dọa từ gai đuôi rốt cuộc cũng dịu xuống; qua khe hở giữa những chiếc gai đang quất loạn, Phương Bạch Tuần nhìn rõ chuyện gì đang xảy ra bên trong sào huyệt.
 
-Luồng khí tức kỳ lạ khiến anh để tâm bấy lâu nay phơi bày ngay trước mắt.
+Luồng khí tức kỳ lạ khiến cậu để tâm bấy lâu nay phơi bày ngay trước mắt.
 
 Là sinh mệnh đang chuyển hóa.
 
@@ -82,11 +82,11 @@ Phương Bạch Tuần áp chặt lưng vào vách đá, lặng lẽ trao đổi
 
 Mười mấy tiếng đồng hồ trôi qua.
 
-Bên ngoài vẫn thỉnh thoảng vọng lại tiếng gầm rú khi bầy dị thú tụ tập, còn bên trong sào huyệt, Phương Bạch Tuần mấy lần áp sát phần đuôi dị thú, cuối cùng nhân lúc mấy người kia thu hút tầm mắt của Nữ Vương, anh rút dao găm đâm chuẩn xác, dứt khoát và tàn nhẫn vào đúng chiếc gai đuôi vừa thu ngạnh ngược kia.
+Bên ngoài vẫn thỉnh thoảng vọng lại tiếng gầm rú khi bầy dị thú tụ tập, còn bên trong sào huyệt, Phương Bạch Tuần mấy lần áp sát phần đuôi dị thú, cuối cùng nhân lúc mấy người kia thu hút tầm mắt của Nữ Vương, cậu rút dao găm đâm chuẩn xác, dứt khoát và tàn nhẫn vào đúng chiếc gai đuôi vừa thu ngạnh ngược kia.
 
-Máu tươi lại phun trào, vẻ mặt anh lạnh lẽo nghiêm nghị; sau khi chém đứt chiếc đuôi dài, bước chân anh lùi lại, tránh khỏi đòn tập kích điên cuồng của Nữ Vương, xách theo con thú non vẫn đang tiêu hóa năng lượng trong cơ thể và chìm vào giấc ngủ say, co chân chạy thục mạng ra ngoài.
+Máu tươi lại phun trào, vẻ mặt cậu lạnh lẽo nghiêm nghị; sau khi chém đứt chiếc đuôi dài, bước chân cậu lùi lại, tránh khỏi đòn tập kích điên cuồng của Nữ Vương, xách theo con thú non vẫn đang tiêu hóa năng lượng trong cơ thể và chìm vào giấc ngủ say, co chân chạy thục mạng ra ngoài.
 
-Con non bị cướp mất, Nữ Vương phẫn nộ tột cùng, toàn bộ gai đuôi tụ lại cùng lúc tập kích về phía Phương Bạch Tuần, quật mạnh cả anh lẫn con thú non vào vách đá.
+Con non bị cướp mất, Nữ Vương phẫn nộ tột cùng, toàn bộ gai đuôi tụ lại cùng lúc tập kích về phía Phương Bạch Tuần, quật mạnh cả cậu lẫn con thú non vào vách đá.
 
 Vách đá vốn đã phải chịu vô số va đập suốt mười mấy tiếng đồng hồ không còn chống đỡ nổi nữa, ầm ầm đổ sụp, cuốn lên một màn bụi mù mịt.
 
@@ -96,13 +96,13 @@ Vách đá vốn đã phải chịu vô số va đập suốt mười mấy ti�
 
 “……”
 
-Một tay anh xách con thú non, một tay chống xuống mặt đất, vô tình ngẩng đầu lên lại trông thấy ngay trước mặt chính là khóm hoa tuyết lan ấy.
+Một tay cậu xách con thú non, một tay chống xuống mặt đất, vô tình ngẩng đầu lên lại trông thấy ngay trước mặt chính là khóm hoa tuyết lan ấy.
 
 Trong sào huyệt không có gió, thế nhưng khóm hoa lại khẽ rung rinh theo luồng kình phong do dị thú vung ra; sắc mặt Phương Bạch Tuần dịu lại đôi phần.
 
-Nhưng khi ánh nhìn rơi xuống con thú non lần nữa, anh lập tức khôi phục vẻ trầm lạnh, liếc nhanh qua mấy người vẫn đang quần thảo chiến đấu, khép hờ hai mắt dùng tinh thần lực quét qua cơ thể con thú non.
+Nhưng khi ánh nhìn rơi xuống con thú non lần nữa, cậu lập tức khôi phục vẻ trầm lạnh, liếc nhanh qua mấy người vẫn đang quần thảo chiến đấu, khép hờ hai mắt dùng tinh thần lực quét qua cơ thể con thú non.
 
-Trong quá trình tiếp cận trước đó, anh nhận ra nguyên nhân khiến Nữ Vương khư khư giữ lấy con thú non không buông phần lớn là vì nó truyền quá nhiều năng lượng cho con non; năng lượng mà Nữ Vương bộc phát hiện tại gần như bắt nguồn từ phần năng lượng chưa kịp hấp thụ hết bên trong cơ thể con non.
+Trong quá trình tiếp cận trước đó, cậu nhận ra nguyên nhân khiến Nữ Vương khư khư giữ lấy con thú non không buông phần lớn là vì nó truyền quá nhiều năng lượng cho con non; năng lượng mà Nữ Vương bộc phát hiện tại gần như bắt nguồn từ phần năng lượng chưa kịp hấp thụ hết bên trong cơ thể con non.
 
 Tinh thần lực nhìn thấu luồng năng lượng tụ tập bên trong cơ thể con thú non đang nhanh chóng ngưng kết thành tinh thể trong não bộ nó.
 
@@ -120,7 +120,7 @@ Tư duy cũng tiến hóa theo.
 
 Nó thậm chí biết mình chẳng còn sống được bao lâu nên vội vã quay về, để lại toàn bộ năng lượng cho con non; nếu hôm nay không phải mấy người bọn họ tình cờ đụng độ, con thú non này rất có thể sẽ trở thành khởi đầu cho một nhánh tiến hóa tư duy hoàn toàn mới.
 
-Nữ Vương — không, con thú mẹ cố gắng đột phá vòng vây của mấy người, gào rít nhìn về phía con non trong tay Phương Bạch Tuần, nhưng anh lại vung dao đâm thẳng vào.
+Nữ Vương — không, con thú mẹ cố gắng đột phá vòng vây của mấy người, gào rít nhìn về phía con non trong tay Phương Bạch Tuần, nhưng cậu lại vung dao đâm thẳng vào.
 
 Con dao của Tu Ân đủ sắc bén, dễ dàng đâm xuyên hộp sọ, nhắm chuẩn vào vị trí kết tinh mà Phương Bạch Tuần vừa nhìn thấy.
 
@@ -146,9 +146,9 @@ Bông hoa trắng khẽ đung đưa, Phương Bạch Tuần đưa một tay vào
 
 Khoảnh khắc con non chết đi, nguồn năng lượng chống đỡ cho cơn cuồng bạo của thú mẹ bị chặt đứt; Phương Bạch Tuần lạnh mắt nhìn con thú mẹ càng lúc càng suy yếu, không thể gượng dậy nổi nữa.
 
-Anh tin chắc mình nhìn thấy trong mắt nó sự căm hận và không cam lòng.
+Cậu tin chắc mình nhìn thấy trong mắt nó sự căm hận và không cam lòng.
 
-Anh dửng dưng dặn dò mấy người: “Moi tinh thể của nó ra, thu một ống máu, chúng ta đi được.”
+Cậu dửng dưng dặn dò mấy người: “Moi tinh thể của nó ra, thu một ống máu, chúng ta đi được.”
 
 Cái chết của con thú mẹ vừa tĩnh lặng, lại vừa long trọng.
 
@@ -168,7 +168,7 @@ Nơi đó xuất hiện những bóng đen kịt dày đặc, đường ranh gi�
 
 Phương Bạch Tuần bỗng nhiên bật cười nhẹ nhõm, đôi mày sắc bén như băng tuyết tan chảy, hòa cùng những vệt máu loang lổ trên mặt, con ngươi đen nhánh sáng rực tựa tinh tú.
 
-Anh dõi nhìn xuống khoảng không sâu thẳm xa xăm, từng mảng bóng đen lớn từ xa tiến lại gần; khác với sự hỗn loạn của bầy dị thú, bọn họ ngay hàng thẳng lối vượt qua ranh giới biên cảnh chảy trôi như ánh trăng, phủ ập về phía bầy thú.
+Cậu dõi nhìn xuống khoảng không sâu thẳm xa xăm, từng mảng bóng đen lớn từ xa tiến lại gần; khác với sự hỗn loạn của bầy dị thú, bọn họ ngay hàng thẳng lối vượt qua ranh giới biên cảnh chảy trôi như ánh trăng, phủ ập về phía bầy thú.
 
 Lư Đạt lùi lại một bước, mặt trắng bệch hỏi: “Cái gì nữa đây?”
 

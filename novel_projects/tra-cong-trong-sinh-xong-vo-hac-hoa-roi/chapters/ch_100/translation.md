@@ -2,11 +2,11 @@ Chương 101: Còng tay
 
 Nhận ra thanh thế đang ngày càng vượt tầm kiểm soát, Phương Bạch Tuần — kẻ đã lười biếng suốt bao ngày qua và làm một vị chưởng quỹ phủi tay đúng nghĩa — đành bất đắc dĩ bò dậy, tìm đến chỗ chỉ huy gặp Tu Ân đang bận rộn.
 
-Ở biên cảnh đang có cả hoàng thất lẫn dị thú, hai thế lực gai góc cùng quấy phá. Phương Bạch Tuần tự biết không làm việc thì đừng gây rối, chiến trường vốn là sân khấu để Tu Ân phát huy, anh rất hiếm khi làm phiền.
+Ở biên cảnh đang có cả hoàng thất lẫn dị thú, hai thế lực gai góc cùng quấy phá. Phương Bạch Tuần tự biết không làm việc thì đừng gây rối, chiến trường vốn là sân khấu để Tu Ân phát huy, cậu rất hiếm khi làm phiền.
 
-Nhưng giờ thì không được nữa. Anh âm thầm thở dài, phải chặn đứng tâm lý bù đắp quá mãnh liệt của Tu Ân lại mới được.
+Nhưng giờ thì không được nữa. Cậu âm thầm thở dài, phải chặn đứng tâm lý bù đắp quá mãnh liệt của Tu Ân lại mới được.
 
-Cứ tiếp tục thế này, anh sẽ trở thành kẻ oan uổng phải gánh vác ngai vàng. Đang quen sống cảnh nhàn nhã làm dân đen, bỗng dưng trở thành người được vạn dân kỳ vọng, anh hoàn toàn không có ý định gánh lấy sự mong mỏi của Tu Ân lẫn Đế quốc.
+Cứ tiếp tục thế này, cậu sẽ trở thành kẻ oan uổng phải gánh vác ngai vàng. Đang quen sống cảnh nhàn nhã làm dân đen, bỗng dưng trở thành người được vạn dân kỳ vọng, cậu hoàn toàn không có ý định gánh lấy sự mong mỏi của Tu Ân lẫn Đế quốc.
 
 Hiện tại là tuần đầu tiên sau khi tuyên chiến với tàn dư hoàng thất đang co cụm nơi biên cảnh.
 
@@ -16,7 +16,7 @@ Chiến sự tiến triển vô cùng thuận lợi. Lá bài tẩy lớn nhất
 
 Các sĩ quan vốn nhạy bén. Khi nhìn thấy Phương Bạch Tuần, dù ngoài mặt vẫn cung kính như thường lệ, nhưng trong ánh mắt mơ hồ lộ ra không ít vẻ dò xét hiếu kỳ, thậm chí còn có cả những cái nhìn bất mãn.
 
-Họ ủng hộ Tu Ân, nhưng lại phải trơ mắt nhìn Tu Ân dọn đường tạo thế cho Phương Bạch Tuần; tương lai có khi còn phải dưới ảnh hưởng của Tu Ân mà tiếp tục phục vụ cho anh.
+Họ ủng hộ Tu Ân, nhưng lại phải trơ mắt nhìn Tu Ân dọn đường tạo thế cho Phương Bạch Tuần; tương lai có khi còn phải dưới ảnh hưởng của Tu Ân mà tiếp tục phục vụ cho cậu.
 
 Phương Bạch Tuần nhận ra những địch ý ấy, chỉ liếc nhìn một cái rồi thản nhiên dời tầm mắt.
 
@@ -30,7 +30,7 @@ Chẳng hạn như chiếc ghế lười hoàn toàn không ăn nhập với tô
 
 Cứ như thể giữa không gian lạnh lẽo nghiêm nghị này, người ta đã khoanh riêng ra một khoảng tim mềm mại.
 
-Anh đi ngang qua bàn làm việc của Tu Ân. Nơi này không hề đề phòng anh, nhưng anh cũng chẳng có hứng thú dòm ngó, chỉ là khóe mắt vô tình lướt qua, thấy trong ngăn tủ hồ sơ hé mở lộ ra một mảng màu khá chói mắt.
+Cậu đi ngang qua bàn làm việc của Tu Ân. Nơi này không hề đề phòng cậu, nhưng cậu cũng chẳng có hứng thú dòm ngó, chỉ là khóe mắt vô tình lướt qua, thấy trong ngăn tủ hồ sơ hé mở lộ ra một mảng màu khá chói mắt.
 
 Vị trưởng quan Kiểm sát chưa bao giờ lơ đễnh trong cuộc họp, kể từ khi nhận được một tin nhắn đã vô hình trung đẩy nhanh tiến độ cuộc họp.
 
@@ -56,11 +56,11 @@ Nhịp bước vững vàng tiến lại mỗi lúc một gần nhưng lại nh�
 
 Không thấy bóng người đâu, tầm mắt quét một vòng mới bắt gặp Phương Bạch Tuần đang thong dong tựa trên chiếc ghế làm việc của mình.
 
-Nỗi hụt hẫng chưa kịp dâng lên đã tan biến. Vẻ sắc lạnh trong đáy mắt Tu Ân rút sạch, nhịp bước cũng thả lỏng đi nhiều; hắn tháo mũ quân phục tiến lại gần anh: “Sao hôm nay lại nghĩ đến chuyện tìm tôi?”
+Nỗi hụt hẫng chưa kịp dâng lên đã tan biến. Vẻ sắc lạnh trong đáy mắt Tu Ân rút sạch, nhịp bước cũng thả lỏng đi nhiều; hắn tháo mũ quân phục tiến lại gần cậu: “Sao hôm nay lại nghĩ đến chuyện tìm anh?”
 
-Phương Bạch Tuần hơi cúi đầu, trong tay mân mê món gì đó. Ngăn tủ hồ sơ bị kéo mở toang ngay cạnh tay anh, Tu Ân trông thấy thì trong đầu chợt lóe lên điều gì nhưng không kịp nắm bắt.
+Phương Bạch Tuần hơi cúi đầu, trong tay mân mê món gì đó. Ngăn tủ hồ sơ bị kéo mở toang ngay cạnh tay cậu, Tu Ân trông thấy thì trong đầu chợt lóe lên điều gì nhưng không kịp nắm bắt.
 
-Thấy Tu Ân định bước tới gần hơn, Phương Bạch Tuần nhạt giọng ngăn lại: “Đứng yên, cứ đứng đó nói. Tôi đến bàn chính sự với cậu.”
+Thấy Tu Ân định bước tới gần hơn, Phương Bạch Tuần nhạt giọng ngăn lại: “Đứng yên, cứ đứng đó nói. Em đến bàn chính sự với anh.”
 
 Tu Ân bất mãn: “Bàn chính sự đâu cần đứng xa thế.” Bị mặt bàn chắn mất, hắn hoàn toàn không nhìn rõ Phương Bạch Tuần đang cúi đầu nghịch thứ gì.
 
@@ -68,37 +68,37 @@ Nhưng miệng thì không chịu, cơ thể lại thành thật đứng chôn c
 
 Đây có lẽ là lần đầu tiên vị trưởng quan Kiểm sát biên cảnh, ngay tại văn phòng của chính mình với địa vị độc tôn hiện tại, lại phải giữ tư thế báo cáo mà đứng ở phía dưới. Phương Bạch Tuần còn không cho hắn lại gần!
 
-Phương Bạch Tuần mang thái độ bàn chuyện nghiêm túc, trịnh trọng gật đầu: “Tôi thấy không thể cứ mãi để cậu giấu kín trong nhà như vậy. Đẩy hết mọi thứ lên vai cậu liệu có vất vả quá không?”
+Phương Bạch Tuần mang thái độ bàn chuyện nghiêm túc, trịnh trọng gật đầu: “Em thấy không thể cứ mãi để anh giấu kín trong nhà như vậy. Đẩy hết mọi thứ lên vai anh liệu có vất vả quá không?”
 
-Tu Ân không thấy có gì đáng ngại, nhíu mày sửa lời: “Có người của cậu giúp tôi, chuyện vặt cứ giao cho cấp dưới xử lý. Chuyện cậu không thích thì không cần miễn cưỡng, chúng tôi sẽ thu xếp ổn thỏa.”
+Tu Ân không thấy có gì đáng ngại, nhíu mày sửa lời: “Có người của em giúp anh, chuyện vặt cứ giao cho cấp dưới xử lý. Chuyện em không thích thì không cần miễn cưỡng, chúng tôi sẽ thu xếp ổn thỏa.”
 
 “Không cần… miễn cưỡng?” Phương Bạch Tuần nghiền ngẫm mấy chữ đó trong kẽ răng, ngước mắt lên, rốt cuộc cũng nhìn thẳng vào Tu Ân bằng ánh mắt khiến người ta chẳng còn chỗ trốn.
 
-Giọng anh chậm rãi, đủ để Tu Ân kịp phản ứng.
+Giọng cậu chậm rãi, đủ để Tu Ân kịp phản ứng.
 
-Hắn hơi mất tự nhiên, dời tầm mắt đi chỗ khác, cánh tay siết nhẹ, vẫn khăng khăng: “Chẳng qua chỉ là một cái ghế thôi. Sau này vẫn sẽ có tôi và người của cậu phò tá. Chỉ cần cậu không thích thì cứ tiếp tục sống theo nhịp độ và cách mình muốn, ngai vàng sẽ không trói buộc cậu đâu.”
+Hắn hơi mất tự nhiên, dời tầm mắt đi chỗ khác, cánh tay siết nhẹ, vẫn khăng khăng: “Chẳng qua chỉ là một cái ghế thôi. Sau này vẫn sẽ có anh và người của em phò tá. Chỉ cần em không thích thì cứ tiếp tục sống theo nhịp độ và cách mình muốn, ngai vàng sẽ không trói buộc em đâu.”
 
-Vừa nói, Tu Ân vừa nhấc chân định tiến lên, nhưng lại bị ánh mắt anh ghim lại.
+Vừa nói, Tu Ân vừa nhấc chân định tiến lên, nhưng lại bị ánh mắt cậu ghim lại.
 
 “Cứ đứng yên đó nói cho tử tế.” Phương Bạch Tuần dùng ánh mắt chỉ xuống mặt đất: “Đừng làm nũng.”
 
-Không qua mặt được, Tu Ân âm thầm bực bội, nghiến nhẹ răng hàm: “Cậu không cần phải không thích. Tôi sẽ không ép cậu thực hiện nghĩa vụ của một vị vua. Tôi chỉ muốn trao cho cậu vị trí này, để cả thế giới đều thấy cậu, trả lại cho cậu những thứ vốn dĩ thuộc về cậu.”
+Không qua mặt được, Tu Ân âm thầm bực bội, nghiến nhẹ răng hàm: “Em không cần phải không thích. Anh sẽ không ép em thực hiện nghĩa vụ của một vị vua. Anh chỉ muốn trao cho em vị trí này, để cả thế giới đều thấy em, trả lại cho em những thứ vốn dĩ thuộc về em.”
 
-“Thân phận của tôi đã công khai, Ai Tư Lam Nhân đang được xây dựng lại, kẻ thù cũng sắp bị cậu tiêu diệt sạch sẽ, vậy là đủ rồi.”
+“Thân phận của em đã công khai, Ai Tư Lam Nhân đang được xây dựng lại, kẻ thù cũng sắp bị anh tiêu diệt sạch sẽ, vậy là đủ rồi.”
 
 “Không đủ.”
 
-Tu Ân cực kỳ cố chấp, dù Phương Bạch Tuần đã tỏ rõ sự bài xích, hắn vẫn cố gắng thuyết phục: “Tôi đã nói rồi, đây không phải món nợ của tôi, cũng không phải sự bù đắp. Đây là thứ Đế quốc nợ cậu, chỉ khi trả lại toàn bộ cho cậu, tôi mới có thể đường hoàng yên tâm đứng bên cạnh cậu.”
+Tu Ân cực kỳ cố chấp, dù Phương Bạch Tuần đã tỏ rõ sự bài xích, hắn vẫn cố gắng thuyết phục: “Anh đã nói rồi, đây không phải món nợ của anh, cũng không phải sự bù đắp. Đây là thứ Đế quốc nợ em, chỉ khi trả lại toàn bộ cho em, anh mới có thể đường hoàng yên tâm đứng bên cạnh em.”
 
 Cơn thôi thúc muốn bước lên một bước đã không còn kìm nén nổi, hắn gần như hờn dỗi mà tranh cãi.
 
-“Ồ…” Phương Bạch Tuần kéo dài giọng điệu, phớt lờ vẻ sốt ruột của hắn: “Hiểu rồi. Nếu tôi kiên quyết không nhận, cậu sẽ rời xa tôi?”
+“Ồ…” Phương Bạch Tuần kéo dài giọng điệu, phớt lờ vẻ sốt ruột của hắn: “Hiểu rồi. Nếu em kiên quyết không nhận, anh sẽ rời xa em?”
 
 “…” Tu Ân nghẹn lời, đuôi mắt vốn kiềm chế khẽ mở lớn, sự sắc sảo lập tức tan biến hơn nửa, một hơi nghẹn ứ lại giữa cổ họng không lên không xuống được.
 
 Phương Bạch Tuần ngước nhìn đôi môi mỏng muốn nói lại thôi của hắn, trơ mắt nhìn Tu Ân lộ ra vẻ xìu xuống, dứt khoát quyết định chơi xấu: ba bước vượt qua mặt bàn, nhấc chân ngồi hẳn lên đùi hắn.
 
-Lần này đổi lại thành Tu Ân từ trên cao nhìn xuống, thu trọn Phương Bạch Tuần vào tầm mắt. Anh vẫn chăm chú nhìn thẳng vào đôi mắt hắn, khóe mắt cong nhẹ, tiếp tục mân mê món đồ trên tay.
+Lần này đổi lại thành Tu Ân từ trên cao nhìn xuống, thu trọn Phương Bạch Tuần vào tầm mắt. Cậu vẫn chăm chú nhìn thẳng vào đôi mắt hắn, khóe mắt cong nhẹ, tiếp tục mân mê món đồ trên tay.
 
 Tu Ân vẫn cố giữ giọng lý lẽ: “Đừng đánh trống lảng——”
 
@@ -110,18 +110,18 @@ Lời còn chưa dứt, muộn màng nhìn rõ thứ trên tay Phương Bạch T
 
 Sau hai tiếng vang khẽ, Tu Ân buộc phải đứng im tại chỗ. Hắn cố giãy nhẹ thứ đang trói buộc cổ tay mình, gương mặt lạnh như băng giờ chỉ còn vẻ né tránh; dù chẳng cần ngoảnh lại, hắn cũng tự tưởng tượng được khung cảnh sau lưng ra sao.
 
-Phương Bạch Tuần cười tủm tỉm, mang đậm vẻ ác ý dụ người vào tròng, chọc chọc lòng bàn tay hắn đùa nghịch: “Sao trong văn phòng lại giấu thứ này vậy trưởng quan Kiểm sát? Bộ phận thẩm vấn quân đội các cậu cũng dùng mẫu mã đáng yêu thế này à?”
+Phương Bạch Tuần cười tủm tỉm, mang đậm vẻ ác ý dụ người vào tròng, chọc chọc lòng bàn tay hắn đùa nghịch: “Sao trong văn phòng lại giấu thứ này vậy trưởng quan Kiểm sát? Bộ phận thẩm vấn quân đội các anh cũng dùng mẫu mã đáng yêu thế này à?”
 
-Chiếc còng tay màu hồng ánh kim, kiểu dáng khá quen thuộc. Hồi trước lúc bị giam giữ, Phương Bạch Tuần chẳng ít lần nhìn thấy thứ tương tự. Sắc màu dịu dàng tươi sáng chẳng những không lạc quẻ, trái lại càng tôn lên cổ tay thon dài cùng làn da mịn màng của Tu Ân. Khớp xương cổ tay nhô lên tì sát vào vòng kim loại, cảm giác lạnh lẽo lắc lư thỉnh thoảng khiến da thịt Tu Ân khẽ run; lòng bàn tay đang bị anh nghịch ngợm cũng ngứa ngáy liên hồi.
+Chiếc còng tay màu hồng ánh kim, kiểu dáng khá quen thuộc. Hồi trước lúc bị giam giữ, Phương Bạch Tuần chẳng ít lần nhìn thấy thứ tương tự. Sắc màu dịu dàng tươi sáng chẳng những không lạc quẻ, trái lại càng tôn lên cổ tay thon dài cùng làn da mịn màng của Tu Ân. Khớp xương cổ tay nhô lên tì sát vào vòng kim loại, cảm giác lạnh lẽo lắc lư thỉnh thoảng khiến da thịt Tu Ân khẽ run; lòng bàn tay đang bị cậu nghịch ngợm cũng ngứa ngáy liên hồi.
 
 “Bảo bối? Hợp lắm đấy.” Phương Bạch Tuần kéo hắn lùi lại. Sau khi ngồi xuống, góc nhìn này ngắm đôi cổ tay bị khóa sau thắt lưng hắn đúng là vị trí tuyệt hảo, nhìn rõ cả những đầu ngón tay đang cứng đờ vì căng thẳng.
 
-“Là đồ phế phẩm hồi trước, tôi quên vứt.” Hắn nghiêng đầu nhìn ra sau, nửa gương mặt bị bóng tối che khuất hoàn toàn, chỉ để lộ đôi môi mỏng khép mở đầy cấm kỵ, vẫn cố ép giọng mình nghe thật nghiêm túc: “Đây là mẫu của quân đội, không thích hợp lót nhung. Tôi sợ làm cậu bị thương, về sau thứ dùng cho cậu đều là hàng đặt làm riêng…”
+“Là đồ phế phẩm hồi trước, anh quên vứt.” Hắn nghiêng đầu nhìn ra sau, nửa gương mặt bị bóng tối che khuất hoàn toàn, chỉ để lộ đôi môi mỏng khép mở đầy cấm kỵ, vẫn cố ép giọng mình nghe thật nghiêm túc: “Đây là mẫu của quân đội, không thích hợp lót nhung. Anh sợ làm em bị thương, về sau thứ dùng cho em đều là hàng đặt làm riêng…”
 
 Phương Bạch Tuần bật cười: “Đừng vứt chứ, vứt thì phí quá, công quỹ quân đội sao để trưởng quan Kiểm sát phung phí thế được.”
 
-Anh ngắm nghía món nghệ thuật này từng tấc một. Những đường gân xanh ẩn hiện dọc cẳng tay thon dài, ánh đèn trần bị bờ vai và tấm lưng hắn che khuất, đôi tay cũng nấp nửa phần trong bóng tối, chỉ có kim loại lạnh lẽo lóe lên tia sáng nguy hiểm, giam giữ đôi tay vốn cầm súng nắm quyền nhưng nay chẳng hề phản kháng.
+Cậu ngắm nghía món nghệ thuật này từng tấc một. Những đường gân xanh ẩn hiện dọc cẳng tay thon dài, ánh đèn trần bị bờ vai và tấm lưng hắn che khuất, đôi tay cũng nấp nửa phần trong bóng tối, chỉ có kim loại lạnh lẽo lóe lên tia sáng nguy hiểm, giam giữ đôi tay vốn cầm súng nắm quyền nhưng nay chẳng hề phản kháng.
 
 Chủ nhân của đôi cổ tay ấy càng lúc càng thấy sau lưng trống trải lạnh lẽo. Tu Ân mím chặt môi, hàng mi cũng bắt đầu khẽ run; thà rằng hắn vẫn đứng ở vị trí an toàn ban nãy mà tiếp tục câu chuyện, còn hơn rơi vào cảnh mặc người xẻ thịt khi tâm trạng Phương Bạch Tuần không được tốt lắm.
 
-Nhìn thấu tâm tư vừa muốn giở trò lại vừa bị hố của hắn, ý cười của Phương Bạch Tuần càng đậm, giọng điệu đầy trêu chọc: “Nhưng bảo bối nói đúng, làm bị thương người thì quả thật không tốt. Cậu không giãy giụa thì thứ này không làm cậu bị thương được đâu.”
+Nhìn thấu tâm tư vừa muốn giở trò lại vừa bị hố của hắn, ý cười của Phương Bạch Tuần càng đậm, giọng điệu đầy trêu chọc: “Nhưng bảo bối nói đúng, làm bị thương người thì quả thật không tốt. Anh không giãy giụa thì thứ này không làm anh bị thương được đâu.”

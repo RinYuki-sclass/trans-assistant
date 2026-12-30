@@ -1,4 +1,4 @@
-Chương 18: Cược lòng mềm yếu của anh
+Chương 18: Cược lòng mềm yếu của cậu
 
 Đội hình hạm đội trên đỉnh đầu cũng đang biến đổi.
 
@@ -14,11 +14,11 @@ Dù chẳng muốn thừa nhận nhưng quả thực: “Đúng là kẻ tàn nh
 
 Cưỡng ép rút bỏ tinh thần lực vốn dĩ là ca phẫu thuật nguy hiểm và trái phép, người bình thường chẳng ai muốn động dao kéo vào chỗ đó, nhưng đúng như lời Phương Bạch Tuần nói.
 
-Nhỡ đâu có kẻ thật sự muốn tìm anh, tinh thần lực chính là mã định danh chẳng thể nào rũ bỏ.
+Nhỡ đâu có kẻ thật sự muốn tìm cậu, tinh thần lực chính là mã định danh chẳng thể nào rũ bỏ.
 
 Thế nên Phương Bạch Tuần chọn rút sạch toàn bộ tinh thần lực của bản thân, phong tỏa kín kẽ tin tức tố, rồi dùng thuốc mô phỏng tin tức tố tạo ra một mùi hương mới.
 
-Anh thay hình đổi dạng luôn cả mã định danh duy nhất của chính mình.
+Cậu thay hình đổi dạng luôn cả mã định danh duy nhất của chính mình.
 
 Ngày nay người ta thường ví tinh thần lực như linh hồn.
 
@@ -34,11 +34,11 @@ Hàng Trác chần chừ nói: “Chúng ta không biết mấy lớp kết gi�
 
 “Sẽ không có mặt tôi đâu.” Phương Bạch Tuần đáp chém đinh chặt sắt.
 
-Nhưng để cho chắc chắn, anh vẫn sai Hàng Trác đi tìm chiếc mặt nạ có thể che khuất dung mạo, đồng thời làm biến đổi nhẹ đường nét dưới mắt bằng cách bẻ cong thị giác.
+Nhưng để cho chắc chắn, cậu vẫn sai Hàng Trác đi tìm chiếc mặt nạ có thể che khuất dung mạo, đồng thời làm biến đổi nhẹ đường nét dưới mắt bằng cách bẻ cong thị giác.
 
-Sau khi đeo ngay ngắn lên mặt, anh hít sâu một hơi không thành tiếng, các ngón tay ở góc khuất mà Hàng Trác không nhìn thấy bấu chặt lấy mặt bàn, rồi mới khó nhọc, toàn thân run rẩy vì nén đau nhưng vẫn đứng dậy vững vàng, giọng điệu bình thản như thường: “Đi thôi.”
+Sau khi đeo ngay ngắn lên mặt, cậu hít sâu một hơi không thành tiếng, các ngón tay ở góc khuất mà Hàng Trác không nhìn thấy bấu chặt lấy mặt bàn, rồi mới khó nhọc, toàn thân run rẩy vì nén đau nhưng vẫn đứng dậy vững vàng, giọng điệu bình thản như thường: “Đi thôi.”
 
-Nhìn bề ngoài, anh chẳng hề để lộ chút dấu hiệu suy yếu nào.
+Nhìn bề ngoài, cậu chẳng hề để lộ chút dấu hiệu suy yếu nào.
 
 Thế là Hàng Trác bị dọa cho choáng váng, hoảng hốt quay mặt đi chỗ khác.
 
@@ -48,15 +48,15 @@ Khóe mắt gã trông thấy Phương Bạch Tuần đang bước ra ngoài.
 
 Khi Phương Bạch Tuần mở cửa, bên ngoài càng có thêm nhiều đốm sáng xanh lam rực rỡ như mưa sao băng ùn ùn kéo tới bao vây.
 
-Lúc lướt qua Phương Bạch Tuần, chúng hắt lên dáng người anh thứ ánh sáng lạnh lẽo, phủ thêm một tầng sắc xanh lam.
+Lúc lướt qua Phương Bạch Tuần, chúng hắt lên dáng người cậu thứ ánh sáng lạnh lẽo, phủ thêm một tầng sắc xanh lam.
 
-Bên ngoài trời đã tối đen từ lúc nào, dưới màn đêm mượt mà như nhung đen, thuốc ổn định hóa thành tảo phát sáng tuôn trào từ biển sâu, ngập trời, phủ biển, giữa đất trời mênh mông rộng lớn đều đổ dồn về phía anh.
+Bên ngoài trời đã tối đen từ lúc nào, dưới màn đêm mượt mà như nhung đen, thuốc ổn định hóa thành tảo phát sáng tuôn trào từ biển sâu, ngập trời, phủ biển, giữa đất trời mênh mông rộng lớn đều đổ dồn về phía cậu.
 
-Anh khoác bộ đồ bảo hộ, hai tay đút túi cúi đầu bước đi, mím chặt khóe môi chậm rãi điều chỉnh hơi thở, ngay cả việc thở không đều cũng không cho phép xảy ra.
+Cậu khoác bộ đồ bảo hộ, hai tay đút túi cúi đầu bước đi, mím chặt khóe môi chậm rãi điều chỉnh hơi thở, ngay cả việc thở không đều cũng không cho phép xảy ra.
 
-Lần đầu tiên mở miệng, anh phát hiện cổ họng siết quá căng, giọng đã khàn đặc.
+Lần đầu tiên mở miệng, cậu phát hiện cổ họng siết quá căng, giọng đã khàn đặc.
 
-Chữ đầu tiên còn chưa kịp thốt ra đã bị anh nuốt ngược trở vào, đổi sang âm sắc trầm đục hơn mới nói:
+Chữ đầu tiên còn chưa kịp thốt ra đã bị cậu nuốt ngược trở vào, đổi sang âm sắc trầm đục hơn mới nói:
 
 “Lúc làm phẫu thuật đã làm rò rỉ tinh thần lực của tôi, chỗ này không an toàn nữa, đổi nơi khác trốn tạm đi.”
 
@@ -70,9 +70,9 @@ Nói xong gã làm bộ làm tịch vươn vai một cái, dẫn Phương Bạch
 
 Tu Ân kể từ lúc cảm nhận được luồng tinh thần lực rò rỉ hết sức rõ ràng kia liền lao thẳng tới phân khu thứ sáu, quân đội chấp hành mệnh lệnh chuẩn xác từng ly, tạm dừng toàn bộ lịch trình đã định sẵn.
 
-Khi Phương Bạch Tuần khoác đồ bảo hộ bước ra ngoài, anh đúng lúc cảm nhận được thứ thuốc ổn định nồng độ càng đặc hơn nhằm giúp Tu Ân giảm bớt áp lực.
+Khi Phương Bạch Tuần khoác đồ bảo hộ bước ra ngoài, cậu đúng lúc cảm nhận được thứ thuốc ổn định nồng độ càng đặc hơn nhằm giúp Tu Ân giảm bớt áp lực.
 
-Anh đi theo sự dẫn đường của Hàng Trác, tầm nhìn trước mắt phủ lên một màn sương đen dày đặc, hất thế nào cũng chẳng tan, Phương Bạch Tuần chợt hỏi: “Trời tối hẳn à?”
+Cậu đi theo sự dẫn đường của Hàng Trác, tầm nhìn trước mắt phủ lên một màn sương đen dày đặc, hất thế nào cũng chẳng tan, Phương Bạch Tuần chợt hỏi: “Trời tối hẳn à?”
 
 “Vốn dĩ trời đã tối mà.” Nhưng đi thêm một đoạn, họ tới nơi có đèn đường, “Cậu không thấy ánh đèn sao?”
 
@@ -90,7 +90,7 @@ Thân tàu thuôn mượt như chim thiên nga lướt qua tầng tầng sương
 
 “Chuyện gì thế này!”
 
-Hàng Trác hét lên kinh hãi, mặc kệ lời cảnh cáo vừa nãy của Phương Bạch Tuần, kéo phắt cẳng tay anh chạy thục mạng: “Bọn họ xuất hiện ở đây trước dự kiến rồi, chúng ta trốn tạm đã.”
+Hàng Trác hét lên kinh hãi, mặc kệ lời cảnh cáo vừa nãy của Phương Bạch Tuần, kéo phắt cẳng tay cậu chạy thục mạng: “Bọn họ xuất hiện ở đây trước dự kiến rồi, chúng ta trốn tạm đã.”
 
 Theo nhịp rung lắc của cơ thể, đám sương đen che phủ trước mắt Phương Bạch Tuần bị xóc tan đều ra, vệt sáng rực rỡ kia cũng theo đó biến mất.
 
@@ -148,9 +148,9 @@ Nhưng chỉ trong nháy mắt đã bị ánh mắt nhiếp hồn của sĩ quan
 
 Hễ chỉ huy hạm đi qua khu vực nào, trên người mỗi cá nhân dường như đều bị một luồng tinh thần lực không chỗ trốn tránh bao phủ lấy.
 
-Khi lướt qua Phương Bạch Tuần, anh bị tàn dư tinh thần lực thuộc về chính mình ẩn trong khí thế cường hãn ấy kích thích đến mức suýt chút nữa không giữ nổi hơi thở.
+Khi lướt qua Phương Bạch Tuần, cậu bị tàn dư tinh thần lực thuộc về chính mình ẩn trong khí thế cường hãn ấy kích thích đến mức suýt chút nữa không giữ nổi hơi thở.
 
-May mà rất yếu ớt, sau khi vỗ về tinh thần lực đã khô cạn của bản thân, anh lén ngẩng đầu nhìn lướt qua Tu Ân đang chậm rãi đi ngang qua, lòng nặng trĩu.
+May mà rất yếu ớt, sau khi vỗ về tinh thần lực đã khô cạn của bản thân, cậu lén ngẩng đầu nhìn lướt qua Tu Ân đang chậm rãi đi ngang qua, lòng nặng trĩu.
 
 Phóng thích tinh thần lực ra ngoài đến mức độ này.
 
@@ -162,7 +162,7 @@ Sĩ quan tuần tra đã lặng lẽ giải tán đám đông vừa được ki�
 
 “Đừng chạm vào tôi.” Phương Bạch Tuần bị gọi tỉnh hồn, gạt tay gã ra.
 
-Ánh mắt anh vẫn đuổi theo hướng Tu Ân rời đi, dẫu không nhìn thấy đối phương nhưng từ luồng tinh thần lực mà Tu Ân phóng ra, anh dường như cảm nhận được dấu hiệu sắp sụp đổ vì kéo căng quá mức.
+Ánh mắt cậu vẫn đuổi theo hướng Tu Ân rời đi, dẫu không nhìn thấy đối phương nhưng từ luồng tinh thần lực mà Tu Ân phóng ra, cậu dường như cảm nhận được dấu hiệu sắp sụp đổ vì kéo căng quá mức.
 
 Rốt cuộc Tu Ân đang làm cái gì vậy.
 
@@ -170,11 +170,11 @@ Khoảnh khắc kế tiếp, Phương Bạch Tuần siết chặt lòng bàn tay
 
 Mà vị trí nó treo lơ lửng lại chính là... “Tại sao.”
 
-Tại sao hắn lại dừng ngay tại vị trí trước khi anh rời đi, quả thực ở đó có lưu lại tinh thần lực của anh, nhưng càng không sao lý giải nổi, chẳng lẽ Tu Ân bày binh bố trận nhiều đến vậy chỉ để tới tìm anh sao?
+Tại sao hắn lại dừng ngay tại vị trí trước khi cậu rời đi, quả thực ở đó có lưu lại tinh thần lực của cậu, nhưng càng không sao lý giải nổi, chẳng lẽ Tu Ân bày binh bố trận nhiều đến vậy chỉ để tới tìm cậu sao?
 
 Phương Bạch Tuần thà nghi ngờ chuyện khác còn hơn.
 
-Ví dụ như, anh hỏi Hàng Trác: “Chuyện cậu bỏ thuốc người ở khu Chủ tinh bị phát hiện à?”
+Ví dụ như, cậu hỏi Hàng Trác: “Chuyện cậu bỏ thuốc người ở khu Chủ tinh bị phát hiện à?”
 
 “Cậu mong tôi tốt lành chút đi.” Hàng Trác hạ giọng nghiến răng ken két.
 
@@ -182,15 +182,15 @@ Ví dụ như, anh hỏi Hàng Trác: “Chuyện cậu bỏ thuốc người �
 
 Chỉ thấy chiếc chỉ huy hạm vốn giới nghiêm suốt dọc đường, cảnh vệ kín như bưng, liên tiếp kiểm tra ba khu vực đều chưa từng dừng lại, lúc này lại đỗ vững vàng ngay tòa nhà mà Phương Bạch Tuần và Hàng Trác vừa rời đi.
 
-Tuy nhiên với khoảng cách và tình trạng hiện tại của Phương Bạch Tuần, trong tầm mắt tối sầm anh chỉ nhìn rõ được một hàng đốm trắng hơi nổi bật bước ra ngoài.
+Tuy nhiên với khoảng cách và tình trạng hiện tại của Phương Bạch Tuần, trong tầm mắt tối sầm cậu chỉ nhìn rõ được một hàng đốm trắng hơi nổi bật bước ra ngoài.
 
 Đột nhiên, hàng đốm trắng dạt ra mở một lối đi.
 
-Bóng dáng bước ra từ giữa đó lẽ ra anh cũng chẳng thể nhìn rõ.
+Bóng dáng bước ra từ giữa đó lẽ ra cậu cũng chẳng thể nhìn rõ.
 
 Nhưng trực giác vô căn cứ mách bảo Phương Bạch Tuần rằng tâm trạng Tu Ân thậm chí còn khá tốt, dẫu tinh thần lực đã vận dụng tới cực hạn, dẫu trên người quả thật tỏa ra sát ý âm u lạnh lẽo.
 
-Dẫu thị lực tổn thương, Tu Ân trong mắt anh chỉ là một đốm trắng chẳng nhìn ra hình thù.
+Dẫu thị lực tổn thương, Tu Ân trong mắt cậu chỉ là một đốm trắng chẳng nhìn ra hình thù.
 
 Vậy mà dường như trong gió lại thoảng qua một cảm giác nhẹ nhõm đầy quỷ dị.
 
@@ -314,21 +314,21 @@ Người trước mặt cũng sạch sẽ đẹp đẽ y hệt, nhưng hoàn to�
 
 Phương Bạch Tuần kể từ lúc Tu Ân bắt đầu trở nên bất thường, đám đông bị tinh thần lực bức hại liền im lặng một cách kỳ lạ.
 
-“Nghe thấy hết rồi, không nhìn rõ đúng là phiền thật.” Anh nhắm mắt cố hất văng màn sương đen ngày càng đặc quánh trước mắt, lần đầu tiên thừa nhận thị lực mình bị cản trở.
+“Nghe thấy hết rồi, không nhìn rõ đúng là phiền thật.” Cậu nhắm mắt cố hất văng màn sương đen ngày càng đặc quánh trước mắt, lần đầu tiên thừa nhận thị lực mình bị cản trở.
 
-Anh dùng giọng điệu rất khách sáo, nhưng lọt vào tai Hàng Trác lại có vẻ quái đản: “Còn nữa. Thời gian qua làm phiền cậu rồi, quay về tôi sẽ cố gắng không để hắn truy cứu trách nhiệm của cậu, cảm ơn nhiều.”
+Cậu dùng giọng điệu rất khách sáo, nhưng lọt vào tai Hàng Trác lại có vẻ quái đản: “Còn nữa. Thời gian qua làm phiền cậu rồi, quay về tôi sẽ cố gắng không để hắn truy cứu trách nhiệm của cậu, cảm ơn nhiều.”
 
-Trong lúc nói chuyện, anh kéo chiếc mũ trùm rộng xuống, chậm rãi tháo găng tay, rẽ đám đông vừa im phăng phắc vừa hỗn loạn mà bước ra.
+Trong lúc nói chuyện, cậu kéo chiếc mũ trùm rộng xuống, chậm rãi tháo găng tay, rẽ đám đông vừa im phăng phắc vừa hỗn loạn mà bước ra.
 
-Giữa bầu không khí nguy hiểm khi đám cảnh vệ đột ngột cảnh giác chực chờ nổ súng bắn chết tại chỗ, anh điềm nhiên nhắm mắt lại.
+Giữa bầu không khí nguy hiểm khi đám cảnh vệ đột ngột cảnh giác chực chờ nổ súng bắn chết tại chỗ, cậu điềm nhiên nhắm mắt lại.
 
-Anh từ bỏ luôn thị giác dù có mở mắt cũng chẳng nhìn rõ được.
+Cậu từ bỏ luôn thị giác dù có mở mắt cũng chẳng nhìn rõ được.
 
-Tinh thần lực phá tan lớp ngụy trang, khí tức trên người trong chớp mắt thay đổi hoàn toàn, anh dùng luồng tinh thần lực chậm rãi hồi phục dưới tác dụng của thuốc ổn định để đối diện từ xa với Tu Ân.
+Tinh thần lực phá tan lớp ngụy trang, khí tức trên người trong chớp mắt thay đổi hoàn toàn, cậu dùng luồng tinh thần lực chậm rãi hồi phục dưới tác dụng của thuốc ổn định để đối diện từ xa với Tu Ân.
 
-“Tại sao phải tự hủy hoại mình?” Anh dễ dàng nhìn thấu mục đích khi Tu Ân đột ngột làm vậy.
+“Tại sao phải tự hủy hoại mình?” Cậu dễ dàng nhìn thấu mục đích khi Tu Ân đột ngột làm vậy.
 
-Khoảng cách vẫn còn xa, nhưng Phương Bạch Tuần tin chắc Tu Ân có thể nghe thấy, anh bình tĩnh nói: “Đừng dùng cách này để cược lòng mềm yếu của tôi, ấu trĩ quá mức.”
+Khoảng cách vẫn còn xa, nhưng Phương Bạch Tuần tin chắc Tu Ân có thể nghe thấy, cậu bình tĩnh nói: “Đừng dùng cách này để cược lòng mềm yếu của tôi, ấu trĩ quá mức.”
 
 “Vút——” Tiếng xé gió lạnh lẽo lao vút tới.
 
@@ -336,6 +336,6 @@ Phương Bạch Tuần không tránh không né.
 
 Viên đạn vốn kề sát lên người phụ nữ để uy hiếp Lỵ Á kia.
 
-Lúc này lại được Tu Ân không nói một lời, ánh mắt quyết tuyệt giơ súng lên, chẳng chút do dự bắn thẳng về phía anh.
+Lúc này lại được Tu Ân không nói một lời, ánh mắt quyết tuyệt giơ súng lên, chẳng chút do dự bắn thẳng về phía cậu.
 
 Đường môi mím thẳng, đồng tử xám xanh chăm chú dõi theo tia đạn ấy, đáy mắt in hằn tàn ảnh sao băng, đôi mắt không chớp lấy một cái, bình tĩnh tựa như vĩnh biệt.

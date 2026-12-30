@@ -18,11 +18,11 @@ Lại là thuốc ức chế.
 
 Phương Bạch Tuần khẽ nhướng mày tỏ vẻ không ý kiến.
 
-Anh trông có vẻ chẳng mấy bận tâm mà “ừm” một tiếng, vừa mặc đồ bảo hộ, vừa đánh giá Tinh Châu đang đứng nguyên tại chỗ hóng chuyện.
+Cậu trông có vẻ chẳng mấy bận tâm mà “ừm” một tiếng, vừa mặc đồ bảo hộ, vừa đánh giá Tinh Châu đang đứng nguyên tại chỗ hóng chuyện.
 
 “Còn chưa đi?”
 
-Anh mở lời mời: “Đi cùng không, từng vào tận bên trong biên cảnh thật sự, hang ổ dị thú bao giờ chưa?”
+Cậu mở lời mời: “Đi cùng không, từng vào tận bên trong biên cảnh thật sự, hang ổ dị thú bao giờ chưa?”
 
 Bị khinh thường trắng trợn……
 
@@ -30,7 +30,7 @@ Tinh Châu tiu nghỉu, có lòng nhưng chẳng đủ gan, vội lắc đầu n
 
 Chuyện này Phương Bạch Tuần quả thật chưa biết.
 
-Anh tò mò hỏi Lư Đạt: “Tại sao?”
+Cậu tò mò hỏi Lư Đạt: “Tại sao?”
 
 Lư Đạt mặt nặng mày nhẹ, nghiêng người giả vờ như không nghe thấy; đám người Cách Lâm Lạc Trạch khẽ nheo mắt, bước chân không một tiếng động tiến sát lại gần Lư Đạt.
 
@@ -74,7 +74,7 @@ Mấy người xuất hiện tại rìa biên cảnh mà Quân khu 6 ít lâu tr
 
 Phương Bạch Tuần ngước mắt quan sát vòng cung huỳnh quang cao vút không thấy đỉnh; lần trước tiến vào là đi ngang nhiên cùng Tu Ân qua khe nứt, lần này……
 
-Anh phớt lờ lời thăm dò của Lư Đạt, nhíu mày hỏi: “Đây chính là vị trí phòng hộ yếu nhất? Làm thế nào đảm bảo chúng ta không phá hủy hệ sinh thái biên cảnh?”
+Cậu phớt lờ lời thăm dò của Lư Đạt, nhíu mày hỏi: “Đây chính là vị trí phòng hộ yếu nhất? Làm thế nào đảm bảo chúng ta không phá hủy hệ sinh thái biên cảnh?”
 
 “Bất kỳ hành vi mở cửa biên cảnh nào, chẳng có cái nào là không ảnh hưởng tới sinh thái nguyên bản.”
 
@@ -88,7 +88,7 @@ Mấy năm nay quân đoàn không ít lần lén cử người vào biên cản
 
 Trong lòng ông ta dâng lên cảnh giác, trực giác bản thân đang bị cuốn vào màn đen vượt xa sức chịu đựng của mình; quân đoàn xuất phát từ Chủ tinh, Chủ tinh là kim tự tháp của hoàng thất và quý tộc, điểm này ông ta vẫn hiểu rõ.
 
-Vậy thì thời điểm Phương Bạch Tuần xuất hiện trùng hợp đến thế, rõ ràng nhắm thẳng vào chuyến đi của quân đoàn mấy ngày trước; anh không phải đơn thương độc mã, kẻ chống lưng phía sau anh là ai?
+Vậy thì thời điểm Phương Bạch Tuần xuất hiện trùng hợp đến thế, rõ ràng nhắm thẳng vào chuyến đi của quân đoàn mấy ngày trước; cậu không phải đơn thương độc mã, kẻ chống lưng phía sau cậu là ai?
 
 Thái độ của Cách Lâm Lạc Trạch đối với Lư Đạt cũng chẳng thể gọi là tin tưởng, luôn để mắt theo dõi từng biến hóa của ông ta; thấy ông ta dường như đang trầm tư, bèn nửa vô tình nửa cố ý nhắc nhở:
 
@@ -144,9 +144,9 @@ Hạ Phần mắt tròn mắt dẹt mong ngóng, Cách Lâm Lạc Trạch cũng 
 
 Phương Bạch Tuần chẳng biết giải thích lần thứ mấy, bước qua ánh nhìn nóng rực của hai người.
 
-Anh đi thẳng tới vùng chân không; trước khi bước một chân vào trong, ngoảnh đầu ngước mắt nhìn hai người: “Rảnh rỗi quá thì có dịp tới chỗ tôi, tìm chút việc cho hai người làm.”
+Cậu đi thẳng tới vùng chân không; trước khi bước một chân vào trong, ngoảnh đầu ngước mắt nhìn hai người: “Rảnh rỗi quá thì có dịp tới chỗ tôi, tìm chút việc cho hai người làm.”
 
-Nói xong cúi người vượt qua vùng chân không, đường cong biên cảnh tầng tầng lớp lớp đầy cảm giác áp bức biến mất trước mắt; hai người Cách Lâm Lạc Trạch hơi đờ người chỉ kịp trông thấy vạt áo anh lướt qua.
+Nói xong cúi người vượt qua vùng chân không, đường cong biên cảnh tầng tầng lớp lớp đầy cảm giác áp bức biến mất trước mắt; hai người Cách Lâm Lạc Trạch hơi đờ người chỉ kịp trông thấy vạt áo cậu lướt qua.
 
 “Toàn tại cậu lắm mồm.” Cách Lâm Lạc Trạch quở trách Hạ Phần: “Biết rõ Tiểu chủ nhân khó khăn lắm mới ra ngoài được một chuyến, nhất định là tại cậu chọc đúng chỗ ngứa, làm Tiểu chủ nhân mất hết hứng.”
 

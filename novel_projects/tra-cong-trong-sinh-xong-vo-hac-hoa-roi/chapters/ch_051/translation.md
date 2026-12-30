@@ -1,18 +1,18 @@
 Chương 52: Xứng đôi
 
-Phương Bạch Tuần bất ngờ bị giữ chặt, anh nghi hoặc nhìn sang Lư Đạt.
+Phương Bạch Tuần bất ngờ bị giữ chặt, cậu nghi hoặc nhìn sang Lư Đạt.
 
 Người đàn ông không còn giữ được vẻ điềm tĩnh, trừng mắt tức tối nói với Phương Bạch Tuần: “Rốt cuộc cậu định làm gì, đừng có giở trò, bên kia là hạng người nào vậy? Tôi cảnh cáo cậu, nơi này không chịu sự quản lý của biên cảnh, kẻ có thể vươn tay tới đây không phải người tầm thường, cậu gọi không nổi cứu binh đâu.”
 
 Phương Bạch Tuần bừng tỉnh ngộ.
 
-Anh xóa đi sửa lại tin nhắn bảo Tu Ân dẫn quân tới đón người, đổi thành: “Bọn họ còn bảo tôi không tìm nổi người vợ tốt thế này.”
+Cậu xóa đi sửa lại tin nhắn bảo Tu Ân dẫn quân tới đón người, đổi thành: “Bọn họ còn bảo tôi không tìm nổi người vợ tốt thế này.”
 
 Lư Đạt: “?” Cậu đang nói cái quái gì vậy!
 
 Ông ta bắt đầu hối hận vì đã gọi giật Phương Bạch Tuần lại.
 
-Nếu không phải nhận ra gương mặt này, nhận ra thân phận của Phương Bạch Tuần, lại nể chút tình nghĩa năm xưa với cha anh, ông ta cũng chẳng hơi đâu ngăn cản cục diện hỗn loạn kia, để rồi phải đứng nhìn Phương Bạch Tuần ngay trước mặt mình tán tỉnh ỏn ẻn giả vờ yếu đuối với kẻ nào chẳng rõ.
+Nếu không phải nhận ra gương mặt này, nhận ra thân phận của Phương Bạch Tuần, lại nể chút tình nghĩa năm xưa với cha cậu, ông ta cũng chẳng hơi đâu ngăn cản cục diện hỗn loạn kia, để rồi phải đứng nhìn Phương Bạch Tuần ngay trước mặt mình tán tỉnh ỏn ẻn giả vờ yếu đuối với kẻ nào chẳng rõ.
 
 Đúng là ông ta không nên nổi lòng tốt!
 
@@ -68,7 +68,7 @@ Trưởng nhóm cho rằng Trung tâm Y tế bị đột nhập, còn Tu Ân sau
 
 “Kiểm tra đoạn ghi hình ngày kiểm tra sức khỏe lần thứ sáu xem có bị ai giở trò không, tôi muốn biết nơi này rốt cuộc đã xảy ra chuyện gì.”
 
-Giờ nhớ lại, ngay cả Phương Bạch Tuần hôm ấy cũng có biểu hiện khả nghi, anh ngoan ngoãn một cách khác thường.
+Giờ nhớ lại, ngay cả Phương Bạch Tuần hôm ấy cũng có biểu hiện khả nghi, cậu ngoan ngoãn một cách khác thường.
 
 Phòng thí nghiệm, phòng xét nghiệm cùng hình ảnh dọc hành lang được trích xuất trọng điểm.
 
@@ -94,7 +94,7 @@ Sau một hồi phân tích và bóc tách, từng đoạn hình ảnh bị ghi 
 
 Trong video thật, mười phút sau khi nghiên cứu viên bước ra, Phương Bạch Tuần đã quan sát một lượt khắp căn phòng, tìm tới trung tâm dữ liệu của máy giám sát, tráo đổi hình ảnh, phát lặp lại đoạn mười phút đầu tiên của chính mình.
 
-Trong mười phút ấy anh hầu như không có động tác lớn, nếu không chạy phân tích thông minh, mắt thường chẳng ai nhận ra đoạn hình ảnh thứ hai chỉ là lặp lại một lần nữa.
+Trong mười phút ấy cậu hầu như không có động tác lớn, nếu không chạy phân tích thông minh, mắt thường chẳng ai nhận ra đoạn hình ảnh thứ hai chỉ là lặp lại một lần nữa.
 
 Mọi thứ diễn ra vỏn vẹn chưa đầy một phút.
 
@@ -120,7 +120,7 @@ Tu Ân: “Tiến độ.”
 
 Tu Ân vẫn dán mắt vào hình ảnh trong phòng thí nghiệm.
 
-Nhìn anh lấy máu, dòng máu đỏ tươi rút ra khỏi cơ thể; phòng thí nghiệm vốn phục vụ riêng cho Phương Bạch Tuần nên cảm giác đau gần như bằng không, vậy mà anh vẫn khẽ nhíu mày trước mặt nghiên cứu viên, rồi lại dịu dàng mỉm cười an ủi cậu nghiên cứu viên đang sợ sệt: “Không sao, tay nghề cậu tốt lắm, chẳng đau chút nào, làm việc trong phòng thí nghiệm chắc buồn chán lắm nhỉ.”
+Nhìn cậu lấy máu, dòng máu đỏ tươi rút ra khỏi cơ thể; phòng thí nghiệm vốn phục vụ riêng cho Phương Bạch Tuần nên cảm giác đau gần như bằng không, vậy mà cậu vẫn khẽ nhíu mày trước mặt nghiên cứu viên, rồi lại dịu dàng mỉm cười an ủi cậu nghiên cứu viên đang sợ sệt: “Không sao, tay nghề cậu tốt lắm, chẳng đau chút nào, làm việc trong phòng thí nghiệm chắc buồn chán lắm nhỉ.”
 
 Cậu nghiên cứu viên trong màn hình bị mê hoặc đến lâng lâng.
 
@@ -154,7 +154,7 @@ Vẫn y hệt như xưa.
 
 Mọi ký ức tươi đẹp đều là trò lừa bịp.
 
-Phương Bạch Tuần mãi luôn có bản lĩnh dỗ dành khiến hắn xoay như chong chóng, để rồi sau khi đạt được mục đích, lại tựa như tiện tay phủi đi lớp sương hoa, xóa sạch ảo ảnh để lại cho hắn, ngay cả chút mộng tưởng ấy cũng chẳng thèm chừa lại, nhất định phải dùng cách thức tàn nhẫn thế này nói thẳng cho hắn biết: anh quả thực không hề yêu.
+Phương Bạch Tuần mãi luôn có bản lĩnh dỗ dành khiến hắn xoay như chong chóng, để rồi sau khi đạt được mục đích, lại tựa như tiện tay phủi đi lớp sương hoa, xóa sạch ảo ảnh để lại cho hắn, ngay cả chút mộng tưởng ấy cũng chẳng thèm chừa lại, nhất định phải dùng cách thức tàn nhẫn thế này nói thẳng cho hắn biết: cậu quả thực không hề yêu.
 
 “Có phải tôi còn phải khen cậu một câu, thái độ cũng được đấy, ít ra không để tôi bị lừa quá lâu không?”
 
@@ -166,9 +166,9 @@ Tu Ân tự giễu nghĩ thầm, có lẽ mình còn nên khen Phương Bạch T
 
 Thông báo đặc biệt lại lóe sáng mấy lần.
 
-Phương Bạch Tuần chụp một tấm ảnh, là phần hổ khẩu rớm tia máu của anh, cùng một nhúm tóc ngắn trên mặt đất; dòng chữ anh gửi tới tràn ngập lời tố cáo: “Tên kia bảo tôi không tìm được người vợ tốt thế này đâu, yên tâm, tôi phản bác lại ngay, ông ta tin sái cổ, còn khen hai ta xứng đôi.”
+Phương Bạch Tuần chụp một tấm ảnh, là phần hổ khẩu rớm tia máu của cậu, cùng một nhúm tóc ngắn trên mặt đất; dòng chữ cậu gửi tới tràn ngập lời tố cáo: “Tên kia bảo tôi không tìm được người vợ tốt thế này đâu, yên tâm, tôi phản bác lại ngay, ông ta tin sái cổ, còn khen hai ta xứng đôi.”
 
-“Yêu em, bảo bối.”
+“Yêu anh, bảo bối.”
 
 -
 
@@ -178,7 +178,7 @@ Phương Bạch Tuần gác một chân lên mặt bàn, ly rượu của Lư Đ
 
 Con dao găm kia vẫn cắm thẳng đứng trước mặt Lư Đạt, Phương Bạch Tuần ra hiệu bảo ông ta nhìn cho rõ chất liệu và ký hiệu.
 
-Anh mặt không đổi sắc, nhưng giọng điệu lộ rõ vẻ kiêu hãnh: “Vợ tôi tặng đấy, nếu ông không ngại, cậu ấy có thể lập tức dẫn người tới đây, thay tôi nói chuyện với ông.”
+Cậu mặt không đổi sắc, nhưng giọng điệu lộ rõ vẻ kiêu hãnh: “Vợ tôi tặng đấy, nếu ông không ngại, cậu ấy có thể lập tức dẫn người tới đây, thay tôi nói chuyện với ông.”
 
 Kim loại hắc diệu thạch thuần đen.
 
@@ -204,7 +204,7 @@ Phương Bạch Tuần phớt lờ vẻ khinh miệt chẳng rõ từ đâu tớ
 
 “Giờ có thể nói chuyện tử tế chưa? Tôi cần tài liệu của mười mấy năm trước, mục đích các người vào biên cảnh, và rốt cuộc đã lấy được thứ gì có giá trị.”
 
-Kẻ này chính là thợ săn tiền thưởng năm xưa từng nhận nhiệm vụ của cha anh, ở chỗ ông ta có lẽ sẽ moi được tình báo.
+Kẻ này chính là thợ săn tiền thưởng năm xưa từng nhận nhiệm vụ của cha cậu, ở chỗ ông ta có lẽ sẽ moi được tình báo.
 
 “Tôi không khuyên cậu hỏi chuyện này.”
 

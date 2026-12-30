@@ -18,7 +18,7 @@ Bên trong chẳng có ai.
 
 Lúc này Phương Bạch Tuần đang rơi vào trạng thái rối rắm chưa từng thấy.
 
-Lần này anh thực sự không hề có ý định rời đi.
+Lần này cậu thực sự không hề có ý định rời đi.
 
 Khoan bàn tới trạng thái bất ổn hiện nay của Tu Ân, lại còn mối đe dọa rành rành từ con chip; trước lúc đi, Tu Ân đã bày tỏ rõ ràng rằng con chip đủ sức chí mạng, hơn nữa đối phương còn mang quyết tâm cùng lắm thì chết chung.
 
@@ -28,15 +28,15 @@ Câu… “Nếu đã định sẵn không giữ được, cùng chết cũng ch
 
 Thế nhưng hiện tại.
 
-Giây trước anh vẫn còn ngồi trên giường chán nản gấp gấu bông nhỏ, tính toán dường như lại sắp tới giờ liên lạc với Tu Ân, ngoan ngoãn chờ Tu Ân kiểm tra.
+Giây trước cậu vẫn còn ngồi trên giường chán nản gấp gấu bông nhỏ, tính toán dường như lại sắp tới giờ liên lạc với Tu Ân, ngoan ngoãn chờ Tu Ân kiểm tra.
 
 Phối hợp chưa từng có tiền lệ, biểu hiện vô cùng xuất sắc, Phương Bạch Tuần sắp cảm động vì chính mình tới nơi.
 
-Bây giờ, anh hít sâu một hơi, mỉm cười nhìn Hạ Phần đang mặt mày hớn hở như thể đang âm thầm đòi công trạng: “Cậu, tốt nhất là cho tôi một lời giải thích hợp lý.”
+Bây giờ, cậu hít sâu một hơi, mỉm cười nhìn Hạ Phần đang mặt mày hớn hở như thể đang âm thầm đòi công trạng: “Cậu, tốt nhất là cho tôi một lời giải thích hợp lý.”
 
 “Tiểu chủ nhân! Chúng tôi tới cứu ngài đây!”
 
-Hạ Phần kéo Phương Bạch Tuần ra khỏi nhà an toàn; diện mạo thực sự của nhà an toàn mà Phương Bạch Tuần đã ở chẳng biết bao lâu cuối cùng cũng hiện ra trước mắt anh, giữa hành lang trống trải nằm la liệt rất nhiều lính gác.
+Hạ Phần kéo Phương Bạch Tuần ra khỏi nhà an toàn; diện mạo thực sự của nhà an toàn mà Phương Bạch Tuần đã ở chẳng biết bao lâu cuối cùng cũng hiện ra trước mắt cậu, giữa hành lang trống trải nằm la liệt rất nhiều lính gác.
 
 Phía cuối hành lang là nhóm Cách Lâm Lạc Trạch đang chạy vội về phía này.
 
@@ -68,7 +68,7 @@ Phương Bạch Tuần không dám đồng tình.
 
 Nhưng may thay vẫn có thông tin hữu ích, ít nhất cũng nghe ra được việc mấy người trốn thoát không phải do chủ động gây sự.
 
-Anh nhíu mày suy tư giây lát, hoang mang nhìn về phía cuối hành lang, trực giác thấy không ổn: “Nói rõ xem, dị thú bùng phát là tình hình gì, bên ngoài hiện giờ ra sao.”
+Cậu nhíu mày suy tư giây lát, hoang mang nhìn về phía cuối hành lang, trực giác thấy không ổn: “Nói rõ xem, dị thú bùng phát là tình hình gì, bên ngoài hiện giờ ra sao.”
 
 Phần còn lại chẳng cần hỏi nữa.
 
@@ -76,7 +76,7 @@ Lúc mấy người di chuyển đã rời khỏi phạm vi nhà an toàn và h�
 
 “Ơ? Tiểu chủ nhân ngài đi đâu thế, sao ngài lại đi ngược trở vào!”
 
-Phương Bạch Tuần lặng lẽ xoay người, xách chú gấu nhỏ bước vào hành lang: “Các người đi đi, lần này hắn sẽ không bắt các người về nữa đâu, tôi sẽ trấn an hắn.” Tâm trạng Tu Ân dạo gần đây rất ổn định, quay về giai đoạn có thể gọi là ngoan ngoãn; hiện tại anh thực sự không định đi.
+Phương Bạch Tuần lặng lẽ xoay người, xách chú gấu nhỏ bước vào hành lang: “Các người đi đi, lần này hắn sẽ không bắt các người về nữa đâu, tôi sẽ trấn an hắn.” Tâm trạng Tu Ân dạo gần đây rất ổn định, quay về giai đoạn có thể gọi là ngoan ngoãn; hiện tại cậu thực sự không định đi.
 
 “Tại sao chứ!”
 
@@ -96,7 +96,7 @@ Lúc vừa từ biên cảnh đi ra, ánh mắt ngài Kiểm sát trưởng nhì
 
 Phương Bạch Tuần vẫn chưa hay biết biến chuyển tâm lý của mấy người phía sau, chỉ cảm thấy sau lưng ập tới một làn sương nước; sau khi làn khí không màu không mùi tiếp xúc với làn da, dược hiệu lặng lẽ phát tán từng tia trong cơ thể.
 
-Anh khựng lại, cúi đầu nhìn nhau với chú gấu nhỏ.
+Cậu khựng lại, cúi đầu nhìn nhau với chú gấu nhỏ.
 
 Xoay người bắt gặp thần sắc đoan chính trang nghiêm của Cách Lâm Lạc Trạch; đối phương lộ vẻ thở dài nặng nề:
 
@@ -106,7 +106,7 @@ Cách Lâm Lạc Trạch đã hạ quyết tâm nào đó, thà dùng cách hạ
 
 Nào ngờ ông ta còn chưa cảm thán xong, sắc mặt Phương Bạch Tuần lạnh băng, nín thở lùi lại; ánh mắt cảnh giác khiến lòng Cách Lâm Lạc Trạch nhói đau.
 
-“Thuốc giải.” Anh vừa trầm giọng ra lệnh, vừa chợt quát lớn nhắc nhở mấy người: “Cẩn thận phía sau!”
+“Thuốc giải.” Cậu vừa trầm giọng ra lệnh, vừa chợt quát lớn nhắc nhở mấy người: “Cẩn thận phía sau!”
 
 Thế nhưng đã quá muộn.
 
@@ -120,9 +120,9 @@ Hạ Phần vừa nãy nói, sự bùng phát của dị thú xảy ra cùng lú
 
 Công hiệu của thuốc rất mạnh, cảnh tượng trước mắt thật hoang đường; Phương Bạch Tuần đành bất lực cắn đầu lưỡi giữ tỉnh táo, hiện tại cũng không phải lúc trách cứ ai.
 
-Anh thận trọng giơ hai tay lên, trước sau đã bị người của Nghiêm Sí mang tới bao vây chớp nhoáng.
+Cậu thận trọng giơ hai tay lên, trước sau đã bị người của Nghiêm Sí mang tới bao vây chớp nhoáng.
 
-Một người bước tới sau lưng Phương Bạch Tuần trước tiên, khẩu súng năng lượng dí thẳng vào sau gáy anh.
+Một người bước tới sau lưng Phương Bạch Tuần trước tiên, khẩu súng năng lượng dí thẳng vào sau gáy cậu.
 
 “Đừng động vào ngài ấy!”
 
@@ -130,7 +130,7 @@ Nhóm Cách Lâm Lạc Trạch lập tức xôn xao, sắc mặt Phương Bạch
 
 Đối phương đã chuẩn bị từ trước, đây chẳng phải thời cơ tốt để phản kháng.
 
-Nghiêm Sí rất hài lòng với thái độ phối hợp của anh, thần sắc ung dung: “Thế mới phải chứ, đừng lo, chỉ cần các người chịu phối hợp khai ra bên trong biên cảnh đã xảy ra chuyện gì, chúng tôi đương nhiên sẽ không làm khó các người.”
+Nghiêm Sí rất hài lòng với thái độ phối hợp của cậu, thần sắc ung dung: “Thế mới phải chứ, đừng lo, chỉ cần các người chịu phối hợp khai ra bên trong biên cảnh đã xảy ra chuyện gì, chúng tôi đương nhiên sẽ không làm khó các người.”
 
 Gã đổi giọng, tựa như đang an ủi mấy người: “Chắc hẳn ngài Kiểm sát trưởng giam giữ các người cũng vì mục đích tương tự? Vậy thì càng tốt, chúng tôi công bằng hơn hắn nhiều, chỉ cần các người khai báo, tuyệt đối sẽ không làm khó.”
 
@@ -138,7 +138,7 @@ Sau đó sắc mặt gã lạnh xuống: “Đưa bọn chúng đi!”
 
 Ánh mắt Phương Bạch Tuần kín đáo quét qua đám đông một lượt, cuối cùng dừng ánh nhìn dò xét lên sau gáy Nghiêm Sí, nhướng mày suy tư.
 
-Lại lơ là trước xương quai xanh của mình — nơi giới hạn khoảng cách bên trong con chip đang bị kích hoạt theo từng bước chân rời xa của anh.
+Lại lơ là trước xương quai xanh của mình — nơi giới hạn khoảng cách bên trong con chip đang bị kích hoạt theo từng bước chân rời xa của cậu.
 
 -
 
@@ -156,13 +156,13 @@ Giờ con chip đã bị kích hoạt… xem ra đã cao chạy xa bay.
 
 Khoảnh khắc này, hắn bỗng thấu hiểu chữ mệt mỏi trong miệng Phương Bạch Tuần: vòng tuần hoàn vô tận, hết lần này tới lần khác làm khó người khác, hà tất phải thế.
 
-Thành thực mà nói, Tu Ân tự hỏi lòng mình, dẫu tới lúc Phương Bạch Tuần lấy tính mạng ra uy hiếp, hắn vẫn ích kỷ tuyệt đối không buông tay; nhưng đã Phương Bạch Tuần đau khổ đến thế, chi bằng để anh cầu được ước thấy.
+Thành thực mà nói, Tu Ân tự hỏi lòng mình, dẫu tới lúc Phương Bạch Tuần lấy tính mạng ra uy hiếp, hắn vẫn ích kỷ tuyệt đối không buông tay; nhưng đã Phương Bạch Tuần đau khổ đến thế, chi bằng để cậu cầu được ước thấy.
 
 Hắn không ép nổi bản thân buông tay, vậy thì dứt khoát thay Phương Bạch Tuần giải quyết mối họa ngầm này.
 
 Còn về con chip… đầu ngón tay Tu Ân khẽ chạm vào vị trí xương quai xanh tương tự của chính mình.
 
-Bất kể là Phương Bạch Tuần tin chắc hắn sẽ không ra tay với anh, hay anh thà bất chấp lời đe dọa tử vong của hắn để rời đi… cả hai, về bản chất không có khác biệt.
+Bất kể là Phương Bạch Tuần tin chắc hắn sẽ không ra tay với cậu, hay cậu thà bất chấp lời đe dọa tử vong của hắn để rời đi… cả hai, về bản chất không có khác biệt.
 
 “Cậu thắng rồi.” Tu Ân lùi lại một bước, mặc cho bóng tối u ám nuốt chửng lấy mình, tuyệt vọng không thể tự thoát ra: “Tôi trả tự do cho cậu.”
 
@@ -210,7 +210,7 @@ Làm ra vẻ bình thường như chẳng có gì: “Nếu có cơ hội gặp 
 
 Tu Ân khẽ cười một tiếng. Nói thêm gì nữa cũng chẳng còn ý nghĩa.
 
-Nói rằng con chip sẽ không lấy mạng anh sao? Hay nói rằng ngay cả chết chung, chính mình cũng chẳng nỡ, chẳng qua chỉ là sự cầu xin hèn mọn lòng thương hại của Phương Bạch Tuần, lại muốn giữ cho mình chút thể diện nên mới giương oai hù dọa?
+Nói rằng con chip sẽ không lấy mạng cậu sao? Hay nói rằng ngay cả chết chung, chính mình cũng chẳng nỡ, chẳng qua chỉ là sự cầu xin hèn mọn lòng thương hại của Phương Bạch Tuần, lại muốn giữ cho mình chút thể diện nên mới giương oai hù dọa?
 
 Thế nhưng.
 

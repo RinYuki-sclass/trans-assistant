@@ -4,9 +4,9 @@ Nên bày tỏ sự áy náy thế nào với một người vốn dĩ chỉ nê
 
 Tránh xa hắn.
 
-Phương Bạch Tuần không thể làm ngơ trước giá trị của Tu Ân, ở bên cạnh hắn chỉ mang lại cho hắn vô vàn rắc rối; ngay từ đầu, ý định lựa chọn rời đi của anh chưa từng sai.
+Phương Bạch Tuần không thể làm ngơ trước giá trị của Tu Ân, ở bên cạnh hắn chỉ mang lại cho hắn vô vàn rắc rối; ngay từ đầu, ý định lựa chọn rời đi của cậu chưa từng sai.
 
-Kiếp trước anh ở bên Tu Ân nhiều năm, cuối cùng giết sạch hoàng thất để báo thù; tuy chẳng tận mắt chứng kiến kết cục về sau, nhưng ắt hẳn Tu Ân cũng mang tiếng xấu muôn đời, thân bại danh liệt.
+Kiếp trước cậu ở bên Tu Ân nhiều năm, cuối cùng giết sạch hoàng thất để báo thù; tuy chẳng tận mắt chứng kiến kết cục về sau, nhưng ắt hẳn Tu Ân cũng mang tiếng xấu muôn đời, thân bại danh liệt.
 
 Kiếp này không liên lụy đến hắn, chính là chút thiện ý cuối cùng mà Phương Bạch Tuần có thể làm.
 
@@ -16,19 +16,19 @@ Kể từ khi hoàng tử đặt chân tới, Tu Ân bận rộn đến mức m�
 
 Hắn cũng không thể đường hoàng đưa Phương Bạch Tuần đi khắp nơi như trước, khiến Phương Bạch Tuần trở thành nạn nhân đầu tiên kể từ khi Ca Lạc Tư tới biên cảnh.
 
-“Bảo bối tối gặp nhé.” Anh chẳng buồn quay đầu lại mà chỉ vẫy tay, đồng thời cất giọng oán trách: “Năm ngày phải chờ cậu về, hôm nay có về đúng giờ nổi không đấy?”
+“Bảo bối tối gặp nhé.” Cậu chẳng buồn quay đầu lại mà chỉ vẫy tay, đồng thời cất giọng oán trách: “Năm ngày phải chờ anh về, hôm nay có về đúng giờ nổi không đấy?”
 
 Phương Bạch Tuần chán chường quăng cuốn sách xuống, lại đọc xong thêm một quyển.
 
-Bên cạnh anh đã chất thành một chồng sách dày cộp. Ban ngày Tu Ân không có ở nhà, đám vệ binh canh giữ bên cạnh lần này không còn được phép giao tiếp với anh, toàn bộ thiết bị kết nối mạng trong nhà đều bị phong tỏa... thậm chí lúc Tu Ân vắng nhà, ngay cả rèm cửa cũng không cho anh tự ý kéo ra.
+Bên cạnh cậu đã chất thành một chồng sách dày cộp. Ban ngày Tu Ân không có ở nhà, đám vệ binh canh giữ bên cạnh lần này không còn được phép giao tiếp với cậu, toàn bộ thiết bị kết nối mạng trong nhà đều bị phong tỏa... thậm chí lúc Tu Ân vắng nhà, ngay cả rèm cửa cũng không cho cậu tự ý kéo ra.
 
-Suốt năm ngày liền, khoảng thời gian duy nhất anh có thể nhìn thấy thế giới bên ngoài là lúc Tu Ân ra khỏi cửa vào buổi sáng và khi hắn trở về vào buổi tối.
+Suốt năm ngày liền, khoảng thời gian duy nhất cậu có thể nhìn thấy thế giới bên ngoài là lúc Tu Ân ra khỏi cửa vào buổi sáng và khi hắn trở về vào buổi tối.
 
-Trước đây anh vẫn hay tiễn Tu Ân ra tận cửa, kèm theo một nụ hôn chia tay.
+Trước đây cậu vẫn hay tiễn Tu Ân ra tận cửa, kèm theo một nụ hôn chia tay.
 
 Kéo dài đến hôm nay, Phương Bạch Tuần bắt đầu có phần buông xuôi.
 
-Nghe thấy tiếng bước chân của Tu Ân khựng lại, tiếng mở cửa đáng lẽ phải vang lên cũng bặt vô âm tín, anh bèn tiếp tục u uất nói: “Trong cuốn sách tôi vừa đọc, người yêu của nhân vật chính xuất chinh nhiều năm, cậu ấy ở nhà đợi đến mức hóa thành một tảng đá.”
+Nghe thấy tiếng bước chân của Tu Ân khựng lại, tiếng mở cửa đáng lẽ phải vang lên cũng bặt vô âm tín, cậu bèn tiếp tục u uất nói: “Trong cuốn sách tôi vừa đọc, người yêu của nhân vật chính xuất chinh nhiều năm, cậu ấy ở nhà đợi đến mức hóa thành một tảng đá.”
 
 “Lời bình khen cuốn sách này rất lãng mạn, bởi vì người yêu kia thực chất đã lập gia đình mới ở bên ngoài, sau này hay tin người vợ tào khang bị mình ruồng bỏ đã hóa đá, tuy tỉnh ngộ nhưng chẳng thể vãn hồi.
 
@@ -42,7 +42,7 @@ Trông thật sự vô cùng đáng thương.
 
 Tu Ân hoàn toàn không bước nổi nữa.
 
-Khiến anh ra nông nỗi này vốn là chủ ý của hắn.
+Khiến cậu ra nông nỗi này vốn là chủ ý của hắn.
 
 Thế nhưng khi tận mắt trông thấy đối phương mỗi ngày chỉ có thể ở nhà chẳng có việc gì làm mà chờ đợi mình, dáng vẻ ủ rũ thiếu sức sống, lòng Tu Ân lại không đành.
 
@@ -50,11 +50,11 @@ Thế nhưng khi tận mắt trông thấy đối phương mỗi ngày chỉ có
 
 Phương Bạch Tuần lại thả người ngã phịch xuống ghế sô-pha.
 
-Anh tiện tay rút thêm một cuốn sách khác, hờ hững đáp: “Thôi khỏi, công việc của ngài kiểm sát quan quan trọng hơn, cứ tăng ca tới tận rạng sáng như hôm qua cũng chẳng sao đâu.”
+Cậu tiện tay rút thêm một cuốn sách khác, hờ hững đáp: “Thôi khỏi, công việc của ngài kiểm sát quan quan trọng hơn, cứ tăng ca tới tận rạng sáng như hôm qua cũng chẳng sao đâu.”
 
 Tiếng lật sách ảm đạm vang lên.
 
-Từ góc nhìn của Tu Ân, hắn chỉ thấy đôi chân dài chẳng biết để đâu của anh buông thõng xuống sàn, giẫm lên một con gấu bông nhỏ.
+Từ góc nhìn của Tu Ân, hắn chỉ thấy đôi chân dài chẳng biết để đâu của cậu buông thõng xuống sàn, giẫm lên một con gấu bông nhỏ.
 
 Hơi thở của Tu Ân càng thêm nặng nề; hơn chục giây nữa trôi qua, thấy Phương Bạch Tuần chẳng có ý định chào tạm biệt thêm lần nào, hắn rốt cuộc cũng rời đi.
 
@@ -68,19 +68,19 @@ Chỉ cần buông tay, Phương Bạch Tuần sẽ biến mất tăm tích.
 
 Tu Ân bật cười khẩy, sắc mặt lạnh đi, dặn dò Phi Lâm: “Tìm cho cậu ta ít trò chơi không cần kết nối Tinh Võng vẫn chơi được, rồi gom thêm phim truyền hình dài tập suốt mười năm gần đây để cậu ta giết thời gian; có yêu cầu gì cứ việc đáp ứng, dặn đám vệ binh nâng cao cảnh giác.”
 
-Hắn quá hiểu Phương Bạch Tuần. Đã bắt đầu giở bài đáng thương, chứng tỏ anh thật sự ngồi yên không nổi nữa.
+Hắn quá hiểu Phương Bạch Tuần. Đã bắt đầu giở bài đáng thương, chứng tỏ cậu thật sự ngồi yên không nổi nữa.
 
 Sau khi Tu Ân rời đi, Phương Bạch Tuần vùi mình giữa đống sách mở tung,
 
 …… thế mà lại đi thật.
 
-Anh khó nhọc lôi bản thân ra khỏi chiếc ghế sô-pha, thở dài thườn thượt: “Vợ đúng là nhẫn tâm thật.”
+Cậu khó nhọc lôi bản thân ra khỏi chiếc ghế sô-pha, thở dài thườn thượt: “Vợ đúng là nhẫn tâm thật.”
 
 Sau khi Tu Ân đi khuất, căn nhà hoàn toàn chìm vào tĩnh lặng; đám vệ binh trong ngoài đều nhìn thẳng chẳng dám liếc ngang, để đảm bảo lúc nào cũng giữ trạng thái tốt nhất, cứ hai tiếng họ lại đổi ca một lần.
 
-Tổng cộng có bốn tổ, đủ để họ có dư dả tinh lực mà chằm chằm giám sát anh.
+Tổng cộng có bốn tổ, đủ để họ có dư dả tinh lực mà chằm chằm giám sát cậu.
 
-Anh lê bước nặng nề lết vào phòng ngủ, tin chắc nơi này cũng có máy giám sát do Tu Ân cài lại nhưng chẳng mảy may bận tâm, tiện tay thay quần áo xong liền ngủ tiếp.
+Cậu lê bước nặng nề lết vào phòng ngủ, tin chắc nơi này cũng có máy giám sát do Tu Ân cài lại nhưng chẳng mảy may bận tâm, tiện tay thay quần áo xong liền ngủ tiếp.
 
 Tại văn phòng uy nghiêm nhất của Trung tâm Chỉ huy Biên cảnh.
 
@@ -98,11 +98,11 @@ Với vẻ mặt trông khá trầm trọng, hắn đứng dậy rời đi, bón
 
 Mọi người xôn xao đoán già đoán non xem Trung tâm Chỉ huy lại xảy ra đại sự khẩn cấp gì.
 
-Cùng lúc đó, cửa phòng Phương Bạch Tuần vang lên tiếng gõ; anh trở mình, nghe thấy lính gác dùng giọng điệu nghiêm túc hết mực thông báo: “Ngài kiểm sát quan nói các hạ ngủ quá lâu, nhắn ngài dùng bữa trưa.”
+Cùng lúc đó, cửa phòng Phương Bạch Tuần vang lên tiếng gõ; cậu trở mình, nghe thấy lính gác dùng giọng điệu nghiêm túc hết mực thông báo: “Ngài kiểm sát quan nói các hạ ngủ quá lâu, nhắn ngài dùng bữa trưa.”
 
 Thế là trên màn hình giám sát trong văn phòng hiện lên cảnh Phương Bạch Tuần mặt đen như đáy nồi, cạn lời bóc một ống dịch dinh dưỡng uống cạn sạch trong một hơi, đoạn giơ tay ra hiệu về phía máy quay: “Ăn rồi đấy, bảo bối cũng nhớ ăn cơm đúng giờ nhé.”
 
-Nói đoạn anh xoay người, mặt không cảm xúc tiếp tục vùi mình lên giường.
+Nói đoạn cậu xoay người, mặt không cảm xúc tiếp tục vùi mình lên giường.
 
 Tu Ân hài lòng, vẻ âm u trên gương mặt thoáng tan bớt.
 
@@ -110,7 +110,7 @@ Các quan chức dự họp tuy trong lòng đầy nghi hoặc, nhưng thấy s�
 
 Sau bữa trưa, người trên giường không hề tỉnh giấc thêm lần nào; thỉnh thoảng cánh tay hay nửa vòng eo lộ ra lọt vào tầm mắt Tu Ân, khiến hắn thầm tính toán tối nay về rồi thì liệu Phương Bạch Tuần còn ngủ yên nổi hay không.
 
-Có lẽ có thể cùng anh xem một bộ phim.
+Có lẽ có thể cùng cậu xem một bộ phim.
 
 Tu Ân liếc nhìn đồng hồ, kết thúc sớm thêm một cuộc họp nữa: “Hôm nay tới đây thôi, có chuyện gì để ngày mai bàn tiếp.”
 
@@ -140,35 +140,35 @@ Chỉ là khi xoay người quay vào trong, hắn trầm giọng dặn dò: “
 
 ……
 
-Không có Tu Ân nhắc nhở ăn tối, Phương Bạch Tuần ngủ một mạch đến khi ánh sáng tự nhiên chuyển sang màu vàng vọt âm u; anh chẳng cần xem giờ cũng đoán ra trời hẳn đã về chiều muộn.
+Không có Tu Ân nhắc nhở ăn tối, Phương Bạch Tuần ngủ một mạch đến khi ánh sáng tự nhiên chuyển sang màu vàng vọt âm u; cậu chẳng cần xem giờ cũng đoán ra trời hẳn đã về chiều muộn.
 
-Tu Ân thất hẹn, trong nhà vắng tanh không một bóng người; anh đẩy cửa phòng ngủ, trông thấy bên ngoài chẳng biết từ lúc nào đã lắp thêm máy chơi game cùng chiếc máy chiếu chứa hàng loạt bộ phim dở tệ tẻ nhạt.
+Tu Ân thất hẹn, trong nhà vắng tanh không một bóng người; cậu đẩy cửa phòng ngủ, trông thấy bên ngoài chẳng biết từ lúc nào đã lắp thêm máy chơi game cùng chiếc máy chiếu chứa hàng loạt bộ phim dở tệ tẻ nhạt.
 
-Bước chân anh khựng lại, khẽ thở dài không thành tiếng, lật xem hồi lâu liền rút ra một kết luận kinh ngạc.
+Bước chân cậu khựng lại, khẽ thở dài không thành tiếng, lật xem hồi lâu liền rút ra một kết luận kinh ngạc.
 
 Gu chọn phim của kẻ kia tệ hại đến mức khó tin.
 
 Làm ô nhiễm thị giác còn sỉ nhục người ta hơn cả giam cầm đơn thuần.
 
-Đám lính gác đã lặng lẽ đổi ca hai lần, song gương mặt từng người Phương Bạch Tuần đều nhìn đến quen thuộc; anh thuần thục chào hỏi đơn phương với những người lính từng nhận cảnh báo nghiêm khắc tuyệt đối không được bắt chuyện với mình, đoạn tìm đúng vị trí máy quay, ngửa đầu uống cạn thêm một ống dịch dinh dưỡng.
+Đám lính gác đã lặng lẽ đổi ca hai lần, song gương mặt từng người Phương Bạch Tuần đều nhìn đến quen thuộc; cậu thuần thục chào hỏi đơn phương với những người lính từng nhận cảnh báo nghiêm khắc tuyệt đối không được bắt chuyện với mình, đoạn tìm đúng vị trí máy quay, ngửa đầu uống cạn thêm một ống dịch dinh dưỡng.
 
-Hắn khước từ việc anh rời đi bằng một phương thức vừa dịu dàng tuyệt đối lại vừa không cho phép nghi ngờ.
+Hắn khước từ việc cậu rời đi bằng một phương thức vừa dịu dàng tuyệt đối lại vừa không cho phép nghi ngờ.
 
-Phương Bạch Tuần rũ mắt nhìn những dấu vết thuộc về mình trong căn nhà; dấu vết càng đậm sâu, Tu Ân trông càng hài lòng, còn lòng anh lại càng thêm bức bối.
+Phương Bạch Tuần rũ mắt nhìn những dấu vết thuộc về mình trong căn nhà; dấu vết càng đậm sâu, Tu Ân trông càng hài lòng, còn lòng cậu lại càng thêm bức bối.
 
 Nước ấm luộc ếch vốn là thủ đoạn ngàn đời bất biến.
 
-Sự ôn hòa của Tu Ân vừa là lòng nhân từ hắn dành cho anh, vừa là bản chất không đành lòng của chính hắn; bắt một kẻ vốn tôn sùng trật tự phải dùng đến thủ đoạn cưỡng chế, bản thân Tu Ân cũng đau khổ không kém.
+Sự ôn hòa của Tu Ân vừa là lòng nhân từ hắn dành cho cậu, vừa là bản chất không đành lòng của chính hắn; bắt một kẻ vốn tôn sùng trật tự phải dùng đến thủ đoạn cưỡng chế, bản thân Tu Ân cũng đau khổ không kém.
 
-Hắn đang liều mạng dùng cách này để bù đắp cho anh, và người dằn vặt bên trong đó cũng chính là Tu Ân — vừa mãn nguyện với sự yên bình ngoài mặt hiện tại, vừa chôn giấu nỗi bất an sâu kín.
+Hắn đang liều mạng dùng cách này để bù đắp cho cậu, và người dằn vặt bên trong đó cũng chính là Tu Ân — vừa mãn nguyện với sự yên bình ngoài mặt hiện tại, vừa chôn giấu nỗi bất an sâu kín.
 
 Phương Bạch Tuần thu lại vẻ trầm tư, lặng lẽ thu hết mọi sự vào tầm mắt.
 
-Đáy mắt anh thoáng qua tia thương cảm, rồi nhanh chóng hóa thành quyết đoán.
+Đáy mắt cậu thoáng qua tia thương cảm, rồi nhanh chóng hóa thành quyết đoán.
 
 Kiểu gì cũng phải có một người hành động trước, sớm ngày chặt đứt tất thảy.
 
-Chắc do Phương Bạch Tuần lựa chọn quá lâu, phía lính gác nhận được chỉ thị chẳng rõ từ ai bèn bước lên nói thêm một câu với anh: “Trưởng quan có dặn, các hạ còn cần thứ gì cứ việc nêu ra, chúng tôi sẽ cố gắng đáp ứng.”
+Chắc do Phương Bạch Tuần lựa chọn quá lâu, phía lính gác nhận được chỉ thị chẳng rõ từ ai bèn bước lên nói thêm một câu với cậu: “Trưởng quan có dặn, các hạ còn cần thứ gì cứ việc nêu ra, chúng tôi sẽ cố gắng đáp ứng.”
 
 “Cậu biết nói chuyện đấy à?” Phương Bạch Tuần ngẩng đầu lên, gương mặt lại phủ đầy vẻ trêu chọc, nhướng mày đánh giá người lính: “Khá lắm, cậu là người duy nhất trong tổ này chịu mở lời với tôi.”
 
@@ -194,13 +194,13 @@ Nguồn năng lượng trong phòng lần lượt vụt tắt; đầu tiên là 
 
 “Có địch tập kích! Mục tiêu nhắm vào là nhân vật đặc biệt, lập tức khởi động phương án phòng ngự dự phòng, báo tin cho ngài kiểm sát quan!”
 
-Phương Bạch Tuần được đám vệ binh vây kín bảo vệ ở chính giữa; nghe thấy tin truyền khẩn cấp của đối phương, dẫu đang ở trong tình huống nguy cấp thế này anh vẫn chẳng nhịn được mà phân tâm.
+Phương Bạch Tuần được đám vệ binh vây kín bảo vệ ở chính giữa; nghe thấy tin truyền khẩn cấp của đối phương, dẫu đang ở trong tình huống nguy cấp thế này cậu vẫn chẳng nhịn được mà phân tâm.
 
 Vì cách gọi mập mờ không rõ ràng mang tên “nhân vật đặc biệt” ấy.
 
 Bên ngoài vọng tới tiếng nổ vang trời, rung chấn dữ dội khiến mấy người suýt đứng không vững; đám vệ binh túc trực bên cạnh Phương Bạch Tuần ai nấy đều lộ vẻ trang nghiêm túc sát.
 
-Anh nghe thấy đầu dây bên kia máy liên lạc của vệ binh truyền tới giọng nói căng thẳng không kém: “Kiểm sát quan mất liên lạc.”
+Cậu nghe thấy đầu dây bên kia máy liên lạc của vệ binh truyền tới giọng nói căng thẳng không kém: “Kiểm sát quan mất liên lạc.”
 
 “Nhắc lại, Kiểm sát quan tạm thời mất liên lạc, dốc toàn lực bảo vệ an toàn cho nhân vật đặc biệt!”
 

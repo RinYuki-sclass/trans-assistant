@@ -42,17 +42,17 @@ Thế là Tu Ân cứ thế dắt Phương Bạch Tuần chuồn thẳng một m
 
 Tu Ân tự giác đóng cửa lại, bước chậm rãi tới tựa bên lan can, thấu hiểu hỏi Phương Bạch Tuần: “Cậu đã làm gì.”
 
-Chỉ thấy Phương Bạch Tuần từ đầu ngón tay hất ra một chiếc máy nghe lén nhỏ gọn; đầu bên kia hiển nhiên đã được kích hoạt, ngay khoảnh khắc anh lấy ra liền phát ra tiếng người mờ nhòe, âm thanh dần trở nên rõ ràng, trước mặt hai người lại hiện lên bữa tiệc thanh sắc hỗn độn.
+Chỉ thấy Phương Bạch Tuần từ đầu ngón tay hất ra một chiếc máy nghe lén nhỏ gọn; đầu bên kia hiển nhiên đã được kích hoạt, ngay khoảnh khắc cậu lấy ra liền phát ra tiếng người mờ nhòe, âm thanh dần trở nên rõ ràng, trước mặt hai người lại hiện lên bữa tiệc thanh sắc hỗn độn.
 
 Giống như người tuy đã rời khỏi nhưng ngũ quan vẫn lưu lại hiện trường, đại não sau khi bị cảnh ăn chơi trác táng chuốc say mang theo cảm giác trì độn mơ hồ, âm thanh từng đợt từng đợt tràn vào tâm trí.
 
-“Cậu nhìn ra được à?” Phương Bạch Tuần chẳng hề tỏ ra chột dạ, nhướng mày hỏi Tu Ân: “Tôi cứ tưởng cậu biết được sẽ ngăn tôi lại.”
+“Anh nhìn ra được à?” Phương Bạch Tuần chẳng hề tỏ ra chột dạ, nhướng mày hỏi Tu Ân: “Tôi cứ tưởng anh biết được sẽ ngăn tôi lại.”
 
 Tu Ân: “Chúng ta hiện giờ là quan hệ hợp tác, do cậu yêu cầu, tôi cũng sợ nếu mình không phối hợp thì cậu sẽ tìm cách tự sát.”
 
 Chuyện này tuyệt đối vượt xa mọi phạm vi nguyên tắc của Tu Ân, nhưng hễ dính dáng tới Phương Bạch Tuần thì toàn bộ nguyên tắc định sẵn đều chẳng còn quan trọng nữa.
 
-Tu Ân không tỏ thái độ gì trước việc anh giở trò nghe lén trên người Hoàng tử, chỉ liếc nhìn vài cái liền dứt khoát thu hồi tầm mắt, ngược lại để tâm đến một chuyện khác: “Cậu lúc nào cũng ở bên cạnh tôi, lấy đâu ra thứ đồ này trên người, bên cạnh tôi có kẻ đang âm thầm giúp đỡ cậu sao?”
+Tu Ân không tỏ thái độ gì trước việc cậu giở trò nghe lén trên người Hoàng tử, chỉ liếc nhìn vài cái liền dứt khoát thu hồi tầm mắt, ngược lại để tâm đến một chuyện khác: “Cậu lúc nào cũng ở bên cạnh tôi, lấy đâu ra thứ đồ này trên người, bên cạnh tôi có kẻ đang âm thầm giúp đỡ cậu sao?”
 
 Là ai.
 
@@ -64,11 +64,11 @@ Chẳng buồn nhìn sắc mặt chợt cứng đờ của hắn, Phương Bạc
 
 Quá trình chờ đợi vừa nhàm chán lại vừa dài dòng.
 
-Đầu bên kia vẫn là tiếng trò chuyện qua lại của mọi người, chỉ nghe âm thanh thôi cũng hình dung ra cảnh cụng ly ồn ào; những câu chuyện vô bổ Phương Bạch Tuần nghe tai này lọt tai kia, anh hờ hững khép mắt, đường nét trên mặt lạnh lùng xa cách.
+Đầu bên kia vẫn là tiếng trò chuyện qua lại của mọi người, chỉ nghe âm thanh thôi cũng hình dung ra cảnh cụng ly ồn ào; những câu chuyện vô bổ Phương Bạch Tuần nghe tai này lọt tai kia, cậu hờ hững khép mắt, đường nét trên mặt lạnh lùng xa cách.
 
 Tu Ân không chịu nổi cảnh tượng này, hắn hoảng hốt trước thái độ thiếu kiên nhẫn mơ hồ mà Phương Bạch Tuần dành cho mình.
 
-Vừa oán trách sao Phương Bạch Tuần có thể đối xử với mình như thế, lại vừa hối hận vì bản thân đã tùy tiện buộc tội anh.
+Vừa oán trách sao Phương Bạch Tuần có thể đối xử với mình như thế, lại vừa hối hận vì bản thân đã tùy tiện buộc tội cậu.
 
 “Cậu đụng vào đồ của tôi.” Tu Ân mở miệng đầy mâu thuẫn.
 
@@ -78,7 +78,7 @@ Bàn tay rắn như sắt bóp chặt lấy bên chân đang chống lên của 
 
 Phương Bạch Tuần: “…Có cần thiết phải thế không.”
 
-Anh đỡ lấy eo Tu Ân định đuổi đối phương xuống khỏi người mình, nhưng lại bị một câu của Tu Ân chặn đứng.
+Cậu đỡ lấy eo Tu Ân định đuổi đối phương xuống khỏi người mình, nhưng lại bị một câu của Tu Ân chặn đứng.
 
 Tu Ân: “Tìm một chỗ giải quyết vấn đề của tôi, chính cậu nói thế đấy. Ở đây rất tốt, tôi không ngại làm ở bên ngoài đâu.”
 
@@ -90,11 +90,11 @@ Thế nhưng vừa ngước mắt lên, chạm phải lại là một đôi mắ
 
 Dòng máu đang sôi sục lập tức nguội lạnh đi một nửa; Tu Ân không tài nào tiếp tục nổi dưới ánh nhìn ấy, nhưng lại chẳng cam tâm từ bỏ, ánh mắt tìm kiếm liền rơi xuống chiếc cà vạt dưới cổ Phương Bạch Tuần.
 
-Màu đỏ rượu, do chính Tu Ân chọn, cực kỳ hợp với Phương Bạch Tuần, càng tôn lên làn da trắng quá mức của anh thêm phần thâm trầm.
+Màu đỏ rượu, do chính Tu Ân chọn, cực kỳ hợp với Phương Bạch Tuần, càng tôn lên làn da trắng quá mức của cậu thêm phần thâm trầm.
 
 Đợi đến khi đôi mắt không chịu bị mình lay động kia bị che kín hoàn toàn, hóa thành dáng vẻ dâm mỹ lưu chuyển đầy ám muội dưới dải cà vạt đỏ rượu, Tu Ân cuối cùng mới thấy vừa lòng.
 
-Đầu ngón tay như trêu đùa xoay tròn ấn lên môi dưới Phương Bạch Tuần; sau khi thấm ướt khóe môi mỏng manh sắc bén bằng nước bọt, Tu Ân lại bất mãn day ấn hạt môi có độ cong tuyệt đẹp nhưng chưa đủ nổi bật của anh.
+Đầu ngón tay như trêu đùa xoay tròn ấn lên môi dưới Phương Bạch Tuần; sau khi thấm ướt khóe môi mỏng manh sắc bén bằng nước bọt, Tu Ân lại bất mãn day ấn hạt môi có độ cong tuyệt đẹp nhưng chưa đủ nổi bật của cậu.
 
 “Đủ rồi.”
 
@@ -102,15 +102,15 @@ Phương Bạch Tuần: “Qua đây, mau chóng giải quyết đừng lãng ph
 
 “Sao lại gọi là lãng phí thời gian,” Tu Ân không vui, cúi người hôn chụt một cái lên khóe môi bị mình day ướt, giọng điệu vui vẻ: “Giao dịch của chúng ta vẫn còn hiệu lực đấy nhé, giúp tôi giữ tâm trạng tốt sao lại không tính là một khâu ổn định cảm xúc được.”
 
-Phương Bạch Tuần: “Cậu thật sự nên quay về Chủ tinh khám bệnh cho đàng hoàng đi.”
+Phương Bạch Tuần: “Anh thật sự nên quay về Chủ tinh khám bệnh cho đàng hoàng đi.”
 
 Tính tình thất thường lại quá mức si mê chuyện kết hợp, thông thường khao khát trong lòng ít nhiều đều tương ứng với một sự khiếm khuyết nào đó.
 
 Phương Bạch Tuần hồi tưởng lại kiếp trước, Tu Ân khi ấy hoàn toàn bình thường, vậy sự khiếm khuyết hiện tại của hắn là gì.
 
-Dù sao cũng chẳng liên quan tới anh.
+Dù sao cũng chẳng liên quan tới cậu.
 
-Tu Ân đã ấn mở môi dưới của anh thăm dò vào khoang miệng, tìm kiếm mấy chiếc răng nanh kia.
+Tu Ân đã ấn mở môi dưới của cậu thăm dò vào khoang miệng, tìm kiếm mấy chiếc răng nanh kia.
 
 Chơi chán chê xong liền dùng đầu ngón tay ướt nhẹp vén cổ áo mình ra, kéo tay Phương Bạch Tuần đặt lên sau gáy xoa nắn, thoải mái khẽ rên một tiếng.
 
@@ -118,17 +118,17 @@ Phương Bạch Tuần thuận theo chỉ dẫn của hắn, chậm rãi day vé
 
 Đầu ngón tay dẻo dai, thon dài đầy lực, hệt như đang gảy đàn khiến nhịp thở của Tu Ân chập chờn gấp gáp, dần ngồi không vững, phải chống hai tay sang hai bên người Phương Bạch Tuần khẽ thở dốc giục giã: “Đừng đùa nữa, nhanh lên.”
 
-Phương Bạch Tuần: “Chẳng phải trước đó là cậu đòi phải có màn dạo đầu à?”
+Phương Bạch Tuần: “Chẳng phải trước đó là anh đòi phải có màn dạo đầu à?”
 
 “Ưm……” Tu Ân cắn chặt răng nhưng thắt lưng vẫn mềm nhũn, chẳng chịu yếu thế mà tự bào chữa cho mình: “Lâu quá đấy, không tự tin vào tin tức tố của bản thân mới cứ dạo đầu mãi không chịu há miệng cắn, cậu có phải bị suy yếu tin tức tố đâu.”
 
 Nói thế này chẳng khác nào mắng đàn ông bất lực.
 
-Phương Bạch Tuần nghe vậy liền tăng thêm lực dưới đầu ngón tay, tức thì toàn bộ lời khiêu khích của Tu Ân hóa thành tiếng nức nở vụn vỡ; lúc này anh mới nói: “Đừng nói bừa.”
+Phương Bạch Tuần nghe vậy liền tăng thêm lực dưới đầu ngón tay, tức thì toàn bộ lời khiêu khích của Tu Ân hóa thành tiếng nức nở vụn vỡ; lúc này cậu mới nói: “Đừng nói bừa.”
 
 Giọng điệu bình thản như thường nhưng vẫn khiến Tu Ân nghe ra ý cảnh cáo.
 
-Trước mắt Phương Bạch Tuần bị che khuất tầm nhìn, sau khi mất đi thị giác các giác quan khác trở nên nhạy bén hơn hẳn; mà máy nghe lén lại bị Tu Ân đẩy đi quá xa, anh chỉ có thể hơi nghiêng đầu để vừa nghe rõ âm thanh truyền ra từ thiết bị, vừa phải chịu sự quấy nhiễu từ tiếng rên ư ử không ngừng phát ra của Tu Ân.
+Trước mắt Phương Bạch Tuần bị che khuất tầm nhìn, sau khi mất đi thị giác các giác quan khác trở nên nhạy bén hơn hẳn; mà máy nghe lén lại bị Tu Ân đẩy đi quá xa, cậu chỉ có thể hơi nghiêng đầu để vừa nghe rõ âm thanh truyền ra từ thiết bị, vừa phải chịu sự quấy nhiễu từ tiếng rên ư ử không ngừng phát ra của Tu Ân.
 
 “Tay, đừng ấn nữa.” Giữa những tiếng thở dốc, Tu Ân hạ giọng thúc giục.
 
@@ -190,7 +190,7 @@ Giọng nói dịu dàng của Ca Lạc Tư không còn nữa, nghiêm khắc c�
 
 Âm thanh vẫn tiếp tục truyền tới, nhưng màn bừng tỉnh hối lỗi liên tiếp thề thốt sám hối sau đó của Nghiêm Sí chẳng có ý nghĩa gì với Phương Bạch Tuần.
 
-Anh sắp xếp lại những manh mối vừa nghe được, kéo tâm trí từ âm thanh bên ngoài quay trở về; trong tai một lần nữa bị tiếng nức nở tràn ra của Tu Ân lấp đầy.
+Cậu sắp xếp lại những manh mối vừa nghe được, kéo tâm trí từ âm thanh bên ngoài quay trở về; trong tai một lần nữa bị tiếng nức nở tràn ra của Tu Ân lấp đầy.
 
 Hắn không thoát nổi lòng bàn tay đang kiềm chế chặt lấy mình; hơi giãy giụa một chút liền bị Phương Bạch Tuần day nắn tuyến thể trêu đùa, đến lúc này giọng Tu Ân đã mềm nhũn tự bao giờ, chỉ còn toàn tiếng nức nở dịu mềm.
 

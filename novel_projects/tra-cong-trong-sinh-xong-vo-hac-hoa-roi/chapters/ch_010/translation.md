@@ -24,7 +24,7 @@ Tinh Châu treo nửa người lên vai Phương Bạch Tuần, một chân tậ
 
 Phương Bạch Tuần tiện tay nhổ cờ, lại thản nhiên đưa lá cờ chiến thắng này cho Tinh Châu, nói: “Kết quả của chúng ta hòa nhau, không thành vấn đề chứ? Chuyện cậu hứa với tôi nhớ làm nhanh lên, tôi đang cần gấp.”
 
-“Nếu anh ra tay không nặng như thế, tôi cũng chẳng bị thương nặng đến mức này.” Tinh Châu tự động phớt lờ lời thúc giục của anh.
+“Nếu anh ra tay không nặng như thế, tôi cũng chẳng bị thương nặng đến mức này.” Tinh Châu tự động phớt lờ lời thúc giục của cậu.
 
 “Đóng kịch đương nhiên phải diễn cho trọn bộ, cậu lại chẳng muốn thua tôi trong buổi thử thách, vậy thì cứ đánh hòa đi, chịu chút thương tích rồi bán thảm trước mặt Kiểm sát trưởng của các cậu, biết đâu cậu ta sẽ phạt cậu nhẹ tay hơn một chút.”
 
@@ -32,7 +32,7 @@ Phương Bạch Tuần đã chạm phải ánh mắt của Tu Ân.
 
 Hắn không đứng giữa vòng vây đám đông, nhưng Phương Bạch Tuần vẫn liếc mắt một cái là bắt được bóng dáng đối phương; dáng người cao thẳng đứng sau hàng người thưa thớt đổ bóng, ánh mắt tuy nhìn không rõ, duy chỉ có mái tóc vàng mềm mại như ngọn lửa bừng cháy bốc lên, là sắc màu rực rỡ duy nhất dưới màn đêm.
 
-Tu Ân chạm ánh mắt với Phương Bạch Tuần, thu lại tia dò xét đang đặt trên người anh và Tinh Châu.
+Tu Ân chạm ánh mắt với Phương Bạch Tuần, thu lại tia dò xét đang đặt trên người cậu và Tinh Châu.
 
 Ngay trước lúc cất bước, hắn dặn dò phó quan: “Điều tra lai lịch của người lính này, cùng với toàn bộ chuyện đã xảy ra giữa bọn họ bên trong. Sau này cấm cậu ta tiếp xúc với Phương Bạch Tuần nữa, có thể cân nhắc điều chuyển đi nơi khác.”
 
@@ -64,7 +64,7 @@ Không hề thấy ánh mắt bỗng chốc tối sầm lại của Tu Ân.
 
 Hắn đẩy Phương Bạch Tuần ra: “Về băng bó đi.” Rồi xoay người bỏ đi.
 
-Động tác quá nhanh, đến mức đuôi tóc lướt qua người Phương Bạch Tuần, khiến trên cổ anh dấy lên một trận ngứa ngáy li ti.
+Động tác quá nhanh, đến mức đuôi tóc lướt qua người Phương Bạch Tuần, khiến trên cổ cậu dấy lên một trận ngứa ngáy li ti.
 
 “Tôi được đi biên cảnh à?” Ý cười nơi đáy mắt Phương Bạch Tuần càng sâu.
 
@@ -92,9 +92,9 @@ Trông giống một khu chợ biên cảnh, đêm khuya vẫn náo nhiệt ph�
 
 Nơi biên cảnh hoang dã thô ráp, ngay cả con hẻm nhỏ yên bình cũng chẳng liên quan gì tới hai chữ ấm áp tĩnh mịch; đám cư dân mang sắc màu xám xịt chẳng buồn liếc nhìn hai kẻ bất ngờ xông vào thêm lấy một cái.
 
-“Sau khi bị thương đãi ngộ tăng cao hẳn thế này cơ à?” Phương Bạch Tuần nhướng mày hỏi: “Còn được đi dạo phố cùng cậu nữa cơ đấy.”
+“Sau khi bị thương đãi ngộ tăng cao hẳn thế này cơ à?” Phương Bạch Tuần nhướng mày hỏi: “Còn được đi dạo phố cùng anh nữa cơ đấy.”
 
-Tu Ân không đáp lời, dẫn anh rẽ vào một căn nhà nhỏ không treo biển hiệu ở góc phố rất quen thuộc; lần này lập tức thu hút sự chú ý của những kẻ bên trong.
+Tu Ân không đáp lời, dẫn cậu rẽ vào một căn nhà nhỏ không treo biển hiệu ở góc phố rất quen thuộc; lần này lập tức thu hút sự chú ý của những kẻ bên trong.
 
 Vài người hiếm hoi có mặt đồng loạt ném ánh mắt kiêng dè về phía hai kẻ sạch sẽ quý phái, hoàn toàn lạc lõng với nơi này; bầu không khí trong phòng thoáng chốc trở nên bất thiện.
 
@@ -110,7 +110,7 @@ Nụ cười lấy lòng của gã lập tức phá tan bầu không khí ngưng
 
 Phương Bạch Tuần nhân lúc ông chủ kia liên tục cam đoan gần đây mình tuyệt đối tuân thủ pháp luật làm ăn lương thiện, liền đưa mắt quan sát xung quanh một lượt, thấy phía sau đống linh kiện chất chồng có giấu một cánh cửa nhỏ đóng kín, ổ khóa mới tinh.
 
-Anh âm thầm thu lại tầm mắt, liếc nhìn Tu Ân đầy thâm ý.
+Cậu âm thầm thu lại tầm mắt, liếc nhìn Tu Ân đầy thâm ý.
 
 Tu Ân đã ngắt lời nịnh hót của ông chủ, hất cằm về phía Phương Bạch Tuần: “Cho cậu ta một bộ giáp bảo hộ vào biên cảnh.”
 
@@ -130,7 +130,7 @@ Phương Bạch Tuần đại khái đã đoán ra nguyên nhân.
 
 Biên cảnh kém xa vẻ xa hoa trụy lạc của tinh cầu chính, nhưng không ít con em quan chức quý tộc ở khu vực tinh cầu chính lại tò mò về biên cảnh, ngấm ngầm lẫn công khai muốn thỏa mãn trí tò mò, song không thể lấy được giáp bảo hộ vào biên cảnh qua đường chính thống; e rằng trạm sửa chữa hiện tại chính là xưởng đặt làm tư nhân bí mật có cấp bậc không hề thấp ở biên cảnh.
 
-Với sức khống chế của Tu Ân tại biên cảnh, hắn không thiếu một bộ giáp bảo hộ cho riêng mình, nhưng đồ dân gian và đồ quân đội rốt cuộc vẫn khác nhau. Tu Ân đang cố gắng hết sức xóa bỏ mọi dấu vết của anh tại biên cảnh… hoặc nói đúng hơn là mọi dấu vết trên thế gian này.
+Với sức khống chế của Tu Ân tại biên cảnh, hắn không thiếu một bộ giáp bảo hộ cho riêng mình, nhưng đồ dân gian và đồ quân đội rốt cuộc vẫn khác nhau. Tu Ân đang cố gắng hết sức xóa bỏ mọi dấu vết của cậu tại biên cảnh… hoặc nói đúng hơn là mọi dấu vết trên thế gian này.
 
 Lúc này Tu Ân vẫn đang đưa ra yêu cầu cuối cùng: “Nâng cao độ an toàn hết mức có thể, thà hy sinh công năng.”
 
@@ -162,7 +162,7 @@ Hắn mượn động tác kiểm tra máy thu mẫu để che giấu, khẽ mí
 
 Phô trương thanh thế.
 
-Thế là anh chủ động xích lại gần, hỏi Tu Ân lúc này khí thế đã mềm xuống hẳn: “Thu trực tiếp, hay là tôi phóng thích tin tức tố để trưởng quan thu thập?”
+Thế là cậu chủ động xích lại gần, hỏi Tu Ân lúc này khí thế đã mềm xuống hẳn: “Thu trực tiếp, hay là tôi phóng thích tin tức tố để trưởng quan thu thập?”
 
 Thu trực tiếp cần phải châm kim, Tu Ân theo bản năng từ chối, cố giữ vẻ điềm tĩnh nói: “Cậu qua đây, quay lưng lại với tôi, đừng phóng thích một lúc quá nhiều.” Hắn không muốn lưu lại quá nhiều hơi thở của Phương Bạch Tuần ở một nơi xa lạ.
 

@@ -8,7 +8,7 @@ Trong quá trình đó Phương Bạch Tuần phát hiện nơi này dường nh
 
 Phương Bạch Tuần: “Lần trước là vì sao.”
 
-Tu Ân nhướng mí mắt liếc anh một cái.
+Tu Ân nhướng mí mắt liếc cậu một cái.
 
 Cúi đầu đáp với giọng thản nhiên: “Kiểm tra sức khỏe.”
 
@@ -48,15 +48,15 @@ Tu Ân vẫn đang xem tình trạng cơ thể của Phương Bạch Tuần, th�
 
 Hắn đưa bản kết quả đánh giá độ tương thích do vị đội trưởng mang tới cho Phương Bạch Tuần: “Xem cái này đi, chắc cậu sẽ biết được nguyên nhân mình muốn tìm.”
 
-Phương Bạch Tuần tạm thời vẫn chưa có thiết bị đầu cuối được mở quyền hạn trong Trung tâm Chỉ huy, Tu Ân rất chu đáo chuẩn bị sẵn cho anh một bản giấy.
+Phương Bạch Tuần tạm thời vẫn chưa có thiết bị đầu cuối được mở quyền hạn trong Trung tâm Chỉ huy, Tu Ân rất chu đáo chuẩn bị sẵn cho cậu một bản giấy.
 
-Ánh mắt đầu tiên anh nhìn thấy chính là dòng chữ “Độ tương thích 90%+” to đùng đỏ chót ở góc trên bên phải trang bìa.
+Ánh mắt đầu tiên cậu nhìn thấy chính là dòng chữ “Độ tương thích 90%+” to đùng đỏ chót ở góc trên bên phải trang bìa.
 
 Hàm lượng tin tức tố trong máu không đủ thuần khiết nên không thể ước tính con số chính xác hơn.
 
 Thế nhưng chỉ riêng một phán đoán sơ bộ mang tính dè dặt ấy thôi cũng đã đủ rộn ràng hân hoan; nét chữ toát lên vẻ hớn hở phấn khích của người đặt bút, vị đội trưởng kia đã ôm tâm thế ông mai mà ký xuống con số này.
 
-“Của hai ta?” Anh liếc thêm hai lần.
+“Của hai ta?” Cậu liếc thêm hai lần.
 
 “Ừm.”
 
@@ -66,13 +66,13 @@ Tu Ân: “Báo cáo sức khỏe của cậu miễn cưỡng đạt chuẩn, di
 
 “…Ồ.”
 
-“Tùy cậu.” Phương Bạch Tuần chẳng bận tâm.
+“Tùy anh.” Phương Bạch Tuần chẳng bận tâm.
 
-Anh đặt bản đánh giá độ tương thích xuống, hỏi: “Sao chúng ta lại có độ tương thích cao đến thế.”
+Cậu đặt bản đánh giá độ tương thích xuống, hỏi: “Sao chúng ta lại có độ tương thích cao đến thế.”
 
 Tu Ân: “Cậu không tin?”
 
-“Chuyện này căn bản chẳng có lý do nào khiến người ta tin nổi,” Phương Bạch Tuần không xem bản báo cáo vô nghĩa này nữa, chỉ hỏi Tu Ân: “Tôi muốn nghe cậu nói.”
+“Chuyện này căn bản chẳng có lý do nào khiến người ta tin nổi,” Phương Bạch Tuần không xem bản báo cáo vô nghĩa này nữa, chỉ hỏi Tu Ân: “Tôi muốn nghe anh nói.”
 
 Tu Ân cụp mắt, thần sắc như thường.
 
@@ -82,13 +82,13 @@ Tranh thủ lúc Phương Bạch Tuần kiểm tra sức khỏe hắn đã nghĩ
 
 Phương Bạch Tuần giữ nguyên nụ cười.
 
-Tu Ân ngồi ngay ngắn, theo thói quen hiển nhiên không tựa lưng thả lỏng vào ghế như Phương Bạch Tuần; đầu ngón tay ở góc khuất anh không thấy được khẽ bấm vào lòng bàn tay mình.
+Tu Ân ngồi ngay ngắn, theo thói quen hiển nhiên không tựa lưng thả lỏng vào ghế như Phương Bạch Tuần; đầu ngón tay ở góc khuất cậu không thấy được khẽ bấm vào lòng bàn tay mình.
 
 Hàng mi chớp nhẹ một cái, chỉ một câu ngắn ngủi lại khiến Phương Bạch Tuần kinh ngạc nhướng mày.
 
 “Tôi mắc chứng rối loạn tin tức tố bẩm sinh.”
 
-“Ý cậu là một huyết thống quý tộc ở khu Chủ tinh vốn chỉ được sinh ra sau khi đã qua sàng lọc gen, từ lúc chào đời được nuôi dưỡng trong nôi ấm và viện kiểm định gen, trong trường hợp không hề có bệnh di truyền lại mắc chứng rối loạn tin tức tố bẩm sinh ư.”
+“Ý anh là một huyết thống quý tộc ở khu Chủ tinh vốn chỉ được sinh ra sau khi đã qua sàng lọc gen, từ lúc chào đời được nuôi dưỡng trong nôi ấm và viện kiểm định gen, trong trường hợp không hề có bệnh di truyền lại mắc chứng rối loạn tin tức tố bẩm sinh ư.”
 
 Cơ thể Phương Bạch Tuần vô thức nghiêng về trước một thoáng, chớp mắt lại ngồi ngả ra sau, ánh mắt nhẹ bẫng rơi trên sống lưng dường như vĩnh viễn thẳng tắp của Tu Ân, tiếp tục nói: “Bấy lâu nay lại chính một người như vậy kế thừa toàn bộ biên cảnh, hơn nữa suốt nhiều năm không hề bị bất kỳ ai phát hiện.”
 
@@ -114,11 +114,11 @@ Chỉ có điều chẳng phải chỉ thuần túy nói về tin tức tố, b�
 
 Phương Bạch Tuần lại khôi phục dáng vẻ hờ hững tựa vào lưng ghế.
 
-Ánh mắt lướt qua phần sau gáy bị tóc che khuất của Tu Ân, anh trầm ngâm: “Cậu muốn nói sở dĩ nhiều lần bắt tôi quay về là vì thân phận hiện giờ của tôi là thuốc đặc trị riêng của cậu. Lai lịch của tôi mù mịt, thân phận trắng trơn, tự nhiên giúp cậu né tránh mọi rủi ro; ngay từ lúc rơi vào tay cậu tôi đã là món đồ chơi không có nhân……”
+Ánh mắt lướt qua phần sau gáy bị tóc che khuất của Tu Ân, cậu trầm ngâm: “Anh muốn nói sở dĩ nhiều lần bắt tôi quay về là vì thân phận hiện giờ của tôi là thuốc đặc trị riêng của anh. Lai lịch của tôi mù mịt, thân phận trắng trơn, tự nhiên giúp anh né tránh mọi rủi ro; ngay từ lúc rơi vào tay anh tôi đã là món đồ chơi không có nhân……”
 
 “Cậu không phải.” Mi mắt Tu Ân run lên, kịp thời chặn lại câu tự hạ thấp bản thân kia.
 
-Phương Bạch Tuần khẽ cười một tiếng, đầu ngón tay chống dưới cằm khẽ lắc lư: “Chỉ xét theo ý của cậu mà nói, chúng ta đúng là như vậy.”
+Phương Bạch Tuần khẽ cười một tiếng, đầu ngón tay chống dưới cằm khẽ lắc lư: “Chỉ xét theo ý của anh mà nói, chúng ta đúng là như vậy.”
 
 Không phải……
 
@@ -134,7 +134,7 @@ Cả hai bản báo cáo Phương Bạch Tuần đều chẳng để tâm.
 
 Kể cả cái gọi là chứng rối loạn tin tức tố của Tu Ân, tất cả đều là do Tu Ân bịa chuyện nói dối không chớp mắt.
 
-Anh sải đôi chân dài bước theo sau Tu Ân, đầu lưỡi miết mạnh qua vòm miệng trên, nhấm nháp hương vị của Tu Ân vẫn còn đọng lại nơi đầu răng.
+Cậu sải đôi chân dài bước theo sau Tu Ân, đầu lưỡi miết mạnh qua vòm miệng trên, nhấm nháp hương vị của Tu Ân vẫn còn đọng lại nơi đầu răng.
 
 Hoa lan tuyết hơi ngọt pha chút đắng, thanh lạnh mà trong trẻo, thoáng chút non nớt; mọi thứ vẫn như thường, ngoại trừ việc hắn không tiếc nói dối cũng phải che giấu sự thật về bản thân.
 
@@ -162,7 +162,7 @@ Phương Bạch Tuần kinh ngạc liếc mắt nhìn lại.
 
 Tu Ân vẫn vác gương mặt điềm tĩnh bất biến hệt như lúc đối diện dị thú, đối diện Hoàng đế…… và đối diện với bộ phim tám trăm năm chưa từng xem qua.
 
-Đây là sự méo mó mà Tu Ân chợt nhận ra ngay khi Phương Bạch Tuần tự xưng anh chẳng qua chỉ là công cụ sủng vật riêng của hắn.
+Đây là sự méo mó mà Tu Ân chợt nhận ra ngay khi Phương Bạch Tuần tự xưng cậu chẳng qua chỉ là công cụ sủng vật riêng của hắn.
 
 Muốn người ta cam tâm tình nguyện ở lại, không thể chỉ dựa vào quan hệ lợi ích giữa đối phương với mình cùng một chút mềm lòng viển vông, như vậy rất khó bền lâu.
 
@@ -170,7 +170,7 @@ Hắn phải bồi dưỡng tình cảm.
 
 Mà hồi tưởng lại trước đây, cộng cả hai kiếp lại thì mình và Phương Bạch Tuần chưa từng có một mối quan hệ nào không méo mó cả.
 
-Từ trước tới nay chỉ toàn lợi dụng và bị lợi dụng vẫn chưa đủ; điều hắn cần làm hiện giờ là nhân lúc Phương Bạch Tuần chưa có cơ hội rời đi thêm lần nữa mà thiết lập mối quan hệ tình cảm với anh — hứng thú, thích, yêu…… sao cũng được, kể cả Phương Bạch Tuần coi hắn như một món đồ chơi thú vị cũng cam, miễn đừng quay lưng bỏ đi không chút lưu luyến thêm nữa.
+Từ trước tới nay chỉ toàn lợi dụng và bị lợi dụng vẫn chưa đủ; điều hắn cần làm hiện giờ là nhân lúc Phương Bạch Tuần chưa có cơ hội rời đi thêm lần nữa mà thiết lập mối quan hệ tình cảm với cậu — hứng thú, thích, yêu…… sao cũng được, kể cả Phương Bạch Tuần coi hắn như một món đồ chơi thú vị cũng cam, miễn đừng quay lưng bỏ đi không chút lưu luyến thêm nữa.
 
 Sao có thể cứ hết lần này tới lần khác rời đi cơ chứ.
 
@@ -182,9 +182,9 @@ Loài người trải qua biết bao nhiêu năm biến đổi, cách chung số
 
 Hắn đem đối chiếu phiên bản đầu tiên từ mấy nghìn năm trước với phiên bản hiện tại, phát hiện nội dung dường như cũng chỉ đổi từ “cùng người ấy đi du lịch, ngắm sao” thành “cùng người ấy tham gia du hành phi thuyền, ngắm tinh vân Hoa Hồng”.
 
-Cuối cùng tóm gọn lại thành một câu: cùng Phương Bạch Tuần làm hết mọi chuyện nhàm chán và lãng phí thời gian, để anh quen với việc nhìn thấy mình trong tầm mắt.
+Cuối cùng tóm gọn lại thành một câu: cùng Phương Bạch Tuần làm hết mọi chuyện nhàm chán và lãng phí thời gian, để cậu quen với việc nhìn thấy mình trong tầm mắt.
 
-Con người vốn có sự tiếc nuối tự nhiên đối với chi phí chìm; những khoảng thời gian Phương Bạch Tuần lãng phí cùng mình quý giá biết bao, đến khi anh muốn đòi lại thời gian của mình sẽ phát hiện trên dòng thời gian ấy vẫn có sự tồn tại của hắn.
+Con người vốn có sự tiếc nuối tự nhiên đối với chi phí chìm; những khoảng thời gian Phương Bạch Tuần lãng phí cùng mình quý giá biết bao, đến khi cậu muốn đòi lại thời gian của mình sẽ phát hiện trên dòng thời gian ấy vẫn có sự tồn tại của hắn.
 
 Bản thân hắn — kẻ đã tiêu tốn thời gian của Phương Bạch Tuần — cũng sẽ nhờ thế mà tăng thêm giá trị.
 
@@ -200,13 +200,13 @@ Dưới ánh mắt không tán thành của Tu Ân, Phương Bạch Tuần chọ
 
 “Tại sao.”
 
-“Vừa xem được phim, vừa ngắm được sao, trên ngôi sao hằng tinh này còn mô phỏng tiến hóa ra sinh vật; cả ba nguyện vọng của cậu đều được thỏa mãn hết nhé.”
+“Vừa xem được phim, vừa ngắm được sao, trên ngôi sao hằng tinh này còn mô phỏng tiến hóa ra sinh vật; cả ba nguyện vọng của anh đều được thỏa mãn hết nhé.”
 
 Tu Ân theo trực giác thấy có gì đó sai sai.
 
 Nhưng không nói rõ ra được.
 
-Thế là hắn ngoan ngoãn ngồi xem suốt ba tiếng đồng hồ phim tài liệu; quay đầu nhìn lại, Phương Bạch Tuần đã ôm gối tựa ngủ thiếp đi tự bao giờ, bên cạnh còn có mấy chú gấu nhỏ anh rảnh rỗi gấp bằng chăn, từng con từng con ngồi ngay ngắn thay chủ nhân bầu bạn với Tu Ân xem phim, ngắm sao, và thú cưng……
+Thế là hắn ngoan ngoãn ngồi xem suốt ba tiếng đồng hồ phim tài liệu; quay đầu nhìn lại, Phương Bạch Tuần đã ôm gối tựa ngủ thiếp đi tự bao giờ, bên cạnh còn có mấy chú gấu nhỏ cậu rảnh rỗi gấp bằng chăn, từng con từng con ngồi ngay ngắn thay chủ nhân bầu bạn với Tu Ân xem phim, ngắm sao, và thú cưng……
 
 Tu Ân: “……”
 

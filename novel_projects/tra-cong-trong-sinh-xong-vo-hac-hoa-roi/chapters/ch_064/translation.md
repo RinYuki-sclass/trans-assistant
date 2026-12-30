@@ -2,7 +2,7 @@ Chương 65: Lần đầu gặp gỡ
 
 Cuộc sống ở Chủ tinh rất yên bình.
 
-Ít nhất đối với Phương Bạch Tuần mà nói, anh có thể dễ dàng tiếp cận Hoàng thất, còn Tu Ân công việc bận rộn.
+Ít nhất đối với Phương Bạch Tuần mà nói, cậu có thể dễ dàng tiếp cận Hoàng thất, còn Tu Ân công việc bận rộn.
 
 Còn tình cảm của họ ít ra bề ngoài hài hòa, hiếm khi bất hòa; phần lớn đều là từng khung cảnh trôi chảy tựa thước phim chiếu chậm, hòa cùng tiếng lá rơi xào xạc mà đứt quãng lướt qua.
 
@@ -22,7 +22,7 @@ Mặt sàn được trải thêm tấm thảm dày dặn.
 
 Ước lượng bằng mắt thường thì ít nhất cũng dày tới mười phân, nặng và êm mịn; Phương Bạch Tuần bỗng dưng bắt sóng được mạch suy nghĩ quái gở của Tu Ân.
 
-Hắn lo anh tiếp tục nghĩ quẩn.
+Hắn lo cậu tiếp tục nghĩ quẩn.
 
 Ngay cả cánh cửa phòng cũng được bọc kín bằng vật liệu mềm mại; không gian chẳng lớn nhìn một lượt chỉ thấy trống trải, mềm mại, bảo đảm an toàn đến mức cực đoan.
 
@@ -32,7 +32,7 @@ Giọng Tu Ân truyền tới từ khoảng không vô định, chẳng tìm ra 
 
 Phương Bạch Tuần hé miệng rồi lại thôi, nhắm mắt không hỏi thêm câu nào.
 
-Tu Ân xoa nhẹ đầu ngón tay, thấy bộ dạng không chịu phối hợp của anh, cơn giận trong lòng lại cuộn lên.
+Tu Ân xoa nhẹ đầu ngón tay, thấy bộ dạng không chịu phối hợp của cậu, cơn giận trong lòng lại cuộn lên.
 
 “Thưa trưởng quan…”
 
@@ -64,11 +64,11 @@ Mất đi cảm nhận về thời gian, không có sự tồn tại của âm t
 
 Lâu dần, đồng hồ sinh học trong đầu Phương Bạch Tuần bắt đầu mất tác dụng, rối loạn từng chút một.
 
-Tuần đầu tiên, anh vẫn có thể đếm nhẩm thời gian trong đầu để giữ bản thân tỉnh táo.
+Tuần đầu tiên, cậu vẫn có thể đếm nhẩm thời gian trong đầu để giữ bản thân tỉnh táo.
 
-Mỗi ngày ngoài việc nạp năng lượng cơ bản nhất, anh nhắm mắt giữ tinh thần tỉnh táo; Tu Ân chỉ cho rằng anh đang từ chối giao tiếp nên vô cùng tức tối.
+Mỗi ngày ngoài việc nạp năng lượng cơ bản nhất, cậu nhắm mắt giữ tinh thần tỉnh táo; Tu Ân chỉ cho rằng cậu đang từ chối giao tiếp nên vô cùng tức tối.
 
-Một tuần sau, Tu Ân đại khái nhận ra ý đồ của anh nên bắt đầu cưỡng ép quấy nhiễu, thỉnh thoảng còn phát sóng âm gây nhiễu trong phòng khiến anh không còn phân biệt được ngày đêm.
+Một tuần sau, Tu Ân đại khái nhận ra ý đồ của cậu nên bắt đầu cưỡng ép quấy nhiễu, thỉnh thoảng còn phát sóng âm gây nhiễu trong phòng khiến cậu không còn phân biệt được ngày đêm.
 
 Tâm trí cũng theo đó u mê, không còn phân biệt nổi khoảng cách thời gian giữa mỗi lần Tu Ân xuất hiện tại đây.
 
@@ -82,7 +82,7 @@ Hắn cúi đầu, động tác tỉ mỉ kiên nhẫn sắp xếp lại dây x�
 
 Làn da trắng bệch chẳng thấy ánh mặt trời, sắc màu duy nhất là những đường mạch máu xanh lam lan tỏa tựa cành cây.
 
-Phương Bạch Tuần giãy nhẹ đôi chút nhưng rất nhanh lại từ bỏ ý định chống cự; Tu Ân nửa ôm lấy bên cổ anh, lại tiêm một ống thuốc có dược tính quen thuộc vào mạch máu sau tai.
+Phương Bạch Tuần giãy nhẹ đôi chút nhưng rất nhanh lại từ bỏ ý định chống cự; Tu Ân nửa ôm lấy bên cổ cậu, lại tiêm một ống thuốc có dược tính quen thuộc vào mạch máu sau tai.
 
 “Dạo này tần suất hơi dày một chút——tôi làm thế là vì tốt cho cậu.”
 
@@ -92,25 +92,25 @@ Không nói thêm lời thừa nào nữa.
 
 Hắn xoay người ngồi vắt ngang lên eo Phương Bạch Tuần, vừa kéo cà vạt vừa thuận miệng vỗ về: “Lần này ở cạnh cậu lâu thêm chút nữa, ngủ một giấc đi, tỉnh dậy tôi vẫn sẽ ở đây.”
 
-Phương Bạch Tuần không còn nghe rõ giọng hắn nữa; trước khi mọi chuyện kết thúc, một nửa thần trí anh đã sớm chìm vào trạng thái hôn mê, lại là giấc mộng quen thuộc.
+Phương Bạch Tuần không còn nghe rõ giọng hắn nữa; trước khi mọi chuyện kết thúc, một nửa thần trí cậu đã sớm chìm vào trạng thái hôn mê, lại là giấc mộng quen thuộc.
 
-Từ khi dùng loại thuốc này, anh không biết mục đích của Tu Ân là gì, cũng chẳng cảm nhận được cơ thể mình đã phát sinh biến đổi nào.
+Từ khi dùng loại thuốc này, cậu không biết mục đích của Tu Ân là gì, cũng chẳng cảm nhận được cơ thể mình đã phát sinh biến đổi nào.
 
 Điều duy nhất ngày càng dày đặc là hễ cứ nhắm mắt lại liền mơ thấy từng đoạn, từng đoạn ký ức dài dằng dặc.
 
 Khuấy đảo khiến người ta phiền muộn khôn nguôi.
 
-Càng mơ nhiều càng ngủ không ngon, thời gian anh hôn mê vì thế cũng càng kéo dài.
+Càng mơ nhiều càng ngủ không ngon, thời gian cậu hôn mê vì thế cũng càng kéo dài.
 
-Lần này trong giấc mơ trôi qua suốt mấy ngày trời, không nhảy cóc đoạn nào, cũng chẳng tua nhanh tiến độ; anh sa vào hồi ức, lặp đi lặp lại quấn lấy Tu Ân.
+Lần này trong giấc mơ trôi qua suốt mấy ngày trời, không nhảy cóc đoạn nào, cũng chẳng tua nhanh tiến độ; cậu sa vào hồi ức, lặp đi lặp lại quấn lấy Tu Ân.
 
 Nào hay Tu Ân đã rơi vào trạng thái phát điên, bồn chồn bất an siết chặt nắm tay tì lên môi, mấy lần há miệng muốn cắn xuống nhưng đều cố nén dừng lại.
 
 Hắn hỏi vị trưởng nhóm đang rón rén kiểm tra: “Tại sao vẫn chưa tỉnh, cậu ấy hôn mê suốt tròn hai ngày rồi.”
 
-Vốn đơn phương hứa với Phương Bạch Tuần rằng mình sẽ ở bên anh tới tận lúc tỉnh dậy, Tu Ân chỉ ngủ sáu tiếng đồng hồ liền tỉnh theo đồng hồ sinh học; nghĩ tới thời gian ngủ của Phương Bạch Tuần ngày một dài thêm, hắn kiên nhẫn tựa vào lòng anh nhắm mắt nghỉ ngơi.
+Vốn đơn phương hứa với Phương Bạch Tuần rằng mình sẽ ở bên cậu tới tận lúc tỉnh dậy, Tu Ân chỉ ngủ sáu tiếng đồng hồ liền tỉnh theo đồng hồ sinh học; nghĩ tới thời gian ngủ của Phương Bạch Tuần ngày một dài thêm, hắn kiên nhẫn tựa vào lòng cậu nhắm mắt nghỉ ngơi.
 
-Về sau thật sự không chịu nổi lời thúc giục từ tiền tuyến, hắn lại nằm trong lòng anh chậm rãi xử lý công vụ; đến khi hoàn hồn, bên ngoài đã trôi qua một ngày một đêm.
+Về sau thật sự không chịu nổi lời thúc giục từ tiền tuyến, hắn lại nằm trong lòng cậu chậm rãi xử lý công vụ; đến khi hoàn hồn, bên ngoài đã trôi qua một ngày một đêm.
 
 Cho tới tận lúc này, hơi thở của Phương Bạch Tuần vẫn đều đặn êm ả, không có bất kỳ dấu hiệu tỉnh lại nào.
 
@@ -144,31 +144,31 @@ Cả hai cúi gằm đầu bước vội rời đi, động tác cẩn trọng k
 
 Tu Ân khẽ nhắm mắt, cử động đầu ngón tay cứng đờ gần như không thể nhận ra, muốn chạm vào hàng mi chẳng mấy yên ổn của Phương Bạch Tuần.
 
-Rốt cuộc hắn vẫn buông tay xuống, khẽ tựa hờ bên cạnh anh, nhắm mắt thì thầm: “Cậu đang mơ thấy gì vậy?”
+Rốt cuộc hắn vẫn buông tay xuống, khẽ tựa hờ bên cạnh cậu, nhắm mắt thì thầm: “Cậu đang mơ thấy gì vậy?”
 
-Phương Bạch Tuần mơ thấy ký ức đã bị chính anh lãng quên.
+Phương Bạch Tuần mơ thấy ký ức đã bị chính cậu lãng quên.
 
-Anh biết rõ mình đang nằm mơ.
+Cậu biết rõ mình đang nằm mơ.
 
-Thế nhưng không tìm ra cách thoát thân, mắc kẹt trong bộ não chẳng thể tự chủ; nếu không phải mấy ngày nay những cảnh tượng trong mơ đều từng tồn tại thật sự, ban đầu anh hẳn chẳng tin những gì đang thấy trước mắt cũng là sự thật.
+Thế nhưng không tìm ra cách thoát thân, mắc kẹt trong bộ não chẳng thể tự chủ; nếu không phải mấy ngày nay những cảnh tượng trong mơ đều từng tồn tại thật sự, ban đầu cậu hẳn chẳng tin những gì đang thấy trước mắt cũng là sự thật.
 
 Phải, hành tinh Bình Đài của Hải Nhân Lý Hy.
 
-Kiếp trước anh vào học viện, về sau khi đi thực tập chẳng may bị bắt làm tù binh, buộc phải lưu lạc tới hành tinh Bình Đài, và chính trong lúc bị giam giữ ở đó đã phân hóa.
+Kiếp trước cậu vào học viện, về sau khi đi thực tập chẳng may bị bắt làm tù binh, buộc phải lưu lạc tới hành tinh Bình Đài, và chính trong lúc bị giam giữ ở đó đã phân hóa.
 
 Kiếp này cũng thật trớ trêu, vừa mới trở về liền vô tình phá tan chợ giao dịch ngầm của Hải Nhân Lý Hy.
 
-Có lẽ do tình huống phân hóa quá đỗi khắc nghiệt, đại não tự động kích hoạt một cơ chế bảo vệ nào đó nên ký ức về kỳ phân hóa kiếp trước của anh không hề trọn vẹn.
+Có lẽ do tình huống phân hóa quá đỗi khắc nghiệt, đại não tự động kích hoạt một cơ chế bảo vệ nào đó nên ký ức về kỳ phân hóa kiếp trước của cậu không hề trọn vẹn.
 
-Đối với kỳ phân hóa kéo dài nhiều ngày của bản thân, kỳ thực anh không rõ rốt cuộc mình đã vượt qua bằng cách nào.
+Đối với kỳ phân hóa kéo dài nhiều ngày của bản thân, kỳ thực cậu không rõ rốt cuộc mình đã vượt qua bằng cách nào.
 
 Giờ đây, mây mù tan biến.
 
-Anh chưa từng nghĩ tới mình sẽ đứng ở góc nhìn của kẻ bàng quan để chứng kiến bản thân trong thời gian bị kẹt giữa kỳ phân hóa đang… đè một Tu Ân cũng thảm hại chẳng kém?
+Cậu chưa từng nghĩ tới mình sẽ đứng ở góc nhìn của kẻ bàng quan để chứng kiến bản thân trong thời gian bị kẹt giữa kỳ phân hóa đang… đè một Tu Ân cũng thảm hại chẳng kém?
 
 Bộ não mơ màng suốt mấy ngày qua của Phương Bạch Tuần bỗng chốc đứng hình.
 
-Cảnh tượng này quá đỗi khó tin, nhưng lại chân thực vô cùng, thuộc về phần ký ức bị phong ấn của chính anh.
+Cảnh tượng này quá đỗi khó tin, nhưng lại chân thực vô cùng, thuộc về phần ký ức bị phong ấn của chính cậu.
 
 -
 
@@ -184,7 +184,7 @@ Chẳng hiểu sao hắn cũng lưu lạc tới đấu trường của Hải Nh�
 
 Mà nhìn cảnh tượng hiện tại, Phương Bạch Tuần càng chẳng hiểu nổi tại sao bản thân trong kỳ phân hóa, lúc thần trí không tỉnh táo lại đè Tu Ân ra… gặm?
 
-Kỳ phân hóa của anh ập tới dữ dội.
+Kỳ phân hóa của cậu ập tới dữ dội.
 
 Những người khác trong lồng tránh né không kịp, bị luồng tin tức tố bùng nổ ép tới mức chỉ biết co rúm trong góc; còn Tu Ân… vì trước đó phản kháng quá dữ nên hai tay bị kẻ quản lý xích chặt ở một góc lồng, buộc phải ở cực gần Phương Bạch Tuần mà chẳng thể chạy thoát.
 
@@ -192,18 +192,18 @@ Thế là Phương Bạch Tuần tận mắt thấy mình dễ như trở bàn t
 
 Rồi đè người ta dưới thân.
 
-Rồi giữa giọng nói non nớt đầy phẫn uất của Tu Ân, chóp mũi anh hít sâu dọc theo gương mặt và cần cổ hắn.
+Rồi giữa giọng nói non nớt đầy phẫn uất của Tu Ân, chóp mũi cậu hít sâu dọc theo gương mặt và cần cổ hắn.
 
 Thị giác của Phương Bạch Tuần lúc này đã mất tác dụng.
 
-Anh dùng mũi dò tìm trên người Tu Ân, sau cùng bằng một cách thức cực kỳ xấu hổ, thò ngón tay vào trong miệng Tu Ân lục lọi, cuối cùng tìm thấy trong kẽ răng hàm sâu viên thuốc có tác dụng ức chế phân hóa mà trước khi ra ngoài gia tộc dặn hắn giấu kỹ trên người.
+Cậu dùng mũi dò tìm trên người Tu Ân, sau cùng bằng một cách thức cực kỳ xấu hổ, thò ngón tay vào trong miệng Tu Ân lục lọi, cuối cùng tìm thấy trong kẽ răng hàm sâu viên thuốc có tác dụng ức chế phân hóa mà trước khi ra ngoài gia tộc dặn hắn giấu kỹ trên người.
 
 Kỳ phân hóa của Tu Ân vẫn chưa xuất hiện, vốn dĩ chỉ mang theo phòng hờ bất trắc.
 
 Phương Bạch Tuần đứng bên ngoài ký ức nhìn rõ mồn một; thấy bản thân sau khi moi được thuốc ra liền buông tay tha cho Tu Ân.
 
-Anh thở phào một hơi đầy kỳ quặc.
+Cậu thở phào một hơi đầy kỳ quặc.
 
 May quá, chỉ là cướp thuốc.
 
-Chứ không phải mới gặp lần đầu đã hôn bừa, thế thì quá thiếu chừng mực… làm hỏng hết hình tượng về sau của anh.
+Chứ không phải mới gặp lần đầu đã hôn bừa, thế thì quá thiếu chừng mực… làm hỏng hết hình tượng về sau của cậu.

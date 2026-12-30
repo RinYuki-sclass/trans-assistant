@@ -20,11 +20,11 @@ Tinh thần lực của bản thân hắn đang dần ổn định, trong cơ th
 
 Phương Bạch Tuần có năng lực chiết xuất thành phần thuốc trong cơ thể người.
 
-Bản thân hắn chỉ cần chờ một chút, đợi anh quay về, chút phiền phức đang phải chịu hiện tại tự nhiên sẽ giải quyết dễ dàng, chẳng qua là thủ đoạn nhỏ tất yếu vì mục tiêu.
+Bản thân hắn chỉ cần chờ một chút, đợi cậu quay về, chút phiền phức đang phải chịu hiện tại tự nhiên sẽ giải quyết dễ dàng, chẳng qua là thủ đoạn nhỏ tất yếu vì mục tiêu.
 
 Chỉ có một điểm.
 
-Để anh biết được, nhất định sẽ hơi không vui.
+Để cậu biết được, nhất định sẽ hơi không vui.
 
 Tu Ân không muốn thừa nhận mình chột dạ; thừa nhận thế chẳng khác nào nói cách làm của mình quả thực ấu trĩ.
 
@@ -44,37 +44,37 @@ Khi Phương Bạch Tuần tìm tới, Tu Ân giật mình tỉnh giấc khỏi 
 
 Thế nhưng nhìn ảnh đại diện nhấp nháy trên màn hình, đó là tấm ảnh Tu Ân từng chụp lén khi Phương Bạch Tuần đang ngủ say.
 
-Lúc đối phương mặt không biểu cảm trông xa cách lạnh nhạt khó gần, nhưng lúc vùi nửa khuôn mặt vào gối, trong lòng còn ôm chiếc chăn lông cừu mỏng, sống mũi cao thẳng áp lên lớp lông mềm khiến cả người trông mềm mại lại yên bình; ánh nắng ban mai rọi xuống khiến toàn thân anh tỏa ra vầng sáng dịu dàng ấm áp.
+Lúc đối phương mặt không biểu cảm trông xa cách lạnh nhạt khó gần, nhưng lúc vùi nửa khuôn mặt vào gối, trong lòng còn ôm chiếc chăn lông cừu mỏng, sống mũi cao thẳng áp lên lớp lông mềm khiến cả người trông mềm mại lại yên bình; ánh nắng ban mai rọi xuống khiến toàn thân cậu tỏa ra vầng sáng dịu dàng ấm áp.
 
 Hắn không nhịn nổi, vừa tham lam vừa thèm thuồng; đến khi kịp phản ứng lại thì đã chẳng kịp nữa, chỉ đành khẩn cầu đối phương đừng nhìn.
 
-Phương Bạch Tuần chiều theo ý Tu Ân: “Được, tôi không nhìn. Nói gì nào, bảo bối?”
+Phương Bạch Tuần chiều theo ý Tu Ân: “Được, em không nhìn. Nói gì nào, bảo bối?”
 
 Cả người Tu Ân run rẩy, âm thầm rụt tay lại, dứt khoát chấm dứt cơn dục vọng nhất thời.
 
 Hắn bực dọc liếc xuống theo làn nước gợn sóng, kết thúc quá đột ngột khiến trong lòng dở dang chẳng sảng khoái chút nào, cứ cảm thấy vẫn còn cơn ngứa chưa được xoa dịu triệt để đang quấy phá dưới lớp da, ngay cả nhịp thở cũng run rẩy.
 
-“Gì cũng được,” hắn nhắm mắt, khẽ thở hắt ra một hơi: “Bên cạnh cậu có ai không? Tôi thích cậu chỉ nói chuyện với một mình tôi, có thể tìm chỗ nào không có người được không?”
+“Gì cũng được,” hắn nhắm mắt, khẽ thở hắt ra một hơi: “Bên cạnh em có ai không? Anh thích em chỉ nói chuyện với một mình anh, có thể tìm chỗ nào không có người được không?”
 
 “Không có ai khác,” Phương Bạch Tuần tiện tay đóng cửa, liếc nhìn bốn phía: “Hình như là một đoạn hành lang khép kín, bọn họ đang xây dựng căn cứ, chỗ này vẫn chưa hoàn công.”
 
-Tu Ân không lên tiếng, Phương Bạch Tuần lại hỏi: “Muốn ngắm hoàng hôn không? Tôi có thể bước lên vài bước, kiến trúc phía trước nửa mở.”
+Tu Ân không lên tiếng, Phương Bạch Tuần lại hỏi: “Muốn ngắm hoàng hôn không? Em có thể bước lên vài bước, kiến trúc phía trước nửa mở.”
 
 Tu Ân lắc đầu.
 
-Nghĩ tới việc Phương Bạch Tuần có lẽ chẳng nhìn thấy, hắn lên tiếng: “Lần… lần sau đi, cậu xích lại gần một chút được không?”
+Nghĩ tới việc Phương Bạch Tuần có lẽ chẳng nhìn thấy, hắn lên tiếng: “Lần… lần sau đi, em xích lại gần một chút được không?”
 
 Dù chẳng biết Tu Ân đang bày trò gì, Phương Bạch Tuần vẫn ngoan ngoãn điều chỉnh lại hình chiếu ra trước mặt, đối diện với một mảng tối đen có phần nhàm chán.
 
-Anh hờ hững gợi chuyện: “Tôi chỉ thấy dường như chẳng bao lâu nữa là có thể quay về Chủ tinh, tới lúc đó để Cách Lâm Lạc Trạch ở lại đây—”
+Cậu hờ hững gợi chuyện: “Em chỉ thấy dường như chẳng bao lâu nữa là có thể quay về Chủ tinh, tới lúc đó để Cách Lâm Lạc Trạch ở lại đây—”
 
-“Đừng nhắc người khác.” Tu Ân lần nữa cắn lên mu bàn tay, chẳng nói chẳng rằng ngắt ngang lời anh.
+“Đừng nhắc người khác.” Tu Ân lần nữa cắn lên mu bàn tay, chẳng nói chẳng rằng ngắt ngang lời cậu.
 
-Hắn liếm mút tơ máu tanh ngọt, rất nhanh dùng giọng điệu tủi thân vớt vát lại: “Cậu hứa với tôi rồi, lần này chỉ nói chuyện với một mình tôi.”
+Hắn liếm mút tơ máu tanh ngọt, rất nhanh dùng giọng điệu tủi thân vớt vát lại: “Em hứa với anh rồi, lần này chỉ nói chuyện với một mình anh.”
 
 Lý lẽ ngang ngược, nhưng Phương Bạch Tuần vẫn gật đầu: “Được, xin lỗi, không quên nữa đâu.”
 
-Anh ngẫm nghĩ một lát: “Tôi có thể hỏi cậu chuyện gì?”
+Cậu ngẫm nghĩ một lát: “Em có thể hỏi anh chuyện gì?”
 
 Hình như hễ nhắc tới chính sự, khó tránh khỏi nhắc tới tên ‘người khác’ mà Tu Ân chẳng muốn nghe.
 
@@ -84,11 +84,11 @@ Cơn phát tình đợt này vẫn chưa qua hẳn.
 
 Tu Ân quên cả trả lời, ngẩn ngơ nhìn đôi môi khép mở của đối phương.
 
-“Tôi có xem tin tức xã hội, biết cậu đang dọn đường dư luận để chuẩn bị vạch trần hoàng thất sau này, cũng nhận được tin bên cậu gửi sang; đừng lo, chỉ cần chưa cuồng hóa hoàn toàn thì xác suất lớn vẫn cứu về được, nhưng hiện tại cậu dường như không muốn bàn chính sự?”
+“Em có xem tin tức xã hội, biết anh đang dọn đường dư luận để chuẩn bị vạch trần hoàng thất sau này, cũng nhận được tin bên anh gửi sang; đừng lo, chỉ cần chưa cuồng hóa hoàn toàn thì xác suất lớn vẫn cứu về được, nhưng hiện tại anh dường như không muốn bàn chính sự?”
 
-“Thế nên tôi đang nghĩ, trong trường hợp bình thường, chúng ta nên tán gẫu chuyện gì?”
+“Thế nên em đang nghĩ, trong trường hợp bình thường, chúng ta nên tán gẫu chuyện gì?”
 
-“Không mang hàm ý lừa gạt hay mê hoặc, không cãi vã hay oán trách lẫn nhau; trừ hai điểm đó ra, chúng ta quen nhau hai lần, nhưng kiểu trò chuyện cậu nhắc tới hình như rất ít khi diễn ra giữa hai chúng ta.”
+“Không mang hàm ý lừa gạt hay mê hoặc, không cãi vã hay oán trách lẫn nhau; trừ hai điểm đó ra, chúng ta quen nhau hai lần, nhưng kiểu trò chuyện anh nhắc tới hình như rất ít khi diễn ra giữa hai chúng ta.”
 
 Giọng nói êm như nước chảy chầm chậm truyền vào tai.
 
@@ -96,9 +96,9 @@ Chút lý trí còn sót lại nhắc nhở Tu Ân rằng mình nên nghiêm tú
 
 Bản chất hai người bọn họ giống nhau, chẳng ai bận tâm quá nhiều tới thế giới bên ngoài; mọi việc Phương Bạch Tuần làm để báo thù là vì trách nhiệm, Tu Ân cũng bị trách nhiệm trói buộc, nhưng ngoài điều đó ra, bản chất hai người đều đạm mạc y hệt nhau.
 
-Kiếp trước khi ở bên nhau, anh có thể vì để mê hoặc hắn mà khiến hai người trông như tình cảm hòa thuận, không gì không nói, thành đôi lứa khiến bao người ngưỡng mộ.
+Kiếp trước khi ở bên nhau, cậu có thể vì để mê hoặc hắn mà khiến hai người trông như tình cảm hòa thuận, không gì không nói, thành đôi lứa khiến bao người ngưỡng mộ.
 
-Nhưng chỉ cần Phương Bạch Tuần muốn, anh hoàn toàn có thể giống như hồi diễn kịch đối đáp với Tu Ân thuở ban đầu — dựa vào gương mặt mê hoặc lòng người ấy, dựa vào vẻ ngoài ôn hòa dễ dàng bày ra ấy để thiết lập mối liên kết tương tự với bất kỳ ai.
+Nhưng chỉ cần Phương Bạch Tuần muốn, cậu hoàn toàn có thể giống như hồi diễn kịch đối đáp với Tu Ân thuở ban đầu — dựa vào gương mặt mê hoặc lòng người ấy, dựa vào vẻ ngoài ôn hòa dễ dàng bày ra ấy để thiết lập mối liên kết tương tự với bất kỳ ai.
 
 Tu Ân hiểu ra ẩn ý trong lời Phương Bạch Tuần.
 
@@ -108,7 +108,7 @@ Thế nhưng hiện tại đối với Tu Ân mà nói, hiển nhiên chẳng ph
 
 Hắn đang dốc hết sức kiềm nén tiếng thở dốc khả nghi của mình, bực bội cắn chặt mu bàn tay, vừa chán ghét cơn phát tình lần này bộc phát không đúng lúc, lại vừa vì giọng điệu trịnh trọng mà dịu dàng của Phương Bạch Tuần mà hưng phấn hơn nữa.
 
-May sao Phương Bạch Tuần không cần lời đáp, anh thu lại chủ đề: “Chúng ta nên làm quen lại từ đầu, nhưng thế thì giả tạo quá, hay chỉ là thiếu thời gian làm quen? Vậy chuyện thung lũng bươm bướm và ngắm sao cậu từng nói trước kia còn tính không? Hai ta quả thực nên thử một lần.”
+May sao Phương Bạch Tuần không cần lời đáp, cậu thu lại chủ đề: “Chúng ta nên làm quen lại từ đầu, nhưng thế thì giả tạo quá, hay chỉ là thiếu thời gian làm quen? Vậy chuyện thung lũng bươm bướm và ngắm sao anh từng nói trước kia còn tính không? Hai ta quả thực nên thử một lần.”
 
 “Ừm…” Tu Ân nghiến chặt răng hàm, bật ra một tiếng đáp khẽ khàng gần như chẳng nghe thấy.
 
@@ -120,25 +120,25 @@ Nhận ra mình vừa nghe giọng nói trịnh trọng đến thế của Phư�
 
 “Ừm.”
 
-Sau câu trả lời theo bản năng, Tu Ân vội vàng giải thích: “Cuộc… cuộc họp kết thúc rồi, vừa nãy tôi họp trực tuyến, cần bảo mật ra bên ngoài… nên không để cậu nhìn thấy.”
+Sau câu trả lời theo bản năng, Tu Ân vội vàng giải thích: “Cuộc… cuộc họp kết thúc rồi, vừa nãy anh họp trực tuyến, cần bảo mật ra bên ngoài… nên không để em nhìn thấy.”
 
-Phương Bạch Tuần: “Tôi biết mà, nếu không thì còn lý do gì mà không cho tôi nhìn chứ? Không cần giải thích nhiều với tôi vậy đâu, tôi tin cậu.”
+Phương Bạch Tuần: “Em biết mà, nếu không thì còn lý do gì mà không cho em nhìn chứ? Không cần giải thích nhiều với em vậy đâu, em tin anh.”
 
-Anh cười tủm tỉm, trông chẳng hề để tâm việc khung hình bên Tu Ân tới tận bây giờ vẫn tối đen một mảnh, còn cả tràng lời mình nói như thể nói cho không khí nghe.
+Cậu cười tủm tỉm, trông chẳng hề để tâm việc khung hình bên Tu Ân tới tận bây giờ vẫn tối đen một mảnh, còn cả tràng lời mình nói như thể nói cho không khí nghe.
 
 Một dự cảm chẳng lành lặng lẽ dâng lên, suýt nữa xua tan hết thứ mùi mập mờ còn sót lại quanh Tu Ân.
 
 Da đầu hắn tê dại, chưa bao giờ chột dạ đến thế; dù Phương Bạch Tuần chẳng nhìn thấy, hắn vẫn giấu hai tay ra sau lưng, che đi những vết cắn chồng chéo.
 
-Hắn làm bộ trấn định nói: “Tiếp theo còn một cuộc họp nữa, nếu cậu buồn chán thì họp xong tôi liên lạc lại với cậu nhé? Xong chuyện hai ta đi ngắm bướm.” Hắn muốn giả vờ như mình vẫn đang nghiêm túc lắng nghe Phương Bạch Tuần nói chuyện.
+Hắn làm bộ trấn định nói: “Tiếp theo còn một cuộc họp nữa, nếu em buồn chán thì họp xong anh liên lạc lại với em nhé? Xong chuyện hai ta đi ngắm bướm.” Hắn muốn giả vờ như mình vẫn đang nghiêm túc lắng nghe Phương Bạch Tuần nói chuyện.
 
 “Được.”
 
-Phương Bạch Tuần nhếch khóe môi, ghé mặt lại gần thêm chút nữa, đôi mắt hơi cong chào tạm biệt Tu Ân: “Vậy hẹn gặp ở Chủ tinh, đợi tôi quay về, bảo bối, tôi rất mong chờ đấy.”
+Phương Bạch Tuần nhếch khóe môi, ghé mặt lại gần thêm chút nữa, đôi mắt hơi cong chào tạm biệt Tu Ân: “Vậy hẹn gặp ở Chủ tinh, đợi em quay về, bảo bối, em rất mong chờ đấy.”
 
-Đầu bên kia không đáp lời, anh nhướng mày xác nhận: “Hay là cậu muốn tôi tiếp tục lùi ngày lại? Tôi tôn trọng sắp xếp của bảo bối.”
+Đầu bên kia không đáp lời, cậu nhướng mày xác nhận: “Hay là anh muốn em tiếp tục lùi ngày lại? Em tôn trọng sắp xếp của bảo bối.”
 
-“Sớm… sớm chút đi,” Tu Ân siết chặt hai bàn tay, giọng nói bỗng chốc ẩm ướt: “Tôi cũng rất nhớ cậu.”
+“Sớm… sớm chút đi,” Tu Ân siết chặt hai bàn tay, giọng nói bỗng chốc ẩm ướt: “Anh cũng rất nhớ em.”
 
 Sau đó cuống quýt ngắt liên lạc.
 
@@ -156,7 +156,7 @@ Bên này, Cách Lâm Lạc Trạch bất ngờ nhận được thông báo đ�
 
 Cách Lâm Lạc Trạch: “Tiểu chủ nhân đột nhiên muốn quay về Chủ tinh, chẳng lẽ xảy ra chuyện gì sao—”
 
-Chưa kịp nói dứt câu đã bị Phương Bạch Tuần dứt khoát cúp máy; anh lập tức thúc giục mấy người phụ trách cứu chữa y tế: “Tới gặp tôi ngay, giúp tôi dựng một mô hình số của Hồ Huỳnh, tôi cần biết chính xác xem dùng nó điều trị cho bệnh nhân tiêm thuốc có khả thi hay không.”
+Chưa kịp nói dứt câu đã bị Phương Bạch Tuần dứt khoát cúp máy; cậu lập tức thúc giục mấy người phụ trách cứu chữa y tế: “Tới gặp tôi ngay, giúp tôi dựng một mô hình số của Hồ Huỳnh, tôi cần biết chính xác xem dùng nó điều trị cho bệnh nhân tiêm thuốc có khả thi hay không.”
 
 Và cả: “Tính toán ra số lượng người tối đa có thể cứu chữa cùng lúc một khi phục hồi thành công.”
 
@@ -168,7 +168,7 @@ Tiểu chủ nhân nhất định là không nỡ nhìn nhiều người phải 
 
 Phương Bạch Tuần hoàn toàn chẳng hay biết chuyện này.
 
-Anh cụp mắt xuống, đường môi lạnh nhạt mím thẳng, ý cười vui vẻ lúc chào tạm biệt Tu Ân biến mất không còn tăm hơi, đáy mắt lạnh lẽo u ám một mảnh.
+Cậu cụp mắt xuống, đường môi lạnh nhạt mím thẳng, ý cười vui vẻ lúc chào tạm biệt Tu Ân biến mất không còn tăm hơi, đáy mắt lạnh lẽo u ám một mảnh.
 
 “Hừ.”
 
@@ -176,4 +176,4 @@ Hồi lâu sau, bật cười khẩy một tiếng: “Giỏi lắm, Tu Ân…�
 
 Thảo nào dạo này im ắng thế, quả nhiên lại đang bày trò quỷ quái gì không biết.
 
-Ngay cả che giấu với kiếm cớ cũng làm không xong, lại còn tưởng mình chẳng phát hiện ra chút gì, đến lời nhắc khéo của mình cũng không nghe ra — quen thuộc tới mức chỉ cần Tu Ân mở miệng, anh đều đoán được tâm trạng của hắn.
+Ngay cả che giấu với kiếm cớ cũng làm không xong, lại còn tưởng mình chẳng phát hiện ra chút gì, đến lời nhắc khéo của mình cũng không nghe ra — quen thuộc tới mức chỉ cần Tu Ân mở miệng, cậu đều đoán được tâm trạng của hắn.

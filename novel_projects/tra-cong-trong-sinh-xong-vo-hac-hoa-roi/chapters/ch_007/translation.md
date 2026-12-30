@@ -2,13 +2,13 @@ Chương 7: Bất lực trước yêu và hận
 
 Người đối diện nói năng hùng hồn đầy lý lẽ, Phương Bạch Tuần tức đến bật cười.
 
-“Cậu không thể vô lý thế chứ, bảo bối.”
+“Anh không thể vô lý thế chứ, bảo bối.”
 
-Anh tựa lưng trên giường với tư thế lười biếng, hai tay khoanh trước ngực, một chân tùy ý duỗi thẳng: “Tội phạm còn có chuyện lấy công chuộc tội nữa là, tôi ngay cả mình phạm tội gì còn chẳng biết, cậu đột ngột bắt giữ tôi, chẳng phải quá bá đạo sao?”
+Cậu tựa lưng trên giường với tư thế lười biếng, hai tay khoanh trước ngực, một chân tùy ý duỗi thẳng: “Tội phạm còn có chuyện lấy công chuộc tội nữa là, tôi ngay cả mình phạm tội gì còn chẳng biết, anh đột ngột bắt giữ tôi, chẳng phải quá bá đạo sao?”
 
 Về nguyên nhân vì sao bị Tu Ân truy sát, trước khi bỏ trốn Phương Bạch Tuần từng hỏi qua Cách Lâm Lạc Trạch.
 
-Đáp án đủ kiểu linh tinh, cuối cùng có thể quy gọn lại là Tu Ân ngứa mắt với anh.
+Đáp án đủ kiểu linh tinh, cuối cùng có thể quy gọn lại là Tu Ân ngứa mắt với cậu.
 
 Phương Bạch Tuần ở kiếp này thật sự chưa kịp phạm bất kỳ lỗi lầm nào.
 
@@ -18,7 +18,7 @@ Bạo lực lạnh. Phương Bạch Tuần nhướng mí mắt nhìn sang, lên 
 
 “Tu Ân, đừng làm trò trẻ con như vậy.”
 
-Thấy người bên kia dừng tay, anh thở phào một hơi dỗ dành: “Không trả tự do cho tôi được thì ít nhất cũng cho tôi một lý do giam giữ tôi đi chứ.”
+Thấy người bên kia dừng tay, cậu thở phào một hơi dỗ dành: “Không trả tự do cho tôi được thì ít nhất cũng cho tôi một lý do giam giữ tôi đi chứ.”
 
 Cảm xúc vừa dịu xuống đôi chút của Tu Ân lại bùng nổ, hắn ngẩng đầu lần nữa lộ ra nụ cười lạnh phẫn nộ tột độ: “Điểm này, trước kia tôi đã nói rất nhiều lần rồi, nếu cậu còn muốn nghe tiếp để chế giễu tôi——”
 
@@ -38,7 +38,7 @@ Hắn không hề tránh mặt Phương Bạch Tuần.
 
 Thế nên Phương Bạch Tuần cũng chẳng khách sáo mà nghe trọn.
 
-Khi nghe thấy khe nứt biên cảnh, chân mày anh khẽ giật, tâm tư vừa rồi còn dây dưa qua lại với Tu Ân lập tức tan biến, tâm trạng vô cùng tốt liếc nhìn Phó quan vừa mang tin vui tới.
+Khi nghe thấy khe nứt biên cảnh, chân mày cậu khẽ giật, tâm tư vừa rồi còn dây dưa qua lại với Tu Ân lập tức tan biến, tâm trạng vô cùng tốt liếc nhìn Phó quan vừa mang tin vui tới.
 
 Tu Ân vô tình ngẩng đầu lên, đúng lúc trông thấy khóe mắt đuôi mày Phương Bạch Tuần vương nụ cười chói mắt, đang lặng lẽ nhìn Phó quan đầy thâm tình.
 
@@ -80,19 +80,19 @@ Phó quan còn chưa kịp tỏ vẻ ngạc nhiên, Tu Ân đã chẳng buồn n
 
 Phương Bạch Tuần sớm đã có đối sách.
 
-Anh làm như không có chuyện gì, chỉ bất chợt nở nụ cười dịu dàng sâu hơn, hỏi Tu Ân: “Trưởng quan yên tâm sao?”
+Cậu làm như không có chuyện gì, chỉ bất chợt nở nụ cười dịu dàng sâu hơn, hỏi Tu Ân: “Trưởng quan yên tâm sao?”
 
-“Tiến vào biên cảnh liên lạc với bên ngoài bất tiện, giống như bây giờ,” anh ra hiệu về phía chiếc camera mà Tu Ân dùng để giám sát mình mỗi ngày: “chắc chắn sẽ không có nữa, để một mình tôi ở lại đây, trưởng quan yên tâm ư?”
+“Tiến vào biên cảnh liên lạc với bên ngoài bất tiện, giống như bây giờ,” cậu ra hiệu về phía chiếc camera mà Tu Ân dùng để giám sát mình mỗi ngày: “chắc chắn sẽ không có nữa, để một mình tôi ở lại đây, trưởng quan yên tâm ư?”
 
 “Cậu đang dùng việc bỏ trốn để uy hiếp tôi?”
 
 Sự nguy hiểm của vùng biên cảnh đủ khiến Tu Ân thu bớt một phần lửa giận, lòng bàn tay hắn siết chặt trong thoáng chốc, chưa kịp tiếp tục từ chối thì Phương Bạch Tuần đã thẳng thắn thừa nhận.
 
-“Đúng vậy, trưởng quan không yên tâm về tôi, tôi quả thực chẳng có điểm nào khiến người ta an lòng nổi; những chỗ ở biên cảnh nằm ngoài tầm kiểm soát của cậu đều là lợi thế để tôi chạy trốn.”
+“Đúng vậy, trưởng quan không yên tâm về tôi, tôi quả thực chẳng có điểm nào khiến người ta an lòng nổi; những chỗ ở biên cảnh nằm ngoài tầm kiểm soát của anh đều là lợi thế để tôi chạy trốn.”
 
-Anh hồi tưởng thoáng qua, đại khái nhớ ra: “Cậu dẫn theo tinh nhuệ đi cùng, khứ hồi ít nhất một tuần, hẳn cậu phải đoán được tôi sẽ không ngồi yên chờ chết.”
+Cậu hồi tưởng thoáng qua, đại khái nhớ ra: “Anh dẫn theo tinh nhuệ đi cùng, khứ hồi ít nhất một tuần, hẳn anh phải đoán được tôi sẽ không ngồi yên chờ chết.”
 
-Đàm phán với Tu Ân và tiến vào biên cảnh, cả hai việc anh đều phải làm.
+Đàm phán với Tu Ân và tiến vào biên cảnh, cả hai việc cậu đều phải làm.
 
 Trong tin tức Cách Lâm Lạc Trạch mang về, Thân vương từng qua lại ngầm với thợ săn tiền thưởng; mà thợ săn tiền thưởng trong miệng bọn họ thực chất chỉ những kẻ sống dựa vào dị thú ở biên cảnh, chuyên dò tìm các khe nứt nhỏ hẹp để chui vào bên trong, săn lùng mọi thứ liên quan tới dị thú.
 
@@ -100,25 +100,25 @@ Dị thú rất hiếm gặp, thoát ra khỏi biên cảnh càng ít ỏi hơn,
 
 Thân vương không có sở thích sưu tầm dị thú.
 
-Bản thân muốn điều tra thì thế nào cũng không thể tách rời biên cảnh; ngay khi đụng mặt Hải Nhân Lý Hy, anh đã hiểu cơ hội lay động Tu Ân đã tới.
+Bản thân muốn điều tra thì thế nào cũng không thể tách rời biên cảnh; ngay khi đụng mặt Hải Nhân Lý Hy, cậu đã hiểu cơ hội lay động Tu Ân đã tới.
 
-Thay vì trốn đông trốn tây, chi bằng quay về bên cạnh hắn; sống qua hai kiếp người, xoay một vòng lớn cuối cùng anh lại vẫn chỉ đè mỗi một mình Tu Ân ra mà hành hạ.
+Thay vì trốn đông trốn tây, chi bằng quay về bên cạnh hắn; sống qua hai kiếp người, xoay một vòng lớn cuối cùng cậu lại vẫn chỉ đè mỗi một mình Tu Ân ra mà hành hạ.
 
-“Trưởng quan đích thân trông giữ, đi đâu cũng kè kè mang tôi theo là chuyện đương nhiên.” Phương Bạch Tuần nhếch môi cười nhạt đầy khinh mạn: “Cậu biết tôi chẳng phải kẻ an phận, vậy cũng nên hiểu mềm lòng chẳng đem lại kết cục tốt đẹp gì cho cậu đâu, tôi sẽ không đợi cậu quay về rồi mới tiếp tục diễn trò vượt ngục.”
+“Trưởng quan đích thân trông giữ, đi đâu cũng kè kè mang tôi theo là chuyện đương nhiên.” Phương Bạch Tuần nhếch môi cười nhạt đầy khinh mạn: “Anh biết tôi chẳng phải kẻ an phận, vậy cũng nên hiểu mềm lòng chẳng đem lại kết cục tốt đẹp gì cho anh đâu, tôi sẽ không đợi anh quay về rồi mới tiếp tục diễn trò vượt ngục.”
 
 Đây đâu phải tán tỉnh.
 
 Tu Ân giằng xé khổ sở giữa việc tránh xa nguy hiểm nhưng chẳng đảm bảo giữ được người đi hay ở, với việc mang theo Phương Bạch Tuần tiến vào khe nứt.
 
-Phương Bạch Tuần không thể rời khỏi tầm mắt hắn, anh sẽ đi vào vết xe đổ, như ngôi sao băng ngược dòng lần nữa vụt tắt, chẳng ai hay dưới màn tinh vân ngập trời từng tồn tại một tia sáng cô độc ngắn ngủi, những năm tháng cô quạnh canh giữ kia cũng sẽ mất sạch ý nghĩa.
+Phương Bạch Tuần không thể rời khỏi tầm mắt hắn, cậu sẽ đi vào vết xe đổ, như ngôi sao băng ngược dòng lần nữa vụt tắt, chẳng ai hay dưới màn tinh vân ngập trời từng tồn tại một tia sáng cô độc ngắn ngủi, những năm tháng cô quạnh canh giữ kia cũng sẽ mất sạch ý nghĩa.
 
 Khoảnh khắc hoa trắng tàn phai hết thảy, thế giới nứt toác, sự tịch diệt ập xuống, đến đưa tay chạm vào hắn còn chẳng làm nổi.
 
-Đôi lúc Tu Ân thậm chí từng oán hận, anh đã vô tình vô nghĩa như thế, sao không dứt khoát giết luôn hắn đi.
+Đôi lúc Tu Ân thậm chí từng oán hận, cậu đã vô tình vô nghĩa như thế, sao không dứt khoát giết luôn hắn đi.
 
 Cứ nhất quyết khiến người ta khắc cốt ghi tâm, tự cho là chu đáo ân cần, thu xếp ổn thỏa mọi thứ rồi lặng lẽ rời bỏ, nơi lòng bàn tay chạm tới chỉ còn một nhúm hoa trắng cuốn tung giữa cơn bão sụp đổ, để rồi hắn tận mắt chứng kiến người ấy tự kết thúc sinh mạng.
 
-Anh thì nhẹ nhõm thoát thân.
+Cậu thì nhẹ nhõm thoát thân.
 
 Kẻ nương thân trên sợi dây treo giữa từng bước gian nan chẳng qua chỉ mong mỏi chút hy vọng đặt chân vững vàng nơi cuối đường, thế nên liều mạng bám víu không chịu buông tay, khẩn cầu một sự đoái hoài vô vọng.
 
@@ -126,29 +126,29 @@ Thế nhưng nếu Phương Bạch Tuần là vì sao sớm đã tắt lịm, m�
 
 Phó quan đứng bên cạnh Tu Ân lần nữa nhận ra tinh thần lực của hắn bắt đầu bất ổn; mấy năm qua tận mắt chứng kiến sức ảnh hưởng của Phương Bạch Tuần đối với hắn, tuy khó hiểu vô cùng nhưng anh ta biết nặng nhẹ, cố gắng thu nhỏ sự tồn tại của mình, hận không thể thay Tu Ân đầu độc cho Phương Bạch Tuần câm họng.
 
-Phương Bạch Tuần còn chưa hay mình đang nhảy nhót bên rìa nguy hiểm, đạt được mục đích xong tâm trạng phơi phới hỏi: “Coi như trưởng quan đồng ý nhé, tôi đợi cậu về, tối nay muốn ăn gì?”
+Phương Bạch Tuần còn chưa hay mình đang nhảy nhót bên rìa nguy hiểm, đạt được mục đích xong tâm trạng phơi phới hỏi: “Coi như trưởng quan đồng ý nhé, tôi đợi anh về, tối nay muốn ăn gì?”
 
 Đề tài của hai người chuyển quá nhanh, nhưng Tu Ân vẫn trả lời theo thói quen, xong xuôi mới giữ vững lập trường: “Chuyện ra ngoài đừng nhắc lại nữa, biên cảnh không hợp với cậu, không muốn vào nhà an toàn khép kín thì ngoan ngoãn ở yên đợi tôi về.”
 
 Nói dứt lời liền ngắt hình ảnh phía mình; Phương Bạch Tuần không thấy được hắn nữa, cũng chẳng hứng thú dây dưa với màn hình tối đen.
 
-Anh bèn đứng dậy nghiên cứu nơi ở của mình.
+Cậu bèn đứng dậy nghiên cứu nơi ở của mình.
 
 Có vẻ đã tới khu đồn trú biên cảnh, không còn là cửa sổ mạn tàu và khoang phòng trống trải như trước, nhưng khắp nơi vẫn đậm đặc dấu vết của Tu Ân, lạnh lẽo cứng nhắc chẳng chút hơi thở sinh hoạt, khiến Phương Bạch Tuần thở dài một hơi.
 
-“Thế này không ổn, chẳng có lấy một tia hơi người.” Anh nhướn mày đánh giá căn nhà đến thở cũng thấy chán ngắt này.
+“Thế này không ổn, chẳng có lấy một tia hơi người.” Cậu nhướn mày đánh giá căn nhà đến thở cũng thấy chán ngắt này.
 
 Cực kỳ bất lợi cho sức khỏe tâm lý của vợ.
 
 Là Trưởng quan Kiểm sát trưởng biên cảnh, mức sống của Tu Ân gần như ngang hàng với Chủ tinh, hoa quả rau xanh tươi mới được nuôi trồng quý hiếm đủ sức thay thế dịch dinh dưỡng, lại có riêng bộ phận trợ lý sinh hoạt, nhưng Phương Bạch Tuần chẳng cần đoán cũng biết chắc chắn hắn chưa từng dùng qua dù chỉ một lần.
 
-Anh lại thử mở từng cánh cửa phòng, ngoại trừ thư phòng không vào được, các thiết bị liên lạc kết nối bên ngoài đều bị chặn sóng, anh thậm chí còn thản nhiên đi dạo ra tận cửa chính.
+Cậu lại thử mở từng cánh cửa phòng, ngoại trừ thư phòng không vào được, các thiết bị liên lạc kết nối bên ngoài đều bị chặn sóng, cậu thậm chí còn thản nhiên đi dạo ra tận cửa chính.
 
-Khoảnh khắc cánh cửa hé mở, anh bắt gặp hai cận vệ khí chất lạnh lẽo kiên nghị, chẳng hề cười nói, trên người mang huy hiệu riêng của Tu Ân.
+Khoảnh khắc cánh cửa hé mở, cậu bắt gặp hai cận vệ khí chất lạnh lẽo kiên nghị, chẳng hề cười nói, trên người mang huy hiệu riêng của Tu Ân.
 
 Tư binh……
 
-“Thế này chẳng phải đại tài tiểu dụng quá sao?” Anh nhướn mày đánh giá trang bị trên người hai kẻ kia, mức độ sẵn sàng chiến đấu của hai người dùng để canh giữ anh hoàn toàn có thể lập tức tiến vào biên cảnh đối đầu dị thú.
+“Thế này chẳng phải đại tài tiểu dụng quá sao?” Cậu nhướn mày đánh giá trang bị trên người hai kẻ kia, mức độ sẵn sàng chiến đấu của hai người dùng để canh giữ cậu hoàn toàn có thể lập tức tiến vào biên cảnh đối đầu dị thú.
 
 Hai người không ngờ Phương Bạch Tuần lại mở lời, liếc nhìn nhau một cái rồi hạ giọng liên hệ vài câu với bên ngoài.
 
@@ -158,7 +158,7 @@ Cùng với đó là: “Ngài còn cần thêm thứ gì không?”
 
 Bộ dạng mặt không biểu cảm vừa quan tâm vừa đe dọa người khác lọt vào mắt Phương Bạch Tuần quả thực giống hệt Tu Ân đúc từ một khuôn.
 
-Anh thầm thở dài, mỉm cười nói: “Quả thực có thứ cần dùng, phiền các anh mang tới càng sớm càng tốt nhé, rất quan trọng đấy.”
+Cậu thầm thở dài, mỉm cười nói: “Quả thực có thứ cần dùng, phiền các anh mang tới càng sớm càng tốt nhé, rất quan trọng đấy.”
 
 ……
 
@@ -188,9 +188,9 @@ Chỉ đúng khoảnh khắc Tu Ân xoay người đi, cả hai khẽ nuốt nư
 
 Từ phía đối diện bay tới hương thơm ngào ngạt của thức ăn.
 
-Phương Bạch Tuần dường như có thần giao cách cảm, ngay khi Tu Ân khựng một chân lơ lửng giữa không trung đầy nghi hoặc, anh kéo mở cửa phòng nhưng vẫn kiềm chế dừng chân trong phạm vi trong nhà: “Buổi tối tốt lành, trưởng quan Tu Ân.”
+Phương Bạch Tuần dường như có thần giao cách cảm, ngay khi Tu Ân khựng một chân lơ lửng giữa không trung đầy nghi hoặc, cậu kéo mở cửa phòng nhưng vẫn kiềm chế dừng chân trong phạm vi trong nhà: “Buổi tối tốt lành, trưởng quan Tu Ân.”
 
-Anh cúi đầu hài lòng nhìn vị trí mũi chân mình: “Tốt lắm, đúng là vẫn ở trong nhà.”
+Cậu cúi đầu hài lòng nhìn vị trí mũi chân mình: “Tốt lắm, đúng là vẫn ở trong nhà.”
 
 Không gian bên trong đập vào mắt đã hoàn toàn đổi khác.
 

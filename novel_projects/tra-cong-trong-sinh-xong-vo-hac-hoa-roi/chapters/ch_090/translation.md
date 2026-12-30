@@ -1,4 +1,4 @@
-Chương 91: Muốn nghe cậu nói
+Chương 91: Muốn nghe em nói
 
 “Tiểu chủ nhân, bệnh nhân chuẩn bị xong rồi, khi nào ngài quay về ạ?”
 
@@ -10,13 +10,13 @@ Lúc Phương Bạch Tuần tới nơi, đối phương đã bị dây đai cố
 
 “Bắt đầu đi.” Phương Bạch Tuần đeo găng tay chống nhiễu vào một bên tay, chỉ chừa lại một tay có thể thông qua lòng bàn tay tiếp xúc trực tiếp với tinh thần lực người khác, dùng cách cách ly vật lý này để kiểm soát lượng tinh thần lực xuất ra của bản thân.
 
-Lần này, trong phòng thí nghiệm không chỉ có mình anh.
+Lần này, trong phòng thí nghiệm không chỉ có mình cậu.
 
 Những người khác cũng đã sẵn sàng; trước đó cả nhóm qua mấy lượt thí nghiệm đã suy đoán ra việc dựa vào tàn dư tinh thể dị thú trong cơ thể Phương Bạch Tuần có thể áp chế dược tính chứa vật chất tinh thể dị thú trong người bệnh nhân.
 
-Nhưng cứ tiêu hao tinh thần lực của riêng anh mãi không phải cách hay, đám người Cách Lâm Lạc Trạch cũng chẳng muốn anh mạo hiểm thêm lần nào nữa.
+Nhưng cứ tiêu hao tinh thần lực của riêng cậu mãi không phải cách hay, đám người Cách Lâm Lạc Trạch cũng chẳng muốn cậu mạo hiểm thêm lần nào nữa.
 
-Thế nên cuối cùng quyết định như hiện tại: Phương Bạch Tuần chủ động thu liễm tinh thần lực của mình, chủ yếu dựa vào tinh thần lực của mấy người phụ trợ còn lại giữ ổn định cho bệnh nhân, còn bản thân anh chỉ phụ trách ổn định nguồn năng lượng dị thú trong cơ thể người bệnh.
+Thế nên cuối cùng quyết định như hiện tại: Phương Bạch Tuần chủ động thu liễm tinh thần lực của mình, chủ yếu dựa vào tinh thần lực của mấy người phụ trợ còn lại giữ ổn định cho bệnh nhân, còn bản thân cậu chỉ phụ trách ổn định nguồn năng lượng dị thú trong cơ thể người bệnh.
 
 “Trước đó chúng tôi đã thử kết nối vài lần, có kinh nghiệm bước đầu trong việc giữ cân bằng khi liên kết tinh thần lực nhiều người; đây là lần đầu tiên thêm bên thứ ba vào.”
 
@@ -42,7 +42,7 @@ Phương Bạch Tuần khựng lại, nhận lấy khối năng lượng dị th
 
 Mãi tới khi mấy người có dấu hiệu hồi phục mới xác nhận: “Áp lực rất lớn? Lớn tới mức nào?”
 
-Bản thân anh lúc trước chữa trị cho Lỵ Á đâu đến mức chật vật như bọn họ.
+Bản thân cậu lúc trước chữa trị cho Lỵ Á đâu đến mức chật vật như bọn họ.
 
 Không ngờ đổi người thực hiện xong, áp lực nhìn qua trái lại còn lớn hơn nhiều.
 
@@ -58,7 +58,7 @@ Thêm hay bớt đều không xong, tình cảnh hiện giờ tiến thoái lư�
 
 Phương Bạch Tuần đứng bên cạnh lặng lẽ cất gọn vật chất dị thú lấy từ người kia, rảnh tay ra liền đẩy nhẹ kính bảo hộ trước mắt.
 
-Anh chống hai tay lên bàn thao tác, bỗng gọi mấy người lại, giọng nói cách lớp mặt nạ bảo hộ nghe có phần khàn mờ: “Nếu mức tiêu hao chủ yếu nằm ở sự kết nối giữa người với người, vậy giả sử có một thứ có thể hội tụ tinh thần lực vô hạn mà không cần tốn nhân lực duy trì thì sao? Liệu có nghĩ cách phát triển thứ đó thành công cụ điều trị cho bệnh nhân được không?”
+Cậu chống hai tay lên bàn thao tác, bỗng gọi mấy người lại, giọng nói cách lớp mặt nạ bảo hộ nghe có phần khàn mờ: “Nếu mức tiêu hao chủ yếu nằm ở sự kết nối giữa người với người, vậy giả sử có một thứ có thể hội tụ tinh thần lực vô hạn mà không cần tốn nhân lực duy trì thì sao? Liệu có nghĩ cách phát triển thứ đó thành công cụ điều trị cho bệnh nhân được không?”
 
 Mấy người ngập ngừng lên tiếng: “Ý ngài là… sao ạ?”
 
@@ -78,7 +78,7 @@ Quan trọng hơn hết là khôi phục vật tổ tượng trưng cho nơi thu
 
 Mấy người hưng phấn khôn xiết, dìu nhau đi tìm phương pháp phục hồi ngay lập tức; Phương Bạch Tuần nhìn theo bóng lưng họ, khẽ nhướng mày không tiếng động.
 
-Anh nhắc tới chuyện này quả thực chỉ để tiện cứu người, không ngờ bọn họ lại kích động vì chuyện ấy đến thế.
+Cậu nhắc tới chuyện này quả thực chỉ để tiện cứu người, không ngờ bọn họ lại kích động vì chuyện ấy đến thế.
 
 Và rất nhanh, sau khi mấy người lắm miệng kia chạy khắp nơi loan tin, số người phấn khích đâu chỉ dừng lại ở bốn người.
 
@@ -88,7 +88,7 @@ Cách Lâm Lạc Trạch vốn điềm tĩnh cũng rưng rưng nước mắt; kh
 
 Phương Bạch Tuần: “?”
 
-Anh nghiêng đầu nhìn bàn tay đang đặt lên vai mình, dứt khoát lùi lại một bước.
+Cậu nghiêng đầu nhìn bàn tay đang đặt lên vai mình, dứt khoát lùi lại một bước.
 
 Cách Lâm Lạc Trạch lập tức nghiêm sắc mặt: “Là thuộc hạ đường đột, không nên dùng thái độ trước đây đối đãi với ngài; ngài yên tâm, từ nay về sau thuộc hạ sẽ điều chỉnh phương thức làm việc, luôn giám sát Tiểu chủ nhân trở thành một người kế nhiệm đủ tư cách!”
 
@@ -96,19 +96,19 @@ Nói đoạn, ông ta kéo Hạ Phần — kẻ cũng đang đỏ hoe vành mắ
 
 Bầu không khí có chút quái dị, Phương Bạch Tuần khẽ giật khóe miệng, lười giải thích tin đồn nhảm, mặc cho đám đông hừng hực khí thế nghiên cứu tiến độ phục hồi tháp nhọn.
 
-Bản thân anh thì tìm một góc vắng vẻ không ai quấy rầy, né tránh những ánh mắt phức tạp tràn đầy cảm xúc mà mọi người thi thoảng liếc sang, âm thầm liên lạc với Tu Ân.
+Bản thân cậu thì tìm một góc vắng vẻ không ai quấy rầy, né tránh những ánh mắt phức tạp tràn đầy cảm xúc mà mọi người thi thoảng liếc sang, âm thầm liên lạc với Tu Ân.
 
-Mấy ngày trôi qua, không có giọng nói của Tu Ân thi thoảng vang lên bên tai, ban đầu anh chẳng thấy sao, nhưng lâu dần cảm giác không quen vẫn lặng lẽ trồi lên ở những khoảnh khắc vô tình.
+Mấy ngày trôi qua, không có giọng nói của Tu Ân thi thoảng vang lên bên tai, ban đầu cậu chẳng thấy sao, nhưng lâu dần cảm giác không quen vẫn lặng lẽ trồi lên ở những khoảnh khắc vô tình.
 
 Ví dụ như lúc này đây.
 
-Tu Ân nhất định sẽ bất thình lình nhảy ra trêu chọc vài câu, đồng thời nghiêm cấm bất kỳ ai tới gần anh như kiểu Cách Lâm Lạc Trạch vừa làm…
+Tu Ân nhất định sẽ bất thình lình nhảy ra trêu chọc vài câu, đồng thời nghiêm cấm bất kỳ ai tới gần cậu như kiểu Cách Lâm Lạc Trạch vừa làm…
 
 Thời gian Tu Ân phản hồi lâu khác thường.
 
-Phương Bạch Tuần nhìn khung cảnh tối mờ bên kia, gương mặt Tu Ân chẳng mấy rõ nét, đường nét lắc lư trước mặt anh; xét theo hướng di chuyển, dường như hắn còn cố ý lùi ra xa thêm mấy phần.
+Phương Bạch Tuần nhìn khung cảnh tối mờ bên kia, gương mặt Tu Ân chẳng mấy rõ nét, đường nét lắc lư trước mặt cậu; xét theo hướng di chuyển, dường như hắn còn cố ý lùi ra xa thêm mấy phần.
 
-Anh khẽ ngước mắt, nghiêng người về phía trước áp sát hình chiếu: “Không tiện à?”
+Cậu khẽ ngước mắt, nghiêng người về phía trước áp sát hình chiếu: “Không tiện à?”
 
 “…Không, không có.”
 
@@ -116,9 +116,9 @@ Giọng điệu nghe càng khả nghi hơn.
 
 “Tu Ân?” Phương Bạch Tuần tiện tay mở hàng loạt tin tức mới gửi về từ khu Chủ tinh, xác nhận lại lần nữa: “Đã xảy ra chuyện gì vậy, trong người không thoải mái hay gặp rắc rối gì à?”
 
-Giọng bên kia khàn đặc, khẽ khàng mà âm điệu dính quyện: “Đừng gọi tôi như thế.”
+Giọng bên kia khàn đặc, khẽ khàng mà âm điệu dính quyện: “Đừng gọi anh như thế.”
 
-Phương Bạch Tuần khẽ nhếch môi không tiếng động: “Ừm, bảo bối, có phiền nếu tôi nhìn thấy cậu không?”
+Phương Bạch Tuần khẽ nhếch môi không tiếng động: “Ừm, bảo bối, có phiền nếu em nhìn thấy anh không?”
 
 Chỉ cần Tu Ân đồng ý, phía Phương Bạch Tuần cũng có thể bật tăng cường thị giác bất cứ lúc nào.
 
@@ -144,7 +144,7 @@ Chẳng có điểm bất thường nào đáng đặc biệt lưu tâm; mọi m
 
 Nhưng chuyện đó thì liên quan gì tới việc Tu Ân hiện giờ không chịu gặp người?
 
-Anh xem xong trái lại càng thêm khó hiểu; thấy Tu Ân mãi chưa hồi âm bèn hỏi lại lần nữa: “Được không? Bảo bối, cho tôi xem bộ dạng hiện giờ của cậu đi.”
+Cậu xem xong trái lại càng thêm khó hiểu; thấy Tu Ân mãi chưa hồi âm bèn hỏi lại lần nữa: “Được không? Bảo bối, cho em xem bộ dạng hiện giờ của anh đi.”
 
 Ở đầu bên kia, Tu Ân cuộn mình trong bể tắm, hơi nóng mặt nước mịt mù phủ thêm một lớp màn sương lên không gian vốn không ánh sáng, càng khiến người ta chẳng nhìn rõ đường nét thật.
 
@@ -154,6 +154,6 @@ Hắn muốn lại gần, nhưng nếu Phương Bạch Tuần nhìn thấy chắ
 
 Đầu răng nanh vẫn tiếp tục ngứa ngáy, cơn ngứa khó nhịn khiến Tu Ân gặm mu bàn tay tới rướm tia máu, gốc ngón tay đỏ tươi thấm máu, thế nhưng vẫn chẳng nén nổi dục vọng ngày một mãnh liệt.
 
-Nghe thấy câu hỏi đầy nguy hiểm của đối phương, hắn giật mình tỉnh táo lại, cơ thể khẽ run rẩy ngả ra sau, lắc đầu khàn giọng từ chối: “Không muốn, đừng nhìn, tôi muốn nghe cậu nói.”
+Nghe thấy câu hỏi đầy nguy hiểm của đối phương, hắn giật mình tỉnh táo lại, cơ thể khẽ run rẩy ngả ra sau, lắc đầu khàn giọng từ chối: “Không muốn, đừng nhìn, anh muốn nghe em nói.”
 
 Giọng nói tựa ngọn lửa hoang dại, thiêu đốt khiến thính giác người nghe cũng như có xúc giác thật sự; bên tai Phương Bạch Tuần ù lên một tiếng tê dại.

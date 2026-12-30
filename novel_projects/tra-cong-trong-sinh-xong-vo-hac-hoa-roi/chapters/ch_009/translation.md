@@ -8,23 +8,23 @@ Nhưng lại âm thầm điều chỉnh sợi xích mảnh trên cổ tay mình 
 
 “Không phải là không có điều kiện.” Tu Ân chợt lên tiếng.
 
-Hai người đang dùng bữa sáng, Tu Ân cắn một miếng vào rìa bánh mì nướng, Phương Bạch Tuần còn đang nghi ngờ đầu lưỡi hắn chưa kịp chạm tới lớp si-rô đường thì Tu Ân đã bắt bẻ đẩy đĩa bánh mì sang trước mặt anh:
+Hai người đang dùng bữa sáng, Tu Ân cắn một miếng vào rìa bánh mì nướng, Phương Bạch Tuần còn đang nghi ngờ đầu lưỡi hắn chưa kịp chạm tới lớp si-rô đường thì Tu Ân đã bắt bẻ đẩy đĩa bánh mì sang trước mặt cậu:
 
 “Ngọt quá, cứng quá, tôi muốn uống dung dịch dinh dưỡng.”
 
 Phương Bạch Tuần ậm ừ một tiếng chẳng tỏ thái độ, tiện tay cắt bỏ phần rìa bánh mì nướng cho Tu Ân, cạo sạch lớp si-rô, rồi phết lại một lớp bột quả xương rồng có vị ngọt gần như bằng không.
 
-Anh chẳng thèm thương lượng mà đẩy trả lại trước mặt Tu Ân: “Sự tồn tại của thứ như dung dịch dinh dưỡng chỉ bào mòn nhiệt huyết sống sót của con người, trưởng quan Tu Ân, vì cư dân biên cảnh của cậu, làm ơn yêu đời lên một chút đi.”
+Cậu chẳng thèm thương lượng mà đẩy trả lại trước mặt Tu Ân: “Sự tồn tại của thứ như dung dịch dinh dưỡng chỉ bào mòn nhiệt huyết sống sót của con người, trưởng quan Tu Ân, vì cư dân biên cảnh của anh, làm ơn yêu đời lên một chút đi.”
 
 Tu Ân cao quý nhận lấy, cắn từng miếng nhỏ, ăn chậm chạp như đang chịu cực hình, vẻ kháng cự hiện rõ mồn một.
 
 Khiến Phương Bạch Tuần nhìn mà lại thấy cảm khái.
 
-Anh chỉ biết kiếp trước sau khi ở bên mình, Tu Ân mới ngày càng kén ăn, còn từng nghi ngờ liệu có phải do mình nuông chiều vô điều kiện mà làm hư hắn hay không.
+Cậu chỉ biết kiếp trước sau khi ở bên mình, Tu Ân mới ngày càng kén ăn, còn từng nghi ngờ liệu có phải do mình nuông chiều vô điều kiện mà làm hư hắn hay không.
 
 Nhưng nhìn tình hình hiện tại… liệu kiếp trước có phải hắn chỉ đơn thuần là tới mấy năm sau mới để lộ bản chất thật, còn bộ dạng bây giờ mới là hợp lý?
 
-Thấy Tu Ân xem chừng tạm hài lòng với lát bánh mì này, Phương Bạch Tuần mới hoạt bát hỏi: “Điều kiện để ra ngoài là gì thế, phiền cậu báo cho biết một tiếng, tôi đã đồng ý với cậu sẽ không qua lại với bất kỳ người ngoài nào.”
+Thấy Tu Ân xem chừng tạm hài lòng với lát bánh mì này, Phương Bạch Tuần mới hoạt bát hỏi: “Điều kiện để ra ngoài là gì thế, phiền anh báo cho biết một tiếng, tôi đã đồng ý với anh sẽ không qua lại với bất kỳ người ngoài nào.”
 
 “Biên cảnh rất nguy hiểm, chỉ có trải qua thử thách mới đủ tư cách tiến vào khu vực biên cảnh, nếu không vượt qua được thì tâm tư của cậu cũng uổng công.”
 
@@ -32,21 +32,21 @@ Lúc Tu Ân nói chuyện, ánh mắt vô tình hay cố ý liếc qua bữa sá
 
 Rõ ràng trong mắt hắn, đây chính là chút tâm cơ lấy lòng của Phương Bạch Tuần.
 
-“Tôi thấy mình đối xử tốt với bản thân một chút chẳng có gì sai.” Anh tỏ vẻ bất cần, cuộc sống sau khi có hy vọng coi như cũng tạm chấp nhận được, dẫu có sống qua ngày đoạn tháng thì cũng phải để bản thân sống cho thoải mái một chút.
+“Tôi thấy mình đối xử tốt với bản thân một chút chẳng có gì sai.” Cậu tỏ vẻ bất cần, cuộc sống sau khi có hy vọng coi như cũng tạm chấp nhận được, dẫu có sống qua ngày đoạn tháng thì cũng phải để bản thân sống cho thoải mái một chút.
 
 Ví dụ như chọn Tu Ân—người ưu tú nhất về mọi mặt—để chinh phục, ví dụ như cố gắng sắp xếp ổn thỏa cuộc sống của mình dưới tiền đề báo thù, ví dụ như lúc ngủ với hắn đúng là rất thích.
 
 Nghĩ hơi xa, nhờ vào sự chủ động của Tu Ân hôm qua, ký ức kiếp trước bắt đầu mất kiểm soát mà ùa ra.
 
-Anh kịp thời dừng suy nghĩ, hỏi tiếp: “Thử thách gì? Tôi có thể thoát khỏi tay trưởng quan Tu Ân hết lần này đến lần khác, vẫn chưa tính là đủ năng lực sao?”
+Cậu kịp thời dừng suy nghĩ, hỏi tiếp: “Thử thách gì? Tôi có thể thoát khỏi tay trưởng quan Tu Ân hết lần này đến lần khác, vẫn chưa tính là đủ năng lực sao?”
 
 “Dị thú sẽ không vì cậu giỏi khua môi múa mép mà tha cho cậu một mạng.”
 
 “Cho nên…”
 
-Phương Bạch Tuần nhìn phòng mô phỏng trước mặt, từ chối: “Đây chính là thử thách trong miệng trưởng quan sao? Thực ra nếu không muốn cho tôi ra ngoài cậu có thể từ chối thẳng, tôi quen cả.”
+Phương Bạch Tuần nhìn phòng mô phỏng trước mặt, từ chối: “Đây chính là thử thách trong miệng trưởng quan sao? Thực ra nếu không muốn cho tôi ra ngoài anh có thể từ chối thẳng, tôi quen cả.”
 
-Chứ không phải cố tình bày ra cái màn đi cho có lệ này để ép anh thua.
+Chứ không phải cố tình bày ra cái màn đi cho có lệ này để ép cậu thua.
 
 “Con dị thú hung hãn nhất có thể lấy một địch trăm, nên quy đổi ra một chút thì rất hợp lý.”
 
@@ -58,7 +58,7 @@ Thứ mà hai người đang nhắc tới lúc này chính là đối thủ đư
 
 Mà Phương Bạch Tuần nhìn “tiểu đội” phía đối diện mình, ánh mắt phức tạp quay sang nhìn Tu Ân.
 
-“Cho nên, đây chính là lý do cậu thiết kế cho tôi đối thủ năm trăm người?” Phương Bạch Tuần muốn giữ chút phong thái bản thân chẳng hề hấn gì, nhưng không chấp nhận sự chèn ép lộ liễu của Tu Ân: “Bảo bối, cậu thật sự nghĩ năm trăm người vũ trang tận răng này có thể đánh đồng với năm con dị thú sao?”
+“Cho nên, đây chính là lý do anh thiết kế cho tôi đối thủ năm trăm người?” Phương Bạch Tuần muốn giữ chút phong thái bản thân chẳng hề hấn gì, nhưng không chấp nhận sự chèn ép lộ liễu của Tu Ân: “Bảo bối, anh thật sự nghĩ năm trăm người vũ trang tận răng này có thể đánh đồng với năm con dị thú sao?”
 
 Thông thường trong một hang ổ dị thú, số lượng dị thú trưởng thành chỉ đếm trên đầu ngón tay.
 
@@ -70,9 +70,9 @@ Sau đó dưới ánh mắt nhướng mày nghi hoặc của Phương Bạch Tu�
 
 Khi Tu Ân vô lý đến cùng cực, Phương Bạch Tuần thậm chí mất luôn ý định tranh cãi.
 
-Thấy phòng mô phỏng đã bắt đầu tải dữ liệu, anh dứt khoát bước một chân ra khỏi khu vực tải: “Cậu vốn dĩ đâu có định để tôi thắng, thứ mô phỏng này chẳng có chút ý nghĩa nào——”
+Thấy phòng mô phỏng đã bắt đầu tải dữ liệu, cậu dứt khoát bước một chân ra khỏi khu vực tải: “Anh vốn dĩ đâu có định để tôi thắng, thứ mô phỏng này chẳng có chút ý nghĩa nào——”
 
-Lời chưa dứt, Tu Ân đã vung tay đẩy mạnh Phương Bạch Tuần vào khu vực tải, bóng dáng anh sắp sửa hòa vào thao trường mô phỏng.
+Lời chưa dứt, Tu Ân đã vung tay đẩy mạnh Phương Bạch Tuần vào khu vực tải, bóng dáng cậu sắp sửa hòa vào thao trường mô phỏng.
 
 “Cậu xin ra ngoài, tôi sắp xếp bài đánh giá tư cách cho cậu, thật sự rất hợp lý. Không thắng nổi thì chứng tỏ cậu chẳng có năng lực ứng phó với nguy hiểm bên ngoài.”
 
@@ -92,19 +92,19 @@ Hơn nữa trong chế độ màn chơi được thiết lập lần này, có b
 
 Điều đó có nghĩa là đám người này không thể nhận ra diện mạo thật của Tu Ân, chỉ có thể phân biệt được phe địch có hai dấu hiệu sinh mệnh, tưởng rằng đó là đồng đội duy nhất mà Phương Bạch Tuần mang vào.
 
-“Cậu hay lắm!” Tu Ân tức tối trừng mắt nhìn bàn tay vừa buông mình ra của anh.
+“Cậu hay lắm!” Tu Ân tức tối trừng mắt nhìn bàn tay vừa buông mình ra của cậu.
 
 “Tôi sẽ không ra tay giúp cậu, cậu kéo tôi vào chẳng có chút lợi ích nào đâu!”
 
-“Sai rồi, bảo bối, tôi biết cậu sẽ không giúp tôi mà.” Phương Bạch Tuần chẳng biết từ lúc nào đã tháo dấu hiệu thân phận trên người mình xuống, gắn thẳng lên người Tu Ân.
+“Sai rồi, bảo bối, tôi biết anh sẽ không giúp tôi mà.” Phương Bạch Tuần chẳng biết từ lúc nào đã tháo dấu hiệu thân phận trên người mình xuống, gắn thẳng lên người Tu Ân.
 
-Anh lùi bước về sau, lễ phép cáo biệt Tu Ân: “Cho nên đành phiền trưởng quan tạm thời trốn giúp tôi vậy, coi chừng sau khi bị tóm thì bản hồ sơ bất bại toàn thắng của Kiểm sát trưởng biên cảnh như cậu bị phá vỡ đấy.”
+Cậu lùi bước về sau, lễ phép cáo biệt Tu Ân: “Cho nên đành phiền trưởng quan tạm thời trốn giúp tôi vậy, coi chừng sau khi bị tóm thì bản hồ sơ bất bại toàn thắng của Kiểm sát trưởng biên cảnh như anh bị phá vỡ đấy.”
 
 Thao trường huấn luyện ảo tạm thời chưa nhận diện được sợi xích cấp bậc cao đến mức này trên người hai người.
 
 Thế nên Phương Bạch Tuần hiếm hoi được tự do, nghênh ngang bỏ đi.
 
-Anh xoay người nhảy sâu vào biển cát mênh mông, dứt khoát lạnh lùng, bỏ mặc Tu Ân ở lại tại chỗ với hai dấu hiệu thân phận chẳng thể vứt bỏ trên người, còn cách đó không xa là tiểu đội năm trăm người đang kéo tới truy sát.
+Cậu xoay người nhảy sâu vào biển cát mênh mông, dứt khoát lạnh lùng, bỏ mặc Tu Ân ở lại tại chỗ với hai dấu hiệu thân phận chẳng thể vứt bỏ trên người, còn cách đó không xa là tiểu đội năm trăm người đang kéo tới truy sát.
 
 Hắn tức đến mức muốn tự sát.
 
@@ -180,11 +180,11 @@ Còn chưa ra khỏi phạm vi nguy hiểm của rừng đá, phía sau có mộ
 
 Chưa chết… nhiệt độ cơ thể lạnh lẽo của Tu Ân ấm dần lên.
 
-Đáng lẽ hắn nên để Phương Bạch Tuần “chết” trong buổi huấn luyện mô phỏng, như vậy mới dễ dập tắt ý định ra ngoài của Phương Bạch Tuần; nhưng khi tận mắt nhìn thấy anh suýt chết dưới tay dị thú, hắn vẫn không tài nào chấp nhận nổi.
+Đáng lẽ hắn nên để Phương Bạch Tuần “chết” trong buổi huấn luyện mô phỏng, như vậy mới dễ dập tắt ý định ra ngoài của Phương Bạch Tuần; nhưng khi tận mắt nhìn thấy cậu suýt chết dưới tay dị thú, hắn vẫn không tài nào chấp nhận nổi.
 
-Đến mức lúc này ngây ngẩn mặc kệ Phương Bạch Tuần kéo mình chạy thoát khỏi phạm vi công kích của dị thú, nghe thấy tiếng anh quở trách: “Tình huống nguy hiểm thế này cậu không mau chạy đi, quay đầu lao về phía dị thú định tìm chết à? Thành tích toàn thắng của cậu không cần nữa sao?”
+Đến mức lúc này ngây ngẩn mặc kệ Phương Bạch Tuần kéo mình chạy thoát khỏi phạm vi công kích của dị thú, nghe thấy tiếng cậu quở trách: “Tình huống nguy hiểm thế này anh không mau chạy đi, quay đầu lao về phía dị thú định tìm chết à? Thành tích toàn thắng của anh không cần nữa sao?”
 
-“Tôi còn chưa tính sổ với cậu đâu.” Tu Ân sau khi bị anh mắng liền hỏi lại với giọng điệu khó chịu chẳng kém: “Cậu tới hang ổ dị thú à? Mấy con dị thú khác đâu? Cậu có biết chuyện này nguy hiểm đến mức nào không, thế mà dám một mình xông vào hang ổ, còn giao đấu với dị thú nữa!”
+“Tôi còn chưa tính sổ với cậu đâu.” Tu Ân sau khi bị cậu mắng liền hỏi lại với giọng điệu khó chịu chẳng kém: “Cậu tới hang ổ dị thú à? Mấy con dị thú khác đâu? Cậu có biết chuyện này nguy hiểm đến mức nào không, thế mà dám một mình xông vào hang ổ, còn giao đấu với dị thú nữa!”
 
 “Thử thách của cậu không đạt rồi, không đặt an nguy tính mạng của bản thân lên hàng đầu, tôi sẽ không dẫn loại người như vậy tới biên cảnh tìm chết.”
 
@@ -216,19 +216,19 @@ Tu Ân nghe mà đau cả đầu, dây thần kinh bực bội đến mức hậ
 
 “Được thôi,” Phương Bạch Tuần bước ra, thế mà lại hỏi thẳng tên tiểu đội trưởng của đám người đối diện, “đấu thực tế đi, lần này tiết kiệm thời gian, đừng làm ảnh hưởng tới việc ngày mai tôi cùng trưởng quan đi biên cảnh.”
 
-Đám người kia càng bị sự tự tin của anh chọc cho nhức mắt, không một ai từ chối: “Đấu cái gì!”
+Đám người kia càng bị sự tự tin của cậu chọc cho nhức mắt, không một ai từ chối: “Đấu cái gì!”
 
 “Thao trường thực chiến là được, trưởng quan Tu Ân có ý kiến gì không?”
 
 “Cậu lại định giở trò gì?” Tu Ân hễ thấy bộ dạng chủ động của Phương Bạch Tuần là trực giác mách bảo chẳng có chuyện gì tốt lành.
 
-“Tặng cậu một bất ngờ.”
+“Tặng anh một bất ngờ.”
 
 Phương Bạch Tuần như thể rất quen đường thuộc lối, dù sao môi trường ở mỗi quân khu cơ bản đều na ná nhau; các thành viên tiểu đội vừa giao đấu lúc nãy đang ở trong đại sảnh lớn cách đó không xa, bước ra khỏi tòa nhà thậm chí có thể nghe thấy tiếng ồn ào bên ngoài.
 
 Trên đường đi ngang qua một khu vực khép kín rộng lớn, bây giờ trời đã tối nên nhìn không rõ lắm, nhưng dựa vào kết cấu quen thuộc có thể phân biệt được đây là khu cải tạo của quân khu này, bên trong giam giữ tù nhân.
 
-Anh chợt nghĩ, nếu mình không chọc giận Tu Ân, có phải cũng phải bị nhốt ở đây không?
+Cậu chợt nghĩ, nếu mình không chọc giận Tu Ân, có phải cũng phải bị nhốt ở đây không?
 
 “Tiếc thật.”
 
@@ -238,7 +238,7 @@ Anh chợt nghĩ, nếu mình không chọc giận Tu Ân, có phải cũng ph�
 
 Hai người kẻ tung người hứng nói chuyện vu vơ; tới gần hơn, Phương Bạch Tuần bỗng cảm thấy trên người truyền tới một luồng khí lạnh.
 
-Lần theo nguồn gốc ánh nhìn quay sang, anh lại nhìn thấy một bóng dáng quen thuộc, mặc bộ đồng phục màu xám trắng thống nhất, tóc đã bị cạo ngắn lộ ra hai vết sẹo nông hình trăng lưỡi liềm trên da đầu; một Alpha cao lớn hung thần ác sát đang đứng sau hàng rào nhìn anh chằm chằm như hổ rình mồi.
+Lần theo nguồn gốc ánh nhìn quay sang, cậu lại nhìn thấy một bóng dáng quen thuộc, mặc bộ đồng phục màu xám trắng thống nhất, tóc đã bị cạo ngắn lộ ra hai vết sẹo nông hình trăng lưỡi liềm trên da đầu; một Alpha cao lớn hung thần ác sát đang đứng sau hàng rào nhìn cậu chằm chằm như hổ rình mồi.
 
 Chăm chú đến mức quên cả đường trước mặt, suýt chút nữa đâm sầm vào giáo quan; sau khi bị quát mắng nghiêm khắc thì lộ ra vẻ bất phục trong tích tắc, thu lại ánh mắt âm trầm.
 
@@ -248,7 +248,7 @@ Nhưng tia thù hận và cảnh cáo trong cái liếc cuối cùng kia vẫn k
 
 Tu Ân cũng nhìn thấy sự thù hận của kẻ kia dành cho Phương Bạch Tuần, giọng điệu nhàn nhạt: “Ngoan hơn cậu nhiều.”
 
-“Thói quen nhân cơ hội hạ thấp tôi của cậu thật sự chẳng tốt chút nào, như vậy cũng khiến công tác giáo hóa của trưởng quan trông thật thất bại đấy.”
+“Thói quen nhân cơ hội hạ thấp tôi của anh thật sự chẳng tốt chút nào, như vậy cũng khiến công tác giáo hóa của trưởng quan trông thật thất bại đấy.”
 
 “Tôi không có hứng thú giáo hóa cậu,” Tu Ân ghi nhớ mã số của kẻ kia, xong xuôi mới tiếp tục châm chọc qua lại với Phương Bạch Tuần, “cậu hết thuốc chữa rồi, chỉ thích hợp phục dịch chung thân.”
 
@@ -260,9 +260,9 @@ Vẫn là một đấu năm trăm, ai tới đích trước người đó thắn
 
 Một bài kiểm tra rất khắt khe, nhưng Tu Ân liếc mắt một cái là mất hứng thú, thừa sức đoán trước kết quả.
 
-Phương Bạch Tuần giảo hoạt lại ra tay tàn nhẫn không có giới hạn, thân thủ lại được tôi luyện từ những ngày lang thang sinh tồn trước kia, thử thách cỡ này đối với anh chẳng có chút ý nghĩa nào.
+Phương Bạch Tuần giảo hoạt lại ra tay tàn nhẫn không có giới hạn, thân thủ lại được tôi luyện từ những ngày lang thang sinh tồn trước kia, thử thách cỡ này đối với cậu chẳng có chút ý nghĩa nào.
 
-Tu Ân chỉ tò mò vì sao anh đột nhiên đề xuất thử thách thực tế.
+Tu Ân chỉ tò mò vì sao cậu đột nhiên đề xuất thử thách thực tế.
 
 Ở chỗ Tu Ân, hoài nghi một cách hợp lý mọi hành động của Phương Bạch Tuần đều có mưu đồ riêng là chuyện đương nhiên.
 
@@ -270,7 +270,7 @@ Trong mười cây số bao hàm đủ loại địa hình; lúc băng qua vùng
 
 Lần này có thêm một mục tiêu có thể dùng nó nhắm vào Phương Bạch Tuần.
 
-Nhưng đám người thử vài lần liền phát hiện vốn dĩ đã không đuổi kịp, tốn thời gian giương cung ngắm bắn lại càng không đuổi kịp nữa, bèn đồng loạt từ bỏ ý định đánh lén, bị Phương Bạch Tuần và tên tiểu đội trưởng duy nhất bám sát được anh bỏ xa tít phía sau.
+Nhưng đám người thử vài lần liền phát hiện vốn dĩ đã không đuổi kịp, tốn thời gian giương cung ngắm bắn lại càng không đuổi kịp nữa, bèn đồng loạt từ bỏ ý định đánh lén, bị Phương Bạch Tuần và tên tiểu đội trưởng duy nhất bám sát được cậu bỏ xa tít phía sau.
 
 “Phía trước là đích rồi, cứ chờ đấy xem, lần trước để cậu thắng chỉ là ăn may!” Tên tiểu đội trưởng thở hổn hển tăng tốc.
 
@@ -280,7 +280,7 @@ Tinh Châu khựng lại, sắc mặt lập tức trở nên tức tối, tiếp
 
 Nhưng hoàn toàn không chú ý tới mũi tên sắc bén đang lao tới từ phía sau.
 
-Mũi tên kia nhằm thẳng vào Phương Bạch Tuần, nhưng anh cố ý tụt lại, thân hình lách nhẹ liền đẩy thẳng Tinh Châu phơi bày trước mũi tên, cậu ta đã không kịp né tránh.
+Mũi tên kia nhằm thẳng vào Phương Bạch Tuần, nhưng cậu cố ý tụt lại, thân hình lách nhẹ liền đẩy thẳng Tinh Châu phơi bày trước mũi tên, cậu ta đã không kịp né tránh.
 
 Đợi đến khi mũi tên sắp sượt tới bên người, Tinh Châu mới kịp phản ứng, vội vàng nghiêng người né tránh, nhưng dưới chân hụt bước, ngã nhào thẳng xuống dốc đứng.
 

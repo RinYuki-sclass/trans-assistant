@@ -8,13 +8,13 @@ Cả hai đều thấy khó tin…… “Mấy lần trước đều có biến 
 
 -
 
-“Tôi sẽ không dùng phần đền bù làm điều kiện uy hiếp, ép cậu đồng ý chuyện cậu không thích.”
+“Tôi sẽ không dùng phần đền bù làm điều kiện uy hiếp, ép anh đồng ý chuyện anh không thích.”
 
 Phương Bạch Tuần nâng niu gương mặt Tu Ân, nói rõ ràng rành mạch từng chuyện một: “Chúng ta đều biết, đền bù là lời hứa tích cực được đưa ra trong tình huống cả hai đều cảm thấy vui vẻ, đây không phải một bản khế ước, đây là tình cảm của chúng ta.”
 
-Anh chủ động nắm lấy bàn chân Tu Ân vốn rụt cứng lại từ lúc nghe thấy anh muốn rời đi.
+Cậu chủ động nắm lấy bàn chân Tu Ân vốn rụt cứng lại từ lúc nghe thấy cậu muốn rời đi.
 
-Anh nắm ngay cổ chân, nhấc nhẹ lên đặt lên người mình mặc cho Tu Ân sưởi ấm, thực ra chủ yếu là dán sát cọ qua cọ lại, Tu Ân đang âm thầm bày tỏ sự yêu thích không nỡ rời tay của mình.
+Cậu nắm ngay cổ chân, nhấc nhẹ lên đặt lên người mình mặc cho Tu Ân sưởi ấm, thực ra chủ yếu là dán sát cọ qua cọ lại, Tu Ân đang âm thầm bày tỏ sự yêu thích không nỡ rời tay của mình.
 
 Phương Bạch Tuần nói tiếp: “Nếu không thích, tôi có thể không đi.”
 
@@ -52,11 +52,11 @@ Hắn đã quen với việc Phương Bạch Tuần muốn rời đi, điều hi
 
 Tu Ân suy tư hồi lâu, chợt nằm úp sấp lên ngực Phương Bạch Tuần, cảm nhận hơi ấm, lắng nghe nhịp tim và mạch máu đập, rồi lại nâng mặt Phương Bạch Tuần nhíu mày quan sát kỹ lưỡng.
 
-Hắn không nói lời nào, dáng vẻ lặng lẽ trầm tư khiến Phương Bạch Tuần thấy thú vị, thế nên anh chẳng làm phiền, nhướng mày im lặng đặt câu hỏi.
+Hắn không nói lời nào, dáng vẻ lặng lẽ trầm tư khiến Phương Bạch Tuần thấy thú vị, thế nên cậu chẳng làm phiền, nhướng mày im lặng đặt câu hỏi.
 
 Hồi lâu sau, Phương Bạch Tuần liếc xuống đôi chân bị đè chặt hoàn toàn của mình, hai chân tê rần.
 
-Tu Ân đột ngột buông anh ra, toàn thân bỗng chốc thả lỏng.
+Tu Ân đột ngột buông cậu ra, toàn thân bỗng chốc thả lỏng.
 
 Hắn xoay người lại, để lại cho Phương Bạch Tuần một bóng lưng: “Cho cậu ba ngày thời gian, sau ba ngày cậu sẽ tự mình quay về, đúng không?”
 
@@ -64,15 +64,15 @@ Trong tay Phương Bạch Tuần hẫng một khoảng trống, bàn tay rơi xu
 
 Ba ngày… cũng xấp xỉ đủ, chỉ là việc Tu Ân đồng ý dễ dàng đến thế lại khiến Phương Bạch Tuần chẳng nắm chắc được phần thắng.
 
-Nhưng anh rất nhanh thở phào nhẹ nhõm.
+Nhưng cậu rất nhanh thở phào nhẹ nhõm.
 
 Xem ra khoảng thời gian này đã có hiệu quả, tâm trạng Tu Ân ổn định ngoài sức tưởng tượng.
 
 Ổn định đến mức còn lặng lẽ xem phim cùng Phương Bạch Tuần hai phút, lúc đứng dậy rời đi giọng điệu vẫn bình thường: “Tôi ra ngoài một lát, về ngay.”
 
-Trước khi đi hắn đứng trước mặt Phương Bạch Tuần, từ trên cao nhìn anh một cái, trên gương mặt lạnh nhạt không hề có một tia u ám nào, trông có vẻ tiếp thu rất tốt.
+Trước khi đi hắn đứng trước mặt Phương Bạch Tuần, từ trên cao nhìn cậu một cái, trên gương mặt lạnh nhạt không hề có một tia u ám nào, trông có vẻ tiếp thu rất tốt.
 
-Phương Bạch Tuần mỉm cười nói: “Về sớm chút nhé, đừng làm việc muộn quá, tôi đợi cậu về ngủ chung.”
+Phương Bạch Tuần mỉm cười nói: “Về sớm chút nhé, đừng làm việc muộn quá, tôi đợi anh về ngủ chung.”
 
 “Được.”
 
@@ -80,7 +80,7 @@ Phòng ngủ mới mà ban đầu Phương Bạch Tuần yêu cầu nay lại tr
 
 Thuận lợi đến mức khó tin, Phương Bạch Tuần thở phào một hơi, sắp xếp trước dòng suy nghĩ.
 
-Cách Lâm Lạc Trạch đang đợi bên ngoài, mục đích lần này chỉ là tìm ra thợ săn tiền thưởng năm xưa, điều tra xem cha anh đã thuê thợ săn tiền thưởng để lấy thứ gì, tại sao lại bị hoàng thất nhắm tới, dẫn đến cả hành tinh bị hủy diệt.
+Cách Lâm Lạc Trạch đang đợi bên ngoài, mục đích lần này chỉ là tìm ra thợ săn tiền thưởng năm xưa, điều tra xem cha cậu đã thuê thợ săn tiền thưởng để lấy thứ gì, tại sao lại bị hoàng thất nhắm tới, dẫn đến cả hành tinh bị hủy diệt.
 
 Tu Ân tự nhốt mình trong căn phòng tối kín bưng không lọt gió.
 
@@ -92,19 +92,19 @@ Một tay hắn đặt lên màn hình, nhắm mắt phác họa lại xúc cả
 
 Hắn hạ giọng tuyệt vọng nói: “Cậu chẳng chịu nghe lời, nhưng tôi hết cách với cậu mất.”
 
-Hạn chế tự do, trói buộc bằng bạo lực, thử dùng chính sách vỗ về, thậm chí khống chế tinh thần… vẫn không thể khiến trong lòng trong mắt anh chỉ có một mình hắn, tiêu hao sạch kiên nhẫn và dũng khí của Tu Ân, hắn không biết còn có thể dùng cách nào tiếp tục nữa.
+Hạn chế tự do, trói buộc bằng bạo lực, thử dùng chính sách vỗ về, thậm chí khống chế tinh thần… vẫn không thể khiến trong lòng trong mắt cậu chỉ có một mình hắn, tiêu hao sạch kiên nhẫn và dũng khí của Tu Ân, hắn không biết còn có thể dùng cách nào tiếp tục nữa.
 
 Tinh thần lực lại đang lan tràn.
 
 Nguồn sức mạnh yên ắng bấy lâu nay rục rịch trong cơ thể, hắn dường như nghe thấy một giọng nói đang gào thét trong đầu mình, mắng nhiếc sự bất lực đến nực cười của hắn.
 
-……Thứ cưỡng ép giữ lại vĩnh viễn không thể thực sự có được, anh ấy là kẻ vô chủ, còn ngươi chỉ là con chó bị vứt bỏ đưa vòng cổ ra cũng chẳng ai thèm nhận.
+……Thứ cưỡng ép giữ lại vĩnh viễn không thể thực sự có được, cậu ấy là kẻ vô chủ, còn ngươi chỉ là con chó bị vứt bỏ đưa vòng cổ ra cũng chẳng ai thèm nhận.
 
-……Dù có tạo ra bao nhiêu điều kiện, cũng giống như một kẻ gian lận vẽ mèo ra hổ, ngươi không thể khống chế anh ấy, anh ấy cũng sẽ khinh miệt hành vi đáng thương của ngươi, y hệt một ảo tưởng trộm cắp được.
+……Dù có tạo ra bao nhiêu điều kiện, cũng giống như một kẻ gian lận vẽ mèo ra hổ, ngươi không thể khống chế cậu ấy, cậu ấy cũng sẽ khinh miệt hành vi đáng thương của ngươi, y hệt một ảo tưởng trộm cắp được.
 
 “Câm miệng!”
 
-……Đừng tự lừa dối bản thân nữa, mọi bất an của ngươi chỉ có một nguyên nhân duy nhất, đó là sau khi nhìn thấy kết cục ngươi vẫn không cam lòng, làm lại một lần, đổi cách khác, anh ấy vẫn chẳng hề để tâm tới ngươi!
+……Đừng tự lừa dối bản thân nữa, mọi bất an của ngươi chỉ có một nguyên nhân duy nhất, đó là sau khi nhìn thấy kết cục ngươi vẫn không cam lòng, làm lại một lần, đổi cách khác, cậu ấy vẫn chẳng hề để tâm tới ngươi!
 
 “Tao bảo mày câm miệng!”
 
@@ -128,9 +128,9 @@ Hắn lại nôn nóng đi tìm thuốc ức chế, nửa bên người bỗng c
 
 ……
 
-Lúc Phương Bạch Tuần mơ mơ màng màng, Tu Ân đã đứng cách anh không xa chẳng biết bao lâu.
+Lúc Phương Bạch Tuần mơ mơ màng màng, Tu Ân đã đứng cách cậu không xa chẳng biết bao lâu.
 
-Anh hé mắt nhìn thấy một bóng mờ, lặng lẽ bò dậy, trên thảm chất mấy con thú nhồi bông xiêu vẹo, hai người chủ ôm nhau ngủ say.
+Cậu hé mắt nhìn thấy một bóng mờ, lặng lẽ bò dậy, trên thảm chất mấy con thú nhồi bông xiêu vẹo, hai người chủ ôm nhau ngủ say.
 
 Ngày hôm sau, cánh cửa lớn mở toang.
 
@@ -138,11 +138,11 @@ Phương Bạch Tuần theo lệ ngủ đến khi tự tỉnh, ngơ ngác địn
 
 Bên ngoài không có vệ binh.
 
-Anh thử đẩy cửa, một bàn tay liền thuận lợi cùng cánh cửa chạm vào ánh trời mây trôi, phồn hoa bụi trần.
+Cậu thử đẩy cửa, một bàn tay liền thuận lợi cùng cánh cửa chạm vào ánh trời mây trôi, phồn hoa bụi trần.
 
 Từ đầu chí cuối, giọng nói của Tu Ân không hề xuất hiện nữa.
 
-Anh thần sắc lạnh nhạt thay quần áo, đeo khẩu trang che khuất gương mặt; trước khi rời khỏi phòng ngủ thêm lần nữa, khóe mắt anh vô tình liếc thấy một đôi găng tay.
+Cậu thần sắc lạnh nhạt thay quần áo, đeo khẩu trang che khuất gương mặt; trước khi rời khỏi phòng ngủ thêm lần nữa, khóe mắt cậu vô tình liếc thấy một đôi găng tay.
 
 Tu Ân có rất nhiều.
 
@@ -154,7 +154,7 @@ Hậu quả của việc vứt lung tung là vạt áo lướt ngang qua, cuốn
 
 Kết nối thẳng tới trung tâm quyền lực của Tu Ân, cung cấp đầy đủ mọi nhu cầu và bảo đảm cho chuyến đi của Phương Bạch Tuần.
 
-Đôi găng tay đen tôn lên bàn tay vừa bí ẩn vừa thâm sâu, anh trang bị từng món đồ đầy đủ lên người, cuối cùng khi ánh mắt dừng trên nút gọi khẩn cấp thì khựng lại giây lát.
+Đôi găng tay đen tôn lên bàn tay vừa bí ẩn vừa thâm sâu, cậu trang bị từng món đồ đầy đủ lên người, cuối cùng khi ánh mắt dừng trên nút gọi khẩn cấp thì khựng lại giây lát.
 
 Mặt bàn trống trơn.
 
@@ -202,9 +202,9 @@ Phương Bạch Tuần bực dọc búng nhẹ găng tay, lười biếng cúi �
 
 Cánh cửa lớn đóng sầm lại, lúc khép vào lại cuốn theo một trận gió lạnh kèm tuyết vụn li ti, vạt áo và mũ trùm rung lên bần bật, chiếc mũ trùm rộng thùng thình cứ thế bất ngờ bị gió thổi tuột xuống.
 
-Môi trường bên này khắc nghiệt hơn nhiều so với ghi chép anh tiện tay tra cứu.
+Môi trường bên này khắc nghiệt hơn nhiều so với ghi chép cậu tiện tay tra cứu.
 
-Anh chật vật đáp xuống bãi hạ cánh, động cơ dường như đã tắt ngấm, việc sửa chữa bảo dưỡng đã lãng phí không ít thời gian, vô hình trung tăng thêm chút áp lực cho kỳ hạn ba ngày sắp tới của anh.
+Cậu chật vật đáp xuống bãi hạ cánh, động cơ dường như đã tắt ngấm, việc sửa chữa bảo dưỡng đã lãng phí không ít thời gian, vô hình trung tăng thêm chút áp lực cho kỳ hạn ba ngày sắp tới của cậu.
 
 Nỗi bực dọc càng thêm nồng đậm, toàn thân tỏa ra hơi thở thiếu kiên nhẫn; lúc giày bốt cổ ngắn giẫm qua đoạn nền ẩm ướt trước cửa tiệm, tiếng bước chân lại biến thành tiếng cộp cộp trầm đục rõ ràng.
 
@@ -216,4 +216,4 @@ Quán rượu lan tỏa sự yên tĩnh lạc quẻ.
 
 Phương Bạch Tuần nhíu mày, dường như không hề nhận ra bầu không khí đột ngột căng thẳng trong quán rượu.
 
-Lần này anh trực tiếp bấm mở quang não của mình, phía trên hiện ra một tên tội phạm truy nã có hồ sơ lưu án; anh nhướng mí mắt, cách lớp kính bảo hộ lạnh nhạt liếc người ngồi bàn kia một cái: “Tội phạm truy nã cấp B, tiền thưởng——.”
+Lần này cậu trực tiếp bấm mở quang não của mình, phía trên hiện ra một tên tội phạm truy nã có hồ sơ lưu án; cậu nhướng mí mắt, cách lớp kính bảo hộ lạnh nhạt liếc người ngồi bàn kia một cái: “Tội phạm truy nã cấp B, tiền thưởng——.”

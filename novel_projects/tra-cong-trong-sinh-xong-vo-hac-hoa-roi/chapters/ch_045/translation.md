@@ -8,31 +8,31 @@ Phương Bạch Tuần mặc cho hắn nắm chặt lấy tay mình.
 
 Đi ngang qua một bục thuyết minh khác, Phương Bạch Tuần dừng bước giây lát, nhìn thêm hai lần. Đây là một máy mô phỏng tiến hóa hành tinh, hiện đang ở trạng thái sơ khai, bầu trời đang tăng tốc hàng vạn năm để mô phỏng quá trình hình thành tầng khí quyển.
 
-Anh vô cùng kiên nhẫn chờ đợi các tầng mây dàn trải, mặt đất từ băng giá biến thành đủ loại địa hình, dòng nước và sự sống cùng xuất hiện, sự vận hành của hành tinh dần đi vào trật tự.
+Cậu vô cùng kiên nhẫn chờ đợi các tầng mây dàn trải, mặt đất từ băng giá biến thành đủ loại địa hình, dòng nước và sự sống cùng xuất hiện, sự vận hành của hành tinh dần đi vào trật tự.
 
 Nhưng Phương Bạch Tuần dường như vẫn chưa thấy được khung cảnh vừa ý, mí mắt khép hờ, vẻ mặt vô cảm, xa cách tiếp tục chờ đợi.
 
-Lại hàng trăm triệu năm trôi qua, tròng mắt anh khẽ động, Tu Ân thuận thế nhìn theo, đồng tử lập tức tối sầm lại.
+Lại hàng trăm triệu năm trôi qua, tròng mắt cậu khẽ động, Tu Ân thuận thế nhìn theo, đồng tử lập tức tối sầm lại.
 
 Khí hậu rối loạn, môi trường chuyển biến xấu, hành tinh mô phỏng sắp sửa hủy diệt.
 
-Trong đồng tử đen phản chiếu luồng sáng của khí hậu khắc nghiệt, ánh mắt liên tục lưu chuyển, biến ảo, cả một vũ trụ lụi tàn trong đáy mắt anh.
+Trong đồng tử đen phản chiếu luồng sáng của khí hậu khắc nghiệt, ánh mắt liên tục lưu chuyển, biến ảo, cả một vũ trụ lụi tàn trong đáy mắt cậu.
 
 Tu Ân kéo Phương Bạch Tuần ra ngoài ngay lúc hành tinh bắt đầu vỡ vụn.
 
-Đồng tử đen khôi phục vẻ lạnh nhạt, những luồng sáng đẹp đẽ mà nguy hiểm kia rời khỏi đôi mắt anh.
+Đồng tử đen khôi phục vẻ lạnh nhạt, những luồng sáng đẹp đẽ mà nguy hiểm kia rời khỏi đôi mắt cậu.
 
-Tu Ân chạm phải ánh nhìn nghi hoặc của anh, làm như không có chuyện gì mà cười nhẹ: “Sảnh triển lãm tiếp theo tổng hợp biến thiên của dị thú, hẳn là có ích cho việc cậu nghiên cứu đống sổ tay kia, chúng ta sang xin một bản.”
+Tu Ân chạm phải ánh nhìn nghi hoặc của cậu, làm như không có chuyện gì mà cười nhẹ: “Sảnh triển lãm tiếp theo tổng hợp biến thiên của dị thú, hẳn là có ích cho việc cậu nghiên cứu đống sổ tay kia, chúng ta sang xin một bản.”
 
 “Được.”
 
 Hành tinh vỡ vụn bị hai người gạt ra sau đầu.
 
-Tu Ân nắm tay Phương Bạch Tuần, thỉnh thoảng bắt chuyện để chuyển hướng sự chú ý của anh.
+Tu Ân nắm tay Phương Bạch Tuần, thỉnh thoảng bắt chuyện để chuyển hướng sự chú ý của cậu.
 
 Tuy không chắc Phương Bạch Tuần đang nghĩ gì.
 
-Nhưng quê hương của anh đã diệt vong, hồ sơ hủy diệt của Ai Tư Lam Nhân được lưu trữ ngay trong kho tài liệu mật, bên trong có trọn vẹn hình ảnh lúc hành tinh tan vỡ.
+Nhưng quê hương của cậu đã diệt vong, hồ sơ hủy diệt của Ai Tư Lam Nhân được lưu trữ ngay trong kho tài liệu mật, bên trong có trọn vẹn hình ảnh lúc hành tinh tan vỡ.
 
 So với vẻ tráng lệ khi hành tinh này tự nhiên lụi tàn trước mắt, một hành tinh vì “phán đoán chiến lược sai lầm” mà bị xé toạc ngang trời, rồi hóa thành biển lửa trong chớp mắt hiển nhiên khắc sâu vào tâm trí hơn nhiều.
 
@@ -40,9 +40,9 @@ Hồ Huỳnh được hội tụ từ tinh thần lực của cả một hành t
 
 Hương thơm khắc vào tận xương tủy khiến rất nhiều binh sĩ từng tận mắt chứng kiến cảnh tượng này, từng trực tiếp tiếp xúc với cái chết của Hồ Huỳnh sau đó đều mắc chứng PTSD nghiêm trọng, hễ ngửi thấy tin tức tố là lập tức nhớ tới cái chết của cả một hành tinh ấy.
 
-Hắn không biết Phương Bạch Tuần đã tận mắt chứng kiến hay sau này có xem qua tư liệu chưa, nhưng lòng riêng sẽ cố hết sức tránh cho anh liên tưởng tới những chuyện này.
+Hắn không biết Phương Bạch Tuần đã tận mắt chứng kiến hay sau này có xem qua tư liệu chưa, nhưng lòng riêng sẽ cố hết sức tránh cho cậu liên tưởng tới những chuyện này.
 
-Sảnh triển lãm tiếp theo là tiến hóa sinh vật, dị thú chỉ chiếm một phần rất nhỏ, Tu Ân dẫn anh qua đây cũng chỉ nhằm chuyển hướng chú ý.
+Sảnh triển lãm tiếp theo là tiến hóa sinh vật, dị thú chỉ chiếm một phần rất nhỏ, Tu Ân dẫn cậu qua đây cũng chỉ nhằm chuyển hướng chú ý.
 
 Hắn dặn phó quan một câu bảo anh ta đi lấy tài liệu, tự mình dẫn Phương Bạch Tuần tiếp tục tránh né lác đác vài người mà dạo bước.
 
@@ -72,7 +72,7 @@ Hắn rảnh rỗi đến mức nào mới dẫn Phương Bạch Tuần ra ngoà
 
 Bỗng dưng bị kéo đi, Phương Bạch Tuần ngơ ngác chẳng hiểu mô tê gì.
 
-Anh dùng sức rất nhẹ kéo Tu Ân lại một nhịp, Tu Ân im lặng bước chậm lại, cố tỏ ra tự nhiên: “Mệt rồi à? Đi ăn chút gì nhé.”
+Cậu dùng sức rất nhẹ kéo Tu Ân lại một nhịp, Tu Ân im lặng bước chậm lại, cố tỏ ra tự nhiên: “Mệt rồi à? Đi ăn chút gì nhé.”
 
 Phương Bạch Tuần cụp mắt, gật đầu: “Ừm.”
 
@@ -104,7 +104,7 @@ Lời chen ngang bất ngờ cắt đứt câu nói của Tu Ân.
 
 Gương mặt Phương Bạch Tuần bị che chắn kín mít, chiếc áo măng tô dài màu đen trông lạnh lẽo xa cách, cự tuyệt người ngoài ngàn dặm. Nhưng giọng điệu ôn hòa toát ra lại khiến người ta theo bản năng thấy thân thiết.
 
-Giọng anh thanh tao dịu dàng, trấn an vị quán trưởng đang hoảng loạn bất an ngỡ mình sắp gặp đại họa: “Ý trưởng quan là thí nghiệm mô phỏng sinh động, cảm giác nhập vai rất mạnh, môi trường ổn, thuyết minh cũng rõ ràng mạch lạc, nhìn ra được ông đang dốc lòng điều hành sự nghiệp công ích này, trưởng quan thay mặt Đế quốc gửi lời cảm ơn tới ông.”
+Giọng cậu thanh tao dịu dàng, trấn an vị quán trưởng đang hoảng loạn bất an ngỡ mình sắp gặp đại họa: “Ý trưởng quan là thí nghiệm mô phỏng sinh động, cảm giác nhập vai rất mạnh, môi trường ổn, thuyết minh cũng rõ ràng mạch lạc, nhìn ra được ông đang dốc lòng điều hành sự nghiệp công ích này, trưởng quan thay mặt Đế quốc gửi lời cảm ơn tới ông.”
 
 Nói xong liền siết chặt tay Tu Ân, lại khẽ giật nhẹ một cái, ám chỉ mặt hắn đừng có hầm hầm như thế.
 
@@ -122,15 +122,15 @@ Bên này, Tu Ân liếc Phương Bạch Tuần một cái đầy thâm ý: “N
 
 Phương Bạch Tuần bất đắc dĩ kéo khăn quàng, cổ áo và khẩu trang xuống, chật vật để lộ gương mặt ra.
 
-Anh cúi người đặt một nụ hôn trấn an lên cằm hắn.
+Cậu cúi người đặt một nụ hôn trấn an lên cằm hắn.
 
-“Tôi biết tôi đại diện cho thể diện của trưởng quan, vậy nên phiền trưởng quan thông cảm, tôi không nhịn được muốn để nhiều người thích cậu hơn.”
+“Tôi biết tôi đại diện cho thể diện của trưởng quan, vậy nên phiền trưởng quan thông cảm, tôi không nhịn được muốn để nhiều người thích anh hơn.”
 
 Giọng nói trong trẻo vang lên bên tai như ngọc rơi, vành tai tê dại, đầu ngón tay Tu Ân khẽ động, nắm chặt lấy vạt áo Phương Bạch Tuần.
 
 Hắn ngước mí mắt lạnh lùng hỏi: “Thế này tính là gì, thù lao cậu trả cho tôi à?”
 
-“Là vì tôi thấy dáng vẻ cậu không muốn để tôi buồn rất đáng yêu.” Phương Bạch Tuần nâng chiếc cằm đang căng cứng của Tu Ân lên, giữa sắc mặt bỗng chốc cứng đờ của hắn, lần này hôn lên khóe môi: “Nên muốn hôn cậu.”
+“Là vì tôi thấy dáng vẻ anh không muốn để tôi buồn rất đáng yêu.” Phương Bạch Tuần nâng chiếc cằm đang căng cứng của Tu Ân lên, giữa sắc mặt bỗng chốc cứng đờ của hắn, lần này hôn lên khóe môi: “Nên muốn hôn anh.”
 
 “Cậu biết rồi.” Tu Ân hiếm khi không bị nụ hôn dỗ dành cho nguôi ngoai.
 
@@ -138,25 +138,25 @@ Lòng bàn tay hắn siết chặt, vò nát lớp vải mềm đến nhuốm h�
 
 “Biết gì cơ?”
 
-Phương Bạch Tuần khẽ cười, chẳng mấy bận tâm nói: “Biết cậu cố tình đánh lạc hướng tôi, không để tôi nhớ lại chuyện buồn? Còn trút giận lên ông quán trưởng vô tội nữa.”
+Phương Bạch Tuần khẽ cười, chẳng mấy bận tâm nói: “Biết anh cố tình đánh lạc hướng tôi, không để tôi nhớ lại chuyện buồn? Còn trút giận lên ông quán trưởng vô tội nữa.”
 
-Tu Ân trừng anh một cái.
+Tu Ân trừng cậu một cái.
 
-“Được, không có trút giận, quán trưởng phát tán ngôn luận độc hại, trưởng quan Tu Ân ra lệnh chỉnh đốn.” Anh nâng mặt Tu Ân, đầu ngón tay khẽ cọ biểu cảm trông đặc biệt lạnh lẽo sắc bén mỗi lúc hắn bực bội, bất đắc dĩ bật cười khẽ:
+“Được, không có trút giận, quán trưởng phát tán ngôn luận độc hại, trưởng quan Tu Ân ra lệnh chỉnh đốn.” Cậu nâng mặt Tu Ân, đầu ngón tay khẽ cọ biểu cảm trông đặc biệt lạnh lẽo sắc bén mỗi lúc hắn bực bội, bất đắc dĩ bật cười khẽ:
 
-“Những thứ này làm cậu không vui, vậy đúng là không cần thiết phải xem tiếp, đừng vì thế mà nảy sinh áy náy với tôi. Tôi không mong cậu vì quá khứ của tôi mà không vui.”
+“Những thứ này làm anh không vui, vậy đúng là không cần thiết phải xem tiếp, đừng vì thế mà nảy sinh áy náy với tôi. Tôi không mong anh vì quá khứ của tôi mà không vui.”
 
-“Bảo bối,” anh vuốt ve đôi mày mắt đang dần dịu lại, nhìn thẳng mình của Tu Ân, khẽ nói: “Con cá tầm được giải cứu, còn người được cậu chăm sóc là tôi. Cậu chăm sóc tôi rất tốt, vậy bây giờ có thể dẫn tôi đi ăn chút gì được chưa?”
+“Bảo bối,” cậu vuốt ve đôi mày mắt đang dần dịu lại, nhìn thẳng mình của Tu Ân, khẽ nói: “Con cá tầm được giải cứu, còn người được anh chăm sóc là tôi. Anh chăm sóc tôi rất tốt, vậy bây giờ có thể dẫn tôi đi ăn chút gì được chưa?”
 
 Trong mắt Tu Ân ấm lại: “Cậu đói rồi à? Xin lỗi.”
 
-Phương Bạch Tuần: “Chẳng đói chút nào, nhưng tôi đang đánh lạc hướng cậu.”
+Phương Bạch Tuần: “Chẳng đói chút nào, nhưng tôi đang đánh lạc hướng anh.”
 
-Anh kéo khẩu trang lên lại, che đi khóe môi đang cong lên.
+Cậu kéo khẩu trang lên lại, che đi khóe môi đang cong lên.
 
 Kéo cổ áo, thắt khăn quàng, nắm chặt tay Tu Ân, hỏi: “Thành công không?”
 
-Tu Ân sẽ không hỏi những câu mất hứng như anh có cam tâm tình nguyện để hắn chăm sóc hay không, hay lời vừa nói mấy phần thật mấy phần giả.
+Tu Ân sẽ không hỏi những câu mất hứng như cậu có cam tâm tình nguyện để hắn chăm sóc hay không, hay lời vừa nói mấy phần thật mấy phần giả.
 
 Phương Bạch Tuần thông minh hơn con cá tầm đã tuyệt chủng kia.
 
@@ -164,13 +164,13 @@ Con cá tầm trong lịch sử hưởng đãi ngộ ưu ái nhất, sở hữu 
 
 Cá tầm không thể báo thù, nhưng Phương Bạch Tuần thì có thể.
 
-Tu Ân một mặt tin vào nỗi đau của Phương Bạch Tuần, tin vào khát khao chân thật muốn rời xa của anh; một mặt lại tin vào sự mạnh mẽ của anh, tin rằng bản thân rồi sẽ luôn có cơ hội đứng ở phía người giải cứu, ép buộc, giả nhân giả nghĩa, ôm ấp tư dục, ngang nhiên giam cầm trói buộc anh.
+Tu Ân một mặt tin vào nỗi đau của Phương Bạch Tuần, tin vào khát khao chân thật muốn rời xa của cậu; một mặt lại tin vào sự mạnh mẽ của cậu, tin rằng bản thân rồi sẽ luôn có cơ hội đứng ở phía người giải cứu, ép buộc, giả nhân giả nghĩa, ôm ấp tư dục, ngang nhiên giam cầm trói buộc cậu.
 
 Tự cho là đã trải qua sóng to gió lớn, năng lực thích nghi tốt như Phương Bạch Tuần, lúc nhìn thấy cốc nước trái cây quen thuộc trước mặt cũng suýt nữa không cười nổi.
 
 May mà có khẩu trang che chắn.
 
-Tầng nhà hàng đã được giải tán trống trơn, anh mới thở phào được một hơi. Tu Ân đang chậm rãi tự tay tháo bỏ lớp che chắn trên mặt cho anh.
+Tầng nhà hàng đã được giải tán trống trơn, cậu mới thở phào được một hơi. Tu Ân đang chậm rãi tự tay tháo bỏ lớp che chắn trên mặt cho cậu.
 
 Có thể thấy tâm trạng hắn rất tốt, hài lòng với sự ngoan ngoãn suốt cả ngày của Phương Bạch Tuần, nhưng chỉ riêng việc ngay cả thế này mà hắn vẫn không quên cho uống bổ sung thuốc, Phương Bạch Tuần nhìn ra trong nụ cười của hắn có mấy phần dành cho mình, mấy phần là tán thưởng dược hiệu.
 
@@ -180,7 +180,7 @@ Thế chẳng phải mình hơi tự vác đá đập chân mình rồi sao.
 
 Ban đầu lúc an ủi Tu Ân, Phương Bạch Tuần buột miệng nói một câu “tôi đói rồi”.
 
-Giờ nhìn mấy món khai vị trước mắt, anh thấm thía tuyệt đối không thể thương xót Tu Ân; từng món ăn bày lên bàn không biết đã bị bỏ bao nhiêu thuốc. Tu Ân đầy mắt ý cười, dưới ánh đèn mờ ám cố tình chỉnh tối trở nên diễm lệ yêu kiều, hệt như một thanh đao nạm đầy bảo thạch.
+Giờ nhìn mấy món khai vị trước mắt, cậu thấm thía tuyệt đối không thể thương xót Tu Ân; từng món ăn bày lên bàn không biết đã bị bỏ bao nhiêu thuốc. Tu Ân đầy mắt ý cười, dưới ánh đèn mờ ám cố tình chỉnh tối trở nên diễm lệ yêu kiều, hệt như một thanh đao nạm đầy bảo thạch.
 
 Một mặt lấp lánh ánh ngọc rực rỡ, một mặt để lộ lưỡi dao sắc lạnh âm u, ra hiệu cho Phương Bạch Tuần: “Nhà hàng ngon nhất biên cảnh, tôi đã đưa cho bếp trưởng toàn bộ sở thích của cậu, nếm thử xem có vừa miệng không?”
 

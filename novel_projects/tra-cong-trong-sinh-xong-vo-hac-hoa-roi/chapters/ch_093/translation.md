@@ -10,7 +10,7 @@ Nghe đâu lễ sinh thần hoàng cung lần này sẽ công khai ra bên ngoà
 
 Sau khi nhận được thiệp mời, Tu Ân lập tức kiểm tra danh sách những người sẽ dự yến, lặng lẽ sao lưu một bản rồi giao cho thuộc hạ: “Những người này, điều tra lại hết một lượt.”
 
-Còn bản thân hắn thì liên lạc với Phương Bạch Tuần, định báo cho anh biết về buổi yến tiệc sắp tới, và hắn sẽ tới dự đúng hẹn để tận mắt xem hoàng thất định giở trò gì.
+Còn bản thân hắn thì liên lạc với Phương Bạch Tuần, định báo cho cậu biết về buổi yến tiệc sắp tới, và hắn sẽ tới dự đúng hẹn để tận mắt xem hoàng thất định giở trò gì.
 
 Thế nhưng chưa kịp bấm vào trang liên lạc đã thấy tin nhắn của Phương Bạch Tuần nhảy ra, chình ình một câu thông báo tử hình.
 
@@ -26,7 +26,7 @@ Hắn nhíu mày, rất nhanh hiểu ra sự tình: xem ra Phương Bạch Tuầ
 
 Trạng thái ngủ đông cũng nhằm bảo đảm cơ thể người không chịu ảnh hưởng tiêu cực do áp lực không gian trong quá trình tăng tốc dài ngày.
 
-Đợi tới khi anh nhận được tin nhắn, e rằng đã đặt chân tới Chủ tinh.
+Đợi tới khi cậu nhận được tin nhắn, e rằng đã đặt chân tới Chủ tinh.
 
 Hắn khẽ thở dài không tiếng động, cầm theo một ống chiết xuất tin tức tố bước vào phòng tắm; ngay cả lúc tự giải tỏa cũng thấy bứt rứt bất an, vội vã xử lý cho xong rồi chìm vào giấc ngủ sâu.
 
