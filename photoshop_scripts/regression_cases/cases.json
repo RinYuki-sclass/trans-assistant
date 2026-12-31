@@ -177,5 +177,47 @@
         "color_hex": "#203043"
       }
     }
+  },
+  {
+    "id": "black_bubble_white_text_purple_glow",
+    "image": "images/black_bubble_white_text_purple_glow.png",
+    "date_added": "2026-12-31",
+    "bug_note": "Chữ trắng có outer glow tím trên nền đen bị Stage 2 và Stage 3 nhận nhầm phần glow tối hơn trắng thành stroke đen #000000.",
+    "expected": {
+      "fill": {
+        "is_gradient": false,
+        "solid_hex": "#FFFFFF"
+      },
+      "stroke": {
+        "enabled": false
+      },
+      "outer_glow": {
+        "enabled": true
+      },
+      "inner_glow": {
+        "enabled": false
+      }
+    }
+  },
+  {
+    "id": "hologram_white_yellow_cyan_glow",
+    "image": "images/hologram_white_yellow_cyan_glow.png",
+    "date_added": "2026-12-31",
+    "bug_note": "Chữ trắng kèm highlight vàng có outer glow xanh ngọc bị Case B (blood) nhận nhầm màu vàng thành vết máu và bật inner_glow/inner_shadow đỏ, đồng thời bị Stage 3 chọn nhầm fill cyan thay vì trắng.",
+    "expected": {
+      "fill": {
+        "is_gradient": false,
+        "solid_hex": "#FFFFFF"
+      },
+      "stroke": {
+        "enabled": false
+      },
+      "outer_glow": {
+        "enabled": true
+      },
+      "inner_glow": {
+        "enabled": false
+      }
+    }
   }
 ]

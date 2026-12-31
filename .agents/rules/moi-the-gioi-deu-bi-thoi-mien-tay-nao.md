@@ -1,8 +1,6 @@
 ---
 description: "Quy chuẩn dịch thuật cho bộ Mỗi Thế Giới Đều Bị Thôi Miên Tẩy Não [Xuyên Nhanh] (每个世界都会被催眠洗脑的我 — Ass)"
-globs:
-  - "novel_projects/moi-the-gioi-deu-bi-thoi-mien-tay-nao/**"
-  - "monetize_projects/moi-the-gioi-deu-bi-thoi-mien-tay-nao/**"
+globs: "novel_projects/moi-the-gioi-deu-bi-thoi-mien-tay-nao/**, monetize_projects/moi-the-gioi-deu-bi-thoi-mien-tay-nao/**"
 alwaysApply: false
 ---
 

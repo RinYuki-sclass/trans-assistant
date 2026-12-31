@@ -1,8 +1,6 @@
 ---
 description: "Quy chuẩn dịch thuật cho bộ Cưỡng Ép Thuần Phục (强制驯服 — 山雪别云岫)"
-globs:
-  - "novel_projects/cuong-ep-thuan-phuc/**"
-  - "monetize_projects/cuong-ep-thuan-phuc/**"
+globs: "novel_projects/cuong-ep-thuan-phuc/**, monetize_projects/cuong-ep-thuan-phuc/**"
 alwaysApply: false
 ---
 

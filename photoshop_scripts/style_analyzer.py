@@ -490,7 +490,7 @@ def analyze_with_local_cv(image_path):
         str_med_d = np.median(raw_np[dstroke_near], axis=0) if dstroke_near.any() else np.array([0, 0, 0])
         str_lum_d = float(0.299 * str_med_d[0] + 0.587 * str_med_d[1] + 0.114 * str_med_d[2])
 
-        if ratio_enc_d >= 0.45 and enc_lum_d > str_lum_d + 40 and delta_e_simple(enc_med_d, bg_med) > 25 and delta_e_simple(str_med_d, bg_med) > 25:
+        if ratio_enc_d >= 0.45 and enc_lum_d > str_lum_d + 40 and str_lum_d < bg_lum - 10 and delta_e_simple(enc_med_d, bg_med) > 25 and delta_e_simple(str_med_d, bg_med) > 25:
             enc_d1 = cv2.dilate(enclosed_d.astype(np.uint8), np.ones((3, 3), np.uint8)) > 0
             perim = (enc_d1 & ~enclosed_d).sum()
             thick = max(1.5, min(5.0, round(dstroke_near.sum() / max(1, perim), 1)))
@@ -504,8 +504,12 @@ def analyze_with_local_cv(image_path):
     bright_mask = (lum > 140) & (smooth[:,:,0] > 110) & (smooth[:,:,1] > 100) & (smooth[:,:,2] > 100)
     if bright_mask.sum() > 60 and bg_lum_corners < 100 and bg_sat_corners < 40:
         text_px = smooth[bright_mask]
-        redness = text_px[:,0].astype(float) - (text_px[:,1].astype(float) + text_px[:,2].astype(float)) / 2.0
-        blood_px_mask = (redness > 14) & (text_px[:,0] > 70)
+        r_ch = text_px[:,0].astype(float)
+        g_ch = text_px[:,1].astype(float)
+        b_ch = text_px[:,2].astype(float)
+        redness = r_ch - (g_ch + b_ch) / 2.0
+        # Chỉ tính là vết máu khi kênh đỏ vượt trội rõ so với cả xanh lá lẫn xanh dương (tránh nhầm chữ vàng R≈G>>B)
+        blood_px_mask = (redness > 14) & ((r_ch - g_ch) > 14) & ((r_ch - b_ch) > 14) & (r_ch > 70)
         blood_count = blood_px_mask.sum()
         blood_ratio = blood_count / max(1, len(text_px))
 
@@ -531,9 +535,11 @@ def analyze_with_local_cv(image_path):
     cand_color = (de_bg > 50) & (raw_sat > 75) & inner
 
     white_is_thin_shell = False
-    if cand_white.sum() > 80 and cand_color.sum() > 80:
+    white_eroded_ratio = 0.0
+    if cand_white.sum() > 80:
         w_eroded = cv2.erode(cand_white.astype(np.uint8), np.ones((3, 3), np.uint8)) > 0
-        if w_eroded.sum() / max(1, cand_white.sum()) < 0.12:
+        white_eroded_ratio = w_eroded.sum() / max(1, cand_white.sum())
+        if cand_color.sum() > 80 and white_eroded_ratio < 0.12:
             white_is_thin_shell = True
 
     black_is_core = False
@@ -548,12 +554,13 @@ def analyze_with_local_cv(image_path):
 
     core_mask = None
     is_bright_cream_mode = False
+    white_ratio_thresh = 0.30 if white_eroded_ratio > 0.50 else 0.45
     if black_is_core:
         core_mask = cand_black
     elif cand_bright_core.sum() > 80 and cand_white.sum() < cand_bright_core.sum() * 0.5:
         core_mask = cand_bright_core
         is_bright_cream_mode = True
-    elif cand_white.sum() > 80 and not white_is_thin_shell and (cand_white.sum() >= cand_color.sum() * 0.45 or (cand_color.any() and np.median(raw_lum[cand_color]) < 115)):
+    elif cand_white.sum() > 80 and not white_is_thin_shell and (cand_white.sum() >= cand_color.sum() * white_ratio_thresh or (cand_color.any() and np.median(raw_lum[cand_color]) < 115)):
         core_mask = cand_white
     elif cand_color.sum() > 80:
         if white_is_thin_shell:
@@ -592,7 +599,7 @@ def analyze_with_local_cv(image_path):
             r2_lum = float(0.299 * r2_rgb[0] + 0.587 * r2_rgb[1] + 0.114 * r2_rgb[2])
 
             is_white_ring = (not is_bright_cream_mode) and (white_is_thin_shell or (r2_lum > 185 and r2_sat < 55 and delta_e_simple(r2_rgb, core_med) > 45))
-            is_dark_or_sat_ring = (r1_de_bg > 45 and r1_de_core > 50 and r5_de_bg < r1_de_bg * 0.60 and (r1_sat > 85 or r1_lum < 95))
+            is_dark_or_sat_ring = (r1_de_bg > 45 and r1_de_core > 50 and r5_de_bg < r1_de_bg * 0.60 and (r1_sat > 85 or (r1_lum < 95 and r1_lum < bg_lum - 10)))
             if is_white_ring or is_dark_or_sat_ring:
                 s_hex = "#FFFFFF" if is_white_ring else ("#000000" if r1_lum < 30 else to_hex(r1_rgb))
                 result["stroke"] = {"enabled": True, "color_hex": s_hex, "size_px": 2.5}

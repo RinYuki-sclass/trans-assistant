@@ -1,8 +1,6 @@
 ---
 description: "Quy chuẩn dịch thuật cho bộ Sau Khi Nam Chính Ngựa Giống Sa Đọa (种马男他雌堕之后 — 锅包又又)"
-globs:
-  - "novel_projects/sau-khi-nam-chinh-ngua-giong-sa-doa/**"
-  - "monetize_projects/sau-khi-nam-chinh-ngua-giong-sa-doa/**"
+globs: "novel_projects/sau-khi-nam-chinh-ngua-giong-sa-doa/**, monetize_projects/sau-khi-nam-chinh-ngua-giong-sa-doa/**"
 alwaysApply: false
 ---
 

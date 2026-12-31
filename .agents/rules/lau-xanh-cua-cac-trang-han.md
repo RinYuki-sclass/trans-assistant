@@ -1,8 +1,6 @@
 ---
 description: "Quy chuẩn dịch thuật cho bộ Lầu Xanh Của Các Tráng Hán (壮汉勾栏院 — 赵如冰)"
-globs:
-  - "novel_projects/lau-xanh-cua-cac-trang-han/**"
-  - "monetize_projects/lau-xanh-cua-cac-trang-han/**"
+globs: "novel_projects/lau-xanh-cua-cac-trang-han/**, monetize_projects/lau-xanh-cua-cac-trang-han/**"
 alwaysApply: false
 ---
 
