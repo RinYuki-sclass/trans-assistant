@@ -52,7 +52,7 @@ Tuy biết thừa Úc Phi lại đang nói bừa, nhưng bị ánh mắt như v�
 
 【Ký chủ, theo yêu cầu cốt truyện, chúng ta cần ngăn chặn đòn tấn công của Lâm thị và Ngải thị nhắm vào tập đoàn Lương Thượng, sau đó giúp Lương thị thu mua thành công Lâm thị.】
 
-“Tiểu Quất Tử, tôi thấy có lẽ ngươi đánh giá ký chủ của ngươi hơi cao rồi đấy, trông tôi giống người biết làm mấy chuyện đó lắm à?”
+“Tiểu Quất Tử, tôi thấy có lẽ cậu đánh giá ký chủ của cậu hơi cao rồi đấy, trông tôi giống người biết làm mấy chuyện đó lắm à?”
 
 Rõ ràng đang nói về điểm yếu thiếu sót của bản thân, nhưng giọng điệu Úc Phi vẫn tùy ý lười nhác, hoàn toàn chẳng giống cảm xúc người bình thường nên có.
 

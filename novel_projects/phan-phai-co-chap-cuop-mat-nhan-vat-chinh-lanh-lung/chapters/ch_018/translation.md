@@ -58,7 +58,7 @@ Trên đời sao lại có ký chủ không nghe lời đến thế chứ!
 
 Bị An Quất hét ầm ĩ trong đầu như vậy, Úc Phi nhất thời cảm thấy đau đầu, nhưng hắn cũng biết hôm nay mình cố ý khiến An Quất hiểu lầm, nên mang theo một tia áy náy hiếm hoi, Úc Phi đáp lại trong đầu.
 
-“Hôm nay xin lỗi, nhưng Lương Trì Ngộ và Phương Hòe căn bản không cần thiết phải gặp nhau. Ngươi nghĩ thử xem điểm nhiệm vụ cuối cùng là gì...”
+“Hôm nay xin lỗi, nhưng Lương Trì Ngộ và Phương Hòe căn bản không cần thiết phải gặp nhau. Cậu nghĩ thử xem điểm nhiệm vụ cuối cùng là gì...”
 
 Úc Phi tuy không biết rốt cuộc điểm nhiệm vụ cuối cùng là gì, nhưng nghĩ cũng biết tuyệt đối không thể chỉ đơn thuần là để Lương Trì Ngộ và Phương Hòe ở bên nhau.
 

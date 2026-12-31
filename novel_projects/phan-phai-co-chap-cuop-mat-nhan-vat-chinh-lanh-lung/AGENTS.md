@@ -17,9 +17,12 @@
 - **Lương Trì Ngộ (thụ):** `anh` (đồng nhất toàn bộ trần thuật).
 
 ## 3. Ma trận Xưng hô Đối thoại
-- **Úc Phi ↔ Hệ thống:** Úc Phi xưng `tôi`, hệ thống gọi `ký chủ`.
+- **Úc Phi ↔ Hệ thống (An Quất):** Úc Phi xưng **`tôi`**, gọi hệ thống là **`cậu`** (hoặc tên `An Quất` / `Quất nhỏ` / `Tiểu Quất Tử`); tuyệt đối không dùng `ngươi`. Hệ thống gọi `ký chủ`.
 - **Úc Phi ↔ Người chơi phó bản / Kẻ địch:** Úc Phi xưng `tôi`, gọi `các người` / `ngươi` (lạnh lẽo, kẻ bề trên).
-- **Úc Phi ↔ Lương Trì Ngộ (Thế giới 1 — `ch_001`–`ch_010`):** Úc Phi xưng `tôi`, gọi `anh` / `Lương Trì Ngộ`. Lương Trì Ngộ xưng `tôi`, gọi `cậu` / `Úc Phi`.
+- **Úc Phi ↔ Lương Trì Ngộ (Thế giới 1):**
+  - **Giai đoạn trước khi tỏ tình (`ch_001`–`ch_026` đoạn `[57]`):** Úc Phi xưng `tôi`, gọi `anh` / `Lương Trì Ngộ`. Lương Trì Ngộ xưng `tôi`, gọi `cậu` / `Úc Phi`.
+  - **Giai đoạn sau khi xác định yêu đương (từ `ch_026` đoạn `[58]`–`ch_031`):** Dựa trên tuổi tác (Lương Trì Ngộ 25 tuổi > Úc Phi ~20 tuổi), chuyển sang xưng **`anh` – `em`**: Lương Trì Ngộ xưng `anh`, gọi `em`. Úc Phi xưng `em`, gọi `anh` (hoặc `bảo bối`).
+- **Quy tắc chung cho các thế giới sau:** Khi cặp nhân vật chính thức xác định yêu đương, đổi sang xưng `anh` – `em` dựa trên tuổi tác thực tế thay cho `tôi` – `cậu`.
 
 ## 4. Thuật ngữ đặc thù
 - **Nhà Máy Kim Cương** (钻石工厂), **Trái Tim Kim Cương** (钻石之心)

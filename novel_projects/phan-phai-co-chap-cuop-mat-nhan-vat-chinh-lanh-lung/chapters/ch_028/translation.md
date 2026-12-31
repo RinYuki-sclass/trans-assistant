@@ -16,9 +16,9 @@ Kết quả bên phía Lương Trì Ngộ đột ngột nhận được một cu
 
 “Tôi về ngay, cậu đi thông báo cho các bộ phận, bốn mươi phút sau họp đúng giờ.”
 
-Lương Trì Ngộ cúp máy, gương mặt lộ vẻ áy náy nhìn Úc Phi: “Xin lỗi cậu, công ty bất ngờ xảy ra sự cố, giờ tôi phải vội về họp; phần hẹn hò còn lại, để hôm khác bù cho cậu có được không?”
+Lương Trì Ngộ cúp máy, gương mặt lộ vẻ áy náy nhìn Úc Phi: “Xin lỗi em, công ty bất ngờ xảy ra sự cố, giờ anh phải vội về họp; phần hẹn hò còn lại, để hôm khác bù cho em có được không?”
 
-“Không sao đâu bảo bối, anh cứ về họp trước đi, tôi đi dạo thêm quanh đây một lát.”
+“Không sao đâu bảo bối, anh cứ về họp trước đi, em đi dạo thêm quanh đây một lát.”
 
 Úc Phi vô cùng “hiểu chuyện” chấp nhận việc Lương Trì Ngộ bất ngờ rời đi.
 

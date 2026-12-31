@@ -106,7 +106,7 @@ Ký chủ đáng ghét, làm hư trẻ nhỏ! Không giảng đạo đức tinh 
 
 Chẳng biết thế nào, theo mức độ phẫn nộ tăng dần, lời trách móc của bé An Quất từ việc lên án ký chủ phát triển quan hệ bất hợp lý với đối tượng nhiệm vụ, dần dần biến thành màn lên án đơn phương, thuần khiết nhắm vào nhân cách độc lập của Úc Phi.
 
-“Tôi đảm bảo với ngươi, cho dù không để Lương Trì Ngộ và Phương Hòe gặp nhau, tôi cũng sẽ sửa chữa tốt đẹp tuyến thế giới này, được chưa?”
+“Tôi đảm bảo với cậu, cho dù không để Lương Trì Ngộ và Phương Hòe gặp nhau, tôi cũng sẽ sửa chữa tốt đẹp tuyến thế giới này, được chưa?”
 
 Lần này, Úc Phi không đánh trống lảng chuyển chủ đề như mọi khi nữa.
 
@@ -116,13 +116,13 @@ Dù sao Úc Phi có dự cảm, để duy trì tiếp mối quan hệ bất hợ
 
 Hôm nay An Quất đột nhiên thông minh hẳn lên, khiến Úc Phi không nhịn được khẽ nhướng mày.
 
-“Hôm trước sau khi tôi nói với ngươi chuyện không để hai người họ gặp nhau vẫn hoàn thành được nhiệm vụ đó, hẳn ngươi đã lập tức tiến hành suy diễn cốt truyện thế giới mới chứ.”
+“Hôm trước sau khi tôi nói với cậu chuyện không để hai người họ gặp nhau vẫn hoàn thành được nhiệm vụ đó, hẳn cậu đã lập tức tiến hành suy diễn cốt truyện thế giới mới chứ.”
 
 Thấy An Quất không phủ nhận, Úc Phi ngừng lại một nhịp, trong lòng lóe lên suy nghĩ, quả nhiên đúng như dự đoán.
 
-“Ngươi có thể nói cho tôi biết các điểm nhiệm vụ của tuyến cốt truyện vừa suy diễn đó, nếu không có vấn đề gì tôi sẽ đi hoàn thành.”
+“Cậu có thể nói cho tôi biết các điểm nhiệm vụ của tuyến cốt truyện vừa suy diễn đó, nếu không có vấn đề gì tôi sẽ đi hoàn thành.”
 
-Nói xong, Úc Phi lại bồi thêm một câu: “Ngươi hẳn cũng biết, ở những điểm nhiệm vụ không liên quan đến tình cảm giữa Lương Trì Ngộ và Phương Hòe, tôi đều hoàn thành không tệ.”
+Nói xong, Úc Phi lại bồi thêm một câu: “Cậu hẳn cũng biết, ở những điểm nhiệm vụ không liên quan đến tình cảm giữa Lương Trì Ngộ và Phương Hòe, tôi đều hoàn thành không tệ.”
 
 Nói dứt lời, Úc Phi liền yên lặng ngồi sang một bên, chừa cho An Quất đủ thời gian suy nghĩ.
 

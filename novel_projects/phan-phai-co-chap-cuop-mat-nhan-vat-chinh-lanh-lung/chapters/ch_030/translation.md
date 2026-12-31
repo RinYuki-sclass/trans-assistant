@@ -6,7 +6,7 @@ Tuyệt đến mức — mọi mệt mỏi trên cơ thể lập tức tan biế
 
 Lương Trì Ngộ đẩy cửa bước vào; vừa thay xong giày, áo khoác vest còn chưa kịp cởi hết, giọng nói của Úc Phi đã vọng tới từ phía sau.
 
-“Bảo bối, để tôi cởi giúp anh.” Úc Phi trực tiếp đưa tay tới mở cúc áo khoác của Lương Trì Ngộ.
+“Bảo bối, để em cởi giúp anh.” Úc Phi trực tiếp đưa tay tới mở cúc áo khoác của Lương Trì Ngộ.
 
 Tuy hơi ngạc nhiên vì giờ này Úc Phi vẫn chưa ngủ, nhưng Lương Trì Ngộ vẫn chọn đứng yên tại chỗ để tiện cho Úc Phi cởi giúp; đợi áo khoác vest được cởi xuống hoàn toàn, Lương Trì Ngộ mới cất lời: “Hai giờ cả rồi, sao vẫn chưa ngủ……”
 
@@ -18,7 +18,7 @@ Tuy hơi ngạc nhiên vì giờ này Úc Phi vẫn chưa ngủ, nhưng Lương 
 
 “Mau đi ngủ đi.” Quầng thâm dưới mắt Úc Phi rõ ràng không phải dáng vẻ mới tỉnh dậy nửa đêm; Lương Trì Ngộ nhìn mà xót lòng bèn nhẹ giọng nói, trong ngữ điệu còn mang theo ý dỗ ngủ đậm đặc.
 
-“Không có anh ở bên tôi ngủ không được.” Úc Phi lắc đầu, kéo Lương Trì Ngộ đi về phía phòng bếp: “Tôi ngồi ăn cùng anh xong đã.”
+“Không có anh ở bên em ngủ không được.” Úc Phi lắc đầu, kéo Lương Trì Ngộ đi về phía phòng bếp: “Em ngồi ăn cùng anh xong đã.”
 
 Kể từ khi Úc Phi và Lương Trì Ngộ ở bên nhau, Lương Trì Ngộ thường xuyên phải tăng ca, nhưng bất luận là ở nhà hay ở công ty, Úc Phi đều luôn ở kề bên cạnh anh.
 
@@ -36,7 +36,7 @@ Thấy Úc Phi khăng khăng như thế, Lương Trì Ngộ cũng không nài n�
 
 Úc Phi đưa cho anh một bát cháo; Lương Trì Ngộ nếm thử một ngụm, quả nhiên vẫn còn ấm nóng.
 
-“Cậu có muốn uống thêm chút nữa không?” Lương Trì Ngộ dùng thìa của mình múc một thìa, đưa tới trước miệng Úc Phi.
+“Em có muốn uống thêm chút nữa không?” Lương Trì Ngộ dùng thìa của mình múc một thìa, đưa tới trước miệng Úc Phi.
 
 Đợi đến tận giờ này chắc hắn cũng đói bụng.
 
@@ -44,7 +44,7 @@ Thấy Úc Phi khăng khăng như thế, Lương Trì Ngộ cũng không nài n�
 
 Nhưng bạn trai đã đút tới tận nơi thế này, Úc Phi nào có lý do gì từ chối.
 
-Hắn cúi đầu húp gọn; thấy Lương Trì Ngộ lại định đút tiếp, Úc Phi vội vàng ngăn lại: “Bảo bối, anh tự ăn đi, tôi mới ăn khuya xong nên giờ chưa đói.”
+Hắn cúi đầu húp gọn; thấy Lương Trì Ngộ lại định đút tiếp, Úc Phi vội vàng ngăn lại: “Bảo bối, anh tự ăn đi, em mới ăn khuya xong nên giờ chưa đói.”
 
 Lúc này chẳng phải thời điểm thích hợp để đút ăn bồi đắp tình cảm; Úc Phi chỉ muốn bạn trai mình mau chóng ăn xong rồi đi ngủ.
 
@@ -52,7 +52,7 @@ Ngày mai còn phải dậy đi làm nữa. Nghỉ ngơi không đủ, việc b�
 
 Đã vậy, Lương Trì Ngộ cũng chẳng ép thêm, cúi đầu ăn từng chút một cho hết đĩa cơm canh nóng hổi.
 
-Ăn xong, anh rút một tờ giấy ăn lau miệng, đứng dậy bảo Úc Phi: “Tôi đi tắm rửa đây, cậu lên giường trước đi.”
+Ăn xong, anh rút một tờ giấy ăn lau miệng, đứng dậy bảo Úc Phi: “Anh đi tắm rửa đây, em lên giường trước đi.”
 
 Nếu tính theo bình thường thì Úc Phi chắc chắn sẽ coi câu này như lời mời gọi vận động nào đó, nhưng hiện tại rõ ràng chẳng liên quan gì tới chuyện kia.
 
@@ -82,7 +82,7 @@ Hôm qua tình hình khẩn cấp, Lương Trì Ngộ mới chỉ truyền đạ
 
 Đợi Lương Trì Ngộ đi khỏi, An Quất hiện thân từ trong không trung, ngồi trên chiếc gối bên cạnh cất tiếng hỏi.
 
-“Bảo bối không gọi tôi, chứng tỏ tạm thời chưa cần tới, ngủ tiếp đi.” Lúc này Úc Phi vẫn đang buồn ngủ, đến mắt cũng chẳng thèm mở cứ thế đáp lại.
+“Bảo bối không gọi em, chứng tỏ tạm thời chưa cần tới, ngủ tiếp đi.” Lúc này Úc Phi vẫn đang buồn ngủ, đến mắt cũng chẳng thèm mở cứ thế đáp lại.
 
 【Ồ, vâng ạ.】
 

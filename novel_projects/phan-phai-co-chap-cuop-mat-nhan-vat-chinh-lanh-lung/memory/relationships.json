@@ -1,1 +1,25 @@
-[]
+[
+  {
+    "pair": "Úc Phi ↔ Lương Trì Ngộ",
+    "world": "Thế giới 1 (ch_001–ch_031)",
+    "ages": "Lương Trì Ngộ 25 tuổi (thụ), Úc Phi ~20 tuổi (công)",
+    "stages": [
+      {
+        "range": "ch_001–ch_026 (đến hết đoạn [57])",
+        "status": "Trước khi xác định yêu đương",
+        "uc_phi_self": "tôi",
+        "uc_phi_calls_other": "anh / Lương Trì Ngộ",
+        "luong_tri_ngo_self": "tôi",
+        "luong_tri_ngo_calls_other": "cậu / Úc Phi"
+      },
+      {
+        "range": "ch_026 (từ đoạn [58])–ch_031",
+        "status": "Đã xác định yêu đương (Lương Trì Ngộ tỏ tình, Úc Phi đồng ý)",
+        "uc_phi_self": "em",
+        "uc_phi_calls_other": "anh / bảo bối",
+        "luong_tri_ngo_self": "anh",
+        "luong_tri_ngo_calls_other": "em"
+      }
+    ]
+  }
+]

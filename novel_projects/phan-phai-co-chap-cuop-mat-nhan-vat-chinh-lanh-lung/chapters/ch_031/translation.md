@@ -106,9 +106,9 @@ Trở về nhà, hắn thấy Lương Trì Ngộ đã về từ lúc nào.
 
 Úc Phi liền lao thẳng tới, ôm chầm lấy Lương Trì Ngộ đang đọc sách, hôn nhẹ lên vành tai anh rồi cất giọng dịu dàng êm tai: “Bảo bối, hôm nay sao anh về sớm thế?”
 
-“Là cậu về muộn thì đúng hơn, giờ đã bảy giờ rưỡi rồi.” Lương Trì Ngộ đặt cuốn sách trong tay xuống, vòng tay ôm lại Úc Phi và ra hiệu cho hắn nhìn chiếc đồng hồ treo tường.
+“Là em về muộn thì đúng hơn, giờ đã bảy giờ rưỡi rồi.” Lương Trì Ngộ đặt cuốn sách trong tay xuống, vòng tay ôm lại Úc Phi và ra hiệu cho hắn nhìn chiếc đồng hồ treo tường.
 
-“Xin lỗi, hôm nay có chút việc nên tôi về muộn.”
+“Xin lỗi, hôm nay có chút việc nên em về muộn.”
 
 Úc Phi chẳng thèm nhìn chiếc đồng hồ trên tường, chỉ ôm chặt lấy Lương Trì Ngộ, hơi ngẩng đầu hôn lên môi anh.
 
@@ -118,19 +118,19 @@ Trở về nhà, hắn thấy Lương Trì Ngộ đã về từ lúc nào.
 
 Kết thúc nụ hôn, Úc Phi làm bộ định tiếp tục thì bị Lương Trì Ngộ giữ tay lại: “Ăn cơm trước đi, chuyện khác để tối tiếp tục.”
 
-Lương Trì Ngộ vốn tưởng Úc Phi sẽ đồng ý, nào ngờ sắc mặt Úc Phi thoáng chút do dự, nhíu mày nói: “Bảo bối, tôi chưa ăn đâu, chiều nay tôi đi ăn thịt nướng, giờ no căng thật sự không nuốt nổi nữa.”
+Lương Trì Ngộ vốn tưởng Úc Phi sẽ đồng ý, nào ngờ sắc mặt Úc Phi thoáng chút do dự, nhíu mày nói: “Bảo bối, em chưa ăn đâu, chiều nay em đi ăn thịt nướng, giờ no căng thật sự không nuốt nổi nữa.”
 
 Úc Phi vốn định cắn răng ăn thêm bữa nữa cùng Lương Trì Ngộ, nhưng nghĩ lại, việc gì hắn phải tự chuốc lấy khổ sở như vậy.
 
-Không ngờ lần này đến lượt Lương Trì Ngộ nhíu mày: “Lần này không mang phần cho tôi à?”
+Không ngờ lần này đến lượt Lương Trì Ngộ nhíu mày: “Lần này không mang phần cho anh à?”
 
 Từ khi hai người ở bên nhau, để bù đắp nỗi khổ của Lương Trì Ngộ vì luôn phải làm việc không thể thong thả thưởng thức mỹ thực, mỗi lần ăn xong Úc Phi đều gói một phần mang về cho anh.
 
 Vì thế lần này thấy Úc Phi về tay không, Lương Trì Ngộ còn tưởng hắn chưa ăn gì, hóa ra không những đã ăn, mà còn ăn đến mức chẳng nuốt nổi bữa tối.
 
-Lương Trì Ngộ chau mày, khẽ hừ một tiếng, làm bộ định bỏ đi: “Vậy tự tôi đi ăn.”
+Lương Trì Ngộ chau mày, khẽ hừ một tiếng, làm bộ định bỏ đi: “Vậy tự anh đi ăn.”
 
-“Đừng mà bảo bối, anh nghe tôi giải thích.” Úc Phi vội vàng kéo ôm lấy Lương Trì Ngộ, nhỏ giọng dỗ dành, “Tôi đi ăn cùng một người bạn, hôm nay cậu ấy đi rồi, tâm trạng tôi hơi tệ nên quên khuấy mất, lần sau tôi bù cho anh có được không?”
+“Đừng mà bảo bối, anh nghe em giải thích.” Úc Phi vội vàng kéo ôm lấy Lương Trì Ngộ, nhỏ giọng dỗ dành, “Em đi ăn cùng một người bạn, hôm nay cậu ấy đi rồi, tâm trạng em hơi tệ nên quên khuấy mất, lần sau em bù cho anh có được không?”
 
 Lương Trì Ngộ dĩ nhiên không thật sự so đo chuyện một bữa thịt nướng cỏn con; vừa nãy khi Úc Phi mới bước vào cửa, cả người hắn toát ra vẻ sa sút rõ rệt, dù ngay khoảnh khắc trông thấy anh đã lập tức giấu đi nhưng Lương Trì Ngộ vẫn nhạy bén nhận ra.
 
@@ -140,11 +140,11 @@ Nhưng chưa từng thấy hắn sa sút đến thế, trong lòng có chút lo 
 
 Quả nhiên là có chuyện thật.
 
-“Người bạn thế nào, có thể kể cho tôi nghe không?” Lương Trì Ngộ vuốt ve gương mặt Úc Phi, ánh mắt ôn hòa ẩn chứa biết bao dịu dàng.
+“Người bạn thế nào, có thể kể cho anh nghe không?” Lương Trì Ngộ vuốt ve gương mặt Úc Phi, ánh mắt ôn hòa ẩn chứa biết bao dịu dàng.
 
 “Hả?” Úc Phi không ngờ chủ đề đột ngột rẽ sang hướng này, khựng lại một thoáng rồi nhanh chóng hiểu ra dụng ý của Lương Trì Ngộ, “Bảo bối, ánh mắt anh đúng là sắc bén thật đấy……”
 
-Úc Phi “chụt” một tiếng hôn mạnh lên má Lương Trì Ngộ: “Để tôi nghĩ xem nên kể từ đâu…… cứ bắt đầu từ một thế giới ngập tràn máu tươi đi……”
+Úc Phi “chụt” một tiếng hôn mạnh lên má Lương Trì Ngộ: “Để em nghĩ xem nên kể từ đâu…… cứ bắt đầu từ một thế giới ngập tràn máu tươi đi……”
 
 Thật ra Úc Phi sớm đã muốn kể rõ đầu đuôi câu chuyện cho Lương Trì Ngộ nghe, nhưng vì trong quá trình làm nhiệm vụ không được phép tùy tiện tiết lộ với đối tượng nhiệm vụ.
 
@@ -160,7 +160,7 @@ Nửa tiếng sau, Lương Trì Ngộ cụp mắt, lặng thinh không nói.
 
 “Bảo bối, anh sao thế? …… Anh không chấp nhận nổi à……” Dù là một Úc Phi âm hiểm thông minh cả đời, vào lúc này cũng trở nên ngốc nghếch.
 
-“Không có, chỉ là xót cho cậu…… Thật mong chúng ta có thể cùng nhau chào đời, như vậy chúng ta đã có thể ở bên nhau mãi mãi, cậu cũng không phải sống vất vả như thế.” Vành mắt Lương Trì Ngộ đỏ hoe, giọng nói còn vương chút nghẹn ngào.
+“Không có, chỉ là xót cho em…… Thật mong chúng ta có thể cùng nhau chào đời, như vậy chúng ta đã có thể ở bên nhau mãi mãi, em cũng không phải sống vất vả như thế.” Vành mắt Lương Trì Ngộ đỏ hoe, giọng nói còn vương chút nghẹn ngào.
 
 Tuy Úc Phi không miêu tả tỉ mỉ quãng đời trước kia của mình, nhưng nghĩ đến một đứa trẻ loài người được quái vật nuôi lớn, tự mình nỗ lực trưởng thành hẳn phải vất vả biết nhường nào.
 
@@ -168,7 +168,7 @@ Nghe Úc Phi kể xong đầu đuôi câu chuyện, Lương Trì Ngộ vậy mà
 
 Biết bảo bối không định chia tay mình, tảng đá trong lòng Úc Phi hạ xuống, hắn vội ôm chặt Lương Trì Ngộ hơn nữa.
 
-“Bảo bối, đừng buồn mà, chẳng phải tôi vẫn lớn lên rất tốt sao, không sứt mẻ tay chân, lại còn đẹp trai ngời ngợi. Hơn nữa, giờ tôi có thể đến thế giới này gặp anh, cũng phải cảm ơn hơn hai mươi năm đó đấy.”
+“Bảo bối, đừng buồn mà, chẳng phải em vẫn lớn lên rất tốt sao, không sứt mẻ tay chân, lại còn đẹp trai ngời ngợi. Hơn nữa, giờ em có thể đến thế giới này gặp anh, cũng phải cảm ơn hơn hai mươi năm đó đấy.”
 
 Úc Phi từng chút từng chút dỗ dành Lương Trì Ngộ, trong lòng ngoài sự xót xa còn dâng lên một thứ khoái cảm khác thường.
 
@@ -176,7 +176,7 @@ Chết tiệt, bảo bối lúc này đẹp quá đi mất, vành mắt đỏ �
 
 Không được! Dừng lại, giờ không phải lúc. Nhận ra suy nghĩ của mình đang lạc hướng quá xa, Úc Phi vội vàng tự kiềm chế.
 
-“Ừ, sau này tôi sẽ ở bên cậu thật tốt……” Lương Trì Ngộ dần bình ổn lại cảm xúc quá đỗi kích động, ngồi thẳng dậy rồi một ý nghĩ thoáng qua trong đầu, xem ra chuyện của Phương Hòe không cần hỏi nữa.
+“Ừ, sau này anh sẽ ở bên em thật tốt……” Lương Trì Ngộ dần bình ổn lại cảm xúc quá đỗi kích động, ngồi thẳng dậy rồi một ý nghĩ thoáng qua trong đầu, xem ra chuyện của Phương Hòe không cần hỏi nữa.
 
 “Bảo bối, mình đi ăn cơm đi, ăn sớm nghỉ sớm.” Úc Phi đứng dậy kéo Lương Trì Ngộ vẫn đang ngồi trên sofa.
 

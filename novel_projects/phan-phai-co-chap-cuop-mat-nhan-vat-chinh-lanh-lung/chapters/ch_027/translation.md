@@ -16,7 +16,7 @@ Thấy dáng vẻ giật mình vội rụt tay trốn lại vào chăn của Lư
 
 Lương Trì Ngộ nhất thời thấy mình nhúc nhích cũng dở mà nằm im cũng chẳng xong. Trong khi đó bàn tay của Úc Phi lại cố tình không chịu dừng, thậm chí còn có xu hướng tiếp tục trượt xuống dưới.
 
-“Úc Phi, hôm nay tôi còn phải đi làm.” Lương Trì Ngộ giữ tay Úc Phi lại, dùng sức ở eo định ngồi dậy.
+“Úc Phi, hôm nay anh còn phải đi làm.” Lương Trì Ngộ giữ tay Úc Phi lại, dùng sức ở eo định ngồi dậy.
 
 Nhưng rất nhanh động tác của anh liền khựng lại.
 
@@ -30,7 +30,7 @@ Khắp mọi nơi trên cơ thể, chỗ nói được cũng như chỗ không t
 
 Từ chối sự quan tâm của Úc Phi, Lương Trì Ngộ cố nén cơn bất tiện bước xuống giường.
 
-“Cậu cũng mau dậy đi.” Trước khi bước vào phòng tắm, Lương Trì Ngộ dặn một câu.
+“Em cũng mau dậy đi.” Trước khi bước vào phòng tắm, Lương Trì Ngộ dặn một câu.
 
 “Tuân lệnh, bảo bối.” Nhìn Lương Trì Ngộ cả người loang lổ dấu vết xanh đỏ, dáng đi khựng từng bước, ánh mắt Úc Phi dần trở nên nóng rực.
 
@@ -84,7 +84,7 @@ Thế là sáng sớm tinh mơ, Lương Trì Ngộ đã đánh thức Úc Phi d�
 
 Trong cơn mơ màng, Úc Phi vươn cánh tay đè Lương Trì Ngộ trở lại vào trong chăn, bàn tay phải còn vỗ nhẹ từng nhịp lên lưng anh.
 
-“Hôm nay không làm việc, đi hẹn hò.” Lương Trì Ngộ không vùng ra khỏi vòng tay của Úc Phi mà còn ôm ngược lại, vùi đầu vào lồng ngực rộng lớn ấy, giọng nói nghèn nghẹt: “Nếu cậu không muốn đi thì thôi vậy……”
+“Hôm nay không làm việc, đi hẹn hò.” Lương Trì Ngộ không vùng ra khỏi vòng tay của Úc Phi mà còn ôm ngược lại, vùi đầu vào lồng ngực rộng lớn ấy, giọng nói nghèn nghẹt: “Nếu em không muốn đi thì thôi vậy……”
 
 ?!! Hẹn hò?!
 
@@ -104,11 +104,11 @@ Trước khi vào phòng tắm, Úc Phi thậm chí còn chẳng quên giục L�
 
 Một tiếng sau, Hoan Lạc Cốc.
 
-“Cậu muốn chơi trò nào trước?” Lương Trì Ngộ đưa tấm bản đồ trong tay cho Úc Phi.
+“Em muốn chơi trò nào trước?” Lương Trì Ngộ đưa tấm bản đồ trong tay cho Úc Phi.
 
-“Trò này, trò này, trò này, mấy trò này tôi đều muốn chơi!” Úc Phi chỉ một loạt các trò chơi cảm giác mạnh; chỉ đến nửa chừng, Úc Phi bỗng quay đầu nhìn Lương Trì Ngộ, ngập ngừng hỏi: “Anh chơi được không?”
+“Trò này, trò này, trò này, mấy trò này em đều muốn chơi!” Úc Phi chỉ một loạt các trò chơi cảm giác mạnh; chỉ đến nửa chừng, Úc Phi bỗng quay đầu nhìn Lương Trì Ngộ, ngập ngừng hỏi: “Anh chơi được không?”
 
-Lương Trì Ngộ: “Tôi trò nào cũng chơi được, không cần lo cho tôi.”
+Lương Trì Ngộ: “Anh trò nào cũng chơi được, không cần lo cho anh.”
 
 “Vậy chúng ta chơi lần lượt hết một lượt nhé?” Những trò này Úc Phi thực sự đều rất hứng thú, bèn nhìn chằm chằm vào mắt Lương Trì Ngộ đầy phấn khích.
 
@@ -134,11 +134,11 @@ Trên tàu lượn siêu tốc, Úc Phi siết chặt bàn tay phải của Lư�
 
 Vừa cảm nhận khoái cảm tim như hẫng nhịp vì mất trọng lực, vừa tận hưởng niềm hạnh phúc được bạn trai hoàn toàn ỷ lại, tâm trạng của Úc Phi lúc này quả thực diệu kỳ không sao tả xiết.
 
-“Cậu không thấy khó chịu à?”
+“Em không thấy khó chịu à?”
 
 Sau khi xuống tàu, Lương Trì Ngộ nhận lấy chai nước Úc Phi đưa tới, uống hai ngụm mới miễn cưỡng đè nén được cơn buồn nôn cuộn trào trong dạ dày, kết quả Úc Phi lại chẳng có vẻ gì là bị ảnh hưởng, cứ như vừa nãy chỉ đi dạo vài phút trên đường bằng phẳng vậy.
 
-“Bảo bối, tôi không sao, nếu anh thấy khó chịu thì chúng ta đi nghỉ một lát trước nhé.” Úc Phi đỡ Lương Trì Ngộ đi tới cạnh ghế dài, ra hiệu bảo anh ngồi xuống.
+“Bảo bối, em không sao, nếu anh thấy khó chịu thì chúng ta đi nghỉ một lát trước nhé.” Úc Phi đỡ Lương Trì Ngộ đi tới cạnh ghế dài, ra hiệu bảo anh ngồi xuống.
 
 Nghe Úc Phi gọi “bảo bối”, Lương Trì Ngộ vô thức liếc nhìn xung quanh, trông thấy lác đác vài nhân viên công tác ở phía xa.
 
@@ -172,9 +172,9 @@ Mà Lương Trì Ngộ trước khi bước vào nhà ma tự nhiên cũng ôm t
 
 Có điều, nhìn bộ dạng kia thì chắc chắn Úc Phi không sợ ma.
 
-“Tôi sợ ma.” Lương Trì Ngộ đột ngột nắm chặt tay Úc Phi, xoay người nhíu mày nói với hắn.
+“Anh sợ ma.” Lương Trì Ngộ đột ngột nắm chặt tay Úc Phi, xoay người nhíu mày nói với hắn.
 
-“Bảo bối, đừng sợ, anh sợ thì cứ chui vào lòng tôi, tôi bảo vệ anh.” Úc Phi toại nguyện biết được bạn trai mình sợ ma, lập tức kéo phắt Lương Trì Ngộ ôm gọn vào lòng.
+“Bảo bối, đừng sợ, anh sợ thì cứ chui vào lòng em, em bảo vệ anh.” Úc Phi toại nguyện biết được bạn trai mình sợ ma, lập tức kéo phắt Lương Trì Ngộ ôm gọn vào lòng.
 
 Lương Trì Ngộ: ……Cũng không cần phải nhanh tới mức đó.
 

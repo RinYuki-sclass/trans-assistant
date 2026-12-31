@@ -112,7 +112,7 @@ Lương Trì Ngộ rất kiên nhẫn đứng nguyên tại chỗ chờ đợi c
 
 Mà Úc Phi vì được người mình thích tỏ tình, ban đầu có chút được sủng mà lo sợ, nhưng rất nhanh liền phản ứng lại.
 
-Thế là chỉ thấy Úc Phi lập tức vươn tay phải, ôm chặt Lương Trì Ngộ đang đứng ngay trước mắt vào lòng, rồi cúi đầu ghé sát bên tai anh, dịu dàng cất giọng: “Đương nhiên muốn rồi, bạn trai của tôi.”
+Thế là chỉ thấy Úc Phi lập tức vươn tay phải, ôm chặt Lương Trì Ngộ đang đứng ngay trước mắt vào lòng, rồi cúi đầu ghé sát bên tai anh, dịu dàng cất giọng: “Đương nhiên muốn rồi, bạn trai của em.”
 
 Một người bạn trai tuyệt vời đến thế, mình sao nỡ không muốn cho được……
 
@@ -122,7 +122,7 @@ Còn Lương Trì Ngộ sau khi nhận được câu trả lời của Úc Phi, 
 
 Sau đó mặc sức tận hưởng cái ôm độc nhất vô nhị thuộc về riêng mình.
 
-Ôm hồi lâu, Lương Trì Ngộ khẽ đẩy ngực Úc Phi một cái, giọng nói rầu rĩ nghèn nghẹt vang lên: “Buông ra trước đi, còn có quà tặng cậu nữa.”
+Ôm hồi lâu, Lương Trì Ngộ khẽ đẩy ngực Úc Phi một cái, giọng nói rầu rĩ nghèn nghẹt vang lên: “Buông ra trước đi, còn có quà tặng em nữa.”
 
 “Ừ.” Úc Phi ngoan ngoãn buông tay, nhưng đợi Lương Trì Ngộ tách ra lại nhanh chóng nắm lấy tay trái anh, rồi đan chặt mười ngón tay.
 
@@ -132,7 +132,7 @@ Cảm nhận hơi ấm truyền tới từ lòng bàn tay, Lương Trì Ngộ kh
 
 Hoa hồng Cappuccino mang nét cổ điển lãng mạn, xen lẫn hồng đỏ Carola và hồng sô-cô-la nhiều nhánh, chỉ một ánh nhìn đã cướp trọn toàn bộ sự chú ý của người xem. Bên cạnh còn thấp thoáng cỏ đuôi chồn, hoa ren trắng cùng vài lá bạch đàn điểm xuyết, càng tôn lên vẻ kiều diễm của những đóa hồng ở giữa.
 
-“Cậu…… có thích không?”
+“Em…… có thích không?”
 
 Lương Trì Ngộ nhấc bó hoa hồng kia đưa tới trước mặt Úc Phi, khẽ giọng hỏi, nhưng trong ngữ điệu hiển nhiên vẫn mang theo một tia lo lắng.
 
@@ -146,7 +146,7 @@ Anh tặng thì sao tôi có thể không thích cho được……
 
 Lúc Úc Phi còn đang say sưa với hương hoa hồng, Lương Trì Ngộ lại lấy ra một chiếc hộp.
 
-“Tôi đeo giúp cậu nhé?”
+“Anh đeo giúp em nhé?”
 
 Úc Phi ngước mắt nhìn sang, liền trông thấy Lương Trì Ngộ lấy từ trong chiếc hộp nhỏ màu đen ra một sợi dây chuyền có hai tông màu chủ đạo là bạc và đen.
 
@@ -166,7 +166,7 @@ Nhưng Lương Trì Ngộ lần này lại không hề bị ánh mắt của Úc
 
 Cùng đeo xong dây chuyền, Lương Trì Ngộ nắm tay Úc Phi đi vào trong biệt thự; dù sao cũng đã cuối thu, đứng ngoài trời lâu vẫn hơi lạnh.
 
-“Tôi muốn đi tắm rửa một chút trước, cậu cũng đi tắm đi.” Lương Trì Ngộ bảo Úc Phi như vậy.
+“Anh muốn đi tắm rửa một chút trước, em cũng đi tắm đi.” Lương Trì Ngộ bảo Úc Phi như vậy.
 
 Thật ra ý ban đầu của Lương Trì Ngộ là hôm nay đã đi nhiều nơi như vậy, vẫn nên mau chóng tắm rửa thay bộ đồ thoải mái thì hơn.
 
@@ -194,7 +194,7 @@ Chiếc áo choàng ngủ này vì kiểu dáng không quá thông dụng, nên 
 
 Song nhìn Úc Phi vì mình mà ánh mắt dần trở nên nóng rực, trong lòng Lương Trì Ngộ vẫn bất giác dâng lên mấy phần khoái trá vì kế hoạch thành công.
 
-Ánh mắt rực lửa của Úc Phi khi thấy Lương Trì Ngộ lấy máy sấy tóc ra bắt đầu sấy tóc mới dần dịu lại: “Để tôi sấy cho.” Úc Phi cầm lấy chiếc máy sấy từ tay Lương Trì Ngộ.
+Ánh mắt rực lửa của Úc Phi khi thấy Lương Trì Ngộ lấy máy sấy tóc ra bắt đầu sấy tóc mới dần dịu lại: “Để em sấy cho.” Úc Phi cầm lấy chiếc máy sấy từ tay Lương Trì Ngộ.
 
 Kết quả vừa bước lại gần, Úc Phi lại bị mùi hương gỗ quýt xanh phả thẳng vào mặt làm cho tâm thần chao đảo……
 
@@ -324,7 +324,7 @@ Sáng đến nhường ấy, dường như muốn soi rọi mọi thứ trong m�
 
 Lại qua một hồi lâu, Úc Phi bỗng cất giọng: “Bảo bối, anh đẹp thật đấy……”
 
-Qua chẳng rõ bao lâu nữa, Lương Trì Ngộ khàn giọng lên tiếng, trong giọng nói ngập tràn vẻ rã rời không còn chút sức lực: “Bế tôi đi tắm……”
+Qua chẳng rõ bao lâu nữa, Lương Trì Ngộ khàn giọng lên tiếng, trong giọng nói ngập tràn vẻ rã rời không còn chút sức lực: “Bế anh đi tắm……”
 
 “Được thôi……” Úc Phi vươn tay bế bổng Lương Trì Ngộ bước về phía phòng tắm, trong lòng còn thoáng qua một tia tiếc nuối.
 
