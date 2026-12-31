@@ -210,6 +210,7 @@
   .pin-dot.bike { background: #15803d; }
   .pin-dot.stay { background: #7c3aed; }
   .pin-dot.food { background: #e11d48; }
+  .pin-dot.drink { background: #92400e; }
   .pin-dot.main { background: var(--primary); }
   .pin-dot.opt { background: var(--accent); }
   .pin-dot.skip { background: #94a3b8; }
@@ -229,6 +230,7 @@
   .vt-marker.bike { width: 32px; height: 30px; border-radius: 8px; background: #15803d; font-size: 11px; }
   .vt-marker.stay { width: 30px; height: 30px; border-radius: 8px; background: #7c3aed; font-size: 11px; }
   .vt-marker.food { width: 32px; height: 30px; border-radius: 8px; background: #e11d48; font-size: 11px; }
+  .vt-marker.drink { width: 32px; height: 30px; border-radius: 8px; background: #92400e; font-size: 11px; }
   .vt-marker.main { background: #0b6e8a; }
   .vt-marker.opt { background: #b87414; }
   .vt-marker.skip { background: #64748b; }
@@ -237,6 +239,135 @@
   .vt-popup .pop-links { display: flex; gap: 8px; margin-top: 7px; flex-wrap: wrap; }
   .vt-popup .pop-links a { font-size: 12px; font-weight: 700; color: #0b6e8a; text-decoration: none; }
   .vt-popup .pop-links a.tt { color: #111827; }
+
+  /* Hồ Mây Park Interactive Map */
+  .map-mode-switch {
+    display: inline-flex; gap: 6px; padding: 5px;
+    background: var(--surface-soft); border: 1px solid var(--border);
+    border-radius: 12px; margin-bottom: 14px; flex-wrap: wrap;
+  }
+  .map-mode-btn {
+    border: none; background: transparent; color: var(--muted);
+    font-family: inherit; font-size: 13px; font-weight: 700;
+    padding: 8px 14px; border-radius: 8px; cursor: pointer;
+    display: inline-flex; align-items: center; gap: 6px; transition: all .15s;
+  }
+  .map-mode-btn:hover { color: var(--text); }
+  .map-mode-btn.active { background: #fff; color: var(--primary); box-shadow: 0 2px 6px rgba(15, 37, 48, 0.08); }
+  #hoMayMap {
+    width: 100%; height: 540px; border-radius: var(--radius-sm);
+    border: 1px solid var(--border); background: #0d4b58; z-index: 1;
+  }
+  @media (max-width: 640px) { #hoMayMap { height: 400px; } }
+  .hm-show-strip {
+    display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px;
+  }
+  .hm-show-chip {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 6px 11px; border-radius: 10px; font-size: 12px; font-weight: 600;
+    background: #fff8eb; border: 1px solid #f3d49c; color: #7c4a03;
+    cursor: pointer; transition: all .15s; font-family: inherit;
+  }
+  .hm-show-chip:hover { background: #fef0d3; border-color: #d4a017; }
+  .hm-show-chip.highlight { background: #fef2f2; border-color: #f8b4b4; color: #991b1b; }
+  .hm-show-chip.highlight:hover { background: #fee2e2; border-color: #e31e24; }
+  .hm-marker-icon { background: transparent !important; border: none !important; }
+  .hm-marker {
+    width: 24px; height: 24px; border-radius: 50%;
+    display: grid; place-items: center;
+    color: #fff; font-weight: 800; font-size: 10.5px;
+    border: 2px solid #fff;
+    box-shadow: 0 2px 7px rgba(0, 0, 0, 0.42);
+    transition: transform .15s, box-shadow .15s;
+    position: relative;
+  }
+  .hm-marker:hover { transform: scale(1.22); z-index: 10; }
+  .hm-marker.zone-eco { background: #f58220; }
+  .hm-marker.zone-fun { background: #e31e24; }
+  .hm-marker.zone-culture { background: #c4920b; }
+  .hm-marker.zone-resort { background: #008fd5; }
+  .hm-marker.zone-food { background: #1e3a8a; }
+  .hm-marker.zone-infra { width: 28px; height: 24px; border-radius: 7px; background: #0f2530; font-size: 11px; }
+  .hm-marker.is-want { box-shadow: 0 0 0 3px #e11d48, 0 2px 8px rgba(0,0,0,0.45); }
+  .hm-marker.is-done { box-shadow: 0 0 0 3px #16a34a, 0 2px 8px rgba(0,0,0,0.45); opacity: 0.92; }
+  .hm-marker.is-must { transform: scale(1.12); }
+  .hm-marker-badge {
+    position: absolute; top: -6px; right: -6px;
+    font-size: 10px; line-height: 1; background: #fff; border-radius: 999px;
+    padding: 1px 2px; box-shadow: 0 1px 3px rgba(0,0,0,0.3);
+  }
+  .hm-dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
+  .hm-dot.eco { background: #f58220; }
+  .hm-dot.fun { background: #e31e24; }
+  .hm-dot.culture { background: #c4920b; }
+  .hm-dot.resort { background: #008fd5; }
+  .hm-dot.food { background: #1e3a8a; }
+  .hm-dot.infra { background: #0f2530; }
+  .hm-pop-actions { display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap; }
+  .hm-pop-btn {
+    border: 1px solid var(--border-strong); background: #fff; color: var(--text);
+    font-family: inherit; font-size: 11.5px; font-weight: 700;
+    padding: 4px 9px; border-radius: 7px; cursor: pointer; transition: all .15s;
+  }
+  .hm-pop-btn:hover { background: var(--surface-soft); }
+  .hm-pop-btn.active-want { background: #fff1f2; border-color: #e11d48; color: #be123c; }
+  .hm-pop-btn.active-done { background: #ecfdf5; border-color: #16a34a; color: #15803d; }
+  .hm-route-flow { animation: hmRouteFlow 1.1s linear infinite; }
+  @keyframes hmRouteFlow { from { stroke-dashoffset: 22; } to { stroke-dashoffset: 0; } }
+  .hm-route-bar {
+    margin-top: 12px; padding: 10px 12px;
+    background: #faf5ff; border: 1px solid #e9d5ff; border-radius: 10px;
+    display: flex; flex-direction: column; gap: 7px;
+  }
+  .hm-route-bar-head {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;
+    font-size: 12.5px; font-weight: 700; color: #6b21a8;
+  }
+  .hm-route-steps { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+  .hm-route-step {
+    display: inline-flex; align-items: center; gap: 4px;
+    padding: 3px 8px; border-radius: 999px;
+    background: #fff; border: 1px solid #d8b4fe; color: #3b0764;
+    font-size: 11.5px; font-weight: 600; cursor: pointer; font-family: inherit;
+    transition: all .15s;
+  }
+  .hm-route-step:hover { background: #f3e8ff; border-color: #a855f7; }
+  .hm-route-step.is-done { background: #ecfdf5; border-color: #86efac; color: #166534; }
+  .hm-route-step.is-night { border-color: #fcd34d; background: #fffbeb; color: #78350f; }
+  .hm-route-step.is-night:hover { background: #fef3c7; border-color: #f59e0b; }
+  .hm-route-arrow { color: #a855f7; font-size: 11px; font-weight: 800; }
+  .hm-route-arrow.night { color: #d97706; }
+  .hm-route-row { display: flex; flex-direction: column; gap: 4px; }
+  .hm-route-row-lbl { font-size: 11.5px; font-weight: 800; display: inline-flex; align-items: center; gap: 6px; }
+  .hm-session-tag { font-size: 10.5px; font-weight: 700; padding: 1px 6px; border-radius: 999px; white-space: nowrap; }
+  .hm-session-tag.day { background: #fef3c7; color: #92400e; }
+  .hm-session-tag.night { background: #ede9fe; color: #5b21b6; }
+  .hm-session-tag.both { background: #e0f2fe; color: #075985; }
+  .hm-map-wrap { position: relative; min-width: 0; }
+  .hm-fs-bar { display: none; }
+  .hm-map-wrap.is-fullscreen {
+    position: fixed; inset: 0; z-index: 9999;
+    background: #0d4b58; display: flex; flex-direction: column;
+    padding: 0; margin: 0;
+  }
+  .hm-map-wrap.is-fullscreen .hm-fs-bar {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 10px; flex-wrap: wrap; padding: 10px 14px;
+    background: rgba(15, 37, 48, 0.94); color: #fff;
+    border-bottom: 1px solid rgba(255,255,255,0.14);
+    flex-shrink: 0;
+  }
+  .hm-map-wrap.is-fullscreen #hoMayMap {
+    flex: 1; height: auto !important; border: none; border-radius: 0;
+  }
+  .hm-sb-want {
+    margin-left: auto; border: 1px solid var(--border); background: #fff;
+    border-radius: 7px; padding: 2px 7px; font-size: 12px; line-height: 1.3;
+    cursor: pointer; flex-shrink: 0; transition: all .15s;
+  }
+  .hm-sb-want:hover { border-color: #fda4af; background: #fff1f2; }
+  .hm-sb-want.active { border-color: #e11d48; background: #fff1f2; color: #be123c; }
+  .modal.modal-wide { max-width: 1140px; }
 
   /* Place Directory Grid */
   .places-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
@@ -278,9 +409,9 @@
   .member-chip button { border: none; background: transparent; color: var(--primary); cursor: pointer; font-weight: 800; padding: 0; font-size: 13px; }
 
   /* Tables */
-  .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius-sm); }
-  table { width: 100%; border-collapse: collapse; min-width: 600px; background: #fff; }
-  th { background: var(--surface-soft); color: #4a5562; font-size: 12px; font-weight: 700; text-align: left; padding: 9px 11px; border-bottom: 1px solid var(--border); white-space: nowrap; }
+  .table-wrap { overflow: auto; max-height: 68vh; border: 1px solid var(--border); border-radius: var(--radius-sm); }
+  table { width: 100%; border-collapse: separate; border-spacing: 0; min-width: 600px; background: #fff; }
+  th { position: sticky; top: 0; z-index: 5; background: var(--surface-soft); color: #4a5562; font-size: 12px; font-weight: 700; text-align: left; padding: 9px 11px; border-bottom: 1px solid var(--border); box-shadow: inset 0 -1px 0 var(--border); white-space: nowrap; }
   td { padding: 8px 11px; border-bottom: 1px solid #f1ede4; vertical-align: middle; font-size: 13.5px; }
   tr:last-child td { border-bottom: none; }
   .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
@@ -356,15 +487,57 @@
   .menu-sep { height: 1px; background: var(--border); margin: 5px 0; }
 
   .matrix-sub { display: block; font-size: 10.5px; color: var(--muted); font-weight: 500; margin-top: 2px; }
-  .matrix-pos { color: var(--danger); font-weight: 700; }
-  .matrix-neg { color: var(--success); font-weight: 700; }
+  .matrix-pos { color: var(--success); font-weight: 700; }
+  .matrix-neg { color: var(--danger); font-weight: 700; }
   .matrix-zero { color: var(--muted); }
   .matrix-total-row td { background: #f2f8f9; border-top: 2px solid var(--border-strong); font-weight: 800; font-size: 13.5px; }
+  .print-sheet { display: none; }
+  @page { size: A4 portrait; margin: 11mm 12mm; }
   @media print {
-    .topbar, .top-actions, .inline-form, .btn, .btn-icon, .no-print { display: none !important; }
-    body { background: #fff; }
-    .panel { display: block !important; page-break-after: always; }
-    .card, .summary-card { box-shadow: none; border-color: #ccc; }
+    * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+    html, body { background: #fff !important; margin: 0; padding: 0; }
+    .topbar, .container, .modal-backdrop, .toast, .no-print { display: none !important; }
+    .print-sheet { display: block !important; color: #0f2530; font-family: var(--font); font-size: 11px; line-height: 1.42; }
+    .ps-hero {
+      background: linear-gradient(135deg, #074c61, #0b6e8a) !important;
+      color: #fff !important; border-radius: 12px; padding: 14px 18px; margin-bottom: 12px;
+      display: flex; justify-content: space-between; align-items: center; gap: 12px;
+    }
+    .ps-hero h1 { margin: 0 0 3px; font-size: 20px; font-family: "Fraunces", Georgia, serif; }
+    .ps-hero p { margin: 0; font-size: 11.5px; opacity: 0.92; }
+    .ps-sec { margin-bottom: 14px; }
+    .ps-sec.page-break { break-before: page; page-break-before: always; }
+    .ps-sec-title {
+      font-size: 13.5px; font-weight: 800; color: #074c61;
+      border-bottom: 2px solid #0b6e8a; padding-bottom: 3px; margin: 0 0 8px;
+      break-after: avoid; page-break-after: avoid;
+    }
+    .ps-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 10px; }
+    .ps-grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .ps-box { border: 1px solid #cbd5e1; border-radius: 8px; padding: 8px 10px; background: #f8fafc !important; break-inside: avoid; }
+    .ps-box h4 { margin: 0 0 3px; font-size: 11.5px; color: #0b6e8a; }
+    .ps-box p { margin: 0; font-size: 10.5px; color: #334155; }
+    .ps-table { width: 100%; border-collapse: collapse; margin-bottom: 8px; font-size: 10.5px; }
+    .ps-table thead { display: table-header-group; }
+    .ps-table tr { break-inside: avoid; page-break-inside: avoid; }
+    .ps-table th, .ps-table td { border: 1px solid #cbd5e1; padding: 4px 6px; text-align: left; vertical-align: top; }
+    .ps-table th { background: #edf3f6 !important; color: #0f2530; font-weight: 700; }
+    .ps-table td.num, .ps-table th.num { text-align: right; white-space: nowrap; }
+    .ps-table td.center, .ps-table th.center { text-align: center; }
+    .ps-day { border: 1px solid #cbd5e1; border-radius: 8px; padding: 8px 10px; margin-bottom: 10px; break-inside: avoid; }
+    .ps-day-head { font-size: 12px; font-weight: 800; color: #074c61; margin-bottom: 3px; }
+    .ps-day-meta { font-size: 10px; color: #475569; margin-bottom: 6px; }
+    .ps-badge { display: inline-block; padding: 1px 6px; border-radius: 999px; font-size: 9.5px; font-weight: 700; border: 1px solid #cbd5e1; background: #f1f5f9 !important; }
+    .ps-badge.main { background: #e1f2f6 !important; border-color: #0b6e8a; color: #074c61; }
+    .ps-badge.night { background: #ede9fe !important; border-color: #7c3aed; color: #5b21b6; }
+    .ps-badge.day { background: #fef3c7 !important; border-color: #d97706; color: #92400e; }
+    .ps-map-img { width: 100%; height: auto; border-radius: 8px; border: 1px solid #cbd5e1; display: block; margin: 6px 0 8px; }
+    .ps-check-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 4px 12px; font-size: 10.5px; }
+    .ps-check-item { display: flex; gap: 5px; align-items: baseline; padding: 2px 0; border-bottom: 1px dashed #e2e8f0; break-inside: avoid; }
+    .ps-pack-group { border: 1px solid #cbd5e1; border-radius: 8px; padding: 7px 10px; margin-bottom: 8px; background: #fff; break-inside: avoid; }
+    .ps-pack-head { display: flex; justify-content: space-between; align-items: center; font-size: 11px; font-weight: 800; color: #074c61; background: #edf3f6 !important; margin: -7px -10px 6px; padding: 5px 10px; border-bottom: 1px solid #cbd5e1; border-radius: 7px 7px 0 0; }
+    .ps-pack-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px 10px; font-size: 10px; }
+    .ps-pack-item { display: flex; gap: 4px; align-items: baseline; padding: 2px 0; border-bottom: 1px dotted #e2e8f0; }
   }
 </style>
 </head>
@@ -384,8 +557,7 @@
         <span class="sync-dot"></span>
         <span id="syncPillLabel">Lưu máy này</span>
       </button>
-      <button class="btn" onclick="exportExcel()">📊 Xuất Excel</button>
-      <button class="btn" onclick="window.print()">🖨 In / PDF</button>
+      <button class="btn" onclick="openPrintModal()">🖨 In / PDF</button>
       <div class="menu-wrap">
         <button class="btn" onclick="toggleMenu(event)">☰ JSON & Khác</button>
         <div class="menu-list" id="moreMenu">
@@ -419,6 +591,7 @@
   <div class="modal" id="modalBox"></div>
 </div>
 <div class="toast" id="toast"></div>
+<div id="printSheet" class="print-sheet"></div>
 
 <script>
 const STORAGE_KEY = 'vung_tau_group_planner_v5';
@@ -492,10 +665,9 @@ const VUNG_TAU_PLACES = [
   { id:'p12', stt:11, name:'Tháp Tam Thắng', address:'Giao lộ Thùy Vân & Lê Hồng Phong, Bãi Sau, Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Thap+Tam+Thang+Thuy+Van+Vung+Tau', price:'Miễn phí', type:'Check-in / Quảng trường', rating:'', fatigue:1, costRating:1, tiktokUrl:'', schedule:'08/01/2027 (T6) - Tối', dayKey:'day1', priority:'Đi chính', coords:[10.3454,107.0973], note:'Nằm trong Quảng trường Tam Thắng (Công viên Thùy Vân), lên đèn đẹp buổi tối' },
   { id:'p13', stt:12, name:'Chợ đêm Vũng Tàu', address:'Hẻm 151 Thùy Vân (Nguyễn Biểu – Đào Duy Từ), Bãi Sau, Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Cho+dem+Vung+Tau+151+Thuy+Van', price:'', type:'Ăn uống / Chợ đêm', rating:'', fatigue:2, costRating:2, tiktokUrl:'', schedule:'08/01/2027 (T6) - Tối', dayKey:'day1', priority:'Đi chính', coords:[10.3401,107.0909], note:'Mở ~15:00–01:00 (đông nhất 19:00–22:00), ngay sau The Imperial Hotel' },
   { id:'p14', stt:13, name:'Công viên Vũng Tàu (Công viên Thùy Vân)', address:'Dọc đường Thùy Vân, Bãi Sau, Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Cong+vien+Thuy+Van+Vung+Tau', price:'Miễn phí', type:'Dạo biển / Công viên', rating:'', fatigue:1, costRating:1, tiktokUrl:'', schedule:'08/01/2027 (T6) - Tối', dayKey:'day1', priority:'Tùy chọn', coords:[10.3398,107.0932], note:'Dạo biển mát mẻ buổi tối, nối liền Tháp Tam Thắng (đã hạ xuống Tùy chọn)' },
-  { id:'p15', stt:14, name:'Moco Coffee (Long Hải)', address:'445 Nguyễn Tất Thành, Long Hải, Bà Rịa - Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=The+Moco+Coffee+445+Nguyen+Tat+Thanh+Long+Hai', price:'', type:'Check-in / Cà phê', rating:'', fatigue:2, costRating:2, tiktokUrl:'', schedule:'-', dayKey:'', priority:'Tùy chọn', coords:[10.3981,107.2348], note:'Giờ mở 07:00–22:00 · sát Dinh Cô (~1,3 km), để tùy chọn do Ngày 2 đi trọn Hồ Mây' },
-  { id:'p16', stt:15, name:'Tượng Chúa Kitô Vua', address:'02 Hạ Long, đỉnh Núi Nhỏ (Tao Phùng), Phường 2, TP. Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Tuong+Chua+Kito+Vua+Vung+Tau', price:'Miễn phí', type:'Di tích / Tâm linh', rating:'', fatigue:5, costRating:1, tiktokUrl:'', schedule:'10/01/2027 (CN) - 07:30–09:30 (sáng mát)', dayKey:'day3', priority:'Đi chính', coords:[10.3264,107.0844], note:'Giờ mở 07:00–17:00 (nghỉ trưa ~11:30–13:30) · đi sáng sớm sau ăn sáng, né trọn giờ nắng & nghỉ trưa; nhớ mặc đồ kín đáo khi vào tượng' },
-  { id:'p17', stt:16, name:'Hòn Bà (Miếu Hòn Bà)', address:'Bãi Sau, cách Mũi Nghinh Phong ~200m, Phường 2, TP. Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Hon+Ba+Vung+Tau', price:'Miễn phí', type:'Di tích / Tâm linh', rating:'', fatigue:2, costRating:1, tiktokUrl:'', schedule:'09/01/2027 (T7) - 07:00–09:00 (sau ăn sáng)', dayKey:'day2', priority:'Đi chính', coords:[10.3167,107.0833], note:'Cách Mũi Nghinh Phong ~200m, ưu tiên đi sáng Ngày 2 sau ăn sáng & đúng giờ nước rút (không đi buổi chiều). Check lại giờ thủy triều tháng 1/2027 & mang giày/dép bám tốt (đá trơn, vỏ hàu).' },
-  { id:'p18', stt:17, name:'Trận địa pháo cổ & hầm thủy lôi Núi Lớn', address:'Hẻm 444 Trần Phú, sườn Núi Lớn, Phường 5, TP. Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Tran+dia+phao+co+Nui+Lon+444+Tran+Phu+Vung+Tau', price:'Miễn phí', type:'Di tích lịch sử', rating:'', fatigue:3, costRating:1, tiktokUrl:'', schedule:'10/01/2027 (CN) - 13:15–15:00', dayKey:'day3', priority:'Đi chính', coords:[10.3568,107.0636], note:'Giờ mở 08:00–17:00 · Di tích quốc gia (6 khẩu pháo cổ Pháp & hầm thủy lôi Nhật). Đường lên dốc sườn núi ~1,5 km từ hẻm 444 Trần Phú; đi chiều Ngày 3 trước khi lên xe khách 16:00 về.' }
+  { id:'p16', stt:14, name:'Tượng Chúa Kitô Vua', address:'02 Hạ Long, đỉnh Núi Nhỏ (Tao Phùng), Phường 2, TP. Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Tuong+Chua+Kito+Vua+Vung+Tau', price:'Miễn phí', type:'Di tích / Tâm linh', rating:'', fatigue:5, costRating:1, tiktokUrl:'', schedule:'10/01/2027 (CN) - 07:30–09:30 (sáng mát)', dayKey:'day3', priority:'Đi chính', coords:[10.3264,107.0844], note:'Giờ mở 07:00–17:00 (nghỉ trưa ~11:30–13:30) · đi sáng sớm sau ăn sáng, né trọn giờ nắng & nghỉ trưa; nhớ mặc đồ kín đáo khi vào tượng' },
+  { id:'p17', stt:15, name:'Hòn Bà (Miếu Hòn Bà)', address:'Bãi Sau, cách Mũi Nghinh Phong ~200m, Phường 2, TP. Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Hon+Ba+Vung+Tau', price:'Miễn phí', type:'Di tích / Tâm linh', rating:'', fatigue:2, costRating:1, tiktokUrl:'', schedule:'09/01/2027 (T7) - 07:00–09:00 (sau ăn sáng)', dayKey:'day2', priority:'Đi chính', coords:[10.3167,107.0833], note:'Cách Mũi Nghinh Phong ~200m, ưu tiên đi sáng Ngày 2 sau ăn sáng & đúng giờ nước rút (không đi buổi chiều). Check lại giờ thủy triều tháng 1/2027 & mang giày/dép bám tốt (đá trơn, vỏ hàu).' },
+  { id:'p18', stt:16, name:'Trận địa pháo cổ & hầm thủy lôi Núi Lớn', address:'Hẻm 444 Trần Phú, sườn Núi Lớn, Phường 5, TP. Vũng Tàu', mapsUrl:'https://www.google.com/maps/search/?api=1&query=Tran+dia+phao+co+Nui+Lon+444+Tran+Phu+Vung+Tau', price:'Miễn phí', type:'Di tích lịch sử', rating:'', fatigue:3, costRating:1, tiktokUrl:'', schedule:'10/01/2027 (CN) - 13:15–15:00', dayKey:'day3', priority:'Đi chính', coords:[10.3568,107.0636], note:'Giờ mở 08:00–17:00 · Di tích quốc gia (6 khẩu pháo cổ Pháp & hầm thủy lôi Nhật). Đường lên dốc sườn núi ~1,5 km từ hẻm 444 Trần Phú; đi chiều Ngày 3 trước khi lên xe khách 16:00 về.' }
 ];
 
 const ACCOMMODATION_SUGGESTIONS = [
@@ -527,6 +699,7 @@ function getVungTauDefaultData() {
       ]
     },
     visitedPlaces: {},
+    hoMay: { want: {}, done: {} },
     budgetItems: [
       { id: 'b1', category: 'Di chuyển', info: 'Tàu cao tốc chiều đi (2 nữ)', note: 'Nhông & Chou (350k/người)', qty: 2, unitPrice: 350000 },
       { id: 'b1b', category: 'Di chuyển', info: 'Xe khách chiều về (2 nữ)', note: 'Nhông & Chou (200k/người)', qty: 2, unitPrice: 200000 },
@@ -575,18 +748,6 @@ function getVungTauDefaultData() {
         },
         {
           id: uid('rs'), confirmed: false,
-          name: 'Quán Hàu Sữa Quý Mập (Phước Hải)',
-          address: 'Đường Trần Hưng Đạo, bờ kè Phước Hải, Đất Đỏ, Bà Rịa – Vũng Tàu',
-          date: '2027-01-09', meal: 'Trưa',
-          priceFrom: 100000, priceTo: 200000,
-          phone: '', bookedBy: 'Cả nhóm',
-          mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Quan+Hau+Sua+Quy+Map+Phuoc+Hai+Ba+Ria+Vung+Tau',
-          coords: [10.4258, 107.2959],
-          reviewUrl: 'https://bloganchoi.com/review-quan-hau-sua-quy-map-o-phuoc-hai-vung-tau/',
-          note: 'Giờ mở: 09:00–21:00 • Sát bờ kè Phước Hải, cách trung tâm VT ~16 km (hợp ghé sau Dinh Cô Long Hải)'
-        },
-        {
-          id: uid('rs'), confirmed: false,
           name: 'Buffet Chay Liên Tâm',
           address: 'A8-6/2 Trung Tâm Đô Thị Chí Linh, Phường Rạch Dừa (P.10 cũ), TP. Vũng Tàu',
           date: '2027-01-08', meal: 'Trưa / Tối',
@@ -606,17 +767,6 @@ function getVungTauDefaultData() {
           mapsUrl: 'https://www.google.com/maps/search/?api=1&query=130+Ha+Long+Phuong+2+Vung+Tau',
           coords: [10.3338, 107.0725],
           note: 'Giờ mở tham khảo: T2–T6 (06:00–13:00 & 16:00–22:00), T7–CN (06:00–22:00) • Đường biển Hạ Long, tiện đường từ Bãi Sau qua cáp treo Hồ Mây'
-        },
-        {
-          id: 'rs_nguyen_hoang_bakery', confirmed: false,
-          name: 'Nguyễn Hoàng Bakery (Bông lan trứng muối)',
-          address: '08 Hoàng Hoa Thám, Phường 2, TP. Vũng Tàu',
-          date: '2027-01-10', meal: 'Ăn vặt / Mua quà',
-          priceFrom: 35000, priceTo: 60000,
-          phone: '', bookedBy: 'Cả nhóm',
-          mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Nguyen+Hoang+Bakery+08+Hoang+Hoa+Tham+Vung+Tau',
-          coords: [10.3408, 107.0830],
-          note: 'Giờ mở: 06:30–22:00 • Bông lan trứng muối cốt mềm mịn, mix sốt phô mai/lava/bơ trứng/kim sa. CN khác: 67 Nam Kỳ Khởi Nghĩa (P.3) & 148 Hạ Long (P.2)'
         },
         {
           id: 'rs_hau_ne_tam_nguyen', confirmed: false,
@@ -656,7 +806,7 @@ function getVungTauDefaultData() {
         { id: uid('to'), confirmed: false, date: '2027-01-09', time: '12:00', event: 'Hồ Mây Park & Hồ Mây đêm (3 người)', duration: '12:00–20:45', place: '1A Trần Phú, P.1, Vũng Tàu', contact: '', bookedBy: 'Cả nhóm', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Ho+May+Park+1A+Tran+Phu+Vung+Tau', note: '~500k/người (check lịch show tối T7)' }
       ]
     },
-    itineraryVersion: 14,
+    itineraryVersion: 16,
     itinerary: {
       0: {
         location: 'Bến Bạch Đằng → Bạch Dinh → Moana → Bãi Sau',
@@ -686,7 +836,7 @@ function getVungTauDefaultData() {
         events: [
           { id: 'd2_wake', done: false, time: '06:00', tag: 'Khác', activity: 'Dậy & chuẩn bị giày bám tốt đi Hòn Bà / Mũi Nghinh Phong', mapsUrl: '' },
           { id: 'd2_bf', done: false, time: '06:15', tag: 'Ăn uống', activity: 'Ăn sáng trước khi đi chơi (06:15–07:00)', mapsUrl: '' },
-          { id: 'd2_hb', done: false, time: '07:00', tag: 'Tham quan', activity: 'Hòn Bà (nước rút buổi sáng) + Mũi Nghinh Phong — gom 1 cụm ~2 tiếng (07:00–09:00)', mapsUrl: VUNG_TAU_PLACES[15].mapsUrl },
+          { id: 'd2_hb', done: false, time: '07:00', tag: 'Tham quan', activity: 'Hòn Bà (nước rút buổi sáng) + Mũi Nghinh Phong — gom 1 cụm ~2 tiếng (07:00–09:00)', mapsUrl: VUNG_TAU_PLACES[14].mapsUrl },
           { id: 'd2_rest', done: false, time: '09:15', tag: 'Lưu trú', activity: 'Về KS tắm rửa, nghỉ ngơi hồi sức (~1h45)', mapsUrl: '' },
           { id: 'd2_lu', done: false, time: '11:00', tag: 'Ăn uống', activity: 'Ăn trưa sớm trước khi lên Hồ Mây', mapsUrl: '' },
           { id: 'd2_ticket', done: false, time: '11:45', tag: 'Di chuyển', activity: 'Xuất phát ra cáp treo Hồ Mây mua/đổi vé (~10–15 phút từ Bãi Sau)', mapsUrl: VUNG_TAU_PLACES[4].mapsUrl },
@@ -704,12 +854,12 @@ function getVungTauDefaultData() {
         events: [
           { id: 'd3_wake', done: false, time: '06:15', tag: 'Khác', activity: 'Thức dậy & chuẩn bị đồ kín đáo leo Tượng Chúa Kitô', mapsUrl: '' },
           { id: 'd3_bf', done: false, time: '06:45', tag: 'Ăn uống', activity: 'Ăn sáng trước khi đi chơi (06:45–07:30) — gợi ý: Quán mì mực 130 Hạ Long', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=130+Ha+Long+Phuong+2+Vung+Tau' },
-          { id: 'e9b', done: false, time: '07:30', tag: 'Tham quan', activity: 'Tượng Chúa Kitô Vua — ở ~2 tiếng sáng mát (07:30–09:30 · leo trong vai tượng thoải mái, không dính giờ nghỉ trưa)', mapsUrl: VUNG_TAU_PLACES[14].mapsUrl },
+          { id: 'e9b', done: false, time: '07:30', tag: 'Tham quan', activity: 'Tượng Chúa Kitô Vua — ở ~2 tiếng sáng mát (07:30–09:30 · leo trong vai tượng thoải mái, không dính giờ nghỉ trưa)', mapsUrl: VUNG_TAU_PLACES[13].mapsUrl },
           { id: 'd3_back', done: false, time: '09:30', tag: 'Di chuyển', activity: 'Về KS chuẩn bị check-out', mapsUrl: '' },
           { id: 'e11b', done: false, time: '10:00', tag: 'Lưu trú', activity: 'Trả phòng KS (check-out 90 phút: 10:00–11:30) · dọn vali, tắm thay đồ, kiểm đồ & gửi hành lý', mapsUrl: '' },
           { id: 'd3_lu', done: false, time: '11:30', tag: 'Ăn uống', activity: 'Ăn trưa thong thả (ưu tiên khu Đồ Chiểu / Lê Lai / Trương Công Định / Hoàng Văn Thụ — tránh Bãi Sau, Hoàng Hoa Thám, Võ Thị Sáu)', mapsUrl: '' },
-          { id: 'e12b', done: false, time: '13:15', tag: 'Tham quan', activity: 'Trận địa pháo cổ & hầm thủy lôi Núi Lớn — hẻm 444 Trần Phú (~1h45: 13:15–15:00)', mapsUrl: VUNG_TAU_PLACES[16].mapsUrl },
-          { id: 'd3_gift', done: false, time: '15:00', tag: 'Khác', activity: 'Lấy hành lý & mua quà (gợi ý: Nguyễn Hoàng Bakery — CN 67 Nam Kỳ Khởi Nghĩa hoặc 148 Hạ Long, tránh 08 Hoàng Hoa Thám)', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Nguyen+Hoang+Bakery+67+Nam+Ky+Khoi+Nghia+Vung+Tau' },
+          { id: 'e12b', done: false, time: '13:15', tag: 'Tham quan', activity: 'Trận địa pháo cổ & hầm thủy lôi Núi Lớn — hẻm 444 Trần Phú (~1h45: 13:15–15:00)', mapsUrl: VUNG_TAU_PLACES[15].mapsUrl },
+          { id: 'd3_gift', done: false, time: '15:00', tag: 'Khác', activity: 'Lấy hành lý & mua đặc sản / quà mang về (nếu có)', mapsUrl: '' },
           { id: 'e13', done: false, time: '15:30', tag: 'Di chuyển', activity: '2 nữ trả 1 xe thuê & ra điểm đón xe khách về TP.HCM', mapsUrl: '' },
           { id: 'e14', done: false, time: '16:00', tag: 'Di chuyển', activity: '2 nữ lên xe khách về TP.HCM · Nghiêng chạy xe riêng về TP.HCM', mapsUrl: BUS_VEXERE_ALL_URL },
           { id: 'd3_arr', done: false, time: '18:30', tag: 'Di chuyển', activity: 'Về tới TP.HCM & gọi xe về nhà', mapsUrl: '' },
@@ -725,7 +875,8 @@ function getVungTauDefaultData() {
 function getEmptyData() {
   return {
     trip: { name:'Chuyến đi nhóm mới', type:'Du lịch nhóm', startDate:todayISO(), endDate:addDaysISO(todayISO(),2), scheduleStartHour:'08:00', totalBudget:0, notes:'', destinations:[], members:[{id:uid('mem'),name:'Thành viên 1',phone:''},{id:uid('mem'),name:'Thành viên 2',phone:''}] },
-    visitedPlaces: {}, budgetItems: [], prepTasks: [],
+    visitedPlaces: {},
+    hoMay: { want: {}, done: {} }, budgetItems: [], prepTasks: [],
     packingCategories: DEFAULT_PACKING_CATS.map(c=>({id:uid('pc'),...c})), packingItems: [],
     bookings: { transport:[], flights:[], hotels:[], restaurants:[], tours:[] },
     itinerary: {}, expensesPlanned: [], expensesExtra: []
@@ -775,7 +926,12 @@ let activeDayIdx = 0;
 let packingFilterCat = 'Tất cả';
 let packingFilterMember = 'Tất cả';
 let prepFilterAssignee = 'Tất cả';
-const ALL_MAP_FILTERS = ['ferry', 'bike', 'stay', 'food', 'day1', 'day2', 'day3', 'Đi chính', 'Tùy chọn'];
+function isDrinkPlace(r){
+  const s = `${r?.meal || ''} ${r?.name || ''}`.toLowerCase();
+  return /\b(cafe|cà phê|coffee|trà|nước|drink|katinat|soho)\b/i.test(s);
+}
+let bookingRestFilter = 'all';
+const ALL_MAP_FILTERS = ['ferry', 'bike', 'stay', 'food', 'drink', 'day1', 'day2', 'day3', 'Đi chính', 'Tùy chọn'];
 let mapFilters = new Set(ALL_MAP_FILTERS);
 function setMapFilterOnly(k){ mapFilters = new Set([k]); }
 function toggleMapFilter(k, checked){
@@ -795,6 +951,125 @@ let placePriorityFilter = 'all';
 let placeTypeFilter = 'all';
 let stayFilterArea = 'all';
 let leafletMap = null, markerLayer = null, routeLayer = null;
+let activeMapMode = 'vt';
+let hoMayMap = null, hoMayMarkerLayer = null, hoMayRouteLayer = null;
+const hoMayMarkerMap = {};
+const HO_MAY_MAP_W = 1861, HO_MAY_MAP_H = 812;
+const HO_MAY_CANVAS_IMG = 'maps/ho-may-park-canvas-clean.jpg';
+const HO_MAY_FULL_IMG = 'maps/ho-may-park-full.jpg';
+const HO_MAY_ZONES = {
+  eco:     { label: 'Sinh thái môi trường', color: '#f58220', range: '1–12' },
+  fun:     { label: 'Vui chơi công nghệ cao', color: '#e31e24', range: '14–45' },
+  culture: { label: 'Du lịch văn hóa', color: '#c4920b', range: '46–57' },
+  resort:  { label: 'Nghỉ dưỡng - Hội nghị', color: '#008fd5', range: '58–65' },
+  food:    { label: 'Nhà hàng - Sự kiện', color: '#1e3a8a', range: '66–77' },
+  infra:   { label: 'Cáp treo & Trung chuyển', color: '#0f2530', range: 'Ga / Bus' }
+};
+const HO_MAY_INFRA = [
+  { id:'hm_ga1', num:'G1', zone:'infra', name:'Nhà ga Cáp treo số 1 (Chân núi)', en:'Cable Car Station No.1 · 1A Trần Phú', x:1590, y:735, note:'Điểm mua/đổi vé và lên cáp treo từ đường Trần Phú (~10–15 phút từ Bãi Sau).' },
+  { id:'hm_ga2', num:'G2', zone:'infra', name:'Nhà ga Cáp treo số 2 (Đỉnh núi)', en:'Cable Car Station No.2 · Summit', x:1750, y:305, note:'Cửa đón lên đỉnh Hồ Mây Park & điểm lên cáp treo xuống núi buổi tối.' },
+  { id:'hm_bus1', num:'B1', zone:'infra', name:'Trạm xe trung chuyển (Ga cáp treo)', en:'Shuttle Train · Cable Car Station', x:1678, y:240, note:'Đón xe điện trung chuyển miễn phí từ Ga cáp treo vào Trung tâm KDL.' },
+  { id:'hm_bus2', num:'B2', zone:'infra', name:'Trạm xe trung chuyển (Trung tâm KDL)', en:'Shuttle Train · Central Park', x:1150, y:418, note:'Điểm trung chuyển chính tại Vườn Yêu / Trung tâm KDL, gần khu vui chơi và nhà hàng.' },
+  { id:'hm_coaster2', num:'T2', zone:'infra', name:'Nhà ga Xe trượt dốc số 2', en:'Alpine Coaster Station No.2', x:305, y:612, note:'Trạm dưới của tuyến xe trượt dốc (Alpine Coaster), gần Vườn cây ăn trái.' }
+];
+const HO_MAY_SPOTS = [
+  { id:'hm_1', num:1, zone:'eco', name:'Vườn hoa Bác Hồ', en:'Uncle Ho Garden', x:1812, y:300 },
+  { id:'hm_2', num:2, zone:'eco', name:'Rừng thông', en:'Caribe Pine Forest', x:1370, y:250 },
+  { id:'hm_3', num:3, zone:'eco', name:'Núi tiên', en:'Paradise Mountain', x:1234, y:195 },
+  { id:'hm_4', num:4, zone:'eco', name:'Hồ Mây hạ', en:'Lower Cloud Lake', x:1332, y:552 },
+  { id:'hm_5', num:5, zone:'eco', name:'Thác nước Hồ Mây', en:'Waterfall', x:1225, y:585, mustTry:true },
+  { id:'hm_6', num:6, zone:'eco', name:'Hồ cá Châu Mỹ', en:'Arapaima Lake', x:1188, y:550 },
+  { id:'hm_7', num:7, zone:'eco', name:'Núi yến', en:'Bird Nest Mountain', x:520, y:619 },
+  { id:'hm_8', num:8, zone:'eco', name:'Vườn cây ăn trái', en:'Fruit Garden', x:455, y:534 },
+  { id:'hm_9', num:9, zone:'eco', name:'Khu nuôi trồng', en:'Organic Farm (Dê núi, Cừu, Heo rừng, Hươu nai, Đà điểu)', x:226, y:322 },
+  { id:'hm_10', num:10, zone:'eco', name:'Hồ Mây 2', en:'Cloud Lake 2', x:212, y:452 },
+  { id:'hm_11', num:11, zone:'eco', name:'Khu rừng hoa, hoa anh đào', en:'Cherry Blossom Garden', x:742, y:648, subLabel:'Khu Rừng hoa anh đào (dưới Tượng Phật Di Lặc)', extraCoords:[{ x:1112, y:748, subLabel:'Khu Hoa anh đào (cạnh đường Vi Ba & Xe ngựa 18)' }], mustTry:true },
+  { id:'hm_12', num:12, zone:'eco', name:'Vườn yêu', en:'Love Garden, Central Park', x:1120, y:393, mustTry:true },
+  { id:'hm_14', num:14, zone:'fun', name:'Trò chơi Quick Jump', en:'Quick Jump Game', x:760, y:363 },
+  { id:'hm_15', num:15, zone:'fun', name:'Trò chơi Tarzan', en:'Tarzan Game', x:1171, y:302 },
+  { id:'hm_16', num:16, zone:'fun', name:'Trò chơi đạp vịt', en:'Swan Boat', x:1490, y:514 },
+  { id:'hm_17', num:17, zone:'fun', name:'Câu cá giải trí', en:'Fishing', x:1160, y:537 },
+  { id:'hm_18', num:18, zone:'fun', name:'Xe ngựa tham quan', en:'Horse Carriage', x:1144, y:680 },
+  { id:'hm_19', num:19, zone:'fun', name:'Khu trò chơi cảm giác mạnh', en:'Xe đua F1, Thuyền Rồng, Bạch Tuộc, Xích đu, Siêu nhân', x:874, y:350, mustTry:true },
+  { id:'hm_20', num:20, zone:'fun', name:'Đua xe Drift King', en:'Drift King', x:780, y:268, mustTry:true },
+  { id:'hm_21', num:21, zone:'fun', name:'Trượt cỏ', en:'Ultimate Slide', x:820, y:395, mustTry:true },
+  { id:'hm_22', num:22, zone:'fun', name:'Tàu lượn gia đình', en:'Family Coaster', x:940, y:472 },
+  { id:'hm_23', num:23, zone:'fun', name:'Xe điện đụng', en:'Electric Bumper Car', x:778, y:412 },
+  { id:'hm_24', num:24, zone:'fun', name:'Tháp rơi', en:'Drop Tower', x:1042, y:432 },
+  { id:'hm_25', num:25, zone:'fun', name:'Rạp phim 7D không gian', en:'Fulldome Theatre (7D)', x:1011, y:664, mustTry:true },
+  { id:'hm_26', num:26, zone:'fun', name:'Đu dây lượn (Zipline)', en:'Zipline - Coaster', x:728, y:363, mustTry:true },
+  { id:'hm_27', num:27, zone:'fun', name:'Zipline, Leo núi, Quick Jump', en:'Zipline, Climbing, Quick Jump', x:675, y:296, mustTry:true },
+  { id:'hm_28', num:28, zone:'fun', name:'Đĩa bay', en:'Spinning Disc', x:794, y:306 },
+  { id:'hm_29', num:29, zone:'fun', name:'Khu Video Game trong nhà', en:'Indoor Video Games', x:930, y:424 },
+  { id:'hm_30', num:30, zone:'fun', name:'CLB súng sơn, bắn cung', en:'Paintball & Archery Club', x:557, y:156 },
+  { id:'hm_31', num:31, zone:'fun', name:'Xe trượt dốc (Alpine Coaster)', en:'Alpine Coaster', x:719, y:470, mustTry:true, note:'Trò signature cực đáng chơi ở Hồ Mây, đường trượt dài xuyên rừng.' },
+  { id:'hm_32', num:32, zone:'fun', name:'Công viên nước', en:'Water Park', x:985, y:240, note:'Nhớ mang đồ bơi nếu định chơi khu nước.' },
+  { id:'hm_33', num:33, zone:'fun', name:'Vương quốc thiếu nhi', en:'Children Kingdom', x:1016, y:328 },
+  { id:'hm_34', num:34, zone:'fun', name:'Xe lửa - Xe điện thiếu nhi', en:'Kid Train / Sela Car', x:1070, y:305 },
+  { id:'hm_35', num:35, zone:'fun', name:'Xe cứu hỏa', en:'Fire Brigade', x:1096, y:356 },
+  { id:'hm_36', num:36, zone:'fun', name:'Xích đu', en:'Kid Swings', x:1060, y:363 },
+  { id:'hm_37', num:37, zone:'fun', name:'Ngựa gỗ', en:'Merry Go Round', x:1144, y:359 },
+  { id:'hm_38', num:38, zone:'fun', name:'Máy bay thiếu nhi', en:'Kid Airplane', x:1043, y:239 },
+  { id:'hm_39', num:39, zone:'fun', name:'CLB cưỡi ngựa', en:'Horse Riding Club', x:248, y:406 },
+  { id:'hm_40', num:40, zone:'fun', name:'Trò chơi Sumo', en:'Sumo Game', x:867, y:208 },
+  { id:'hm_41', num:41, zone:'fun', name:'Trò chơi Bóng nước', en:'Water Ball', x:921, y:205 },
+  { id:'hm_42', num:42, zone:'fun', name:'Sân khấu trung tâm, ảo thuật', en:'Central Stage - Magic Show', x:1205, y:462, showTime:'11:30', note:'Ảo thuật tại sân khấu trung tâm lúc 11:30 (lịch có thể thay đổi).' },
+  { id:'hm_43', num:43, zone:'fun', name:'Xiếc thú', en:'Animal Circus at Circle Stage', x:858, y:274, showTime:'10:00 & 15:00', mustTry:true, note:'Suất chiều 15:00 rất khớp lịch nhóm lên núi lúc 12:00!' },
+  { id:'hm_44', num:44, zone:'fun', name:'Sân tennis', en:'Tennis Court', x:744, y:224 },
+  { id:'hm_45', num:45, zone:'fun', name:'SHOW NHẠC NƯỚC - 5D MAPPING', en:'Hồ Mây Grand Show - Water Show', x:1315, y:312, showTime:'19:00 hằng đêm', mustTry:true, note:'Điểm nhấn Hồ Mây đêm (biểu diễn lúc 19:00) · nên tới sớm 15 phút chọn chỗ ngồi đẹp.' },
+  { id:'hm_46', num:46, zone:'culture', name:'Miếu Sơn thần', en:'Mountainous God', x:1726, y:272 },
+  { id:'hm_47', num:47, zone:'culture', name:'Điện thờ các anh hùng dân tộc', en:'The Temple of National Heroes', x:1054, y:195 },
+  { id:'hm_48', num:48, zone:'culture', name:'Quảng trường Trần Hưng Đạo', en:'Tran Hung Dao Square', x:1136, y:162 },
+  { id:'hm_49', num:49, zone:'culture', name:'Hang Belem', en:'Bethlehem Cave', x:1176, y:223 },
+  { id:'hm_50', num:50, zone:'culture', name:'Nhà trưng bày đá phong thủy', en:'Feng Shui Stone Exhibition', x:1046, y:515 },
+  { id:'hm_51', num:51, zone:'culture', name:'Đài ra đa Viba', en:'Historical Rada', x:654, y:208 },
+  { id:'hm_52', num:52, zone:'culture', name:'Phật tích động', en:'Buddha History Cave', x:805, y:534 },
+  { id:'hm_53', num:53, zone:'culture', name:'Tượng Đức phật Di Lặc', en:'Happy Buddha Statue', x:804, y:585, mustTry:true, note:'Tượng Phật Di Lặc lớn trên đỉnh núi, góc nhìn toàn cảnh Vũng Tàu rất đẹp.' },
+  { id:'hm_54', num:54, zone:'culture', name:'Xe tour tham quan', en:'Sight-seeing Tour', x:960, y:552, note:'Tour KDL: 100k người lớn / 50k trẻ em · Tour Trận địa pháo: 150k người lớn / 75k trẻ em.' },
+  { id:'hm_55', num:55, zone:'culture', name:'Chánh điện Hồ Mây', en:'Ho May Temple', x:624, y:588 },
+  { id:'hm_56', num:56, zone:'culture', name:'Tượng Thạch Sanh', en:'Thach Sanh Statue', x:435, y:256 },
+  { id:'hm_57', num:57, zone:'culture', name:'Nhà tưởng niệm Võ Nguyên Giáp', en:'General Vo Nguyen Giap Memorial Temple', x:1186, y:176 },
+  { id:'hm_58', num:58, zone:'resort', name:'Khách sạn Hồ Mây 5', en:'Ho May 5 Hotel', x:1804, y:260 },
+  { id:'hm_59', num:59, zone:'resort', name:'Khách sạn Hồ Mây 1, 2, 3, 4', en:'Hotel Block 1, 2, 3, 4', x:703, y:184 },
+  { id:'hm_60', num:60, zone:'resort', name:'CLB Hồ Mây', en:'Ho May Club', x:834, y:163 },
+  { id:'hm_61', num:61, zone:'resort', name:'Chăm sóc sức khỏe & sắc đẹp', en:'Beauty & Health Care Center', x:786, y:203 },
+  { id:'hm_62', num:62, zone:'resort', name:'Lễ tân khách sạn Hồ Mây', en:'Ho May Reception', x:812, y:230 },
+  { id:'hm_63', num:63, zone:'resort', name:'Dự án biệt thự nghỉ dưỡng', en:'Villa Plan', x:1647, y:346 },
+  { id:'hm_64', num:64, zone:'resort', name:'Khu cắm trại', en:'Camping Site', x:1476, y:265, subLabel:'Khu cắm trại Bắc (cạnh Rừng thông 2)', extraCoords:[{ x:1526, y:360, subLabel:'Khu cắm trại Đông (cạnh Biệt thự 63)' }, { x:1278, y:734, subLabel:'Khu cắm trại Nam (cạnh đường Vi Ba)' }] },
+  { id:'hm_65', num:65, zone:'resort', name:'Khách sạn cáp treo', en:'Cable Car Hotel', x:1587, y:788 },
+  { id:'hm_66', num:66, zone:'food', name:'Trà cung đình', en:'Royal Tea', x:856, y:181 },
+  { id:'hm_67', num:67, zone:'food', name:'Nhà hàng Hồ Mây 1', en:'Ho May 1 Restaurant', x:1440, y:412, note:'Gần khu Nhạc nước & đường ra Ga cáp treo số 2.' },
+  { id:'hm_68', num:68, zone:'food', name:'Nhà hàng Trung Tâm', en:'Central Restaurant', x:1200, y:368, mustTry:true, note:'Vị trí trung tâm ngay sát Khu Nhạc Nước (45) — cực tiện ăn tối 17:30 trước show 19:00!' },
+  { id:'hm_69', num:69, zone:'food', name:'Nhà hàng Hồ Mây 3', en:'Ho May 3 Restaurant', x:666, y:484, note:'Ngay cạnh Xe trượt dốc (31) và khu Tượng Phật Di Lặc (53).' },
+  { id:'hm_70', num:70, zone:'food', name:'Nhà hàng Hồ Mây 4', en:'Ho May 4 Restaurant', x:578, y:186 },
+  { id:'hm_71', num:71, zone:'food', name:'Thức ăn nhanh trung tâm', en:'Fastfood Central Park', x:1300, y:476, note:'Tiện ăn nhẹ buổi chiều bên Hồ Mây hạ.' },
+  { id:'hm_72', num:72, zone:'food', name:'Thức ăn nhanh hồ bơi', en:'Fastfood at Swimming Pool', x:898, y:300 },
+  { id:'hm_73', num:73, zone:'food', name:'Nhà hàng Hồ Mây 2', en:'Ho May 2 Restaurant', x:290, y:486 },
+  { id:'hm_74', num:74, zone:'food', name:'Khu hội nghị', en:'Conference, Meeting Hall Area', x:1081, y:734 },
+  { id:'hm_75', num:75, zone:'food', name:'Cafe Rù Rì', en:'Ru Ri Coffee (Chân núi)', x:1730, y:772 },
+  { id:'hm_76', num:76, zone:'food', name:'Trung tâm hội nghị & tiệc cưới', en:'Weddings - Conferences (Chân núi)', x:1642, y:784 },
+  { id:'hm_77', num:77, zone:'food', name:'Nhà hàng Hải sản Rù Rì', en:'Ru Ri Floating Seafood Restaurant (Chân núi)', x:1708, y:792 }
+];
+const HO_MAY_ALL_ITEMS = [...HO_MAY_INFRA, ...HO_MAY_SPOTS];
+const HO_MAY_DEFAULT_WANT_IDS = ['hm_31', 'hm_26', 'hm_19', 'hm_43', 'hm_53', 'hm_68', 'hm_45'];
+const HO_MAY_NIGHT_ONLY_IDS = new Set(['hm_45', 'hm_58', 'hm_59', 'hm_60', 'hm_64', 'hm_65']);
+const HO_MAY_BOTH_SESSION_IDS = new Set(['hm_ga1', 'hm_ga2', 'hm_bus1', 'hm_bus2', 'hm_5', 'hm_12', 'hm_25', 'hm_29', 'hm_53', 'hm_55', 'hm_62', 'hm_66', 'hm_67', 'hm_68', 'hm_69', 'hm_70', 'hm_71', 'hm_72', 'hm_73', 'hm_74', 'hm_75', 'hm_76', 'hm_77']);
+function getHoMaySession(it){
+  if (HO_MAY_NIGHT_ONLY_IDS.has(it.id)) return 'night';
+  if (HO_MAY_BOTH_SESSION_IDS.has(it.id)) return 'both';
+  return 'day';
+}
+function renderHoMaySessionTag(it){
+  const s = getHoMaySession(it);
+  if (s === 'night') return '<span class="hm-session-tag night">🌙 Buổi tối</span>';
+  if (s === 'both') return '<span class="hm-session-tag both">☀️🌙 Ngày &amp; Đêm</span>';
+  return '<span class="hm-session-tag day">☀️ Ban ngày</span>';
+}
+const ALL_HM_ZONES = ['eco', 'fun', 'culture', 'resort', 'food', 'infra'];
+let hmZoneFilters = new Set(ALL_HM_ZONES);
+let hmQuickFilter = 'all'; // all | day | night | must | show | food | want | done
+let hmSearch = '';
+let hmShowRoute = true;
 
 const EXTRA_DEFAULT_RESTAURANTS = [
   {
@@ -807,17 +1082,6 @@ const EXTRA_DEFAULT_RESTAURANTS = [
     mapsUrl: 'https://www.google.com/maps/search/?api=1&query=130+Ha+Long+Phuong+2+Vung+Tau',
     coords: [10.3338, 107.0725],
     note: 'Giờ mở tham khảo: T2–T6 (06:00–13:00 & 16:00–22:00), T7–CN (06:00–22:00) • Đường biển Hạ Long, tiện đường từ Bãi Sau qua cáp treo Hồ Mây'
-  },
-  {
-    id: 'rs_nguyen_hoang_bakery', confirmed: false,
-    name: 'Nguyễn Hoàng Bakery (Bông lan trứng muối)',
-    address: '08 Hoàng Hoa Thám, Phường 2, TP. Vũng Tàu',
-    date: '2027-01-10', meal: 'Ăn vặt / Mua quà',
-    priceFrom: 35000, priceTo: 60000,
-    phone: '', bookedBy: 'Cả nhóm',
-    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Nguyen+Hoang+Bakery+08+Hoang+Hoa+Tham+Vung+Tau',
-    coords: [10.3408, 107.0830],
-    note: 'Giờ mở: 06:30–22:00 • Bông lan trứng muối cốt mềm mịn, mix sốt phô mai/lava/bơ trứng/kim sa. CN khác: 67 Nam Kỳ Khởi Nghĩa (P.3) & 148 Hạ Long (P.2)'
   },
   {
     id: 'rs_hau_ne_tam_nguyen', confirmed: false,
@@ -893,7 +1157,7 @@ function ensureExtraPackingItems(data){
   return changed;
 }
 
-const LATEST_ITINERARY_VERSION = 14;
+const LATEST_ITINERARY_VERSION = 16;
 function ensureLatestItinerary(data){
   if (!data || typeof data !== 'object') return false;
   if ((Number(data.itineraryVersion) || 0) >= LATEST_ITINERARY_VERSION) return false;
@@ -913,6 +1177,9 @@ function ensureLatestItinerary(data){
 function migrateStateIfNeeded(p){
   if (!p || !p.trip) return getVungTauDefaultData();
   if (!p.visitedPlaces) p.visitedPlaces = {};
+  if (!p.hoMay || typeof p.hoMay !== 'object') p.hoMay = { want: {}, done: {} };
+  if (!p.hoMay.want || typeof p.hoMay.want !== 'object') p.hoMay.want = {};
+  if (!p.hoMay.done || typeof p.hoMay.done !== 'object') p.hoMay.done = {};
   if (!p.bookings) p.bookings = { transport:[], flights:[], hotels:[], restaurants:[], tours:[] };
   if (!Array.isArray(p.prepTasks)) p.prepTasks = [];
   if (!Array.isArray(p.budgetItems)) p.budgetItems = [];
@@ -923,8 +1190,8 @@ function migrateStateIfNeeded(p){
   if (!p.itinerary) p.itinerary = {};
   if (!Array.isArray(p.bookings.restaurants)) p.bookings.restaurants = [];
 
-  // Bỏ A Mập Food (F5) nếu còn trong dữ liệu cũ
-  p.bookings.restaurants = p.bookings.restaurants.filter(r => !/A Mập Food/i.test(r?.name || ''));
+  // Bỏ A Mập Food (F5), quán khu Long Hải / Phước Hải (Quý Mập) và Nguyễn Hoàng Bakery nếu còn trong dữ liệu cũ
+  p.bookings.restaurants = p.bookings.restaurants.filter(r => !/A Mập Food|Quý Mập|Nguyễn Hoàng Bakery/i.test(r?.name || ''));
   ensureExtraRestaurants(p);
   ensureExtraPackingItems(p);
   ensureLatestItinerary(p);
@@ -965,7 +1232,9 @@ async function pushToSheet(quiet=false){
   if (!syncUrl || isPushing) return;
   isPushing = true;
   const pushTs = new Date().toISOString();
-  state.planVersion = MIN_PLAN_VERSION;
+  // Không bao giờ hạ version của dữ liệu khi đồng bộ từ bản web cũ hơn
+  state.planVersion = Math.max(Number(state.planVersion) || 0, MIN_PLAN_VERSION);
+  state.itineraryVersion = Math.max(Number(state.itineraryVersion) || 0, LATEST_ITINERARY_VERSION);
   setSyncStatus('syncing','Đang lưu nhóm...');
   try {
     await fetch(syncUrl, {
@@ -1219,7 +1488,7 @@ function renderItinerary(){
         <input type="checkbox" ${ev.done?'checked':''} onchange="toggleEventDone('${ev.id}')">
         <div class="check-main">
           <div class="check-text"><span style="color:var(--primary);margin-right:6px">${esc(ev.time)}</span>${esc(ev.activity)}</div>
-          <div class="check-meta"><span class="tag">${esc(ev.tag)}</span>${safeUrl(ev.mapsUrl)?`<a class="ext-link" href="${esc(safeUrl(ev.mapsUrl))}" target="_blank" rel="noopener">Google Maps ↗</a>`:''}${safeUrl(ev.tiktokUrl)?`<a class="ext-link tt" href="${esc(safeUrl(ev.tiktokUrl))}" target="_blank" rel="noopener">TikTok ↗</a>`:''}</div>
+          <div class="check-meta"><span class="tag">${esc(ev.tag)}</span>${safeUrl(ev.mapsUrl)?`<a class="ext-link" href="${esc(safeUrl(ev.mapsUrl))}" target="_blank" rel="noopener">Google Maps ↗</a>`:''}${safeUrl(ev.tiktokUrl)?`<a class="ext-link tt" href="${esc(safeUrl(ev.tiktokUrl))}" target="_blank" rel="noopener">TikTok ↗</a>`:''}${/Hồ Mây/i.test(ev.activity||'')?`<button class="btn btn-sm" style="padding:2px 8px;font-size:11.5px" onclick="openHoMayMap(${/đêm|show|19:00/i.test(ev.activity||'')?`'hm_45'`:(/ăn tối/i.test(ev.activity||'')?`'hm_68'`:`''`)})">🏔 Bản đồ Hồ Mây</button>`:''}</div>
         </div>
         <button class="btn-icon del" onclick="delEvent('${ev.id}')">✕</button>
       </div>`).join(''):`<div class="empty">Chưa có hoạt động cho ngày này.</div>`}
@@ -1230,7 +1499,41 @@ function toggleEventDone(id){ const ev=(ensureDayData(activeDayIdx).events||[]).
 function delEvent(id){ ensureDayData(activeDayIdx).events=(ensureDayData(activeDayIdx).events||[]).filter(e=>e.id!==id); saveState('Đã xóa'); renderItinerary(); }
 
 /* ============ 3. BẢN ĐỒ TƯƠNG TÁC (LEAFLET) & 17 ĐỊA ĐIỂM ============ */
+function switchMapMode(mode){
+  activeMapMode = mode;
+  renderMapTab();
+}
+function openHoMayMap(spotId){
+  activeMapMode = 'homay';
+  switchTab('map');
+  if (spotId) {
+    setTimeout(()=>focusHoMaySpot(spotId), 160);
+  }
+}
+function renderMapModeSwitch(){
+  const hmState = ensureHoMayState();
+  const doneCnt = Object.values(hmState.done).filter(Boolean).length;
+  const wantCnt = Object.values(hmState.want).filter(Boolean).length;
+  const hmBadge = (doneCnt || wantCnt) ? ` · ${doneCnt}✓/${wantCnt}♥` : '';
+  return `<div class="map-mode-switch" role="tablist">
+    <button class="map-mode-btn ${activeMapMode==='vt'?'active':''}" onclick="switchMapMode('vt')">🗺 Bản đồ Vũng Tàu (${VUNG_TAU_PLACES.length} điểm)</button>
+    <button class="map-mode-btn ${activeMapMode==='homay'?'active':''}" onclick="switchMapMode('homay')">🏔 Bản đồ Hồ Mây Park (${HO_MAY_SPOTS.length} điểm${hmBadge})</button>
+  </div>`;
+}
+function ensureHoMayState(){
+  if (!state.hoMay || typeof state.hoMay !== 'object') state.hoMay = { want: {}, done: {} };
+  if (!state.hoMay.want) state.hoMay.want = {};
+  if (!state.hoMay.done) state.hoMay.done = {};
+  return state.hoMay;
+}
 function renderMapTab(){
+  if (activeMapMode === 'homay') {
+    if (leafletMap) { leafletMap.remove(); leafletMap = null; }
+    renderHoMayTab();
+    return;
+  }
+  if (hoMayMap) { hoMayMap.remove(); hoMayMap = null; }
+
   const types = Array.from(new Set(VUNG_TAU_PLACES.map(p=>p.type)));
   const filteredDir = VUNG_TAU_PLACES.filter(p=>{
     if (placePriorityFilter!=='all' && p.priority!==placePriorityFilter) return false;
@@ -1243,6 +1546,7 @@ function renderMapTab(){
   });
 
   document.getElementById('panel-map').innerHTML=`
+    ${renderMapModeSwitch()}
     <div class="card">
       <div class="card-head">
         <div><h2 class="card-title">🗺 Bản đồ tương tác Vũng Tàu</h2><p class="card-desc">Bấm vào từng điểm bên phải để bay tới ghim trên bản đồ và mở Google Maps dẫn đường.</p></div>
@@ -1253,13 +1557,14 @@ function renderMapTab(){
       <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:10px">
         <div class="check-group" id="mapFilterGroup" style="display:flex;gap:6px;flex-wrap:wrap;align-items:center">
           <label class="check-chip" style="font-weight:700"><input type="checkbox" id="mapFilterAllCb" ${ALL_MAP_FILTERS.every(x=>mapFilters.has(x))?'checked':''} onchange="toggleAllMapFilters(this.checked)"> Tất cả</label>
-          ${[['ferry',`Bến tàu (${FERRY_TERMINALS.length})`],['bike',`Thuê xe (${MOTORBIKE_RENTALS.length})`],['stay',`Lưu trú (${ACCOMMODATION_SUGGESTIONS.length})`],['food',`Ăn uống (${(state.bookings?.restaurants||[]).filter(r=>Array.isArray(r.coords)&&r.coords.length===2).length})`],['day1','Ngày 1 · T6'],['day2','Ngày 2 · T7'],['day3','Ngày 3 · CN'],['Đi chính','Đi chính'],['Tùy chọn','Tùy chọn']].map(([k,lbl])=>`<label class="check-chip"><input type="checkbox" name="mapFilterCb" value="${esc(k)}" ${mapFilters.has(k)?'checked':''} onchange="toggleMapFilter('${esc(k)}', this.checked)"> ${esc(lbl)}</label>`).join('')}
+          ${[['ferry',`Bến tàu (${FERRY_TERMINALS.length})`],['bike',`Thuê xe (${MOTORBIKE_RENTALS.length})`],['stay',`Lưu trú (${ACCOMMODATION_SUGGESTIONS.length})`],['food',`Ăn (${(state.bookings?.restaurants||[]).filter(r=>Array.isArray(r.coords)&&r.coords.length===2&&!isDrinkPlace(r)).length})`],['drink',`Uống / Cafe (${(state.bookings?.restaurants||[]).filter(r=>Array.isArray(r.coords)&&r.coords.length===2&&isDrinkPlace(r)).length})`],['day1','Ngày 1 · T6'],['day2','Ngày 2 · T7'],['day3','Ngày 3 · CN'],['Đi chính','Đi chính'],['Tùy chọn','Tùy chọn']].map(([k,lbl])=>`<label class="check-chip"><input type="checkbox" name="mapFilterCb" value="${esc(k)}" ${mapFilters.has(k)?'checked':''} onchange="toggleMapFilter('${esc(k)}', this.checked)"> ${esc(lbl)}</label>`).join('')}
         </div>
         <div class="map-legend">
           <span><i class="pin-dot ferry"></i>Bến tàu</span>
           <span><i class="pin-dot bike"></i>Thuê xe (${MOTORBIKE_RENTALS.length})</span>
           <span><i class="pin-dot stay"></i>Lưu trú (${ACCOMMODATION_SUGGESTIONS.length})</span>
-          <span><i class="pin-dot food"></i>Ăn uống (${(state.bookings?.restaurants||[]).filter(r=>Array.isArray(r.coords)&&r.coords.length===2).length})</span>
+          <span><i class="pin-dot food"></i>Ăn (${(state.bookings?.restaurants||[]).filter(r=>Array.isArray(r.coords)&&r.coords.length===2&&!isDrinkPlace(r)).length})</span>
+          <span><i class="pin-dot drink"></i>Uống / Cafe (${(state.bookings?.restaurants||[]).filter(r=>Array.isArray(r.coords)&&r.coords.length===2&&isDrinkPlace(r)).length})</span>
           <span><i class="pin-dot main"></i>Đi chính</span>
           <span><i class="pin-dot opt"></i>Tùy chọn</span>
         </div>
@@ -1318,6 +1623,7 @@ function renderPlacesOnly(){
         <a class="ext-link" href="${esc(p.mapsUrl)}" target="_blank" rel="noopener">Google Maps ↗</a>
         ${p.tiktokUrl?`<a class="ext-link tt" href="${esc(p.tiktokUrl)}" target="_blank" rel="noopener">TikTok ↗</a>`:''}
         <button class="btn btn-sm" style="padding:2px 8px;font-size:11.5px" onclick="focusOnMap(${p.coords[0]},${p.coords[1]},'${p.id}')">Xem ghim</button>
+        ${(p.id==='p5'||p.id==='p6')?`<button class="btn btn-sm btn-primary" style="padding:2px 8px;font-size:11.5px" onclick="openHoMayMap(${p.id==='p6'?`'hm_45'`:`''`})">🏔 Bản đồ Hồ Mây</button>`:''}
       </div>
     </div>`;
   }).join('') : `<div class="empty" style="grid-column:1/-1">Không tìm thấy địa điểm phù hợp.</div>`;
@@ -1370,21 +1676,18 @@ function updateLeafletMarkers(){
   const priSelected = ['Đi chính','Tùy chọn'].filter(pr => mapFilters.has(pr));
 
   const listPlaces = (daySelected.length || priSelected.length) ? VUNG_TAU_PLACES.filter(p => {
-    const inDay = daySelected.includes(p.dayKey);
-    const inOpt = mapFilters.has('Tùy chọn') && p.priority === 'Tùy chọn';
-    const inMain = mapFilters.has('Đi chính') && p.priority === 'Đi chính';
-    // Tick "Tùy chọn" luôn hiển thị thêm toàn bộ điểm tùy chọn (không phụ thuộc ngày hay "Đi chính")
-    if (inOpt) return true;
-    // Có chọn ngày nào thì hiện đủ điểm của ngày đó (không bị lọc mất khi bỏ tick "Đi chính")
-    if (daySelected.length) return inDay;
-    // Không chọn ngày mà chỉ tick "Đi chính" thì hiện toàn bộ điểm chính
-    return inMain;
+    // Điểm "Tùy chọn" CHỈ hiển thị khi checkbox "Tùy chọn" đang được tick
+    if (p.priority === 'Tùy chọn') return mapFilters.has('Tùy chọn');
+    // Điểm "Đi chính": có chọn ngày nào thì lọc theo ngày đó; không chọn ngày thì theo checkbox "Đi chính"
+    if (daySelected.length) return daySelected.includes(p.dayKey);
+    return mapFilters.has('Đi chính');
   }) : [];
 
   const listFerry = mapFilters.has('ferry') ? FERRY_TERMINALS : [];
   const listStays = mapFilters.has('stay') ? ACCOMMODATION_SUGGESTIONS : [];
   const listBikes = mapFilters.has('bike') ? MOTORBIKE_RENTALS : [];
-  const listFoods = mapFilters.has('food') ? (state.bookings?.restaurants || []).filter(r => Array.isArray(r.coords) && r.coords.length === 2) : [];
+  const listFoods = mapFilters.has('food') ? (state.bookings?.restaurants || []).filter(r => Array.isArray(r.coords) && r.coords.length === 2 && !isDrinkPlace(r)) : [];
+  const listDrinks = mapFilters.has('drink') ? (state.bookings?.restaurants || []).filter(r => Array.isArray(r.coords) && r.coords.length === 2 && isDrinkPlace(r)) : [];
 
   const bounds = [];
   const sidebarItems = [];
@@ -1448,6 +1751,22 @@ function updateLeafletMarkers(){
     sidebarItems.push({ id: rs.id, coords: rs.coords, cls: 'food', title: `${label}. ${rs.name}`, sub: `${rs.meal || 'Ăn uống'}${priceTxt ? ' · ' + priceTxt : ''}` });
   });
 
+  listDrinks.forEach((rs, idx) => {
+    const label = `C${idx + 1}`;
+    const priceTxt = (Number(rs.priceFrom) > 0 || Number(rs.priceTo) > 0) ? `${fmtMoney(rs.priceFrom)} – ${fmtMoney(rs.priceTo)}` : '';
+    const icon = L.divIcon({
+      className: 'vt-marker-icon',
+      html: `<div class="vt-marker drink" title="${esc(rs.name)}">${esc(label)}</div>`,
+      iconSize: [32, 30], iconAnchor: [16, 15], popupAnchor: [0, -14]
+    });
+    const m = L.marker(rs.coords, { icon })
+      .bindPopup(`<div class="vt-popup"><h4>☕ ${esc(label)}. ${esc(rs.name)}</h4><p>${esc(rs.address || '')}</p><p><strong>${esc(rs.meal || 'Cafe')}</strong>${priceTxt ? ` · ${priceTxt}` : ''}</p>${rs.note ? `<p>${esc(rs.note)}</p>` : ''}<div class="pop-links">${safeUrl(rs.mapsUrl) ? `<a href="${esc(safeUrl(rs.mapsUrl))}" target="_blank" rel="noopener">Google Maps ↗</a>` : ''}${rs.menuUrl ? ` · <a href="#" onclick="openMenuModal('${esc(rs.name)}','${esc(rs.menuUrl)}');return false;">Thực đơn</a>` : ''}${safeUrl(rs.reviewUrl) ? ` · <a class="tt" href="${esc(safeUrl(rs.reviewUrl))}" target="_blank" rel="noopener">Review ↗</a>` : ''}</div></div>`, { maxWidth: 290 })
+      .addTo(markerLayer);
+    markerMap[rs.id] = m;
+    bounds.push(rs.coords);
+    sidebarItems.push({ id: rs.id, coords: rs.coords, cls: 'drink', title: `${label}. ${rs.name}`, sub: `${rs.meal || 'Cafe'}${priceTxt ? ' · ' + priceTxt : ''}` });
+  });
+
   if (showRoutes && listFerry.length>=2) {
     L.polyline(listFerry.map(t=>t.coords), { color:'#e46b4b', weight:3, opacity:0.78, dashArray:'8 8' }).addTo(routeLayer);
   }
@@ -1460,7 +1779,7 @@ function updateLeafletMarkers(){
       iconSize: [30, 30], iconAnchor: [15, 15], popupAnchor: [0, -14]
     });
     const m = L.marker(p.coords, { icon })
-      .bindPopup(`<div class="vt-popup"><h4>#${p.stt}. ${esc(p.name)}</h4><p>${esc(p.address)}</p><p><strong>${esc(p.priority)}</strong> · ${esc(p.type)}${p.price?' · '+esc(p.price):''}</p><p>💪 Độ mệt: ${renderStarBar(p.fatigue, 'fatigue')}</p><p>💰 Chi phí: ${renderStarBar(p.costRating, 'cost')}</p>${p.note?`<p>${esc(p.note)}</p>`:''}<div class="pop-links"><a href="${esc(p.mapsUrl)}" target="_blank" rel="noopener">Google Maps ↗</a>${p.tiktokUrl?`<a class="tt" href="${esc(p.tiktokUrl)}" target="_blank" rel="noopener">TikTok ↗</a>`:''}</div></div>`, { maxWidth: 280 })
+      .bindPopup(`<div class="vt-popup"><h4>#${p.stt}. ${esc(p.name)}</h4><p>${esc(p.address)}</p><p><strong>${esc(p.priority)}</strong> · ${esc(p.type)}${p.price?' · '+esc(p.price):''}</p><p>💪 Độ mệt: ${renderStarBar(p.fatigue, 'fatigue')}</p><p>💰 Chi phí: ${renderStarBar(p.costRating, 'cost')}</p>${p.note?`<p>${esc(p.note)}</p>`:''}<div class="pop-links"><a href="${esc(p.mapsUrl)}" target="_blank" rel="noopener">Google Maps ↗</a>${p.tiktokUrl?`<a class="tt" href="${esc(p.tiktokUrl)}" target="_blank" rel="noopener">TikTok ↗</a>`:''}${(p.id==='p5'||p.id==='p6')?`<a href="#" onclick="event.preventDefault();openHoMayMap(${p.id==='p6'?`'hm_45'`:`''`})">🏔 Bản đồ Hồ Mây →</a>`:''}</div></div>`, { maxWidth: 280 })
       .addTo(markerLayer);
     markerMap[p.id] = m;
     bounds.push(p.coords);
@@ -1494,6 +1813,507 @@ function focusOnMap(lat,lng,id){
   if(!leafletMap)return;
   document.getElementById('vtMap').scrollIntoView({ behavior:'smooth', block:'center' });
   setTimeout(()=>{ leafletMap.setView([lat,lng], 15, {animate:true}); if(markerMap[id]) markerMap[id].openPopup(); }, 250);
+}
+
+/* ============ 3A. BẢN ĐỒ TƯƠNG TÁC HỒ MÂY PARK (76 ĐIỂM + HẠ TẦNG) ============ */
+function hmLatLng(item){
+  return [HO_MAY_MAP_H - item.y, item.x];
+}
+function getHoMaySpotPoints(it){
+  const pts = [{ x: it.x, y: it.y, subLabel: it.subLabel || '' }];
+  if (Array.isArray(it.extraCoords)) {
+    it.extraCoords.forEach(c => pts.push({ x: c.x, y: c.y, subLabel: c.subLabel || '' }));
+  }
+  return pts;
+}
+function getFilteredHoMayItems(){
+  const hmState = ensureHoMayState();
+  const q = (hmSearch || '').trim().toLowerCase();
+  return HO_MAY_ALL_ITEMS.filter(it => {
+    if (!hmZoneFilters.has(it.zone)) return false;
+    const sess = getHoMaySession(it);
+    if (hmQuickFilter === 'day' && sess === 'night') return false;
+    if (hmQuickFilter === 'night' && sess === 'day') return false;
+    if (hmQuickFilter === 'must' && !it.mustTry) return false;
+    if (hmQuickFilter === 'show' && !it.showTime) return false;
+    if (hmQuickFilter === 'food' && it.zone !== 'food') return false;
+    if (hmQuickFilter === 'want' && !hmState.want[it.id]) return false;
+    if (hmQuickFilter === 'done' && !hmState.done[it.id]) return false;
+    if (q) {
+      const hay = `${it.num} ${it.name} ${it.en || ''} ${it.note || ''} ${it.showTime || ''} ${HO_MAY_ZONES[it.zone]?.label || ''}`.toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+}
+function toggleHoMayZone(z, checked){
+  if (checked) hmZoneFilters.add(z); else hmZoneFilters.delete(z);
+  const allCb = document.getElementById('hmZoneAllCb');
+  if (allCb) allCb.checked = ALL_HM_ZONES.every(k => hmZoneFilters.has(k));
+  updateHoMayMarkers();
+}
+function toggleAllHoMayZones(checked){
+  hmZoneFilters = checked ? new Set(ALL_HM_ZONES) : new Set();
+  document.querySelectorAll('input[name="hmZoneCb"]').forEach(el => { el.checked = checked; });
+  updateHoMayMarkers();
+}
+function setHoMayQuickFilter(k){
+  hmQuickFilter = k;
+  document.querySelectorAll('.hm-qpill').forEach(b => b.classList.toggle('active', b.dataset.q === k));
+  updateHoMayMarkers();
+}
+function toggleHoMayStatus(id, kind, ptIdx = 0){
+  const hmState = ensureHoMayState();
+  hmState[kind][id] = !hmState[kind][id];
+  saveState();
+  updateHoMayMarkers(id, ptIdx);
+  const sw = document.querySelector('.map-mode-switch');
+  if (sw) sw.outerHTML = renderMapModeSwitch();
+}
+function applyHoMaySuggestedWant(){
+  const hmState = ensureHoMayState();
+  HO_MAY_DEFAULT_WANT_IDS.forEach(id => { hmState.want[id] = true; });
+  saveState('Đã nạp 7 điểm gợi ý vào list Muốn đi');
+  updateHoMayMarkers();
+  const sw = document.querySelector('.map-mode-switch');
+  if (sw) sw.outerHTML = renderMapModeSwitch();
+}
+function buildHoMayWantRoute(){
+  const hmState = ensureHoMayState();
+  const byId = Object.fromEntries(HO_MAY_ALL_ITEMS.map(x => [x.id, x]));
+  const wanted = HO_MAY_ALL_ITEMS.filter(it => hmState.want[it.id] && it.id !== 'hm_ga1' && it.id !== 'hm_ga2');
+  if (!wanted.length) return { daySteps: [], nightSteps: [] };
+
+  // Tách các điểm đã chọn thành 2 buổi: Sáng/Chiều vs Đêm (Show 45, điểm đêm & nhà hàng ăn tối trên núi)
+  const dayPool = [];
+  const nightFood = [];
+  const nightOther = [];
+  let hasShow45 = false;
+
+  wanted.forEach(it => {
+    if (it.id === 'hm_45') { hasShow45 = true; return; }
+    const sess = getHoMaySession(it);
+    if (sess === 'night') {
+      nightOther.push(it);
+    } else if (it.zone === 'food' && !['hm_75', 'hm_76', 'hm_77'].includes(it.id)) {
+      nightFood.push(it);
+    } else {
+      dayPool.push(it);
+    }
+  });
+
+  const pickBestPt = (it, prevPt) => {
+    const pts = getHoMaySpotPoints(it);
+    let bestIdx = 0;
+    if (pts.length > 1 && prevPt) {
+      let bestD = Infinity;
+      pts.forEach((p, idx) => {
+        const d = Math.hypot(p.x - prevPt.x, p.y - prevPt.y);
+        if (d < bestD) { bestD = d; bestIdx = idx; }
+      });
+    }
+    return { item: it, pt: pts[bestIdx], ptIdx: bestIdx };
+  };
+
+  const sortNearest = (pool, startPt) => {
+    const out = [];
+    const rem = pool.slice();
+    let cur = startPt;
+    while (rem.length) {
+      let bestI = 0, bestD = Infinity;
+      rem.forEach((it, i) => {
+        const pts = getHoMaySpotPoints(it);
+        const d = Math.min(...pts.map(p => Math.hypot(p.x - cur.x, p.y - cur.y)));
+        if (d < bestD) { bestD = d; bestI = i; }
+      });
+      const step = pickBestPt(rem.splice(bestI, 1)[0], cur);
+      out.push(step);
+      cur = step.pt;
+    }
+    return { out, lastPt: cur };
+  };
+
+  const daySteps = [];
+  const ga1 = pickBestPt(byId.hm_ga1, null);
+  const ga2Start = pickBestPt(byId.hm_ga2, ga1.pt);
+  daySteps.push(ga1, ga2Start);
+
+  let curPt = ga2Start.pt;
+  if (dayPool.length) {
+    const res = sortNearest(dayPool, curPt);
+    daySteps.push(...res.out);
+    curPt = res.lastPt;
+  }
+
+  const nightSteps = [];
+  const hasNight = nightFood.length || hasShow45 || nightOther.length;
+  if (hasNight) {
+    if (nightFood.length) {
+      const res = sortNearest(nightFood, curPt);
+      nightSteps.push(...res.out);
+      curPt = res.lastPt;
+    }
+    if (hasShow45) {
+      const s45 = pickBestPt(byId.hm_45, curPt);
+      nightSteps.push(s45);
+      curPt = s45.pt;
+    }
+    if (nightOther.length) {
+      const res = sortNearest(nightOther, curPt);
+      nightSteps.push(...res.out);
+      curPt = res.lastPt;
+    }
+    nightSteps.push(pickBestPt(byId.hm_ga2, curPt));
+  } else {
+    daySteps.push(pickBestPt(byId.hm_ga2, curPt));
+  }
+
+  return { daySteps, nightSteps };
+}
+function setHoMayShowRoute(checked){
+  hmShowRoute = !!checked;
+  document.querySelectorAll('.hm-route-cb').forEach(el => { el.checked = hmShowRoute; });
+  updateHoMayMarkers();
+}
+function resetHoMayView(){
+  if (!hoMayMap) return;
+  hoMayMap.fitBounds([[0, 0], [HO_MAY_MAP_H, HO_MAY_MAP_W]], { padding: [12, 12] });
+}
+let hmIsFullscreen = false;
+function setHoMayFullscreen(enable){
+  const wrap = document.getElementById('hoMayMapWrap');
+  if (!wrap) return;
+  hmIsFullscreen = !!enable;
+  wrap.classList.toggle('is-fullscreen', hmIsFullscreen);
+  document.body.style.overflow = hmIsFullscreen ? 'hidden' : '';
+  if (hmIsFullscreen) {
+    if (wrap.requestFullscreen && !document.fullscreenElement) {
+      wrap.requestFullscreen().catch(() => {});
+    }
+  } else {
+    if (document.fullscreenElement && document.exitFullscreen) {
+      document.exitFullscreen().catch(() => {});
+    }
+  }
+  setTimeout(() => {
+    if (hoMayMap) {
+      hoMayMap.invalidateSize();
+      if (hmIsFullscreen) hoMayMap.fitBounds([[0, 0], [HO_MAY_MAP_H, HO_MAY_MAP_W]], { padding: [14, 14] });
+    }
+  }, 120);
+}
+function toggleHoMayFullscreen(){
+  setHoMayFullscreen(!hmIsFullscreen);
+}
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && hmIsFullscreen) setHoMayFullscreen(false);
+});
+document.addEventListener('fullscreenchange', () => {
+  if (!document.fullscreenElement && hmIsFullscreen) {
+    setHoMayFullscreen(false);
+  } else if (hoMayMap) {
+    setTimeout(() => hoMayMap.invalidateSize(), 100);
+  }
+});
+function openHoMayFullMapModal(){
+  openModal(`
+    <div class="modal-head">
+      <h3>🏔 Bản đồ gốc Hồ Mây Park HD (77 điểm & bảng chú giải)</h3>
+      <button class="btn-icon" onclick="closeModal()">✕</button>
+    </div>
+    <div style="text-align:center;background:#0d4b58;border-radius:10px;padding:6px">
+      <img src="${HO_MAY_FULL_IMG}" alt="Bản đồ Hồ Mây Park đầy đủ" style="max-width:100%;height:auto;border-radius:8px;display:block;margin:0 auto">
+    </div>
+    <div class="modal-foot">
+      <a class="btn btn-sm" href="${HO_MAY_FULL_IMG}" target="_blank" rel="noopener">Mở ảnh gốc tab mới ↗</a>
+      <button class="btn btn-primary btn-sm" onclick="closeModal()">Đóng</button>
+    </div>
+  `, true);
+}
+function renderHoMayTab(){
+  const hmState = ensureHoMayState();
+  const wantCnt = Object.values(hmState.want).filter(Boolean).length;
+  const doneCnt = Object.values(hmState.done).filter(Boolean).length;
+
+  document.getElementById('panel-map').innerHTML = `
+    ${renderMapModeSwitch()}
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2 class="card-title">🏔 Bản đồ tương tác Hồ Mây Park</h2>
+          <p class="card-desc">Kéo-phóng mượt trên ảnh HD · bấm từng số để xem chi tiết, đánh dấu <strong>Muốn đi / Đã chơi</strong> đồng bộ cả nhóm.</p>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+          <label style="display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;cursor:pointer">
+            <input type="checkbox" class="hm-route-cb" ${hmShowRoute?'checked':''} style="width:auto;accent-color:var(--primary)" onchange="setHoMayShowRoute(this.checked)"> Lộ trình theo list ❤️ Muốn đi
+          </label>
+          <button class="btn btn-sm" onclick="resetHoMayView()">⛶ Toàn cảnh</button>
+          <button class="btn btn-sm btn-primary" onclick="toggleHoMayFullscreen()">⛶ Toàn màn hình</button>
+          <button class="btn btn-sm" onclick="openHoMayFullMapModal()">🖼 Ảnh gốc full</button>
+        </div>
+      </div>
+
+      <div class="hm-show-strip">
+        <button class="hm-show-chip highlight" onclick="focusHoMaySpot('hm_45')">🎆 <strong>45. Show Nhạc Nước 5D:</strong> 19:00 hằng đêm</button>
+        <button class="hm-show-chip" onclick="focusHoMaySpot('hm_43')">🐾 <strong>43. Xiếc thú:</strong> 10:00 &amp; 15:00</button>
+        <button class="hm-show-chip" onclick="focusHoMaySpot('hm_42')">🎩 <strong>42. Ảo thuật:</strong> 11:30</button>
+        <button class="hm-show-chip" onclick="focusHoMaySpot('hm_54')">🚃 <strong>54. Xe tour:</strong> KDL 100k · Pháo cổ 150k</button>
+      </div>
+
+      <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:10px">
+        <div class="check-group" style="display:flex;gap:6px;flex-wrap:wrap;align-items:center">
+          <label class="check-chip" style="font-weight:700"><input type="checkbox" id="hmZoneAllCb" ${ALL_HM_ZONES.every(z=>hmZoneFilters.has(z))?'checked':''} onchange="toggleAllHoMayZones(this.checked)"> Tất cả</label>
+          ${ALL_HM_ZONES.map(z=>`<label class="check-chip"><input type="checkbox" name="hmZoneCb" value="${z}" ${hmZoneFilters.has(z)?'checked':''} onchange="toggleHoMayZone('${z}', this.checked)"><i class="hm-dot ${z}"></i> ${esc(HO_MAY_ZONES[z].label)}</label>`).join('')}
+        </div>
+        <input type="search" placeholder="Tìm số (45, 31) hoặc tên..." value="${esc(hmSearch)}" style="width:220px" oninput="hmSearch=this.value;updateHoMayMarkers()">
+      </div>
+
+      <div class="pills" style="margin-bottom:10px">
+        ${[
+          ['all', `Tất cả (${HO_MAY_ALL_ITEMS.length})`],
+          ['day', `☀️ Hồ Mây Sáng (${HO_MAY_ALL_ITEMS.filter(s=>getHoMaySession(s)!=='night').length})`],
+          ['night', `🌙 Hồ Mây Đêm (${HO_MAY_ALL_ITEMS.filter(s=>getHoMaySession(s)!=='day').length})`],
+          ['must', `⭐ Nổi bật (${HO_MAY_SPOTS.filter(s=>s.mustTry).length})`],
+          ['show', `🎭 Có lịch show (${HO_MAY_SPOTS.filter(s=>s.showTime).length})`],
+          ['food', `🍽 Ăn uống (${HO_MAY_SPOTS.filter(s=>s.zone==='food').length})`],
+          ['want', `❤️ Muốn đi (${wantCnt})`],
+          ['done', `✅ Đã chơi (${doneCnt})`]
+        ].map(([k, lbl])=>`<button class="pill hm-qpill ${hmQuickFilter===k?'active':''}" data-q="${k}" onclick="setHoMayQuickFilter('${k}')">${lbl}</button>`).join('')}
+      </div>
+
+      <div class="map-layout">
+        <div class="hm-map-wrap" id="hoMayMapWrap">
+          <div class="hm-fs-bar">
+            <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+              <strong>🏔 Bản đồ Hồ Mây Park · Toàn màn hình</strong>
+              <label style="display:inline-flex;align-items:center;gap:5px;font-size:12px;cursor:pointer">
+                <input type="checkbox" class="hm-route-cb" ${hmShowRoute?'checked':''} style="width:auto;accent-color:#d946ef" onchange="setHoMayShowRoute(this.checked)"> Lộ trình ❤️
+              </label>
+            </div>
+            <div style="display:flex;gap:8px;align-items:center">
+              <button class="btn btn-sm" onclick="resetHoMayView()">⛶ Toàn cảnh</button>
+              <button class="btn btn-sm" onclick="setHoMayFullscreen(false);setTimeout(openHoMayFullMapModal,120)">🖼 Ảnh gốc</button>
+              <button class="btn btn-sm btn-primary" onclick="setHoMayFullscreen(false)">✕ Thoát (ESC)</button>
+            </div>
+          </div>
+          <div id="hoMayMap"></div>
+        </div>
+        <aside class="map-sidebar" id="hoMaySidebar" style="max-height:540px"></aside>
+      </div>
+      <div id="hoMayRouteBar"></div>
+    </div>
+  `;
+
+  setTimeout(initOrRefreshHoMayMap, 50);
+}
+function initOrRefreshHoMayMap(){
+  if (typeof L === 'undefined') {
+    const el = document.getElementById('hoMayMap');
+    if (el) el.innerHTML = '<div class="empty" style="height:100%;display:grid;place-items:center;color:#fff">Không tải được thư viện bản đồ Leaflet.</div>';
+    return;
+  }
+  const el = document.getElementById('hoMayMap');
+  if (!el) return;
+  if (hoMayMap) { hoMayMap.remove(); hoMayMap = null; }
+
+  const bounds = [[0, 0], [HO_MAY_MAP_H, HO_MAY_MAP_W]];
+  hoMayMap = L.map('hoMayMap', {
+    crs: L.CRS.Simple,
+    minZoom: -1.5,
+    maxZoom: 2.5,
+    zoomSnap: 0.25,
+    zoomDelta: 0.5,
+    scrollWheelZoom: true,
+    maxBounds: [[-120, -160], [HO_MAY_MAP_H + 120, HO_MAY_MAP_W + 160]],
+    maxBoundsViscosity: 0.75
+  });
+
+  L.imageOverlay(HO_MAY_CANVAS_IMG, bounds).addTo(hoMayMap);
+  hoMayRouteLayer = L.layerGroup().addTo(hoMayMap);
+  hoMayMarkerLayer = L.layerGroup().addTo(hoMayMap);
+  hoMayMap.fitBounds(bounds, { padding: [10, 10] });
+
+  if (new URLSearchParams(location.search).get('calibrate') === '1') {
+    hoMayMap.on('click', e => {
+      const px = Math.round(e.latlng.lng);
+      const py = Math.round(HO_MAY_MAP_H - e.latlng.lat);
+      toast(`Tọa độ ảnh: x=${px}, y=${py}`);
+      console.log(`HO_MAY_COORD: { x: ${px}, y: ${py} }`);
+    });
+  }
+
+  updateHoMayMarkers();
+}
+function buildHoMayPopupHtml(it, ptIdx = 0){
+  const hmState = ensureHoMayState();
+  const isWant = !!hmState.want[it.id];
+  const isDone = !!hmState.done[it.id];
+  const z = HO_MAY_ZONES[it.zone] || { label: '', color: '#0b6e8a' };
+  const pts = getHoMaySpotPoints(it);
+  const curPt = pts[ptIdx] || pts[0];
+  const multiHtml = pts.length > 1
+    ? `<p style="font-size:11.5px;color:#0b6e8a;font-weight:600">📍 Vị trí ${ptIdx + 1}/${pts.length}${curPt.subLabel ? ` · ${esc(curPt.subLabel)}` : ''}</p>
+       <div style="display:flex;gap:5px;flex-wrap:wrap;margin:4px 0">${pts.map((_, idx) => `<button class="hm-pop-btn" style="padding:2px 7px;font-size:11px;${idx===ptIdx?'background:var(--primary-soft);border-color:var(--primary);color:var(--primary)':''}" onclick="focusHoMaySpot('${it.id}',${idx})">Vị trí ${idx + 1}</button>`).join('')}</div>`
+    : '';
+  return `<div class="vt-popup">
+    <h4 style="display:flex;align-items:center;gap:6px"><span style="display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 5px;border-radius:999px;background:${z.color};color:#fff;font-size:11px;font-weight:800">${esc(it.num)}</span>${esc(it.name)}</h4>
+    ${it.en?`<p style="color:#6f8692;font-style:italic">${esc(it.en)}</p>`:''}
+    ${multiHtml}
+    <p><strong style="color:${z.color}">${esc(z.label)}</strong> ${renderHoMaySessionTag(it)}${it.mustTry?' · ⭐ Nổi bật':''}</p>
+    ${it.showTime?`<p style="color:#b91c1c;font-weight:700">🎭 Lịch biểu diễn: ${esc(it.showTime)}</p>`:''}
+    ${it.note?`<p>💡 ${esc(it.note)}</p>`:''}
+    <div class="hm-pop-actions">
+      <button class="hm-pop-btn ${isWant?'active-want':''}" onclick="toggleHoMayStatus('${it.id}','want',${ptIdx})">${isWant?'❤️ Đã thích':'🤍 Muốn đi'}</button>
+      <button class="hm-pop-btn ${isDone?'active-done':''}" onclick="toggleHoMayStatus('${it.id}','done',${ptIdx})">${isDone?'✅ Đã chơi':'☐ Đánh dấu đã chơi'}</button>
+    </div>
+  </div>`;
+}
+function updateHoMayMarkers(keepOpenId, keepOpenIdx = 0){
+  if (!hoMayMap || !hoMayMarkerLayer || !hoMayRouteLayer) return;
+  hoMayMarkerLayer.clearLayers();
+  hoMayRouteLayer.clearLayers();
+  Object.keys(hoMayMarkerMap).forEach(k => delete hoMayMarkerMap[k]);
+
+  const hmState = ensureHoMayState();
+  const list = getFilteredHoMayItems();
+
+  const { daySteps, nightSteps } = buildHoMayWantRoute();
+  const hasAnyRoute = daySteps.length >= 2 || nightSteps.length >= 1;
+  if (hmShowRoute && hasAnyRoute) {
+    if (daySteps.length >= 2) {
+      const dPts = daySteps.map(s => hmLatLng(s.pt));
+      L.polyline(dPts, { color: '#0f172a', weight: 9, opacity: 0.85, lineCap: 'round', lineJoin: 'round', interactive: false }).addTo(hoMayRouteLayer);
+      L.polyline(dPts, { color: '#d946ef', weight: 5, opacity: 1, lineCap: 'round', lineJoin: 'round', interactive: false }).addTo(hoMayRouteLayer);
+      L.polyline(dPts, { color: '#ffffff', weight: 2.2, opacity: 0.95, dashArray: '7 15', lineCap: 'round', className: 'hm-route-flow', interactive: false }).addTo(hoMayRouteLayer);
+    }
+    if (nightSteps.length >= 1) {
+      const anchor = daySteps.length ? [daySteps[daySteps.length - 1]] : [];
+      const nPts = [...anchor, ...nightSteps].map(s => hmLatLng(s.pt));
+      if (nPts.length >= 2) {
+        L.polyline(nPts, { color: '#0f172a', weight: 9, opacity: 0.88, lineCap: 'round', lineJoin: 'round', interactive: false }).addTo(hoMayRouteLayer);
+        L.polyline(nPts, { color: '#f59e0b', weight: 5, opacity: 1, lineCap: 'round', lineJoin: 'round', interactive: false }).addTo(hoMayRouteLayer);
+        L.polyline(nPts, { color: '#ffffff', weight: 2.2, opacity: 0.95, dashArray: '7 15', lineCap: 'round', className: 'hm-route-flow', interactive: false }).addTo(hoMayRouteLayer);
+      }
+    }
+  }
+
+  const routeBar = document.getElementById('hoMayRouteBar');
+  if (routeBar) {
+    const wantSelectedCount = HO_MAY_ALL_ITEMS.filter(it => hmState.want[it.id] && it.id !== 'hm_ga1' && it.id !== 'hm_ga2').length;
+    if (!hmShowRoute) {
+      routeBar.innerHTML = '';
+    } else if (!hasAnyRoute) {
+      routeBar.innerHTML = `<div class="hm-route-bar">
+        <div class="hm-route-bar-head">
+          <span>🧭 Lộ trình Ngày 2 (tự vẽ từ list ❤️ Muốn đi) — chưa có điểm nào được chọn</span>
+          <button class="btn btn-sm btn-primary" onclick="applyHoMaySuggestedWant()">✨ Nạp 7 điểm gợi ý mẫu</button>
+        </div>
+        <div style="font-size:12px;color:#6b21a8">Bấm <strong>🤍</strong> trong Danh sách Hồ Mây hoặc trên bản đồ, hệ thống sẽ tự chia 2 chặng <strong>☀️ Hồ Mây Sáng</strong> và <strong>🌙 Hồ Mây Đêm</strong>.</div>
+      </div>`;
+    } else {
+      let stepNo = 0;
+      const renderStepBtn = (s, isNight, isFinalReturn) => {
+        stepNo++;
+        const done = !!hmState.done[s.item.id];
+        const lbl = isFinalReturn ? 'G2 · Xuống cáp treo' : `${s.item.num}. ${s.item.name}`;
+        return `<button class="hm-route-step ${isNight ? 'is-night' : ''} ${done ? 'is-done' : ''}" onclick="focusHoMaySpot('${s.item.id}',${s.ptIdx})"><span>${stepNo}.</span> ${esc(lbl)}${done ? ' ✅' : ''}</button>`;
+      };
+      const dayHtml = daySteps.length ? `<div class="hm-route-row">
+        <div class="hm-route-row-lbl" style="color:#a21caf"><span style="display:inline-block;width:16px;height:4px;border-radius:99px;background:#d946ef;border:1px solid #0f172a"></span> ☀️ Hồ Mây Sáng / Chiều (12:00 – 17:30)</div>
+        <div class="hm-route-steps">${daySteps.map((s, idx) => `${idx > 0 ? '<span class="hm-route-arrow">→</span>' : ''}${renderStepBtn(s, false, !nightSteps.length && idx === daySteps.length - 1)}`).join('')}</div>
+      </div>` : '';
+      const nightHtml = nightSteps.length ? `<div class="hm-route-row">
+        <div class="hm-route-row-lbl" style="color:#b45309"><span style="display:inline-block;width:16px;height:4px;border-radius:99px;background:#f59e0b;border:1px solid #0f172a"></span> 🌙 Hồ Mây Đêm (17:30 – 21:00)</div>
+        <div class="hm-route-steps">${nightSteps.map((s, idx) => `${idx > 0 ? '<span class="hm-route-arrow night">→</span>' : ''}${renderStepBtn(s, true, idx === nightSteps.length - 1)}`).join('')}</div>
+      </div>` : '';
+      routeBar.innerHTML = `<div class="hm-route-bar">
+        <div class="hm-route-bar-head">
+          <span>🧭 Lộ trình Ngày 2 theo list ❤️ Muốn đi (${wantSelectedCount} điểm đã chọn · chia Sáng / Đêm)</span>
+        </div>
+        ${dayHtml}${nightHtml}
+      </div>`;
+    }
+  }
+
+  let totalPins = 0;
+  list.forEach(it => {
+    const isWant = !!hmState.want[it.id];
+    const isDone = !!hmState.done[it.id];
+    const badge = isDone ? '<span class="hm-marker-badge">✓</span>' : (isWant ? '<span class="hm-marker-badge">♥</span>' : '');
+    const cls = `hm-marker zone-${it.zone}${isWant?' is-want':''}${isDone?' is-done':''}${it.mustTry?' is-must':''}`;
+    const sz = it.zone === 'infra' ? [28, 24] : [24, 24];
+    const pts = getHoMaySpotPoints(it);
+    hoMayMarkerMap[it.id] = [];
+    pts.forEach((pt, idx) => {
+      const icon = L.divIcon({
+        className: 'hm-marker-icon',
+        html: `<div class="${cls}" title="${esc(it.num + '. ' + it.name + (pt.subLabel ? ' — ' + pt.subLabel : ''))}">${esc(it.num)}${badge}</div>`,
+        iconSize: sz,
+        iconAnchor: [sz[0]/2, sz[1]/2],
+        popupAnchor: [0, -12]
+      });
+      const m = L.marker(hmLatLng(pt), { icon })
+        .bindPopup(buildHoMayPopupHtml(it, idx), { maxWidth: 280 })
+        .addTo(hoMayMarkerLayer);
+      hoMayMarkerMap[it.id].push(m);
+      totalPins++;
+    });
+  });
+
+  // Update quick-filter counts for want / done
+  const wantCnt = Object.values(hmState.want).filter(Boolean).length;
+  const doneCnt = Object.values(hmState.done).filter(Boolean).length;
+  const wBtn = document.querySelector('.hm-qpill[data-q="want"]');
+  if (wBtn) wBtn.textContent = `❤️ Muốn đi (${wantCnt})`;
+  const dBtn = document.querySelector('.hm-qpill[data-q="done"]');
+  if (dBtn) dBtn.textContent = `✅ Đã chơi (${doneCnt})`;
+
+  const sb = document.getElementById('hoMaySidebar');
+  if (sb) {
+    const prevScroll = sb.scrollTop;
+    sb.innerHTML = `<div style="font-size:12px;font-weight:700;margin-bottom:8px;color:var(--muted)">Danh sách Hồ Mây (${list.length} mục · ${totalPins} ghim)</div>` +
+      (list.length
+        ? list.map(it => {
+            const isWant = !!hmState.want[it.id];
+            const isDone = !!hmState.done[it.id];
+            const pts = getHoMaySpotPoints(it);
+            return `<div class="map-item" onclick="focusHoMaySpot('${it.id}',0)">
+              <div class="map-item-title">
+                <span class="hm-dot ${it.zone}"></span>
+                <span style="min-width:0">${esc(it.num)}. ${esc(it.name)}</span>
+                ${pts.length>1?`<span style="font-size:10.5px;padding:1px 6px;border-radius:999px;background:var(--primary-soft);color:var(--primary);font-weight:700;flex-shrink:0">${pts.length} vị trí</span>`:''}
+                ${isDone?'<span title="Đã chơi" style="font-size:11px;color:#15803d;flex-shrink:0">✅</span>':''}
+                <button type="button" class="hm-sb-want ${isWant?'active':''}" title="${isWant?'Bỏ khỏi list Muốn đi':'Thêm vào list Muốn đi'}" onclick="event.stopPropagation();toggleHoMayStatus('${it.id}','want',-1)">${isWant?'❤️':'🤍'}</button>
+              </div>
+              <div class="map-item-sub">${renderHoMaySessionTag(it)} · ${esc(HO_MAY_ZONES[it.zone]?.label || '')}${it.showTime?` · 🎭 ${esc(it.showTime)}`:''}${it.mustTry?' · ⭐':''}</div>
+            </div>`;
+          }).join('')
+        : `<div class="empty" style="padding:14px;font-size:12.5px">Không có điểm nào khớp bộ lọc hiện tại.</div>`);
+    sb.scrollTop = prevScroll;
+  }
+
+  if (keepOpenId && keepOpenIdx >= 0 && hoMayMarkerMap[keepOpenId]?.[keepOpenIdx]) {
+    hoMayMarkerMap[keepOpenId][keepOpenIdx].openPopup();
+  }
+}
+function focusHoMaySpot(id, ptIdx = 0){
+  const it = HO_MAY_ALL_ITEMS.find(x => x.id === id);
+  if (!it || !hoMayMap) return;
+  if (!hoMayMarkerMap[id] || !hoMayMarkerMap[id].length) {
+    hmZoneFilters = new Set(ALL_HM_ZONES);
+    hmQuickFilter = 'all';
+    hmSearch = '';
+    renderHoMayTab();
+    setTimeout(() => focusHoMaySpot(id, ptIdx), 140);
+    return;
+  }
+  const pts = getHoMaySpotPoints(it);
+  const idx = Math.max(0, Math.min(ptIdx, pts.length - 1));
+  const pt = pts[idx];
+  document.getElementById('hoMayMap')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  const targetZoom = Math.max(hoMayMap.getZoom(), 0.75);
+  hoMayMap.setView(hmLatLng(pt), targetZoom, { animate: true });
+  setTimeout(() => { if (hoMayMarkerMap[id]?.[idx]) hoMayMarkerMap[id][idx].openPopup(); }, 220);
 }
 
 /* ============ 3B. DANH SÁCH HOMESTAY (TỪ VŨNG TÀU TOUR GUIDE) ============ */
@@ -1546,7 +2366,17 @@ function renderBooking(){
   if(sec==='transport') html=`<table><thead><tr><th class="center">Chốt</th><th>Bắt đầu / Đón</th><th>Kết thúc / Trả</th><th class="num">Giá</th><th>Nhà xe / Tàu</th><th>Người đặt</th><th>Ghi chú</th><th></th></tr></thead><tbody>${rows.length?rows.map(r=>`<tr><td class="center"><input type="checkbox" ${r.confirmed?'checked':''} onchange="toggleBooking('transport','${r.id}')"></td><td><strong>${fmtDateVN(r.pickDate)} ${esc(r.pickTime)}</strong><br><span style="color:var(--muted);font-size:12px">${esc(r.pickPlace)}</span></td><td><strong>${fmtDateVN(r.dropDate)} ${esc(r.dropTime)}</strong><br><span style="color:var(--muted);font-size:12px">${esc(r.dropPlace)}</span></td><td class="num">${fmtMoney(r.price)}</td><td><strong>${esc(r.provider)}</strong></td><td><span class="tag teal">${esc(r.bookedBy||'—')}</span></td><td style="color:var(--muted)">${esc(r.note)}</td><td class="center"><button class="btn-icon del" onclick="delBooking('transport','${r.id}')">✕</button></td></tr>`).join(''):`<tr><td colspan="8" class="center" style="color:var(--muted);padding:20px">Chưa có đặt tàu/xe.</td></tr>`}</tbody></table>`;
   else if(sec==='flights') html=`<table><thead><tr><th class="center">Chốt</th><th>Ngày / Giờ</th><th>Hãng & Mã</th><th>Hành trình</th><th class="num">Giá/người</th><th>Người đặt</th><th></th></tr></thead><tbody>${rows.length?rows.map(r=>`<tr><td class="center"><input type="checkbox" ${r.confirmed?'checked':''} onchange="toggleBooking('flights','${r.id}')"></td><td>${fmtDateVN(r.date)} ${esc(r.departAt)}</td><td>${esc(r.airline)} ${esc(r.code)}</td><td>${esc(r.route)}</td><td class="num">${fmtMoney(r.price)}</td><td><span class="tag teal">${esc(r.bookedBy||'—')}</span></td><td class="center"><button class="btn-icon del" onclick="delBooking('flights','${r.id}')">✕</button></td></tr>`).join(''):`<tr><td colspan="7" class="center" style="color:var(--muted);padding:20px">Chưa có vé máy bay.</td></tr>`}</tbody></table>`;
   else if(sec==='hotels') html=`<table><thead><tr><th class="center">Chốt</th><th>Khách sạn</th><th>Check-in</th><th>Check-out</th><th class="center">Đêm</th><th>Mã Book</th><th>Người đặt</th><th></th></tr></thead><tbody>${rows.length?rows.map(r=>`<tr><td class="center"><input type="checkbox" ${r.confirmed?'checked':''} onchange="toggleBooking('hotels','${r.id}')"></td><td><strong>${esc(r.name)}</strong>${mapBtn(r.mapsUrl)}<br><span style="color:var(--muted);font-size:12px">${esc(r.address)}</span></td><td>${fmtDateVN(r.inDate)} ${esc(r.inTime)}</td><td>${fmtDateVN(r.outDate)} ${esc(r.outTime)}</td><td class="center">${esc(r.nights)}</td><td>${esc(r.code)}</td><td><span class="tag teal">${esc(r.bookedBy||'—')}</span></td><td class="center"><button class="btn-icon del" onclick="delBooking('hotels','${r.id}')">✕</button></td></tr>`).join(''):`<tr><td colspan="8" class="center" style="color:var(--muted);padding:20px">Chưa chốt khách sạn.</td></tr>`}</tbody></table>`;
-  else if(sec==='restaurants') html=`<table><thead><tr><th class="center">Chốt</th><th>Quán ăn / Cafe</th><th>Ngày / Buổi</th><th class="num">Giá dự kiến</th><th>Ghi chú</th><th>Đề xuất</th><th class="center">Thao tác</th></tr></thead><tbody>${rows.length?rows.map(r=>`<tr><td class="center"><input type="checkbox" ${r.confirmed?'checked':''} onchange="toggleBooking('restaurants','${r.id}')"></td><td><strong>${esc(r.name)}</strong>${mapBtn(r.mapsUrl)}${r.menuUrl?` <button class="btn btn-sm" style="padding:1px 7px;font-size:11px;margin-left:4px" onclick="openMenuModal('${esc(r.name)}','${esc(r.menuUrl)}')">📋 Thực đơn</button>`:''}${safeUrl(r.reviewUrl)?` <a class="ext-link tt" href="${esc(safeUrl(r.reviewUrl))}" target="_blank" rel="noopener">Review ↗</a>`:''}<br><span style="color:var(--muted);font-size:12px">${esc(r.address)}</span></td><td>${fmtDateVN(r.date)} <span class="tag">${esc(r.meal)}</span></td><td class="num">${fmtMoney(r.priceFrom)} - ${fmtMoney(r.priceTo)}</td><td style="font-size:12px;color:var(--muted)">${esc(r.note||'')}</td><td><span class="tag teal">${esc(r.bookedBy||'—')}</span></td><td class="center" style="white-space:nowrap">${Array.isArray(r.coords)&&r.coords.length===2?`<button class="btn btn-sm" style="padding:2px 7px;font-size:11.5px;margin-right:4px" onclick="setMapFilterOnly('food');switchTab('map');setTimeout(()=>focusOnMap(${r.coords[0]},${r.coords[1]},'${r.id}'),220)">Ghim</button>`:''}<button class="btn-icon del" onclick="delBooking('restaurants','${r.id}')">✕</button></td></tr>`).join(''):`<tr><td colspan="7" class="center" style="color:var(--muted);padding:20px">Chưa thêm quán ăn nào.</td></tr>`}</tbody></table>`;
+  else if(sec==='restaurants'){
+    const eatRows = rows.filter(r => !isDrinkPlace(r));
+    const drinkRows = rows.filter(r => isDrinkPlace(r));
+    const shownRows = bookingRestFilter==='eat' ? eatRows : (bookingRestFilter==='drink' ? drinkRows : rows);
+    html=`<div class="pills" style="padding:10px 12px 0;margin-bottom:8px">
+      <button class="pill ${bookingRestFilter==='all'?'active':''}" onclick="bookingRestFilter='all';renderBooking()">Tất cả (${rows.length})</button>
+      <button class="pill ${bookingRestFilter==='eat'?'active':''}" onclick="bookingRestFilter='eat';renderBooking()">🍜 Ăn (${eatRows.length})</button>
+      <button class="pill ${bookingRestFilter==='drink'?'active':''}" onclick="bookingRestFilter='drink';renderBooking()">☕ Uống / Cafe (${drinkRows.length})</button>
+    </div>
+    <table><thead><tr><th class="center">Chốt</th><th>Quán ăn / Cafe</th><th>Ngày / Buổi</th><th class="num">Giá dự kiến</th><th>Ghi chú</th><th>Đề xuất</th><th class="center">Thao tác</th></tr></thead><tbody>${shownRows.length?shownRows.map(r=>`<tr><td class="center"><input type="checkbox" ${r.confirmed?'checked':''} onchange="toggleBooking('restaurants','${r.id}')"></td><td><strong>${esc(r.name)}</strong>${mapBtn(r.mapsUrl)}${r.menuUrl?` <button class="btn btn-sm" style="padding:1px 7px;font-size:11px;margin-left:4px" onclick="openMenuModal('${esc(r.name)}','${esc(r.menuUrl)}')">📋 Thực đơn</button>`:''}${safeUrl(r.reviewUrl)?` <a class="ext-link tt" href="${esc(safeUrl(r.reviewUrl))}" target="_blank" rel="noopener">Review ↗</a>`:''}<br><span style="color:var(--muted);font-size:12px">${esc(r.address)}</span></td><td>${fmtDateVN(r.date)} <span class="tag">${esc(r.meal)}</span></td><td class="num">${fmtMoney(r.priceFrom)} - ${fmtMoney(r.priceTo)}</td><td style="font-size:12px;color:var(--muted)">${esc(r.note||'')}</td><td><span class="tag teal">${esc(r.bookedBy||'—')}</span></td><td class="center" style="white-space:nowrap">${Array.isArray(r.coords)&&r.coords.length===2?`<button class="btn btn-sm" style="padding:2px 7px;font-size:11.5px;margin-right:4px" onclick="setMapFilterOnly('${isDrinkPlace(r)?'drink':'food'}');switchTab('map');setTimeout(()=>focusOnMap(${r.coords[0]},${r.coords[1]},'${r.id}'),220)">Ghim</button>`:''}<button class="btn-icon del" onclick="delBooking('restaurants','${r.id}')">✕</button></td></tr>`).join(''):`<tr><td colspan="7" class="center" style="color:var(--muted);padding:20px">Không có quán nào trong nhóm này.</td></tr>`}</tbody></table>`;
+  }
   else html=`<table><thead><tr><th class="center">Chốt</th><th>Ngày / Giờ</th><th>Vé / Tour</th><th>Thời lượng</th><th>Địa điểm</th><th>Người đặt</th><th>Ghi chú</th><th></th></tr></thead><tbody>${rows.length?rows.map(r=>`<tr><td class="center"><input type="checkbox" ${r.confirmed?'checked':''} onchange="toggleBooking('tours','${r.id}')"></td><td>${fmtDateVN(r.date)} ${esc(r.time)}</td><td><strong>${esc(r.event)}</strong>${mapBtn(r.mapsUrl)}</td><td>${esc(r.duration)}</td><td>${esc(r.place)}</td><td><span class="tag teal">${esc(r.bookedBy||'—')}</span></td><td style="color:var(--muted)">${esc(r.note)}</td><td class="center"><button class="btn-icon del" onclick="delBooking('tours','${r.id}')">✕</button></td></tr>`).join(''):`<tr><td colspan="8" class="center" style="color:var(--muted);padding:20px">Chưa có vé/tour nào.</td></tr>`}</tbody></table>`;
 
   const staySuggestHtml = sec==='hotels' ? `
@@ -1762,12 +2592,12 @@ function renderActual(){
     const memberCells = members.map(m => {
       const paid = (m === payer) ? amt : 0;
       const share = sp.includes(m) ? shareEach : 0;
-      const net = share - paid; // (+) cần trả, (-) đã ứng dư / được nhận lại
+      const net = paid - share; // (+) được nhận lại, (-) cần trả thêm
       totals[m] += net;
       let sub = '';
-      if (paid > 0 && share > 0) sub = `<span class="matrix-sub">ứng -${fmtMoney(paid)} / chịu +${fmtMoney(share)}</span>`;
-      else if (paid > 0 && share === 0) sub = `<span class="matrix-sub">ứng -${fmtMoney(paid)}</span>`;
-      else if (share > 0) sub = `<span class="matrix-sub">chịu +${fmtMoney(share)}</span>`;
+      if (paid > 0 && share > 0) sub = `<span class="matrix-sub">đã trả ${fmtMoney(paid)} · phần chịu ${fmtMoney(share)}</span>`;
+      else if (paid > 0 && share === 0) sub = `<span class="matrix-sub">đã trả ${fmtMoney(paid)}</span>`;
+      else if (share > 0) sub = `<span class="matrix-sub">phần chịu ${fmtMoney(share)}</span>`;
       return `<td class="num">${fmtCellNet(net)}${sub}</td>`;
     }).join('');
 
@@ -1785,7 +2615,7 @@ function renderActual(){
 
   const totalCells = members.map(m => {
     const r = Math.round(totals[m]);
-    const label = r > 0 ? 'cần trả' : (r < 0 ? 'được nhận lại' : 'cân bằng');
+    const label = r > 0 ? 'được nhận lại' : (r < 0 ? 'cần trả' : 'cân bằng');
     return `<td class="num">${fmtCellNet(r)}<span class="matrix-sub">${label}</span></td>`;
   }).join('');
 
@@ -1796,7 +2626,7 @@ function renderActual(){
       <div class="card-head">
         <div>
           <h2 class="card-title">💸 Chi phí thực tế (bảng tổng hợp theo thành viên)</h2>
-          <p class="card-desc">Quy ước dấu: <strong class="matrix-pos">+ cần trả thêm</strong> · <strong class="matrix-neg">- đã ứng dư (được nhận lại)</strong>. Tự đồng bộ với Google Sheets.</p>
+          <p class="card-desc">Quy ước dấu: <strong class="matrix-pos">+ được nhận lại</strong> · <strong class="matrix-neg">- cần trả thêm</strong>. Tự đồng bộ với Google Sheets.</p>
         </div>
         <span class="tag teal">Tổng đã chi: <strong>${fmtMoney(grandTotal)}</strong></span>
       </div>
@@ -1973,27 +2803,215 @@ function addPrep(){ const t=prT.value.trim(); if(!t)return; state.prepTasks.push
 function togglePrep(id){ const t=state.prepTasks.find(x=>x.id===id); if(t)t.done=!t.done; saveState(); renderNav(); renderPrep(); }
 function delPrep(id){ state.prepTasks=state.prepTasks.filter(x=>x.id!==id); saveState(); renderNav(); renderPrep(); }
 
+/* ============ IN / XUẤT PDF CHUẨN A4 ============ */
+function openPrintModal(){
+  openModal(`
+    <div class="modal-head">
+      <h3>🖨 In / Xuất PDF Sổ Tay Du Lịch</h3>
+      <button class="btn-icon" onclick="closeModal()">✕</button>
+    </div>
+    <p style="margin:0 0 10px;font-size:12.5px;color:var(--muted)">Chọn các mục muốn đưa vào bản in A4 (hệ thống tự gom toàn bộ dữ liệu tất cả các tab, không bị thiếu ngày hay trang trắng):</p>
+    <div style="display:grid;gap:8px;margin-bottom:14px">
+      <label class="check-chip" style="justify-content:flex-start;padding:7px 10px"><input type="checkbox" name="pdfSec" value="overview" checked> 🌊 Tổng quan chuyến đi, phương tiện, khách sạn &amp; thành viên</label>
+      <label class="check-chip" style="justify-content:flex-start;padding:7px 10px"><input type="checkbox" name="pdfSec" value="itinerary" checked> 🗓 Lịch trình chi tiết toàn bộ các ngày</label>
+      <label class="check-chip" style="justify-content:flex-start;padding:7px 10px"><input type="checkbox" name="pdfSec" value="homay" checked> 🏔 Hồ Mây Park: Bản đồ HD, lịch show &amp; lộ trình Sáng/Đêm</label>
+      <label class="check-chip" style="justify-content:flex-start;padding:7px 10px"><input type="checkbox" name="pdfSec" value="places" checked> 📍 Danh bạ ${VUNG_TAU_PLACES.length} địa điểm Vũng Tàu</label>
+      <label class="check-chip" style="justify-content:flex-start;padding:7px 10px"><input type="checkbox" name="pdfSec" value="booking" checked> 🎫 Booking (Tàu/Xe, Khách sạn, Nhà hàng &amp; Cafe, Vé)</label>
+      <label class="check-chip" style="justify-content:flex-start;padding:7px 10px"><input type="checkbox" name="pdfSec" value="budget" checked> 💰 Dự toán chi phí &amp; Chi phí thực tế (chia tiền nhóm)</label>
+      <label class="check-chip" style="justify-content:flex-start;padding:7px 10px"><input type="checkbox" name="pdfSec" value="packing" checked> 🧳 Danh sách đồ mang theo &amp; ✅ Checklist chuẩn bị</label>
+    </div>
+    <div style="font-size:11.5px;color:var(--muted);background:var(--surface-soft);padding:8px 10px;border-radius:8px;margin-bottom:12px">
+      💡 Trong hộp thoại in của trình duyệt, chọn <strong>Save as PDF / Lưu dưới dạng PDF</strong>, khổ giấy <strong>A4</strong> và bật <strong>Background graphics / Đồ họa nền</strong> để màu sắc sắc nét nhất.
+    </div>
+    <div class="modal-foot">
+      <button class="btn" onclick="closeModal()">Hủy</button>
+      <button class="btn btn-primary" onclick="executePrintPdf()">🖨 In / Lưu PDF ngay</button>
+    </div>
+  `);
+}
+
+function buildPrintSheetHtml(secs){
+  const t = state.trip || {};
+  const days = getTripDays();
+  const budgetSum = calcBudgetSummary();
+  const prog = getMainPlacesProgress();
+  const members = t.members || [];
+  let html = `
+    <div class="ps-hero">
+      <div>
+        <h1>${esc(t.name || 'Sổ Tay Du Lịch Nhóm')}</h1>
+        <p>${fmtDateVN(t.startDate)} – ${fmtDateVN(t.endDate)} (${days.length}N${Math.max(0, days.length - 1)}Đ) · ${members.length} thành viên · Dự toán: ${fmtMoney(budgetSum.totalPlan / Math.max(1, budgetSum.memberCount))}/người</p>
+      </div>
+      <div style="text-align:right;font-size:10.5px">
+        <div><strong>Xuất ngày:</strong> ${fmtDateVN(todayISO())}</div>
+        <div>Điểm chính: ${prog.done}/${prog.total} (${prog.pct}%)</div>
+      </div>
+    </div>`;
+
+  if (secs.has('overview')) {
+    html += `<div class="ps-sec">
+      <h2 class="ps-sec-title">1. Tổng quan &amp; Thông tin nhóm</h2>
+      <div class="ps-grid-3">
+        <div class="ps-box"><h4>⛴ Phương tiện (HCM ↔ VT)</h4><p>Nhông &amp; Chou: đi tàu cao tốc (8h30 có mặt, 9h chạy · 350k), về xe khách (200k). Nghiêng: xe riêng HCM ↔ VT.</p></div>
+        <div class="ps-box"><h4>🏨 Khách sạn đã chốt</h4><p><strong>Summer Beach Hotel - Back Beach</strong><br>45/18 Thùy Vân, P.2, TP. Vũng Tàu · 2p 1g: 300k/p/đêm (1tr2/2 đêm).</p></div>
+        <div class="ps-box"><h4>🛵 Di chuyển tại Vũng Tàu</h4><p>1 xe thuê + 1 xe riêng · Xe số 80k / Xe ga 100k (ship tận nơi, gửi vali).<br>CS1: 207/2 Võ Thị Sáu (082.661.8888).</p></div>
+      </div>
+      <table class="ps-table">
+        <thead><tr><th style="width:32px" class="center">#</th><th>Thành viên</th><th>Số điện thoại</th></tr></thead>
+        <tbody>${members.map((m, i) => `<tr><td class="center">${i + 1}</td><td><strong>${esc(m.name || '')}</strong></td><td>${esc(m.phone || '—')}</td></tr>`).join('')}</tbody>
+      </table>
+      ${t.notes ? `<div class="ps-box"><h4>📝 Ghi chú chung</h4><p style="white-space:pre-line">${esc(t.notes)}</p></div>` : ''}
+    </div>`;
+  }
+
+  if (secs.has('itinerary')) {
+    html += `<div class="ps-sec">
+      <h2 class="ps-sec-title">2. Lịch trình chi tiết (${days.length} ngày)</h2>
+      ${days.map(d => {
+        const data = state.itinerary?.[d.idx] || {};
+        const evs = (data.events || []).slice().sort((a, b) => (a.time || '').localeCompare(b.time || ''));
+        return `<div class="ps-day">
+          <div class="ps-day-head">Ngày ${d.idx + 1} · ${weekdayVN(d.iso)} (${fmtDateShort(d.iso)})${data.location ? ` — ${esc(data.location)}` : ''}</div>
+          <div class="ps-day-meta">${data.stay ? `🏨 ${esc(data.stay)}` : ''}${data.transport ? ` · 🛵 ${esc(data.transport)}` : ''}${data.note ? `<br>💡 ${esc(data.note)}` : ''}</div>
+          ${evs.length ? `<table class="ps-table" style="margin-bottom:0">
+            <thead><tr><th style="width:24px" class="center">✓</th><th style="width:48px">Giờ</th><th style="width:76px">Mục</th><th>Hoạt động</th></tr></thead>
+            <tbody>${evs.map(ev => `<tr><td class="center">${ev.done ? '☑' : '☐'}</td><td><strong>${esc(ev.time || '')}</strong></td><td><span class="ps-badge">${esc(ev.tag || '')}</span></td><td>${esc(ev.activity || '')}</td></tr>`).join('')}</tbody>
+          </table>` : '<p style="margin:0;color:#64748b">Chưa có hoạt động.</p>'}
+        </div>`;
+      }).join('')}
+    </div>`;
+  }
+
+  if (secs.has('homay')) {
+    const hmState = ensureHoMayState();
+    const { daySteps, nightSteps } = buildHoMayWantRoute();
+    const wantItems = HO_MAY_ALL_ITEMS.filter(it => hmState.want[it.id]);
+    const doneItems = HO_MAY_ALL_ITEMS.filter(it => hmState.done[it.id]);
+    html += `<div class="ps-sec page-break">
+      <h2 class="ps-sec-title">3. Bản đồ &amp; Lộ trình Hồ Mây Park (Ngày 2)</h2>
+      <div class="ps-box" style="margin-bottom:8px">
+        <h4>🎭 Giờ Show &amp; Xe Tour Nội Khu</h4>
+        <p><strong>45. Show Nhạc Nước 5D:</strong> 19:00 hằng đêm · <strong>43. Xiếc thú:</strong> 10:00 &amp; 15:00 · <strong>42. Ảo thuật:</strong> 11:30 · <strong>54. Xe tour:</strong> KDL 100k / Pháo cổ 150k.</p>
+      </div>
+      ${(daySteps.length >= 2 || nightSteps.length >= 1) ? `<div class="ps-box" style="margin-bottom:8px">
+        <h4>🧭 Lộ trình theo danh sách ❤️ Muốn đi (${wantItems.length} điểm)</h4>
+        ${daySteps.length ? `<p style="margin-bottom:4px"><span class="ps-badge day">☀️ Hồ Mây Sáng / Chiều</span> ${daySteps.map(s => `<strong>${esc(s.item.num)}</strong>. ${esc(s.item.name)}`).join(' → ')}</p>` : ''}
+        ${nightSteps.length ? `<p><span class="ps-badge night">🌙 Hồ Mây Đêm</span> ${nightSteps.map((s, idx) => idx === nightSteps.length - 1 ? '<strong>G2</strong>. Xuống cáp treo' : `<strong>${esc(s.item.num)}</strong>. ${esc(s.item.name)}`).join(' → ')}</p>` : ''}
+      </div>` : `<div class="ps-box" style="margin-bottom:8px"><h4>🧭 Gợi ý điểm nổi bật Hồ Mây</h4><p><strong>☀️ Sáng/Chiều:</strong> 31. Xe trượt dốc → 26. Zipline → 19. Cảm giác mạnh → 43. Xiếc thú (15:00) → 53. Tượng Phật Di Lặc · <strong>🌙 Đêm:</strong> 68. Nhà hàng Trung Tâm (17:30) → 45. Show Nhạc Nước 5D (19:00).</p></div>`}
+      ${doneItems.length ? `<p style="margin:0 0 6px;font-size:10.5px"><strong>✅ Đã chơi (${doneItems.length}):</strong> ${doneItems.map(x => `${x.num}. ${esc(x.name)}`).join(', ')}</p>` : ''}
+      <img class="ps-map-img" src="${HO_MAY_FULL_IMG}" alt="Bản đồ Hồ Mây Park">
+    </div>`;
+  }
+
+  if (secs.has('places')) {
+    html += `<div class="ps-sec">
+      <h2 class="ps-sec-title">4. Danh bạ ${VUNG_TAU_PLACES.length} địa điểm Vũng Tàu</h2>
+      <table class="ps-table">
+        <thead><tr><th style="width:26px" class="center">#</th><th style="width:24px" class="center">✓</th><th>Địa điểm &amp; Địa chỉ</th><th style="width:68px">Ưu tiên</th><th style="width:90px">Lịch dự kiến</th><th style="width:52px">Giá</th><th>Ghi chú</th></tr></thead>
+        <tbody>${VUNG_TAU_PLACES.map(p => `<tr>
+          <td class="center">${p.stt}</td>
+          <td class="center">${state.visitedPlaces?.[p.id] ? '☑' : '☐'}</td>
+          <td><strong>${esc(p.name)}</strong><br><span style="color:#475569">${esc(p.address)}</span></td>
+          <td><span class="ps-badge ${p.priority === 'Đi chính' ? 'main' : ''}">${esc(p.priority)}</span></td>
+          <td>${esc(p.schedule || '—')}</td>
+          <td>${esc(p.price || '—')}</td>
+          <td>${esc(p.note || '')}</td>
+        </tr>`).join('')}</tbody>
+      </table>
+    </div>`;
+  }
+
+  if (secs.has('booking')) {
+    const bk = state.bookings || {};
+    const rowsTransport = (bk.transport || []).map(x => `<tr><td class="center">${x.confirmed ? '☑' : '☐'}</td><td><strong>${esc(x.type || '')} · ${esc(x.provider || '')}</strong></td><td>${fmtDateShort(x.pickDate)} ${esc(x.pickTime || '')} · ${esc(x.pickPlace || '')} → ${esc(x.dropPlace || '')}</td><td class="num">${x.price ? fmtMoney(x.price) : '—'}</td><td>${esc(x.note || '')}</td></tr>`).join('');
+    const rowsHotels = (bk.hotels || []).map(x => `<tr><td class="center">${x.confirmed ? '☑' : '☐'}</td><td><strong>${esc(x.name || '')}</strong><br><span style="color:#475569">${esc(x.address || '')}</span></td><td>${fmtDateShort(x.checkIn)} → ${fmtDateShort(x.checkOut)}</td><td class="num">${x.price ? fmtMoney(x.price) : '—'}</td><td>${esc(x.note || '')}</td></tr>`).join('');
+    const rowsRest = (bk.restaurants || []).map(x => `<tr><td class="center">${x.confirmed ? '☑' : '☐'}</td><td><strong>${esc(x.name || '')}</strong><br><span style="color:#475569">${esc(x.address || '')}</span></td><td>${esc(x.meal || '')}</td><td class="num">${x.priceFrom || x.priceTo ? `${fmtMoney(x.priceFrom || 0)}–${fmtMoney(x.priceTo || x.priceFrom || 0)}` : '—'}</td><td>${esc(x.note || '')}</td></tr>`).join('');
+    const rowsTours = (bk.tours || []).map(x => `<tr><td class="center">${x.confirmed ? '☑' : '☐'}</td><td><strong>${esc(x.event || '')}</strong></td><td>${fmtDateShort(x.date)} ${esc(x.time || '')}</td><td class="num">${x.price ? fmtMoney(x.price) : '—'}</td><td>${esc(x.note || '')}</td></tr>`).join('');
+    html += `<div class="ps-sec">
+      <h2 class="ps-sec-title">5. Booking: Tàu/Xe, Khách sạn, Quán ăn &amp; Vé</h2>
+      ${rowsTransport ? `<h4 style="margin:6px 0 4px;font-size:11.5px;color:#0b6e8a">⛴ Tàu / Xe di chuyển</h4><table class="ps-table"><thead><tr><th class="center" style="width:24px">✓</th><th>Hãng / Loại</th><th>Lịch trình</th><th class="num">Giá</th><th>Ghi chú</th></tr></thead><tbody>${rowsTransport}</tbody></table>` : ''}
+      ${rowsHotels ? `<h4 style="margin:6px 0 4px;font-size:11.5px;color:#0b6e8a">🏨 Khách sạn</h4><table class="ps-table"><thead><tr><th class="center" style="width:24px">✓</th><th>Khách sạn</th><th>Nhận → Trả</th><th class="num">Tổng</th><th>Ghi chú</th></tr></thead><tbody>${rowsHotels}</tbody></table>` : ''}
+      ${rowsRest ? `<h4 style="margin:6px 0 4px;font-size:11.5px;color:#0b6e8a">🍜 Nhà hàng &amp; Cafe (${(bk.restaurants || []).length})</h4><table class="ps-table"><thead><tr><th class="center" style="width:24px">✓</th><th>Quán / Địa chỉ</th><th>Buổi</th><th class="num">Khoảng giá</th><th>Ghi chú</th></tr></thead><tbody>${rowsRest}</tbody></table>` : ''}
+      ${rowsTours ? `<h4 style="margin:6px 0 4px;font-size:11.5px;color:#0b6e8a">🎟 Vé tham quan &amp; Tour</h4><table class="ps-table"><thead><tr><th class="center" style="width:24px">✓</th><th>Sự kiện / Vé</th><th>Thời gian</th><th class="num">Giá</th><th>Ghi chú</th></tr></thead><tbody>${rowsTours}</tbody></table>` : ''}
+    </div>`;
+  }
+
+  if (secs.has('budget')) {
+    const settle = computeSettlement();
+    const bItems = state.budgetItems || [];
+    html += `<div class="ps-sec">
+      <h2 class="ps-sec-title">6. Dự toán chi phí &amp; Chia tiền thực tế</h2>
+      <div class="ps-grid-3">
+        <div class="ps-box"><h4>Tổng dự toán</h4><p><strong style="font-size:13px">${fmtMoney(budgetSum.totalPlan)}</strong> (${fmtMoney(budgetSum.totalPlan / Math.max(1, budgetSum.memberCount))}/người)</p></div>
+        <div class="ps-box"><h4>Đã chi thực tế</h4><p><strong style="font-size:13px">${fmtMoney(budgetSum.totalActual)}</strong></p></div>
+        <div class="ps-box"><h4>Còn lại so với dự toán</h4><p><strong style="font-size:13px">${fmtMoney(budgetSum.totalPlan - budgetSum.totalActual)}</strong></p></div>
+      </div>
+      ${bItems.length ? `<table class="ps-table">
+        <thead><tr><th>Hạng mục</th><th>Nội dung</th><th class="center" style="width:36px">SL</th><th class="num">Đơn giá</th><th class="num">Thành tiền</th></tr></thead>
+        <tbody>${bItems.map(it => `<tr><td>${esc(it.category || '')}</td><td>${esc(it.info || '')}${it.note ? ` <span style="color:#64748b">(${esc(it.note)})</span>` : ''}</td><td class="center">${it.qty || 1}</td><td class="num">${fmtMoney(it.unitPrice || 0)}</td><td class="num"><strong>${fmtMoney((it.qty || 1) * (it.unitPrice || 0))}</strong></td></tr>`).join('')}</tbody>
+      </table>` : ''}
+      ${budgetSum.totalActual > 0 ? `<h4 style="margin:6px 0 4px;font-size:11.5px;color:#0b6e8a">💸 Bảng chia tiền nhóm thực tế</h4>
+      <table class="ps-table">
+        <thead><tr><th>Thành viên</th><th class="num">Đã trả</th><th class="num">Phần chịu</th><th class="num">Chênh lệch</th></tr></thead>
+        <tbody>${settle.rows.map(r => `<tr><td><strong>${esc(r.name)}</strong></td><td class="num">${fmtMoney(r.paid)}</td><td class="num">${fmtMoney(r.owed)}</td><td class="num"><strong>${r.net >= 0 ? '+' : ''}${fmtMoney(r.net)}</strong></td></tr>`).join('')}</tbody>
+      </table>
+      ${settle.transfers.length ? `<p style="margin:4px 0 0;font-size:10.5px"><strong>Chốt chuyển khoản:</strong> ${settle.transfers.map(tr => `${esc(tr.from)} → ${esc(tr.to)}: <strong>${fmtMoney(tr.amount)}</strong>`).join(' · ')}</p>` : ''}` : ''}
+    </div>`;
+  }
+
+  if (secs.has('packing')) {
+    const pks = state.packingItems || [];
+    const preps = state.prepTasks || [];
+    const memberOrder = ['Đồ chung', ...getMemberNames()];
+    const extraM = [...new Set(pks.map(x => x.member || 'Đồ chung').filter(m => !memberOrder.includes(m)))];
+    const groups = [...memberOrder, ...extraM]
+      .map(m => ({ member: m, items: pks.filter(x => (x.member || 'Đồ chung') === m) }))
+      .filter(g => g.items.length > 0);
+
+    html += `<div class="ps-sec">
+      <h2 class="ps-sec-title">7. Checklist chuẩn bị &amp; Danh sách đồ mang theo</h2>
+      ${preps.length ? `<h4 style="margin:4px 0 5px;font-size:11.5px;color:#0b6e8a">✅ Việc cần chuẩn bị (${preps.filter(x => x.done).length}/${preps.length})</h4>
+      <table class="ps-table" style="margin-bottom:10px">
+        <thead><tr><th class="center" style="width:24px">✓</th><th>Công việc cần chuẩn bị</th><th style="width:90px">Phụ trách</th><th style="width:72px">Hạn</th></tr></thead>
+        <tbody>${preps.map(x => `<tr><td class="center">${x.done ? '☑' : '☐'}</td><td>${esc(x.task)}</td><td><span class="ps-badge">${esc(x.assignee || 'Cả nhóm')}</span></td><td>${x.dueDate ? fmtDateShort(x.dueDate) : '—'}</td></tr>`).join('')}</tbody>
+      </table>` : ''}
+      ${groups.length ? `<h4 style="margin:6px 0 6px;font-size:11.5px;color:#0b6e8a">🧳 Đồ mang theo theo từng người (${pks.filter(x => x.packed).length}/${pks.length} món)</h4>
+      ${groups.map(g => {
+        const doneCnt = g.items.filter(x => x.packed).length;
+        const icon = g.member === 'Đồ chung' ? '📦' : '👤';
+        const sorted = g.items.slice().sort((a, b) => (a.category || '').localeCompare(b.category || '') || (a.name || '').localeCompare(b.name || ''));
+        return `<div class="ps-pack-group">
+          <div class="ps-pack-head"><span>${icon} ${esc(g.member)}</span><span>${doneCnt}/${g.items.length} món</span></div>
+          <div class="ps-pack-cols">${sorted.map(x => `<div class="ps-pack-item"><span>${x.packed ? '☑' : '☐'}</span><span>${esc(x.name)}${(x.qty || 1) > 1 ? ` <strong>×${x.qty}</strong>` : ''}</span></div>`).join('')}</div>
+        </div>`;
+      }).join('')}` : ''}
+    </div>`;
+  }
+
+  return html;
+}
+
+function executePrintPdf(){
+  const secs = new Set(Array.from(document.querySelectorAll('input[name="pdfSec"]:checked')).map(el => el.value));
+  if (!secs.size) { toast('Chọn ít nhất 1 mục để in nhé'); return; }
+  const sheet = document.getElementById('printSheet');
+  if (!sheet) return;
+  sheet.innerHTML = buildPrintSheetHtml(secs);
+  closeModal();
+
+  const imgs = Array.from(sheet.querySelectorAll('img'));
+  const waitImgs = Promise.all(imgs.map(img => img.complete ? Promise.resolve() : new Promise(res => { img.onload = res; img.onerror = res; setTimeout(res, 2500); })));
+  waitImgs.then(() => {
+    setTimeout(() => window.print(), 120);
+  });
+}
+
 /* ============ MODAL / EXPORT / JSON ============ */
-function openModal(html){ document.getElementById('modalBox').innerHTML=html; document.getElementById('modalBackdrop').classList.add('open'); }
-function closeModal(){ document.getElementById('modalBackdrop').classList.remove('open'); }
+function openModal(html, wide=false){ const box=document.getElementById('modalBox'); box.classList.toggle('modal-wide', !!wide); box.innerHTML=html; document.getElementById('modalBackdrop').classList.add('open'); }
+function closeModal(){ document.getElementById('modalBackdrop').classList.remove('open'); document.getElementById('modalBox').classList.remove('modal-wide'); }
 function exportJson(){ downloadBlob(new Blob([JSON.stringify(state,null,2)],{type:'application/json'}),`vung-tau-3n2d-${todayISO()}.json`); toast('Đã xuất file JSON'); }
 function triggerImportJson(){ document.getElementById('importJsonInput').click(); }
 function handleImportJson(e){ const f=e.target.files?.[0]; e.target.value=''; if(!f)return; const r=new FileReader(); r.onload=()=>{ try{ const p=JSON.parse(r.result); if(!p||!p.trip)throw 0; state=p; saveState('Đã nhập JSON thành công!'); renderCurrentPanel(); }catch{ toast('File JSON không hợp lệ'); } }; r.readAsText(f,'utf-8'); }
-function csvCell(v){ return `"${String(v??'').replace(/"/g,'""')}"`; }
-function exportExcel(){
-  const lines=[], settle=computeSettlement();
-  lines.push([`CHUYẾN ĐI: ${state.trip.name}`].map(csvCell).join(','));
-  lines.push(['Từ ngày',fmtDateVN(state.trip.startDate),'Đến ngày',fmtDateVN(state.trip.endDate),'Thành viên',getMemberNames().join(', ')].map(csvCell).join(','));
-  lines.push('');
-  lines.push(['--- CHIA TIỀN NHÓM ---'].map(csvCell).join(','));
-  settle.rows.forEach(r=>lines.push([r.name,Math.round(r.paid),Math.round(r.owed),Math.round(r.net)].map(csvCell).join(',')));
-  settle.transfers.forEach(tr=>lines.push([`${tr.from} -> ${tr.to}`,tr.amount].map(csvCell).join(',')));
-  lines.push('');
-  lines.push(['--- ĐỊA ĐIỂM ---'].map(csvCell).join(','));
-  VUNG_TAU_PLACES.forEach(p=>lines.push([p.stt,p.name,p.priority,p.schedule,p.address,`Mệt: ${p.fatigue}/5`,`Chi phí: ${p.costRating}/5`,state.visitedPlaces?.[p.id]?'Đã đi':'Chưa',p.mapsUrl].map(csvCell).join(',')));
-  downloadBlob(new Blob(['\uFEFF'+lines.join('\r\n')],{type:'text/csv;charset=utf-8;'}),`Vung-Tau-3N2D-${todayISO()}.csv`);
-  toast('Đã xuất file Excel');
-}
 function downloadBlob(blob,name){ const u=URL.createObjectURL(blob),a=document.createElement('a'); a.href=u;a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{a.remove();URL.revokeObjectURL(u);},100); }
 function loadSampleConfirm(){ if(!confirm('Khôi phục dữ liệu Vũng Tàu 3N2Đ?'))return; state=getVungTauDefaultData(); saveState('Đã khôi phục dữ liệu Vũng Tàu'); renderCurrentPanel(); }
 function clearAllConfirm(){ if(!confirm('Tạo chuyến đi mới trống?'))return; state=getEmptyData(); saveState('Đã tạo chuyến mới'); switchTab('setup'); }
